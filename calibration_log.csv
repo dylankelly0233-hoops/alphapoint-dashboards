@@ -27,3 +27,19 @@ date,sport,setting,old,new,games,why
 2026-11-22,nba,value_share,-0.146,0.0,119,our logged games show -1.02 ± 0.44 over 119 games; backtest -0.15
 2026-11-22,nhl,tie_boost,1.4,1.425,,22.3% of 373 games reached overtime
 2026-11-22,epl,dc_rho,-0.066,-0.078,,27.5% of 109 matches drawn
+2026-11-29,cfb,scale,0.942,0.859,78,market lines imply spread 0.77x and home edge 2.34 over 78 games
+2026-11-29,cfb,hfa,2.6,2.4,78,market lines imply spread 0.77x and home edge 2.34 over 78 games
+2026-11-29,cfb,crowd_slope,1.15,1.14,73,market lines imply 0.70 points per doubling of crowd over 73 home games
+2026-11-29,cbb,scale,1.125,0.994,335,market lines imply spread 0.99x and home edge 2.78 over 335 games
+2026-11-29,cbb,hfa,3.2,2.8,335,market lines imply spread 0.99x and home edge 2.78 over 335 games
+2026-11-29,cbb,crowd_slope,0.73,0.53,198,market lines imply -0.29 points per doubling of crowd over 198 home games
+2026-11-29,nba,scale,1.02,0.994,174,market lines imply spread 0.99x and home edge 1.42 over 174 games
+2026-11-29,nba,hfa,1.8,1.6,174,market lines imply spread 0.99x and home edge 1.42 over 174 games
+2026-11-29,nhl,scale,0.953,0.937,155,market lines imply spread 0.92x and home edge 0.19 over 155 games
+2026-11-29,nhl,hfa,0.23,0.21,155,market lines imply spread 0.92x and home edge 0.19 over 155 games
+2026-11-29,epl,scale,1.0,1.15,30,market lines imply spread 1.41x and home edge 0.27 over 30 games
+2026-11-29,epl,hfa,0.3,0.29,30,market lines imply spread 1.41x and home edge 0.27 over 30 games
+2026-11-29,cfb,value_share,0.414,0.385,69,our logged games show -0.09 ± 0.48 over 69 games; backtest +0.41
+2026-11-29,cbb,value_share,-0.109,0.0,270,our logged games show -0.07 ± 0.31 over 270 games; backtest -0.11
+2026-11-29,nhl,tie_boost,1.425,1.385,,21.1% of 427 games reached overtime
+2026-11-29,epl,dc_rho,-0.078,-0.098,,27.5% of 120 matches drawn

@@ -1,16 +1,16 @@
 {
- "updated": "2026-11-24",
+ "updated": "2026-11-29",
  "kill_n": 200,
  "kill_rate": 0.5,
  "early_n": 20,
  "early_p": 0.05,
  "strategies": {
   "cbb_3p_fade": {
-   "n": 17,
-   "wins": 8,
-   "rate": 0.4706,
+   "n": 87,
+   "wins": 43,
+   "rate": 0.4943,
    "break_even": 0.5238,
-   "p_luck": 0.421,
+   "p_luck": 0.328,
    "killed": false,
    "why": null
   },
@@ -24,20 +24,29 @@
    "why": null
   },
   "cfb_spread|conference game": {
-   "n": 7,
-   "wins": 3,
-   "rate": 0.4286,
+   "n": 51,
+   "wins": 28,
+   "rate": 0.549,
    "break_even": 0.5238,
-   "p_luck": 0.4481,
+   "p_luck": 0.6909,
+   "killed": false,
+   "why": null
+  },
+  "cfb_spread|line under 7": {
+   "n": 4,
+   "wins": 2,
+   "rate": 0.5,
+   "break_even": 0.5238,
+   "p_luck": 0.651,
    "killed": false,
    "why": null
   },
   "cfb_spread|mid": {
-   "n": 0,
+   "n": 1,
    "wins": 0,
-   "rate": null,
+   "rate": 0.0,
    "break_even": 0.5238,
-   "p_luck": null,
+   "p_luck": 0.4762,
    "killed": false,
    "why": null
   },
@@ -51,11 +60,11 @@
    "why": null
   },
   "cfb_v2_open": {
-   "n": 27,
-   "wins": 12,
-   "rate": 0.4444,
+   "n": 71,
+   "wins": 40,
+   "rate": 0.5634,
    "break_even": 0.5238,
-   "p_luck": 0.2632,
+   "p_luck": 0.7839,
    "killed": false,
    "why": null
   },
@@ -69,20 +78,20 @@
    "why": null
   },
   "nfl_div_under": {
-   "n": 3,
+   "n": 5,
    "wins": 2,
-   "rate": 0.6667,
+   "rate": 0.4,
    "break_even": 0.5238,
-   "p_luck": 0.8563,
+   "p_luck": 0.4554,
    "killed": false,
    "why": null
   },
   "nfl_high_total_under": {
-   "n": 2,
-   "wins": 1,
+   "n": 4,
+   "wins": 2,
    "rate": 0.5,
    "break_even": 0.5238,
-   "p_luck": 0.7256,
+   "p_luck": 0.651,
    "killed": false,
    "why": null
   },
@@ -96,20 +105,20 @@
    "why": null
   },
   "nfl_wind_under": {
-   "n": 1,
-   "wins": 0,
-   "rate": 0.0,
+   "n": 2,
+   "wins": 1,
+   "rate": 0.5,
    "break_even": 0.5238,
-   "p_luck": 0.4762,
+   "p_luck": 0.7256,
    "killed": false,
    "why": null
   },
   "teaser": {
-   "n": 3,
-   "wins": 2,
-   "rate": 0.6667,
+   "n": 7,
+   "wins": 5,
+   "rate": 0.7143,
    "break_even": 0.7238,
-   "p_luck": 0.6208,
+   "p_luck": 0.6179,
    "killed": false,
    "why": null
   }
