@@ -219,7 +219,7 @@ GUIDE_STEPS = [
      'Game card · Confidence row'),
     ('Read the line movement',
      "If the market has moved toward our number since it opened, others see it too. If it moved away, the market likely "
-     "knows something: injury news, weather, sharp money."
+     "knows something: injury news, weather, sharp money.",
      'Game card · Line row'),
     ("Look for what the numbers can't see",
      "Ratings react slowly to news and don't see styles. Open the Matchup panel (does one team's strength hit the "
@@ -1485,10 +1485,19 @@ def main():
         model_performance.build()
     except Exception as e:
         print(f'  ! model performance: {e}')
-    with open(os.path.join(SITE, 'index.html'), 'w', encoding='utf-8') as f:
-        f.write(landing(results))
-    with open(os.path.join(SITE, 'legal.html'), 'w', encoding='utf-8') as f:
-        f.write(legal_page())
+    # Render before opening the file: a crash used to leave an empty home page live (2026-11-29). On failure the
+    # last published copy is kept instead.
+    for page, render in (('index.html', lambda: landing(results)), ('legal.html', legal_page)):
+        try:
+            html = render()
+        except Exception:
+            import traceback
+            traceback.print_exc()
+            print(f'  ! {page}: build failed, keeping the live copy')
+            keep_live_copy(page)
+            continue
+        with open(os.path.join(SITE, page), 'w', encoding='utf-8') as f:
+            f.write(html)
     try:
         site_extras()
     except Exception as e:                          # cosmetic: never block publishing
