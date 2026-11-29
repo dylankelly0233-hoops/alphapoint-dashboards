@@ -43,16 +43,17 @@ Body:
      the schedules were shifted (the laptop task "AlphaPoint: shift cloud schedules" does it, or ask Claude)` and treat
      it as a Health problem. Also flag it if this digest itself arrives at 11:20 AM or 1:20 PM instead of 12:20 PM ET.
    If nothing is wrong, write the single line `Health: all OK`.
-2. One short section per sport (CFB, NFL, CBB, NBA, NHL, EPL; NBA, NHL and EPL are lines in the CBB report):
+2. One short section per published sport (CFB, NFL, CBB; NBA, NHL and EPL are "coming soon" and no longer researched
+   since 2026-11-29, so leave them out):
    a heading line like `CFB — Week 13 — refreshed 9:36 AM`; if the report's Date isn't today write
    `<sport> — did not run today`; if its Status is failed write `<sport> — FAILED: <reason>`. Then up to 4 lines: the
    top Injury Wire movers, BUY/SELL teams, the Research Assistant line, and any warnings. Then the page link:
-   `https://dylankelly0233-hoops.github.io/alphapoint-dashboards/<cfb|nfl|cbb|nba|nhl|epl>.html`.
+   `https://dylankelly0233-hoops.github.io/alphapoint-dashboards/<cfb|nfl|cbb>.html`.
 3. **Model health**: the lines of `model_health.txt` as printed (one per sport: yesterday, 7 and 30 days, our average
    miss vs. the closing line's), then each warning on its own line starting with "Watch:", or "No warnings." Keep the
    numbers as printed; don't call games wins or losses.
 4. **Research Assistant**: one line from `reports/note_audit.md` first: `Fact-check: <n> sentences flagged (<time>)`,
-   listing up to 3 of them if any (the hourly catch-up fixes them), or `Fact-check: all confirmed`; then the lines of
+   listing up to 3 of them if any (the 2-hourly catch-up fixes them), or `Fact-check: all confirmed`; then the lines of
    `gap_health.txt` as printed, including any "Watch:" lines (Dylan cares a lot
    about this feature; never drop the section).
 5. End with `— AlphaPoint Sports (automated)`.

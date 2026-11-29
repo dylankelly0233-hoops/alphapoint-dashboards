@@ -12,7 +12,7 @@ import json
 from datetime import datetime, timezone
 
 STALE_H = 30
-SPORTS = ('nfl', 'cfb', 'nba', 'cbb', 'nhl', 'epl')
+SPORTS = ('nfl', 'cfb', 'cbb')   # published sports only (2026-11-29), same as gap_todo.py
 
 
 def _load(path):

@@ -2,8 +2,9 @@
 
 Dylan, 2026-11-22: "for a real website we need to not have a day lag at any given point". The scheduled runs research
 everything at fixed times; between them, new lines get posted and lines move, so new gap games and swings appear with
-no note. This run fires every hour (8:40 AM to 11:40 PM ET, after the hourly build at :17 publishes new inputs) and
-researches **only what is missing**. Most hours there is nothing to do: then stop right away, without committing.
+no note. This run fires every 2 hours (8:40 AM to 10:40 PM ET, after the hourly build at :17 publishes new inputs;
+it was hourly until 2026-11-29, cut to save Claude usage) and researches **only what is missing**, for the published sports (NFL, CFB,
+CBB). The pre-game check still reaches every game: it lists games starting within 2 hours. When there is nothing to do, stop right away, without committing.
 **Don't edit code, don't run the dashboard scripts, and send no email.**
 
 All times are Eastern: `TZ=America/New_York date '+%Y-%m-%dT%H:%M:%S%:z'`.
@@ -12,7 +13,7 @@ All times are Eastern: `TZ=America/New_York date '+%Y-%m-%dT%H:%M:%S%:z'`.
 ```
 git checkout main && git pull --rebase
 git fetch origin data
-mkdir -p /tmp/in && for s in nfl cfb nba cbb nhl epl; do git show origin/data:gap_candidates_$s.json > /tmp/in/gap_candidates_$s.json; git show origin/data:injury_candidates_$s.json > /tmp/in/injury_candidates_$s.json; done
+mkdir -p /tmp/in && for s in nfl cfb cbb; do git show origin/data:gap_candidates_$s.json > /tmp/in/gap_candidates_$s.json; git show origin/data:injury_candidates_$s.json > /tmp/in/injury_candidates_$s.json; done
 python3 gap_todo.py --dir /tmp/in
 ```
 If it prints `NOTHING TO DO`, finish with the single line `Catch-up: nothing new` and stop.

@@ -20,7 +20,8 @@ import os
 import sys
 from datetime import datetime, timedelta, timezone
 
-SPORTS = ('nfl', 'cfb', 'nba', 'cbb', 'nhl', 'epl')
+SPORTS = ('nfl', 'cfb', 'cbb')   # the published sports only (Dylan, 2026-11-29: cut cloud usage; NBA/NHL/EPL pages are
+                                 # 'coming soon' since 2026-11-24 and get no Research Assistant work until they return)
 WINDOW_H = {'nfl': 24 * 7, 'cfb': 24 * 7, 'nba': 36, 'cbb': 36, 'nhl': 36, 'epl': 72}
 STALE_H, STALE_SOON = 12, 12
 FINAL_H = 2          # every game showing research is re-verified within its last 2 hours before kickoff
@@ -99,8 +100,15 @@ def todo(sport, cand_dir='.', now=None):
     audit = []
     au = _load(os.path.join('reports', 'note_audit.json')) or {}
     texts = {json.dumps(n, ensure_ascii=False)}
+    audited = _latest([au.get('generated')])
     for f in au.get('items') or []:
         if f.get('sport') == sport and f.get('text') and json.dumps(f['text'], ensure_ascii=False)[1:-1] in next(iter(texts)):
+            # already re-checked since this audit ran: don't redo it every hour until the next audit (2026-11-29)
+            parts = (f.get('where') or '').split('/')
+            entry = ((n.get(parts[0]) or {}).get(parts[1]) or {}) if len(parts) > 1 and parts[0] in ('games', 'teams') else {}
+            chk = _latest([entry.get('checked')])
+            if audited and chk and chk > audited:
+                continue
             audit.append({'where': f.get('where'), 'issues': f.get('issues'), 'text': f.get('text')})
     return {'audit': audit, 'gaps': [{'gid': g['gid'], 'game': f"{g.get('away')} @ {g.get('home')}", 'kick': g.get('kick'),
                       'gap': g.get('gap')} for g in sorted(gaps, key=lambda g: -abs(g.get('gap') or 0))],

@@ -30,7 +30,10 @@ careful reporter would:
   the search result's summary states.
 - Cover every flagged game, every swing and every watch team, as the runbooks require.
 
-Your prompt names the **sport** (`nfl`, `cfb`, `cbb`, or `cbb+nba`) and the **mode**:
+**Published sports only (Dylan, 2026-11-29, to cut Claude usage):** NFL, CFB and CBB. NBA, NHL and EPL show "coming
+soon" on the site, so don't research them, even if an older prompt says `cbb+nba`: treat that as `cbb`.
+
+Your prompt names the **sport** (`nfl`, `cfb` or `cbb`) and the **mode**:
 - `daily`: the morning run.
 - `evening`: the extra run after injury / availability reports. New injury news is the priority. Re-research every
   gap in the candidates file, not just new ones: a verdict can change once a player is ruled out or cleared.
@@ -46,8 +49,7 @@ git fetch origin data
 cat <(git show origin/data:BUILT_AT.txt)
 for f in injury_candidates_SPORT.json gap_candidates_SPORT.json; do git show origin/data:$f > $f; done
 ```
-(For `cbb+nba`, fetch the files for all four of `cbb`, `nba`, `nhl` and `epl`: the basketball runs also cover NHL and
-EPL, like the laptop's 11 AM run. Skip EPL when it has no matches in the next three days.) These files are git-ignored on `main`; never commit them. If `BUILT_AT` is
+These files are git-ignored on `main`; never commit them. If `BUILT_AT` is
 more than 3 hours old, carry on but add the warning `  ! inputs are N hours old` to the report.
 
 ## 2. Injury Wire
@@ -61,7 +63,7 @@ wrote: it is newer than the `injury_wire` items inside the candidates file.
 
 ## 4. Push
 ```
-git add injury_wire_SPORT.json gap_notes_SPORT.json reports/last_refresh_SPORT.md   # cbb+nba: all four sports' files
+git add injury_wire_SPORT.json gap_notes_SPORT.json reports/last_refresh_SPORT.md
 git commit -m "SPORT MODE refresh (cloud)"
 git pull --rebase && git push origin main
 ```
@@ -70,8 +72,7 @@ fine. If the pull hits a conflict, `git rebase --abort` and report it. If the pu
 exact error and stop: don't push anywhere else.
 
 ## 5. Report
-Write `reports/last_refresh_{sport}.md` (basketball: `reports/last_refresh_cbb.md`, with one line each for NBA, NHL and
-EPL: Injury Wire items, top 1–2 movers and the Research Assistant line) (create the folder if needed; the root-level
+Write `reports/last_refresh_{sport}.md` (create the folder if needed; the root-level
 `last_refresh_*.md` files are the laptop's and are git-ignored) (do it before step 4 so it is in the same commit). Line 1
 `Date: YYYY-MM-DD HH:MM` (Eastern), line 2 `Status: pushed` or `Status: failed — <reason>`, then up to 5 lines: the
 week, the inputs' build time, the number of Injury Wire items and the top 1–2 movers, the Research Assistant line from
