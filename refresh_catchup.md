@@ -25,9 +25,9 @@ sport's current `injury_wire_{sport}.json`, then use `/tmp/in/gap_candidates_{sp
 - **swing**: write the one sentence in `games[<gid>].swings[<team>]`.
 - **stale**: re-check those teams' Rating watch for news since the notes were written (scratches, returns, status
   changes); update, add or remove their items.
-- **audit** (fact-check flags from `note_audit.py`, which GitHub Actions runs twice a day against ESPN results): the
+- **audit** (fact-check flags from `note_audit.py`, which GitHub Actions runs twice a day against the nflverse / CFBD / CBBD results): the
   sentence at `where` in `gap_notes_{sport}.json` has a score, record, named result or games-missed count that
-  couldn't be confirmed. Check it against the team's ESPN schedule or the player's game log (see "Verify every result"
+  couldn't be confirmed. Check it against `reports/scores_{sport}.csv` or the player's game log on the team's site (see "Verify every result"
   in refresh_gap_research.md). Wrong: fix the sentence or remove the number. Out-of-date count: re-count it. Correct
   but the checker can't see it (a conference or "since" record, a goalie's record): add the exact number, e.g. `"7-0"`,
   to that entry's `"verified_numbers"` list so it isn't flagged again. Stamp `checked` either way.

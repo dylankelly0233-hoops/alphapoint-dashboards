@@ -305,6 +305,25 @@ def main():
         lines.append(f"    \"{f['text'][:220]}\"")
     open('reports/note_audit.md', 'w', encoding='utf-8').write('\n'.join(lines) + '\n')
     print('\n'.join(lines))
+    write_scores()
+
+
+def write_scores():
+    """reports/scores_{nfl,cfb,cbb}.csv: this season's finals from nflverse / CFBD / CollegeBasketballData, so the cloud
+    Research Assistant runs can verify results from feeds we may use instead of ESPN's API (2026-11-29)."""
+    import csv
+    for sp in OWN:
+        try:
+            games = [g for g in _own(sp)['games'] if g[6] == 0]
+        except Exception as e:
+            print(f'  ! scores_{sp}: {e}')
+            continue
+        if not games:
+            continue
+        with open(f'reports/scores_{sp}.csv', 'w', newline='', encoding='utf-8') as f:
+            w = csv.writer(f)
+            w.writerow(['game_id', 'date', 'home', 'away', 'home_pts', 'away_pts'])
+            w.writerows(g[:6] for g in games)
 
 
 if __name__ == '__main__':

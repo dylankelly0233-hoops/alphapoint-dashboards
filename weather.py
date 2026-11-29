@@ -3,9 +3,11 @@ weather.py
 AlphaPoint Sports — kickoff forecasts for outdoor football games
 Dylan Kelly
 
-Open-Meteo (free, no key; it answers GitHub's servers): one request per sport fetches the hourly
-forecast for every stadium on the slate, and each game takes the hour of its kickoff.
-Forecasts reach about 16 days out; finished games and indoor stadiums get no forecast.
+National Weather Service (api.weather.gov; US government data, free and fine for commercial use; switched from
+Open-Meteo on 2026-11-29, whose free API is non-commercial only). Each stadium's forecast grid is looked up once
+(/points), then its gridpoint forecast gives hourly temperature, wind, gusts and chance of precipitation, and each game
+takes the hour of its kickoff. Forecasts reach about 7 days out; finished games, indoor stadiums and games outside the
+US get no forecast.
 
 What gets highlighted (context for the bettor, not a signal): wind of WIND_FLAG+ mph,
 a WET_FLAG%+ chance of rain or snow, or temperatures at or below COLD_FLAG°F.
@@ -16,7 +18,8 @@ import pandas as pd
 
 import dashboard_theme as theme
 
-OPEN_METEO = 'https://api.open-meteo.com/v1/forecast'
+NWS        = 'https://api.weather.gov'
+NWS_HEADERS = {'User-Agent': 'AlphaPointSports-weather/1.0', 'Accept': 'application/geo+json'}
 WIND_FLAG  = 15     # mph
 WET_FLAG   = 50     # % chance of precipitation
 COLD_FLAG  = 32     # °F
@@ -43,11 +46,40 @@ NFL_STADIUMS = {
 }
 
 
+def _nws_get(url):
+    r = requests.get(url, headers=NWS_HEADERS, timeout=30)
+    r.raise_for_status()
+    return r.json()
+
+
+def _at(series, t):
+    """Value of an NWS gridpoint series ({'values': [{'validTime': 'start/PTnH', 'value': v}]}) at time t (UTC)."""
+    for v in (series or {}).get('values') or []:
+        start, _, dur = v.get('validTime', '').partition('/')
+        try:
+            t0 = pd.Timestamp(start).tz_convert('UTC')
+            if t0 <= t < t0 + pd.Timedelta(dur):
+                return v.get('value')
+        except (ValueError, TypeError):
+            continue
+    return None
+
+
+def _grid(lat, lon):
+    """The gridpoint forecast for one location, or None (outside the US, or the service is down)."""
+    try:
+        url = _nws_get(f'{NWS}/points/{lat:.4f},{lon:.4f}')['properties']['forecastGridData']
+        return _nws_get(url)['properties']
+    except Exception:
+        return None
+
+
 def forecasts(games):
     """
     games: [(key, latitude, longitude, kickoff)] for outdoor or retractable-roof games (kickoff tz-aware or ET).
     Returns {key: dict(temp, wind, gust, wet)} for kickoffs inside the forecast window.
     """
+    from concurrent.futures import ThreadPoolExecutor
     now = pd.Timestamp.now(tz='UTC')
     want = []
     for key, lat, lon, kick in games:
@@ -55,31 +87,29 @@ def forecasts(games):
             continue
         t = pd.Timestamp(kick)
         t = (t.tz_localize('America/New_York') if t.tzinfo is None else t).tz_convert('UTC')
-        if now - pd.Timedelta(hours=1) < t < now + pd.Timedelta(days=15):
-            want.append((key, lat, lon, t.floor('h').strftime('%Y-%m-%dT%H:00')))
+        if now - pd.Timedelta(hours=1) < t < now + pd.Timedelta(days=8):
+            want.append((key, round(lat, 4), round(lon, 4), t.floor('h')))
     if not want:
         return {}
-    try:
-        r = requests.get(OPEN_METEO, timeout=30, params={
-            'latitude': ','.join(f'{w[1]:.4f}' for w in want), 'longitude': ','.join(f'{w[2]:.4f}' for w in want),
-            'hourly': 'temperature_2m,precipitation_probability,wind_speed_10m,wind_gusts_10m',
-            'wind_speed_unit': 'mph', 'temperature_unit': 'fahrenheit', 'timezone': 'UTC', 'forecast_days': 16})
-        r.raise_for_status()
-        data = r.json()
-    except Exception as e:
-        print(f'  ! Weather unavailable: {e}')
+    spots = sorted({(w[1], w[2]) for w in want})
+    with ThreadPoolExecutor(max_workers=6) as pool:
+        grids = dict(zip(spots, pool.map(lambda ll: _grid(*ll), spots)))
+    if not any(grids.values()):
+        print('  ! Weather unavailable (National Weather Service)')
         return {}
-    data = data if isinstance(data, list) else [data]          # one location comes back as a single object
     out = {}
-    for (key, _, _, hour), loc in zip(want, data):
-        h = loc.get('hourly') or {}
-        try:
-            i = h['time'].index(hour)
-        except (KeyError, ValueError):
+    for key, lat, lon, t in want:
+        g = grids.get((lat, lon))
+        if not g:
             continue
-        val = lambda name: (h.get(name) or [None] * (i + 1))[i]
-        out[key] = {'temp': val('temperature_2m'), 'wind': val('wind_speed_10m'), 'gust': val('wind_gusts_10m'),
-                    'wet': val('precipitation_probability')}
+        c, kmh, gust_kmh, wet = (_at(g.get(n), t) for n in
+                                 ('temperature', 'windSpeed', 'windGust', 'probabilityOfPrecipitation'))
+        if c is None and kmh is None and wet is None:
+            continue                                  # kickoff is past the end of the forecast
+        out[key] = {'temp': None if c is None else c * 9 / 5 + 32,
+                    'wind': None if kmh is None else kmh / 1.609344,
+                    'gust': None if gust_kmh is None else gust_kmh / 1.609344,
+                    'wet': None if wet is None else int(round(wet))}
     return out
 
 

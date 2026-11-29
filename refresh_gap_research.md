@@ -66,10 +66,12 @@ Write `summary` as one plain sentence a bettor can read in five seconds. If a te
 
 ## Rules
 **Verify every result before you write it** (2026-11-23: a note written from search snippets claimed a Nevada loss
-that never happened). Any game result, score, record or "missed N games" count in a note must be checked against the
-team's ESPN schedule, e.g. `curl -s "https://site.api.espn.com/apis/site/v2/sports/<path>/teams/<team id>/schedule"`
-(paths: `football/nfl`, `football/college-football`, `basketball/nba`, `basketball/mens-college-basketball`,
-`hockey/nhl`, `soccer/eng.1`). If you can't confirm it, leave the number out. When re-checking an old entry, verify its
+that never happened). Any game result, score, record or "missed N games" count in a note must be checked against
+`reports/scores_{sport}.csv` on `main` (NFL, CFB, CBB: this season's finals from nflverse, CollegeFootballData and
+CollegeBasketballData, columns `game_id,date,home,away,home_pts,away_pts`, dates in UTC, refreshed by the fact-check run
+twice a day). **Don't call ESPN's API** (`site.api.espn.com`): its terms ban automated use (2026-11-29). For a game too
+recent for the file, or a player's games missed, read the team's official site or a publisher's box score or recap
+page and cite it. If you can't confirm it, leave the number out. When re-checking an old entry, verify its
 results the same way and fix or remove anything that doesn't match. A nightly fact-check (`note_audit.py`) re-checks
 every score, record, named result and games-missed count; a number you confirmed that it can't see (a conference or
 "since" record) goes in the entry's `"verified_numbers"` list, e.g. `["7-0"]`.

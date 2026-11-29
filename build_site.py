@@ -849,7 +849,7 @@ INFO = [
                     'and how each team has done against the spread versus opponents shaped like this one. College '
                     'basketball matchups start once teams have played three games. Research context only: it does not '
                     'change the projected line.'),
-        ('Weather', 'Kickoff forecasts for outdoor football games (Open-Meteo): temperature, wind and chance of rain or '
+        ('Weather', 'Kickoff forecasts for outdoor football games (National Weather Service): temperature, wind and chance of rain or '
                     'snow, highlighted at 15+ mph wind, 50%+ precipitation or freezing temperatures.'),
         ('Team pages', 'Click any team name for its rating trend, value metrics, and game log with results against the spread.'),
         ('Biggest movers', 'The teams whose composite rating changed most over about the last week.'),
