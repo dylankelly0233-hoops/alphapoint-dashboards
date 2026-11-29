@@ -82,6 +82,11 @@ MODEL_FULL_GAMES = 8
 # copying without written consent and Torvik's terms are unclear; on the 184 graded games where every source logged a
 # line, Haslametrics + our model alone missed by 10.55 points per game vs 10.56 for the full blend.
 USE_RESTRICTED  = False
+# Haslametrics left the blend on 2026-11-29 (Dylan: move on with our own rating; no published terms). It is still
+# fetched and logged as 'Haslametrics (shadow)' in projections_cbb.csv so the weekly email compares our model with it.
+# It is never blended, shown on a page, or passed to the Research Assistant.
+HS_SHADOW_LABEL = 'Haslametrics (shadow)'
+HS_SHADOW = {}
 # Blend weights (Torvik preseason fades out as our model ramps in; see load_sources)
 SOURCE_WEIGHTS  = {'TeamRankings': 1.0, MODEL_LABEL: 1.0, 'Haslametrics': 1.0, 'Torvik preseason': 1.0}
 # Sources in points per game; the common scale comes from the full-weight ones among these
@@ -167,8 +172,10 @@ def load_sources(teams, model=None):
         hs_avg = float(np.mean(list(hs_games.values())))
         hs_ramp = min(1.0, max(0.0, (hs_avg - MODEL_MIN_GAMES + 1) / (MODEL_FULL_GAMES - MODEL_MIN_GAMES + 1)))
         if hs_ramp > 0:
-            raw['Haslametrics'] = (hs, cbr.HASLAMETRICS_ALIASES)
-        print(f'  Haslametrics: {len(hs)} teams, games through {hs_through}, avg {hs_avg:.1f} games, weight {hs_ramp:.2f}')
+            mp = match_names(hs, cbr.HASLAMETRICS_ALIASES, canon)
+            HS_SHADOW.clear()
+            HS_SHADOW.update({mp[n]: r for n, r in hs.items() if mp[n]})
+        print(f'  Haslametrics (shadow only): {len(hs)} teams, games through {hs_through}, avg {hs_avg:.1f} games')
     tv = fetch_torvik() if USE_RESTRICTED else pd.DataFrame()   # saved preseason file; Torvik blocks GitHub's servers
     if not tv.empty:
         raw['Torvik preseason'] = (dict(zip(tv['team'], tv['pts'])), TORVIK_ALIASES)
@@ -564,10 +571,7 @@ def generate_html(power, metrics, days, info):
             f'projected margin at a neutral site. This build blends <b>{theme.esc(blend_w)}</b>. The sources: '
             f'the <b>AlphaPoint model</b>, our own '
             f'opponent-adjusted offense, defense and tempo from every D1 box score, starting from last season’s final '
-            f'ratings adjusted for roster turnover (returning minutes and transfers) so it counts from opening night; '
-            f'and <b>Haslametrics</b> '
-            f"efficiency ratings (net points per 100 possessions at each team's tempo), built from this season's games, "
-            f'which join and ramp up on the same schedule as our model. Each source is centered '
+            f'ratings adjusted for roster turnover (returning minutes and transfers) so it counts from opening night. Each source is centered '
             f'on its D1 average and rescaled to the spread of the full-weight points sources (SD {s["target_sd"]:.2f} '
             f'points), so a source that is still ramping up can\'t squeeze the scale. <b>Projected lines</b> average each source\'s own line, and our model\'s line uses the possessions '
             f'expected in that specific game (both teams\' tempos), not one league-wide average: an efficiency edge is '
@@ -728,7 +732,9 @@ def generate_html(power, metrics, days, info):
                          'flags': (['news'] if ex.news_move(info['opened'].get(g['game_id']), g['market']) else [])
                                   + (['lopsided'] if big else []),
                          'sources': {**ex.source_lines(all_src.get(g['home'], {}), all_src.get(g['away'], {}), hfa_g),
-                                     **({cm2.SHADOW_LABEL: v2} if v2 is not None else {})},   # logged, never blended
+                                     **({cm2.SHADOW_LABEL: v2} if v2 is not None else {}),   # logged, never blended
+                                     **({HS_SHADOW_LABEL: round(HS_SHADOW[g['home']] - HS_SHADOW[g['away']] + hfa_g, 2)}
+                                        if g['home'] in HS_SHADOW and g['away'] in HS_SHADOW else {})},
                          'hfa': hfa_g - g.get('spots', 0.0),      # logged home edge = base + crowd (calibrate.py); spots below
                          'context': {'scale': SCALE, 'crowd': g.get('crowd'), 'gap_verdict': gr.verdict('cbb', g['game_id']),
                                      'track': [[x['key'], x['side']] for x in sysl if x.get('tracking')] or None,
@@ -746,7 +752,8 @@ def generate_html(power, metrics, days, info):
     now = pd.Timestamp.now(tz='America/New_York')
     gr.write_candidates('cbb', [{'gid': str(p['game_id']), 'kick': p['kickoff'], 'home': p['home'], 'away': p['away'],
                                  'home_name': p['home'], 'away_name': p['away'], 'ours': p['ours'], 'market': p['market'],
-                                 'opened': p.get('opened'), 'sources': p.get('sources')}
+                                 'opened': p.get('opened'),
+                                 'sources': {k: v for k, v in (p.get('sources') or {}).items() if '(shadow)' not in k}}
                                 for p in plog if pd.Timestamp(p['kickoff']) > now and 'lopsided' not in p['flags']
                                 and p['game_id'] in ra_scope])   # Research Assistant coverage: see ra_scope above
     featured_html = fx.tab(''.join(features), ('Featured games', 'Top 25 clashes and upset watch, next three game days'),
@@ -805,7 +812,7 @@ def generate_html(power, metrics, days, info):
         tabs=[('power', 'Power Ratings', power_html), ('featured', 'Featured', featured_html), ('value', 'Value Metrics', value_html),
               ('games', 'Games', games_html),
               ('markets', 'Markets', markets_html), ('injuries', 'Injury Wire', injury_html)],
-        footer='AlphaPoint Sports · Data: <a href="https://haslametrics.com" target="_blank" rel="noopener">Haslametrics</a>, collegebasketballdata.com, '
+        footer='AlphaPoint Sports · Data: collegebasketballdata.com, '
                'Kalshi · Not financial or gambling advice',
         extra=ex.team_modal(teams) + mu.templates(panels))
     theme.write_outputs(page, HTML_OUTPUT, SHARE_OUTPUT, 'CBB_NO_BROWSER')

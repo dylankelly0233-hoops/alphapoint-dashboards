@@ -821,8 +821,7 @@ INFO = [
     ('Every dashboard', [
         ('Power Ratings', 'One rating per team: points above or below an average team (0.0). The gap between two '
                           'teams is the projected margin on a neutral field. NFL and college football ratings are our own '
-                          'models, built from play-by-play and game stats; college basketball blends our own model with '
-                          'Haslametrics after putting them on the same scale.'),
+                          'models, built from play-by-play and game stats and box scores.'),
         ('Value Metrics', 'Wins over expectation (W − xW): how many more or fewer games a team has won than its underlying '
                           'play supports. Below zero means the record is worse than the play (a buy candidate); above zero '
                           'means it has been winning more than it should (a sell candidate).'),

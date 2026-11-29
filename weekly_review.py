@@ -172,7 +172,9 @@ def _cover_rate(d):
 # (our source's label, the restricted source it should replace, games needed): Dylan, 2026-11-23 (licensing before the
 # paid tier). The weekly email says READY once ours is at least as accurate over that many recent live games.
 SWAP_CHECKS = {'nfl': [('AlphaPoint (shadow)', 'nfelo', 100)],
-               'cbb': [('AlphaPoint model', 'TeamRankings', 300), ('AlphaPoint v2 (shadow)', 'TeamRankings', 300)],
+               'cbb': [('AlphaPoint model', 'TeamRankings', 300), ('AlphaPoint v2 (shadow)', 'TeamRankings', 300),
+                       ('AlphaPoint model', 'Haslametrics (shadow)', 300),          # 2026-11-29: out of the blend, compared only
+                       ('AlphaPoint v2 (shadow)', 'Haslametrics (shadow)', 300)],
                'nba': [('Net rating', 'TeamRankings', 200)]}
 
 
