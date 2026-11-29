@@ -1,519 +1,64 @@
 {
  "sport": "cfb",
  "week": 13,
- "generated": "2026-11-26T09:41:18-05:00",
+ "generated": "2026-11-29T09:39:54-05:00",
  "movers": [
   {
-   "team": "Auburn",
-   "tag": "QB",
-   "text": "QB Byrum Brown is questionable for Alabama on Wednesday's SEC availability report, no injury given; he played two snaps vs Samford. Tristan Ti'a starts if he can't.",
-   "source": "AL.com (via Yahoo Sports, SEC availability report)",
-   "url": "https://sports.yahoo.com/college-football/articles/auburn-starting-qb-listed-questionable-013343759.html",
-   "date": "2026-11-25",
-   "qb_status": "uncertain"
-  },
-  {
-   "team": "Michigan",
-   "tag": "QB",
-   "text": "QB Bryce Underwood (lower body) is questionable for Ohio State on Wednesday's first Big Ten availability report; Whittingham named him the starter, Tommy Carr is No. 2.",
-   "source": "The Detroit News (via Yahoo Sports, Big Ten availability report)",
-   "url": "https://sports.yahoo.com/college-football/articles/michigans-underwood-listed-questionable-game-015508470.html",
-   "date": "2026-11-25",
-   "qb_status": "uncertain"
-  },
-  {
-   "team": "UCLA",
-   "tag": "QB",
-   "text": "QB Ty Dieffenbach (hip, carted off Nov. 21 at Michigan) is questionable for USC on Wednesday's Big Ten availability report; Madden Iamaleava starts if he can't.",
-   "source": "On3 (Big Ten availability report)",
-   "url": "https://on3.com/news/ucla-qb-ty-dieffenbach-questionable-for-usc-game-after-being-carted-off-with-injury",
-   "date": "2026-11-25",
-   "qb_status": "uncertain"
-  },
-  {
-   "team": "Georgia Tech",
+   "team": "North Texas",
    "tag": "QB",
    "qb_status": "uncertain",
-   "text": "QB Alberto Mendoza (undisclosed injury vs Wake Forest) is a game-time call for the Georgia game, Brent Key said; Grady Adamson (collarbone) is out. No. 3 Graham Knowles starts if Mendoza can't.",
-   "source": "WRAL (AP)",
-   "url": "https://www.wral.com/news/ap/f4efa-georgia-tech-qb-mendozas-status-uncertain-backup-adamson-out-for-game-at-no-1-georgia/",
-   "date": "2026-11-24"
+   "text": "QB Tayven Jackson (upper body, had surgery) has missed 2 games; Neal Brown says his title-game status is 'to be determined', likely late in the week. WR-turned-QB James Tyre started vs UAB.",
+   "source": "Denton Record-Chronicle (via KTEN)",
+   "url": "https://www.kten.com/news/state/dominant-defensive-performances-gives-unt-spot-in-american-title-game-rematch-with-utsa/article_b9c08e85-2bbd-5f84-b51b-95993530904e.html",
+   "date": "2026-11-28"
   },
   {
-   "team": "West Virginia",
-   "tag": "QB",
-   "text": "QB Michael Hawkins Jr. (ankle) stayed doubtful for Utah on the second Big 12 availability report (Nov. 25); Scotty Fox Jr., who relieved him vs Houston, is expected to start.",
-   "source": "WV Sports / On3 (Big 12 availability report)",
-   "url": "https://www.on3.com/sites/wv-sports/news/west-virginia-vs-utah-football-availability-report-11-25/",
-   "date": "2026-11-25",
-   "qb_status": "uncertain"
+   "team": "Miami",
+   "tag": "RETURNING",
+   "text": "WR Malachi Toney (high ankle sprain, surgery) missed the last 4 games; Mario Cristobal said Nov. 28 he 'looks great' and is 'ready to go' for the ACC title game.",
+   "source": "Bleacher Report",
+   "url": "https://bleacherreport.com/articles/25538586-malachi-toney-injury-update-latest-miami-wrs-status-acc-title-game-revealed-hc-cristobal",
+   "date": "2026-11-28"
+  },
+  {
+   "team": "Wake Forest",
+   "tag": "KEY",
+   "text": "Leading rusher Ty Clark III (591 yds, 11 TD) is out for the season (Jake Dickert, Nov. 23) and missed the Duke game; Deuce Lawrence starts for Wake Forest in the ACC title game.",
+   "source": "CBS Sports",
+   "url": "https://www.cbssports.com/college-football/news/ty-clark-injury-wake-forest-college-football-playoff-hopes/",
+   "date": "2026-11-23"
   }
  ],
  "teams": {
-  "Kentucky": [
+  "North Texas": [
    {
-    "team": "Kentucky",
-    "tag": "KEY",
-    "text": "RB1 CJ Baxter and RT Malachi Wood (lower body, hurt at Missouri) are day-to-day and likely game-time decisions vs Louisville; Will Stein said Baxter looks the worst.",
-    "source": "A Sea Of Blue",
-    "url": "https://www.aseaofblue.com/kentucky-wildcats-football/188964/cj-baxter-injury-update-malachi-wood-uk-vs-louisville",
-    "date": "2026-11-23"
-   }
-  ],
-  "Hawai'i": [
-   {
-    "team": "Hawai'i",
-    "tag": "QB",
-    "text": "QB Micah Alejado (left knee, hurt at Nevada) is ruled out for the Sacramento State finale; Timmy Chang named Bjorn Jurgensen the starter, his first career start.",
-    "source": "Honolulu Star-Advertiser",
-    "url": "https://www.staradvertiser.com/2026/11/23/sports/sports-breaking/hawaii-qb-micah-alejado-ruled-out-for-season-finale-saturday/",
-    "date": "2026-11-23",
-    "qb_status": "new_starter"
-   }
-  ],
-  "Texas Tech": [
-   {
-    "team": "Texas Tech",
-    "tag": "RETURNING",
-    "text": "WR Coy Eakin (missed the last 2 games) is probable on Monday's Big 12 availability report for the TCU game; Joey McGuire said Eakin and WR Micah Hudson (questionable) should be good.",
-    "source": "Staking the Plains",
-    "url": "https://www.stakingtheplains.com/2026/11/24/the-week-ahead-tcu-vs-texas-tech/",
-    "date": "2026-11-24"
-   }
-  ],
-  "TCU": [
-   {
-    "team": "TCU",
-    "tag": "QB",
-    "text": "QB Jaden Craig (ankle) is out on the Big 12's initial availability report for the Texas Tech game, his 2nd straight missed game; Adam Schobel makes his 2nd start. RB G'Ivori Graham is also out.",
-    "source": "Fort Worth Star-Telegram",
-    "url": "https://sports.yahoo.com/articles/tcu-starting-quarterback-ruled-regular-033343887.html",
-    "date": "2026-11-24",
-    "qb_status": "new_starter"
-   }
-  ],
-  "Alabama": [
-   {
-    "team": "Alabama",
-    "tag": "RETURNING",
-    "text": "QB Keelon Russell (ankle) sat out the Chattanooga win; Kalen DeBoer said Monday he expects him back without restrictions, 'full go' all week for Auburn.",
-    "source": "Yahoo Sports",
-    "url": "https://sports.yahoo.com/articles/kalen-deboer-shares-iron-bowl-224740802.html",
-    "date": "2026-11-23"
-   }
-  ],
-  "Florida State": [
-   {
-    "team": "Florida State",
-    "tag": "CLUSTER",
-    "text": "Florida State's top four RBs were all out for the 28-10 loss to NC State on Nov. 21; No. 5 back Zay Parks started.",
-    "source": "WRAL (AP)",
-    "url": "https://www.wral.com/news/ap/3e53f-cj-bailey-davion-gause-lead-nc-state-to-28-10-win-over-florida-state/",
-    "date": "2026-11-21"
-   }
-  ],
-  "Georgia": [
-   {
-    "team": "Georgia",
-    "tag": "KEY",
-    "text": "Starting C Drew Bobo (back) has missed two straight games; Kirby Smart calls him day-to-day and expects him available vs Georgia Tech. Cortez Smith starts if not.",
-    "source": "Yahoo Sports",
-    "url": "https://sports.yahoo.com/articles/georgia-footballs-drew-bobo-vs-223142283.html",
-    "date": "2026-11-23"
-   }
-  ],
-  "Georgia Tech": [
-   {
-    "team": "Georgia Tech",
+    "team": "North Texas",
     "tag": "QB",
     "qb_status": "uncertain",
-    "text": "QB Alberto Mendoza (undisclosed injury vs Wake Forest) is a game-time call for the Georgia game, Brent Key said; Grady Adamson (collarbone) is out. No. 3 Graham Knowles starts if Mendoza can't.",
-    "source": "WRAL (AP)",
-    "url": "https://www.wral.com/news/ap/f4efa-georgia-tech-qb-mendozas-status-uncertain-backup-adamson-out-for-game-at-no-1-georgia/",
-    "date": "2026-11-24"
+    "text": "QB Tayven Jackson (upper body, had surgery) has missed 2 games; Neal Brown says his title-game status is 'to be determined', likely late in the week. WR-turned-QB James Tyre started vs UAB.",
+    "source": "Denton Record-Chronicle (via KTEN)",
+    "url": "https://www.kten.com/news/state/dominant-defensive-performances-gives-unt-spot-in-american-title-game-rematch-with-utsa/article_b9c08e85-2bbd-5f84-b51b-95993530904e.html",
+    "date": "2026-11-28"
    }
   ],
   "Miami": [
    {
     "team": "Miami",
     "tag": "RETURNING",
-    "text": "Wednesday's ACC availability report for Boston College: WR Malachi Toney (ankle surgery) upgraded from out to doubtful, CB Ja'Boree Antoine and RG Max Buchanan questionable, S Poyser probable.",
-    "source": "WSVN (ACC availability report)",
-    "url": "https://wsvn.com/sports/college/miami-hurricanes/malachi-toney-injury-update/",
-    "date": "2026-11-25"
-   }
-  ],
-  "Northwestern": [
-   {
-    "team": "Northwestern",
-    "tag": "QB",
-    "qb_status": "settled",
-    "text": "QB Aidan Chiles (upper body) has missed 3 straight games and David Braun gave no return date this week; Nicco Marchiol has started since Nov. 8.",
-    "source": "SI (Northwestern On SI)",
-    "url": "https://www.si.com/college/northwestern/football/from-6-2-to-6-5-northwestern-s-season-unravels-without-qb-aidan-chiles",
-    "date": "2026-11-22"
-   }
-  ],
-  "Temple": [
-   {
-    "team": "Temple",
-    "tag": "QB",
-    "qb_status": "uncertain",
-    "text": "K.C. Keeler said Jaxon Smolik and Ajani Sheppard (ankle) are both practicing and Temple has not picked a starter for Memphis; Smolik started the Rice loss, Sheppard the UAB loss.",
-    "source": "Philadelphia Inquirer",
-    "url": "https://www.inquirer.com/college-sports/temple/kc-keeler-lost-season-program-changes-memphis-preview-20261123.html",
-    "date": "2026-11-23"
+    "text": "WR Malachi Toney (high ankle sprain, surgery) missed the last 4 games; Mario Cristobal said Nov. 28 he 'looks great' and is 'ready to go' for the ACC title game.",
+    "source": "Bleacher Report",
+    "url": "https://bleacherreport.com/articles/25538586-malachi-toney-injury-update-latest-miami-wrs-status-acc-title-game-revealed-hc-cristobal",
+    "date": "2026-11-28"
    }
   ],
   "Wake Forest": [
    {
     "team": "Wake Forest",
     "tag": "KEY",
-    "text": "Leading rusher Ty Clark III (591 yds, 11 TD) is out for the rest of the season, Jake Dickert said Nov. 23; Deuce Lawrence takes over vs Duke.",
+    "text": "Leading rusher Ty Clark III (591 yds, 11 TD) is out for the season (Jake Dickert, Nov. 23) and missed the Duke game; Deuce Lawrence starts for Wake Forest in the ACC title game.",
     "source": "CBS Sports",
     "url": "https://www.cbssports.com/college-football/news/ty-clark-injury-wake-forest-college-football-playoff-hopes/",
     "date": "2026-11-23"
-   }
-  ],
-  "Wisconsin": [
-   {
-    "team": "Wisconsin",
-    "tag": "CLUSTER",
-    "text": "Wisconsin's Nov. 24 Big Ten availability report for Minnesota: S Matt Jung (season) and CB Cai Bates out, starting CB Javan Robinson doubtful, S Carson Van Dinter questionable.",
-    "source": "Milwaukee Journal Sentinel (Big Ten availability report)",
-    "url": "https://sports.yahoo.com/college-football/articles/look-availability-report-wisconsin-vs-030620547.html",
-    "date": "2026-11-25"
-   }
-  ],
-  "Minnesota": [
-   {
-    "team": "Minnesota",
-    "tag": "CLUSTER",
-    "text": "Minnesota's Nov. 24 Big Ten availability report lists DTs Theorin Randle, Riley Sunram and Jaylin Hicks out for the Wisconsin game; all three were also out for Northwestern.",
-    "source": "Milwaukee Journal Sentinel (Big Ten availability report)",
-    "url": "https://sports.yahoo.com/college-football/articles/look-availability-report-wisconsin-vs-030620547.html",
-    "date": "2026-11-25"
-   }
-  ],
-  "New Mexico": [
-   {
-    "team": "New Mexico",
-    "tag": "QB",
-    "qb_status": "new_starter",
-    "text": "Jason Eck benched Toa Fa'avae; Luke Moga made his first career start in the Nov. 21 win at Wyoming (234 yards passing) and no change has been announced for Air Force.",
-    "source": "KRQE",
-    "url": "https://www.krqe.com/sports/local-sports/luke-moga-shines-in-first-career-start-as-lobos-secure-second-straight-9-win-season/",
-    "date": "2026-11-22"
-   }
-  ],
-  "Massachusetts": [
-   {
-    "team": "Massachusetts",
-    "tag": "QB",
-    "qb_status": "new_starter",
-    "text": "Coach Joe Harasymiak said Nov. 24 QB Pop Watson (ankle) is 'probably not going to be able to go' at Bowling Green; Logan Inagawa starts, freshman Aedan McCarthy may also play.",
-    "source": "Minuteman Command",
-    "url": "https://www.minutemancommand.com/p/pop-probably-out-for-bowling-green",
-    "date": "2026-11-24"
-   }
-  ],
-  "Bowling Green": [
-   {
-    "team": "Bowling Green",
-    "tag": "QB",
-    "qb_status": "new_starter",
-    "text": "Starter Jay Kastantin (hurt Oct. 31) has missed the last two games and Eddie George said he'll probably miss the rest of the year; Austin Novosad has started both.",
-    "source": "BG Falcon Media",
-    "url": "https://bgfalconmedia.com/184448/sports/how-dii-transfer-jay-kastantins-led-falcon-football-in-2026/",
-    "date": "2026-11-23"
-   }
-  ],
-  "Wyoming": [
-   {
-    "team": "Wyoming",
-    "tag": "QB",
-    "qb_status": "new_starter",
-    "text": "QB Tyler Hughes (small right forearm fracture) has missed the last two games; Landon Sims started both and no return has been announced for UConn.",
-    "source": "Heavy",
-    "url": "https://heavy.com/sports/college-football/wyoming-tyler-hughes-injury-update-bad-news-qb-depth-chart/",
-    "date": "2026-11-17"
-   }
-  ],
-  "Texas A&M": [
-   {
-    "team": "Texas A&M",
-    "tag": "QB",
-    "qb_status": "uncertain",
-    "text": "Mike Elko has not named a QB for Texas: Brady Hart started the 28-7 loss at Oklahoma after Marcel Reed, a 27-game starter, was benched vs Tennessee.",
-    "source": "Bryan-College Station Eagle",
-    "url": "https://myaggienation.com/aggie_sports/football/a-m-undecided-on-who-will-start-at-qb-vs-texas/article_c43eea18-9eb2-54ed-81c4-8c53a53d2fda.html",
-    "date": "2026-11-24"
-   }
-  ],
-  "West Virginia": [
-   {
-    "team": "West Virginia",
-    "tag": "QB",
-    "text": "QB Michael Hawkins Jr. (ankle) stayed doubtful for Utah on the second Big 12 availability report (Nov. 25); Scotty Fox Jr., who relieved him vs Houston, is expected to start.",
-    "source": "WV Sports / On3 (Big 12 availability report)",
-    "url": "https://www.on3.com/sites/wv-sports/news/west-virginia-vs-utah-football-availability-report-11-25/",
-    "date": "2026-11-25",
-    "qb_status": "uncertain"
-   }
-  ],
-  "Syracuse": [
-   {
-    "team": "Syracuse",
-    "tag": "QB",
-    "qb_status": "new_starter",
-    "text": "Fran Brown ruled QB Steve Angeli (right AC joint, hurt Nov. 21 at BC) out for Notre Dame; Malachi Nelson, who re-aggravated his ankle late in that game, starts.",
-    "source": "ESPN",
-    "url": "https://www.espnradio941.com/2026/11/23/syracuse-rules-qb-angeli-out-vs-notre-dame-due-to-shoulder-injury/",
-    "date": "2026-11-23"
-   }
-  ],
-  "Notre Dame": [
-   {
-    "team": "Notre Dame",
-    "tag": "CLUSTER",
-    "text": "Notre Dame ruled out S Luke Talich (Achilles, season), LB Kyngstonn Viliamu-Asa, LB Drayk Bowen and CB DJ McKinney for Syracuse; WR Jaden Greathouse (hand) is out too.",
-    "source": "WNDU",
-    "url": "https://www.wndu.com/2026/11/23/notre-dame-confirms-season-ending-injury-luke-talich-rules-out-several-starters-syracuse-game/",
-    "date": "2026-11-23"
-   }
-  ],
-  "Kansas State": [
-   {
-    "team": "Kansas State",
-    "tag": "QB",
-    "text": "QB Dillon Duff is questionable for Iowa State on the Big 12 availability report after hard hits vs Arizona; Blake Barnett starts if he can't. Avery Johnson remains out.",
-    "source": "RotoWire (Big 12 availability report)",
-    "url": "https://www.rotowire.com/cfootball/headlines/dillon-duff-injury-uncertain-status-versus-iowa-state-241583",
-    "date": "2026-11-25",
-    "qb_status": "uncertain"
-   }
-  ],
-  "Clemson": [
-   {
-    "team": "Clemson",
-    "tag": "QB",
-    "qb_status": "new_starter",
-    "text": "Dabo Swinney said backup QB Christopher Vizzina (concussion) 'definitely will not be back' for South Carolina; third-stringer Trent Pearman is in line to start again.",
-    "source": "Heavy",
-    "url": "https://heavy.com/sports/college-football/clemson-tigers/dabo-swinney-drops-sobering-injury-update-ahead-of-south-carolina-showdown/",
-    "date": "2026-11-23"
-   },
-   {
-    "team": "Clemson",
-    "tag": "RETURNING",
-    "text": "Swinney expects LB Jeremiah Alexander back for South Carolina after missing Duke and hopes WR Tyler Brown and CB Elliot Washington II return; DT Champ Thompson is out for the season.",
-    "source": "Heavy",
-    "url": "https://heavy.com/sports/college-football/clemson-tigers/dabo-swinney-drops-sobering-injury-update-ahead-of-south-carolina-showdown/",
-    "date": "2026-11-23"
-   }
-  ],
-  "South Carolina": [
-   {
-    "team": "South Carolina",
-    "tag": "RETURNING",
-    "text": "Shane Beamer said WR Mazeo Bennett Jr. and EDGE Anthony Addison, who missed the Georgia game, practiced Tuesday; CB Judge Collier (also missed Georgia) is expected ready for Clemson.",
-    "source": "247Sports",
-    "url": "https://247sports.com/college/south-carolina/article/south-carolina-gamecocks-football-shane-beamer-injury-report-clemson-2026-season-293278450/",
-    "date": "2026-11-24"
-   }
-  ],
-  "UCLA": [
-   {
-    "team": "UCLA",
-    "tag": "QB",
-    "text": "QB Ty Dieffenbach (hip, carted off Nov. 21 at Michigan) is questionable for USC on Wednesday's Big Ten availability report; Madden Iamaleava starts if he can't.",
-    "source": "On3 (Big Ten availability report)",
-    "url": "https://on3.com/news/ucla-qb-ty-dieffenbach-questionable-for-usc-game-after-being-carted-off-with-injury",
-    "date": "2026-11-25",
-    "qb_status": "uncertain"
-   }
-  ],
-  "Indiana": [
-   {
-    "team": "Indiana",
-    "tag": "QB",
-    "qb_status": "uncertain",
-    "text": "Cignetti won't name a QB for Purdue: Grant Wilson started vs USC and at Washington; Josh Hoover (right shoulder since October) relieved him at Washington. Both get first-team reps.",
-    "source": "AP",
-    "url": "https://www.wral.com/news/ap/96fa0-cignetti-non-committal-on-staring-qb-against-purdue-but-no-12-indiana-could-be-missing-its-center/",
-    "date": "2026-11-23"
-   },
-   {
-    "team": "Indiana",
-    "tag": "CLUSTER",
-    "text": "Indiana's starting C Bray Lynch (lower leg) 'doesn't look good' for Purdue per Cignetti, and G Joe Brunner is out for the year (knee); LB Rolijah Hardy and CB A.J. Harris are also out.",
-    "source": "AP",
-    "url": "https://www.wral.com/news/ap/96fa0-cignetti-non-committal-on-staring-qb-against-purdue-but-no-12-indiana-could-be-missing-its-center/",
-    "date": "2026-11-23"
-   }
-  ],
-  "Ole Miss": [
-   {
-    "team": "Ole Miss",
-    "tag": "KEY",
-    "text": "Tuesday's SEC availability report: RB Kewan Lacy out (season), OL Patrick Kutas doubtful, RB Shekai Mills-Knight questionable; DE Kam Franklin is probable.",
-    "source": "The Rebel Walk (SEC availability report)",
-    "url": "https://therebelwalk.com/2026/11/tuesday-ole-miss-vs-mississippi-state-injury-report/",
-    "date": "2026-11-24"
-   }
-  ],
-  "Mississippi State": [
-   {
-    "team": "Mississippi State",
-    "tag": "QB",
-    "text": "Starter Kamario Taylor is out for the year; fill-in AJ Swann (left foot) is doubtful on Tuesday's SEC availability report, so Puckett, who started the Tennessee Tech win, is in line to start.",
-    "source": "The Rebel Walk (SEC availability report)",
-    "url": "https://therebelwalk.com/2026/11/tuesday-ole-miss-vs-mississippi-state-injury-report/",
-    "date": "2026-11-24",
-    "qb_status": "settled"
-   },
-   {
-    "team": "Mississippi State",
-    "tag": "RETURNING",
-    "text": "RB Fluff Bothwell, out for the Nov. 21 Tennessee Tech win, is not on Tuesday's SEC availability report.",
-    "source": "Yahoo Sports (SEC availability report)",
-    "url": "https://sports.yahoo.com/college-football/articles/mississippi-state-vs-ole-miss-012013781.html",
-    "date": "2026-11-25"
-   }
-  ],
-  "North Carolina": [
-   {
-    "team": "North Carolina",
-    "tag": "QB",
-    "text": "QB Billy Edwards Jr. (hurt Nov. 14) is not on Wednesday's ACC availability report for NC State, but no starter is named between him and Travis Burgess, who started at Virginia.",
-    "source": "Tar Heel Times (ACC availability report)",
-    "url": "https://www.tarheeltimes.com/article170114.aspx",
-    "date": "2026-11-25",
-    "qb_status": "uncertain"
-   }
-  ],
-  "NC State": [
-   {
-    "team": "NC State",
-    "tag": "KEY",
-    "text": "RB Duke Scott was hurt again in NC State's 28-10 win at Florida State on Nov. 21; Davion Gause replaced him. No status yet for the North Carolina game.",
-    "source": "WRAL (AP)",
-    "url": "https://www.wral.com/news/ap/3e53f-cj-bailey-davion-gause-lead-nc-state-to-28-10-win-over-florida-state/",
-    "date": "2026-11-21"
-   }
-  ],
-  "Michigan State": [
-   {
-    "team": "Michigan State",
-    "tag": "QB",
-    "text": "QB Alessio Milivojevic (left arm) is listed out on Michigan State's initial Big Ten availability report for Rutgers; freshman Kayd Coffman is in line for his 3rd start.",
-    "source": "Spartan Avenue (Big Ten availability report)",
-    "url": "https://spartanavenue.com/michigan-state-s-initial-rutgers-injury-report-previews-massively-shorthanded-finale-01m8avnm7bns",
-    "date": "2026-11-25",
-    "qb_status": "new_starter"
-   }
-  ],
-  "Pittsburgh": [
-   {
-    "team": "Pittsburgh",
-    "tag": "QB",
-    "text": "With Mason Heintschel out for the season (ACL), Pat Narduzzi says this week's practice decides the Cal starter between Holden Geriner (2 INTs at Louisville) and freshman Corey Dailey.",
-    "source": "Sports Illustrated (Inside the Panthers)",
-    "url": "https://www.si.com/college/pittsburgh/football/which-quarterback-should-pitt-end-season-with",
-    "date": "2026-11-24",
-    "qb_status": "settled"
-   },
-   {
-    "team": "Pittsburgh",
-    "tag": "KEY",
-    "text": "Pitt RB Damon Ferguson Jr. (740 rushing yards, 7th in the ACC) is doubtful for the Cal game on the ACC availability report.",
-    "source": "California Golden Bears On SI (via Yahoo Sports)",
-    "url": "https://sports.yahoo.com/college-football/articles/cal-pitt-injury-report-pitts-045017028.html",
-    "date": "2026-11-25"
-   }
-  ],
-  "Houston": [
-   {
-    "team": "Houston",
-    "tag": "QB",
-    "text": "QB Conner Weigman (right shoulder) is questionable for Baylor on the Big 12 availability report after missing the WVU win; Fritz decides late in the week, else Keisean Henderson.",
-    "source": "RotoWire (Big 12 availability report)",
-    "url": "https://www.rotowire.com/cfootball/headlines/conner-weigman-injury-deemed-questionable-versus-baylor-241579",
-    "date": "2026-11-25",
-    "qb_status": "uncertain"
-   }
-  ],
-  "Ohio State": [
-   {
-    "team": "Ohio State",
-    "tag": "QB",
-    "text": "QB Julian Sayin (right elbow) has missed four straight games since the Oct. 17 Indiana game and is not expected back for Michigan; Luke Fahey starts again.",
-    "source": "Athlon Sports (via Yahoo Sports)",
-    "url": "https://sports.yahoo.com/articles/julian-sayin-injury-ohio-state-165509614.html",
-    "date": "2026-11-21",
-    "qb_status": "settled"
-   }
-  ],
-  "Michigan": [
-   {
-    "team": "Michigan",
-    "tag": "QB",
-    "text": "QB Bryce Underwood (lower body) is questionable for Ohio State on Wednesday's first Big Ten availability report; Whittingham named him the starter, Tommy Carr is No. 2.",
-    "source": "The Detroit News (via Yahoo Sports, Big Ten availability report)",
-    "url": "https://sports.yahoo.com/college-football/articles/michigans-underwood-listed-questionable-game-015508470.html",
-    "date": "2026-11-25",
-    "qb_status": "uncertain"
-   },
-   {
-    "team": "Michigan",
-    "tag": "KEY",
-    "text": "Michigan WR J.J. Buchanan (shoulder, hurt Nov. 14 at Oregon) is out for the year, Whittingham said; he also missed the UCLA game.",
-    "source": "Wolverines Wire (via Yahoo Sports)",
-    "url": "https://sports.yahoo.com/articles/kyle-whittingham-updates-michigan-injuries-173210936.html",
-    "date": "2026-11-23"
-   }
-  ],
-  "North Texas": [
-   {
-    "team": "North Texas",
-    "tag": "QB",
-    "text": "North Texas starter Tayven Jackson (upper body) is out for UAB and backup Chris Jimerson Jr. (knee) is out for the season, Neal Brown confirmed; WR James Tyre took QB snaps at Tulane.",
-    "source": "Dallas Morning News (via Yahoo Sports)",
-    "url": "https://sports.yahoo.com/college-football/articles/north-texas-head-coach-neal-004114472.html",
-    "date": "2026-11-24",
-    "qb_status": "uncertain"
-   }
-  ],
-  "Oregon State": [
-   {
-    "team": "Oregon State",
-    "tag": "QB",
-    "text": "Oregon State QB Braden Atkinson (right hand) is out at Fresno State, his third straight missed game, JaMarcus Shephard said Monday; Maalik Murphy makes a third straight start.",
-    "source": "Yahoo Sports",
-    "url": "https://sports.yahoo.com/articles/oregon-state-qb-braden-atkinson-193332418.html",
-    "date": "2026-11-23",
-    "qb_status": "new_starter"
-   }
-  ],
-  "Auburn": [
-   {
-    "team": "Auburn",
-    "tag": "QB",
-    "text": "QB Byrum Brown is questionable for Alabama on Wednesday's SEC availability report, no injury given; he played two snaps vs Samford. Tristan Ti'a starts if he can't.",
-    "source": "AL.com (via Yahoo Sports, SEC availability report)",
-    "url": "https://sports.yahoo.com/college-football/articles/auburn-starting-qb-listed-questionable-013343759.html",
-    "date": "2026-11-25",
-    "qb_status": "uncertain"
-   }
-  ],
-  "LSU": [
-   {
-    "team": "LSU",
-    "tag": "KEY",
-    "text": "Leading WR Jackson Harris (lower leg, hurt Nov. 21 at Tennessee) and WR Winston Watkins Jr. are questionable for Arkansas on Wednesday's SEC availability report.",
-    "source": "WBRZ (SEC availability report)",
-    "url": "https://www.wbrz.com/news/whit-weeks-listed-as-out-for-lsu-regular-season-finale-against-arkansas",
-    "date": "2026-11-25"
    }
   ]
  }
