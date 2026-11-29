@@ -29,6 +29,7 @@ SPORT_KEYS = {'nfl': 'americanfootball_nfl'}
 CREDIT_FLOOR = 40
 SLOTS = True              # trial: three fetch windows a day (see above); None = every build
 SHARP = 'pinnacle'
+PRICE_RANGE = (-140, 120)   # 'best' ignores prices outside this: odd or alternate numbers, not the book's main line
 US_BOOKS = {'betonlineag': 'BetOnline', 'betmgm': 'BetMGM', 'betrivers': 'BetRivers', 'betus': 'BetUS',
             'bovada': 'Bovada', 'williamhill_us': 'Caesars', 'draftkings': 'DraftKings', 'fanatics': 'Fanatics',
             'fanduel': 'FanDuel', 'lowvig': 'LowVig', 'mybookie': 'MyBookie'}
@@ -117,7 +118,11 @@ def game_lines(data, team_name):
     team_name: the Odds API's full team name -> our key (None if unknown).
     """
     out = {}
+    fetched = pd.Timestamp(data['fetched']) if data.get('fetched') else None
     for ev in data.get('events') or []:
+        # games already under way when fetched carry live in-game lines: skip them
+        if fetched is not None and pd.Timestamp(ev.get('commence_time')) <= fetched:
+            continue
         h, a = team_name(ev.get('home_team')), team_name(ev.get('away_team'))
         if not h or not a:
             continue
@@ -134,14 +139,15 @@ def game_lines(data, team_name):
             title = US_BOOKS.get(bk.get('key'))
             if not title:
                 continue
+            ok = lambda o: o.get('point') is not None and PRICE_RANGE[0] <= o.get('price', 0) <= PRICE_RANGE[1]
             for o in sp:
                 t = names.get(o.get('name'))
-                if t and o.get('point') is not None:
+                if t and ok(o):
                     cur = g['best'].get(t)
                     if _better(o, cur and {'point': cur[0], 'price': cur[1]}):
                         g['best'][t] = (o['point'], o['price'], title)
             for o in tot:
-                if o.get('point') is None:
+                if not ok(o):
                     continue
                 side = 'best_over' if o.get('name') == 'Over' else 'best_under' if o.get('name') == 'Under' else None
                 if side:
