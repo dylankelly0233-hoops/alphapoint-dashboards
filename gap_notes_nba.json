@@ -1,6 +1,6 @@
 {
  "sport": "nba",
- "generated": "2026-11-26T09:52:00-05:00",
+ "generated": "2026-11-29T08:48:08-05:00",
  "teams": {
   "OKC": {
    "checked": "2026-11-25T17:42:56-05:00",
@@ -27,51 +27,38 @@
    ]
   },
   "MIA": {
-   "checked": "2026-11-25T16:50:30-05:00",
-   "watch": [
-    {
-     "direction": "unclear",
-     "since": "2026-11-22",
-     "text": "Giannis Antetokounmpo (right groin tendinitis) missed Sunday vs OKC and is listed available at PHI tonight on the NBA's 4:30 PM ET report.",
-     "source": "NBA official injury report",
-     "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-25_04_30PM.pdf",
-     "date": "2026-11-25"
-    }
-   ]
+   "checked": "2026-11-29T08:48:08-05:00",
+   "watch": []
   },
   "GS": {
-   "checked": "2026-11-25T20:42:53-05:00",
+   "checked": "2026-11-29T08:48:08-05:00",
    "watch": [
     {
      "direction": "too_high",
      "since": "2026-11-12",
-     "text": "Stephen Curry (oblique tear, hurt 11/11 at Houston) has missed 5 straight (Warriors 1-4) and is out vs SAC tonight; Butler and Moody out, Brandon Williams questionable, NBA 8:30 PM ET report.",
-     "source": "NBA official injury report",
-     "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-25_08_30PM.pdf",
-     "date": "2026-11-25"
+     "text": "Stephen Curry (oblique tear, hurt 11/11 at Houston) is out for the next three games (ESPN, 11/28); Butler, Moody and Porzingis (stepped away) are out too.",
+     "source": "ESPN injuries",
+     "url": "https://www.espn.com/nba/injuries",
+     "date": "2026-11-29"
     }
-   ],
-   "verified_numbers": [
-    "1-4"
    ]
   },
   "BOS": {
+   "checked": "2026-11-29T08:48:08-05:00",
    "watch": [
     {
      "direction": "too_low",
      "since": "2026-11-22",
-     "text": "Tatum and White sat the 97-96 loss at SAC (11/22) and George the 88-87 loss at GS (11/23); all three played the 131-116 win at WSH on 11/25. Robinson (illness) is still out.",
-     "source": "ESPN box scores",
-     "url": "https://www.espn.com/nba/game/_/gameId/401909315",
-     "date": "2026-11-25",
+     "text": "Tatum and White sat the 97-96 loss at SAC (11/22) and George the 88-87 loss at GS (11/23); all three have played since 11/25. Mitchell Robinson (illness) is questionable at SA.",
+     "source": "NBA official injury report",
+     "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_08_30AM.pdf",
+     "date": "2026-11-29",
      "verified_numbers": [
       "97-96",
-      "88-87",
-      "131-116"
+      "88-87"
      ]
     }
-   ],
-   "checked": "2026-11-26T08:43:03-05:00"
+   ]
   },
   "CHI": {
    "checked": "2026-11-25T17:42:56-05:00",
@@ -87,15 +74,15 @@
    ]
   },
   "NY": {
-   "checked": "2026-11-25T17:42:56-05:00",
+   "checked": "2026-11-29T08:48:08-05:00",
    "watch": [
     {
      "direction": "too_high",
      "since": "2026-11-22",
-     "text": "OG Anunoby, Miles McBride and Jordan Clarkson are out vs CLE tonight; Jalen Brunson (illness), Towns and Hart are probable on the NBA's 5:30 PM ET report.",
+     "text": "OG Anunoby (calf, out since 11/22), Miles McBride, Jordan Clarkson and Josh Hart are questionable vs ATL tonight and Andre Drummond (concussion) is out, NBA 8:30 AM ET report.",
      "source": "NBA official injury report",
-     "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-25_05_30PM.pdf",
-     "date": "2026-11-25"
+     "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_08_30AM.pdf",
+     "date": "2026-11-29"
     }
    ]
   },
@@ -116,75 +103,67 @@
    ]
   },
   "DAL": {
-   "checked": "2026-11-24T20:45:00-05:00",
+   "checked": "2026-11-29T08:48:08-05:00",
    "watch": [
     {
      "direction": "too_high",
      "since": "2026-11-20",
-     "text": "P.J. Washington (illness) is questionable at DEN on 11/24 after missing two games (took part in shootaround); Dereck Lively II (foot surgery) is out.",
-     "source": "NBA official injury report",
-     "url": "https://official.nba.com/nba-injury-report-2026-27-season/",
-     "date": "2026-11-24"
+     "text": "P.J. Washington (illness) missed two games (11/22 vs LAC, 11/23 at UTAH) and has played since 11/24; Dereck Lively II (foot surgery) is still out.",
+     "source": "ESPN box score",
+     "url": "https://www.espn.com/nba/game/_/gameId/401909332",
+     "date": "2026-11-28"
     }
    ]
   },
   "ATL": {
+   "checked": "2026-11-29T08:48:08-05:00",
    "watch": [
     {
      "direction": "too_high",
      "since": "2026-11-17",
-     "text": "CJ McCollum (calf) is out until about 12/19 and Landale (toe), Gueye (foot) and Newell (toe) are also out at Boston; Flemings played 27 min in the 11/22 win over DET.",
-     "source": "ESPN game page (injuries)",
-     "url": "https://www.espn.com/nba/game/_/gameId/401909330",
-     "date": "2026-11-26"
+     "text": "CJ McCollum (calf, out since mid-November, at least four weeks), Jock Landale (toe), Mouhamed Gueye (foot) and Asa Newell (toe surgery) are out at NY tonight, NBA 8:30 AM ET report.",
+     "source": "NBA official injury report",
+     "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_08_30AM.pdf",
+     "date": "2026-11-29"
     }
-   ],
-   "checked": "2026-11-26T08:43:03-05:00"
+   ]
   },
   "DET": {
-   "checked": "2026-11-24T17:42:02-05:00",
+   "checked": "2026-11-29T08:48:08-05:00",
    "watch": [
     {
      "direction": "too_high",
-     "since": "2026-11-17",
-     "text": "Jalen Duren (hamstring) and Duncan Robinson (quad) are out at ORL on the NBA's 5:30 PM ET report on 11/24; Cade Cunningham (knee soreness) is probable.",
+     "since": "2026-11-24",
+     "text": "Cade Cunningham (right knee tendinopathy) is out vs ORL after sitting 11/24 and 11/27; Jalen Duren, Taurean Prince and Ebuka Okorie are out and Duncan Robinson doubtful, NBA 8:30 AM report.",
      "source": "NBA official injury report",
-     "url": "https://official.nba.com/nba-injury-report-2026-27-season/",
-     "date": "2026-11-24"
+     "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_08_30AM.pdf",
+     "date": "2026-11-29"
     }
    ]
   },
   "UTAH": {
-   "checked": "2026-11-26T09:52:00-05:00",
+   "checked": "2026-11-29T08:48:08-05:00",
    "watch": [
     {
      "direction": "too_high",
      "since": "2026-11-11",
-     "text": "Lauri Markkanen (hand fracture, out since 11/11) and Jaren Jackson Jr. (knee) are still listed out; our ratings still carry Utah's early games with both.",
-     "source": "ESPN",
-     "url": "https://www.espn.com/nba/team/injuries/_/name/utah",
-     "date": "2026-11-26"
-    },
-    {
-     "direction": "too_high",
-     "since": "2026-11-20",
-     "text": "Centers Jusuf Nurkic (foot) is out and Jaxson Hayes (knee) is day-to-day, leaving Utah's frontcourt thin.",
-     "source": "ESPN",
-     "url": "https://www.espn.com/nba/team/injuries/_/name/utah",
-     "date": "2026-11-26"
+     "text": "Lauri Markkanen (hand fracture, out since 11/11) and Jaren Jackson Jr. (MCL tear) are still out vs PHX; Mo Bamba and Svi Mykhailiuk are questionable, NBA 8:30 AM report.",
+     "source": "NBA official injury report",
+     "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_08_30AM.pdf",
+     "date": "2026-11-29"
     }
    ]
   },
   "ORL": {
-   "checked": "2026-11-24T17:42:02-05:00",
+   "checked": "2026-11-29T08:48:08-05:00",
    "watch": [
     {
-     "direction": "too_high",
+     "direction": "unclear",
      "since": "2026-10-24",
-     "text": "Paolo Banchero (right high-ankle sprain) is still out vs DET on the 5:30 PM ET report on 11/24; Jonathan Isaac is out too.",
-     "source": "NBA official injury report",
-     "url": "https://official.nba.com/nba-injury-report-2026-27-season/",
-     "date": "2026-11-24"
+     "text": "Paolo Banchero (high-ankle sprain) has been out since late October (4-6 week timeline) and Anthony Black (back) sat 11/28 at WSH; Orlando's report for DET is not yet in.",
+     "source": "ESPN injuries",
+     "url": "https://www.espn.com/nba/injuries",
+     "date": "2026-11-29"
     }
    ]
   },
@@ -202,41 +181,49 @@
    ]
   },
   "SA": {
-   "checked": "2026-11-25T20:42:53-05:00",
+   "checked": "2026-11-29T08:48:08-05:00",
    "watch": [
     {
      "direction": "too_high",
-     "since": "2026-11-23",
-     "text": "Wembanyama (low back) and Fox (shin) sat 11/23 at Sacramento and are still questionable at POR tonight; Dylan Harper (hip), Tobias Harris (calf) and Jayden Quaintance are out, NBA 8:30 PM ET report.",
+     "since": "2026-11-16",
+     "text": "Tobias Harris (calf, likely out until early December) and Jayden Quaintance are out and Keldon Johnson (knee) is questionable vs BOS; Wembanyama and Fox played 11/27 vs LAL.",
      "source": "NBA official injury report",
-     "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-25_08_30PM.pdf",
-     "date": "2026-11-25"
+     "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_08_30AM.pdf",
+     "date": "2026-11-29"
     }
    ]
   },
   "POR": {
-   "checked": "2026-11-25T20:42:53-05:00",
+   "checked": "2026-11-29T08:48:08-05:00",
    "watch": [
     {
      "direction": "too_high",
-     "since": "2026-11-08",
-     "text": "Ja Morant (hamstring) and Shaedon Sharpe are out vs SA tonight on the NBA's 8:30 PM ET report; Krejci (ankle fracture) and Youngblood are out too.",
+     "since": "2026-11-27",
+     "text": "Damian Lillard (right calf) is out vs NO after also sitting 11/27; Sharpe, Krejci, Yang and Youngblood are out, NBA 8:30 AM report.",
      "source": "NBA official injury report",
-     "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-25_08_30PM.pdf",
-     "date": "2026-11-25"
+     "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_08_30AM.pdf",
+     "date": "2026-11-29"
+    },
+    {
+     "direction": "too_low",
+     "since": "2026-11-08",
+     "text": "Ja Morant (hamstring) has not played since 10/29 and is now questionable vs NO; a return would lift Portland above the ratings built without him.",
+     "source": "NBA official injury report",
+     "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_08_30AM.pdf",
+     "date": "2026-11-29"
     }
    ]
   },
   "MEM": {
-   "checked": "2026-11-25T18:43:10-05:00",
+   "checked": "2026-11-29T08:48:08-05:00",
    "watch": [
     {
      "direction": "too_high",
-     "since": "2026-11-21",
-     "text": "Cameron Boozer (ankle) and Jerami Grant (calf) are out vs LAC tonight; GG Jackson, Pippen Jr. and Saunders are out too, NBA 6:30 PM ET report.",
+     "since": "2026-11-22",
+     "text": "Cameron Boozer (ankle, re-evaluated in four weeks) and Jerami Grant (calf, two weeks) are out, Zach Edey (ankle) is doubtful and Isaiah Stewart (hip) questionable vs LAL, NBA 8:30 AM report.",
      "source": "NBA official injury report",
-     "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-25_06_30PM.pdf",
-     "date": "2026-11-25"
+     "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_08_30AM.pdf",
+     "date": "2026-11-29"
     }
    ]
   },
@@ -254,23 +241,15 @@
    ]
   },
   "LAL": {
-   "checked": "2026-11-23T20:42:33-05:00",
+   "checked": "2026-11-29T08:48:08-05:00",
    "watch": [
     {
-     "direction": "too_high",
-     "since": "2026-11-11",
-     "text": "Austin Reaves (35.2 mpg, left heel bruise) is out vs Utah on 11/23, his 4th straight missed game; ESPN's injury report lists Friday 11/27 as his target.",
-     "source": "ESPN",
-     "url": "https://www.espn.com/nba/team/injuries/_/name/lal",
-     "date": "2026-11-23"
-    },
-    {
      "direction": "too_low",
-     "since": "2026-11-23",
-     "text": "Walker Kessler returns from injury for Monday's game vs Utah.",
-     "source": "Silver Screen and Roll",
-     "url": "https://www.silverscreenandroll.com/lakers-game-previews/129324/lakers-vs-jazz-discussion-injury-report-how-to-watch-tv-stream-start-time-luka-doncic-austin-reaves",
-     "date": "2026-11-23"
+     "since": "2026-11-27",
+     "text": "Austin Reaves missed five games (11/15-11/23, heel) and returned 11/27 at SA (36 min); our ratings still carry those games. Only Bronny James is out today.",
+     "source": "ESPN box score",
+     "url": "https://www.espn.com/nba/game/_/gameId/401909333",
+     "date": "2026-11-27"
     }
    ]
   },
@@ -288,15 +267,15 @@
    ]
   },
   "CLE": {
-   "checked": "2026-11-25T17:42:56-05:00",
+   "checked": "2026-11-29T08:48:08-05:00",
    "watch": [
     {
      "direction": "too_high",
      "since": "2026-11-16",
-     "text": "Evan Mobley (left great toe sprain) and Nae'Qwan Tomlin (back) are out at NY tonight on the NBA's 1:30 PM ET report.",
+     "text": "Evan Mobley (left great toe sprain) and Nae'Qwan Tomlin (back) are out vs MIA today on the NBA's 8:30 AM ET report.",
      "source": "NBA official injury report",
-     "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-25_05_30PM.pdf",
-     "date": "2026-11-25"
+     "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_08_30AM.pdf",
+     "date": "2026-11-29"
     }
    ]
   },
@@ -305,8 +284,8 @@
    "checked": "2026-11-25T11:46:24-05:00"
   },
   "LAC": {
-   "watch": [],
-   "checked": "2026-11-25T18:43:10-05:00"
+   "checked": "2026-11-29T08:48:08-05:00",
+   "watch": []
   },
   "MIL": {
    "checked": "2026-11-25T18:43:10-05:00",
@@ -326,12 +305,21 @@
    ]
   },
   "NO": {
-   "watch": [],
-   "checked": "2026-11-23T18:43:45-05:00"
+   "checked": "2026-11-29T08:48:08-05:00",
+   "watch": [
+    {
+     "direction": "unclear",
+     "since": "2026-11-13",
+     "text": "Dejounte Murray (ankle) is still out; Bennedict Mathurin (foot) has not played since 11/13 and is questionable at POR, NBA 8:30 AM ET report.",
+     "source": "NBA official injury report",
+     "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_08_30AM.pdf",
+     "date": "2026-11-29"
+    }
+   ]
   },
   "PHX": {
-   "watch": [],
-   "checked": "2026-11-25T11:46:24-05:00"
+   "checked": "2026-11-29T08:48:08-05:00",
+   "watch": []
   },
   "SAC": {
    "checked": "2026-11-25T20:42:53-05:00",
@@ -347,11 +335,20 @@
    ]
   },
   "TOR": {
-   "watch": [],
-   "checked": "2026-11-23T11:17:25-05:00"
+   "checked": "2026-11-29T08:48:08-05:00",
+   "watch": [
+    {
+     "direction": "too_high",
+     "since": "2026-11-19",
+     "text": "RJ Barrett (hamstring) has missed four straight and Kawhi Leonard (knee) is out; Quickley, Walter and Murray-Boyles are questionable vs DEN, NBA 8:30 AM ET report.",
+     "source": "NBA official injury report",
+     "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_08_30AM.pdf",
+     "date": "2026-11-29"
+    }
+   ]
   },
   "DEN": {
-   "checked": "2026-11-26T09:52:00-05:00",
+   "checked": "2026-11-29T08:48:08-05:00",
    "watch": []
   },
   "WSH": {
@@ -403,7 +400,7 @@
   },
   "401910037": {
    "swings": {
-    "PHI": "Jaylen Brown and Dean Wade (hamstrings) missed two games and are probable vs POR on 11/23; the market prices them back, our ratings don't (ESPN, 11/22).",
+    "PHI": "Jaylen Brown and Dean Wade (hamstrings) missed two games (11/19 at ORL, 11/21 vs MIL) and were probable vs POR on 11/23; the market priced them back, our ratings didn't (ESPN, 11/22).",
     "POR": "Nothing found on Portland itself; the move most likely reflects Philadelphia's Brown and Wade being listed probable after missing two games (ESPN, 11/22)."
    },
    "returning": [
@@ -442,7 +439,8 @@
      "date": "2026-11-23"
     }
    ],
-   "checked": "2026-11-23T17:43:18-05:00"
+   "checked": "2026-11-29T08:48:08-05:00",
+   "verified_numbers": []
   },
   "401910045": {
    "verdict": "explained",
@@ -573,7 +571,7 @@
    ]
   },
   "401909316": {
-   "checked": "2026-11-24T20:45:00-05:00",
+   "checked": "2026-11-29T08:48:08-05:00",
    "verdict": "partly",
    "summary": "Dallas is without Dereck Lively II at altitude and P.J. Washington (illness) is a game-time call after joining shootaround, which covers part of the gap between our Nuggets -5 and the market's -8.5; Denver lists no injuries.",
    "reasons": [
@@ -774,6 +772,205 @@
     }
    ],
    "returning": []
+  },
+  "401910051": {
+   "checked": "2026-11-29T08:48:08-05:00",
+   "verdict": "explained",
+   "summary": "Memphis is without Boozer and Grant (out since 11/22) with Edey doubtful, and Austin Reaves is back for the Lakers after missing five games; that covers most of the gap.",
+   "reasons": [
+    {
+     "text": "Cameron Boozer (ankle) and Jerami Grant (calf) are out again, Zach Edey (left ankle) is doubtful and Isaiah Stewart (hip) questionable on the NBA's 8:30 AM ET report.",
+     "source": "NBA official injury report",
+     "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_08_30AM.pdf",
+     "date": "2026-11-29"
+    },
+    {
+     "text": "Austin Reaves missed five games (11/15-11/23, heel) and returned 11/27 at San Antonio with 36 minutes; he is not on today's report, so our ratings still carry his absence.",
+     "source": "ESPN box score",
+     "url": "https://www.espn.com/nba/game/_/gameId/401909333",
+     "date": "2026-11-27"
+    },
+    {
+     "text": "Boozer will be re-evaluated in four weeks and Grant in two (both from 11/23); the line opened Lakers -3.5 and is now -4.5.",
+     "source": "ESPN injuries",
+     "url": "https://www.espn.com/nba/injuries",
+     "date": "2026-11-29"
+    }
+   ],
+   "returning": [
+    {
+     "team": "LAL",
+     "player": "Austin Reaves",
+     "text": "Back since 11/27 (36 min at SA) after missing five games with a heel injury; not on today's report.",
+     "url": "https://www.espn.com/nba/game/_/gameId/401909333"
+    }
+   ],
+   "swings": {
+    "MEM": "At Minnesota on 11/27 the market rated Memphis above us; today Zach Edey (ankle) is doubtful and Isaiah Stewart questionable on top of Boozer and Grant (NBA 8:30 AM report, 11/29).",
+    "LAL": "Austin Reaves (back 11/27 at SA after missing five games) is off the injury report, and the market prices a full Lakers lineup against a short-handed Memphis (NBA 8:30 AM report, 11/29)."
+   }
+  },
+  "401910055": {
+   "checked": "2026-11-29T08:48:08-05:00",
+   "verdict": "explained",
+   "summary": "Cade Cunningham is out for a third straight game with Jalen Duren also out and Duncan Robinson doubtful, which covers most of the gap between our Pistons -10.5 and the market's -4.5.",
+   "reasons": [
+    {
+     "text": "Cade Cunningham (right knee tendinopathy) is out, as are Jalen Duren (hamstring), Taurean Prince and Ebuka Okorie; Duncan Robinson (quad) is doubtful, NBA 8:30 AM ET report.",
+     "source": "NBA official injury report",
+     "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_08_30AM.pdf",
+     "date": "2026-11-29"
+    },
+    {
+     "text": "Cunningham also sat 11/24 at Orlando and 11/27 vs Milwaukee; Detroit won both, 104-86 and 113-98, results our ratings count at full value.",
+     "source": "ESPN box score",
+     "url": "https://www.espn.com/nba/game/_/gameId/401909327",
+     "date": "2026-11-27",
+     "verified_numbers": [
+      "104-86",
+      "113-98"
+     ]
+    },
+    {
+     "text": "Orlando is on a back-to-back after winning at Washington 116-91 on 11/28 without Anthony Black (back); Paolo Banchero (ankle) has been out since late October.",
+     "source": "ESPN injuries",
+     "url": "https://www.espn.com/nba/injuries",
+     "date": "2026-11-29",
+     "verified_numbers": [
+      "116-91"
+     ]
+    }
+   ],
+   "swings": {}
+  },
+  "401910060": {
+   "checked": "2026-11-29T08:48:08-05:00",
+   "verdict": "partly",
+   "summary": "Minnesota is without LaMelo Ball (ankle) for a second straight game and Rudy Gobert is questionable, which covers part of the gap; we have been higher on the Wolves in 4 of their last 6 with no other clear reason.",
+   "reasons": [
+    {
+     "text": "LaMelo Ball (left ankle sprain) is out and Rudy Gobert (right foot) is questionable; Anthony Edwards, Donte DiVincenzo and Jaylen Clark remain out, NBA 8:30 AM ET report.",
+     "source": "NBA official injury report",
+     "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_08_30AM.pdf",
+     "date": "2026-11-29"
+    },
+    {
+     "text": "Ball sat Minnesota's 114-109 loss to Memphis on 11/27 after playing every game before it.",
+     "source": "ESPN box score",
+     "url": "https://www.espn.com/nba/game/_/gameId/401909331",
+     "date": "2026-11-27",
+     "verified_numbers": [
+      "114-109"
+     ]
+    },
+    {
+     "text": "Sacramento's Zach LaVine (knee, missed 11/25 at GS) is questionable; Maxime Raynaud and Ben Simmons are out. The line opened Wolves -7.5 and is now -8.5.",
+     "source": "NBA official injury report",
+     "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_08_30AM.pdf",
+     "date": "2026-11-29"
+    }
+   ],
+   "swings": {}
+  },
+  "401910059": {
+   "checked": "2026-11-29T08:48:08-05:00",
+   "verdict": "explained",
+   "summary": "Stephen Curry has missed seven straight games and is out again, with Butler, Moody and Porzingis also gone; our ratings still carry Golden State's games with Curry, which is why we have been higher on the Warriors in all of their last 6.",
+   "reasons": [
+    {
+     "text": "Stephen Curry (oblique tear), Jimmy Butler, Moses Moody and Kristaps Porzingis (not with team) are out; Gui Santos is questionable, NBA 8:30 AM ET report.",
+     "source": "NBA official injury report",
+     "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_08_30AM.pdf",
+     "date": "2026-11-29"
+    },
+    {
+     "text": "Curry has been ruled out for each of the Warriors' next three games (Anthony Slater, ESPN); Golden State is 2-5 since he was hurt on 11/11 at Houston.",
+     "source": "ESPN injuries",
+     "url": "https://www.espn.com/nba/injuries",
+     "date": "2026-11-28",
+     "verified_numbers": [
+      "2-5"
+     ]
+    },
+    {
+     "text": "The Clippers are without Bradley Beal (knee) and Jordan Miller and have lost six straight, the latest 105-104 to New Orleans on 11/27.",
+     "source": "NBA official injury report",
+     "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_08_30AM.pdf",
+     "date": "2026-11-29",
+     "verified_numbers": [
+      "105-104"
+     ]
+    }
+   ],
+   "swings": {
+    "LAC": "The swing is on Golden State's side: the market prices the Warriors without Curry, Butler, Moody and Porzingis; the Clippers' list (Beal, Miller) is unchanged (NBA report, 11/29)."
+   }
+  },
+  "401910057": {
+   "checked": "2026-11-29T08:48:08-05:00",
+   "verdict": "partly",
+   "summary": "Toronto is without RJ Barrett and Kawhi Leonard and has Quickley, Walter and Murray-Boyles questionable; if those three sit it explains the gap, so for now it covers part of it.",
+   "reasons": [
+    {
+     "text": "RJ Barrett (hamstring) and Kawhi Leonard (left knee) are out; Immanuel Quickley (foot), Ja'Kobe Walter (quad) and Collin Murray-Boyles (knee) are questionable, NBA 8:30 AM ET report.",
+     "source": "NBA official injury report",
+     "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_08_30AM.pdf",
+     "date": "2026-11-29"
+    },
+    {
+     "text": "Barrett has missed four straight games since his 11/19 hamstring strain (Raptors 2-2); Leonard has played only two games this season.",
+     "source": "ESPN box score",
+     "url": "https://www.espn.com/nba/game/_/gameId/401909329",
+     "date": "2026-11-27",
+     "verified_numbers": [
+      "2-2"
+     ]
+    },
+    {
+     "text": "Denver lists only two-way and G League players and won 120-107 at Utah on 11/27; it plays at Detroit tomorrow.",
+     "source": "NBA official injury report",
+     "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_08_30AM.pdf",
+     "date": "2026-11-29",
+     "verified_numbers": [
+      "120-107"
+     ]
+    }
+   ],
+   "swings": {}
+  },
+  "401910058": {
+   "checked": "2026-11-29T08:48:08-05:00",
+   "verdict": "explained",
+   "summary": "Portland is without Damian Lillard (calf) for a second straight game, plus Sharpe, Krejci, Yang and Youngblood, with Ja Morant questionable; that covers most of a 3-point gap.",
+   "reasons": [
+    {
+     "text": "Damian Lillard (right calf) and Yang Hansen (ankle) are out with Shaedon Sharpe, Vit Krejci and Chris Youngblood; Ja Morant (hamstring) is questionable, NBA 8:30 AM ET report.",
+     "source": "NBA official injury report",
+     "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_08_30AM.pdf",
+     "date": "2026-11-29"
+    },
+    {
+     "text": "Lillard had played every game until he sat the 116-94 win over Golden State on 11/27; Morant has not played since 10/29.",
+     "source": "ESPN box score",
+     "url": "https://www.espn.com/nba/game/_/gameId/401909336",
+     "date": "2026-11-27",
+     "verified_numbers": [
+      "116-94"
+     ]
+    },
+    {
+     "text": "New Orleans is without Dejounte Murray (ankle, out since mid-November) and Bennedict Mathurin (foot) is questionable; the Pelicans won 105-104 at the Clippers on 11/27.",
+     "source": "NBA official injury report",
+     "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_08_30AM.pdf",
+     "date": "2026-11-29",
+     "verified_numbers": [
+      "105-104"
+     ]
+    }
+   ],
+   "swings": {
+    "POR": "Nothing new on Portland's injuries (Lillard also sat 11/27); the swing mostly comes from our ratings rising after the 116-94 win over Golden State on 11/27 (ESPN box score)."
+   }
   }
  }
 }
