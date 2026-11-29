@@ -43,6 +43,7 @@ import matchups as mu
 import weather as wx
 import injury_wire as wire
 import markets as mk
+import odds_api as oa
 import nfl_value_metrics as vm
 
 # ==========================================
@@ -555,7 +556,8 @@ def generate_html(power, vals, sched, week, info):
             move += wx.weather_row(info['weather'].get(str(r.game_id)), wx.NFL_STADIUMS[r.home][2])
         if not r.score:
             move += ex.injury_card_row(info.get('inj_cards'), r.away, r.home, lambda t: nick(vm.full_name(t)), sport='nfl')
-            move += ex.liquidity_row(next((x.get('spread') for x in info['market_rows'] if str(x.get('game_id')) == str(r.game_id)), None))
+            move += oa.card_row(info['odds'].get(frozenset((r.home, r.away))), r.home, r.away,
+                                lambda t: nick(vm.full_name(t)), info.get('odds_fetched'), theme.k, theme.esc)
         pr = '' if r.score else val.card_row('nfl', r.margin, r.market, r.home, r.away, info['val_live'], lambda t: nick(vm.full_name(t)))
         pr += '' if r.score else tot.card_row('nfl', t_ours, r.total)
         rest = getattr(r, 'rest', 0.0) or 0.0
@@ -778,6 +780,10 @@ def main():
                if not r.score and not r.neutral and wx.NFL_STADIUMS.get(r.home, (0, 0, 'dome'))[2] != 'dome']
     weather = wx.forecasts(outdoor)
     print(f'  Weather: forecasts for {len(weather)} of {len(outdoor)} outdoor games.')
+    odds = oa.load('nfl', kicks=[r.kick for r in both.itertuples() if not r.score])     # trial: 3 fetches a day
+    full_to_abbr = {full: ab for ab, full in vm.NFL_TEAMS.items()}
+    odds_lines = oa.game_lines(odds, full_to_abbr.get)
+    print(f"  Sportsbook lines: {len(odds_lines)} games, fetched {odds.get('fetched') or 'never'}")
     # Next week's lines are tracked too, so the switch can show movement since we first saw them
     next_opened = mk.record_history('nfl', [{'game_id': r.game_id, 'market': r.market if r.market == r.market else None,
                                              'kalshi': None} for r in next_sched.itertuples()]) if not next_sched.empty else {}
@@ -813,7 +819,7 @@ def main():
             'featured': {r.game_id: [s] + ([f'Week {wk}'] if wk != week else [])
                          for wk, df in ((week, sched), (week + 1, next_sched)) if not df.empty
                          for r in df.itertuples() if not r.score and (s := fx.nfl_slot(r.kick, r.neutral))},
-            'weather': weather, 'weeks': [(week, sched)] + ([(week + 1, next_sched)] if not next_sched.empty else []),
+            'weather': weather, 'odds': odds_lines, 'odds_fetched': odds.get('fetched'), 'weeks': [(week, sched)] + ([(week + 1, next_sched)] if not next_sched.empty else []),
             'opened': {**next_opened, **{str(r['game_id']): r.get('opened') for r in market_rows}},
             'mu_prof': mu.profiles(units, MU_CATS, MU_STYLES) if not units.empty else {}, 'mu_games': cover,
             'sr': nmf.sr_profile(vm.SEASON), 'held': nmf.missing(full, vm.SEASON), 'qb': qb_info}
