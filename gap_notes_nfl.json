@@ -1,6 +1,6 @@
 {
  "sport": "nfl",
- "generated": "2026-11-29T10:43:54-05:00",
+ "generated": "2026-11-29T12:18:52-05:00",
  "teams": {
   "ARI": {
    "watch": [
@@ -21,7 +21,7 @@
      "date": "2026-11-23"
     }
    ],
-   "checked": "2026-11-29T10:41:07-05:00"
+   "checked": "2026-11-29T12:18:52-05:00"
   },
   "ATL": {
    "watch": [
@@ -34,7 +34,7 @@
      "since": "2026-11-28"
     }
    ],
-   "checked": "2026-11-29T10:41:07-05:00"
+   "checked": "2026-11-29T12:18:52-05:00"
   },
   "BAL": {
    "watch": [
@@ -63,7 +63,7 @@
      "date": "2026-11-23"
     }
    ],
-   "checked": "2026-11-29T10:41:07-05:00"
+   "checked": "2026-11-29T12:18:52-05:00"
   },
   "BUF": {
    "watch": [],
@@ -88,7 +88,7 @@
      "since": "2026-11-28"
     }
    ],
-   "checked": "2026-11-29T10:41:07-05:00"
+   "checked": "2026-11-29T12:18:52-05:00"
   },
   "CHI": {
    "watch": [
@@ -106,15 +106,15 @@
   "CIN": {
    "watch": [
     {
-     "text": "WR Tee Higgins (hamstring) is questionable vs. New Orleans after missing practice all week; G Dalton Risner (knee) is out.",
-     "source": "NFL injury report",
-     "url": "https://www.nfl.com/injuries/",
-     "date": "2026-11-27",
      "direction": "too_high",
-     "since": "2026-11-27"
+     "since": "2026-11-27",
+     "text": "WR Tee Higgins (hamstring) is inactive vs. New Orleans; G Dalton Risner (knee) is also inactive.",
+     "source": "ESPN",
+     "url": "https://www.espn.com/nfl/story/_/id/50633582/bengals-wr-tee-higgins-inactive-due-hamstring-injury",
+     "date": "2026-11-29"
     }
    ],
-   "checked": "2026-11-29T10:41:07-05:00"
+   "checked": "2026-11-29T12:18:52-05:00"
   },
   "CLE": {
    "watch": [
@@ -127,7 +127,7 @@
      "since": "2026-11-27"
     }
    ],
-   "checked": "2026-11-29T10:41:07-05:00"
+   "checked": "2026-11-29T12:18:52-05:00"
   },
   "DAL": {
    "watch": [
@@ -207,7 +207,7 @@
      "since": "2026-11-17"
     }
    ],
-   "checked": "2026-11-29T10:41:07-05:00"
+   "checked": "2026-11-29T12:18:52-05:00"
   },
   "IND": {
    "watch": [
@@ -228,20 +228,20 @@
      "since": "2026-11-27"
     }
    ],
-   "checked": "2026-11-29T10:41:07-05:00"
+   "checked": "2026-11-29T12:18:52-05:00"
   },
   "JAX": {
    "watch": [
     {
-     "text": "WR Parker Washington (shoulder) is out and week to week; C Robert Hainsey (knee) is questionable and RT Anton Harrison is on IR.",
-     "source": "NFL injury report",
-     "url": "https://www.nfl.com/injuries/",
-     "date": "2026-11-27",
      "direction": "too_high",
-     "since": "2026-11-22"
+     "since": "2026-11-22",
+     "text": "WR Parker Washington (shoulder) is inactive vs. Tennessee and RT Anton Harrison is on IR; C Robert Hainsey (knee) is active.",
+     "source": "ESPN game-day inactives",
+     "url": "https://www.espn.com/nfl/game/_/gameId/401873090",
+     "date": "2026-11-29"
     }
    ],
-   "checked": "2026-11-29T10:41:07-05:00"
+   "checked": "2026-11-29T12:18:52-05:00"
   },
   "KC": {
    "watch": [
@@ -304,7 +304,7 @@
      "since": "2026-11-22"
     }
    ],
-   "checked": "2026-11-29T10:41:07-05:00"
+   "checked": "2026-11-29T12:18:52-05:00"
   },
   "LV": {
    "watch": [
@@ -317,15 +317,15 @@
      "date": "2026-11-23"
     },
     {
-     "text": "TE Brock Bowers (ankle), who missed Week 11, is questionable at Cleveland after sitting out Friday; G Jackson Powers-Johnson (Achilles) went on IR.",
+     "text": "TE Brock Bowers (ankle/quad), who missed Week 11, is questionable and 'unlikely' to play at Cleveland, per NFL Network's Ian Rapoport.",
      "source": "ESPN",
-     "url": "https://www.espn.com/nfl/story/_/id/50615482/raiders-brock-bowers-questionable-snf-vs-browns-ankle-injury",
-     "date": "2026-11-27",
+     "url": "https://www.espn.com/nfl/team/injuries/_/name/lv",
+     "date": "2026-11-29",
      "direction": "too_high",
      "since": "2026-11-22"
     }
    ],
-   "checked": "2026-11-29T10:41:07-05:00"
+   "checked": "2026-11-29T12:18:52-05:00"
   },
   "MIA": {
    "watch": [
@@ -346,28 +346,28 @@
      "date": "2026-11-17"
     }
    ],
-   "checked": "2026-11-29T10:41:07-05:00"
+   "checked": "2026-11-29T12:18:52-05:00"
   },
   "MIN": {
    "watch": [
     {
-     "text": "Kyler Murray (hamstring) missed Weeks 9-11 and is cleared, but Kevin O'Connell said he backs up Kirk Cousins, who starts vs. Atlanta.",
-     "source": "NBC Sports",
-     "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-11-27/kyler-murray-will-back-up-cousins-in-week-12",
-     "date": "2026-11-27",
+     "text": "Kyler Murray (hamstring) missed Weeks 9-11 and is active as Kirk Cousins' backup vs. Atlanta; Carson Wentz is the inactive emergency QB.",
+     "source": "ESPN game-day inactives",
+     "url": "https://www.espn.com/nfl/game/_/gameId/401873084",
+     "date": "2026-11-29",
      "direction": "unclear",
      "since": "2026-11-01"
     },
     {
-     "text": "LT Christian Darrisaw (shoulder), WR Jordan Addison (thumb) and CB Isaiah Rodgers (thigh) are OUT vs. Atlanta on the final report; Ryan Van Demark starts at LT.",
-     "source": "Vikings.com",
-     "url": "https://www.vikings.com/news/falcons-injury-report-week-12-2026-nfl-season",
-     "date": "2026-11-27",
+     "text": "LT Christian Darrisaw, WR Jordan Addison, CB Isaiah Rodgers and LB Blake Cashman are inactive vs. Atlanta; Ryan Van Demark starts at LT.",
+     "source": "ESPN game-day inactives",
+     "url": "https://www.espn.com/nfl/game/_/gameId/401873084",
+     "date": "2026-11-29",
      "direction": "too_high",
      "since": "2026-11-22"
     }
    ],
-   "checked": "2026-11-29T10:41:07-05:00"
+   "checked": "2026-11-29T12:18:52-05:00"
   },
   "NE": {
    "watch": [
@@ -396,30 +396,30 @@
      "date": "2026-11-28"
     }
    ],
-   "checked": "2026-11-29T10:41:07-05:00"
+   "checked": "2026-11-29T12:18:52-05:00"
   },
   "NO": {
    "watch": [
     {
-     "text": "OTs Taliese Fuaga and Asim Richards (knees) are questionable at Cincinnati after missing two games; C Erik McCoy is back with no status. TE Juwan Johnson is out.",
-     "source": "NFL injury report",
-     "url": "https://www.nfl.com/injuries/",
-     "date": "2026-11-27",
      "direction": "too_high",
-     "since": "2026-11-09"
+     "since": "2026-11-09",
+     "text": "OTs Taliese Fuaga and Asim Richards (knees) are both inactive at Cincinnati; TE Juwan Johnson is out, TE Noah Fant (calf) is active.",
+     "source": "ESPN game-day inactives",
+     "url": "https://www.espn.com/nfl/game/_/gameId/401873087",
+     "date": "2026-11-29"
     }
    ],
-   "checked": "2026-11-29T10:41:07-05:00"
+   "checked": "2026-11-29T12:18:52-05:00"
   },
   "NYG": {
    "watch": [
     {
      "direction": "too_high",
-     "since": "2026-11-23",
-     "text": "CB Greg Newsome II (high ankle sprain) went on injured reserve Tuesday.",
-     "source": "ESPN injuries",
-     "url": "https://www.espn.com/nfl/injuries",
-     "date": "2026-11-24"
+     "since": "2026-11-29",
+     "text": "CB Dru Phillips (neck) is inactive at Indianapolis, joining CB Greg Newsome II on the sidelines.",
+     "source": "ESPN game-day inactives",
+     "url": "https://www.espn.com/nfl/game/_/gameId/401873088",
+     "date": "2026-11-29"
     },
     {
      "direction": "too_low",
@@ -430,7 +430,7 @@
      "date": "2026-11-18"
     }
    ],
-   "checked": "2026-11-29T10:41:07-05:00"
+   "checked": "2026-11-29T12:18:52-05:00"
   },
   "NYJ": {
    "watch": [
@@ -451,7 +451,7 @@
      "since": "2026-11-28"
     }
    ],
-   "checked": "2026-11-29T10:41:07-05:00"
+   "checked": "2026-11-29T12:18:52-05:00"
   },
   "PHI": {
    "watch": [
@@ -501,17 +501,17 @@
      "date": "2026-11-27"
     }
    ],
-   "checked": "2026-11-29T10:41:07-05:00"
+   "checked": "2026-11-29T12:18:52-05:00"
   },
   "SF": {
    "watch": [
     {
      "direction": "too_high",
      "since": "2026-11-22",
-     "text": "QB Brock Purdy (ankle sprain) is OUT vs. Seattle on the final injury report; Mac Jones starts. Shanahan expects Purdy back for Week 13 at the Giants.",
-     "source": "49ers.com",
-     "url": "https://www.49ers.com/news/brock-purdy-out-mac-jones-to-start-vs-seahawks-practice-report-seavssf",
-     "date": "2026-11-27"
+     "text": "QB Brock Purdy (ankle) is OUT vs. Seattle and Mac Jones starts; ESPN's Adam Schefter said Sunday Purdy is 'not guaranteed' back for Week 13 at the Giants.",
+     "source": "ESPN",
+     "url": "https://www.espn.com/nfl/team/injuries/_/name/sf",
+     "date": "2026-11-29"
     },
     {
      "direction": "too_high",
@@ -522,7 +522,7 @@
      "date": "2026-11-29"
     }
    ],
-   "checked": "2026-11-29T10:41:07-05:00"
+   "checked": "2026-11-29T12:18:52-05:00"
   },
   "TB": {
    "watch": [
@@ -543,20 +543,20 @@
      "date": "2026-11-22"
     }
    ],
-   "checked": "2026-11-29T10:41:07-05:00"
+   "checked": "2026-11-29T12:18:52-05:00"
   },
   "TEN": {
    "watch": [
     {
-     "text": "Three OL starters are on IR (Peter Skoronski, Jackson Slater, Fernando Carmona), LT Dan Moore Jr. is questionable, and CB Cordale Flott (neck) is out.",
-     "source": "NFL injury report",
-     "url": "https://www.nfl.com/injuries/",
-     "date": "2026-11-27",
      "direction": "too_high",
-     "since": "2026-11-08"
+     "since": "2026-11-08",
+     "text": "Three OL starters are on IR (Skoronski, Slater, Carmona); LT Dan Moore Jr. (knee) is active, CB Cordale Flott (neck) is inactive.",
+     "source": "ESPN game-day inactives",
+     "url": "https://www.espn.com/nfl/game/_/gameId/401873090",
+     "date": "2026-11-29"
     }
    ],
-   "checked": "2026-11-29T10:41:07-05:00"
+   "checked": "2026-11-29T12:18:52-05:00"
   },
   "WAS": {
    "watch": [
@@ -569,7 +569,7 @@
      "since": "2026-11-20"
     }
    ],
-   "checked": "2026-11-29T10:41:07-05:00"
+   "checked": "2026-11-29T12:18:52-05:00"
   }
  },
  "games": {
@@ -584,23 +584,23 @@
      "date": "2026-11-23"
     },
     {
-     "text": "Houston ruled out DE Danielle Hunter and G Keylan Rutledge; LB Azeez Al-Shaair is on IR and DE Chris Braswell is out for the season.",
-     "source": "NFL injury report",
-     "url": "https://www.nfl.com/injuries/",
-     "date": "2026-11-27"
+     "text": "Houston's inactives include DE Danielle Hunter and G Keylan Rutledge; LB Azeez Al-Shaair is on IR and DE Chris Braswell is out for the season.",
+     "source": "ESPN game-day inactives",
+     "url": "https://www.espn.com/nfl/game/_/gameId/401873085",
+     "date": "2026-11-29"
     },
     {
-     "text": "Baltimore ruled out G Vega Ioane, DT Nnamdi Madubuike and S Jaylinn Hawkins; Derrick Henry cleared the concussion protocol. The line opened Houston -5.5.",
-     "source": "Baltimore Ravens",
-     "url": "https://www.baltimoreravens.com/news/marlon-humphrey-returns-to-practice-nnamdi-madubuike-jaylinn-hawkins-calais-campbell",
-     "date": "2026-11-27"
+     "text": "Baltimore's inactives include G Vega Ioane, DT Nnamdi Madubuike and S Jaylinn Hawkins; Derrick Henry plays. The line opened Houston -5.5.",
+     "source": "ESPN game-day inactives",
+     "url": "https://www.espn.com/nfl/game/_/gameId/401873085",
+     "date": "2026-11-29"
     }
    ],
    "swings": {
     "HOU": "Houston's 26-3 win over Indianapolis (Nov. 19) lifted our rating more than the market moved; the market has Houston -6.5 vs. a Ravens team on backup QB Jacoby Brissett.",
     "BAL": "Baltimore's sixth straight loss (35-33 at Carolina, Nov. 22) with Brissett dropped our rating further, while the market, which already priced Jackson's absence, moved only from Houston -5.5 to -6.5."
    },
-   "checked": "2026-11-29T10:41:07-05:00"
+   "checked": "2026-11-29T12:18:52-05:00"
   },
   "2026_12_NYG_IND": {
    "verdict": "partly",
@@ -613,29 +613,29 @@
      "date": "2026-11-29"
     },
     {
-     "text": "Colts OT Jalen Travis and CB Charvarius Ward are OUT; OT Bernhard Raimann and CB Sauce Gardner return with no status.",
-     "source": "NFL injury report",
-     "url": "https://www.nfl.com/injuries/",
-     "date": "2026-11-27"
+     "text": "Colts OT Jalen Travis and CB Charvarius Ward are inactive; OT Bernhard Raimann and CB Sauce Gardner are not on the inactive list.",
+     "source": "ESPN game-day inactives",
+     "url": "https://www.espn.com/nfl/game/_/gameId/401873088",
+     "date": "2026-11-29"
     },
     {
-     "text": "The Giants have CB Greg Newsome II, LB Brian Burns and LB Tremaine Edmunds on IR; the line opened Giants -4.5.",
-     "source": "NFL injury report",
-     "url": "https://www.nfl.com/injuries/",
-     "date": "2026-11-27"
+     "text": "Giants CB Dru Phillips is inactive, and CB Greg Newsome II and LBs Brian Burns and Tremaine Edmunds are on IR; the line opened Giants -4.5.",
+     "source": "ESPN game-day inactives",
+     "url": "https://www.espn.com/nfl/game/_/gameId/401873088",
+     "date": "2026-11-29"
     }
    ],
-   "checked": "2026-11-29T10:41:07-05:00"
+   "checked": "2026-11-29T12:18:52-05:00"
   },
   "2026_12_NYJ_MIA": {
    "verdict": "explained",
    "summary": "The line moved from Jets -3 to -6: 1-9 Miami is on backup QB Kyle McCord with a depleted defensive line, and the Jets get DT T'Vondre Sweat back.",
    "reasons": [
     {
-     "text": "QB Malik Willis is on IR; Kyle McCord makes his third straight start, and CB Julius Brents is out.",
-     "source": "NFL injury report",
-     "url": "https://www.nfl.com/injuries/",
-     "date": "2026-11-27"
+     "text": "QB Malik Willis is on IR; Kyle McCord makes his third straight start, and CB Julius Brents and G Christian Haynes are inactive.",
+     "source": "ESPN game-day inactives",
+     "url": "https://www.espn.com/nfl/game/_/gameId/401873089",
+     "date": "2026-11-29"
     },
     {
      "text": "Miami's defensive line has lost several players for the season, most recently DT Jordan Phillips.",
@@ -644,7 +644,7 @@
      "date": "2026-11-17"
     },
     {
-     "text": "The Jets activated DT T'Vondre Sweat from IR and Geno Smith is back from his ankle injury; the line opened Jets -3.",
+     "text": "The Jets activated DT T'Vondre Sweat from IR and Geno Smith is back from his ankle injury; WR Omar Cooper Jr. is inactive. The line opened Jets -3.",
      "source": "New York Jets",
      "url": "https://www.newyorkjets.com/news/jets-head-to-miami-in-week-12-for-round-2-against-dolphins-11-25-2026",
      "date": "2026-11-28"
@@ -658,7 +658,7 @@
      "url": "https://www.espn.com/nfl/story/_/id/50573133/jets-geno-smith-return-2027"
     }
    ],
-   "checked": "2026-11-29T10:41:07-05:00"
+   "checked": "2026-11-29T12:18:52-05:00"
   },
   "2026_12_ATL_MIN": {
    "verdict": "partly",
@@ -671,23 +671,23 @@
      "date": "2026-11-24"
     },
     {
-     "text": "Minnesota ruled out LT Christian Darrisaw, WR Jordan Addison and CB Isaiah Rodgers; Kirk Cousins starts with Kyler Murray as backup.",
-     "source": "Vikings.com",
-     "url": "https://www.vikings.com/news/falcons-injury-report-week-12-2026-nfl-season",
-     "date": "2026-11-27"
+     "text": "Minnesota's inactives include LT Christian Darrisaw, WR Jordan Addison, CB Isaiah Rodgers and LB Blake Cashman; Cousins starts, Kyler Murray is active as the backup.",
+     "source": "ESPN game-day inactives",
+     "url": "https://www.espn.com/nfl/game/_/gameId/401873084",
+     "date": "2026-11-29"
     },
     {
-     "text": "Atlanta ruled out G Matthew Bergeron and WRs Jahan Dotson and Zachariah Branch, and released backup QB Tua Tagovailoa. The line opened Vikings -7.",
-     "source": "NFL.com",
-     "url": "https://www.nfl.com/news/falcons-release-qb-tua-tagovailoa-after-agreement-to-part-ways",
-     "date": "2026-11-28"
+     "text": "Atlanta's inactives include G Matthew Bergeron and WRs Jahan Dotson and Zachariah Branch; it released backup QB Tua Tagovailoa. The line opened Vikings -7.",
+     "source": "ESPN game-day inactives",
+     "url": "https://www.espn.com/nfl/game/_/gameId/401873084",
+     "date": "2026-11-29"
     }
    ],
    "swings": {
     "MIN": "Minnesota's 35-10 loss at San Francisco (Week 11) cut our rating by several points, but the market kept the Vikings near -7 (now -6.5) anyway.",
     "ATL": "Nothing new on Atlanta over its Week 11 bye: the swing comes from Minnesota's 35-10 loss at San Francisco lowering our Vikings rating while the market stayed at Vikings -6.5 to -7."
    },
-   "checked": "2026-11-29T10:41:07-05:00"
+   "checked": "2026-11-29T12:18:52-05:00"
   },
   "2026_12_NE_LAC": {
    "verdict": "explained",
@@ -724,7 +724,7 @@
     "NE": "Drake Maye's fractured fibula (Week 10) is priced by the market but not our ratings, which still carry his games; Herbert's concussion has moved the line 2 pts toward New England.",
     "LAC": "Our rating fell after the 27-24 home loss to the Jets (Nov. 22); the market then flipped from Chargers -3.5 to Patriots -3 once Justin Herbert was ruled out (Nov. 27)."
    },
-   "checked": "2026-11-29T10:41:07-05:00"
+   "checked": "2026-11-29T12:18:52-05:00"
   },
   "2026_12_SEA_SF": {
    "verdict": "explained",
@@ -767,7 +767,7 @@
     "SF": "San Francisco's 35-10 win over Minnesota (Nov. 22) lifted our rating, while the market moved from 49ers -3 to Seahawks -1.5 after Purdy was ruled out and Darnold cleared to start.",
     "SEA": "Sam Darnold returns from his Weeks 9-10 absence and Brock Purdy was ruled out Friday (Nov. 27); the market priced both, but our Seattle rating still carries the Drew Lock games."
    },
-   "checked": "2026-11-29T10:41:07-05:00"
+   "checked": "2026-11-29T12:18:52-05:00"
   },
   "2026_13_KC_LA": {
    "verdict": "explained",

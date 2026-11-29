@@ -1,7 +1,7 @@
-Date: 2026-11-29 10:41
+Date: 2026-11-29 12:22
 Status: pushed
-Week 12 daily run (Sunday slate + LV @ CLE SNF, CAR @ TB MNF); inputs built 2026-11-29 10:19 ET.
-Injury Wire: 29 items on 21 teams (Thursday/Friday teams dropped, games played). Top movers: SF QB Brock Purdy OUT, Mac Jones starts (QB hold); LAC QB Justin Herbert OUT, DJ Uiagalelei's first start (QB hold).
-Research Assistant: 29 teams with rating-watch items; 15 gap games (4 explained, 10 partly, 1 unexplained); all 14 swings covered.
-Full Injury Wire run (wire was 3 days old); re-check of the notes (the 9:43 AM cloud catch-up only touched NE/LAC/SEA/SF/WAS/ARI): every team and game re-stamped, played games dropped, new Week 13 gaps (KC @ LA, MIA @ DEN, DAL @ SEA) added.
-Inactives (about 11:30 AM ET for 1 PM games) came after this run; Minnesota's Kyler Murray is cleared and backs up Kirk Cousins, per Kevin O'Connell.
+Week 12 Sunday pre-kickoff run (evening mode); inputs built 2026-11-29 11:56 ET.
+Injury Wire: 29 items on 21 teams, updated with the 1 PM inactives (ESPN). Top movers: SF QB Brock Purdy OUT, Mac Jones starts, and Schefter says Purdy isn't guaranteed back for Week 13; CIN WR Tee Higgins INACTIVE vs. NO. Also NO OTs Fuaga and Richards both inactive; TEN LT Dan Moore Jr. and JAX C Hainsey active; MIN Kyler Murray active as Cousins' backup.
+Research Assistant: 29 teams with rating-watch items; 14 gap games (5 explained, 8 partly, 1 unexplained); all 10 swings covered. No verdict changed on the inactives.
+Full run on the game-day items (the 10:40 notes were 96 min old): all Week 12 games and the teams playing today/Monday re-checked and re-stamped. Week 13-only teams (KC, LA, DET, CHI, GB, PHI, DAL, BUF, PIT, DEN) keep their 10:43 stamps (not re-checked).
+! 4 PM inactives (NE@LAC, WAS@ARI, SEA@SF) weren't out yet; LV TE Brock Bowers is 'unlikely' for SNF.

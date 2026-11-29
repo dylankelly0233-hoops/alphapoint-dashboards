@@ -1,15 +1,15 @@
 {
  "sport": "nfl",
  "week": 12,
- "generated": "2026-11-29T10:39:12-05:00",
+ "generated": "2026-11-29T12:18:28-05:00",
  "movers": [
   {
    "team": "SF",
    "tag": "QB",
-   "text": "QB Brock Purdy (ankle) is OUT for Seattle on Friday's final injury report after not practicing all week; Mac Jones starts. Shanahan expects Purdy back for Week 13.",
-   "source": "NFL injury report",
-   "url": "https://www.nfl.com/injuries/",
-   "date": "2026-11-27",
+   "text": "QB Brock Purdy (ankle) is OUT vs. Seattle; Mac Jones starts. Adam Schefter reported Sunday that Purdy is 'not guaranteed' to return for Week 13 at the Giants.",
+   "source": "ESPN",
+   "url": "https://www.espn.com/nfl/team/injuries/_/name/sf",
+   "date": "2026-11-29",
    "qb_status": "new_starter"
   },
   {
@@ -40,12 +40,12 @@
    "qb_status": "new_starter"
   },
   {
-   "team": "MIN",
-   "tag": "CLUSTER",
-   "text": "Minnesota ruled out LT Christian Darrisaw (shoulder), WR Jordan Addison (thumb) and CB Isaiah Rodgers for Atlanta; Ryan Van Demark starts at left tackle.",
-   "source": "Vikings.com",
-   "url": "https://www.vikings.com/news/falcons-injury-report-week-12-2026-nfl-season",
-   "date": "2026-11-27"
+   "team": "CIN",
+   "tag": "KEY",
+   "text": "WR Tee Higgins (hamstring) is INACTIVE vs. New Orleans after not practicing all week; G Dalton Risner (knee) is also inactive.",
+   "source": "ESPN",
+   "url": "https://www.espn.com/nfl/story/_/id/50633582/bengals-wr-tee-higgins-inactive-due-hamstring-injury",
+   "date": "2026-11-29"
   }
  ],
  "teams": {
@@ -53,10 +53,10 @@
    {
     "team": "SF",
     "tag": "QB",
-    "text": "QB Brock Purdy (ankle) is OUT for Seattle on Friday's final injury report after not practicing all week; Mac Jones starts. Shanahan expects Purdy back for Week 13.",
-    "source": "NFL injury report",
-    "url": "https://www.nfl.com/injuries/",
-    "date": "2026-11-27",
+    "text": "QB Brock Purdy (ankle) is OUT vs. Seattle; Mac Jones starts. Adam Schefter reported Sunday that Purdy is 'not guaranteed' to return for Week 13 at the Giants.",
+    "source": "ESPN",
+    "url": "https://www.espn.com/nfl/team/injuries/_/name/sf",
+    "date": "2026-11-29",
     "qb_status": "new_starter"
    },
    {
@@ -129,18 +129,18 @@
    {
     "team": "MIN",
     "tag": "CLUSTER",
-    "text": "Minnesota ruled out LT Christian Darrisaw (shoulder), WR Jordan Addison (thumb) and CB Isaiah Rodgers for Atlanta; Ryan Van Demark starts at left tackle.",
-    "source": "Vikings.com",
-    "url": "https://www.vikings.com/news/falcons-injury-report-week-12-2026-nfl-season",
-    "date": "2026-11-27"
+    "text": "Minnesota's inactives vs. Atlanta include LT Christian Darrisaw, WR Jordan Addison, CB Isaiah Rodgers and LB Blake Cashman (back); Ryan Van Demark starts at LT.",
+    "source": "ESPN game-day inactives",
+    "url": "https://www.espn.com/nfl/game/_/gameId/401873084",
+    "date": "2026-11-29"
    },
    {
     "team": "MIN",
     "tag": "QB",
-    "text": "Kirk Cousins starts vs. Atlanta; Kyler Murray (hamstring, out since Week 8) was full Friday, has no game status and will back him up, per Kevin O'Connell.",
-    "source": "NBC Sports",
-    "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-11-27/kyler-murray-will-back-up-cousins-in-week-12",
-    "date": "2026-11-27",
+    "text": "Kirk Cousins starts vs. Atlanta; Kyler Murray (hamstring, out since Week 8) is active as the backup, with Carson Wentz the inactive emergency third QB.",
+    "source": "ESPN game-day inactives",
+    "url": "https://www.espn.com/nfl/game/_/gameId/401873084",
+    "date": "2026-11-29",
     "qb_status": "settled"
    }
   ],
@@ -176,20 +176,20 @@
    {
     "team": "IND",
     "tag": "KEY",
-    "text": "OT Jalen Travis (knee) and CB Charvarius Ward (knee) are out vs. the Giants; OT Bernhard Raimann and CB Sauce Gardner, who missed Week 11, practiced fully with no status.",
-    "source": "NFL injury report",
-    "url": "https://www.nfl.com/injuries/",
-    "date": "2026-11-27"
+    "text": "OT Jalen Travis and CB Charvarius Ward (knees) are inactive vs. the Giants; OT Bernhard Raimann and CB Sauce Gardner, who missed Week 11, aren't on the inactive list.",
+    "source": "ESPN game-day inactives",
+    "url": "https://www.espn.com/nfl/game/_/gameId/401873088",
+    "date": "2026-11-29"
    }
   ],
   "MIA": [
    {
     "team": "MIA",
     "tag": "QB",
-    "text": "QB Malik Willis (groin/core) is on IR; Kyle McCord makes his third straight start vs. the Jets. CB Julius Brents (neck) is out.",
-    "source": "NFL injury report",
-    "url": "https://www.nfl.com/injuries/",
-    "date": "2026-11-27",
+    "text": "QB Malik Willis (groin/core) is on IR; Kyle McCord makes his third straight start vs. the Jets. CB Julius Brents and G Christian Haynes are inactive.",
+    "source": "ESPN game-day inactives",
+    "url": "https://www.espn.com/nfl/game/_/gameId/401873089",
+    "date": "2026-11-29",
     "qb_status": "new_starter"
    }
   ],
@@ -197,20 +197,20 @@
    {
     "team": "NYJ",
     "tag": "RETURNING",
-    "text": "DT T'Vondre Sweat was activated from injured reserve for Miami; DT David Onyemata was also designated to return after full practices.",
-    "source": "New York Jets",
-    "url": "https://www.newyorkjets.com/news/jets-head-to-miami-in-week-12-for-round-2-against-dolphins-11-25-2026",
-    "date": "2026-11-28"
+    "text": "DT T'Vondre Sweat was activated from IR for Miami; DT David Onyemata was downgraded to out. WR Omar Cooper Jr. is inactive.",
+    "source": "ESPN game-day inactives",
+    "url": "https://www.espn.com/nfl/game/_/gameId/401873089",
+    "date": "2026-11-29"
    }
   ],
   "BAL": [
    {
     "team": "BAL",
     "tag": "KEY",
-    "text": "Baltimore ruled out G Vega Ioane (hand), DT Nnamdi Madubuike and S Jaylinn Hawkins at Houston; RB Derrick Henry cleared the concussion protocol and plays.",
-    "source": "Baltimore Ravens",
-    "url": "https://www.baltimoreravens.com/news/marlon-humphrey-returns-to-practice-nnamdi-madubuike-jaylinn-hawkins-calais-campbell",
-    "date": "2026-11-27"
+    "text": "Baltimore's inactives at Houston include G Vega Ioane, DT Nnamdi Madubuike and S Jaylinn Hawkins; RB Derrick Henry cleared the concussion protocol and plays.",
+    "source": "ESPN game-day inactives",
+    "url": "https://www.espn.com/nfl/game/_/gameId/401873085",
+    "date": "2026-11-29"
    },
    {
     "team": "BAL",
@@ -226,70 +226,70 @@
    {
     "team": "HOU",
     "tag": "CLUSTER",
-    "text": "Front seven: DE Danielle Hunter (hamstring) is out vs. Baltimore, LB Azeez Al-Shaair is on IR and DE Chris Braswell is out for the season; G Keylan Rutledge (neck) is out.",
-    "source": "NFL injury report",
-    "url": "https://www.nfl.com/injuries/",
-    "date": "2026-11-27"
+    "text": "Front seven: DE Danielle Hunter (hamstring) is inactive vs. Baltimore, LB Azeez Al-Shaair is on IR and DE Chris Braswell is out for the season; G Keylan Rutledge is inactive.",
+    "source": "ESPN game-day inactives",
+    "url": "https://www.espn.com/nfl/game/_/gameId/401873085",
+    "date": "2026-11-29"
    }
   ],
   "LV": [
    {
     "team": "LV",
     "tag": "KEY",
-    "text": "TE Brock Bowers (ankle), who missed Week 11, is questionable at Cleveland after sitting out Friday's practice; G Jackson Powers-Johnson (Achilles) went on IR.",
-    "source": "ESPN",
-    "url": "https://www.espn.com/nfl/story/_/id/50615482/raiders-brock-bowers-questionable-snf-vs-browns-ankle-injury",
-    "date": "2026-11-27"
+    "text": "TE Brock Bowers (ankle/quad), who missed Week 11, is questionable and 'unlikely' to play at Cleveland, per NFL Network; G Jackson Powers-Johnson (Achilles) went on IR.",
+    "source": "ESPN (Ian Rapoport report)",
+    "url": "https://www.espn.com/nfl/team/injuries/_/name/lv",
+    "date": "2026-11-29"
    }
   ],
   "CLE": [
    {
     "team": "CLE",
     "tag": "KEY",
-    "text": "WR Denzel Boston (quad) is questionable vs. Las Vegas after sitting out practice all week; G Austin Barber (knee) is questionable. S Ronnie Hickman Jr. returns.",
-    "source": "NFL injury report",
-    "url": "https://www.nfl.com/injuries/",
-    "date": "2026-11-27"
+    "text": "WR Denzel Boston (quad) is questionable vs. Las Vegas but a 'long shot' to play, per ESPN's Jeremy Fowler; G Austin Barber (knee) is questionable. S Ronnie Hickman Jr. returns.",
+    "source": "ESPN",
+    "url": "https://www.espn.com/nfl/team/injuries/_/name/cle",
+    "date": "2026-11-29"
    }
   ],
   "NO": [
    {
     "team": "NO",
     "tag": "CLUSTER",
-    "text": "OL: OTs Taliese Fuaga and Asim Richards (knees) are questionable at Cincinnati after missing the last two games; C Erik McCoy is back with no status. TE Juwan Johnson is out.",
-    "source": "NFL injury report",
-    "url": "https://www.nfl.com/injuries/",
-    "date": "2026-11-27"
+    "text": "OL: OTs Taliese Fuaga and Asim Richards (knees) are both INACTIVE at Cincinnati; TE Juwan Johnson is out. TE Noah Fant (calf) is active.",
+    "source": "ESPN game-day inactives",
+    "url": "https://www.espn.com/nfl/game/_/gameId/401873087",
+    "date": "2026-11-29"
    }
   ],
   "CIN": [
    {
     "team": "CIN",
     "tag": "KEY",
-    "text": "WR Tee Higgins (hamstring) is questionable vs. New Orleans after not practicing all week; G Dalton Risner (knee) is out.",
-    "source": "NFL injury report",
-    "url": "https://www.nfl.com/injuries/",
-    "date": "2026-11-27"
+    "text": "WR Tee Higgins (hamstring) is INACTIVE vs. New Orleans after not practicing all week; G Dalton Risner (knee) is also inactive.",
+    "source": "ESPN",
+    "url": "https://www.espn.com/nfl/story/_/id/50633582/bengals-wr-tee-higgins-inactive-due-hamstring-injury",
+    "date": "2026-11-29"
    }
   ],
   "JAX": [
    {
     "team": "JAX",
     "tag": "KEY",
-    "text": "WR Parker Washington (shoulder) is out vs. Tennessee and week to week; C Robert Hainsey (knee) is questionable and RT Anton Harrison is on IR.",
-    "source": "NFL injury report",
-    "url": "https://www.nfl.com/injuries/",
-    "date": "2026-11-27"
+    "text": "WR Parker Washington (shoulder) is inactive vs. Tennessee; C Robert Hainsey (knee) is ACTIVE. RT Anton Harrison is on IR.",
+    "source": "ESPN game-day inactives",
+    "url": "https://www.espn.com/nfl/game/_/gameId/401873090",
+    "date": "2026-11-29"
    }
   ],
   "TEN": [
    {
     "team": "TEN",
     "tag": "CLUSTER",
-    "text": "OL: Peter Skoronski, Jackson Slater and Fernando Carmona are on IR and LT Dan Moore Jr. (knee) is questionable at Jacksonville; CB Cordale Flott (neck) is out.",
-    "source": "NFL injury report",
-    "url": "https://www.nfl.com/injuries/",
-    "date": "2026-11-27"
+    "text": "OL: Peter Skoronski, Jackson Slater and Fernando Carmona are on IR; LT Dan Moore Jr. (knee) is ACTIVE at Jacksonville. CB Cordale Flott (neck) is inactive.",
+    "source": "ESPN game-day inactives",
+    "url": "https://www.espn.com/nfl/game/_/gameId/401873090",
+    "date": "2026-11-29"
    }
   ],
   "WAS": [
@@ -326,10 +326,10 @@
    {
     "team": "NYG",
     "tag": "KEY",
-    "text": "CB Greg Newsome II (high ankle) is on IR and LBs Brian Burns and Tremaine Edmunds are on IR; CB Dru Phillips (neck) is questionable at Indianapolis.",
-    "source": "NFL injury report",
-    "url": "https://www.nfl.com/injuries/",
-    "date": "2026-11-27"
+    "text": "CB Dru Phillips (neck) is inactive at Indianapolis; CB Greg Newsome II and LBs Brian Burns and Tremaine Edmunds are on IR.",
+    "source": "ESPN game-day inactives",
+    "url": "https://www.espn.com/nfl/game/_/gameId/401873088",
+    "date": "2026-11-29"
    }
   ]
  }
