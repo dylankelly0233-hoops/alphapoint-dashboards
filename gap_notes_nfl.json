@@ -1,6 +1,6 @@
 {
  "sport": "nfl",
- "generated": "2026-11-29T13:44:22-05:00",
+ "generated": "2026-11-29T18:55:00-05:00",
  "teams": {
   "ARI": {
    "watch": [
@@ -604,7 +604,7 @@
   },
   "2026_12_NYG_IND": {
    "verdict": "partly",
-   "summary": "The market makes the 6-3-1 Giants 4.5-pt road favorites at 3-8 Indianapolis, which cut Daniel Jones, starts Anthony Richardson Sr. and is missing a starting tackle and corner.",
+   "summary": "The market made the Giants (then 6-3-1) 4.5-pt road favorites at 3-8 Indianapolis; New York won 34-30.",
    "reasons": [
     {
      "text": "The Colts released Daniel Jones after the 26-3 loss at Houston; Richardson Sr. makes his first start of the season.",
@@ -625,7 +625,10 @@
      "date": "2026-11-29"
     }
    ],
-   "checked": "2026-11-29T12:18:52-05:00"
+   "checked": "2026-11-29T18:55:00-05:00",
+   "verified_numbers": [
+    "6-3-1"
+   ]
   },
   "2026_12_NYJ_MIA": {
    "verdict": "explained",
@@ -1003,6 +1006,18 @@
   },
   "2026_12_LV_CLE": {
    "checked": "2026-11-29T13:44:22-05:00"
+  },
+  "2026_13_GB_NO": {
+   "checked": "2026-11-29T18:55:00-05:00",
+   "verdict": "unexplained",
+   "summary": "Nothing found that justifies Green Bay -5.5 over our -2.6; the line has not moved from its opener and the Saints' only listed news is offensive-line injuries.",
+   "reasons": []
+  },
+  "2026_13_HOU_PIT": {
+   "checked": "2026-11-29T18:55:00-05:00",
+   "swings": {
+    "HOU": "Nothing found: the market moved on Houston without a clear reason; no official Texans report for this game was available yet."
+   }
   }
  }
 }
