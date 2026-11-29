@@ -1,106 +1,246 @@
 {
  "sport": "epl",
- "week": 20261125,
- "generated": "2026-11-25T11:44:46-05:00",
+ "week": 20261129,
+ "generated": "2026-11-29T11:50:15-05:00",
  "movers": [
-  {
-   "team": "ARS",
-   "tag": "KEY",
-   "text": "Arsenal goalkeeper David Raya (shoulder, hurt at Newcastle 11/21) needs no surgery but is still a doubt for Man City on 11/29; Arteta said it depends on pain and training. Kepa deputises.",
-   "source": "Sports Mole",
-   "url": "https://www.sportsmole.co.uk/football/arsenal/injury-news/news/mikel-arteta-drops-fresh-david-raya-injury-update-ahead-of-arsenal-vs-man-city-clash_609800.html",
-   "date": "2026-11-25"
-  },
-  {
-   "team": "CHE",
-   "tag": "KEY",
-   "text": "Chelsea striker João Pedro (thigh) is out until about January (Alonso); Reece James (knee) is also out, and Moisés Caicedo went off vs Leeds on 11/21 with a back knock.",
-   "source": "Yahoo Sports",
-   "url": "https://uk.sports.yahoo.com/news/chelsea-injury-moises-caicedo-joao-061519783.html",
-   "date": "2026-11-21"
-  },
   {
    "team": "BRE",
    "tag": "KEY",
-   "text": "Brentford's first-choice striker Igor Thiago is serving a three-game Premier League ban that began vs Everton on 11/23, so he misses the 11/28 trip to Man United (BBC).",
+   "text": "Brentford's first-choice striker Igor Thiago serves the last game of his three-match league ban (began vs Everton 11/23) at home to Arsenal on 12/2.",
    "source": "BBC via Yahoo Sports",
    "url": "https://sports.yahoo.com/articles/andrews-team-news-thiagos-suspension-153425694.html",
    "date": "2026-11-21"
   },
   {
-   "team": "TOT",
-   "tag": "CLUSTER",
-   "text": "Spurs attackers Xavi Simons and Wilson Odobert (knees), Mathys Tel and Mykhailo Mudryk are out; Sandro Tonali (illness) is a doubt.",
-   "source": "Squawka",
-   "url": "https://www.squawka.com/us/news/premier-league/match-preview-sunderland-vs-tottenham-29-11-26-premier-league/",
-   "date": "2026-11-23"
+   "team": "BRE",
+   "tag": "KEY",
+   "text": "Brentford striker Callum Wilson, Thiago's stand-in, went off early in the 2nd half at Man United on 11/28 with a knock; midfielder Yehor Yarmoliuk (knock) missed that game. Andrews: day by day.",
+   "source": "Brentford FC",
+   "url": "https://www.brentfordfc.com/en/news/first-team-keith-andrews-callum-wislon-yehor-yarmoliuk-injury-update",
+   "date": "2026-11-28"
   },
   {
    "team": "SUN",
-   "tag": "CLUSTER",
-   "text": "Sunderland's joint-top scorer Brian Brobbey (thigh) and midfielder Granit Xhaka (calf) are out with no return date; Dan Ballard and Romaine Mundle are out until late December.",
-   "source": "Sunderland AFC",
-   "url": "https://www.safc.com/news/2026/november/19/every-word-le-bris-said-on-brobbey--ahoka-and-villa",
-   "date": "2026-11-19"
+   "tag": "KEY",
+   "text": "Sunderland right-back Thomas Meunier, a regular starter, was sent off (straight red, upgraded by VAR) 12 minutes into the 0-2 loss to Spurs on 11/29 and misses Liverpool on 12/2.",
+   "source": "DaveOCKOP",
+   "url": "https://www.daveockop.com/latest-news/sunderland-suffer-selection-blow-ahead-of-liverpool-clash/",
+   "date": "2026-11-29"
+  },
+  {
+   "team": "CRY",
+   "tag": "RETURNING",
+   "text": "Palace striker Jean-Philippe Mateta has served his three-match ban (red card at Spurs; missed Liverpool, Coventry and Hull) and is available for Chelsea on 12/2.",
+   "source": "Flashscore",
+   "url": "https://www.flashscore.com/news/mateta-to-serve-three-match-ban-after-appeal-against-red-card-was-rejected/neywuHqC/",
+   "date": "2026-11-29"
+  },
+  {
+   "team": "ARS",
+   "tag": "KEY",
+   "text": "Arsenal midfielder Declan Rice (dead leg) missed Man City on 11/29; Arteta expects him back in 'a matter of days', but Brentford on 12/2 is unclear. Raya (shoulder) started in goal.",
+   "source": "Sports Mole",
+   "url": "https://www.sportsmole.co.uk/football/arsenal/news/why-are-rice-cherki-absent-from-arsenal-man-city_610137.html",
+   "date": "2026-11-29"
   }
  ],
  "teams": {
+  "ARS": [
+   {
+    "team": "ARS",
+    "tag": "KEY",
+    "text": "Arsenal midfielder Declan Rice (dead leg) missed Man City on 11/29; Arteta expects him back in 'a matter of days', but Brentford on 12/2 is unclear. Raya (shoulder) started in goal.",
+    "source": "Sports Mole",
+    "url": "https://www.sportsmole.co.uk/football/arsenal/news/why-are-rice-cherki-absent-from-arsenal-man-city_610137.html",
+    "date": "2026-11-29"
+   },
+   {
+    "team": "ARS",
+    "tag": "KEY",
+    "text": "Arsenal winger Bukayo Saka (thigh, about an 8-week injury from late October) is back in training but was not in the squad vs City; midfielder Martín Zubimendi (hamstring) is out.",
+    "source": "Yahoo Sports",
+    "url": "https://sports.yahoo.com/soccer/articles/david-raya-bukayo-saka-return-155429580.html",
+    "date": "2026-11-27"
+   }
+  ],
   "BRE": [
    {
     "team": "BRE",
     "tag": "KEY",
-    "text": "Brentford's first-choice striker Igor Thiago is serving a three-game Premier League ban that began vs Everton on 11/23, so he misses the 11/28 trip to Man United (BBC).",
+    "text": "Brentford's first-choice striker Igor Thiago serves the last game of his three-match league ban (began vs Everton 11/23) at home to Arsenal on 12/2.",
     "source": "BBC via Yahoo Sports",
     "url": "https://sports.yahoo.com/articles/andrews-team-news-thiagos-suspension-153425694.html",
     "date": "2026-11-21"
    },
    {
     "team": "BRE",
+    "tag": "KEY",
+    "text": "Brentford striker Callum Wilson, Thiago's stand-in, went off early in the 2nd half at Man United on 11/28 with a knock; midfielder Yehor Yarmoliuk (knock) missed that game. Andrews: day by day.",
+    "source": "Brentford FC",
+    "url": "https://www.brentfordfc.com/en/news/first-team-keith-andrews-callum-wislon-yehor-yarmoliuk-injury-update",
+    "date": "2026-11-28"
+   },
+   {
+    "team": "BRE",
     "tag": "CLUSTER",
-    "text": "Brentford defenders Nathan Collins (centre-back) and Aaron Hickey (full-back) are out for several weeks, per Keith Andrews; Rico Henry is also out. Lineups confirmed an hour before kickoff.",
-    "source": "Sports Mole",
-    "url": "https://www.sportsmole.co.uk/football/brentford/injury-news/news/andrews-confirms-double-brentford-injury-blow-ahead-of-everton-meeting_609532.html",
-    "date": "2026-11-21"
+    "text": "Brentford defenders Nathan Collins (centre-back), Aaron Hickey and Rico Henry (full-backs) remain sidelined, per Keith Andrews before the Man United trip.",
+    "source": "Brentford FC",
+    "url": "https://www.brentfordfc.com/en/news/first-team-manchester-united-v-brentford-premier-league-28-11-2026-injury-update",
+    "date": "2026-11-26"
+   }
+  ],
+  "SUN": [
+   {
+    "team": "SUN",
+    "tag": "KEY",
+    "text": "Sunderland right-back Thomas Meunier, a regular starter, was sent off (straight red, upgraded by VAR) 12 minutes into the 0-2 loss to Spurs on 11/29 and misses Liverpool on 12/2.",
+    "source": "DaveOCKOP",
+    "url": "https://www.daveockop.com/latest-news/sunderland-suffer-selection-blow-ahead-of-liverpool-clash/",
+    "date": "2026-11-29"
+   },
+   {
+    "team": "SUN",
+    "tag": "CLUSTER",
+    "text": "Sunderland's joint-top scorer Brian Brobbey (thigh) and midfielder Granit Xhaka (calf) are out with no return date; defender Dan Ballard and winger Romaine Mundle are also out.",
+    "source": "Sunderland AFC",
+    "url": "https://www.safc.com/news/2026/november/19/every-word-le-bris-said-on-brobbey--ahoka-and-villa",
+    "date": "2026-11-19"
    }
   ],
   "CHE": [
    {
     "team": "CHE",
     "tag": "KEY",
-    "text": "Chelsea striker João Pedro (thigh) is out until about January (Alonso); Reece James (knee) is also out, and Moisés Caicedo went off vs Leeds on 11/21 with a back knock.",
+    "text": "Chelsea striker João Pedro (thigh) is out until about January, per Xabi Alonso; right-back Reece James (knee) is also out until about January.",
     "source": "Yahoo Sports",
     "url": "https://uk.sports.yahoo.com/news/chelsea-injury-moises-caicedo-joao-061519783.html",
     "date": "2026-11-21"
+   },
+   {
+    "team": "CHE",
+    "tag": "RETURNING",
+    "text": "Chelsea midfielder Moisés Caicedo shook off the back knock from the Leeds game and started the 3-2 loss at Forest on 11/27.",
+    "source": "ESPN",
+    "url": "https://www.espn.com/soccer/match/_/gameId/401879225",
+    "date": "2026-11-27"
    }
   ],
-  "SUN": [
+  "CRY": [
    {
-    "team": "SUN",
-    "tag": "CLUSTER",
-    "text": "Sunderland's joint-top scorer Brian Brobbey (thigh) and midfielder Granit Xhaka (calf) are out with no return date; Dan Ballard and Romaine Mundle are out until late December.",
-    "source": "Sunderland AFC",
-    "url": "https://www.safc.com/news/2026/november/19/every-word-le-bris-said-on-brobbey--ahoka-and-villa",
-    "date": "2026-11-19"
-   }
-  ],
-  "ARS": [
+    "team": "CRY",
+    "tag": "RETURNING",
+    "text": "Palace striker Jean-Philippe Mateta has served his three-match ban (red card at Spurs; missed Liverpool, Coventry and Hull) and is available for Chelsea on 12/2.",
+    "source": "Flashscore",
+    "url": "https://www.flashscore.com/news/mateta-to-serve-three-match-ban-after-appeal-against-red-card-was-rejected/neywuHqC/",
+    "date": "2026-11-29"
+   },
    {
-    "team": "ARS",
+    "team": "CRY",
     "tag": "KEY",
-    "text": "Arsenal goalkeeper David Raya (shoulder, hurt at Newcastle 11/21) needs no surgery but is still a doubt for Man City on 11/29; Arteta said it depends on pain and training. Kepa deputises.",
-    "source": "Sports Mole",
-    "url": "https://www.sportsmole.co.uk/football/arsenal/injury-news/news/mikel-arteta-drops-fresh-david-raya-injury-update-ahead-of-arsenal-vs-man-city-clash_609800.html",
-    "date": "2026-11-25"
+    "text": "Palace winger Ismaïla Sarr (groin) missed the 3-2 loss to Hull on 11/29 with no return date given; Yéremy Pino sat out a suspension in that game.",
+    "source": "Dave.Sport",
+    "url": "https://dave.sport/news/crystal-palace-hull-injury-news-november-2026/",
+    "date": "2026-11-29"
+   }
+  ],
+  "HUL": [
+   {
+    "team": "HUL",
+    "tag": "KEY",
+    "text": "Hull midfielder Tim Iroegbunam has had hamstring surgery; the Premier League's matchweek update puts him out for about three months.",
+    "source": "Dave.Sport",
+    "url": "https://dave.sport/news/crystal-palace-hull-injury-news-november-2026/",
+    "date": "2026-11-29"
+   }
+  ],
+  "EVE": [
+   {
+    "team": "EVE",
+    "tag": "KEY",
+    "text": "Everton captain James Tarkowski (centre-back) is serving a three-match ban for his red card at Brentford on 11/23; he missed the derby and also misses Aston Villa on 12/2.",
+    "source": "Africa Soccer",
+    "url": "https://africasoccer.com/everton-captain-james-tarkowski-suspended-for-liverpool-derby/",
+    "date": "2026-11-28"
+   }
+  ],
+  "BOU": [
+   {
+    "team": "BOU",
+    "tag": "KEY",
+    "text": "Bournemouth winger Justin Kluivert was sent off (second yellow, 90+6') in the 2-1 win at Fulham on 11/29, so he is suspended for Brighton on 12/2.",
+    "source": "ESPN",
+    "url": "https://www.espn.com/soccer/match/_/gameId/401879228",
+    "date": "2026-11-29"
+   }
+  ],
+  "BHA": [
+   {
+    "team": "BHA",
+    "tag": "RETURNING",
+    "text": "Brighton full-back Costinha, suspended for the Newcastle game after his red card at Hull on 11/22, is available again for Bournemouth on 12/2.",
+    "source": "We Are Brighton",
+    "url": "https://www.wearebrighton.com/matchday/match-preview-brighton-look-to-bounce-back-from-hull-assassination-against-newcastle/",
+    "date": "2026-11-29"
+   }
+  ],
+  "FUL": [
+   {
+    "team": "FUL",
+    "tag": "KEY",
+    "text": "Fulham winger Oscar Bobb, a regular starter, has a groin injury that could keep him out for up to 12 games; he missed the Bournemouth game on 11/29.",
+    "source": "Goal",
+    "url": "https://www.goal.com/en/news/huge-blow-fulham-oscar-bobb-miss-festive-period-groin-injury-former-man-city-winger-12-games/bltb687df397fa480cb",
+    "date": "2026-11-28"
+   }
+  ],
+  "LIV": [
+   {
+    "team": "LIV",
+    "tag": "KEY",
+    "text": "Liverpool forward Cody Gakpo (muscle) and midfielder Ryan Gravenberch (no game since late October, still in pain per Iraola) were not in the squad for the Everton derby on 11/29.",
+    "source": "Liverpool FC",
+    "url": "https://www.liverpoolfc.com/news/liverpools-injury-list-suspensions-and-availability",
+    "date": "2026-11-27"
+   }
+  ],
+  "MNC": [
+   {
+    "team": "MNC",
+    "tag": "KEY",
+    "text": "Man City forward Antoine Semenyo (knee) has missed five league games since going off vs Ipswich on 10/17, including Arsenal on 11/29; Maresca says he is very close to a return.",
+    "source": "The False 9",
+    "url": "https://thefalse9.com/2026/11/antoine-semenyo-injury-update-very-close-return-27-november.html",
+    "date": "2026-11-27"
+   }
+  ],
+  "MAN": [
+   {
+    "team": "MAN",
+    "tag": "KEY",
+    "text": "Man United striker Benjamin Šeško (shin) has been out since the autumn and is not expected back until about January; Marcus Rashford (groin) is also out.",
+    "source": "3 Added Minutes",
+    "url": "https://www.3addedminutes.com/sport/football/manchester-united/maguire-rashford-shaw-man-united-injury-list-return-dates-liverpool-9355960",
+    "date": "2026-11-20"
+   }
+  ],
+  "NEW": [
+   {
+    "team": "NEW",
+    "tag": "KEY",
+    "text": "Newcastle midfielder Joelinton (thigh) missed the 1-0 win at Brighton on 11/29 and was not in the squad.",
+    "source": "We Are Brighton",
+    "url": "https://www.wearebrighton.com/matchday/match-preview-brighton-look-to-bounce-back-from-hull-assassination-against-newcastle/",
+    "date": "2026-11-29"
    }
   ],
   "TOT": [
    {
     "team": "TOT",
     "tag": "CLUSTER",
-    "text": "Spurs attackers Xavi Simons and Wilson Odobert (knees), Mathys Tel and Mykhailo Mudryk are out; Sandro Tonali (illness) is a doubt.",
-    "source": "Squawka",
-    "url": "https://www.squawka.com/us/news/premier-league/match-preview-sunderland-vs-tottenham-29-11-26-premier-league/",
-    "date": "2026-11-23"
+    "text": "Spurs attackers Xavi Simons and Wilson Odobert (knees), Mathys Tel and Mykhailo Mudryk were again absent in the 2-0 win at Sunderland on 11/29; Sandro Tonali recovered from illness and started.",
+    "source": "ESPN",
+    "url": "https://www.espn.com/soccer/match/_/gameId/401879224",
+    "date": "2026-11-29"
    }
   ]
  }
