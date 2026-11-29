@@ -1,6 +1,6 @@
 {
  "sport": "cfb",
- "generated": "2026-11-26T09:42:42-05:00",
+ "generated": "2026-11-29T08:46:46-05:00",
  "teams": {
   "San José State": {
    "checked": "2026-11-26T09:42:42-05:00",
@@ -49,7 +49,7 @@
    "watch": []
   },
   "Jacksonville State": {
-   "checked": "2026-11-25T09:48:54-05:00",
+   "checked": "2026-11-29T08:46:46-05:00",
    "watch": []
   },
   "Colorado State": {
@@ -129,19 +129,19 @@
    ]
   },
   "South Alabama": {
-   "checked": "2026-11-25T09:48:54-05:00",
+   "checked": "2026-11-29T08:46:46-05:00",
    "watch": [
     {
      "direction": "too_low",
      "since": "2026-11-07",
-     "text": "QB Bishop Davenport missed 6 games (Sept. 19-Oct. 31) and has started the last 3 since returning Nov. 7 (2-1); the games without him still weigh on our rating.",
+     "text": "QB Bishop Davenport missed 6 games (Sept. 19-Oct. 31) and started the last 4 after returning Nov. 7 (3-1); the games without him still weigh on our rating.",
      "source": "BVM Sports",
      "url": "https://bvmsports.com/2026/11/07/south-alabama-falls-28-26-after-rally-at-louisiana/",
      "date": "2026-11-07"
     }
    ],
    "verified_numbers": [
-    "2-1"
+    "3-1"
    ]
   },
   "App State": {
@@ -153,12 +153,12 @@
    "watch": []
   },
   "Central Michigan": {
-   "checked": "2026-11-25T09:48:54-05:00",
+   "checked": "2026-11-29T08:46:46-05:00",
    "watch": [
     {
      "direction": "too_high",
      "since": "2026-10-24",
-     "text": "Starting QB Angel Flores (concussion, then ankle surgery) is out for the rest of 2026 and has missed the last 4 games; Jadyn Glasser starts. Our rating still carries Flores' earlier starts.",
+     "text": "Starting QB Angel Flores (concussion, then ankle surgery) is out for the rest of 2026 and missed the last 5 games (Oct. 24-Nov. 28); Jadyn Glasser starts. Our rating still carries Flores' starts.",
      "source": "Rotowire",
      "url": "https://web9.rotowire.com/cfootball/player/angel-flores-44530",
      "date": "2026-10-27"
@@ -414,17 +414,8 @@
    ]
   },
   "UTEP": {
-   "checked": "2026-11-25T09:47:48-05:00",
-   "watch": [
-    {
-     "direction": "too_high",
-     "since": "2026-11-08",
-     "text": "Coach Scotty Walden was fired (interim Kyle Beyer); QB EJ Colson has missed the last three games with Raymond Moore III starting, and no return for Northern Illinois has been confirmed.",
-     "source": "Rotowire",
-     "url": "https://www.rotowire.com/cfootball/headlines/ej-colson-injury-will-remain-out-friday-240326",
-     "date": "2026-11-20"
-    }
-   ]
+   "checked": "2026-11-29T08:46:46-05:00",
+   "watch": []
   },
   "Wake Forest": {
    "checked": "2026-11-26T09:41:56-05:00",
@@ -630,27 +621,19 @@
    ]
   },
   "Wyoming": {
-   "checked": "2026-11-25T09:47:29-05:00",
+   "checked": "2026-11-29T08:46:46-05:00",
    "watch": [
     {
      "direction": "too_high",
      "since": "2026-11-15",
-     "text": "QB Tyler Hughes (small right forearm fracture) has missed the last two games; backup Landon Sims went 1-1 and no return has been announced.",
+     "text": "QB Tyler Hughes (small right forearm fracture) missed the last three games (Nov. 15-28); backup Landon Sims went 1-2 and no return has been announced.",
      "source": "Heavy",
      "url": "https://heavy.com/sports/college-football/wyoming-tyler-hughes-injury-update-bad-news-qb-depth-chart/",
      "date": "2026-11-17"
-    },
-    {
-     "direction": "unclear",
-     "since": "2026-11-24",
-     "text": "Head coach Jay Sawvel is serving a self-imposed one-game suspension (recruiting-contact violations); DE coach Brian Hendricks is acting head coach vs UConn.",
-     "source": "SweetwaterNOW",
-     "url": "https://www.sweetwaternow.com/sawvel-suspended-for-wyomings-regular-season-finale/",
-     "date": "2026-11-24"
     }
    ],
    "verified_numbers": [
-    "1-1"
+    "1-2"
    ]
   },
   "UConn": {
@@ -1046,17 +1029,8 @@
    ]
   },
   "Georgia State": {
-   "checked": "2026-11-25T09:46:00-05:00",
-   "watch": [
-    {
-     "direction": "unclear",
-     "since": "2026-10-31",
-     "text": "Starting QB Cameran Brown has missed the last 4 games and is out again for Louisiana, per 247Sports via Rotowire; Ayden Pereira starts.",
-     "source": "Rotowire",
-     "url": "https://www.rotowire.com/cfootball/player/cameran-brown-44855",
-     "date": "2026-11-23"
-    }
-   ]
+   "checked": "2026-11-29T08:46:46-05:00",
+   "watch": []
   },
   "Louisiana": {
    "checked": "2026-11-25T09:46:00-05:00",
@@ -1067,20 +1041,8 @@
    "watch": []
   },
   "Liberty": {
-   "checked": "2026-11-25T09:46:00-05:00",
-   "watch": [
-    {
-     "direction": "too_high",
-     "since": "2026-11-14",
-     "text": "Liberty (10-1) has clinched the CUSA title game vs Jacksonville State next week, so the Missouri State finale carries little at stake; no injuries reported.",
-     "source": "ESPN",
-     "url": "https://www.espn.com/college-football/story/_/id/50512475/conference-title-game-clinching-scenarios-week-12",
-     "date": "2026-11-20"
-    }
-   ],
-   "verified_numbers": [
-    "10-1"
-   ]
+   "checked": "2026-11-29T08:46:46-05:00",
+   "watch": []
   },
   "Stanford": {
    "checked": "2026-11-26T09:41:56-05:00",
@@ -2358,7 +2320,7 @@
    ]
   },
   "401869939": {
-   "checked": "2026-11-25T09:44:43-05:00",
+   "checked": "2026-11-29T08:46:46-05:00",
    "verdict": "partly",
    "summary": "Arkansas State fired Butch Jones and lost 48-3 in its first game under interim Jalen Ortiz, which explains part of the market's smaller number; Troy has its starting QB back.",
    "reasons": [
@@ -2369,7 +2331,7 @@
      "date": "2026-11-18"
     },
     {
-     "text": "Troy QB Goose Crowder missed two games (Oct. 29, Nov. 7) and has started the last two since returning, though Troy lost 45-7 to Georgia Southern on Nov. 21.",
+     "text": "Troy QB Goose Crowder missed two games (Oct. 29, Nov. 7) and started the last three since returning, though Troy lost 45-7 to Georgia Southern on Nov. 21.",
      "source": "ESPN box score",
      "url": "https://www.espn.com/college-football/boxscore/_/gameId/401871100",
      "date": "2026-11-15"
@@ -2379,7 +2341,7 @@
     {
      "team": "Troy",
      "player": "Goose Crowder",
-     "text": "Starting QB back since Nov. 15 after missing two games.",
+     "text": "Starting QB back since Nov. 15 after missing two games (Oct. 29, Nov. 7).",
      "url": "https://www.espn.com/college-football/boxscore/_/gameId/401871100"
     }
    ]
@@ -2460,6 +2422,32 @@
   },
   "401860928": {
    "checked": "2026-11-25T09:44:43-05:00"
+  },
+  "401869535": {
+   "checked": "2026-11-29T08:46:46-05:00",
+   "verdict": "unexplained",
+   "summary": "Nothing found to explain the market's smaller Liberty number: both starting QBs are healthy and no injuries are reported; we have been higher than the market on Liberty in both of its last two games.",
+   "reasons": [
+    {
+     "text": "No injuries reported for either team; QBs Deshawn Purdie (Liberty) and Caden Creel (Jacksonville State) have started every game, and Creel ran for three TDs in the 28-14 win at Delaware.",
+     "source": "ABC News (AP)",
+     "url": "https://abcnews.com/Sports/wireStory/creel-leads-jacksonville-state-delaware-28-14-conference-138506555",
+     "date": "2026-11-28"
+    },
+    {
+     "text": "Liberty went 8-0 in CUSA (303-113); Jacksonville State (9-3) has won 8 of its last 9 and beat Liberty in 2024 and 2025. The line opened Liberty -12.5 and moved to -13.5.",
+     "source": "SportsBettingDime",
+     "url": "https://www.sportsbettingdime.com/news/college-football/jacksonville-state-vs-liberty-opening-odds-cusa-championship-2026/",
+     "date": "2026-11-28"
+    }
+   ],
+   "verified_numbers": [
+    "8-0",
+    "303-113"
+   ],
+   "swings": {
+    "Jacksonville State": "Nothing found on Jacksonville State: the swing comes from its opponent, as we rate Liberty well above the market (10.6 pts higher at Missouri State on Nov. 28), while the Gamecocks' 28-14 win at Delaware was routine."
+   }
   }
  }
 }

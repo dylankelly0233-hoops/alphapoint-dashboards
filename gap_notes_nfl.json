@@ -1,16 +1,17 @@
 {
   "sport": "nfl",
-  "generated": "2026-11-26T10:40:15-05:00",
+  "generated": "2026-11-29T08:44:26-05:00",
   "teams": {
     "ARI": {
+      "checked": "2026-11-29T08:44:26-05:00",
       "watch": [
         {
           "direction": "too_high",
           "since": "2026-11-19",
-          "text": "QB Carson Beck (back spasms) missed Week 11 and did not practice Wednesday; 40-year-old Josh Johnson started the 34-7 loss at Kansas City and is preparing to start again.",
-          "source": "Arizona Sports",
-          "url": "https://arizonasports.com/nfl/arizona-cardinals/cardinals-carson-beck-not-practicing-wednesday-as-back-injury-remains-an-issue",
-          "date": "2026-11-25"
+          "text": "QB Carson Beck (back spasms) is OUT for a second straight game; 40-year-old Josh Johnson starts again. Mike LaFleur said Beck could return Dec. 6 vs. Philadelphia.",
+          "source": "ESPN",
+          "url": "https://www.espn.com/nfl/story/_/id/50612845/cardinals-start-qb-johnson-again-beck-back-spasms-out",
+          "date": "2026-11-27"
         },
         {
           "direction": "unclear",
@@ -20,8 +21,7 @@
           "url": "https://www.espn.com/nfl/story/_/id/50575938/cardinals-fire-defensive-coordinator-nick-rallis-sources-say",
           "date": "2026-11-23"
         }
-      ],
-      "checked": "2026-11-26T10:40:15-05:00"
+      ]
     },
     "ATL": {
       "watch": [],
@@ -100,8 +100,8 @@
       "checked": "2026-11-26T10:40:15-05:00"
     },
     "CLE": {
-      "watch": [],
-      "checked": "2026-11-26T10:40:15-05:00"
+      "checked": "2026-11-29T08:44:26-05:00",
+      "watch": []
     },
     "DAL": {
       "watch": [
@@ -304,19 +304,20 @@
       "checked": "2026-11-26T10:40:15-05:00"
     },
     "LAC": {
+      "checked": "2026-11-29T08:44:26-05:00",
       "watch": [
         {
           "direction": "too_high",
           "since": "2026-11-22",
-          "text": "QB Justin Herbert, in the concussion protocol since the 27-24 loss to the Jets, did not practice Wednesday; DJ Uiagalelei is next up.",
-          "source": "NBC Sports",
-          "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-11-25/justin-herbert-concussion-will-not-practice",
-          "date": "2026-11-25"
+          "text": "QB Justin Herbert (concussion) is OUT vs. New England; DJ Uiagalelei makes his first NFL start. LB Daiyan Henley and RB Keaton Mitchell are also out.",
+          "source": "NFL.com",
+          "url": "https://www.nfl.com/news/chargers-justin-herbert-concussion-out-dj-uiagalelei-first-career-start-patriots",
+          "date": "2026-11-27"
         }
-      ],
-      "checked": "2026-11-26T10:40:15-05:00"
+      ]
     },
     "LV": {
+      "checked": "2026-11-29T08:44:26-05:00",
       "watch": [
         {
           "direction": "unclear",
@@ -329,13 +330,12 @@
         {
           "direction": "too_high",
           "since": "2026-11-22",
-          "text": "TE Brock Bowers (ankle/quad) missed Week 11 and is questionable for Sunday night at Cleveland.",
-          "source": "ESPN injuries",
-          "url": "https://www.espn.com/nfl/injuries",
-          "date": "2026-11-24"
+          "text": "TE Brock Bowers (ankle), who missed Week 11, is questionable after sitting out Friday's practice; G Jackson Powers-Johnson (Achilles) and three DTs are out.",
+          "source": "Raiders.com",
+          "url": "https://www.raiders.com/news/raiders-browns-week-12-injury-report",
+          "date": "2026-11-27"
         }
-      ],
-      "checked": "2026-11-26T10:40:15-05:00"
+      ]
     },
     "MIA": {
       "watch": [
@@ -380,25 +380,33 @@
       "checked": "2026-11-26T10:40:15-05:00"
     },
     "NE": {
+      "checked": "2026-11-29T08:44:26-05:00",
       "watch": [
         {
           "direction": "too_high",
           "since": "2026-11-15",
-          "text": "QB Drake Maye (fractured right fibula, Week 10) is out; Tommy DeVito stays QB1 per Mike Vrabel, but our ratings were built with Maye.",
-          "source": "ESPN",
-          "url": "https://www.espn.com/nfl/story/_/id/50575341/mike-vrabel-patriots-sticking-tommy-devito-qb1",
-          "date": "2026-11-23"
+          "text": "QB Drake Maye (fractured fibula, Week 10) is OUT again; Tommy DeVito starts at the Chargers, and our ratings were built with Maye.",
+          "source": "NFL injury report",
+          "url": "https://www.nfl.com/injuries/league/2026/reg12",
+          "date": "2026-11-27"
+        },
+        {
+          "direction": "too_high",
+          "since": "2026-11-27",
+          "text": "WRs A.J. Brown (hamstring, now on IR) and Romeo Doubs (shoulder) and CB Carlton Davis III (knee) are out vs. the Chargers.",
+          "source": "Patriots.com",
+          "url": "https://www.patriots.com/news/injury-report-analysis-patriots-rule-out-four-players-and-list-four-players-as-questionable-for-week-12-matchup-vs-the-chargers",
+          "date": "2026-11-27"
         },
         {
           "direction": "too_low",
-          "since": "2026-11-23",
-          "text": "G Alijah Vera-Tucker (hamstring) was designated to return from IR Monday.",
-          "source": "ESPN injuries",
-          "url": "https://www.espn.com/nfl/injuries",
-          "date": "2026-11-24"
+          "since": "2026-11-28",
+          "text": "G Alijah Vera-Tucker (hamstring) was activated from injured reserve Saturday after being questionable on Friday's report.",
+          "source": "Patriots.com",
+          "url": "https://www.patriots.com/news/week-12-injury-report-patriots-at-chargers",
+          "date": "2026-11-28"
         }
-      ],
-      "checked": "2026-11-26T10:40:15-05:00"
+      ]
     },
     "NO": {
       "watch": [
@@ -514,46 +522,46 @@
       "checked": "2026-11-26T10:40:15-05:00"
     },
     "SEA": {
+      "checked": "2026-11-29T08:44:26-05:00",
       "watch": [
         {
           "direction": "too_low",
           "since": "2026-11-24",
-          "text": "QB Sam Darnold, who missed Weeks 9-10 (Drew Lock started) before the bye, practiced fully Wednesday and is on track to start at San Francisco.",
-          "source": "Seattle Seahawks",
-          "url": "https://www.seahawks.com/news/week-12-injury-report-seahawks-at-49ers",
-          "date": "2026-11-25"
+          "text": "QB Sam Darnold, who missed Weeks 9-10 (Drew Lock started) before the Week 11 bye, practiced fully all week and has no game status: he starts at San Francisco.",
+          "source": "Field Gulls",
+          "url": "https://www.fieldgulls.com/seattle-seahawks-injury-report/180866/seahawks-49ers-injury-designations-jarran-reed-out-leonard-williams-returns",
+          "date": "2026-11-27"
         },
         {
           "direction": "too_high",
-          "since": "2026-11-25",
-          "text": "RT Abraham Lucas (ankle) and G Quenton Nelson (knee) are ruled out for Sunday at San Francisco.",
-          "source": "NFL.com news roundup",
-          "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-wednesday-nov-25",
-          "date": "2026-11-25"
+          "since": "2026-11-27",
+          "text": "RT Abraham Lucas (ankle), G Quenton Nelson (knee) and NT Jarran Reed (toe) are OUT on the final injury report; DT Leonard Williams and LT Charles Cross return.",
+          "source": "NFL injury report",
+          "url": "https://www.nfl.com/injuries/league/2026/reg12",
+          "date": "2026-11-27"
         }
-      ],
-      "checked": "2026-11-26T10:40:15-05:00"
+      ]
     },
     "SF": {
+      "checked": "2026-11-29T08:44:26-05:00",
       "watch": [
         {
           "direction": "too_high",
           "since": "2026-11-22",
-          "text": "QB Brock Purdy (low ankle sprain) did not practice Wednesday; Kyle Shanahan said there is a 'possibility' he misses Seattle, with Mac Jones next up.",
-          "source": "NFL.com",
-          "url": "https://www.nfl.com/news/brock-purdy-sits-out-practice-ankle-sprain-49ers-seahawks",
-          "date": "2026-11-25"
+          "text": "QB Brock Purdy (ankle sprain) is OUT vs. Seattle on the final injury report; Mac Jones starts. Shanahan expects Purdy back for Week 13 at the Giants.",
+          "source": "49ers.com",
+          "url": "https://www.49ers.com/news/brock-purdy-out-mac-jones-to-start-vs-seahawks-practice-report-seavssf",
+          "date": "2026-11-27"
         },
         {
           "direction": "too_high",
           "since": "2026-11-22",
-          "text": "RT Colton McKivitz fractured and dislocated his ankle vs. Minnesota and is likely out for the season; CB Deommodore Lenoir (foot) is still hurting.",
-          "source": "ESPN injuries",
-          "url": "https://www.espn.com/nfl/injuries",
-          "date": "2026-11-24"
+          "text": "RT Colton McKivitz (fractured, dislocated ankle, Week 11) is on IR; WR Jordan Watkins (groin) is out and WR Mike Evans (Achilles) questionable.",
+          "source": "NFL injury report",
+          "url": "https://www.nfl.com/injuries/league/2026/reg12",
+          "date": "2026-11-27"
         }
-      ],
-      "checked": "2026-11-26T10:40:15-05:00"
+      ]
     },
     "TB": {
       "watch": [
@@ -590,8 +598,8 @@
       "checked": "2026-11-26T10:40:15-05:00"
     },
     "WAS": {
-      "watch": [],
-      "checked": "2026-11-26T10:40:15-05:00"
+      "checked": "2026-11-29T08:44:26-05:00",
+      "watch": []
     }
   },
   "games": {
@@ -843,15 +851,15 @@
       }
     },
     "2026_12_SEA_SF": {
-      "checked": "2026-11-26T10:40:15-05:00",
+      "checked": "2026-11-29T08:44:26-05:00",
       "verdict": "explained",
-      "summary": "The market is 1.5 pts lower on San Francisco than we are: Brock Purdy's ankle makes his start uncertain, Sam Darnold is expected back for Seattle and the 49ers lost RT McKivitz.",
+      "summary": "The market has Seattle favored at San Francisco because Brock Purdy is out (Mac Jones starts) and Sam Darnold is back for the Seahawks.",
       "reasons": [
         {
-          "text": "QB Brock Purdy (low ankle sprain) did not practice Wednesday; Shanahan said there is a 'possibility' he misses this game, with Mac Jones next up.",
-          "source": "NFL.com",
-          "url": "https://www.nfl.com/news/brock-purdy-sits-out-practice-ankle-sprain-49ers-seahawks",
-          "date": "2026-11-25"
+          "text": "QB Brock Purdy (ankle sprain) is OUT on the final injury report; Mac Jones starts. The line has moved from 49ers -3 at the open to Seahawks -1.5.",
+          "source": "49ers.com",
+          "url": "https://www.49ers.com/news/brock-purdy-out-mac-jones-to-start-vs-seahawks-practice-report-seavssf",
+          "date": "2026-11-27"
         },
         {
           "text": "Sam Darnold, who missed Weeks 9-10 before the bye, practiced fully Wednesday and is on track to start; RT McKivitz went on IR for SF.",
@@ -860,10 +868,10 @@
           "date": "2026-11-25"
         },
         {
-          "text": "Seattle ruled out RT Abraham Lucas and G Quenton Nelson for this game.",
-          "source": "NFL.com news roundup",
-          "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-wednesday-nov-25",
-          "date": "2026-11-25"
+          "text": "Seattle ruled out RT Abraham Lucas, G Quenton Nelson and NT Jarran Reed on its final report.",
+          "source": "NFL injury report",
+          "url": "https://www.nfl.com/injuries/league/2026/reg12",
+          "date": "2026-11-27"
         }
       ],
       "returning": [
@@ -881,7 +889,8 @@
         }
       ],
       "swings": {
-        "SF": "San Francisco's 35-10 win over Minnesota (Nov. 22) lifted our rating, while the market fell from 49ers -3 to -2.5 after Purdy's ankle injury with Darnold expected back for Seattle."
+        "SF": "San Francisco's 35-10 win over Minnesota (Nov. 22) lifted our rating, while the market fell from 49ers -3 to -2.5 after Purdy's ankle injury with Darnold expected back for Seattle.",
+        "SEA": "Sam Darnold returns from his Weeks 9-10 absence and Brock Purdy was ruled out Friday (Nov. 27); the market priced both, but our Seattle rating still carries the Drew Lock games."
       }
     },
     "2026_12_LV_CLE": {
@@ -1015,7 +1024,7 @@
       }
     },
     "2026_13_LAC_TB": {
-      "checked": "2026-11-26T10:40:15-05:00",
+      "checked": "2026-11-29T08:44:26-05:00",
       "verdict": "partly",
       "summary": "The market is 2.5 pts less on Tampa Bay than we are; Baker Mayfield is playing through plantar fasciitis and the Bucs' top corners are hurt, while Herbert's status is open.",
       "reasons": [
@@ -1032,14 +1041,15 @@
           "date": "2026-11-24"
         },
         {
-          "text": "Chargers QB Justin Herbert (concussion) did not practice Wednesday; the line opened Bucs -4.5 and is -5.5.",
-          "source": "NBC Sports",
-          "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-11-25/justin-herbert-concussion-will-not-practice",
-          "date": "2026-11-25"
+          "text": "Chargers QB Justin Herbert (concussion) was ruled out for Week 12 and DJ Uiagalelei starts; his status for Tampa is open. The line opened Bucs -4.5 and is -5.5.",
+          "source": "NFL.com",
+          "url": "https://www.nfl.com/news/chargers-justin-herbert-concussion-out-dj-uiagalelei-first-career-start-patriots",
+          "date": "2026-11-27"
         }
       ],
       "swings": {
-        "TB": "Our Chargers rating fell after the 27-24 home loss to the Jets (Nov. 22), lifting our Bucs line; the market has priced Mayfield's foot and the Bucs' corner injuries."
+        "TB": "Our Chargers rating fell after the 27-24 home loss to the Jets (Nov. 22), lifting our Bucs line; the market has priced Mayfield's foot and the Bucs' corner injuries.",
+        "LAC": "Our Chargers rating fell after the 27-24 loss to the Jets (Nov. 22), while the market moved only a point toward Tampa on Herbert's concussion (ruled out for Week 12 on Nov. 27)."
       }
     },
     "2026_13_PHI_ARI": {
