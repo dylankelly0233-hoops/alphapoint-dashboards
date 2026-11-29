@@ -1,6 +1,6 @@
 {
  "sport": "nfl",
- "generated": "2026-11-29T12:18:52-05:00",
+ "generated": "2026-11-29T13:44:22-05:00",
  "teams": {
   "ARI": {
    "watch": [
@@ -127,7 +127,7 @@
      "since": "2026-11-27"
     }
    ],
-   "checked": "2026-11-29T12:18:52-05:00"
+   "checked": "2026-11-29T13:44:22-05:00"
   },
   "DAL": {
    "watch": [
@@ -325,7 +325,7 @@
      "since": "2026-11-22"
     }
    ],
-   "checked": "2026-11-29T12:18:52-05:00"
+   "checked": "2026-11-29T13:44:22-05:00"
   },
   "MIA": {
    "watch": [
@@ -823,7 +823,10 @@
      "date": "2026-11-26"
     }
    ],
-   "checked": "2026-11-29T10:41:07-05:00"
+   "checked": "2026-11-29T13:44:22-05:00",
+   "swings": {
+    "ATL": "Nothing new on Atlanta beyond releasing backup QB Tua Tagovailoa (Nov. 28): last week's gap came from our low Minnesota rating, this week's from our higher Detroit rating."
+   }
   },
   "2026_13_JAX_CHI": {
    "verdict": "partly",
@@ -997,6 +1000,9 @@
     "SEA": "Sam Darnold returns from his Weeks 9-10 absence (cleared Nov. 27); the market priced it, but our Seattle rating still carries the Drew Lock games."
    },
    "checked": "2026-11-29T10:41:07-05:00"
+  },
+  "2026_12_LV_CLE": {
+   "checked": "2026-11-29T13:44:22-05:00"
   }
  }
 }

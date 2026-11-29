@@ -1,6 +1,6 @@
 {
  "sport": "cfb",
- "generated": "2026-11-29T12:44:20-05:00",
+ "generated": "2026-11-29T13:44:22-05:00",
  "teams": {
   "San José State": {
    "checked": "2026-11-26T09:42:42-05:00",
@@ -612,7 +612,7 @@
    "watch": []
   },
   "Toledo": {
-   "checked": "2026-11-25T09:47:29-05:00",
+   "checked": "2026-11-29T13:44:22-05:00",
    "watch": []
   },
   "UNLV": {
@@ -821,15 +821,18 @@
    ]
   },
   "UCLA": {
-   "checked": "2026-11-26T09:41:56-05:00",
+   "checked": "2026-11-29T13:44:22-05:00",
    "watch": [
     {
      "direction": "too_high",
      "since": "2026-11-21",
-     "text": "QB Ty Dieffenbach (hip) was carted off in OT at Michigan Nov. 21 and is questionable for USC on Wednesday's Big Ten availability report; Madden Iamaleava is next, Nico Iamaleava is out for the year.",
-     "source": "On3",
-     "url": "https://on3.com/news/ucla-qb-ty-dieffenbach-questionable-for-usc-game-after-being-carted-off-with-injury",
-     "date": "2026-11-25"
+     "text": "QB Ty Dieffenbach (hip), the backup since Nico Iamaleava's season-ending injury, played through it in the 45-10 loss to USC on Nov. 28 and is not 100% for Indiana.",
+     "source": "CBS Sports",
+     "url": "https://www.cbssports.com/college-football/news/2026-big-ten-championship-game-indiana-ucla/",
+     "date": "2026-11-29",
+     "verified_numbers": [
+      "45-10"
+     ]
     }
    ]
   },
@@ -846,22 +849,33 @@
    "watch": []
   },
   "Indiana": {
-   "checked": "2026-11-26T09:41:56-05:00",
+   "checked": "2026-11-29T13:44:22-05:00",
    "watch": [
+    {
+     "direction": "too_low",
+     "since": "2026-11-28",
+     "text": "QB Josh Hoover (right shoulder) is back as the starter after Grant Wilson started two games; he played well in the 41-14 win over Purdue on Nov. 28.",
+     "source": "CBS Sports",
+     "url": "https://www.cbssports.com/college-football/news/2026-big-ten-championship-game-indiana-ucla/",
+     "date": "2026-11-29",
+     "verified_numbers": [
+      "41-14"
+     ]
+    },
+    {
+     "direction": "too_low",
+     "since": "2026-11-28",
+     "text": "LB Rolijah Hardy returned vs Purdue after missing three games.",
+     "source": "CBS Sports",
+     "url": "https://www.cbssports.com/college-football/news/2026-big-ten-championship-game-indiana-ucla/",
+     "date": "2026-11-29"
+    },
     {
      "direction": "too_high",
      "since": "2026-11-21",
-     "text": "Cignetti said C Bray Lynch (lower leg) 'doesn't look good' for Purdue; G Joe Brunner is out for the year (knee). He is 'optimistic we'll get quite a few guys back this week.'",
+     "text": "G Joe Brunner is out for the year (knee), per coach Curt Cignetti.",
      "source": "The Bloomingtonian",
      "url": "https://bloomingtonian.com/2026/11/23/cignetti-leaves-quarterback-decision-open-as-indiana-prepares-for-purdue/",
-     "date": "2026-11-23"
-    },
-    {
-     "direction": "unclear",
-     "since": "2026-11-14",
-     "text": "QB undecided for Purdue: Grant Wilson started the last two games while Josh Hoover (right shoulder) was hurt; Hoover relieved him at Washington, and both get first-team reps.",
-     "source": "AP",
-     "url": "https://www.wral.com/news/ap/96fa0-cignetti-non-committal-on-staring-qb-against-purdue-but-no-12-indiana-could-be-missing-its-center/",
      "date": "2026-11-23"
     }
    ]
@@ -1139,15 +1153,15 @@
    "watch": []
   },
   "Buffalo": {
-   "checked": "2026-11-25T09:44:43-05:00",
+   "checked": "2026-11-29T13:44:22-05:00",
    "watch": []
   },
   "Georgia Southern": {
-   "checked": "2026-11-25T09:44:43-05:00",
+   "checked": "2026-11-29T13:44:22-05:00",
    "watch": []
   },
   "Louisiana Tech": {
-   "checked": "2026-11-25T09:44:43-05:00",
+   "checked": "2026-11-29T13:44:22-05:00",
    "watch": []
   },
   "Ohio State": {
@@ -2437,6 +2451,93 @@
     "63-0",
     "16-6",
     "two"
+   ]
+  },
+  "401869534": {
+   "checked": "2026-11-29T13:44:22-05:00",
+   "verdict": "partly",
+   "summary": "The Big Ten title game is in Indianapolis, near Bloomington, UCLA's QB is playing hurt after a 45-10 loss to USC and Indiana has Josh Hoover back; that covers part of a very large gap.",
+   "reasons": [
+    {
+     "text": "The game is at Lucas Oil Stadium in Indianapolis on Dec. 5, about 50 miles from Indiana's campus, so it plays closer to an Indiana home game than a neutral one.",
+     "source": "CBS Sports",
+     "url": "https://www.cbssports.com/college-football/news/2026-big-ten-championship-game-indiana-ucla/",
+     "date": "2026-11-29"
+    },
+    {
+     "text": "UCLA's Ty Dieffenbach, the backup since Nico Iamaleava's season-ending injury, played through a hip injury in the 45-10 loss to USC on Nov. 28 and is described as not 100% healthy.",
+     "source": "CBS Sports",
+     "url": "https://www.cbssports.com/college-football/news/2026-big-ten-championship-game-indiana-ucla/",
+     "date": "2026-11-29"
+    },
+    {
+     "text": "Indiana's Josh Hoover returned as the starter after his shoulder injury and played well in the 41-14 win over Purdue; LB Rolijah Hardy also returned after missing three games.",
+     "source": "CBS Sports",
+     "url": "https://www.cbssports.com/college-football/news/2026-big-ten-championship-game-indiana-ucla/",
+     "date": "2026-11-29"
+    }
+   ],
+   "returning": [
+    {
+     "team": "Indiana",
+     "player": "Josh Hoover",
+     "text": "Back as the starting QB vs Purdue on Nov. 28 after Grant Wilson started two games.",
+     "url": "https://www.cbssports.com/college-football/news/2026-big-ten-championship-game-indiana-ucla/"
+    },
+    {
+     "team": "Indiana",
+     "player": "Rolijah Hardy",
+     "text": "LB returned vs Purdue after missing three games.",
+     "url": "https://www.cbssports.com/college-football/news/2026-big-ten-championship-game-indiana-ucla/"
+    }
+   ],
+   "swings": {
+    "Indiana": "UCLA lost 45-10 to USC on Nov. 28 with a hobbled QB, Indiana got Josh Hoover back in a 41-14 win over Purdue, and the title game is in Indianapolis: the market jumped to Indiana -14."
+   },
+   "verified_numbers": [
+    "45-10",
+    "41-14"
+   ]
+  },
+  "401869546": {
+   "checked": "2026-11-29T13:44:22-05:00",
+   "verdict": "unexplained",
+   "summary": "A Sun Belt title rematch six days after Georgia Southern beat Louisiana Tech 41-3 at home; no injury news found, and the market's smaller number looks like a rematch discount rather than news.",
+   "reasons": [
+    {
+     "text": "Georgia Southern beat Louisiana Tech 41-3 on Nov. 28 with a school-record 12 sacks; the title game is back in Statesboro on Friday, Dec. 4.",
+     "source": "ESPN recap",
+     "url": "https://www.espn.com/college-football/recap/_/gameId/401869954",
+     "date": "2026-11-28"
+    },
+    {
+     "text": "The line opened Georgia Southern -3.5 and hasn't moved; no injury or availability news found for either team.",
+     "source": "Sun Belt Conference",
+     "url": "https://sunbeltsports.org/news/2026/11/29/georgia-southern-punches-ticket-to-championship-game-clinches-hosting-rights-in-sun-belt-football-week-13-play.aspx",
+     "date": "2026-11-29"
+    }
+   ],
+   "verified_numbers": [
+    "41-3"
+   ]
+  },
+  "401869536": {
+   "checked": "2026-11-29T13:44:22-05:00",
+   "verdict": "unexplained",
+   "summary": "Nothing found to explain the market's smaller Toledo number for the MAC title game at Ford Field; no injury news for either team.",
+   "reasons": [
+    {
+     "text": "Toledo (10-2) clinched its spot with a 34-31 win at Ohio on Nov. 27; Buffalo (9-3) won 17-9 at Akron. The line opened Toledo -7.5 and hasn't moved.",
+     "source": "ESPN",
+     "url": "https://www.espn.com/college-football/team/schedule/_/id/2649",
+     "date": "2026-11-28"
+    }
+   ],
+   "verified_numbers": [
+    "34-31",
+    "17-9",
+    "10-2",
+    "9-3"
    ]
   }
  }

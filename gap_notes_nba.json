@@ -1,6 +1,6 @@
 {
  "sport": "nba",
- "generated": "2026-11-29T12:44:20-05:00",
+ "generated": "2026-11-29T13:44:22-05:00",
  "teams": {
   "ATL": {
    "checked": "2026-11-29T11:48:02-05:00",
@@ -33,14 +33,14 @@
    ]
   },
   "CLE": {
-   "checked": "2026-11-29T11:48:02-05:00",
+   "checked": "2026-11-29T13:44:22-05:00",
    "watch": [
     {
      "direction": "too_high",
      "since": "2026-11-13",
-     "text": "Evan Mobley (left great toe sprain) has missed seven straight since 11/11 (Cleveland 3-4) and is out vs MIA, with Nae'Qwan Tomlin (back), NBA 11:30 AM ET report.",
+     "text": "Evan Mobley (left great toe sprain) has missed seven straight since 11/11 (Cleveland 3-4) and is out vs MIA, with Nae'Qwan Tomlin, NBA 1:30 PM ET report.",
      "source": "NBA official injury report",
-     "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_11_30AM.pdf",
+     "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_01_30PM.pdf",
      "date": "2026-11-29",
      "verified_numbers": [
       "3-4"
@@ -115,7 +115,7 @@
    ]
   },
   "MIA": {
-   "checked": "2026-11-29T12:44:20-05:00",
+   "checked": "2026-11-29T13:44:22-05:00",
    "watch": []
   },
   "MIN": {
@@ -389,7 +389,7 @@
    }
   },
   "401910059": {
-   "checked": "2026-11-29T11:48:02-05:00",
+   "checked": "2026-11-29T13:44:22-05:00",
    "verdict": "explained",
    "summary": "Stephen Curry is out an eighth straight game with Butler, Moody and Porzingis also gone; our ratings still carry Golden State's games with Curry, which is why we have been higher on the Warriors in all of their last 6.",
    "reasons": [
@@ -419,7 +419,9 @@
      ]
     }
    ],
-   "swings": {}
+   "swings": {
+    "LAC": "The swing comes from the opponent: Golden State is without Curry, Butler, Moody and Porzingis (NBA 1:30 PM ET report), while the Clippers' own list (Beal, Miller out) is unchanged."
+   }
   },
   "401910060": {
    "checked": "2026-11-29T11:48:02-05:00",
@@ -484,7 +486,7 @@
    "swings": {}
   },
   "401910054": {
-   "checked": "2026-11-29T12:44:20-05:00",
+   "checked": "2026-11-29T13:44:22-05:00",
    "swings": {
     "MIA": "Last game at New York (Nov 27) the market moved from Knicks -4.5 to -2.5 toward Miami (no injury reason found; Miami won 108-105) while our line held; tonight's Cleveland -1.5 hasn't moved, so the gap closed back."
    },
