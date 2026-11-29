@@ -1,6 +1,6 @@
 {
  "sport": "nhl",
- "generated": "2026-11-26T11:42:58-05:00",
+ "generated": "2026-11-29T08:46:54-05:00",
  "teams": {
   "OTT": {
    "checked": "2026-11-25T17:42:56-05:00",
@@ -37,15 +37,18 @@
    ]
   },
   "LA": {
-   "checked": "2026-11-23T17:43:18-05:00",
+   "checked": "2026-11-29T08:46:54-05:00",
    "watch": [
     {
      "direction": "too_low",
      "since": "2026-11-23",
-     "text": "LW Artemi Panarin (personal, missed 4 games) is projected back on the top line and PP1 at Montreal; D Erik Gustafsson is on IR and out.",
-     "source": "Daily Faceoff",
-     "url": "https://www.dailyfaceoff.com/teams/los-angeles-kings/line-combinations",
-     "date": "2026-11-23"
+     "text": "LW Artemi Panarin (personal) returned Nov 24 at Montreal after missing 4 games (Nov 15-22) and has played all three games since; our rating still carries those games.",
+     "source": "ESPN",
+     "url": "https://www.espn.com/nhl/team/schedule/_/name/la",
+     "date": "2026-11-29",
+     "verified_numbers": [
+      "4"
+     ]
     }
    ]
   },
@@ -157,15 +160,23 @@
    ]
   },
   "MIN": {
-   "checked": "2026-11-26T11:42:58-05:00",
+   "checked": "2026-11-29T08:46:54-05:00",
    "watch": [
     {
      "direction": "too_high",
+     "since": "2026-11-19",
+     "text": "No. 1 D Quinn Hughes (upper body, IR) has missed four games since Nov 19; he travels on the road trip but is uncertain for Sunday at Chicago, expected back at Anaheim or LA if not (Michael Russo).",
+     "source": "Yahoo Sports",
+     "url": "https://sports.yahoo.com/nhl/articles/wild-good-news-quinn-hughes-025614424.html",
+     "date": "2026-11-28"
+    },
+    {
+     "direction": "too_high",
      "since": "2026-11-23",
-     "text": "No. 1 D Quinn Hughes (upper body, IR) is doubtful Friday vs Colorado per Michael Russo of The Athletic; D Olli Maatta is also on IR.",
+     "text": "D Olli Maatta (upper body) is on IR, though expected to travel on the three-game trip.",
      "source": "ESPN NHL injuries",
      "url": "https://www.espn.com/nhl/injuries",
-     "date": "2026-11-26"
+     "date": "2026-11-28"
     }
    ]
   },
@@ -239,15 +250,23 @@
    ]
   },
   "BOS": {
-   "checked": "2026-11-25T17:42:56-05:00",
+   "checked": "2026-11-29T08:46:54-05:00",
    "watch": [
     {
      "direction": "too_high",
-     "since": "2026-11-24",
-     "text": "C James Hagens (back) is on injured reserve, in a non-contact sweater at Tuesday's practice.",
-     "source": "ESPN NHL injuries",
-     "url": "https://www.espn.com/nhl/injuries",
-     "date": "2026-11-25"
+     "since": "2026-11-27",
+     "text": "Captain David Pastrnak (lower body, left Friday's loss to Toronto in the first period) is out vs Vancouver on Sunday, per coach Marco Sturm; he will be reassessed Monday.",
+     "source": "Boston.com",
+     "url": "https://www.boston.com/sports/boston-bruins/2026/11/28/boston-bruins-injury-update-nhl-hockey-david-pastrnak-james-hagens/",
+     "date": "2026-11-28"
+    },
+    {
+     "direction": "too_low",
+     "since": "2026-11-28",
+     "text": "C James Hagens (back, IR) was a full participant in Saturday's practice and has a 'good chance' to return Sunday, per Sturm; Michael DiPietro is expected in goal.",
+     "source": "Boston.com",
+     "url": "https://www.boston.com/sports/boston-bruins/2026/11/28/boston-bruins-injury-update-nhl-hockey-david-pastrnak-james-hagens/",
+     "date": "2026-11-28"
     }
    ]
   },
@@ -364,15 +383,23 @@
    ]
   },
   "VAN": {
-   "checked": "2026-11-25T17:42:56-05:00",
+   "checked": "2026-11-29T08:46:54-05:00",
    "watch": [
     {
      "direction": "too_high",
-     "since": "2026-11-23",
-     "text": "C Elias Pettersson (upper body) is ruled out for the rest of the road trip, including tonight at DET, and is expected out until at least early December.",
-     "source": "CBS Sports",
-     "url": "https://www.cbssports.com/fantasy/hockey/news/canucks-elias-pettersson-ruled-out-for-remainder-of-road-trip/",
-     "date": "2026-11-25"
+     "since": "2026-11-21",
+     "text": "C Elias Pettersson (upper body) was placed on IR Saturday after missing the last four games and is expected out until at least early December; C Filip Chytil is day-to-day.",
+     "source": "ESPN NHL injuries",
+     "url": "https://www.espn.com/nhl/injuries",
+     "date": "2026-11-28"
+    },
+    {
+     "direction": "too_high",
+     "since": "2026-11-21",
+     "text": "RW Brendan Gallagher (lower body) is on IR, and No. 1 G Thatcher Demko (hip) is still out, hoped back before Christmas.",
+     "source": "ESPN NHL injuries",
+     "url": "https://www.espn.com/nhl/injuries",
+     "date": "2026-11-28"
     }
    ]
   },
@@ -410,6 +437,27 @@
      "verified_numbers": [
       "6-0"
      ]
+    }
+   ]
+  },
+  "CHI": {
+   "checked": "2026-11-29T08:46:54-05:00",
+   "watch": [
+    {
+     "direction": "too_high",
+     "since": "2026-11-17",
+     "text": "Captain Connor Bedard (right shoulder, hurt on a faceoff vs Toronto on Nov 17) had surgery and is expected to miss about four months; he has missed the last five games.",
+     "source": "ESPN NHL injuries",
+     "url": "https://www.espn.com/nhl/injuries",
+     "date": "2026-11-24"
+    },
+    {
+     "direction": "too_high",
+     "since": "2026-11-25",
+     "text": "Patrick Kane (lower body, blocked shot at Seattle) is on IR and out vs Minnesota and Winnipeg, with Dec 3 the best case; Tyler Bertuzzi (illness) and Jordan Greenway are game-time calls.",
+     "source": "Yahoo Sports",
+     "url": "https://sports.yahoo.com/nhl/articles/kane-ir-blackhawks-must-win-160000296.html",
+     "date": "2026-11-28"
     }
    ]
   }
@@ -463,12 +511,12 @@
    ]
   },
   "401892780": {
-   "checked": "2026-11-24T18:42:22-05:00",
+   "checked": "2026-11-29T08:46:54-05:00",
    "verdict": "partly",
    "summary": "Zach Hyman is ruled out tonight and Devon Levi is confirmed in Edmonton's net (Carter Hart likely for Vegas), which covers part of the gap; the rest is our rating split, not news.",
    "reasons": [
     {
-     "text": "Hyman (migraine) won't play vs Vegas, per Oilers play-by-play announcer Jack Michaels; Nugent-Hopkins was expected back after missing four games.",
+     "text": "Hyman (migraine) won't play vs Vegas, per Oilers play-by-play announcer Jack Michaels; Nugent-Hopkins was expected back after missing five games.",
      "source": "ESPN",
      "url": "https://www.espn.com/nhl/injuries",
      "date": "2026-11-24"
