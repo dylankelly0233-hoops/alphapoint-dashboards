@@ -1,6 +1,6 @@
 {
  "sport": "cbb",
- "generated": "2026-11-29T13:44:22-05:00",
+ "generated": "2026-11-29T14:55:00-05:00",
  "teams": {
   "Dayton": {
    "checked": "2026-11-29T11:48:59-05:00",
@@ -264,7 +264,7 @@
    "checked": "2026-11-25T19:43:26-05:00"
   },
   "Stanford": {
-   "checked": "2026-11-29T11:48:59-05:00",
+   "checked": "2026-11-29T14:55:00-05:00",
    "watch": []
   },
   "St. Bonaventure": {
@@ -630,7 +630,7 @@
    "checked": "2026-11-26T09:52:00-05:00"
   },
   "Portland": {
-   "checked": "2026-11-29T11:48:59-05:00",
+   "checked": "2026-11-29T14:55:00-05:00",
    "watch": [
     {
      "direction": "too_high",
@@ -643,7 +643,7 @@
    ]
   },
   "Boise State": {
-   "checked": "2026-11-29T11:48:59-05:00",
+   "checked": "2026-11-29T14:55:00-05:00",
    "watch": []
   },
   "Eastern Washington": {
@@ -663,7 +663,7 @@
    "watch": []
   },
   "North Dakota State": {
-   "checked": "2026-11-29T11:48:59-05:00",
+   "checked": "2026-11-29T14:55:00-05:00",
    "watch": [
     {
      "direction": "too_high",
@@ -685,6 +685,14 @@
   },
   "UL Monroe": {
    "checked": "2026-11-29T11:48:59-05:00",
+   "watch": []
+  },
+  "Wichita State": {
+   "checked": "2026-11-29T14:55:00-05:00",
+   "watch": []
+  },
+  "Southeast Missouri State": {
+   "checked": "2026-11-29T14:55:00-05:00",
    "watch": []
   }
  },
@@ -1551,7 +1559,7 @@
    ]
   },
   "401925831": {
-   "checked": "2026-11-29T11:48:59-05:00",
+   "checked": "2026-11-29T14:55:00-05:00",
    "verdict": "unexplained",
    "summary": "Neutral-site finale of the Snake River Invitational in Idaho Falls, an in-state crowd for Boise State. That favors our side, not the market's, so the gap is unexplained; we've been higher on Boise State in 5 of its last 6 with no reason found.",
    "reasons": [
@@ -1593,7 +1601,29 @@
    "checked": "2026-11-29T11:48:59-05:00"
   },
   "401917552": {
-   "checked": "2026-11-29T11:48:59-05:00"
+   "checked": "2026-11-29T14:55:00-05:00"
+  },
+  "401919034": {
+   "checked": "2026-11-29T14:55:00-05:00",
+   "verdict": "unexplained",
+   "summary": "We have Wichita State by 27.5 against a market of 19.5 and found no injury or news that explains the market's lower number.",
+   "reasons": [
+    {
+     "text": "No availability report or injury news found for either team; the line has not moved from its 19.5 opener. SEMO has lost three of its last four, including 91-83 at Kansas City on Nov 28.",
+     "source": "ESPN schedule",
+     "url": "https://www.espn.com/mens-college-basketball/team/schedule/_/id/2546",
+     "date": "2026-11-29"
+    }
+   ],
+   "swings": {
+    "Wichita State": "Wichita State won 73-71 at Kentucky on Nov 28, which our rating counts as a strong result; no injury or lineup news found, and the market line has not moved from 19.5.",
+    "Southeast Missouri State": "Nothing found: SEMO lost 91-83 at Kansas City on Nov 28 and 80-75 to Purdue Fort Wayne at home on Nov 25; no lineup news turned up."
+   },
+   "verified_numbers": [
+    "73-71",
+    "91-83",
+    "80-75"
+   ]
   }
  }
 }
