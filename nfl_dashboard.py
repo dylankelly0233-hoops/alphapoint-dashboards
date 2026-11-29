@@ -621,7 +621,7 @@ def generate_html(power, vals, sched, week, info):
         cards = ''.join(game_html(r) for r in order.itertuples())
         note = ('' if wi == 0 else
                 '<p class="hint wknote">Next week: lines are early and ratings will move after this week\'s games. '
-                'The Injury Wire and Kalshi markets cover this week only.</p>')
+                'The Injury Wire covers this week only.</p>')
         panes.append((f'Week {wk}', 'this week' if wi == 0 else 'next week',
                       note + (f'<div class="games">{cards}</div>' if cards else '<p class="hint">No games found for this week.</p>')))
     ex.write_spots('nfl', spots)
@@ -673,7 +673,7 @@ def generate_html(power, vals, sched, week, info):
         title='AlphaPoint NFL Dashboard', league='NFL', headline='NFL Power & Value',
         meta_items=[('Season', SEASON), ('Week', week), ('Updated', datetime.now().strftime('%b %d, %I:%M %p'))],
         tabs=[('power', 'Power Ratings', power_html), ('featured', 'Featured', featured_html), ('value', 'Value Metrics', value_html),
-              ('sched', 'Games', sched_html), ('markets', 'Markets', markets_html),
+              ('sched', 'Games', sched_html),
               ('futures', 'Futures', info['futures']), ('injuries', 'Injury Wire', injury_html)],
         footer='AlphaPoint Sports · Data: nflverse · Not financial or gambling advice',
         extra=ex.team_modal(teams) + mu.templates(panels))

@@ -29,6 +29,9 @@ from scipy.stats import norm
 import dashboard_theme as theme
 
 KALSHI_BASE = 'https://api.elections.kalshi.com/trade-api/v2'
+# Off since 2026-11-29 (Dylan): Kalshi publishes no terms for showing its data on another site. The functions below
+# return nothing while this is False; exchange prices can come back licensed through The Odds API (us_ex region).
+KALSHI_ON = False
 DEPTH_CENTS = 0.03          # "near the top of the book" = within 3¢ of the best bid
 THIN_SPREAD = 0.08          # bid/ask wider than this = thin market (shown muted)
 
@@ -88,6 +91,8 @@ def _markets(**params):
 # GAME WINNER (moneyline)
 # ==========================================
 def kalshi_games(series, name_to_key, wanted_pairs):
+    if not KALSHI_ON:
+        return {}, []
     """
     Game-winner markets for the games we show.
     Returns ({frozenset pair: {'event': event ticker, team: {mid, wide, volume, chg24}}}, unmatched labels).
@@ -132,6 +137,8 @@ def kalshi_view(game, home, away):
 # SPREAD MARKET AT THE POSTED NUMBER
 # ==========================================
 def kalshi_spread(winner_event, spread_series, name_to_key, fav, fav_points):
+    if not KALSHI_ON:
+        return None
     """
     The Kalshi spread market for `fav` closest to the posted number (fav_points > 0, e.g. 3.5 for −3.5).
     Ties go to the shorter number. Returns dict(points, p_cover, depth_fav, depth_dog, volume, thin) or None.

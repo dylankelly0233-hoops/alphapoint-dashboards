@@ -219,9 +219,8 @@ GUIDE_STEPS = [
      'Game card · Confidence row'),
     ('Read the line movement',
      "If the market has moved toward our number since it opened, others see it too. If it moved away, the market likely "
-     "knows something: injury news, weather, sharp money. The Markets tab adds Kalshi prices and how much money sits on "
-     "each side.",
-     'Game card · Line row · Markets tab'),
+     "knows something: injury news, weather, sharp money."
+     'Game card · Line row'),
     ("Look for what the numbers can't see",
      "Ratings react slowly to news and don't see styles. Open the Matchup panel (does one team's strength hit the "
      "other's weakness?), check the Injury Wire (a missing quarterback or star can explain the whole edge), "
@@ -853,8 +852,6 @@ INFO = [
         ('Team pages', 'Click any team name for its rating trend, value metrics, and game log with results against the spread.'),
         ('Biggest movers', 'The teams whose composite rating changed most over about the last week.'),
         ('Data strip', 'The top of each Power tab shows how current every data source is; anything out of date turns amber.'),
-        ('Markets', 'Kalshi exchange data per game: win probability from the game-winner market, and liquidity — dollars '
-                    'resting near the current price on each side — from the Kalshi spread market closest to the posted line.'),
         ('Injury Wire', 'Only injury news that can move a line: starting QB changes, clusters of starters out in one unit, key '
                         'starters, and players returning. Curated once a day.'),
     ]),
@@ -904,8 +901,8 @@ INFO = [
                 'final numbers; game projections start before Opening Day.'),
     ]),
     ('How the site updates', [
-        ('Every hour', 'From 7 AM to 1 AM ET the site rebuilds automatically every hour, refreshing lines, Kalshi '
-                       'markets, scores, ratings and value metrics. Check the Updated time at the top of each page, and the '
+        ('Every hour', 'From 7 AM to 1 AM ET the site rebuilds automatically every hour, refreshing lines, '
+                       'scores, ratings and value metrics. Check the Updated time at the top of each page, and the '
                        'data strip on each Power tab, for how current every number is.'),
         ('Once a day', 'The Injury Wire is curated once a day, and college basketball gets a second, later check before '
                        'tip-off.'),

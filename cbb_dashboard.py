@@ -811,9 +811,9 @@ def generate_html(power, metrics, days, info):
         meta_items=[('Season', f'{SEASON - 1}-{str(SEASON)[2:]}'), ('Updated', datetime.now().strftime('%b %d, %I:%M %p'))],
         tabs=[('power', 'Power Ratings', power_html), ('featured', 'Featured', featured_html), ('value', 'Value Metrics', value_html),
               ('games', 'Games', games_html),
-              ('markets', 'Markets', markets_html), ('injuries', 'Injury Wire', injury_html)],
+              ('injuries', 'Injury Wire', injury_html)],
         footer='AlphaPoint Sports · Data: collegebasketballdata.com, '
-               'Kalshi · Not financial or gambling advice',
+               'Not financial or gambling advice',
         extra=ex.team_modal(teams) + mu.templates(panels))
     theme.write_outputs(page, HTML_OUTPUT, SHARE_OUTPUT, 'CBB_NO_BROWSER')
 

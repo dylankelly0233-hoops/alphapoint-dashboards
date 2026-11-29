@@ -60,6 +60,9 @@ def _mid(m):
 
 def kalshi(sport):
     """{'wins': {team: {strike: price}}, 'playoff': {team: price}, 'champ': {team: price}}."""
+    import markets
+    if not markets.KALSHI_ON:                       # off since 2026-11-29 (see markets.KALSHI_ON)
+        return {'wins': {}, 'playoff': {}, 'champ': {}}
     c = CFG[sport]
     al = lambda code: c['alias'].get(code, code)
     out = {'wins': {}, 'playoff': {}, 'champ': {}}
@@ -191,6 +194,8 @@ def tab_html(sport, sim, km, name, records, logo=lambda t: ''):
     """Futures tab: one row per team — record, projected wins, win-total line, playoffs, title."""
     import dashboard_theme as theme
     W = sim.attrs['wins']
+    if not any(km.values()):
+        return _tab_ours(sport, sim, name, records)
     rows = []
     for r in sim.sort_values('champ', ascending=False).itertuples():
         strikes = km['wins'].get(r.team, {})
@@ -222,6 +227,29 @@ def tab_html(sport, sim, km, name, records, logo=lambda t: ''):
                 + 'Kalshi = midpoint of the bid and ask (* = wide market, bid and ask 10¢+ apart). <b>Gap</b> = ours minus '
                   'Kalshi’s; 5 points or more either way is colored. Research on where our ratings and the futures market '
                   'disagree: it is only as good as the ratings, and futures prices include a fee.'))
+
+
+def _tab_ours(sport, sim, name, records):
+    """Futures tab with our numbers only (no market prices available to show)."""
+    import dashboard_theme as theme
+    rows = []
+    for r in sim.sort_values('champ', ascending=False).itertuples():
+        rows.append(f'<tr><td class="l"><b>{theme.esc(name(r.team) or r.team)}</b> '
+                    f'<span class="muted">{theme.esc(records.get(r.team, ""))}</span></td>'
+                    f'<td data-v="{r.wins:.2f}">{r.wins:.1f}</td><td data-v="{r.playoff:.3f}">{r.playoff:.0%}</td>'
+                    f'<td data-v="{r.champ:.3f}">{r.champ:.1%}</td></tr>')
+    title = 'Super Bowl' if sport == 'nfl' else 'Title'
+    heads = [('Team', 'l'), ('Proj. wins', ''), ('Playoffs', ''), (title, '')]
+    return (f'<div class="sechead"><h2>Futures</h2><span class="hint">{SIMS:,} simulated seasons with our power ratings'
+            f'</span></div>' + theme.table(f'futures-{sport}', heads, ''.join(rows))
+            + theme.method_note(
+                f'<b>Proj. wins</b>: average wins over {SIMS:,} simulated seasons. Games already played count as they '
+                f'happened; each remaining game is drawn around our projected line (rating gap plus home edge) with the '
+                f'usual spread of results, and each simulated season also moves every team’s rating by a random amount, '
+                f'since our ratings are estimates. <b>Playoffs</b> and <b>{title}</b> play out the real format '
+                + ('(4 division winners and 3 wild cards per conference, top seed bye, higher seed hosts). '
+                   if sport == 'nfl' else '(play-in for seeds 7-10, best-of-7 series with home court). ')
+                + 'Research only: it is only as good as the ratings.'))
 
 
 def nba_schedule(vm, hours=12):

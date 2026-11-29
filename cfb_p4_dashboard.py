@@ -836,7 +836,7 @@ def generate_html(p4, vals, sched, week, season_type, info):
         cards = ''.join(game_html(r, last) for r in order.itertuples())
         note = ('' if wi == 0 else
                 '<p class="hint wknote">Next week: lines are early and ratings will move after this week\'s games. '
-                'The Injury Wire and Kalshi markets cover this week only.</p>')
+                'The Injury Wire covers this week only.</p>')
         panes.append((f'Week {wk}', 'this week' if wi == 0 else 'next week',
                       note + (f'<div class="games">{cards}</div>' if cards else '<p class="hint">No games found for this week.</p>')))
     ex.write_spots('cfb', spots)
@@ -898,7 +898,7 @@ def generate_html(p4, vals, sched, week, season_type, info):
         title='AlphaPoint CFB Dashboard', league='CFB', headline='CFB Power & Value',
         meta_items=[('Season', YEAR), ('Week', week), ('Updated', datetime.now().strftime('%b %d, %I:%M %p'))],
         tabs=[('power', 'Power Ratings', power_html), ('featured', 'Featured', featured_html), ('value', 'Value Metrics', value_html),
-              ('sched', 'Games', sched_html), ('markets', 'Markets', markets_html),
+              ('sched', 'Games', sched_html),
               ('injuries', 'Injury Wire', injury_html)],
         footer='AlphaPoint Sports · Data: collegefootballdata.com · '
                'Not financial or gambling advice',
