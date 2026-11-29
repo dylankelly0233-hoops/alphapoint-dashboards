@@ -1,6 +1,6 @@
 {
  "sport": "nhl",
- "generated": "2026-11-29T08:46:54-05:00",
+ "generated": "2026-11-29T11:49:00-05:00",
  "teams": {
   "OTT": {
    "checked": "2026-11-25T17:42:56-05:00",
@@ -160,23 +160,29 @@
    ]
   },
   "MIN": {
-   "checked": "2026-11-29T08:46:54-05:00",
+   "checked": "2026-11-29T11:49:00-05:00",
    "watch": [
     {
      "direction": "too_high",
-     "since": "2026-11-19",
-     "text": "No. 1 D Quinn Hughes (upper body, IR) has missed four games since Nov 19; he travels on the road trip but is uncertain for Sunday at Chicago, expected back at Anaheim or LA if not (Michael Russo).",
-     "source": "Yahoo Sports",
-     "url": "https://sports.yahoo.com/nhl/articles/wild-good-news-quinn-hughes-025614424.html",
-     "date": "2026-11-28"
+     "since": "2026-11-21",
+     "text": "No. 1 D Quinn Hughes (IR, hurt Nov 19 at Calgary) has missed four games; he skated Saturday and traveled, but coach John Hynes is unsure he plays today in Chicago. The plan is for him to play on the trip.",
+     "source": "Hockey.com",
+     "url": "https://www.hockey.com/news/wild-expect-quinn-hughes-back-on-three-game-road-trip-cfuzwz",
+     "date": "2026-11-29",
+     "verified_numbers": [
+      "four"
+     ]
     },
     {
      "direction": "too_high",
-     "since": "2026-11-23",
-     "text": "D Olli Maatta (upper body) is on IR, though expected to travel on the three-game trip.",
-     "source": "ESPN NHL injuries",
-     "url": "https://www.espn.com/nhl/injuries",
-     "date": "2026-11-28"
+     "since": "2026-11-21",
+     "text": "D Olli Maatta (upper body, IR) has missed six straight games; he practiced Saturday and is traveling on the three-game road trip.",
+     "source": "NHL.com preview",
+     "url": "https://www.nhl.com/news/minnesota-wild-chicago-blackhawks-game-preview-november-29-2026",
+     "date": "2026-11-29",
+     "verified_numbers": [
+      "six"
+     ]
     }
    ]
   },
@@ -250,23 +256,26 @@
    ]
   },
   "BOS": {
-   "checked": "2026-11-29T08:46:54-05:00",
+   "checked": "2026-11-29T11:49:00-05:00",
    "watch": [
     {
      "direction": "too_high",
      "since": "2026-11-27",
-     "text": "Captain David Pastrnak (lower body, left Friday's loss to Toronto in the first period) is out vs Vancouver on Sunday, per coach Marco Sturm; he will be reassessed Monday.",
-     "source": "Boston.com",
-     "url": "https://www.boston.com/sports/boston-bruins/2026/11/28/boston-bruins-injury-update-nhl-hockey-david-pastrnak-james-hagens/",
-     "date": "2026-11-28"
+     "text": "Captain David Pastrnak (lower body, noncontact injury in Friday's 3-1 loss to Toronto) will not play vs Vancouver today and is day-to-day.",
+     "source": "NHL.com preview",
+     "url": "https://www.nhl.com/news/vancouver-canucks-boston-bruins-game-preview-november-29-2026",
+     "date": "2026-11-29"
     },
     {
      "direction": "too_low",
-     "since": "2026-11-28",
-     "text": "C James Hagens (back, IR) was a full participant in Saturday's practice and has a 'good chance' to return Sunday, per Sturm; Michael DiPietro is expected in goal.",
-     "source": "Boston.com",
-     "url": "https://www.boston.com/sports/boston-bruins/2026/11/28/boston-bruins-injury-update-nhl-hockey-david-pastrnak-james-hagens/",
-     "date": "2026-11-28"
+     "since": "2026-11-08",
+     "text": "C James Hagens (back) is likely to return today vs Vancouver after missing eight games, projected on the second line; our rating still carries those games.",
+     "source": "NHL.com preview",
+     "url": "https://www.nhl.com/news/vancouver-canucks-boston-bruins-game-preview-november-29-2026",
+     "date": "2026-11-29",
+     "verified_numbers": [
+      "eight"
+     ]
     }
    ]
   },
@@ -383,23 +392,26 @@
    ]
   },
   "VAN": {
-   "checked": "2026-11-29T08:46:54-05:00",
+   "checked": "2026-11-29T11:49:00-05:00",
    "watch": [
     {
      "direction": "too_high",
      "since": "2026-11-21",
-     "text": "C Elias Pettersson (upper body) was placed on IR Saturday after missing the last four games and is expected out until at least early December; C Filip Chytil is day-to-day.",
-     "source": "ESPN NHL injuries",
-     "url": "https://www.espn.com/nhl/injuries",
-     "date": "2026-11-28"
+     "text": "C Elias Pettersson (upper body) (IR) has missed four games and misses a fifth today in Boston; C Filip Chytil is questionable after leaving Friday's 5-2 loss at Philadelphia.",
+     "source": "NHL.com preview",
+     "url": "https://www.nhl.com/news/vancouver-canucks-boston-bruins-game-preview-november-29-2026",
+     "date": "2026-11-29",
+     "verified_numbers": [
+      "four"
+     ]
     },
     {
      "direction": "too_high",
      "since": "2026-11-21",
-     "text": "RW Brendan Gallagher (lower body) is on IR, and No. 1 G Thatcher Demko (hip) is still out, hoped back before Christmas.",
-     "source": "ESPN NHL injuries",
-     "url": "https://www.espn.com/nhl/injuries",
-     "date": "2026-11-28"
+     "text": "RW Brendan Gallagher (lower body) and No. 1 G Thatcher Demko (hip) remain on the injured list for today's game in Boston.",
+     "source": "NHL.com preview",
+     "url": "https://www.nhl.com/news/vancouver-canucks-boston-bruins-game-preview-november-29-2026",
+     "date": "2026-11-29"
     }
    ]
   },
@@ -441,314 +453,48 @@
    ]
   },
   "CHI": {
-   "checked": "2026-11-29T08:46:54-05:00",
+   "checked": "2026-11-29T11:49:00-05:00",
    "watch": [
     {
      "direction": "too_high",
      "since": "2026-11-17",
-     "text": "Captain Connor Bedard (right shoulder, hurt on a faceoff vs Toronto on Nov 17) had surgery and is expected to miss about four months; he has missed the last five games.",
-     "source": "ESPN NHL injuries",
-     "url": "https://www.espn.com/nhl/injuries",
-     "date": "2026-11-24"
+     "text": "Captain Connor Bedard (shoulder surgery, about four months) has missed the last five games since he was hurt Nov 17 vs Toronto; our ratings carry only those games without him.",
+     "source": "NHL.com preview",
+     "url": "https://www.nhl.com/news/minnesota-wild-chicago-blackhawks-game-preview-november-29-2026",
+     "date": "2026-11-29",
+     "verified_numbers": [
+      "five"
+     ]
     },
     {
      "direction": "too_high",
      "since": "2026-11-25",
-     "text": "Patrick Kane (lower body, blocked shot at Seattle) is on IR and out vs Minnesota and Winnipeg, with Dec 3 the best case; Tyler Bertuzzi (illness) and Jordan Greenway are game-time calls.",
-     "source": "Yahoo Sports",
-     "url": "https://sports.yahoo.com/nhl/articles/kane-ir-blackhawks-must-win-160000296.html",
-     "date": "2026-11-28"
+     "text": "RW Patrick Kane (blocked shot in the Nov 25 3-1 win over Seattle, IR) misses a second straight game today and is out at least through the next game at Winnipeg; D Bowen Byram is also out.",
+     "source": "ESPN NHL injuries",
+     "url": "https://www.espn.com/nhl/injuries",
+     "date": "2026-11-27"
+    },
+    {
+     "direction": "too_low",
+     "since": "2026-11-29",
+     "text": "LW Tyler Bertuzzi (illness) could return today after missing two games, and D Wyatt Kaiser is back from a three-game suspension.",
+     "source": "NHL.com preview",
+     "url": "https://www.nhl.com/news/minnesota-wild-chicago-blackhawks-game-preview-november-29-2026",
+     "date": "2026-11-29",
+     "verified_numbers": [
+      "two",
+      "three-game"
+     ]
     }
    ]
   }
  },
  "games": {
-  "401892775": {
-   "checked": "2026-11-23T17:43:18-05:00",
-   "verdict": "partly",
-   "summary": "Ottawa is missing three forwards (Eklund, Foegele, Burakovsky), which covers some of the gap; Linus Ullmark (.937, 11-1-0) was first off at the morning skate and starts.",
-   "reasons": [
-    {
-     "text": "Senators forwards William Eklund, Warren Foegele and Andre Burakovsky are out.",
-     "source": "Bleacher Nation",
-     "url": "https://bleachernation.com/picks/2026/11/22/senators-vs-flames-how-to-watch-odds-picks-predictions-3",
-     "date": "2026-11-22"
-    },
-    {
-     "text": "Linus Ullmark was first off the ice at Monday's morning skate and is starting against Calgary.",
-     "source": "CBS Sports",
-     "url": "https://www.cbssports.com/fantasy/hockey/news/senators-linus-ullmark-starting-against-calgary-600825/",
-     "date": "2026-11-23"
-    }
-   ],
-   "verified_numbers": [
-    "11-1"
-   ]
+  "401892823": {
+   "checked": "2026-11-29T11:49:00-05:00"
   },
-  "401892779": {
-   "checked": "2026-11-23T20:42:33-05:00",
-   "verdict": "partly",
-   "summary": "The Wild are without No. 1 D Quinn Hughes (now on injured reserve) and start Filip Gustavsson in his season debut, which our ratings don't see; that covers part of the gap between our 67% and the market's 62% on Minnesota.",
-   "reasons": [
-    {
-     "text": "Quinn Hughes (upper body, hurt at Calgary) was placed on injured reserve on 11/23 and misses tonight at SJ; ESPN lists 11/27 as his earliest return.",
-     "source": "ESPN",
-     "url": "https://www.espn.com/nhl/team/injuries/_/name/min",
-     "date": "2026-11-23"
-    },
-    {
-     "text": "Confirmed starters: Filip Gustavsson makes his season debut for Minnesota (Joe Smith); Yaroslav Askarov starts for San Jose (Max Miller).",
-     "source": "Daily Faceoff",
-     "url": "https://www.dailyfaceoff.com/starting-goalies/2026-11-23",
-     "date": "2026-11-23"
-    },
-    {
-     "text": "Moneyline opened at about Wild -1.0 goals and has drifted toward the Sharks, consistent with the Hughes news.",
-     "source": "Field Level Media",
-     "url": "https://fieldlevelmedia.com/news/wild-kaprizov-put-franchise-point-streaks-on-line-vs-sharks/",
-     "date": "2026-11-23"
-    }
-   ]
-  },
-  "401892780": {
-   "checked": "2026-11-29T08:46:54-05:00",
-   "verdict": "partly",
-   "summary": "Zach Hyman is ruled out tonight and Devon Levi is confirmed in Edmonton's net (Carter Hart likely for Vegas), which covers part of the gap; the rest is our rating split, not news.",
-   "reasons": [
-    {
-     "text": "Hyman (migraine) won't play vs Vegas, per Oilers play-by-play announcer Jack Michaels; Nugent-Hopkins was expected back after missing five games.",
-     "source": "ESPN",
-     "url": "https://www.espn.com/nhl/injuries",
-     "date": "2026-11-24"
-    },
-    {
-     "text": "Devon Levi is confirmed to start for Edmonton; Carter Hart is the likely Vegas starter.",
-     "source": "Daily Faceoff",
-     "url": "https://www.dailyfaceoff.com/starting-goalies/2026-11-24",
-     "date": "2026-11-24"
-    }
-   ],
-   "returning": []
-  },
-  "401892774": {
-   "checked": "2026-11-23T17:43:18-05:00"
-  },
-  "401892773": {
-   "checked": "2026-11-23T17:43:18-05:00"
-  },
-  "401892776": {
-   "checked": "2026-11-23T17:43:18-05:00"
-  },
-  "401892777": {
-   "checked": "2026-11-23T17:43:18-05:00"
-  },
-  "401892778": {
-   "checked": "2026-11-23T19:42:09-05:00"
-  },
-  "401892791": {
-   "checked": "2026-11-25T18:43:10-05:00",
-   "verdict": "partly",
-   "summary": "Quinn Hughes (IR) is still out for Minnesota, which accounts for part of the gap, but Utah is short Schmaltz, Marino and Schmidt too, so the market's 59% looks cautious.",
-   "reasons": [
-    {
-     "text": "No. 1 D Quinn Hughes went on IR Nov. 23 and is expected to miss Wednesday vs. Utah; John Hynes hopes for more on him Wednesday (Friedman: not believed serious).",
-     "source": "Pro Hockey Rumors",
-     "url": "https://www.prohockeyrumors.com/2026/11/wilds-quinn-hughes-leaves-road-trip-due-to-injury.html",
-     "date": "2026-11-22"
-    },
-    {
-     "text": "Utah has Nick Schmaltz, John Marino and Nate Schmidt on IR and Michael Carcone out, which cuts against the market's lean.",
-     "source": "ESPN",
-     "url": "https://www.espn.com/nhl/game/_/gameId/401892791",
-     "date": "2026-11-24"
-    }
-   ]
-  },
-  "401892784": {
-   "checked": "2026-11-25T17:42:56-05:00",
-   "verdict": "explained",
-   "summary": "Florida's captain Aleksander Barkov and Brad Marchand, out nearly all season, return tonight vs Ottawa (team announcement Wednesday morning); our ratings are built without them, which explains the market's lean to Florida.",
-   "reasons": [
-    {
-     "text": "The Panthers said Wednesday morning that Barkov and Marchand are returning from knee injuries vs Ottawa.",
-     "source": "ESPN",
-     "url": "https://www.espn.com/nhl/story/_/id/50594065/aleksander-barkov-brad-marchand-returning-vs-senators",
-     "date": "2026-11-25"
-    },
-    {
-     "text": "Paul Maurice called Barkov's return Wednesday vs. Ottawa realistic and Marchand possible; Florida put Cole Reinhardt on waivers to make room. Both have knee injuries from early October.",
-     "source": "Yahoo Sports",
-     "url": "https://sports.yahoo.com/articles/panthers-place-cole-reinhardt-nhl-193354501.html",
-     "date": "2026-11-22"
-    },
-    {
-     "text": "Ottawa is still without forwards William Eklund, Warren Foegele and Andre Burakovsky (IR) and Hayden Hodgson.",
-     "source": "ESPN",
-     "url": "https://www.espn.com/nhl/game/_/gameId/401892784",
-     "date": "2026-11-24"
-    }
-   ],
-   "returning": [
-    {
-     "team": "FLA",
-     "player": "Aleksander Barkov",
-     "text": "First game since Oct. 1 (knee).",
-     "url": "https://www.espn.com/nhl/story/_/id/50594065/aleksander-barkov-brad-marchand-returning-vs-senators"
-    },
-    {
-     "team": "FLA",
-     "player": "Brad Marchand",
-     "text": "Back from a knee injury.",
-     "url": "https://www.espn.com/nhl/story/_/id/50594065/aleksander-barkov-brad-marchand-returning-vs-senators"
-    }
-   ]
-  },
-  "401892782": {
-   "checked": "2026-11-25T17:42:56-05:00",
-   "verdict": "partly",
-   "summary": "The Rangers have lost four forwards and a defenseman to injury since Nov 20, which our ratings barely see; that covers part of the gap to the Sabres' -135 price.",
-   "reasons": [
-    {
-     "text": "Rangers out: Bjorkstrand and D Alberts Smits (IR Nov 21, to late Jan), Joe Veleno (IR Nov 20) and Pavel Dorofeyev (IR Nov 24); only one game since, a 5-2 home loss to Carolina Nov 22.",
-     "source": "ESPN NHL injuries",
-     "url": "https://www.espn.com/nhl/injuries",
-     "date": "2026-11-25"
-    },
-    {
-     "text": "Shesterkin is out for the season (knee); Joonas Korpisalo is confirmed in the Rangers' net tonight and Luukkonen is the likely starter for Buffalo.",
-     "source": "Daily Faceoff",
-     "url": "https://www.dailyfaceoff.com/starting-goalies",
-     "date": "2026-11-25"
-    },
-    {
-     "text": "Buffalo returns home after a five-game trip (2-3, wins at WSH and TB) and lists D Mattias Samuelsson and C Tyson Kozak day-to-day.",
-     "source": "ESPN game page",
-     "url": "https://www.espn.com/nhl/game/_/gameId/401892782",
-     "date": "2026-11-25"
-    }
-   ],
-   "verified_numbers": [
-    "2-3"
-   ]
-  },
-  "401892793": {
-   "checked": "2026-11-25T20:42:53-05:00",
-   "verdict": "partly",
-   "summary": "Anaheim is without two top-six forwards (Carlsson, Sennecke), which our ratings don't see; San Jose's own absences offset some of that.",
-   "reasons": [
-    {
-     "text": "Leo Carlsson (upper body) is ruled out vs San Jose; coach Joel Quenneville doesn't expect a long absence.",
-     "source": "Rotowire",
-     "url": "https://rotowire.com/hockey/headlines/leo-carlsson-injury-ruled-out-again-wednesday-601059",
-     "date": "2026-11-25"
-    },
-    {
-     "text": "Beckett Sennecke, Ryan Poehling and A.J. Greer are on IR for Anaheim; San Jose is without D Jacob Trouba and F Kiefer Sherwood (IR).",
-     "source": "ESPN",
-     "url": "https://www.espn.com/nhl/game/_/gameId/401892793",
-     "date": "2026-11-25"
-    },
-    {
-     "text": "Confirmed starters: Alex Nedeljkovic (.902) for San Jose instead of Askarov, Laurent Brossoit (.867) for Anaheim instead of Dostal (.857).",
-     "source": "Daily Faceoff starting goalies",
-     "url": "https://www.dailyfaceoff.com/starting-goalies",
-     "date": "2026-11-25"
-    }
-   ]
-  },
-  "401892781": {
-   "checked": "2026-11-25T17:42:56-05:00"
-  },
-  "401892783": {
-   "checked": "2026-11-25T17:42:56-05:00"
-  },
-  "401892785": {
-   "checked": "2026-11-25T17:42:56-05:00"
-  },
-  "401892786": {
-   "checked": "2026-11-25T17:42:56-05:00"
-  },
-  "401892787": {
-   "checked": "2026-11-25T17:42:56-05:00"
-  },
-  "401892788": {
-   "checked": "2026-11-25T17:42:56-05:00"
-  },
-  "401892789": {
-   "checked": "2026-11-25T17:42:56-05:00"
-  },
-  "401892790": {
-   "checked": "2026-11-25T18:43:10-05:00"
-  },
-  "401892792": {
-   "checked": "2026-11-25T19:43:26-05:00"
-  },
-  "401892798": {
-   "checked": "2026-11-26T11:42:58-05:00",
-   "verdict": "partly",
-   "summary": "St. Louis is short four regulars (McMichael and Carlo on IR, Buchnevich and Snuggerud day-to-day), which covers part of why the market makes Dallas the favorite.",
-   "reasons": [
-    {
-     "text": "Connor McMichael and D Brandon Carlo went on IR Nov 24; Pavel Buchnevich and Jimmy Snuggerud missed Wednesday's 3-2 loss at the Islanders and are day-to-day.",
-     "source": "ESPN NHL injuries",
-     "url": "https://www.espn.com/nhl/injuries",
-     "date": "2026-11-26"
-    },
-    {
-     "text": "Dallas is without C Matt Duchene (core surgery, about three months), D Lian Bichsel and D Kyle Capobianco, all on IR; our ratings already carry most of those games.",
-     "source": "ESPN NHL injuries",
-     "url": "https://www.espn.com/nhl/injuries",
-     "date": "2026-11-26"
-    }
-   ],
-   "verified_numbers": [
-    "3-2"
-   ]
-  },
-  "401892803": {
-   "checked": "2026-11-26T11:42:58-05:00",
-   "verdict": "partly",
-   "summary": "Minnesota will likely be without No. 1 D Quinn Hughes and Colorado has Cale Makar back, both pushing the market's way, but MacKinnon's long absence cuts the other way.",
-   "reasons": [
-    {
-     "text": "Quinn Hughes (upper body, IR since Nov 23) is doubtful for Friday vs Colorado, expected to join the road trip that starts Sunday in Chicago, per Michael Russo of The Athletic.",
-     "source": "ESPN NHL injuries",
-     "url": "https://www.espn.com/nhl/injuries",
-     "date": "2026-11-26"
-    },
-    {
-     "text": "D Cale Makar returned from a three-game absence in Wednesday's 6-0 win over Montreal; our ratings still carry the games he missed.",
-     "source": "ESPN",
-     "url": "https://www.espn.com/nhl/story/_/id/50596079/avalanche-defenseman-cale-makar-returns-3-game-absence",
-     "date": "2026-11-25"
-    },
-    {
-     "text": "C Nathan MacKinnon is out about 12 weeks (lower body), which our ratings only partly reflect, so that leans toward our Wild number.",
-     "source": "Colorado Hockey Now via ESPN",
-     "url": "https://www.espn.com/nhl/injuries",
-     "date": "2026-11-21"
-    }
-   ],
-   "returning": [
-    {
-     "team": "COL",
-     "player": "Cale Makar",
-     "text": "Back from a three-game absence on Nov 25 vs Montreal.",
-     "url": "https://www.espn.com/nhl/story/_/id/50596079/avalanche-defenseman-cale-makar-returns-3-game-absence"
-    }
-   ],
-   "verified_numbers": [
-    "6-0"
-   ],
-   "swings": {
-    "COL": "Cale Makar returned Nov 25 (6-0 win over Montreal) after missing three games; the market prices him back, our ratings still carry his absence, and Minnesota's Quinn Hughes is doubtful."
-   }
-  },
-  "401892809": {
-   "checked": "2026-11-26T11:42:58-05:00",
-   "swings": {
-    "EDM": "Nothing firm found: Zach Hyman (missed the Nov 24 loss at Vegas) is day-to-day and may return at home, and Seattle is without Jared McCann and Jake O'Brien, so the market leans further to Edmonton."
-   }
+  "401892824": {
+   "checked": "2026-11-29T11:49:00-05:00"
   }
  }
 }

@@ -1,158 +1,232 @@
 {
  "sport": "nhl",
- "week": 20261125,
- "generated": "2026-11-25T11:44:28-05:00",
+ "week": 20261129,
+ "generated": "2026-11-29T11:47:00-05:00",
  "movers": [
-  {
-   "team": "FLA",
-   "tag": "RETURNING",
-   "text": "Captain Aleksander Barkov (knee, out since Oct. 1) and Brad Marchand (knee) are returning vs OTT tonight, the Panthers said Wednesday morning.",
-   "source": "ESPN",
-   "url": "https://www.espn.com/nhl/story/_/id/50594065/aleksander-barkov-brad-marchand-returning-vs-senators",
-   "date": "2026-11-25"
-  },
-  {
-   "team": "COL",
-   "tag": "RETURNING",
-   "text": "D Cale Makar (22.4 TOI, lower body, out since 11/12) practiced fully and hopes to return vs MTL tonight, decision after the morning skate; C Nathan MacKinnon is out about 12 weeks.",
-   "source": "Sports Illustrated",
-   "url": "https://www.si.com/nhl/avalanche/onsi/news/avalanche-get-positive-cale-makar-injury-update-canadiens-game",
-   "date": "2026-11-25"
-  },
-  {
-   "team": "CHI",
-   "tag": "CLUSTER",
-   "text": "C Connor Bedard (20.1 TOI) had shoulder surgery and is out about four months, the Blackhawks said 11/24; D Wyatt Kaiser (19.3) is serving a 3-game suspension and D Bowen Byram is out.",
-   "source": "ESPN",
-   "url": "https://www.espn.com/nhl/injuries",
-   "date": "2026-11-24"
-  },
   {
    "team": "MIN",
    "tag": "KEY",
-   "text": "No. 1 D Quinn Hughes (27.8 TOI, upper body) is on injured reserve (placed 11/23) and expected to miss Wednesday vs UTAH.",
-   "source": "ESPN",
-   "url": "https://www.espn.com/nhl/injuries",
-   "date": "2026-11-23"
+   "text": "No. 1 D Quinn Hughes (27.8 TOI, IR) has missed 4 games; he skated Saturday and made the trip, but coach John Hynes is not sure he plays today at Chicago.",
+   "source": "NHL.com preview",
+   "url": "https://www.nhl.com/news/minnesota-wild-chicago-blackhawks-game-preview-november-29-2026",
+   "date": "2026-11-29"
+  },
+  {
+   "team": "BOS",
+   "tag": "KEY",
+   "text": "RW David Pastrnak (19.5 TOI, lower body) will not play vs VAN today and is day-to-day after a noncontact injury in Friday's 3-1 loss to Toronto.",
+   "source": "NHL.com preview",
+   "url": "https://www.nhl.com/news/vancouver-canucks-boston-bruins-game-preview-november-29-2026",
+   "date": "2026-11-29"
   },
   {
    "team": "VAN",
    "tag": "KEY",
-   "text": "C Elias Pettersson (18.7 TOI, upper body) is ruled out for the rest of the road trip, including tonight at DET, and is expected out until at least early December.",
-   "source": "CBS Sports",
-   "url": "https://www.cbssports.com/fantasy/hockey/news/canucks-elias-pettersson-ruled-out-for-remainder-of-road-trip/",
-   "date": "2026-11-25"
+   "text": "C Elias Pettersson (20.7 TOI, upper body) is on IR retroactive to Nov 19 and misses a 5th straight game at BOS; C Filip Chytil (18.4) is questionable after leaving Friday's loss at PHI.",
+   "source": "NHL.com preview",
+   "url": "https://www.nhl.com/news/vancouver-canucks-boston-bruins-game-preview-november-29-2026",
+   "date": "2026-11-29"
+  },
+  {
+   "team": "CHI",
+   "tag": "CLUSTER",
+   "text": "Out today vs MIN: C Connor Bedard (shoulder surgery, ~4 months), RW Patrick Kane (IR, blocked shot Nov 25) and D Bowen Byram; LW Jordan Greenway is a game-time call.",
+   "source": "NHL.com preview",
+   "url": "https://www.nhl.com/news/minnesota-wild-chicago-blackhawks-game-preview-november-29-2026",
+   "date": "2026-11-29"
+  },
+  {
+   "team": "COL",
+   "tag": "KEY",
+   "text": "C Nathan MacKinnon (lower body) went on IR Saturday after missing 6 straight games and isn't expected back before February; C Martin Necas (19.6 TOI) is day-to-day, out the last 2.",
+   "source": "ESPN",
+   "url": "https://www.espn.com/nhl/injuries",
+   "date": "2026-11-29"
   }
  ],
  "teams": {
-  "CHI": [
-   {
-    "team": "CHI",
-    "tag": "CLUSTER",
-    "text": "C Connor Bedard (20.1 TOI) had shoulder surgery and is out about four months, the Blackhawks said 11/24; D Wyatt Kaiser (19.3) is serving a 3-game suspension and D Bowen Byram is out.",
-    "source": "ESPN",
-    "url": "https://www.espn.com/nhl/injuries",
-    "date": "2026-11-24"
-   }
-  ],
   "MIN": [
    {
     "team": "MIN",
     "tag": "KEY",
-    "text": "No. 1 D Quinn Hughes (27.8 TOI, upper body) is on injured reserve (placed 11/23) and expected to miss Wednesday vs UTAH.",
-    "source": "ESPN",
-    "url": "https://www.espn.com/nhl/injuries",
-    "date": "2026-11-23"
-   }
-  ],
-  "STL": [
+    "text": "No. 1 D Quinn Hughes (27.8 TOI, IR) has missed 4 games; he skated Saturday and made the trip, but coach John Hynes is not sure he plays today at Chicago.",
+    "source": "NHL.com preview",
+    "url": "https://www.nhl.com/news/minnesota-wild-chicago-blackhawks-game-preview-november-29-2026",
+    "date": "2026-11-29"
+   },
    {
-    "team": "STL",
-    "tag": "CLUSTER",
-    "text": "St. Louis: Connor McMichael (15.5 TOI) isn't expected to play at NYI on 11/25 (NHL.com); Jimmy Snuggerud is questionable, and Brandon Carlo and Pavel Buchnevich are day-to-day.",
-    "source": "ESPN",
-    "url": "https://www.espn.com/nhl/injuries",
-    "date": "2026-11-24"
-   }
-  ],
-  "NYI": [
-   {
-    "team": "NYI",
-    "tag": "CLUSTER",
-    "text": "Islanders D Ryan Pulock (17.6 TOI, shoulder) is out 1-2 weeks (Newsday, 11/24); D Alexander Romanov and F Kyle Palmieri are on injured reserve.",
-    "source": "ESPN",
-    "url": "https://www.espn.com/nhl/injuries",
-    "date": "2026-11-24"
-   }
-  ],
-  "SJ": [
-   {
-    "team": "SJ",
+    "team": "MIN",
     "tag": "KEY",
-    "text": "D Jacob Trouba (22.1 TOI) is listed out; Kiefer Sherwood (upper body) went on injured reserve 11/23.",
-    "source": "ESPN",
-    "url": "https://www.espn.com/nhl/injuries",
-    "date": "2026-11-23"
+    "text": "D Olli Maatta (19.3 TOI, upper body, IR) has missed 6 straight games; he practiced Saturday and travels on the 3-game road trip.",
+    "source": "NHL.com preview",
+    "url": "https://www.nhl.com/news/minnesota-wild-chicago-blackhawks-game-preview-november-29-2026",
+    "date": "2026-11-29"
    }
   ],
-  "ANA": [
+  "CHI": [
    {
-    "team": "ANA",
+    "team": "CHI",
     "tag": "CLUSTER",
-    "text": "Anaheim's RW Beckett Sennecke (20.3 TOI, upper body) is on IR since 11/21 and C Leo Carlsson (19.8) is day-to-day; Ryan Poehling (knee) has resumed skating.",
-    "source": "ESPN",
-    "url": "https://www.espn.com/nhl/injuries",
-    "date": "2026-11-24"
-   }
-  ],
-  "WPG": [
+    "text": "Out today vs MIN: C Connor Bedard (shoulder surgery, ~4 months), RW Patrick Kane (IR, blocked shot Nov 25) and D Bowen Byram; LW Jordan Greenway is a game-time call.",
+    "source": "NHL.com preview",
+    "url": "https://www.nhl.com/news/minnesota-wild-chicago-blackhawks-game-preview-november-29-2026",
+    "date": "2026-11-29"
+   },
    {
-    "team": "WPG",
-    "tag": "KEY",
-    "text": "D Dylan DeMelo (19.4 TOI, lower body) is expected to be out 4-6 weeks from 11/19.",
-    "source": "ESPN",
-    "url": "https://www.espn.com/nhl/injuries",
-    "date": "2026-11-19"
-   }
-  ],
-  "LA": [
-   {
-    "team": "LA",
-    "tag": "KEY",
-    "text": "D Erik Gustafsson (19.7 TOI, upper body) was placed on injured reserve 11/23 (NHL media site).",
-    "source": "ESPN",
-    "url": "https://www.espn.com/nhl/injuries",
-    "date": "2026-11-23"
-   }
-  ],
-  "COL": [
-   {
-    "team": "COL",
+    "team": "CHI",
     "tag": "RETURNING",
-    "text": "D Cale Makar (22.4 TOI, lower body, out since 11/12) practiced fully and hopes to return vs MTL tonight, decision after the morning skate; C Nathan MacKinnon is out about 12 weeks.",
-    "source": "Sports Illustrated",
-    "url": "https://www.si.com/nhl/avalanche/onsi/news/avalanche-get-positive-cale-makar-injury-update-canadiens-game",
-    "date": "2026-11-25"
-   }
-  ],
-  "FLA": [
-   {
-    "team": "FLA",
-    "tag": "RETURNING",
-    "text": "Captain Aleksander Barkov (knee, out since Oct. 1) and Brad Marchand (knee) are returning vs OTT tonight, the Panthers said Wednesday morning.",
-    "source": "ESPN",
-    "url": "https://www.espn.com/nhl/story/_/id/50594065/aleksander-barkov-brad-marchand-returning-vs-senators",
-    "date": "2026-11-25"
+    "text": "LW Tyler Bertuzzi (16.9 TOI, illness) could return today vs MIN after missing 2 games, and D Wyatt Kaiser (19.3 TOI) is back from a 3-game suspension.",
+    "source": "NHL.com preview",
+    "url": "https://www.nhl.com/news/minnesota-wild-chicago-blackhawks-game-preview-november-29-2026",
+    "date": "2026-11-29"
    }
   ],
   "VAN": [
    {
     "team": "VAN",
     "tag": "KEY",
-    "text": "C Elias Pettersson (18.7 TOI, upper body) is ruled out for the rest of the road trip, including tonight at DET, and is expected out until at least early December.",
-    "source": "CBS Sports",
-    "url": "https://www.cbssports.com/fantasy/hockey/news/canucks-elias-pettersson-ruled-out-for-remainder-of-road-trip/",
-    "date": "2026-11-25"
+    "text": "C Elias Pettersson (20.7 TOI, upper body) is on IR retroactive to Nov 19 and misses a 5th straight game at BOS; C Filip Chytil (18.4) is questionable after leaving Friday's loss at PHI.",
+    "source": "NHL.com preview",
+    "url": "https://www.nhl.com/news/vancouver-canucks-boston-bruins-game-preview-november-29-2026",
+    "date": "2026-11-29"
+   }
+  ],
+  "BOS": [
+   {
+    "team": "BOS",
+    "tag": "KEY",
+    "text": "RW David Pastrnak (19.5 TOI, lower body) will not play vs VAN today and is day-to-day after a noncontact injury in Friday's 3-1 loss to Toronto.",
+    "source": "NHL.com preview",
+    "url": "https://www.nhl.com/news/vancouver-canucks-boston-bruins-game-preview-november-29-2026",
+    "date": "2026-11-29"
+   },
+   {
+    "team": "BOS",
+    "tag": "RETURNING",
+    "text": "C James Hagens (back, IR) is likely to return vs VAN today after missing 8 games; he is projected on the Bruins' second line.",
+    "source": "NHL.com preview",
+    "url": "https://www.nhl.com/news/vancouver-canucks-boston-bruins-game-preview-november-29-2026",
+    "date": "2026-11-29"
+   }
+  ],
+  "COL": [
+   {
+    "team": "COL",
+    "tag": "KEY",
+    "text": "C Nathan MacKinnon (lower body) went on IR Saturday after missing 6 straight games and isn't expected back before February; C Martin Necas (19.6 TOI) is day-to-day, out the last 2.",
+    "source": "ESPN",
+    "url": "https://www.espn.com/nhl/injuries",
+    "date": "2026-11-29"
+   }
+  ],
+  "WPG": [
+   {
+    "team": "WPG",
+    "tag": "CLUSTER",
+    "text": "D Josh Morrissey (23.7 TOI) is day-to-day after missing his last game, and D Dylan DeMelo (19.4) is out 4-6 weeks (lower body), per the Jets.",
+    "source": "ESPN",
+    "url": "https://www.espn.com/nhl/injuries",
+    "date": "2026-11-29"
+   }
+  ],
+  "UTAH": [
+   {
+    "team": "UTAH",
+    "tag": "CLUSTER",
+    "text": "Out: D John Marino (20.4 TOI, likely the whole road trip), D Nate Schmidt (19.1, week-to-week) and C Nick Schmaltz (17.1, IR); D Mikhail Sergachev (24.2) is day-to-day.",
+    "source": "ESPN",
+    "url": "https://www.espn.com/nhl/injuries",
+    "date": "2026-11-29"
+   }
+  ],
+  "NYI": [
+   {
+    "team": "NYI",
+    "tag": "CLUSTER",
+    "text": "D Ryan Pulock (17.6 TOI, shoulder) has missed 5 games and is out 1-2 weeks; C Kyle Palmieri (torn ACL, 6-8 months) and D Alexander Romanov are out.",
+    "source": "ESPN",
+    "url": "https://www.espn.com/nhl/injuries",
+    "date": "2026-11-27"
+   }
+  ],
+  "PIT": [
+   {
+    "team": "PIT",
+    "tag": "CLUSTER",
+    "text": "RW Rickard Rakell (19.7 TOI) is day-to-day after missing his last game; RW Bryan Rust (17.4) and RW Egor Chinakhov (15.3) are on IR.",
+    "source": "ESPN",
+    "url": "https://www.espn.com/nhl/injuries",
+    "date": "2026-11-29"
+   }
+  ],
+  "BUF": [
+   {
+    "team": "BUF",
+    "tag": "CLUSTER",
+    "text": "LW Zach Benson (20.3 TOI) is day-to-day and C Noah Ostlund (17.8, top-six) is on IR and will miss more time; both missed Friday's game.",
+    "source": "ESPN",
+    "url": "https://www.espn.com/nhl/injuries",
+    "date": "2026-11-28"
+   }
+  ],
+  "SJ": [
+   {
+    "team": "SJ",
+    "tag": "KEY",
+    "text": "D Jacob Trouba (22.1 TOI) is day-to-day and has missed the last 4 games.",
+    "source": "ESPN",
+    "url": "https://www.espn.com/nhl/injuries",
+    "date": "2026-11-29"
+   }
+  ],
+  "ANA": [
+   {
+    "team": "ANA",
+    "tag": "KEY",
+    "text": "C Leo Carlsson (19.8 TOI, upper body) is on IR and has missed the last 4 games.",
+    "source": "ESPN",
+    "url": "https://www.espn.com/nhl/injuries",
+    "date": "2026-11-27"
+   }
+  ],
+  "SEA": [
+   {
+    "team": "SEA",
+    "tag": "KEY",
+    "text": "G Philipp Grubauer (52% of starts) is on injured reserve and missed the last game.",
+    "source": "ESPN",
+    "url": "https://www.espn.com/nhl/injuries",
+    "date": "2026-11-28"
+   }
+  ],
+  "MTL": [
+   {
+    "team": "MTL",
+    "tag": "KEY",
+    "text": "D Kaiden Guhle (21.7 TOI) is day-to-day after missing his last game; D Mike Matheson (23.5) is on long-term IR. RW Ivan Demidov is close to a return.",
+    "source": "ESPN",
+    "url": "https://www.espn.com/nhl/injuries",
+    "date": "2026-11-29"
+   }
+  ],
+  "TB": [
+   {
+    "team": "TB",
+    "tag": "KEY",
+    "text": "RW Nikita Kucherov is day-to-day; coach Jon Cooper had no update after Saturday's game, so his status for Wednesday vs Montreal is uncertain.",
+    "source": "ESPN",
+    "url": "https://www.espn.com/nhl/injuries",
+    "date": "2026-11-29"
+   }
+  ],
+  "VGK": [
+   {
+    "team": "VGK",
+    "tag": "KEY",
+    "text": "RW Mark Stone (18.9 TOI) is day-to-day after missing his last game.",
+    "source": "ESPN",
+    "url": "https://www.espn.com/nhl/injuries",
+    "date": "2026-11-29"
    }
   ]
  }

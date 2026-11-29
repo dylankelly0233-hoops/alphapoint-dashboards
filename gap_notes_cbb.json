@@ -1,9 +1,9 @@
 {
  "sport": "cbb",
- "generated": "2026-11-29T11:42:11-05:00",
+ "generated": "2026-11-29T11:48:59-05:00",
  "teams": {
   "Dayton": {
-   "checked": "2026-11-29T11:42:11-05:00",
+   "checked": "2026-11-29T11:48:59-05:00",
    "watch": [
     {
      "direction": "too_high",
@@ -73,11 +73,11 @@
    ]
   },
   "Oregon State": {
-   "checked": "2026-11-29T08:47:58-05:00",
+   "checked": "2026-11-29T11:48:59-05:00",
    "watch": []
   },
   "Tulsa": {
-   "checked": "2026-11-29T08:47:58-05:00",
+   "checked": "2026-11-29T11:48:59-05:00",
    "watch": []
   },
   "Monmouth": {
@@ -264,7 +264,7 @@
    "checked": "2026-11-25T19:43:26-05:00"
   },
   "Stanford": {
-   "checked": "2026-11-29T08:47:58-05:00",
+   "checked": "2026-11-29T11:48:59-05:00",
    "watch": []
   },
   "St. Bonaventure": {
@@ -276,7 +276,7 @@
    "checked": "2026-11-24T15:50:00-05:00"
   },
   "Wyoming": {
-   "checked": "2026-11-29T08:47:58-05:00",
+   "checked": "2026-11-29T11:48:59-05:00",
    "watch": []
   },
   "Oklahoma": {
@@ -301,7 +301,7 @@
    "checked": "2026-11-24T11:44:03-05:00"
   },
   "South Florida": {
-   "checked": "2026-11-29T08:47:58-05:00",
+   "checked": "2026-11-29T11:48:59-05:00",
    "watch": []
   },
   "Stetson": {
@@ -424,7 +424,7 @@
    "checked": "2026-11-24T16:50:54-05:00"
   },
   "Memphis": {
-   "checked": "2026-11-29T11:42:11-05:00",
+   "checked": "2026-11-29T11:48:59-05:00",
    "watch": [
     {
      "direction": "too_low",
@@ -473,7 +473,7 @@
    "watch": []
   },
   "Saint Louis": {
-   "checked": "2026-11-29T08:47:58-05:00",
+   "checked": "2026-11-29T11:48:59-05:00",
    "watch": []
   },
   "Santa Clara": {
@@ -497,7 +497,7 @@
    "checked": "2026-11-24T16:50:54-05:00"
   },
   "Utah State": {
-   "checked": "2026-11-29T08:47:58-05:00",
+   "checked": "2026-11-29T11:48:59-05:00",
    "watch": []
   },
   "VCU": {
@@ -630,48 +630,61 @@
    "checked": "2026-11-26T09:52:00-05:00"
   },
   "Portland": {
-   "checked": "2026-11-29T08:47:58-05:00",
+   "checked": "2026-11-29T11:48:59-05:00",
    "watch": [
     {
      "direction": "too_high",
      "since": "2026-11-19",
-     "text": "James O'Donnell (up to 38 min a game earlier) has not played in Portland's last three games (Nov. 19, 21 and 23), per ESPN box scores. No reason has been reported.",
+     "text": "James O'Donnell (up to 38 min a game earlier) has not played in Portland's last three games, per ESPN box scores; no reason has been reported.",
      "source": "ESPN box score",
      "url": "https://www.espn.com/mens-college-basketball/boxscore/_/gameId/401917541",
-     "date": "2026-11-23"
+     "date": "2026-11-29"
     }
    ]
   },
   "Boise State": {
-   "checked": "2026-11-29T08:47:58-05:00",
+   "checked": "2026-11-29T11:48:59-05:00",
    "watch": []
   },
   "Eastern Washington": {
-   "checked": "2026-11-29T08:47:58-05:00",
+   "checked": "2026-11-29T11:48:59-05:00",
    "watch": []
   },
   "IU Indianapolis": {
-   "checked": "2026-11-29T08:47:58-05:00",
+   "checked": "2026-11-29T11:48:59-05:00",
    "watch": []
   },
   "Milwaukee": {
-   "checked": "2026-11-29T08:47:58-05:00",
+   "checked": "2026-11-29T11:48:59-05:00",
    "watch": []
   },
   "New Mexico": {
-   "checked": "2026-11-29T08:47:58-05:00",
+   "checked": "2026-11-29T11:48:59-05:00",
    "watch": []
   },
   "North Dakota State": {
-   "checked": "2026-11-29T08:47:58-05:00",
-   "watch": []
+   "checked": "2026-11-29T11:48:59-05:00",
+   "watch": [
+    {
+     "direction": "too_high",
+     "since": "2026-11-08",
+     "text": "Starting PG Andy Stefonowicz (lower leg) has missed NDSU's last seven games, per ESPN box scores; he played only the first three, so early results with him still sit in the rating.",
+     "source": "InForum",
+     "url": "https://www.inforum.com/sports/bison-media-zone/womens-sports/bison-men-fall-to-csu-bakersfield",
+     "date": "2026-11-08"
+    }
+   ],
+   "verified_numbers": [
+    "seven",
+    "three"
+   ]
   },
   "Tulane": {
-   "checked": "2026-11-29T08:47:58-05:00",
+   "checked": "2026-11-29T11:48:59-05:00",
    "watch": []
   },
   "UL Monroe": {
-   "checked": "2026-11-29T08:47:58-05:00",
+   "checked": "2026-11-29T11:48:59-05:00",
    "watch": []
   }
  },
@@ -1412,7 +1425,7 @@
    "checked": "2026-11-25T19:43:26-05:00"
   },
   "401924898": {
-   "checked": "2026-11-29T08:47:58-05:00",
+   "checked": "2026-11-29T11:48:59-05:00",
    "verdict": "unexplained",
    "summary": "No injury news for either team; the market has moved from Utah State -4.5 to -1.5, likely on New Mexico's home court for the Aggies' first true road game. Nothing found that justifies a 6-point gap.",
    "reasons": [
@@ -1446,7 +1459,7 @@
    ]
   },
   "401911189": {
-   "checked": "2026-11-29T11:42:11-05:00",
+   "checked": "2026-11-29T11:48:59-05:00",
    "verdict": "partly",
    "summary": "The game is at a neutral site in Columbus, about 70 miles from Dayton, so the crowd likely favors the Flyers. Our neutral-site line gives no edge for that, which covers part of the gap.",
    "reasons": [
@@ -1457,13 +1470,13 @@
      "date": "2026-11-28"
     },
     {
-     "text": "Dayton PG Landen Joseph (ankle, hurt Nov. 20 vs Utah) sat out the Northwestern loss; his status for Memphis is unknown. Missing him pushes toward Memphis, not the market.",
+     "text": "Dayton PG Landen Joseph (ankle, hurt vs Utah) sat out the Northwestern loss; no update on him before tip. Missing him pushes toward Memphis, not the market.",
      "source": "Substack preview",
      "url": "https://roaclear.substack.com/p/what-to-expect-when-no-24-memphis-5f4",
      "date": "2026-11-28"
     },
     {
-     "text": "Memphis plays its third game in four days (Penn State Nov. 26, Wake Forest Nov. 27). Nemanja Popovic made his debut vs Wake after the NCAA withholding.",
+     "text": "Memphis played Penn State and Wake Forest in its event this week; Nemanja Popovic made his debut vs Wake after the NCAA withholding.",
      "source": "Substack preview",
      "url": "https://roaclear.substack.com/p/what-to-expect-when-no-24-memphis-5f4",
      "date": "2026-11-28"
@@ -1479,14 +1492,14 @@
    ],
    "swings": {
     "Memphis": "Nothing found on the Memphis side. The game moves to a neutral floor in Columbus near Dayton, after Memphis went 2-0 in its event (Penn State, Wake Forest).",
-    "Dayton": "Nothing new found: PG Landen Joseph (ankle) is still uncertain after missing the Nov. 22 loss to Northwestern; the neutral Columbus site is close to Dayton."
+    "Dayton": "Nothing new found: PG Landen Joseph (ankle) is still uncertain after missing the Northwestern loss; the neutral Columbus site is close to Dayton."
    },
    "verified_numbers": [
     "2-0"
    ]
   },
   "401925866": {
-   "checked": "2026-11-29T08:47:58-05:00",
+   "checked": "2026-11-29T11:48:59-05:00",
    "verdict": "unexplained",
    "summary": "No injury news for either team. Tulsa is 4-0 at home but just lost three straight away from home, and nothing found justifies the market being about 4.7 points under our Tulsa number.",
    "reasons": [
@@ -1511,7 +1524,7 @@
    ]
   },
   "401920722": {
-   "checked": "2026-11-29T08:47:58-05:00",
+   "checked": "2026-11-29T11:48:59-05:00",
    "verdict": "unexplained",
    "summary": "No new injury news. Eastern Washington guard Andrew Cook has been out all season, so our ratings already reflect his absence, and nothing found explains the market's smaller Wyoming number.",
    "reasons": [
@@ -1537,7 +1550,7 @@
    ]
   },
   "401925831": {
-   "checked": "2026-11-29T08:47:58-05:00",
+   "checked": "2026-11-29T11:48:59-05:00",
    "verdict": "unexplained",
    "summary": "Neutral-site finale of the Snake River Invitational in Idaho Falls, an in-state crowd for Boise State. That favors our side, not the market's, so the gap is unexplained; we've been higher on Boise State in 5 of its last 6 with no reason found.",
    "reasons": [
@@ -1548,28 +1561,38 @@
      "date": "2026-08-25"
     },
     {
-     "text": "The line moved toward Boise State (opened -9.5, now -10.5). No injury news for either team.",
-     "source": "Bleacher Nation",
-     "url": "https://www.bleachernation.com/picks/2026/11/29/boise-state-vs-north-dakota-state-prediction-picks-and-betting-odds-sunday-november-29-2026/",
-     "date": "2026-11-29"
+     "text": "The line moved toward Boise State (opened -9.5, now -11.5). NDSU has played without starting PG Andy Stefonowicz for seven straight games.",
+     "source": "InForum",
+     "url": "https://www.inforum.com/sports/bison-media-zone/womens-sports/bison-men-fall-to-csu-bakersfield",
+     "date": "2026-11-08"
     }
    ],
    "swings": {
-    "North Dakota State": "Nothing found: no injury news. NDSU lost both earlier Snake River games (75-73 to North Texas, 82-70 to Drake), and the market moved a point toward Boise State."
+    "North Dakota State": "Nothing new found: NDSU lost both earlier Snake River games (75-73 to North Texas, 82-70 to Drake), still without PG Stefonowicz, and the market moved two points toward Boise State."
    },
    "verified_numbers": [
     "75-73",
-    "82-70"
+    "82-70",
+    "seven"
    ]
   },
   "401911255": {
-   "checked": "2026-11-29T08:47:58-05:00",
+   "checked": "2026-11-29T11:48:59-05:00",
    "swings": {
     "South Florida": "Nothing found: no injury news for either team; the market moved toward Saint Louis (opened -3.5, now -5.5) after SLU's 66-64 win over Stanford on Nov. 26."
    },
    "verified_numbers": [
     "66-64"
    ]
+  },
+  "401917984": {
+   "checked": "2026-11-29T11:48:59-05:00"
+  },
+  "401926869": {
+   "checked": "2026-11-29T11:48:59-05:00"
+  },
+  "401917552": {
+   "checked": "2026-11-29T11:48:59-05:00"
   }
  }
 }

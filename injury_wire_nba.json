@@ -1,198 +1,146 @@
 {
  "sport": "nba",
- "week": 20261125,
- "generated": "2026-11-25T16:49:19-05:00",
+ "week": 20261129,
+ "generated": "2026-11-29T11:46:25-05:00",
  "movers": [
   {
-   "team": "PHI",
-   "tag": "KEY",
-   "text": "Philadelphia has Joel Embiid (32.0 mpg, illness) out vs MIA tonight on the NBA's 4:30 PM ET report (doubtful at 11:30 AM); he also missed Monday vs POR.",
+   "team": "DET",
+   "tag": "CLUSTER",
+   "text": "Detroit has Cade Cunningham (34.9 mpg, right knee tendinopathy) out vs ORL for a third straight game and Duncan Robinson (30.6, quad) doubtful; Jalen Duren is out too, NBA 11:30 AM ET report.",
    "source": "NBA official injury report",
-   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-25_04_30PM.pdf",
-   "date": "2026-11-25"
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_11_30AM.pdf",
+   "date": "2026-11-29"
   },
   {
-   "team": "SA",
+   "team": "MEM",
    "tag": "CLUSTER",
-   "text": "San Antonio lists Wembanyama (30.3 mpg, low back) and Fox (29.0, shin) questionable at POR tonight; Dylan Harper (31.7, hip) and Tobias Harris are out, NBA 11:30 AM ET report.",
+   "text": "Memphis has Zach Edey (19.8 mpg, left ankle) downgraded to out vs LAL on the NBA's 11:30 AM ET report, with Cameron Boozer (30.8) and Jerami Grant (22.1) out; Isaiah Stewart is questionable.",
    "source": "NBA official injury report",
-   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-25_11_30AM.pdf",
-   "date": "2026-11-25"
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_11_30AM.pdf",
+   "date": "2026-11-29"
+  },
+  {
+   "team": "MIN",
+   "tag": "KEY",
+   "text": "Minnesota has LaMelo Ball (28.5 mpg, left ankle sprain) out at SAC for a second straight game and Rudy Gobert (29.7, right foot) questionable, NBA 11:30 AM ET report.",
+   "source": "NBA official injury report",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_11_30AM.pdf",
+   "date": "2026-11-29"
+  },
+  {
+   "team": "POR",
+   "tag": "KEY",
+   "text": "Portland has Damian Lillard (28.4 mpg, right calf) out vs NO for a second straight game, NBA 11:30 AM ET report.",
+   "source": "NBA official injury report",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_11_30AM.pdf",
+   "date": "2026-11-29"
   },
   {
    "team": "NY",
-   "tag": "CLUSTER",
-   "text": "New York has OG Anunoby (34.0 mpg, calf), Jordan Clarkson and Miles McBride out vs CLE tonight; Brunson (illness), Towns and Hart are probable, NBA 4:30 PM ET report.",
-   "source": "NBA official injury report",
-   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-25_04_30PM.pdf",
-   "date": "2026-11-25"
-  },
-  {
-   "team": "MIA",
    "tag": "RETURNING",
-   "text": "Miami's Giannis Antetokounmpo (32.2 mpg, right groin tendinitis) is listed available at PHI tonight on the NBA's 4:30 PM ET report after missing one game.",
+   "text": "New York lists OG Anunoby (34.0 mpg, left calf) questionable vs ATL after missing four straight; Josh Hart (31.1, calf tightness), Clarkson and McBride are questionable too, NBA 11:30 AM ET report.",
    "source": "NBA official injury report",
-   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-25_04_30PM.pdf",
-   "date": "2026-11-25"
-  },
-  {
-   "team": "CLE",
-   "tag": "KEY",
-   "text": "Cleveland's Evan Mobley (32.1 mpg, left great toe sprain) is out at NY tonight on the NBA's 11:30 AM ET report; Nae'Qwan Tomlin is out too.",
-   "source": "NBA official injury report",
-   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-25_11_30AM.pdf",
-   "date": "2026-11-25"
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_11_30AM.pdf",
+   "date": "2026-11-29"
   }
  ],
  "teams": {
-  "PHI": [
+  "DET": [
    {
-    "team": "PHI",
-    "tag": "KEY",
-    "text": "Philadelphia has Joel Embiid (32.0 mpg, illness) out vs MIA tonight on the NBA's 4:30 PM ET report (doubtful at 11:30 AM); he also missed Monday vs POR.",
-    "source": "NBA official injury report",
-    "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-25_04_30PM.pdf",
-    "date": "2026-11-25"
-   }
-  ],
-  "MIA": [
-   {
-    "team": "MIA",
-    "tag": "RETURNING",
-    "text": "Miami's Giannis Antetokounmpo (32.2 mpg, right groin tendinitis) is listed available at PHI tonight on the NBA's 4:30 PM ET report after missing one game.",
-    "source": "NBA official injury report",
-    "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-25_04_30PM.pdf",
-    "date": "2026-11-25"
-   }
-  ],
-  "SA": [
-   {
-    "team": "SA",
+    "team": "DET",
     "tag": "CLUSTER",
-    "text": "San Antonio lists Wembanyama (30.3 mpg, low back) and Fox (29.0, shin) questionable at POR tonight; Dylan Harper (31.7, hip) and Tobias Harris are out, NBA 11:30 AM ET report.",
+    "text": "Detroit has Cade Cunningham (34.9 mpg, right knee tendinopathy) out vs ORL for a third straight game and Duncan Robinson (30.6, quad) doubtful; Jalen Duren is out too, NBA 11:30 AM ET report.",
     "source": "NBA official injury report",
-    "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-25_11_30AM.pdf",
-    "date": "2026-11-25"
-   }
-  ],
-  "NY": [
-   {
-    "team": "NY",
-    "tag": "CLUSTER",
-    "text": "New York has OG Anunoby (34.0 mpg, calf), Jordan Clarkson and Miles McBride out vs CLE tonight; Brunson (illness), Towns and Hart are probable, NBA 4:30 PM ET report.",
-    "source": "NBA official injury report",
-    "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-25_04_30PM.pdf",
-    "date": "2026-11-25"
-   }
-  ],
-  "CLE": [
-   {
-    "team": "CLE",
-    "tag": "KEY",
-    "text": "Cleveland's Evan Mobley (32.1 mpg, left great toe sprain) is out at NY tonight on the NBA's 11:30 AM ET report; Nae'Qwan Tomlin is out too.",
-    "source": "NBA official injury report",
-    "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-25_11_30AM.pdf",
-    "date": "2026-11-25"
-   }
-  ],
-  "OKC": [
-   {
-    "team": "OKC",
-    "tag": "CLUSTER",
-    "text": "OKC is without Jalen Williams (31.7 mpg, ankle), Chet Holmgren (30.0, knee) and Aday Mara (22.4, shin) vs MIN tonight; Cason Wallace and Jaylin Williams are out too, NBA 11:30 AM ET report.",
-    "source": "NBA official injury report",
-    "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-25_11_30AM.pdf",
-    "date": "2026-11-25"
-   }
-  ],
-  "CHI": [
-   {
-    "team": "CHI",
-    "tag": "CLUSTER",
-    "text": "Chicago has Norman Powell (29.5 mpg, hamstring) and Caleb Wilson (30.7, hand fracture) out at CHA tonight; Jalen Smith (25.3, GI illness) is questionable, NBA 11:30 AM ET report.",
-    "source": "NBA official injury report",
-    "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-25_11_30AM.pdf",
-    "date": "2026-11-25"
-   }
-  ],
-  "CHA": [
-   {
-    "team": "CHA",
-    "tag": "CLUSTER",
-    "text": "Charlotte has Dennis Schroder (30.0 mpg), Kon Knueppel (hamstrings), Grayson Allen (27.2, concussion) and Ryan Kalkbrenner (hip) out vs CHI tonight, NBA 4:30 PM ET report.",
-    "source": "NBA official injury report",
-    "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-25_04_30PM.pdf",
-    "date": "2026-11-25"
+    "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_11_30AM.pdf",
+    "date": "2026-11-29"
    }
   ],
   "MEM": [
    {
     "team": "MEM",
     "tag": "CLUSTER",
-    "text": "Memphis has Cameron Boozer (30.8 mpg, ankle, re-evaluated in 4 weeks) and Jerami Grant (22.1, calf strain) out vs LAC tonight, NBA 11:30 AM ET report.",
+    "text": "Memphis has Zach Edey (19.8 mpg, left ankle) downgraded to out vs LAL on the NBA's 11:30 AM ET report, with Cameron Boozer (30.8) and Jerami Grant (22.1) out; Isaiah Stewart is questionable.",
     "source": "NBA official injury report",
-    "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-25_11_30AM.pdf",
-    "date": "2026-11-25"
+    "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_11_30AM.pdf",
+    "date": "2026-11-29"
    }
   ],
-  "GS": [
+  "MIN": [
    {
-    "team": "GS",
+    "team": "MIN",
     "tag": "KEY",
-    "text": "Golden State has Stephen Curry (26.5 mpg, oblique tear) out vs SAC tonight; Yaxel Lendeborg (31.7, illness) is questionable and Porzingis is not with the team, NBA 11:30 AM ET report.",
+    "text": "Minnesota has LaMelo Ball (28.5 mpg, left ankle sprain) out at SAC for a second straight game and Rudy Gobert (29.7, right foot) questionable, NBA 11:30 AM ET report.",
     "source": "NBA official injury report",
-    "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-25_11_30AM.pdf",
-    "date": "2026-11-25"
+    "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_11_30AM.pdf",
+    "date": "2026-11-29"
    }
   ],
-  "DET": [
+  "POR": [
    {
-    "team": "DET",
-    "tag": "CLUSTER",
-    "text": "Detroit played without Cade Cunningham (34.9 mpg, right knee soreness), Duncan Robinson (30.6, quad) and Jalen Duren in the 11/24 win at ORL; Duren is practicing in the G League.",
-    "source": "ESPN",
-    "url": "https://www.espn.com/nba/game/_/gameId/401909314",
-    "date": "2026-11-25"
-   }
-  ],
-  "IND": [
+    "team": "POR",
+    "tag": "KEY",
+    "text": "Portland has Damian Lillard (28.4 mpg, right calf) out vs NO for a second straight game, NBA 11:30 AM ET report.",
+    "source": "NBA official injury report",
+    "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_11_30AM.pdf",
+    "date": "2026-11-29"
+   },
    {
-    "team": "IND",
+    "team": "POR",
     "tag": "RETURNING",
-    "text": "Indiana recalled Tyrese Haliburton (33.0 mpg, hamstring, 11 games missed) from G League practice on 11/24 as he nears a return (Forbes via ESPN).",
-    "source": "ESPN",
-    "url": "https://www.espn.com/nba/injuries",
-    "date": "2026-11-24"
+    "text": "Portland upgraded Ja Morant (26.0 mpg, left hamstring) to questionable vs NO; he has not played since 10/29 and has been doing 5-on-5 work in practice (Blazer's Edge).",
+    "source": "Blazer's Edge",
+    "url": "https://www.blazersedge.com/trail-blazers-injury-report/119056/portland-trail-blazers-ja-morant-questionable-return-nba-injury-report-damian-lillard-new-orleans-pelicans",
+    "date": "2026-11-28"
    }
   ],
-  "LAL": [
+  "NY": [
    {
-    "team": "LAL",
+    "team": "NY",
     "tag": "RETURNING",
-    "text": "JJ Redick said the Lakers are optimistic Austin Reaves (35.2 mpg, heel, 4 games missed) returns Friday vs San Antonio (LakersNation via ESPN).",
-    "source": "ESPN",
-    "url": "https://www.espn.com/nba/injuries",
-    "date": "2026-11-24"
+    "text": "New York lists OG Anunoby (34.0 mpg, left calf) questionable vs ATL after missing four straight; Josh Hart (31.1, calf tightness), Clarkson and McBride are questionable too, NBA 11:30 AM ET report.",
+    "source": "NBA official injury report",
+    "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_11_30AM.pdf",
+    "date": "2026-11-29"
    }
   ],
   "TOR": [
    {
     "team": "TOR",
     "tag": "KEY",
-    "text": "Toronto's RJ Barrett (34.1 mpg, right hamstring strain) is out and re-evaluated in two weeks from 11/19; Kawhi Leonard (knee) has begun on-court work (ClutchPoints via ESPN).",
-    "source": "ESPN",
-    "url": "https://www.espn.com/nba/injuries",
-    "date": "2026-11-24"
+    "text": "Toronto lists Immanuel Quickley (32.4 mpg, right foot), Ja'Kobe Walter (31.3, quad) and Collin Murray-Boyles (23.7, knee) questionable vs DEN; Barrett and Leonard are out, NBA 11:30 AM ET report.",
+    "source": "NBA official injury report",
+    "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_11_30AM.pdf",
+    "date": "2026-11-29"
+   }
+  ],
+  "ORL": [
+   {
+    "team": "ORL",
+    "tag": "KEY",
+    "text": "Orlando's Anthony Black (32.9 mpg, back soreness) sat Saturday at WSH and told the Orlando Sentinel he'd decide Sunday at DET; Orlando's official report was not yet submitted at 11:30 AM ET.",
+    "source": "Orlando Sentinel via Yahoo Sports",
+    "url": "https://sports.yahoo.com/nba/articles/beede-breakdown-magic-correct-course-002500096.html",
+    "date": "2026-11-28"
    }
   ],
   "SAC": [
    {
     "team": "SAC",
     "tag": "KEY",
-    "text": "Sacramento's Zach LaVine (32.9 mpg, right knee soreness) was downgraded to questionable at GS tonight on the NBA's 4:30 PM ET report; Ben Simmons is out.",
+    "text": "Sacramento lists Zach LaVine (32.9 mpg, right knee soreness) questionable vs MIN after he missed the 11/25 game at GS; Maxime Raynaud and Ben Simmons are out, NBA 11:30 AM ET report.",
     "source": "NBA official injury report",
-    "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-25_04_30PM.pdf",
-    "date": "2026-11-25"
+    "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_11_30AM.pdf",
+    "date": "2026-11-29"
+   }
+  ],
+  "CLE": [
+   {
+    "team": "CLE",
+    "tag": "KEY",
+    "text": "Cleveland has Evan Mobley (32.1 mpg, left great toe sprain) out vs MIA for an eighth straight game; Nae'Qwan Tomlin is out too, NBA 11:30 AM ET report.",
+    "source": "NBA official injury report",
+    "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_11_30AM.pdf",
+    "date": "2026-11-29"
    }
   ]
  }
