@@ -1,6 +1,6 @@
 {
  "sport": "cfb",
- "generated": "2026-11-29T09:39:54-05:00",
+ "generated": "2026-11-29T12:44:20-05:00",
  "teams": {
   "San José State": {
    "checked": "2026-11-26T09:42:42-05:00",
@@ -276,7 +276,7 @@
    ]
   },
   "Georgia": {
-   "checked": "2026-11-26T09:41:56-05:00",
+   "checked": "2026-11-29T12:44:20-05:00",
    "watch": [
     {
      "direction": "too_low",
@@ -670,7 +670,7 @@
    ]
   },
   "Texas": {
-   "checked": "2026-11-26T09:41:56-05:00",
+   "checked": "2026-11-29T12:44:20-05:00",
    "watch": [
     {
      "direction": "too_high",
@@ -681,12 +681,15 @@
      "date": "2026-11-23"
     },
     {
-     "direction": "unclear",
+     "direction": "too_high",
      "since": "2026-11-21",
-     "text": "Edge Colin Simmons (high ankle, missed the Arkansas win), RT Andre Cojoe and edge Richard Wesley are questionable on Tuesday's SEC availability report for Texas A&M.",
-     "source": "Sports Illustrated",
-     "url": "https://www.si.com/college/texas/football/texas-longhorns-list-colin-simmons-2-others-as-questionable-vs-texas-am",
-     "date": "2026-11-25"
+     "text": "Edge Colin Simmons (high ankle sprain) has missed the last two games, Arkansas and Texas A&M; Texas is without five major contributors for the SEC title game.",
+     "source": "SB Nation via Yahoo Sports",
+     "url": "https://sports.yahoo.com/college-football/articles/no-3-texas-clinches-sec-043121644.html",
+     "date": "2026-11-28",
+     "verified_numbers": [
+      "two"
+     ]
     }
    ]
   },
@@ -2402,6 +2405,39 @@
    "swings": {
     "UTSA": "Nothing changed on UTSA's side (28-22 over Tulsa, Nov. 27); the swing comes from North Texas, which the market prices without QB Tayven Jackson while our rating still mostly reflects his starts."
    }
+  },
+  "401869545": {
+   "checked": "2026-11-29T12:44:20-05:00",
+   "verdict": "unexplained",
+   "summary": "Nothing found that justifies Georgia only -9.5: Texas's injuries (Simmons, Black, Kanu) point the market's other way, so the market likely just rates Texas's defense higher than our model does.",
+   "reasons": [
+    {
+     "text": "Neutral site (Mercedes-Benz Stadium, Atlanta); our line already has no home edge. The line opened Georgia -9.5 and hasn't moved.",
+     "source": "ESPN",
+     "url": "https://www.espn.com/college-football/game/_/gameId/401869545",
+     "date": "2026-11-29"
+    },
+    {
+     "text": "Texas edge Colin Simmons has missed two straight with a high ankle sprain; Texas is down five major contributors, which favors Georgia, not Texas.",
+     "source": "SB Nation via Yahoo Sports",
+     "url": "https://sports.yahoo.com/college-football/articles/no-3-texas-clinches-sec-043121644.html",
+     "date": "2026-11-28"
+    },
+    {
+     "text": "Georgia beat Georgia Tech 63-0; Texas won 16-6 at Texas A&M.",
+     "source": "ESPN",
+     "url": "https://www.espn.com/college-football/team/schedule/_/id/251",
+     "date": "2026-11-29"
+    }
+   ],
+   "swings": {
+    "Texas": "No injury news behind it: the swing follows our ratings reacting to Georgia's 63-0 rout of Georgia Tech and Texas's low-scoring 16-6 win at Texas A&M, while the market held Georgia -9.5."
+   },
+   "verified_numbers": [
+    "63-0",
+    "16-6",
+    "two"
+   ]
   }
  }
 }

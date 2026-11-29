@@ -1,6 +1,6 @@
 {
  "sport": "nhl",
- "generated": "2026-11-29T11:49:00-05:00",
+ "generated": "2026-11-29T12:44:20-05:00",
  "teams": {
   "OTT": {
    "checked": "2026-11-25T17:42:56-05:00",
@@ -87,15 +87,27 @@
    ]
   },
   "WPG": {
-   "checked": "2026-11-25T17:42:56-05:00",
+   "checked": "2026-11-29T12:44:20-05:00",
    "watch": [
+    {
+     "direction": "unclear",
+     "since": "2026-11-28",
+     "text": "No. 1 D Josh Morrissey (lower body) was a late scratch after warmups vs New Jersey on Nov 28 and is day-to-day; the Jets are 10-1-2 with him this season and 4-9-2 without him.",
+     "source": "Sportsnaut via Yahoo Sports",
+     "url": "https://sports.yahoo.com/nhl/articles/jets-watch-numbers-behind-winnipeg-120000958.html",
+     "date": "2026-11-29",
+     "verified_numbers": [
+      "10-1-2",
+      "4-9-2"
+     ]
+    },
     {
      "direction": "too_high",
      "since": "2026-11-19",
      "text": "D Dylan DeMelo (lower body) is out 4-6 weeks per the Jets.",
      "source": "ESPN NHL injuries",
      "url": "https://www.espn.com/nhl/injuries",
-     "date": "2026-11-25"
+     "date": "2026-11-29"
     }
    ]
   },
@@ -160,14 +172,14 @@
    ]
   },
   "MIN": {
-   "checked": "2026-11-29T11:49:00-05:00",
+   "checked": "2026-11-29T12:44:20-05:00",
    "watch": [
     {
      "direction": "too_high",
      "since": "2026-11-21",
-     "text": "No. 1 D Quinn Hughes (IR, hurt Nov 19 at Calgary) has missed four games; he skated Saturday and traveled, but coach John Hynes is unsure he plays today in Chicago. The plan is for him to play on the trip.",
-     "source": "Hockey.com",
-     "url": "https://www.hockey.com/news/wild-expect-quinn-hughes-back-on-three-game-road-trip-cfuzwz",
+     "text": "No. 1 D Quinn Hughes (IR, hurt Nov 19 at Calgary) has missed four games; still on IR before today's game in Chicago. Hynes: unsure about Sunday, but the plan is for him to play on the trip.",
+     "source": "NHL.com status report",
+     "url": "https://www.nhl.com/news/nhl-status-report-news-and-notes-november-29-2026",
      "date": "2026-11-29",
      "verified_numbers": [
       "four"
@@ -453,7 +465,7 @@
    ]
   },
   "CHI": {
-   "checked": "2026-11-29T11:49:00-05:00",
+   "checked": "2026-11-29T12:44:20-05:00",
    "watch": [
     {
      "direction": "too_high",
@@ -469,20 +481,19 @@
     {
      "direction": "too_high",
      "since": "2026-11-25",
-     "text": "RW Patrick Kane (blocked shot in the Nov 25 3-1 win over Seattle, IR) misses a second straight game today and is out at least through the next game at Winnipeg; D Bowen Byram is also out.",
-     "source": "ESPN NHL injuries",
-     "url": "https://www.espn.com/nhl/injuries",
-     "date": "2026-11-27"
+     "text": "RW Patrick Kane (lower body, IR retroactive to Nov 25) is out through Sunday; coach Jeff Blashill called Thursday at Nashville the best case, so he misses Monday at Winnipeg too. D Bowen Byram is also out.",
+     "source": "NHL.com status report",
+     "url": "https://www.nhl.com/news/nhl-status-report-news-and-notes-november-29-2026",
+     "date": "2026-11-29"
     },
     {
      "direction": "too_low",
      "since": "2026-11-29",
-     "text": "LW Tyler Bertuzzi (illness) could return today after missing two games, and D Wyatt Kaiser is back from a three-game suspension.",
-     "source": "NHL.com preview",
-     "url": "https://www.nhl.com/news/minnesota-wild-chicago-blackhawks-game-preview-november-29-2026",
+     "text": "LW Tyler Bertuzzi (illness) and LW Jordan Greenway (upper body) are game-time decisions today after both skated Saturday; D Wyatt Kaiser is back from a three-game suspension.",
+     "source": "NHL.com status report",
+     "url": "https://www.nhl.com/news/nhl-status-report-news-and-notes-november-29-2026",
      "date": "2026-11-29",
      "verified_numbers": [
-      "two",
       "three-game"
      ]
     }
@@ -491,10 +502,39 @@
  },
  "games": {
   "401892823": {
-   "checked": "2026-11-29T11:49:00-05:00"
+   "checked": "2026-11-29T12:44:20-05:00"
   },
   "401892824": {
    "checked": "2026-11-29T11:49:00-05:00"
+  },
+  "401892829": {
+   "checked": "2026-11-29T12:44:20-05:00",
+   "verdict": "partly",
+   "summary": "The market has the Jets about 8 points of win chance higher than we do; Chicago is on a back-to-back without Kane and Bedard, which covers some of it, and Morrissey's status is the swing factor.",
+   "reasons": [
+    {
+     "text": "Chicago hosts Minnesota at 2 PM Sunday, then plays at Winnipeg Monday night: the second game of a back-to-back, with travel.",
+     "source": "ESPN",
+     "url": "https://www.espn.com/nhl/game/_/gameId/401892829",
+     "date": "2026-11-29"
+    },
+    {
+     "text": "Patrick Kane (IR) misses Monday too, Blashill called Thursday the best case; Connor Bedard is out about four months after shoulder surgery.",
+     "source": "NHL.com status report",
+     "url": "https://www.nhl.com/news/nhl-status-report-news-and-notes-november-29-2026",
+     "date": "2026-11-29"
+    },
+    {
+     "text": "Josh Morrissey is day-to-day after a Nov 28 late scratch; the Jets are 10-1-2 with him and 4-9-2 without, so his return would push toward the market's number.",
+     "source": "Sportsnaut via Yahoo Sports",
+     "url": "https://sports.yahoo.com/nhl/articles/jets-watch-numbers-behind-winnipeg-120000958.html",
+     "date": "2026-11-29"
+    }
+   ],
+   "verified_numbers": [
+    "10-1-2",
+    "4-9-2"
+   ]
   }
  }
 }
