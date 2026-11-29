@@ -1,6 +1,6 @@
 {
  "sport": "nfl",
- "generated": "2026-11-29T10:41:07-05:00",
+ "generated": "2026-11-29T10:43:54-05:00",
  "teams": {
   "ARI": {
    "watch": [
@@ -254,15 +254,15 @@
      "date": "2026-11-25"
     },
     {
-     "direction": "too_low",
-     "since": "2026-11-23",
-     "text": "G Trey Smith (concussion), who missed Week 11, was a full participant Monday.",
-     "source": "Chiefs.com injury report",
-     "url": "https://www.chiefs.com/team/injury-report/week/reg-12",
-     "date": "2026-11-23"
+     "direction": "too_high",
+     "since": "2026-11-26",
+     "text": "RG Trey Smith, just back from a concussion, and WR Jalen Royals both sprained ankles in the 13-10 loss at Buffalo on Nov. 26, per Andy Reid.",
+     "source": "Yahoo Sports",
+     "url": "https://sports.yahoo.com/nfl/articles/andy-reid-gives-2-injury-050000116.html",
+     "date": "2026-11-27"
     }
    ],
-   "checked": "2026-11-29T10:41:07-05:00"
+   "checked": "2026-11-29T10:43:54-05:00"
   },
   "LA": {
    "watch": [
@@ -277,21 +277,21 @@
     {
      "direction": "too_high",
      "since": "2026-11-25",
-     "text": "The Rams beat Green Bay 26-13 without G Steve Avila and C Coleman Shelton; TE Davis Allen hurt an ankle in the game and TE Terrance Ferguson needs season-ending surgery.",
-     "source": "ESPN",
-     "url": "https://www.espn.com/nfl/story/_/id/50599736/2026-nfl-week-12-los-angeles-rams-green-bay-packers",
-     "date": "2026-11-26"
+     "text": "LG Bill Murray (Achilles) is out for the season, TE Davis Allen (ankle) goes on IR and TE Tyler Higbee (bruised lung) is uncertain for Thursday; C Coleman Shelton also missed Green Bay.",
+     "source": "Rams.com",
+     "url": "https://www.therams.com/news/rams-injury-updates-steve-avila-bill-murray-davis-allen-tyler-higbee-davante-adams-week-13-2026-chiefs",
+     "date": "2026-11-28"
     },
     {
      "direction": "too_low",
-     "since": "2026-11-25",
-     "text": "DT Kobie Turner (groin) returned from IR for the Green Bay game after full practices all week.",
-     "source": "NFL.com news roundup",
-     "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-wednesday-nov-25",
-     "date": "2026-11-25"
+     "since": "2026-11-28",
+     "text": "LG Steve Avila (hamstring), out vs Green Bay, is expected back at practice this week with the hope he plays the Chiefs.",
+     "source": "Rams.com",
+     "url": "https://www.therams.com/news/rams-injury-updates-steve-avila-bill-murray-davis-allen-tyler-higbee-davante-adams-week-13-2026-chiefs",
+     "date": "2026-11-28"
     }
    ],
-   "checked": "2026-11-29T10:41:07-05:00"
+   "checked": "2026-11-29T10:43:54-05:00"
   },
   "LAC": {
    "watch": [
@@ -770,8 +770,8 @@
    "checked": "2026-11-29T10:41:07-05:00"
   },
   "2026_13_KC_LA": {
-   "verdict": "partly",
-   "summary": "The market moved from Rams -1.5 to Chiefs -1.5; the Rams will again be without WRs Puka Nacua and Davante Adams, who covers some of our gap.",
+   "verdict": "explained",
+   "summary": "The line moved from Rams -1.5 to Chiefs -1.5 as the Rams' injuries piled up: WRs Nacua and Adams out, LG Bill Murray lost for the season and TEs Davis Allen (IR) and Tyler Higbee (bruised lung) hurt vs Green Bay.",
    "reasons": [
     {
      "text": "The Rams won't open Davante Adams' practice window, ruling him out for Week 13; Puka Nacua (MCL surgery) is out.",
@@ -780,22 +780,31 @@
      "date": "2026-11-28"
     },
     {
-     "text": "TE Davis Allen is headed to IR after the Green Bay game and TE Terrance Ferguson needs season-ending surgery.",
-     "source": "NBC Sports",
-     "url": "https://nbcsports.com/fantasy/football/player-news/2026-11-28/rams-wont-open-davante-adams-practice-window",
+     "text": "McVay on Nov. 28: LG Bill Murray (Achilles) is out for the season, TE Davis Allen (ankle) goes on IR, and TE Tyler Higbee (pulmonary contusion) won't practice; his status is a Wednesday call.",
+     "source": "Rams.com",
+     "url": "https://www.therams.com/news/rams-injury-updates-steve-avila-bill-murray-davis-allen-tyler-higbee-davante-adams-week-13-2026-chiefs",
      "date": "2026-11-28"
     },
     {
-     "text": "Kansas City lost 13-10 at Buffalo on Thanksgiving night (now 8-3); the Rams beat Green Bay 26-13 (7-4).",
-     "source": "ESPN",
-     "url": "https://www.espn.com/nfl/scoreboard",
+     "text": "Kansas City has hits too: Andy Reid said RG Trey Smith and WR Jalen Royals sprained ankles in the 13-10 loss at Buffalo, which keeps the move from being bigger.",
+     "source": "Yahoo Sports",
+     "url": "https://sports.yahoo.com/nfl/articles/andy-reid-gives-2-injury-050000116.html",
      "date": "2026-11-27"
     }
    ],
    "swings": {
-    "KC": "Kansas City played well in the 13-10 loss at Buffalo (Nov. 26) without RB Kenneth Walker III, and the market moved this line 3 pts toward the Chiefs, more than our rating did."
+    "KC": "Kansas City played well in the 13-10 loss at Buffalo (Nov. 26) without RB Kenneth Walker III, and the market moved this line 3 pts toward the Chiefs, more than our rating did.",
+    "LA": "The market dropped the Rams from -1.5 to +1.5 after McVay's Nov. 28 update: LG Bill Murray out for the season, TE Davis Allen to IR, TE Tyler Higbee (bruised lung) uncertain (Rams.com)."
    },
-   "checked": "2026-11-29T10:41:07-05:00"
+   "checked": "2026-11-29T10:43:54-05:00",
+   "returning": [
+    {
+     "team": "LA",
+     "player": "Steve Avila",
+     "text": "LG (hamstring) sat out the Green Bay game and is expected back at practice this week, with the hope he plays Thursday.",
+     "url": "https://www.therams.com/news/rams-injury-updates-steve-avila-bill-murray-davis-allen-tyler-higbee-davante-adams-week-13-2026-chiefs"
+    }
+   ]
   },
   "2026_13_DET_ATL": {
    "verdict": "partly",
