@@ -25,7 +25,12 @@ import pandas as pd
 import requests
 
 BASE = 'https://api.the-odds-api.com/v4/sports'
-SPORT_KEYS = {'nfl': 'americanfootball_nfl'}
+SPORT_KEYS = {'nfl': 'americanfootball_nfl', 'cbb': 'basketball_ncaab'}
+# Sport calendar (Dylan, 2026-11-30: keep calls low): months each sport is fetched in, how far ahead its lines matter,
+# and the hour (ET) the 'pre' fetch aims at: NFL the day's first kickoff; CBB the evening slate (first tip 6 PM+).
+SEASON_MONTHS = {'nfl': (9, 10, 11, 12, 1, 2), 'cbb': (11, 12, 1, 2, 3, 4)}
+AHEAD_H = {'nfl': 24 * 7, 'cbb': 36}
+PRE_FROM_HOUR = {'nfl': 0, 'cbb': 18}
 CREDIT_FLOOR = 40
 SLOTS = True              # the am + pre windows (see above); None = every build (paid plan)
 SHOW_BEST = False         # best available line + book picker: off since 2026-11-30 (see above)
@@ -71,12 +76,18 @@ def _key():
     return k
 
 
-def _slot(now, kicks):
-    """The fetch window this build is in, or None. kicks: upcoming kickoffs (tz-aware)."""
+def _slot(now, kicks, sport='nfl'):
+    """The fetch window this build is in, or None. kicks: upcoming kickoffs (tz-aware). No fetch out of season or
+    when no game starts within the sport's look-ahead."""
+    if now.month not in SEASON_MONTHS.get(sport, range(1, 13)):
+        return None
+    if not any(now < k <= now + timedelta(hours=AHEAD_H.get(sport, 168)) for k in kicks):
+        return None
     if SLOTS is None:
         return now.strftime('%Y-%m-%dT%H')
     day = now.strftime('%Y-%m-%d')
-    first = min((k for k in kicks if k.tz_convert(ET).strftime('%Y-%m-%d') == day and k > now), default=None)
+    first = min((k for k in kicks if k.tz_convert(ET).strftime('%Y-%m-%d') == day and k > now
+                 and k.tz_convert(ET).hour >= PRE_FROM_HOUR.get(sport, 0)), default=None)
     if first is not None and first - now <= timedelta(minutes=90):
         return day + ' pre'
     if 10 <= now.hour < 12:
@@ -98,19 +109,18 @@ def load(sport, kicks=()):
         saved = {'fetched': None, 'slot': None, 'remaining': None, 'events': []}
     now = pd.Timestamp.now(tz=ET)
     slot = _slot(now, [pd.Timestamp(k).tz_convert(ET) if pd.Timestamp(k).tzinfo else
-                       pd.Timestamp(k).tz_localize(ET) for k in kicks if k is not None and not pd.isna(k)])
+                       pd.Timestamp(k).tz_localize(ET) for k in kicks if k is not None and not pd.isna(k)], sport)
     key = _key()
     if not key or slot is None or slot == saved.get('slot'):
         return saved
-    left = saved.get('remaining')
-    if left is not None and saved.get('fetched') and pd.Timestamp(saved['fetched']).month != now.month:
-        left = None                                   # a new month: the quota has reset
+    left = _credits_left(now)                         # account-wide: the newest count across every sport's file
     if left is not None and left < CREDIT_FLOOR:
         print(f'  ! Odds API: {left} credits left, below {CREDIT_FLOOR}; showing the last fetch')
         return saved
     if left is not None and not slot.endswith('pre'):
         days_left = (now + pd.offsets.MonthEnd(0)).day - now.day + 1
-        if left - FETCH_COST < CREDIT_FLOOR + days_left * FETCH_COST:      # keep every remaining pre-kickoff fetch
+        in_season = sum(1 for s in SPORT_KEYS if now.month in SEASON_MONTHS.get(s, ()))
+        if left - FETCH_COST < CREDIT_FLOOR + days_left * FETCH_COST * in_season:   # keep every pre-game fetch
             print(f'  Odds API: skipping the {slot} fetch to save credits for pre-kickoff ({left} left)')
             return saved
     try:
@@ -129,6 +139,50 @@ def load(sport, kicks=()):
     json.dump(out, open(path, 'w', encoding='utf-8'))
     print(f'  Odds API: {len(events)} {sport.upper()} games ({slot}), {out["remaining"]} credits left this month')
     return out
+
+
+def _credits_left(now):
+    """Credits left this month from the newest saved fetch of any sport (None if unknown or from a past month)."""
+    best = None
+    for s in SPORT_KEYS:
+        try:
+            d = json.load(open(f'odds_api_{s}.json', encoding='utf-8'))
+        except (OSError, ValueError):
+            continue
+        if d.get('fetched') and d.get('remaining') is not None and (best is None or d['fetched'] > best[0]):
+            best = (d['fetched'], d['remaining'])
+    if best is None or pd.Timestamp(best[0]).month != now.month:
+        return None
+    return best[1]
+
+
+def name_matcher(variants, mascots=None):
+    """variants: {our key: [names it may go by]}; mascots: {our key: mascot}. Returns a function: Odds API team name
+    -> our key or None. College names come as 'Duke Blue Devils': matched whole first; otherwise the trailing words
+    are dropped only when they are that school's own mascot (so 'Miami (OH) RedHawks' never becomes Miami)."""
+    import re
+    norm = lambda t: re.sub(r'[^a-z0-9]', '', str(t).lower().replace('&', 'and').replace('state', 'st')
+                            .replace('saint', 'st'))
+    idx = {}
+    for key, names in variants.items():
+        for n in names:
+            if n:
+                idx.setdefault(norm(n), key)
+    masc = {k: norm(m) for k, m in (mascots or {}).items() if m}
+
+    def match(name):
+        if not name:
+            return None
+        k = idx.get(norm(name))
+        if k:
+            return k
+        words = str(name).split()
+        for cut in range(len(words) - 1, 0, -1):
+            k = idx.get(norm(' '.join(words[:cut])))
+            if k and masc.get(k) == norm(' '.join(words[cut:])):
+                return k
+        return None
+    return match
 
 
 def _pinnacle(ev):

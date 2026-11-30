@@ -54,6 +54,7 @@ import gap_research as gr
 import featured as fx
 import injury_wire as wire
 import markets as mk
+import odds_api as oa
 import matchups as mu
 
 # ==========================================
@@ -690,7 +691,8 @@ def generate_html(power, metrics, days, info):
             if not g['score']:
                 move += ex.injury_card_row(info['wire'].get('items') if info['wire'].get('mode') == 'curated' else {},
                                            g['away'], g['home'], sport='cbb')
-                move += ex.liquidity_row(next((x.get('spread') for x in info['market_rows'] if str(x.get('game_id')) == str(g['game_id'])), None))
+                move += oa.sharp_row((info.get('sharp') or {}).get(frozenset((g['home'], g['away']))),
+                                     str, info.get('odds_fetched'), theme.k, theme.esc)
             mprof = info['mu_prof']
             if g['home'] in mprof and g['away'] in mprof:
                 move += mu.card_row(g['game_id'], mu.headline(mprof, mu.BASKETBALL_CATS, g['away'], g['home'], str))
@@ -935,7 +937,14 @@ def main():
     except Exception as e:
         print(f'  ! totals model failed: {e}')
         total_fn = None
-    generate_html(power, metrics, days, {'total_fn': total_fn, 'val_live': val.live_records('cbb'), 'scale': scale, 'history': hist, 'freshness': freshness, 'wire': wire_data,
+    # sharp market (Pinnacle first seen -> now), The Odds API, budget-scheduled (odds_api.py)
+    kicks = [g['kick'] for d in days for g in d[1] if not g['score']] if days and isinstance(days[0], tuple) else []
+    odds = oa.load('cbb', kicks=kicks)
+    sharp = oa.sharp_lines(odds, oa.name_matcher({t: [t, f'{t} {(mascots or {}).get(t, "")}'.strip()]
+                                                  for t in teams['team']}, mascots))
+    print(f"  Sharp market (Pinnacle): {len(sharp)} of {len(odds.get('events') or [])} games matched, "
+          f"fetched {odds.get('fetched') or 'never'}")
+    generate_html(power, metrics, days, {'sharp': sharp, 'odds_fetched': odds.get('fetched'), 'total_fn': total_fn, 'val_live': val.live_records('cbb'), 'scale': scale, 'history': hist, 'freshness': freshness, 'wire': wire_data,
                                          'market_rows': market_rows, 'results': (box, spreads),
                                          'mu_units': units, 'mu_games': mu.cover_log_box(box, sp), 'ranks': ranks,
                                          'featured': {g['game_id']: fx.college_reasons(g['away'], g['home'], ranks, g['market'])
