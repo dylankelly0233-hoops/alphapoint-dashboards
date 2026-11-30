@@ -44,7 +44,7 @@ the numbers · sources · last verified, with `reasons` folded under "Details". 
   gap still unexplained after everything you found (0 when fully explained). Omit a number you can't size.
 - The Pinnacle move is drawn on the card by the build from live data, so don't put it in `numbers`; explain it in `why`.
 - **The build pre-fills the numbers** (2026-11-30): candidates carry `injury_pts` (CBB: out/doubtful player values;
-  NFL: non-QB starters newly out/doubtful/IR on this week's official report at the measured position values),
+  NFL: a backup QB at our proposed QB adjustment, plus non-QB starters newly out/doubtful/IR on this week's official report at the measured position values),
   `injured_counted` (who is in them) and `gap_after_injuries`, and the card already shows "injuries ≈X · gap after
   injuries ≈Y" before you write anything. Don't recompute them: judge them. Write `numbers.injury_pts` only to correct
   the build (a player it missed, or a star worth more than his position's floor), and always write `gap_left` (your
@@ -107,14 +107,12 @@ as given; don't invent values for players without one, and size those with the r
 starter by position (QB 1.2, RB 0.4, WR 0.4, TE 0.4, OL 0.3, DL 0.3, LB 0.2, CB 0.2, S 0.3; from 2,450 games of
 open-to-close moves). A starter = plays most snaps most weeks. Add them up for clusters (three OL out ≈ 0.9) and say so:
 "Cincinnati's two starting corners and a safety out (≈0.7) explain part of the 2-point gap." These are the typical
-market reaction, a floor: a star at his position (a top WR or edge rusher) can be worth more. A quarterback change is
-already inside our line (`ours`), so don't count it again; say whether it explains the gap.
-**Check `qb` first on every NFL game** (2026-11-30: a note said "gap left 1.5" on SF at NYG when our SF −4 already had
-Mac Jones in it and our line with Purdy was SF −6.3, the market's number). `qb` gives, per team, the QB our line
-`assumed`, the `regular` starter, and whether the `backup_adjustment_in_line` (`points`) is on; `ours_with_regular_qbs`
-/ `gap_with_regular_qbs` are our line and gap with the regular starters. When the market prices a different QB than
-we do (a starter expected back, or a late change), the QB difference is the explanation: compare the market with the
-matching line, and `gap_left` is what remains after that.
+market reaction, a floor: a star at his position (a top WR or edge rusher) can be worth more. **Quarterbacks (Dylan, 2026-11-30): our line is rated with each team's
+regular QB; a backup is NOT in `ours`.** `qb` gives, per team, the `starter`, the `regular`, whether a `backup` starts,
+and our `proposed_adjustment` for it (about −2.5, measured; not in our line). The build counts a backup in
+`injury_pts` like any other absence (`injured_counted` starts with "QB ..."). So check `qb` first: when a backup starts
+and the market prices him, the adjustment is part of the explanation. When the regular is questionable (e.g. Purdy
+after an ankle sprain), our line is the with-regular number, and `if_out` gives the backup case.
 
 Write `why` as one plain sentence a bettor can read in five seconds. If a team's `history` shows we've been higher or lower on it for 4+ straight games, say whether you found a reason or not.
 

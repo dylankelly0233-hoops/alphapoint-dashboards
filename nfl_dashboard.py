@@ -291,12 +291,13 @@ def _rest(g):
 
 
 def qb_row(qb, away, home):
-    """Game-card line: the QB our line assumes for each team and whether the backup adjustment is in it."""
+    """Game-card line: who starts at QB for each team and, for a backup, our proposed adjustment (not in our line since
+    Dylan, 2026-11-30; the Research Assistant's numbers count it like any other absence)."""
     parts = []
     for t in (away, home):
         q = qb.get(t) or {}
         name, team = q.get('name'), vm.full_name(t).split()[-1]      # nickname, as on the cards
-        adj = f"backup adjustment {q.get('points', -2.5):+.1f} in our line".replace('-', '−')
+        adj = f"proposed adjustment {q.get('points', -2.5):+.1f}, not in our line".replace('-', '−')
         if q.get('wire') == 'new_starter':
             txt = (f"{team}: new starter this week per the Injury Wire ({name or 'the previous starter'} started last "
                    f"game{'; ' + adj if q.get('backup') else ''})")
@@ -308,11 +309,11 @@ def qb_row(qb, away, home):
             pass
         elif q.get('backup'):
             reg = q.get('regular')
-            txt += f' ({adj}' + (f'; {reg} started most of the last 8 games)' if reg and reg != name else ')')
+            txt += f' (backup; {adj}' + (f'; {reg} started most of the last 8 games)' if reg and reg != name else ')')
         elif q.get('wire') == 'uncertain':
-            txt += ' (starter uncertain per the Injury Wire; no adjustment until it is known)'
+            txt += ' (starter uncertain per the Injury Wire)'
         elif q.get('wire') == 'returning':
-            txt += ' (regular starter returning per the Injury Wire; no adjustment)'
+            txt += ' (regular starter returning per the Injury Wire)'
         parts.append(theme.esc(txt))
     return f'<div class="lmove qbrow">{theme.k("QB")}{" · ".join(parts)}</div>'
 
@@ -464,7 +465,8 @@ def generate_html(power, vals, sched, week, info):
             f'<b>Rating</b> is points above or below an average NFL team (0.0); the gap between two teams is the projected '
             f'margin at a neutral site, before home field. It is AlphaPoint\'s own model, built from this season\'s '
             f'play-by-play and results (nflverse): opponent-adjusted team stats weighted toward recent games, starting from '
-            f'last season and fading that start out, with an adjustment when a backup quarterback starts. '
+            f'last season and fading that start out. A backup quarterback is not in the rating: the cards show our proposed '
+            f'adjustment for him separately. '
             f'<b>Biggest movers</b> compares today\'s '
             f'rating with the one saved about a week earlier. Click any team for its page.'))
 
@@ -739,7 +741,8 @@ def main():
     # the curated Injury Wire (when it's for this week) says which teams start a backup QB; the model adjusts for it
     pre_wire = wire.load_wire('nfl', week, {})
     power, scale_info = build_own_ratings(nflm.team_ratings(vm.SEASON, pre_wire.get('items')))
-    qb_info = nflm.qb_table(vm.SEASON, pre_wire.get('items'))       # what the line assumes at QB (shown on each card)
+    qb_info = nflm.qb_table(vm.SEASON, pre_wire.get('items'))       # who starts at QB and our proposed adjustment (cards)
+    gr.NFL_QB = qb_info                                              # injury numbers count it like other absences
     for src, names in scale_info['unmatched'].items():
         print(f'  ! {src} names not matched: {", ".join(names)}')
     missing = power.loc[power['composite'].isna(), 'abbr'].tolist()

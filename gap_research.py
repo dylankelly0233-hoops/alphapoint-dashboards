@@ -151,6 +151,7 @@ def _nfl_inj():
 
 
 NFL_OUT = {'Out', 'Doubtful', 'Injured Reserve', 'Suspension'}
+NFL_QB = {}      # nfl_model.qb_table for this build (set by nfl_dashboard): backups and the proposed QB adjustment
 
 
 def injury_points(sport, gid, team, wire_items=None):
@@ -177,6 +178,11 @@ def injury_points(sport, gid, team, wire_items=None):
                     and (r.get('days_old') or 0) < 7 and not r.get('qb1')):
                 pts += float(vals[grp])
                 who.append(f"{r.get('pos')} {r['name']}")
+        q = NFL_QB.get(team) or {}
+        if q.get('backup') and q.get('points'):          # a backup starts: not in our line since 2026-11-30
+            pts += abs(float(q['points']))
+            who.insert(0, f"QB {q.get('name') or 'backup'} for {q.get('regular') or 'the regular'}"
+                       if q.get('why') != 'wire' else f"QB: new starter per the Injury Wire for {q.get('name') or 'the regular'}")
         return round(pts, 1), who
     hits = [i for i in (wire_items or {}).get(team) or [] if (i.get('impact') or {}).get('adj')]
     return round(sum(i['impact']['adj'] for i in hits), 1), [i.get('player') for i in hits]
@@ -204,8 +210,12 @@ def if_out(sport, gid, team, wire_items=None):
         for r in ((d.get('teams') or {}).get(team) or {}).get('starters_on_report') or []:
             grp = NFL_GROUPS.get(str(r.get('pos', '')).upper())
             if r.get('status') == 'Questionable' and grp in vals and (r.get('pct') or 0) >= 0.6:
-                out.append({'player': r['name'], 'pos': r.get('pos'), 'status': 'questionable', 'pts': float(vals[grp]),
-                            'basis': 'typical market move for a missing starter at this position (a floor)'})
+                qb = grp == 'QB' and (r.get('qb1') or (r.get('pct') or 0) >= 0.4)
+                qpts = abs(float((NFL_QB.get(team) or {}).get('points') or 0)) if qb else 0
+                out.append({'player': r['name'], 'pos': r.get('pos'), 'status': 'questionable',
+                            'pts': qpts or float(vals[grp]),
+                            'basis': 'our proposed backup-QB adjustment' if qpts else
+                                     'typical market move for a missing starter at this position (a floor)'})
     elif sport == 'cbb':
         for it in (wire_items or {}).get(team) or []:
             imp = it.get('impact') or {}
@@ -274,19 +284,14 @@ def write_candidates(sport, games, wire_path=None, wire=None, sharp=None):
             rec['gap_after_injuries'] = _r(sport, gap - pts[g['home']] + pts[g['away']])
         if g.get('qb'):      # NFL: who our line assumes at QB (2026-11-30: a note missed that our SF -4 had Mac Jones in it)
             q = {}
-            line_reg = o
-            for t, nm, sign in ((g['home'], g['home_name'], 1), (g['away'], g['away_name'], -1)):
+            for t, nm in ((g['home'], g['home_name']), (g['away'], g['away_name'])):
                 x = g['qb'].get(t) or {}
-                q[nm] = {'assumed': (f"the new starter per the Injury Wire ({x.get('name')} started last game)"
+                q[nm] = {'starter': (f"the new starter per the Injury Wire ({x.get('name')} started last game)"
                                      if x.get('why') == 'wire' else x.get('name')),
-                         'regular': x.get('regular'), 'backup_adjustment_in_line': bool(x.get('backup')),
-                         'points': x.get('points') if x.get('backup') else 0.0}
-                if x.get('backup') and x.get('points'):
-                    line_reg -= sign * x['points']          # take the backup adjustment back out
+                         'regular': x.get('regular'), 'backup': bool(x.get('backup')),
+                         'proposed_adjustment': x.get('points') if x.get('backup') else 0.0,
+                         'in_our_line': False}       # since 2026-11-30 our line is rated with the regular QB
             rec['qb'] = q
-            if line_reg != o:
-                rec['ours_with_regular_qbs'] = _r(sport, line_reg)
-                rec['gap_with_regular_qbs'] = _r(sport, line_reg - m)
         io = if_out_game(sport, g['gid'], g['home'], g['away'], o, wire)
         if io:
             rec['if_out'] = io

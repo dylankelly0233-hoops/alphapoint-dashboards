@@ -29,6 +29,11 @@ FIX = {'STL': 'LA', 'SD': 'LAC', 'OAK': 'LV', 'JAC': 'JAX', 'LAR': 'LA'}
 # (regular out 3+ games) is left to auto_backups since 2026-11-24 (Dylan: the effect should fade as the ratings take in
 # the absence): as in the research, the flag ends once the backup has started most of the last 8 games.
 BACKUP_STATUSES = {'new_starter'}
+# Dylan, 2026-11-30: the backup-QB adjustment is no longer put into our line. qb_table still flags backups and carries the
+# measured size (params qb.backup, about -2.5; a fading version by the backup's recent starts was tested the same day and
+# did not beat the flat size in both halves: nfl_qb_fade_test.py), and the cards / Research Assistant show it as a
+# proposed adjustment, like the other positions' injury values.
+QB_IN_LINE = False
 
 
 def _fit_stat(tg, teams, asof, stat, prior, pw, p):
@@ -188,7 +193,7 @@ def team_ratings(year, wire_items=None, asof=None):
     for i, t in enumerate(teams):
         r = sum(coef[f] * feats[f][i] for f in s2['feats'] if f != 'home')
         backup = qt.get(t, {}).get('backup', False)
-        out[t] = round(float(q['slope'] * r + (q['backup'] if backup else 0.0)), 2)
+        out[t] = round(float(q['slope'] * r + (q['backup'] if backup and QB_IN_LINE else 0.0)), 2)
     mean = np.mean(list(out.values()))
     return {t: round(v - mean, 2) for t, v in out.items()}
 
