@@ -1,6 +1,6 @@
 {
  "sport": "cbb",
- "generated": "2026-11-30T16:47:39-05:00",
+ "generated": "2026-11-30T18:50:00-05:00",
  "teams": {
   "Dayton": {
    "checked": "2026-11-29T11:48:59-05:00",
@@ -705,12 +705,16 @@
    "watch": []
   },
   "Murray State": {
-   "checked": "2026-11-30T16:47:39-05:00",
+   "checked": "2026-11-30T18:50:00-05:00",
    "watch": []
   },
   "Washington State": {
-   "checked": "2026-11-30T16:47:39-05:00",
+   "checked": "2026-11-30T18:50:00-05:00",
    "watch": []
+  },
+  "Syracuse": {
+   "watch": [],
+   "checked": "2026-11-30T18:50:00-05:00"
   }
  },
  "games": {
@@ -1643,7 +1647,7 @@
    ]
   },
   "401927383": {
-   "checked": "2026-11-30T16:47:39-05:00",
+   "checked": "2026-11-30T18:50:00-05:00",
    "verdict": "unexplained",
    "summary": "No injury or lineup news explains Murray State -10.5 (opened -9.5) vs our -3.5; the market seems to be backing the Racers' 6-1 start at home.",
    "reasons": [
@@ -1736,7 +1740,30 @@
    "swings": {
     "Syracuse": "Syracuse G Garwey Dual sprained his ankle vs Lafayette and is day-to-day for Oklahoma (about 2.6 pts per our player value); Oklahoma beat Purdue 70-63 on Nov 26, so the market moved on both."
    },
-   "checked": "2026-11-30T15:30:00-05:00"
+   "checked": "2026-11-30T18:50:00-05:00",
+   "verdict": "partly",
+   "why": "Syracuse's Dual (day-to-day, ankle) is worth \u22482.3 pts if he sits; our -1.5 vs Oklahoma -5.5 is partly that, nothing else found.",
+   "numbers": {
+    "injury_pts": {
+     "Syracuse": 2.3
+    },
+    "gap_left": 1.8
+   },
+   "sources": [
+    {
+     "source": "Syracuse Orange @ Oklahoma (cuse.com)",
+     "url": "https://cuse.com/news/2026/6/5/mens-basketball-orange-at-oklahoma-in-2026-acc-sec-challenge",
+     "date": "2026-06-05"
+    }
+   ],
+   "reasons": [
+    {
+     "text": "Garwey Dual (24.2 mpg) is day-to-day with a right ankle sprain; if he sits our line moves to Oklahoma -3.7, which would leave about 1.8 pts of the gap. No official ACC/SEC availability report found yet.",
+     "source": "Injury Wire",
+     "url": "https://cuse.com/news/2026/6/5/mens-basketball-orange-at-oklahoma-in-2026-acc-sec-challenge",
+     "date": "2026-11-30"
+    }
+   ]
   },
   "401921778": {
    "swings": {
@@ -1761,6 +1788,18 @@
     "Wisconsin": "Wisconsin guard Jack Janicki (17.8 mpg) is out for the season after foot surgery, a small loss (about 0.6 pts); the Badgers beat Northeastern 91-54 on Nov 26."
    },
    "checked": "2026-11-30T15:30:00-05:00"
+  },
+  "401909710": {
+   "checked": "2026-11-30T18:50:00-05:00",
+   "swings": {
+    "Missouri": "Nothing found: no Missouri injury news turned up; the line moved from Missouri -5.5 to -7.5, so the gap to our number shrank after the market's move."
+   }
+  },
+  "401920383": {
+   "checked": "2026-11-30T18:50:00-05:00",
+   "swings": {
+    "Virginia Tech": "Nothing found: no Virginia Tech injury news turned up; the market moved to Virginia Tech -1.5 while our line moved to Ole Miss -2, with no clear reason."
+   }
   }
  }
 }
