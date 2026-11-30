@@ -619,8 +619,8 @@ def featured_games():
                 if w and len(know) < 2:
                     know.append(f'<b>{theme.esc(tn)}:</b> {theme.esc(w[0].get("text", ""))}')
             gn = (gr.notes(key).get('games') or {}).get(str(s.get('gid'))) or {}
-            if gn.get('summary') and len(know) < 2:
-                know.append(f'<b>Why the market differs:</b> {theme.esc(gn["summary"])}')
+            if (gn.get('why') or gn.get('summary')) and len(know) < 2:
+                know.append(f'<b>Why the market differs:</b> {theme.esc(gn.get("why") or gn["summary"])}')
             for x in s.get('systems') or []:
                 if not x.get('tracking'):
                     know.append(f'<b>{theme.esc(sy.NAMES.get(x.get("key"), "Strategy"))}:</b> {theme.esc(x.get("pick", ""))}')

@@ -787,7 +787,8 @@ def generate_html(p4, vals, sched, week, season_type, info):
         # since 2026-11-24 the line is our model's: its own home-field part (no separate crowd term), rating gap the rest
         move += ex.why_row([('Ratings', r.margin - _hfa(r)), ('Home field', _hfa(r))], r.margin, mkt_margin, r.home, r.away, lead=pr,
                            note='' if r.completed else ex.LOPSIDED_NOTE if big else ex.NO_EDGE)
-        move += gr.card_row('cfb', r.game_id, r.margin, mkt_margin, r.home, r.away, r.home, r.away, bool(r.completed))
+        move += gr.card_row('cfb', r.game_id, r.margin, mkt_margin, r.home, r.away, r.home, r.away, bool(r.completed),
+                            sharp=(info.get('sharp') or {}).get(frozenset((r.home, r.away))))
         prof = info['mu_prof']
         if r.home in prof and r.away in prof:
             move += mu.card_row(r.game_id, mu.headline(prof, MU_CATS, r.away, r.home, str))
@@ -848,7 +849,8 @@ def generate_html(p4, vals, sched, week, season_type, info):
                                  'opened': p.get('opened'), 'sources': p.get('sources'),
                                  'weather': info['weather'].get(str(p['game_id']))}
                                 for p in plog if p['kickoff'] is not None and not pd.isna(p['kickoff'])
-                                and pd.Timestamp(p['kickoff']) > pd.Timestamp.now(tz=pd.Timestamp(p['kickoff']).tz)])
+                                and pd.Timestamp(p['kickoff']) > pd.Timestamp.now(tz=pd.Timestamp(p['kickoff']).tz)],
+                      sharp=info.get('sharp'))
     featured_html = fx.tab(''.join(features), ('Featured games', 'Top 25 clashes and upset watch this week'),
                            'No ranked-vs-ranked or upset-watch games left this week.')
     sched_html = (

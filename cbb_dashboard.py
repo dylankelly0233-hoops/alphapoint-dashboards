@@ -687,7 +687,7 @@ def generate_html(power, metrics, days, info):
                                note='' if g['score'] else ex.LOPSIDED_NOTE if big else ex.NO_EDGE)
             if not big:
                 move += gr.card_row('cbb', g['game_id'], margin, g['market'], g['home'], g['away'], g['home'], g['away'],
-                                    bool(g['score']))
+                                    bool(g['score']), sharp=(info.get('sharp') or {}).get(frozenset((g['home'], g['away']))))
             if not g['score']:
                 move += ex.injury_card_row(info['wire'].get('items') if info['wire'].get('mode') == 'curated' else {},
                                            g['away'], g['home'], sport='cbb')
@@ -758,7 +758,7 @@ def generate_html(power, metrics, days, info):
                                  'sources': {k: v for k, v in (p.get('sources') or {}).items() if '(shadow)' not in k}}
                                 for p in plog if pd.Timestamp(p['kickoff']) > now and 'lopsided' not in p['flags']
                                 and p['game_id'] in ra_scope],   # Research Assistant coverage: see ra_scope above
-                      wire=info['wire'].get('items'))          # with player values attached (injuries in points)
+                      wire=info['wire'].get('items'), sharp=info.get('sharp'))          # with player values attached (injuries in points)
     featured_html = fx.tab(''.join(features), ('Featured games', 'Top 25 clashes and upset watch, next three game days'),
                            'No ranked-vs-ranked or upset-watch games in the next three game days.')
     games_html = (

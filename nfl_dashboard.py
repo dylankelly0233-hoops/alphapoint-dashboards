@@ -569,7 +569,8 @@ def generate_html(power, vals, sched, week, info):
                            + ([('Rest edge', rest)] if abs(rest) >= 0.05 else []),
                            r.margin, r.market, r.home, r.away, lambda t: nick(vm.full_name(t)), lead=pr,
                            note='' if r.score else ex.NO_EDGE)
-        move += gr.card_row('nfl', r.game_id, r.margin, r.market, r.home, r.away, nick(home), nick(away), bool(r.score))
+        move += gr.card_row('nfl', r.game_id, r.margin, r.market, r.home, r.away, nick(home), nick(away), bool(r.score),
+                            sharp=info['sharp'].get(frozenset((r.home, r.away))))
         prof = info['mu_prof']
         if r.home in prof and r.away in prof:
             short = lambda ab: nick(vm.full_name(ab))
@@ -632,7 +633,7 @@ def generate_html(power, vals, sched, week, info):
                       note + (f'<div class="games">{cards}</div>' if cards else '<p class="hint">No games found for this week.</p>')))
     ex.write_spots('nfl', spots)
     ex.log_projections('nfl', plog)
-    gr.write_candidates('nfl', gaps)          # Research Assistant: gaps for the daily Claude run (refresh_gap_research.md)
+    gr.write_candidates('nfl', gaps, sharp=info.get('sharp'))          # Research Assistant: gaps for the daily Claude run (refresh_gap_research.md)
     featured_html = fx.tab(''.join(features), ('Featured games', 'Primetime games this week and next'),
                            'No primetime games left this week or next.')
     sched_html = (

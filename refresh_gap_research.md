@@ -27,11 +27,24 @@ re-check.
        "text": "QB Caleb Williams missed Weeks 7-9 (Bears went 0-3) and returned in Week 10; our ratings still carry those three games.",
        "source": "ESPN", "url": "https://...", "date": "2026-11-12"}]}},
  "games": {
-   "<gid>": {"checked": "2026-11-20T10:15:00-05:00", "verdict": "explained", "summary": "One sentence: why the market is where it is.",
+   "<gid>": {"checked": "2026-11-20T10:15:00-05:00", "verdict": "explained",
+             "why": "One line, under ~140 characters: why the market is where it is.",
+             "numbers": {"injury_pts": {"<team name>": 1.5}, "gap_left": 1.0},
+             "sources": [{"source": "NFL.com", "url": "https://...", "date": "2026-11-19"}],
              "reasons": [{"text": "...", "source": "ESPN", "url": "https://...", "date": "2026-11-19"}],
              "returning": [{"team": "...", "player": "...", "text": "...", "url": "..."}],
              "swings": {"<team key>": "One sentence: what changed since its last game, with the source."}}}}
 ```
+
+**Standard card format (Dylan, 2026-11-30).** Each researched game shows one tight block: verdict · one-line `why` ·
+the numbers · sources · last verified, with `reasons` folded under "Details". Fill it like this:
+- `why`: one plain line a bettor reads in five seconds (replaces `summary`; older notes with only `summary` still show).
+- `numbers.injury_pts`: points each team is weaker by from the absences you counted (from `injury_pts` / the
+  `[worth ≈X]` values / `player_values`; omit a team at 0). `numbers.gap_left`: your estimate of the points of our
+  gap still unexplained after everything you found (0 when fully explained). Omit a number you can't size.
+- The Pinnacle move is drawn on the card by the build from live data, so don't put it in `numbers`; explain it in `why`.
+- `sources`: the 1-3 best links (most official first), each with `source`, `url`, `date`.
+- `reasons`: the detail sentences, as before (at most 3).
 
 ## 1. Rating watch (every team in `watch_teams`)
 Our ratings (our own models) are built from **past results**. Since 2026-11-24 only NFL and college basketball are published, and they no longer use TeamRankings, nfelo, Sagarin, Torvik, SP+ or Haslametrics: never name those sources in a note. They go wrong when the team that played those games is not the team taking the field now. For each team, look back over this week and the previous 4-6 weeks (whole season for long absences) and list anything that makes the past results a poor guide to the team today:
@@ -55,6 +68,15 @@ Rough sizes (point spread) for judging what is meaningful: NFL starting QB 4-7 p
 ## 2. Why the market differs (every game with `gap_flag` true)
 Check for both teams: who is out; **who is coming back** (especially when a team's `swing` is 4+ or its `history` shows we've been lower on it lately; list returns in `returning`); coaching changes; schedule spots (short week, long travel, a bye, three road games in a row, back-to-backs); weather (`weather`: wind 15+ mph, heavy rain or snow, outdoors); motivation (rivalry, playoff or bowl spot, eliminated team, lookahead); line movement from the opener and what likely moved it.
 
+**Pinnacle line moves (Dylan, 2026-11-30): explain them, don't re-search for them.** Games Pinnacle has priced carry
+`pinnacle`: `first` (`spread_home`, `total`, `seen` time) and `now` (`spread_home`, `total`, `as_of`), spreads as the
+home team's number (negative = home favored); `spread_move` (+ = toward the home team), `toward_us` (true = Pinnacle
+moved toward our line), `gap_vs_pinnacle_now` (our home margin minus Pinnacle's), `total_move`, and `changes`: each
+change with `between` = the two fetch times it happened between. Use these as the line-move facts instead of searching
+Action Network / Covers. Your job is the cause: match the move's window to the injury report or news times you find,
+e.g. "Pinnacle moved 1.5 toward us between Wed 10 AM and Thu 6 PM, after Smith was ruled out on Thursday's report."
+A move toward us with no news found is worth saying too. No `pinnacle` key = no sharp line yet; fall back to `opened`.
+
 Then pick a verdict:
 - **explained**: what you found plausibly covers most of the gap (about two thirds or more), and it pushes the market's way.
 - **partly**: it covers some of the gap, or it's real but small.
@@ -76,7 +98,7 @@ open-to-close moves). A starter = plays most snaps most weeks. Add them up for c
 market reaction, a floor: a star at his position (a top WR or edge rusher) can be worth more. A quarterback change is
 already inside our line (`ours`), so don't count it again; say whether it explains the gap.
 
-Write `summary` as one plain sentence a bettor can read in five seconds. If a team's `history` shows we've been higher or lower on it for 4+ straight games, say whether you found a reason or not.
+Write `why` as one plain sentence a bettor can read in five seconds. If a team's `history` shows we've been higher or lower on it for 4+ straight games, say whether you found a reason or not.
 
 ## Rules
 **Verify every result before you write it** (2026-11-23: a note written from search snippets claimed a Nevada loss
@@ -99,6 +121,6 @@ every score, record, named result and games-missed count; a number you confirmed
 Link the most official source you found, and say which report it is in the text when you can ("on Friday's SEC
 availability report"). Never cite a news.google.com redirect: use the publisher's own URL from the search result.
 
-Use web search and fetch (ESPN, team sites, beat writers, CBS / Rotowire injury pages, Action Network or Covers for line moves). Use only what you actually find; every item needs a source link and date. Don't invent players, injuries or reports; if a page is unclear, leave it out. Keep each sentence under about 200 characters, at most 3 reasons per game. If there are more than 25 flagged games, do the 25 with the biggest |gap| first and note how many were skipped; if there are more than 60 watch teams, cover the teams in flagged games first, then the teams playing soonest.
+Use web search and fetch (ESPN, team sites, beat writers, CBS / Rotowire injury pages; line moves come from `pinnacle`, with Action Network or Covers only when it's missing). Use only what you actually find; every item needs a source link and date. Don't invent players, injuries or reports; if a page is unclear, leave it out. Keep each sentence under about 200 characters, at most 3 reasons per game. If there are more than 25 flagged games, do the 25 with the biggest |gap| first and note how many were skipped; if there are more than 60 watch teams, cover the teams in flagged games first, then the teams playing soonest.
 
 Then add `gap_notes_{sport}.json` to the commit in the runbook's push step, and add one line to the report: `Research Assistant: W teams with rating-watch items; N gap games (E explained, P partly, U unexplained)`.

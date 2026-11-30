@@ -225,8 +225,9 @@ def items(n):
         for i, w in enumerate(v.get('watch') or []):
             yield f'teams/{t}/watch[{i}]', v, w.get('text', ''), [t], None
     for g, v in (n.get('games') or {}).items():
-        if v.get('summary'):
-            yield f'games/{g}/summary', v, v['summary'], [], g
+        for fld in ('why', 'summary'):
+            if v.get(fld):
+                yield f'games/{g}/{fld}', v, v[fld], [], g
         for i, r in enumerate(v.get('reasons') or []):
             yield f'games/{g}/reasons[{i}]', v, r.get('text', ''), [], g
         for t, x in (v.get('swings') or {}).items():

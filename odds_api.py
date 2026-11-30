@@ -135,7 +135,7 @@ def load(sport, kicks=()):
     out = {'fetched': now.isoformat(timespec='seconds'), 'slot': slot,
            'remaining': int(float(r.headers['x-requests-remaining'])) if r.headers.get('x-requests-remaining') else None,
            'used': r.headers.get('x-requests-used'), 'events': events,
-           'first': _first_seen(saved, events, now)}
+           'first': _first_seen(saved, events, now), 'moves': _moves(saved, events, now)}
     json.dump(out, open(path, 'w', encoding='utf-8'))
     print(f'  Odds API: {len(events)} {sport.upper()} games ({slot}), {out["remaining"]} credits left this month')
     return out
@@ -215,6 +215,33 @@ def _first_seen(saved, events, now):
     return {k: v for k, v in first.items() if k in live}
 
 
+def _moves(saved, events, now):
+    """{event id: [{'after': previous fetch, 't': this fetch, 'spread': home point, 'total': points}, ...]}: each time
+    Pinnacle's spread or total differs from the last one we saw, so a move can be placed between two fetch times
+    (Research Assistant, 2026-11-30). The first entry is the first sighting ('after' None). Past games dropped."""
+    hist = {k: list(v) for k, v in (saved.get('moves') or {}).items()}
+    for ev in saved.get('events') or []:              # games seen before move tracking began: seed from the last fetch
+        hp, tp = _pinnacle(ev)
+        if ev.get('id') and ev['id'] not in hist and (hp is not None or tp is not None):
+            f = (saved.get('first') or {}).get(ev['id']) or {}
+            hist[ev['id']] = ([{'after': None, 't': f.get('t'), 'spread': f.get('spread'), 'total': f.get('total')}]
+                              if f and (f.get('spread'), f.get('total')) != (hp, tp) else [])
+            hist[ev['id']].append({'after': None if not hist[ev['id']] else f.get('t'), 't': saved.get('fetched'),
+                                   'spread': hp, 'total': tp})
+    live = set()
+    for ev in events:
+        live.add(ev.get('id'))
+        hp, tp = _pinnacle(ev)
+        if hp is None and tp is None:
+            continue
+        h = hist.setdefault(ev['id'], [])
+        last = h[-1] if h else None
+        if last is None or (hp, tp) != (last.get('spread'), last.get('total')):
+            h.append({'after': saved.get('fetched') if last else None, 't': now.isoformat(timespec='seconds'),
+                      'spread': hp, 'total': tp})
+    return {k: v for k, v in hist.items() if k in live}
+
+
 def sharp_lines(data, team_name):
     """{frozenset(team keys): {'home': key, 'first': (spread, total, time), 'now': (spread, total)}} for games not
     yet started, spreads as the home team's number."""
@@ -229,8 +256,9 @@ def sharp_lines(data, team_name):
         if not h or not a or (hp is None and tp is None):
             continue
         f = first.get(ev.get('id')) or {'spread': hp, 'total': tp, 't': data.get('fetched')}   # first sight is now
-        out[frozenset((h, a))] = {'home': h, 'away': a, 'now': (hp, tp),
-                                  'first': (f.get('spread'), f.get('total'), f.get('t'))}
+        out[frozenset((h, a))] = {'home': h, 'away': a, 'now': (hp, tp), 'fetched': data.get('fetched'),
+                                  'first': (f.get('spread'), f.get('total'), f.get('t')),
+                                  'moves': (data.get('moves') or {}).get(ev.get('id')) or []}
     return out
 
 

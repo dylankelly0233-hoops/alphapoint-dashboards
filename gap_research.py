@@ -99,10 +99,46 @@ def _inj_text(item):
     return t
 
 
-def write_candidates(sport, games, wire_path=None, wire=None):
+def pinnacle_facts(g, ours):
+    """
+    Pinnacle line-move facts for one game (Dylan, 2026-11-30: explain line moves instead of re-searching for them), from
+    odds_api.sharp_lines: first-seen and current spread (home team's number) and total, the spread move from our side
+    (toward_us = Pinnacle moved toward our projected line), and each change with the two fetch times it fell between.
+    ours: our projected home margin. None when Pinnacle has no line for the game.
+    """
+    if not g:
+        return None
+    (s0, t0, ft), (s1, t1) = g['first'], g['now']
+    out = {'first': {'spread_home': s0, 'total': t0, 'seen': ft}, 'now': {'spread_home': s1, 'total': t1,
+                                                                        'as_of': g.get('fetched')}}
+    if s0 is not None and s1 is not None:
+        mv = s0 - s1                                    # + = toward the home team (its margin went up)
+        out['spread_move'] = round(mv, 1)
+        if mv and ours is not None:
+            out['toward_us'] = (mv > 0) == (ours > -s0)
+        if ours is not None:
+            out['gap_vs_pinnacle_now'] = round(ours + s1, 1)    # our home margin minus Pinnacle's
+    if t0 is not None and t1 is not None:
+        out['total_move'] = round(t1 - t0, 1)
+    ch = []
+    hist = g.get('moves') or []
+    for a, b in zip(hist, hist[1:]):
+        d = {'between': [b.get('after') or a.get('t'), b.get('t')]}
+        if a.get('spread') is not None and b.get('spread') is not None and a['spread'] != b['spread']:
+            d['spread_home'] = [a['spread'], b['spread']]
+        if a.get('total') is not None and b.get('total') is not None and a['total'] != b['total']:
+            d['total'] = [a['total'], b['total']]
+        if len(d) > 1:
+            ch.append(d)
+    out['changes'] = ch
+    return out
+
+
+def write_candidates(sport, games, wire_path=None, wire=None, sharp=None):
     """
     games: [{gid, kick, home, away, home_name, away_name, ours, market, opened, sources: {name: home margin}, weather}]
     (home/away = the keys used in projections and the Injury Wire; *_name = display names).
+    sharp: odds_api.sharp_lines output ({frozenset((home, away)): ...}), for the Pinnacle line-move facts.
     """
     if wire is None:          # wire: {team: [items]} already in memory (CBB passes it with player values attached)
         try:
@@ -133,6 +169,9 @@ def write_candidates(sport, games, wire_path=None, wire=None):
         if any(pts.values()):
             rec['injury_pts'] = {g['home_name']: pts[g['home']], g['away_name']: pts[g['away']]}
             rec['gap_after_injuries'] = _r(sport, gap - pts[g['home']] + pts[g['away']])
+        pf = pinnacle_facts((sharp or {}).get(frozenset((g['home'], g['away']))), o)
+        if pf:
+            rec['pinnacle'] = pf
         out.append(rec)
     teams = sorted({t for r in out if r['gap_flag'] or sport in WATCH_ALL for t in (r['home'], r['away'])})
     swings = sorted({(r['gid'], side) for r in out for side, name in (('home', r['home_name']), ('away', r['away_name']))
@@ -197,14 +236,14 @@ def lean_hold(sport, gid, home, away, home_name, away_name, wire_items):
                         f"{str(q[0].get('text', '')).strip().rstrip('.')}.")
     n = ((notes(sport).get('games') or {}).get(str(gid)) or {})
     if n.get('verdict') == 'explained':
-        return f"the news covers most of the gap between our number and the market: {str(n.get('summary', '')).strip().rstrip('.')}."
+        return f"the news covers most of the gap between our number and the market: {str(n.get('why') or n.get('summary') or '').strip().rstrip('.')}."
     return None
 
 
 def partly(sport, gid):
     """The Research Assistant's one-line summary when it found news that covers part of the gap, else None."""
     n = ((notes(sport).get('games') or {}).get(str(gid)) or {})
-    return str(n.get('summary', '')).strip().rstrip('.') or None if n.get('verdict') == 'partly' else None
+    return str(n.get('why') or n.get('summary') or '').strip().rstrip('.') or None if n.get('verdict') == 'partly' else None
 
 
 def _vs(gap, name, sport=None):
@@ -273,13 +312,93 @@ def last_verified(sport, gid, *teams):
     return best.isoformat() if best is not None else n.get('generated')
 
 
-def card_row(sport, gid, ours, market, home, away, home_name, away_name, completed=False):
+def _num_text(sport, x):
+    return f'{abs(x):.{DIGITS.get(sport, 1)}f}'.rstrip('0').rstrip('.') if x is not None else ''
+
+
+def pinnacle_text(sport, pf, home_name=None, away_name=None):
+    """'Pinnacle moved 1.5 toward us (between Wed 10:17 AM and Thu 6:17 PM)' from pinnacle_facts, or ''."""
+    if not pf or pf.get('spread_move') is None:
+        return ''
+    mv = pf['spread_move']
+    if not mv:
+        return 'Pinnacle: no move since first seen' if pf['first'].get('seen') != pf['now'].get('as_of') else ''
+    side = 'toward us' if pf.get('toward_us') else 'away from us' if 'toward_us' in pf else (
+        f'toward {home_name if mv > 0 else away_name}' if home_name else '')
+    when = ''
+    ch = [c for c in pf.get('changes') or [] if 'spread_home' in c]
+    if ch:
+        a, b = ch[-1]['between']
+        when = f' (last move between {oa_when(a)} and {oa_when(b)})' if a and b else ''
+    return f'Pinnacle moved {_num_text(sport, mv)} {side}{when}'.strip()
+
+
+def oa_when(t):
+    try:
+        t = pd.Timestamp(t)
+        t = t.tz_localize('UTC') if t.tzinfo is None else t
+        return t.tz_convert('America/New_York').strftime('%a %I:%M %p').replace(' 0', ' ')
+    except (ValueError, TypeError):
+        return str(t)
+
+
+def standard_block(sport, n, ours, sharp, home_name, away_name):
+    """
+    The standard Research Assistant format for one game (Dylan, 2026-11-30), as card lines:
+      [VERDICT] one-line why
+      Numbers: injuries ≈X · Pinnacle moved Y toward us (when) · gap left ≈Z
+      Sources: linked names
+      Details (folded): the reason sentences
+    Reads both note formats: new ('why', 'numbers', 'sources') and old ('summary', 'reasons'), so older notes still show.
+    """
+    esc = theme.esc
+    v = n.get('verdict')
+    why = n.get('why') or n.get('summary') or ''
+    out = [f'<span class="gverdict {esc(v or "")}">{esc(VERDICT_TEXT.get(v, v or ""))}</span> {esc(why)}']
+    num = n.get('numbers') or {}
+    parts = []
+    inj = num.get('injury_pts')
+    if isinstance(inj, dict):
+        inj = ', '.join(f'{esc(t)} ≈{_num_text(sport, x)}' for t, x in inj.items() if x)
+    elif inj is not None:
+        inj = f'≈{_num_text(sport, inj)}'
+    if inj:
+        parts.append(f'injuries {inj} {_u(sport)}')
+    pt = pinnacle_text(sport, pinnacle_facts(sharp, ours), home_name, away_name) if sharp else ''
+    if pt:
+        parts.append(esc(pt))
+    elif num.get('pinnacle'):
+        parts.append(esc(num['pinnacle']))
+    if num.get('gap_left') is not None:
+        parts.append(f'gap left ≈{_num_text(sport, num["gap_left"])} {_u(sport)}')
+    if parts:
+        out.append('<b>Numbers:</b> ' + ' · '.join(parts))
+    srcs, seen = [], set()
+    for r in list(n.get('sources') or []) + list(n.get('reasons') or []):
+        url = r.get('url')
+        if not url or url in seen:
+            continue
+        seen.add(url)
+        srcs.append(f'<a href="{esc(url)}" target="_blank" rel="noopener">{esc(r.get("source") or "source")}</a>'
+                    + (f' <span class="muted">{esc(str(r["date"])[:10])}</span>' if r.get('date') else ''))
+    if srcs:
+        out.append('<b>Sources:</b> ' + ' · '.join(srcs[:4]))
+    details = [esc(r.get('text', '')) for r in n.get('reasons') or [] if r.get('text')]
+    if details:
+        out.append('<details><summary>Details</summary>' + ''.join(f'<div>· {d}</div>' for d in details) + '</details>')
+    return out
+
+
+def card_row(sport, gid, ours, market, home, away, home_name, away_name, completed=False, sharp=None):
     """
     The Research Assistant block on a game card (Dylan, 2026-11-20: 'double and triple down'): on EVERY upcoming game
     that has something to say, (1) Rating watch: news this week or in recent weeks that could make our rating of either
     team too high or too low now (an absence the ratings were built through, a return, a QB or coaching change), even
     when we agree with the market; (2) when our line is GAP_MIN+ from the market, why the market differs; (3) our
     history on each team and big week-to-week swings. Always says when it was researched. Notes never change our line.
+    The 'why' block uses one standard format (Dylan, 2026-11-30): verdict · one-line why · the numbers (injury points,
+    Pinnacle's move from our side, gap left) · sources · last verified, with the reason sentences folded under Details.
+    sharp: this game's odds_api.sharp_lines entry (for the Pinnacle move), or None.
     """
     if completed or ours is None or market is None or ours != ours or market != market:
         return ''
@@ -295,13 +414,7 @@ def card_row(sport, gid, ours, market, home, away, home_name, away_name, complet
     if big:
         bits.append('<span class="gsub">Why the market differs</span>')
     if big and n:
-        v = n.get('verdict')
-        bits.append(f'<span class="gverdict {theme.esc(v or "")}">{theme.esc(VERDICT_TEXT.get(v, v or ""))}</span> '
-                    f'{theme.esc(n.get("summary", ""))}')
-        for r in n.get('reasons') or []:
-            src = (f' <a href="{theme.esc(r["url"])}" target="_blank" rel="noopener">{theme.esc(r.get("source") or "source")}</a>'
-                   if r.get('url') else '')
-            bits.append(f'· {theme.esc(r.get("text", ""))}{src}')
+        bits += standard_block(sport, n, ours, sharp, home_name, away_name)
     elif big:
         bits.append('<span class="hint">Not researched yet: the Research Assistant checks gaps like this on its next run.</span>')
     for team, name, g in ((home, home_name, gap), (away, away_name, -gap)):
@@ -328,6 +441,7 @@ def card_row(sport, gid, ours, market, home, away, home_name, away_name, complet
 CSS = """
 .gapwhy div { margin: 2px 0; font-size: 13.5px; line-height: 1.45; }
 .gapwhy a { color: var(--accent); }
+.gapwhy details summary { cursor: pointer; color: var(--muted, #64748b); font-size: 12.5px; }
 .gverdict { font: 700 11px/1 var(--display); letter-spacing: .6px; text-transform: uppercase; padding: 3px 6px;
             border-radius: 4px; color: #fff; background: #64748b; }
 .gverdict.explained { background: #15803d; } .gverdict.partly { background: #b45309; } .gverdict.unexplained { background: #1d4ed8; }
