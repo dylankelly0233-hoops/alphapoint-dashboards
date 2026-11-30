@@ -1,6 +1,6 @@
 {
  "sport": "nfl",
- "generated": "2026-11-30T12:50:00-05:00",
+ "generated": "2026-11-30T14:50:00-05:00",
  "teams": {
   "ARI": {
    "checked": "2026-11-30T10:45:00-05:00",
@@ -41,7 +41,7 @@
    "watch": []
   },
   "CAR": {
-   "checked": "2026-11-30T12:50:00-05:00",
+   "checked": "2026-11-30T14:50:00-05:00",
    "watch": [
     {
      "direction": "too_high",
@@ -454,12 +454,12 @@
    ]
   },
   "TB": {
-   "checked": "2026-11-30T10:45:00-05:00",
+   "checked": "2026-11-30T14:50:00-05:00",
    "watch": [
     {
      "direction": "too_high",
      "since": "2026-11-23",
-     "text": "S Antoine Winfield Jr. (ankle) and CB Benjamin Morrison (hamstring) are ruled out for Monday vs. Carolina.",
+     "text": "S Antoine Winfield Jr. (ankle), CB Benjamin Morrison (hamstring/back) and CB Josh Hayes (knee) are out for Monday vs. Carolina on the Friday report; Monday's inactives are not out yet.",
      "source": "Tampa Bay Buccaneers",
      "url": "https://www.buccaneers.com/news/buccaneers-panthers-injury-report-nov-28-week-12",
      "date": "2026-11-28"
@@ -803,7 +803,7 @@
    }
   },
   "2026_13_SF_NYG": {
-   "checked": "2026-11-30T10:45:00-05:00",
+   "checked": "2026-11-30T14:50:00-05:00",
    "swings": {
     "SF": "Last week the market priced Brock Purdy out (Mac Jones started the 20-17 win over Seattle); at -5.5 it now looks to expect his return from the ankle sprain, which is not yet confirmed.",
     "NYG": "The Giants' 34-30 win at Indianapolis (Nov. 29) lifted our rating; the market's SF -5.5 likely prices a Purdy return. RB Cam Skattebo (calf) is uncertain."
@@ -811,6 +811,32 @@
    "verified_numbers": [
     "34-30",
     "20-17"
+   ],
+   "verdict": "partly",
+   "why": "The market (SF -6) likely prices Purdy's return from his ankle sprain; we are at SF -4, and his status is unconfirmed until he practices.",
+   "numbers": {
+    "gap_left": 1.5
+   },
+   "sources": [
+    {
+     "source": "NFL.com",
+     "url": "https://www.nfl.com/news/brock-purdy-ankle-out-49ers-seahawks-mac-jones-start",
+     "date": "2026-11-29"
+    }
+   ],
+   "reasons": [
+    {
+     "text": "Purdy missed the Seattle game; Shanahan is optimistic for the Giants but won't know until he practices. The line moved from SF -5.5 to -6; Pinnacle has no move since its first look.",
+     "source": "NFL.com",
+     "url": "https://www.nfl.com/news/brock-purdy-ankle-out-49ers-seahawks-mac-jones-start",
+     "date": "2026-11-29"
+    },
+    {
+     "text": "The Giants are thin on defense (Burns and Edmunds on IR, Newsome out, Phillips inactive in Week 12) and Skattebo is uncertain.",
+     "source": "Yahoo Sports",
+     "url": "https://sports.yahoo.com/nfl/articles/giants-cam-skattebo-confirms-injury-233832631.html",
+     "date": "2026-11-29"
+    }
    ]
   },
   "2026_13_CAR_MIN": {
@@ -837,6 +863,38 @@
      "player": "Christian Darrisaw",
      "text": "LT out vs. Atlanta with a shoulder injury; O'Connell hopes he plays in Week 13.",
      "url": "https://sports.yahoo.com/nfl/articles/vikings-injuries-did-not-stop-033521395.html"
+    }
+   ]
+  },
+  "2026_12_CAR_TB": {
+   "checked": "2026-11-30T14:50:00-05:00"
+  },
+  "2026_13_CIN_CLE": {
+   "checked": "2026-11-30T14:50:00-05:00",
+   "verdict": "partly",
+   "why": "CLE lost Watson to a knee injury and Sanders starts; the market moved CIN from -5.5 to -7, covering about half of our 2.7 gap.",
+   "numbers": {
+    "gap_left": 1.5
+   },
+   "sources": [
+    {
+     "source": "NFL.com",
+     "url": "https://www.nfl.com/news/browns-quarterback-deshaun-watson-carted-off-with-apparent-leg-injury-in-loss-to-raiders",
+     "date": "2026-11-30"
+    }
+   ],
+   "reasons": [
+    {
+     "text": "The market opened Cincinnati -5.5 and is now -7 after Watson's knee injury; we are at -9.7, still 2.7 more on the Bengals.",
+     "source": "NFL.com",
+     "url": "https://www.nfl.com/news/browns-quarterback-deshaun-watson-carted-off-with-apparent-leg-injury-in-loss-to-raiders",
+     "date": "2026-11-30"
+    },
+    {
+     "text": "Burrow finished the win over New Orleans on a sore ankle and said he'll be all right; Higgins (hamstring) and Risner (knee) were inactive. Their Week 13 status is not yet known.",
+     "source": "Yahoo Sports",
+     "url": "https://sports.yahoo.com/nfl/articles/joe-burrow-ankle-injury-ill-214756333.html",
+     "date": "2026-11-29"
     }
    ]
   }

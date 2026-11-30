@@ -1,6 +1,6 @@
 {
  "sport": "cbb",
- "generated": "2026-11-30T11:43:59-05:00",
+ "generated": "2026-11-30T14:50:00-05:00",
  "teams": {
   "Dayton": {
    "checked": "2026-11-29T11:48:59-05:00",
@@ -1669,6 +1669,37 @@
    "swings": {
     "Washington State": "Nothing found: no Washington State injury news; the gap grew because the market rates Murray State (6-1, beat Wisconsin 70-53) much higher than our ratings do.",
     "Murray State": "Nothing found: the market moved on Murray State without a clear reason."
+   }
+  },
+  "401912712": {
+   "checked": "2026-11-30T14:50:00-05:00",
+   "verdict": "unexplained",
+   "why": "We have UNC -4 vs a market of Arkansas -1.5 (opened UNC +1.5); I found no new news explaining the move.",
+   "numbers": {
+    "gap_left": 5.6
+   },
+   "reasons": [
+    {
+     "text": "Possible factors from earlier notes: UNC guard Neo Avdalas is out about two months, and C Cameron Fens plays under a restraining order through a hearing on Dec 1, so he could be ruled out.",
+     "source": "ESPN",
+     "url": "https://www.espn.com/mens-college-basketball/story/_/id/50511206/north-carolina-guard-neo-avdalas-wrist-2-months",
+     "date": "2026-11-17"
+    }
+   ],
+   "swings": {
+    "Arkansas": "Nothing found: the market moved about 3 points toward Arkansas since the open without a clear reason."
+   }
+  },
+  "401906775": {
+   "checked": "2026-11-30T14:50:00-05:00",
+   "swings": {
+    "Florida": "Guard Boogie Fland (shoulder, re-injured vs Notre Dame) has missed three recent Florida games and his status for Duke is unreported; he may be the cause of the swing."
+   }
+  },
+  "401906870": {
+   "checked": "2026-11-30T14:50:00-05:00",
+   "swings": {
+    "Louisville": "Nothing new found: Seth Trimble returned for the Nov. 24 Texas Tech win, which the ratings may not fully reflect yet; the market has stayed at Louisville -4.5."
    }
   }
  }
