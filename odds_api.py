@@ -34,6 +34,9 @@ US_BOOKS = {'betonlineag': 'BetOnline', 'betmgm': 'BetMGM', 'betrivers': 'BetRiv
             'bovada': 'Bovada', 'williamhill_us': 'Caesars', 'draftkings': 'DraftKings', 'fanatics': 'Fanatics',
             'fanduel': 'FanDuel', 'lowvig': 'LowVig', 'mybookie': 'MyBookie'}
 ET = 'America/New_York'
+# Readers choose their books on the page (Dylan, 2026-11-29: a reader in CT has different books than one in NY); the
+# choice is saved in their browser. Default: the state-regulated books; the offshore ones can be switched on.
+REGULATED = ('draftkings', 'fanduel', 'betmgm', 'williamhill_us', 'betrivers', 'fanatics')
 
 
 def _key():
@@ -192,7 +195,7 @@ def game_lines(data, team_name, sport='nfl'):
         if not h or not a:
             continue
         names = {ev['home_team']: h, ev['away_team']: a}
-        g = {'sharp': {}, 'sharp_total': None, 'best': {}, 'best_over': None, 'best_under': None}
+        g = {'sharp': {}, 'sharp_total': None, 'best': {}, 'best_over': None, 'best_under': None, 'offers': {}}
         offers = {h: [], a: [], 'Over': [], 'Under': []}
         for bk in ev.get('bookmakers') or []:
             sp, tt = _market(bk, 'spreads'), _market(bk, 'totals')
@@ -202,7 +205,7 @@ def game_lines(data, team_name, sport='nfl'):
                 un = next((o for o in tt if o.get('name') == 'Under'), None)
                 if ov and un:
                     g['sharp_total'] = (ov['point'], ov['price'], un['price'])
-            title = US_BOOKS.get(bk.get('key'))
+            title = bk.get('key') if bk.get('key') in US_BOOKS else None
             if not title:
                 continue
             ok = lambda o: o.get('point') is not None and PRICE_RANGE[0] <= o.get('price', 0) <= PRICE_RANGE[1]
@@ -221,16 +224,24 @@ def game_lines(data, team_name, sport='nfl'):
         st = g['sharp_total']
         fair_t = (_fair_total(sport, st[0], st[1], st[2]) if st
                   else _median([x[0] for x in offers['Over'] + offers['Under']]))
-        for t, home_side in ((h, True), (a, False)):
+        # every offer with its expected value; the page picks the best among the reader's books
+        scored = {}
+        for role, t, home_side in (('h', h, True), ('a', a, False)):
             if offers[t] and mu is not None:
-                scored = [(_ev_spread(sport, mu, home_side, p, pr), (p, pr, bk)) for p, pr, bk in offers[t]]
-                scored = [x for x in scored if x[0] is not None]
-                if scored:
-                    g['best'][t] = max(scored, key=lambda x: x[0])[1]
-        for side, over in (('Over', True), ('Under', False)):
+                scored[role] = [(p, pr, bk, _ev_spread(sport, mu, home_side, p, pr)) for p, pr, bk in offers[t]]
+        for role, side, over in (('o', 'Over', True), ('u', 'Under', False)):
             if offers[side] and fair_t is not None:
-                g['best_over' if over else 'best_under'] = max(
-                    offers[side], key=lambda x: _ev_total(sport, fair_t, over, x[0], x[1]))
+                scored[role] = [(p, pr, bk, _ev_total(sport, fair_t, over, p, pr)) for p, pr, bk in offers[side]]
+        g['offers'] = {r: [[x[0], x[1], x[2], round(x[3], 4)] for x in v if x[3] is not None] for r, v in scored.items()}
+
+        def pick(role):
+            xs = [x for x in g['offers'].get(role, []) if x[2] in REGULATED]
+            x = max(xs, key=lambda x: x[3]) if xs else None
+            return (x[0], x[1], US_BOOKS[x[2]]) if x else None
+        for role, t in (('h', h), ('a', a)):
+            if (v := pick(role)):
+                g['best'][t] = v
+        g['best_over'], g['best_under'] = pick('o'), pick('u')
         out[frozenset((h, a))] = g
     return out
 
@@ -263,9 +274,9 @@ def card_row(g, home, away, label, fetched, k, esc):
         v = g['sharp'].get(t)
         return cell(*v) if v else cell(None, None)
 
-    def best(t):
+    def best(t, role):
         v = g['best'].get(t)
-        return cell(*v) if v else cell(None, None)
+        return (cell(*v) if v else cell(None, None)).replace('<td', f'<td data-r="{role}"', 1)
 
     rows = ''
     if g['sharp'] or st:
@@ -273,13 +284,18 @@ def card_row(g, home, away, label, fetched, k, esc):
                  + (cell(st[0], st[1], prefix='o') + cell(st[0], st[2], prefix='u') if st else cell(None, None) * 2)
                  + '</tr>')
     bo, bu = g['best_over'], g['best_under']
-    rows += ('<tr><th>Best</th>' + best(away) + best(home)
-             + (cell(bo[0], bo[1], bo[2], 'o') if bo else cell(None, None))
-             + (cell(bu[0], bu[1], bu[2], 'u') if bu else cell(None, None)) + '</tr>')
+    rows += ('<tr><th>Best</th>' + best(away, 'a') + best(home, 'h')
+             + (cell(bo[0], bo[1], bo[2], 'o') if bo else cell(None, None)).replace('<td', '<td data-r="o"', 1)
+             + (cell(bu[0], bu[1], bu[2], 'u') if bu else cell(None, None)).replace('<td', '<td data-r="u"', 1) + '</tr>')
     when = ''
     if fetched:
         t = pd.Timestamp(fetched).tz_convert(ET)
         when = f'<span class="asof">as of {t.strftime("%a %#I:%M %p" if os.name == "nt" else "%a %-I:%M %p")} ET</span>'
     head = (f'<tr><th></th><th>{esc(label(away))}</th><th>{esc(label(home))}</th><th>Over</th><th>Under</th></tr>')
-    return (f'<div class="lmove oddsb"><div class="oddsh">{k("Sharp & best lines")}{when}</div>'
+    data = esc(json.dumps(g.get('offers') or {}, separators=(',', ':')))
+    books = {x[2] for v in (g.get('offers') or {}).values() for x in v}
+    names = esc(json.dumps({b: US_BOOKS[b] for b in sorted(books) if b in US_BOOKS}, separators=(',', ':')))
+    reg = esc(json.dumps(list(REGULATED), separators=(',', ':')))
+    return (f'<div class="lmove oddsb" data-offers="{data}" data-books="{names}" data-reg="{reg}"><div class="oddsh">{k("Sharp & best lines")}'
+            f'<span>{when} <button type="button" class="bookbtn">Books</button></span></div>'
             f'<table class="oddst">{head}{rows}</table></div>')

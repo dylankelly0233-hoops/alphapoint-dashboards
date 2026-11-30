@@ -106,7 +106,7 @@ TIPS = {
     'Our pricing': 'How our line is built, in points toward each team: the rating gap, then home edge and any crowd, game-situation, back-to-back or goalie adjustments. A Spread line appears only when the posted spread clears −110 at our fair line (the market moved part of the way toward our number, by how much of past gaps showed up in results, with key numbers and pushes counted). A Total line appears when our total clears −110 or sits 3+ points from the market. Hover the percentage for the fair number.',
     'Why': 'How our projected line is built, in points toward each team: the rating gap between the teams, then home edge and any game-situation or goalie adjustments. It adds up to our line, so you can see whether a gap with the market comes from the ratings or from an adjustment the market may already know about.',
     'Confidence': 'How much to trust our projected line, based only on whether the rating sources behind it agree: High = they land within 2 points of each other, Medium = 2 to 4 apart, Low = more than 4. It does not account for injuries, news or weather.',
-    'Sharp & best lines': "Sportsbook lines from The Odds API. Sharp = Pinnacle's spread and total: a market-making book known for taking the largest bets, so its number is the closest thing to the market's own estimate (from its public site, may lag slightly). Best = the US-book offer on each side with the highest expected value at Pinnacle's number (or the books' median), counting how often games land on each number and pushes: half a point at a key number like 3 or 7 is worth more than elsewhere, so a better number can beat a better price or the other way round. Refreshed three times a day during the trial; the time shown is the last update.",
+    'Sharp & best lines': "Sportsbook lines from The Odds API. Sharp = Pinnacle's spread and total: a market-making book known for taking the largest bets, so its number is the closest thing to the market's own estimate (from its public site, may lag slightly). Best = the US-book offer on each side with the highest expected value at Pinnacle's number (or the books' median), counting how often games land on each number and pushes: half a point at a key number like 3 or 7 is worth more than elsewhere, so a better number can beat a better price or the other way round. Use Books to choose the sportsbooks you can bet at (saved in this browser; default: the state-regulated books). Refreshed three times a day during the trial; the time shown is the last update.",
     'Weather': 'Kickoff forecast for outdoor stadiums. Wind of 15+ mph and heavy rain cut into passing and scoring more than anything else the ratings miss.',
     'Trade Signal': 'From the value metrics: BUY = the team has won fewer games than its play supports (a luck-driven discount); SELL = more than it supports. Context about a team, not a side: replayed week by week over past seasons, tagged sides beat the closing line about 50% of the time (NFL 50% of 1,257 games, college basketball 50% of 5,474, college football 50% of 1,150). The market already prices it.',
     'Buy candidates': 'Teams whose record trails their underlying play the most (wins below expectation).',
@@ -616,6 +616,13 @@ td.pos { color: var(--pos); font-weight: 600; } td.neg { color: var(--neg); font
 .oddst .pr { color: var(--muted); font-size: 12px; }
 .oddst .bk { display: block; color: var(--muted); font-size: 11px; line-height: 1.2; }
 .oddst .na { color: var(--muted); }
+.bookbtn { margin-left: 6px; font: 700 10.5px/1 var(--display); letter-spacing: .6px; text-transform: uppercase; color: var(--muted); background: var(--surface-2); border: 1px solid var(--line); border-radius: 6px; padding: 3px 7px; cursor: pointer; }
+.bookpanel { position: fixed; z-index: 60; left: 50%; top: 50%; transform: translate(-50%, -50%); width: min(320px, 92vw); max-height: 80vh; overflow: auto; background: var(--surface); color: var(--ink); border: 1px solid var(--line); border-radius: 12px; box-shadow: 0 12px 40px rgba(0,0,0,.25); padding: 14px 16px; font-size: 14px; }
+.bookpanel .bph { display: flex; justify-content: space-between; align-items: center; }
+.bookpanel .bpx { background: none; border: 0; font-size: 20px; color: var(--muted); cursor: pointer; }
+.bookpanel label { display: block; padding: 5px 0; border-top: 1px solid var(--line); cursor: pointer; }
+.bookpanel .bpb { display: flex; gap: 8px; margin-top: 10px; }
+.bookpanel .bpb button { flex: 1; padding: 6px; border: 1px solid var(--line); border-radius: 8px; background: var(--surface-2); color: var(--ink); cursor: pointer; }
 .card.game.flash { outline: 3px solid var(--accent); outline-offset: 2px; transition: outline-color .4s; }
 .card.game { scroll-margin-top: 64px; }
 .whychart { display: block; max-width: 420px; margin-top: 6px; overflow: visible; }
@@ -1330,6 +1337,57 @@ document.querySelectorAll('table.sortable').forEach(t => {
     n.appendChild(b);
   }));
   apply();
+})();
+
+// Sharp & best lines: readers pick their sportsbooks (Dylan, 2026-11-29: books differ by state). Each card carries
+// every book's offer with its expected value; 'Best' is the highest-value offer among the chosen books. Saved in
+// this browser only; default = the state-regulated books.
+(function () {
+  const blocks = Array.from(document.querySelectorAll('.oddsb[data-offers]'));
+  if (!blocks.length) return;
+  const KEY = 'ap_books';
+  const names = {}; let reg = [];
+  blocks.forEach(b => { try { Object.assign(names, JSON.parse(b.dataset.books || '{}')); reg = JSON.parse(b.dataset.reg || '[]'); } catch (e) {} });
+  let mine = null;
+  try { mine = JSON.parse(localStorage.getItem(KEY) || 'null'); } catch (e) { mine = null; }
+  const chosen = () => mine || reg;
+  const fmtPt = (p, pre) => pre ? pre + p : (p === 0 ? 'PK' : (p > 0 ? '+' : '−') + Math.abs(p));
+  const fmtPr = p => (p > 0 ? '+' : '−') + Math.abs(p);
+  function render() {
+    const on = chosen();
+    blocks.forEach(b => {
+      let offers = {}; try { offers = JSON.parse(b.dataset.offers); } catch (e) { return; }
+      b.querySelectorAll('td[data-r]').forEach(td => {
+        const r = td.dataset.r, xs = (offers[r] || []).filter(x => on.indexOf(x[2]) >= 0);
+        if (!xs.length) { td.className = 'na'; td.textContent = '—'; return; }
+        const x = xs.reduce((m, y) => (y[3] > m[3] ? y : m));
+        const pre = r === 'o' ? 'o' : r === 'u' ? 'u' : '';
+        td.className = '';
+        td.innerHTML = '<b>' + fmtPt(x[0], pre) + '</b> <span class="pr">' + fmtPr(x[1]) + '</span><span class="bk">' + (names[x[2]] || x[2]) + '</span>';
+      });
+    });
+  }
+  function panel() {
+    let p = document.getElementById('bookpanel');
+    if (p) { p.remove(); return; }
+    p = document.createElement('div'); p.id = 'bookpanel'; p.className = 'bookpanel';
+    const keys = Object.keys(names).sort((a, b) => (reg.indexOf(b) >= 0) - (reg.indexOf(a) >= 0) || names[a].localeCompare(names[b]));
+    const on = chosen();
+    p.innerHTML = '<div class="bph"><b>Your sportsbooks</b><button type="button" class="bpx" aria-label="Close">×</button></div>'
+      + '<p class="hint">Best shows the best-value line among the books you check. Saved in this browser.</p>'
+      + keys.map(k => '<label><input type="checkbox" value="' + k + '"' + (on.indexOf(k) >= 0 ? ' checked' : '') + '> ' + names[k]
+                 + (reg.indexOf(k) >= 0 ? '' : ' <span class="muted">(offshore)</span>') + '</label>').join('')
+      + '<div class="bpb"><button type="button" data-set="reg">State-regulated</button><button type="button" data-set="all">All</button></div>';
+    document.body.appendChild(p);
+    const save = () => { mine = Array.from(p.querySelectorAll('input:checked')).map(i => i.value);
+                         try { localStorage.setItem(KEY, JSON.stringify(mine)); } catch (e) {} render(); };
+    p.querySelectorAll('input').forEach(i => i.addEventListener('change', save));
+    p.querySelectorAll('[data-set]').forEach(btn => btn.addEventListener('click', () => {
+      p.querySelectorAll('input').forEach(i => { i.checked = btn.dataset.set === 'all' || reg.indexOf(i.value) >= 0; }); save(); }));
+    p.querySelector('.bpx').addEventListener('click', () => p.remove());
+  }
+  document.querySelectorAll('.bookbtn').forEach(b => b.addEventListener('click', e => { e.stopPropagation(); panel(); }));
+  if (mine) render();
 })();
 
 // First visit: how to read a card (Dylan, 2026-11-24). Shown once per browser; 'Got it' hides it for good.
