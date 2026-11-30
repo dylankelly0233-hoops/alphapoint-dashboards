@@ -128,7 +128,10 @@ def _starters(year, asof=None):
         if x.empty:
             continue
         names = dict(zip(x.qb, x.name))
-        reg = Counter(x.qb).most_common(1)[0][0]
+        cnt = Counter(x.qb)               # most starts in the last 8; a tie goes to the more recent starter (2026-11-30:
+        top = max(cnt.values())           # SEA Lock 4 / Darnold 4 made Lock 'regular' while Darnold had 3 of the last 4)
+        last_idx = {q: i for i, q in enumerate(x.qb)}
+        reg = max((q for q in cnt if cnt[q] == top), key=lambda q: last_idx[q])
         out[team] = {'last': names[x.qb.iloc[-1]], 'regular': names[reg], 'auto': len(x) >= 3 and x.qb.iloc[-1] != reg}
     _ST[key] = out
     return out
