@@ -941,8 +941,11 @@ def main():
     # sharp market (Pinnacle first seen -> now), The Odds API, budget-scheduled (odds_api.py)
     kicks = [g['kick'] for d in days for g in d[1] if not g['score']] if days and isinstance(days[0], tuple) else []
     odds = oa.load('cbb', kicks=kicks)
-    sharp = oa.sharp_lines(odds, oa.name_matcher({t: [t, f'{t} {(mascots or {}).get(t, "")}'.strip()]
-                                                  for t in teams['team']}, mascots))
+    cbb_match = oa.name_matcher({t: [t, f'{t} {(mascots or {}).get(t, "")}'.strip()] for t in teams['team']}, mascots)
+    sharp = oa.sharp_lines(odds, cbb_match)
+    miss = sorted({n for ev in odds.get('events') or [] for n in (ev.get('home_team'), ev.get('away_team')) if n and not cbb_match(n)})
+    if miss:
+        print(f"  Sharp market: {len(miss)} Odds API names not matched: {'; '.join(miss[:40])}")
     print(f"  Sharp market (Pinnacle): {len(sharp)} of {len(odds.get('events') or [])} games matched, "
           f"fetched {odds.get('fetched') or 'never'}")
     generate_html(power, metrics, days, {'sharp': sharp, 'odds_fetched': odds.get('fetched'), 'total_fn': total_fn, 'val_live': val.live_records('cbb'), 'scale': scale, 'history': hist, 'freshness': freshness, 'wire': wire_data,
