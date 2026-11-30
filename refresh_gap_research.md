@@ -109,6 +109,12 @@ open-to-close moves). A starter = plays most snaps most weeks. Add them up for c
 "Cincinnati's two starting corners and a safety out (≈0.7) explain part of the 2-point gap." These are the typical
 market reaction, a floor: a star at his position (a top WR or edge rusher) can be worth more. A quarterback change is
 already inside our line (`ours`), so don't count it again; say whether it explains the gap.
+**Check `qb` first on every NFL game** (2026-11-30: a note said "gap left 1.5" on SF at NYG when our SF −4 already had
+Mac Jones in it and our line with Purdy was SF −6.3, the market's number). `qb` gives, per team, the QB our line
+`assumed`, the `regular` starter, and whether the `backup_adjustment_in_line` (`points`) is on; `ours_with_regular_qbs`
+/ `gap_with_regular_qbs` are our line and gap with the regular starters. When the market prices a different QB than
+we do (a starter expected back, or a late change), the QB difference is the explanation: compare the market with the
+matching line, and `gap_left` is what remains after that.
 
 Write `why` as one plain sentence a bettor can read in five seconds. If a team's `history` shows we've been higher or lower on it for 4+ straight games, say whether you found a reason or not.
 

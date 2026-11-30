@@ -272,6 +272,19 @@ def write_candidates(sport, games, wire_path=None, wire=None, sharp=None):
             rec['injury_pts'] = {g['home_name']: pts[g['home']], g['away_name']: pts[g['away']]}
             rec['injured_counted'] = {g['home_name']: ip[g['home']][1], g['away_name']: ip[g['away']][1]}
             rec['gap_after_injuries'] = _r(sport, gap - pts[g['home']] + pts[g['away']])
+        if g.get('qb'):      # NFL: who our line assumes at QB (2026-11-30: a note missed that our SF -4 had Mac Jones in it)
+            q = {}
+            line_reg = o
+            for t, nm, sign in ((g['home'], g['home_name'], 1), (g['away'], g['away_name'], -1)):
+                x = g['qb'].get(t) or {}
+                q[nm] = {'assumed': x.get('name'), 'regular': x.get('regular'), 'backup_adjustment_in_line': bool(x.get('backup')),
+                         'points': x.get('points') if x.get('backup') else 0.0}
+                if x.get('backup') and x.get('points'):
+                    line_reg -= sign * x['points']          # take the backup adjustment back out
+            rec['qb'] = q
+            if line_reg != o:
+                rec['ours_with_regular_qbs'] = _r(sport, line_reg)
+                rec['gap_with_regular_qbs'] = _r(sport, line_reg - m)
         io = if_out_game(sport, g['gid'], g['home'], g['away'], o, wire)
         if io:
             rec['if_out'] = io

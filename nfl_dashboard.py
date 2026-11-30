@@ -593,7 +593,8 @@ def generate_html(power, vals, sched, week, info):
         if not r.score:
             gaps.append({'gid': str(r.game_id), 'kick': r.kick, 'home': r.home, 'away': r.away, 'home_name': home,
                          'away_name': away, 'ours': r.margin, 'market': r.market, 'opened': info['opened'].get(str(r.game_id)),
-                         'sources': plog[-1]['sources'], 'weather': info['weather'].get(str(r.game_id))})
+                         'sources': plog[-1]['sources'], 'weather': info['weather'].get(str(r.game_id)),
+                         'qb': {t: (info.get('qb') or {}).get(t) for t in (r.home, r.away)}})
         spots.append(sp)
         card = theme.game_card(theme.kick_text(r.kick), 'Neutral site' if r.neutral else '',
                                side(r.away, away, r.away_value), side(r.home, home, r.home_value),

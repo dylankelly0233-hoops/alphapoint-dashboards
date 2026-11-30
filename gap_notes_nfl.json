@@ -803,7 +803,7 @@
    }
   },
   "2026_13_SF_NYG": {
-   "checked": "2026-11-30T14:50:00-05:00",
+   "checked": "2026-11-30T15:05:00-05:00",
    "swings": {
     "SF": "Last week the market priced Brock Purdy out (Mac Jones started the 20-17 win over Seattle); at -5.5 it now looks to expect his return from the ankle sprain, which is not yet confirmed.",
     "NYG": "The Giants' 34-30 win at Indianapolis (Nov. 29) lifted our rating; the market's SF -5.5 likely prices a Purdy return. RB Cam Skattebo (calf) is uncertain."
@@ -812,10 +812,10 @@
     "34-30",
     "20-17"
    ],
-   "verdict": "partly",
-   "why": "The market (SF -6) likely prices Purdy's return from his ankle sprain; we are at SF -4, and his status is unconfirmed until he practices.",
+   "verdict": "explained",
+   "why": "The whole gap is the QB: our SF -4 has Mac Jones in it (-2.5 backup adjustment); with Purdy we'd be SF -6.3, the market's -6. Purdy's status is unconfirmed until he practices.",
    "numbers": {
-    "gap_left": 1.5
+    "gap_left": 0
    },
    "sources": [
     {
@@ -825,6 +825,12 @@
     }
    ],
    "reasons": [
+    {
+     "text": "Our line assumes Mac Jones, who started Week 12; the market's SF -6 matches our line with Purdy (SF -6.3). If Purdy is ruled out, expect the line to move toward SF -4.",
+     "source": "NFL.com",
+     "url": "https://www.nfl.com/news/brock-purdy-ankle-out-49ers-seahawks-mac-jones-start",
+     "date": "2026-11-29"
+    },
     {
      "text": "Purdy missed the Seattle game; Shanahan is optimistic for the Giants but won't know until he practices. The line moved from SF -5.5 to -6; Pinnacle has no move since its first look.",
      "source": "NFL.com",
