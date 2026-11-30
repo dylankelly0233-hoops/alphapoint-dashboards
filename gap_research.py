@@ -181,7 +181,7 @@ def injury_points(sport, gid, team, wire_items=None):
         if q.get('backup') and q.get('points'):          # a backup starts: not in our line since 2026-11-30
             pts += abs(float(q['points']))
             who.insert(0, f"QB {q.get('name') or 'backup'} for {q.get('regular') or 'the regular'}"
-                       if q.get('why') != 'wire' else f"QB: new starter per the Injury Wire for {q.get('name') or 'the regular'}")
+                       if q.get('why') != 'wire' else f"QB: new starter per the Injury Wire ({q.get('name') or 'the regular'} started last game)")
         return round(pts, 1), who
     hits = [i for i in (wire_items or {}).get(team) or [] if (i.get('impact') or {}).get('adj')]
     return round(sum(i['impact']['adj'] for i in hits), 1), [i.get('player') for i in hits]
