@@ -1,292 +1,213 @@
 {
  "sport": "nfl",
  "week": 12,
- "generated": "2026-11-29T12:18:28-05:00",
+ "generated": "2026-11-30T10:40:00-05:00",
  "movers": [
+  {
+   "team": "CLE",
+   "tag": "QB",
+   "text": "QB Deshaun Watson was carted off late in the 16-13 loss to Las Vegas with a 'significant' knee injury (ACL tear feared, per NFL Network/ESPN); Shedeur Sanders starts vs. Cincinnati.",
+   "source": "NFL.com",
+   "url": "https://www.nfl.com/news/browns-quarterback-deshaun-watson-carted-off-with-apparent-leg-injury-in-loss-to-raiders",
+   "date": "2026-11-30",
+   "qb_status": "new_starter"
+  },
+  {
+   "team": "PIT",
+   "tag": "QB",
+   "text": "Pittsburgh benched and then released Aaron Rodgers last week; Mason Rudolph started the 27-5 Black Friday win over Denver and is the starter for Houston.",
+   "source": "CBS Sports",
+   "url": "https://www.cbssports.com/nfl/news/steelers-vs-broncos-live-updates-score-highlights/live/",
+   "date": "2026-11-27",
+   "qb_status": "new_starter"
+  },
   {
    "team": "SF",
    "tag": "QB",
-   "text": "QB Brock Purdy (ankle) is OUT vs. Seattle; Mac Jones starts. Adam Schefter reported Sunday that Purdy is 'not guaranteed' to return for Week 13 at the Giants.",
-   "source": "ESPN",
-   "url": "https://www.espn.com/nfl/team/injuries/_/name/sf",
+   "text": "QB Brock Purdy (mid-ankle sprain) missed the Seattle game; Shanahan is 'optimistic' for the Giants, but his status won't be known until he practices this week. Mac Jones started Week 12.",
+   "source": "NFL.com",
+   "url": "https://www.nfl.com/news/brock-purdy-ankle-out-49ers-seahawks-mac-jones-start",
    "date": "2026-11-29",
-   "qb_status": "new_starter"
+   "qb_status": "uncertain"
   },
   {
    "team": "LAC",
    "tag": "QB",
-   "text": "QB Justin Herbert (concussion) is OUT vs. New England on Friday's final report; DJ Uiagalelei makes his first NFL start.",
-   "source": "NFL injury report",
-   "url": "https://www.nfl.com/injuries/",
-   "date": "2026-11-27",
-   "qb_status": "new_starter"
-  },
-  {
-   "team": "SEA",
-   "tag": "QB",
-   "text": "QB Sam Darnold (quad/ribs), out Weeks 9-10 before the bye, practiced fully all week and has no game status: he starts at San Francisco. LT Charles Cross is back too.",
-   "source": "NFL injury report",
-   "url": "https://www.nfl.com/injuries/",
-   "date": "2026-11-27",
-   "qb_status": "returning"
-  },
-  {
-   "team": "ARI",
-   "tag": "QB",
-   "text": "QB Carson Beck (back) is OUT vs. Washington on the final report, his second straight missed game; Josh Johnson starts again. Gardner Minshew is on IR.",
-   "source": "NFL injury report",
-   "url": "https://www.nfl.com/injuries/",
-   "date": "2026-11-27",
-   "qb_status": "new_starter"
-  },
-  {
-   "team": "CIN",
-   "tag": "KEY",
-   "text": "WR Tee Higgins (hamstring) is INACTIVE vs. New Orleans after not practicing all week; G Dalton Risner (knee) is also inactive.",
+   "text": "QB Justin Herbert (concussion) missed the 35-10 loss to New England; his status for Tampa Bay is open. DJ Uiagalelei started Week 12.",
    "source": "ESPN",
-   "url": "https://www.espn.com/nfl/story/_/id/50633582/bengals-wr-tee-higgins-inactive-due-hamstring-injury",
-   "date": "2026-11-29"
+   "url": "https://www.espn.com/nfl/story/_/id/50615818/qb-dj-uiagalelei-start-chargers-justin-herbert-concussion-protocol",
+   "date": "2026-11-27",
+   "qb_status": "uncertain"
+  },
+  {
+   "team": "NO",
+   "tag": "QB",
+   "text": "QB Tyler Shough hurt his right (throwing) arm/shoulder in the 19-9 loss at Cincinnati and returned; Kellen Moore gave no timeline for Green Bay.",
+   "source": "NBC Sports (PFT)",
+   "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/tyler-shough-exits-with-apparent-right-arm-injury",
+   "date": "2026-11-29",
+   "qb_status": "uncertain"
   }
  ],
  "teams": {
+  "CLE": [
+   {
+    "team": "CLE",
+    "tag": "QB",
+    "text": "QB Deshaun Watson was carted off late in the 16-13 loss to Las Vegas with a 'significant' knee injury (ACL tear feared, per NFL Network/ESPN); Shedeur Sanders starts vs. Cincinnati.",
+    "source": "NFL.com",
+    "url": "https://www.nfl.com/news/browns-quarterback-deshaun-watson-carted-off-with-apparent-leg-injury-in-loss-to-raiders",
+    "date": "2026-11-30",
+    "qb_status": "new_starter"
+   }
+  ],
+  "PIT": [
+   {
+    "team": "PIT",
+    "tag": "QB",
+    "text": "Pittsburgh benched and then released Aaron Rodgers last week; Mason Rudolph started the 27-5 Black Friday win over Denver and is the starter for Houston.",
+    "source": "CBS Sports",
+    "url": "https://www.cbssports.com/nfl/news/steelers-vs-broncos-live-updates-score-highlights/live/",
+    "date": "2026-11-27",
+    "qb_status": "new_starter"
+   }
+  ],
   "SF": [
    {
     "team": "SF",
     "tag": "QB",
-    "text": "QB Brock Purdy (ankle) is OUT vs. Seattle; Mac Jones starts. Adam Schefter reported Sunday that Purdy is 'not guaranteed' to return for Week 13 at the Giants.",
-    "source": "ESPN",
-    "url": "https://www.espn.com/nfl/team/injuries/_/name/sf",
+    "text": "QB Brock Purdy (mid-ankle sprain) missed the Seattle game; Shanahan is 'optimistic' for the Giants, but his status won't be known until he practices this week. Mac Jones started Week 12.",
+    "source": "NFL.com",
+    "url": "https://www.nfl.com/news/brock-purdy-ankle-out-49ers-seahawks-mac-jones-start",
     "date": "2026-11-29",
-    "qb_status": "new_starter"
+    "qb_status": "uncertain"
    },
    {
     "team": "SF",
     "tag": "KEY",
-    "text": "RT Colton McKivitz (fractured, dislocated ankle) is on IR; LB Dre Greenlaw (neck) and CB Upton Stout (shoulder) are questionable vs. Seattle.",
+    "text": "RT Colton McKivitz (fractured, dislocated ankle) is on IR.",
     "source": "NFL injury report",
     "url": "https://www.nfl.com/injuries/",
-    "date": "2026-11-27"
+    "date": "2026-11-30"
    }
   ],
   "LAC": [
    {
     "team": "LAC",
     "tag": "QB",
-    "text": "QB Justin Herbert (concussion) is OUT vs. New England on Friday's final report; DJ Uiagalelei makes his first NFL start.",
-    "source": "NFL injury report",
-    "url": "https://www.nfl.com/injuries/",
+    "text": "QB Justin Herbert (concussion) missed the 35-10 loss to New England; his status for Tampa Bay is open. DJ Uiagalelei started Week 12.",
+    "source": "ESPN",
+    "url": "https://www.espn.com/nfl/story/_/id/50615818/qb-dj-uiagalelei-start-chargers-justin-herbert-concussion-protocol",
     "date": "2026-11-27",
-    "qb_status": "new_starter"
+    "qb_status": "uncertain"
    },
    {
     "team": "LAC",
     "tag": "CLUSTER",
-    "text": "LB Daiyan Henley (knee) is out and CB Tarheeb Still (ankle) and DE Tuli Tuipulotu (ankle) are questionable vs. New England; OTs Rashawn Slater and Trevor Penning are on IR.",
+    "text": "LB Daiyan Henley (knee) was out and CB Tarheeb Still and DE Tuli Tuipulotu (ankles) were questionable in Week 12; OTs Rashawn Slater and Trevor Penning and S Derwin James are on IR.",
     "source": "NFL injury report",
     "url": "https://www.nfl.com/injuries/",
-    "date": "2026-11-27"
+    "date": "2026-11-30"
    }
   ],
-  "SEA": [
+  "NO": [
    {
-    "team": "SEA",
+    "team": "NO",
     "tag": "QB",
-    "text": "QB Sam Darnold (quad/ribs), out Weeks 9-10 before the bye, practiced fully all week and has no game status: he starts at San Francisco. LT Charles Cross is back too.",
-    "source": "NFL injury report",
-    "url": "https://www.nfl.com/injuries/",
-    "date": "2026-11-27",
-    "qb_status": "returning"
+    "text": "QB Tyler Shough hurt his right (throwing) arm/shoulder in the 19-9 loss at Cincinnati and returned; Kellen Moore gave no timeline for Green Bay.",
+    "source": "NBC Sports (PFT)",
+    "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/tyler-shough-exits-with-apparent-right-arm-injury",
+    "date": "2026-11-29",
+    "qb_status": "uncertain"
    },
    {
-    "team": "SEA",
+    "team": "NO",
     "tag": "CLUSTER",
-    "text": "Seattle ruled out RT Abraham Lucas (ankle), G Quenton Nelson (knee) and NT Jarran Reed (toe) at San Francisco on its final report; DT Leonard Williams returns.",
-    "source": "NFL injury report",
-    "url": "https://www.nfl.com/injuries/",
-    "date": "2026-11-27"
+    "text": "OTs Taliese Fuaga and Asim Richards (knees) were both inactive at Cincinnati; TE Juwan Johnson (hamstring) was out.",
+    "source": "ESPN game-day inactives",
+    "url": "https://www.espn.com/nfl/game/_/gameId/401873087",
+    "date": "2026-11-29"
    }
   ],
   "ARI": [
    {
     "team": "ARI",
     "tag": "QB",
-    "text": "QB Carson Beck (back) is OUT vs. Washington on the final report, his second straight missed game; Josh Johnson starts again. Gardner Minshew is on IR.",
-    "source": "NFL injury report",
-    "url": "https://www.nfl.com/injuries/",
+    "text": "QB Carson Beck (back spasms) missed Weeks 11-12; Mike LaFleur says a return vs. Philadelphia is in play, depending on practice from Wednesday. Josh Johnson started both games.",
+    "source": "NBC Sports (PFT)",
+    "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/carson-beck-ruled-out-for-week-12-josh-johnson-to-start",
     "date": "2026-11-27",
-    "qb_status": "new_starter"
+    "qb_status": "uncertain"
    },
    {
     "team": "ARI",
     "tag": "CLUSTER",
-    "text": "OL: LT Paris Johnson Jr. is on IR and G Jon Gaines II (ankle) is out; DBs Will Johnson and Andrew Wingard are on IR. Teryl Austin is interim DC after Nick Rallis was fired.",
+    "text": "OL: LT Paris Johnson Jr. is on IR and G Jon Gaines II (ankle) was out in Week 12; DBs Will Johnson and Andrew Wingard are on IR.",
     "source": "NFL injury report",
     "url": "https://www.nfl.com/injuries/",
-    "date": "2026-11-27"
-   }
-  ],
-  "MIN": [
-   {
-    "team": "MIN",
-    "tag": "CLUSTER",
-    "text": "Minnesota's inactives vs. Atlanta include LT Christian Darrisaw, WR Jordan Addison, CB Isaiah Rodgers and LB Blake Cashman (back); Ryan Van Demark starts at LT.",
-    "source": "ESPN game-day inactives",
-    "url": "https://www.espn.com/nfl/game/_/gameId/401873084",
-    "date": "2026-11-29"
-   },
-   {
-    "team": "MIN",
-    "tag": "QB",
-    "text": "Kirk Cousins starts vs. Atlanta; Kyler Murray (hamstring, out since Week 8) is active as the backup, with Carson Wentz the inactive emergency third QB.",
-    "source": "ESPN game-day inactives",
-    "url": "https://www.espn.com/nfl/game/_/gameId/401873084",
-    "date": "2026-11-29",
-    "qb_status": "settled"
+    "date": "2026-11-30"
    }
   ],
   "NE": [
    {
     "team": "NE",
     "tag": "QB",
-    "text": "QB Drake Maye (fractured fibula, Week 10) is OUT at the Chargers; Tommy DeVito makes another start.",
-    "source": "NFL injury report",
-    "url": "https://www.nfl.com/injuries/",
-    "date": "2026-11-27",
+    "text": "QB Drake Maye (fractured fibula) remains out; Tommy DeVito (17 of 22, 2 TD in the 35-10 win at the Chargers) stays the starter for Buffalo.",
+    "source": "Yahoo Sports",
+    "url": "https://sports.yahoo.com/nfl/articles/patriots-accomplished-something-against-chargers-113541418.html",
+    "date": "2026-11-30",
     "qb_status": "new_starter"
    },
    {
     "team": "NE",
     "tag": "KEY",
-    "text": "WR A.J. Brown (hamstring) went back on injured reserve; CB Carlton Davis III (knee) is out at the Chargers. G Alijah Vera-Tucker was activated from IR.",
-    "source": "NFL.com",
-    "url": "https://www.nfl.com/injuries/",
+    "text": "WR A.J. Brown (hamstring) is back on IR and CB Carlton Davis III (knee) missed Week 12; G Alijah Vera-Tucker was activated from IR.",
+    "source": "New England Patriots",
+    "url": "https://www.patriots.com/news/week-12-injury-report-patriots-at-chargers",
     "date": "2026-11-28"
-   }
-  ],
-  "IND": [
-   {
-    "team": "IND",
-    "tag": "QB",
-    "text": "Anthony Richardson Sr. makes his first start of the season vs. the Giants after the Colts released Daniel Jones.",
-    "source": "Covers",
-    "url": "https://covers.com/nfl/giants-vs-colts-prediction-picks-nov-29-2026",
-    "date": "2026-11-29",
-    "qb_status": "new_starter"
-   },
-   {
-    "team": "IND",
-    "tag": "KEY",
-    "text": "OT Jalen Travis and CB Charvarius Ward (knees) are inactive vs. the Giants; OT Bernhard Raimann and CB Sauce Gardner, who missed Week 11, aren't on the inactive list.",
-    "source": "ESPN game-day inactives",
-    "url": "https://www.espn.com/nfl/game/_/gameId/401873088",
-    "date": "2026-11-29"
-   }
-  ],
-  "MIA": [
-   {
-    "team": "MIA",
-    "tag": "QB",
-    "text": "QB Malik Willis (groin/core) is on IR; Kyle McCord makes his third straight start vs. the Jets. CB Julius Brents and G Christian Haynes are inactive.",
-    "source": "ESPN game-day inactives",
-    "url": "https://www.espn.com/nfl/game/_/gameId/401873089",
-    "date": "2026-11-29",
-    "qb_status": "new_starter"
-   }
-  ],
-  "NYJ": [
-   {
-    "team": "NYJ",
-    "tag": "RETURNING",
-    "text": "DT T'Vondre Sweat was activated from IR for Miami; DT David Onyemata was downgraded to out. WR Omar Cooper Jr. is inactive.",
-    "source": "ESPN game-day inactives",
-    "url": "https://www.espn.com/nfl/game/_/gameId/401873089",
-    "date": "2026-11-29"
-   }
-  ],
-  "BAL": [
-   {
-    "team": "BAL",
-    "tag": "KEY",
-    "text": "Baltimore's inactives at Houston include G Vega Ioane, DT Nnamdi Madubuike and S Jaylinn Hawkins; RB Derrick Henry cleared the concussion protocol and plays.",
-    "source": "ESPN game-day inactives",
-    "url": "https://www.espn.com/nfl/game/_/gameId/401873085",
-    "date": "2026-11-29"
-   },
-   {
-    "team": "BAL",
-    "tag": "QB",
-    "text": "Jacoby Brissett makes his third straight start; Lamar Jackson (thumb surgery, IR) has a possible Week 16 return.",
-    "source": "NFL injury report",
-    "url": "https://www.nfl.com/injuries/",
-    "date": "2026-11-27",
-    "qb_status": "settled"
-   }
-  ],
-  "HOU": [
-   {
-    "team": "HOU",
-    "tag": "CLUSTER",
-    "text": "Front seven: DE Danielle Hunter (hamstring) is inactive vs. Baltimore, LB Azeez Al-Shaair is on IR and DE Chris Braswell is out for the season; G Keylan Rutledge is inactive.",
-    "source": "ESPN game-day inactives",
-    "url": "https://www.espn.com/nfl/game/_/gameId/401873085",
-    "date": "2026-11-29"
-   }
-  ],
-  "LV": [
-   {
-    "team": "LV",
-    "tag": "KEY",
-    "text": "TE Brock Bowers (ankle/quad), who missed Week 11, is questionable and 'unlikely' to play at Cleveland, per NFL Network; G Jackson Powers-Johnson (Achilles) went on IR.",
-    "source": "ESPN (Ian Rapoport report)",
-    "url": "https://www.espn.com/nfl/team/injuries/_/name/lv",
-    "date": "2026-11-29"
-   }
-  ],
-  "CLE": [
-   {
-    "team": "CLE",
-    "tag": "KEY",
-    "text": "WR Denzel Boston (quad) is questionable vs. Las Vegas but a 'long shot' to play, per ESPN's Jeremy Fowler; G Austin Barber (knee) is questionable. S Ronnie Hickman Jr. returns.",
-    "source": "ESPN",
-    "url": "https://www.espn.com/nfl/team/injuries/_/name/cle",
-    "date": "2026-11-29"
-   }
-  ],
-  "NO": [
-   {
-    "team": "NO",
-    "tag": "CLUSTER",
-    "text": "OL: OTs Taliese Fuaga and Asim Richards (knees) are both INACTIVE at Cincinnati; TE Juwan Johnson is out. TE Noah Fant (calf) is active.",
-    "source": "ESPN game-day inactives",
-    "url": "https://www.espn.com/nfl/game/_/gameId/401873087",
-    "date": "2026-11-29"
    }
   ],
   "CIN": [
    {
     "team": "CIN",
     "tag": "KEY",
-    "text": "WR Tee Higgins (hamstring) is INACTIVE vs. New Orleans after not practicing all week; G Dalton Risner (knee) is also inactive.",
+    "text": "WR Tee Higgins (hamstring) and G Dalton Risner (knee) were inactive vs. New Orleans. QB Joe Burrow picked up an ankle injury late but finished and said he'll 'be all right'.",
     "source": "ESPN",
     "url": "https://www.espn.com/nfl/story/_/id/50633582/bengals-wr-tee-higgins-inactive-due-hamstring-injury",
     "date": "2026-11-29"
    }
   ],
+  "HOU": [
+   {
+    "team": "HOU",
+    "tag": "KEY",
+    "text": "DE Will Anderson Jr. was poked in the eye vs. Baltimore, ruled out and checked at a hospital; no timeline yet. DE Danielle Hunter (hamstring) missed the game.",
+    "source": "ESPN",
+    "url": "https://www.espn.com/nfl/story/_/id/50636193/texans-all-pro-de-anderson-ruled-being-poked-eye",
+    "date": "2026-11-29"
+   },
+   {
+    "team": "HOU",
+    "tag": "CLUSTER",
+    "text": "Front seven: LB Azeez Al-Shaair is on IR and DE Chris Braswell is out for the season; G Keylan Rutledge (neck) was out in Week 12.",
+    "source": "NFL injury report",
+    "url": "https://www.nfl.com/injuries/",
+    "date": "2026-11-30"
+   }
+  ],
   "JAX": [
    {
     "team": "JAX",
-    "tag": "KEY",
-    "text": "WR Parker Washington (shoulder) is inactive vs. Tennessee; C Robert Hainsey (knee) is ACTIVE. RT Anton Harrison is on IR.",
-    "source": "ESPN game-day inactives",
-    "url": "https://www.espn.com/nfl/game/_/gameId/401873090",
-    "date": "2026-11-29"
-   }
-  ],
-  "TEN": [
-   {
-    "team": "TEN",
     "tag": "CLUSTER",
-    "text": "OL: Peter Skoronski, Jackson Slater and Fernando Carmona are on IR; LT Dan Moore Jr. (knee) is ACTIVE at Jacksonville. CB Cordale Flott (neck) is inactive.",
+    "text": "Jacksonville lost LT Walker Little (knee, feared season-ending), TE Brenton Strange (concussion check) and CB Jarrian Jones (knee) in the win over Tennessee.",
+    "source": "ESPN",
+    "url": "https://www.espn.com/nfl/story/_/id/50639379/jaguars-lose-three-more-key-players-win-titans",
+    "date": "2026-11-30"
+   },
+   {
+    "team": "JAX",
+    "tag": "KEY",
+    "text": "WR Parker Washington (shoulder) and RB Bhayshul Tuten were inactive in Week 12; RT Anton Harrison is on IR.",
     "source": "ESPN game-day inactives",
     "url": "https://www.espn.com/nfl/game/_/gameId/401873090",
     "date": "2026-11-29"
@@ -296,40 +217,175 @@
    {
     "team": "WAS",
     "tag": "KEY",
-    "text": "CB Amik Robertson (ankle) is out at Arizona for a second straight game; DLs Daron Payne and Javon Kinlaw and WR Terry McLaurin are on IR.",
+    "text": "Rookie WR Antonio Williams hurt his right knee in the win at Arizona and has an MRI Monday; WR Terry McLaurin is on IR. WR Treylon Burks (hip) returned.",
+    "source": "ESPN",
+    "url": "https://www.espn.com/nfl/story/_/id/50640898/commanders-antonio-williams-set-mri-right-knee",
+    "date": "2026-11-30"
+   },
+   {
+    "team": "WAS",
+    "tag": "CLUSTER",
+    "text": "DLs Daron Payne and Javon Kinlaw are on IR; CB Amik Robertson (ankle) has missed two straight games.",
     "source": "NFL injury report",
     "url": "https://www.nfl.com/injuries/",
-    "date": "2026-11-27"
+    "date": "2026-11-30"
    }
   ],
-  "CAR": [
+  "GB": [
    {
-    "team": "CAR",
+    "team": "GB",
+    "tag": "RETURNING",
+    "text": "RB Josh Jacobs (fractured finger, surgery Friday), out the last two games, is expected to play at New Orleans; WR Christian Watson is in the concussion protocol with 'some hope' to clear.",
+    "source": "NBC Sports",
+    "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-11-29/packers-expect-jacobs-finger-to-play-in-week-13",
+    "date": "2026-11-29"
+   }
+  ],
+  "KC": [
+   {
+    "team": "KC",
+    "tag": "RETURNING",
+    "text": "RB Kenneth Walker III (grade-2 groin strain) has missed three straight games; the Rams game Thursday is his next chance to return. OT Jaylon Moore (ankle) was also out.",
+    "source": "ESPN",
+    "url": "https://www.espn.com/nfl/story/_/id/50594656/chiefs-rb-kenneth-walker-iii-groin-thursday-vs-bills",
+    "date": "2026-11-26"
+   }
+  ],
+  "LA": [
+   {
+    "team": "LA",
     "tag": "CLUSTER",
-    "text": "Front seven: LBs Bobby Okereke (foot) and Patrick Jones II (ankle) are ruled out for Monday at Tampa Bay; CBs Jaycee Horn and Akayleb Evans are on IR.",
-    "source": "NFL injury report",
-    "url": "https://www.nfl.com/injuries/",
+    "text": "Receivers: Puka Nacua (MCL surgery) and Davante Adams (no practice window) are out for Kansas City. LG Bill Murray (Achilles) and TE Davis Allen are on IR; TE Tyler Higbee is a Wednesday call.",
+    "source": "Rams",
+    "url": "https://www.therams.com/news/rams-injury-updates-steve-avila-bill-murray-davis-allen-tyler-higbee-davante-adams-week-13-2026-chiefs",
+    "date": "2026-11-28"
+   },
+   {
+    "team": "LA",
+    "tag": "RETURNING",
+    "text": "LG Steve Avila (hamstring), out the last two games, is expected back at practice this week with the hope he plays Thursday, per Sean McVay.",
+    "source": "Rams",
+    "url": "https://www.therams.com/news/rams-injury-updates-steve-avila-bill-murray-davis-allen-tyler-higbee-davante-adams-week-13-2026-chiefs",
     "date": "2026-11-28"
    }
   ],
-  "TB": [
+  "CHI": [
    {
-    "team": "TB",
+    "team": "CHI",
     "tag": "KEY",
-    "text": "S Antoine Winfield Jr. (ankle) is out for Monday vs. Carolina; CBs Benjamin Morrison (hamstring) and Jacob Parrish (back) had MRIs last Monday.",
-    "source": "NFL injury report",
-    "url": "https://www.nfl.com/injuries/",
-    "date": "2026-11-29"
+    "text": "TE Colston Loveland (MCL sprain, Thanksgiving) is week to week and expected to avoid IR.",
+    "source": "Chicago Bears",
+    "url": "https://chicagobears.com/news/colston-loveland-week-to-week-with-knee-injury",
+    "date": "2026-11-27"
+   }
+  ],
+  "PHI": [
+   {
+    "team": "PHI",
+    "tag": "KEY",
+    "text": "RB Saquon Barkley (stinger) and TE Dallas Goedert (shoulder, arm in a sling) left the Thanksgiving win at Dallas; S Marcus Epps (foot) was carted off. No Week 13 status yet.",
+    "source": "Yahoo Sports",
+    "url": "https://sports.yahoo.com/nfl/articles/eagles-saquon-barkley-dallas-goedert-005932137.html",
+    "date": "2026-11-26"
    }
   ],
   "NYG": [
    {
     "team": "NYG",
     "tag": "KEY",
-    "text": "CB Dru Phillips (neck) is inactive at Indianapolis; CB Greg Newsome II and LBs Brian Burns and Tremaine Edmunds are on IR.",
-    "source": "ESPN game-day inactives",
-    "url": "https://www.espn.com/nfl/game/_/gameId/401873088",
+    "text": "RB Cam Skattebo (calf tightness) left the final drive of the 34-30 win at Indianapolis and is uncertain for San Francisco; RB Tyrone Tracy Jr. (IR) could be activated.",
+    "source": "Yahoo Sports",
+    "url": "https://sports.yahoo.com/nfl/articles/giants-cam-skattebo-confirms-injury-233832631.html",
     "date": "2026-11-29"
+   },
+   {
+    "team": "NYG",
+    "tag": "CLUSTER",
+    "text": "Front seven: LBs Brian Burns and Tremaine Edmunds are on IR; CB Greg Newsome II is on IR and CB Dru Phillips (neck) was inactive in Week 12.",
+    "source": "NFL injury report",
+    "url": "https://www.nfl.com/injuries/",
+    "date": "2026-11-30"
+   }
+  ],
+  "SEA": [
+   {
+    "team": "SEA",
+    "tag": "CLUSTER",
+    "text": "OL: G Quenton Nelson (knee) and RT Abraham Lucas (ankle) missed the 20-17 loss at San Francisco; DT Leonard Williams left that game with another stinger.",
+    "source": "Sports Illustrated",
+    "url": "https://www.si.com/nfl/seahawks/onsi/leonard-williams-injury-update-seahawks-star-dt-leaves-game-in-third-quarter",
+    "date": "2026-11-29"
+   }
+  ],
+  "MIA": [
+   {
+    "team": "MIA",
+    "tag": "QB",
+    "text": "QB Malik Willis (groin/core) is on IR; Kyle McCord has started three straight games. RT Austin Jackson left the Jets game with a knee injury.",
+    "source": "Sports Illustrated",
+    "url": "https://www.si.com/nfl/dolphins/onsi/what-to-make-of-the-mid-game-austin-jackson-move-01m8mcnnjkzh",
+    "date": "2026-11-30",
+    "qb_status": "settled"
+   }
+  ],
+  "TB": [
+   {
+    "team": "TB",
+    "tag": "KEY",
+    "text": "S Antoine Winfield Jr. (ankle) and CB Benjamin Morrison (hamstring) are ruled out for Monday vs. Carolina; QB Baker Mayfield (foot, thumb) practiced fully.",
+    "source": "Tampa Bay Buccaneers",
+    "url": "https://www.buccaneers.com/news/buccaneers-panthers-injury-report-nov-28-week-12",
+    "date": "2026-11-28"
+   }
+  ],
+  "CAR": [
+   {
+    "team": "CAR",
+    "tag": "CLUSTER",
+    "text": "LBs Bobby Okereke (foot) and Patrick Jones II (ankle) are out Monday at Tampa Bay; CBs Jaycee Horn and Akayleb Evans are on IR.",
+    "source": "NFL injury report",
+    "url": "https://www.nfl.com/injuries/",
+    "date": "2026-11-28"
+   }
+  ],
+  "MIN": [
+   {
+    "team": "MIN",
+    "tag": "CLUSTER",
+    "text": "LT Christian Darrisaw (shoulder), WR Jordan Addison (thumb), CB Isaiah Rodgers and LB Blake Cashman (back) were inactive vs. Atlanta; no Week 13 status yet.",
+    "source": "ESPN game-day inactives",
+    "url": "https://www.espn.com/nfl/game/_/gameId/401873084",
+    "date": "2026-11-29"
+   }
+  ],
+  "DET": [
+   {
+    "team": "DET",
+    "tag": "CLUSTER",
+    "text": "Front seven: DE Aidan Hutchinson (ACL) and LB Jack Campbell are on IR; OL Ben Bartch and Cade Mays are on IR too.",
+    "source": "NFL injury report",
+    "url": "https://www.nfl.com/injuries/",
+    "date": "2026-11-30"
+   }
+  ],
+  "TEN": [
+   {
+    "team": "TEN",
+    "tag": "CLUSTER",
+    "text": "OL: Peter Skoronski, Jackson Slater and Fernando Carmona are on IR; LT Dan Moore Jr. (knee) played at Jacksonville. CB Cordale Flott (neck) was inactive.",
+    "source": "NFL injury report",
+    "url": "https://www.nfl.com/injuries/",
+    "date": "2026-11-30"
+   }
+  ],
+  "DAL": [
+   {
+    "team": "DAL",
+    "tag": "KEY",
+    "text": "G Tyler Booker (ankle) has missed two straight games and CB DaRon Bland is on IR.",
+    "source": "NFL injury report",
+    "url": "https://www.nfl.com/injuries/",
+    "date": "2026-11-30"
    }
   ]
  }
