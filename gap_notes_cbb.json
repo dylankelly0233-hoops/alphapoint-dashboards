@@ -1,6 +1,6 @@
 {
  "sport": "cbb",
- "generated": "2026-11-30T08:42:13-05:00",
+ "generated": "2026-11-30T11:43:59-05:00",
  "teams": {
   "Dayton": {
    "checked": "2026-11-29T11:48:59-05:00",
@@ -224,15 +224,15 @@
    ]
   },
   "Washington": {
-   "checked": "2026-11-29T18:55:00-05:00",
+   "checked": "2026-11-30T11:43:59-05:00",
    "watch": [
     {
      "direction": "too_high",
      "since": "2026-11-23",
-     "text": "G Wesley Yates III (blood clots) sat out the Nov. 23, 25 and 26 Maui games vs BYU, Clemson and VCU; C Lathan Sommerville (concussion) missed VCU. Both are rotation regulars who played in the first 4 games.",
-     "source": "Field Level Media (Yardbarker)",
-     "url": "https://yardbarker.com/college_basketball/articles/washington_returns_from_productive_maui_trip_to_face_norfolk_state/s1_17048_44634026",
-     "date": "2026-11-29"
+     "text": "G Wesley Yates III (calf / blood clots) has missed 4 straight games and C Lathan Sommerville (concussion) 2 straight through Nov. 29; both played in the first 4 games.",
+     "source": "Huskies Wire (Yahoo Sports)",
+     "url": "https://sports.yahoo.com/mens-college-basketball/articles/washington-stays-unbeaten-home-shaky-031154583.html",
+     "date": "2026-11-30"
     }
    ]
   },
@@ -705,11 +705,11 @@
    "watch": []
   },
   "Murray State": {
-   "checked": "2026-11-30T08:42:13-05:00",
+   "checked": "2026-11-30T11:43:59-05:00",
    "watch": []
   },
   "Washington State": {
-   "checked": "2026-11-30T08:42:13-05:00",
+   "checked": "2026-11-30T11:43:59-05:00",
    "watch": []
   }
  },
@@ -1643,12 +1643,31 @@
    ]
   },
   "401927383": {
-   "checked": "2026-11-29T18:55:00-05:00",
+   "checked": "2026-11-30T11:43:59-05:00",
    "verdict": "unexplained",
-   "summary": "Nothing found that explains Murray State -11.5 over Washington State; we have the game at Murray State -3.5 and found no injury news for either team.",
-   "reasons": [],
+   "summary": "No injury or lineup news explains Murray State -10.5 (opened -9.5) vs our -3.5; the market seems to be backing the Racers' 6-1 start at home.",
+   "reasons": [
+    {
+     "text": "Murray State is 6-1, including a 70-53 win over Wisconsin at the Baha Mar Championship (its one loss: 93-83 to NC State); Washington State is 4-4 (losses to Davidson, High Point, Duquesne, Duke).",
+     "source": "VSiN",
+     "url": "https://vsin.com/college-basketball/washington-state-vs-murray-state-basketball-prediction-monday-november-30-2026/",
+     "date": "2026-11-29"
+    },
+    {
+     "text": "No injuries reported for either team in the VSiN or Rotowire previews; Murray State plays at a top-10 tempo and is a top-30 offensive rebounding team.",
+     "source": "VSiN",
+     "url": "https://vsin.com/college-basketball/washington-state-vs-murray-state-basketball-prediction-monday-november-30-2026/",
+     "date": "2026-11-29"
+    }
+   ],
+   "verified_numbers": [
+    "6-1",
+    "4-4",
+    "70-53",
+    "93-83"
+   ],
    "swings": {
-    "Washington State": "Nothing found: the market moved on Washington State without a clear reason.",
+    "Washington State": "Nothing found: no Washington State injury news; the gap grew because the market rates Murray State (6-1, beat Wisconsin 70-53) much higher than our ratings do.",
     "Murray State": "Nothing found: the market moved on Murray State without a clear reason."
    }
   }
