@@ -150,6 +150,38 @@ def _nfl_inj():
     return _NFL_INJ['d'], _NFL_INJ['v']
 
 
+NFL_OUT = {'Out', 'Doubtful', 'Injured Reserve', 'Suspension'}
+
+
+def injury_points(sport, gid, team, wire_items=None):
+    """
+    (points the team is weaker by tonight, [who]) — the numbers the build fills in so the Research Assistant only has
+    to judge (Dylan, 2026-11-30, 'numbers only').
+      CBB / NBA: out / doubtful Injury Wire items' 'counted tonight' values (cbb_players / nba player values).
+      NFL: non-QB starters (60%+ snaps) newly Out / Doubtful / IR / suspended on this week's official report (status
+           new this week), at the measured market move for the position (nfl_player_values.json: a floor). QB
+           changes are already inside our line, so they are not counted again.
+    """
+    if sport == 'nfl':
+        d, vals = _nfl_inj()
+        try:
+            wk = int(str(gid).split('_')[1])
+        except (IndexError, ValueError):
+            return 0.0, []
+        if not d or d.get('week') != wk:
+            return 0.0, []
+        pts, who = 0.0, []
+        for r in ((d.get('teams') or {}).get(team) or {}).get('starters_on_report') or []:
+            grp = NFL_GROUPS.get(str(r.get('pos', '')).upper())
+            if (r.get('status') in NFL_OUT and grp in vals and grp != 'QB' and (r.get('pct') or 0) >= 0.6
+                    and (r.get('days_old') or 0) < 7 and not r.get('qb1')):
+                pts += float(vals[grp])
+                who.append(f"{r.get('pos')} {r['name']}")
+        return round(pts, 1), who
+    hits = [i for i in (wire_items or {}).get(team) or [] if (i.get('impact') or {}).get('adj')]
+    return round(sum(i['impact']['adj'] for i in hits), 1), [i.get('player') for i in hits]
+
+
 def if_out(sport, gid, team, wire_items=None):
     """
     'What would move this line' (Dylan, 2026-11-30): each questionable key player on a team, and how many points the
@@ -234,9 +266,11 @@ def write_candidates(sport, games, wire_path=None, wire=None, sharp=None):
                     'history': {g['home_name']: history(sport, g['home'], gap), g['away_name']: history(sport, g['away'], -gap)}})
         # injuries in points (Dylan, 2026-11-30): what the out / doubtful players are worth, and the gap left once our
         # line counts them (CBB / NBA player values; NFL quarterback changes are already inside our line)
-        pts = {t: round(sum(((i.get('impact') or {}).get('adj') or 0) for i in wire.get(t, [])), 1) for t in (g['home'], g['away'])}
+        ip = {t: injury_points(sport, g['gid'], t, wire) for t in (g['home'], g['away'])}
+        pts = {t: v[0] for t, v in ip.items()}
         if any(pts.values()):
             rec['injury_pts'] = {g['home_name']: pts[g['home']], g['away_name']: pts[g['away']]}
+            rec['injured_counted'] = {g['home_name']: ip[g['home']][1], g['away_name']: ip[g['away']][1]}
             rec['gap_after_injuries'] = _r(sport, gap - pts[g['home']] + pts[g['away']])
         io = if_out_game(sport, g['gid'], g['home'], g['away'], o, wire)
         if io:
@@ -414,22 +448,17 @@ def oa_when(t):
         return str(t)
 
 
-def standard_block(sport, n, ours, sharp, home_name, away_name):
+def numbers_line(sport, num, auto, ours, sharp, home_name, away_name):
     """
-    The standard Research Assistant format for one game (Dylan, 2026-11-30), as card lines:
-      [VERDICT] one-line why
-      Numbers: injuries ≈X · Pinnacle moved Y toward us (when) · gap left ≈Z
-      Sources: linked names
-      Details (folded): the reason sentences
-    Reads both note formats: new ('why', 'numbers', 'sources') and old ('summary', 'reasons'), so older notes still show.
+    ['<b>Numbers:</b> injuries … · Pinnacle moved … · gap left …'] or []. The research note's own numbers win; the
+    build's (auto: {'injury_pts': {name: pts}, 'gap_after': x}) fill in what the note leaves out, so every gap card
+    shows its numbers before and after research (Dylan, 2026-11-30, 'numbers only').
     """
-    esc = theme.esc
-    v = n.get('verdict')
-    why = n.get('why') or n.get('summary') or ''
-    out = [f'<span class="gverdict {esc(v or "")}">{esc(VERDICT_TEXT.get(v, v or ""))}</span> {esc(why)}']
-    num = n.get('numbers') or {}
+    esc, auto = theme.esc, auto or {}
     parts = []
     inj = num.get('injury_pts')
+    if inj is None:
+        inj = {t: x for t, x in (auto.get('injury_pts') or {}).items() if x} or None
     if isinstance(inj, dict):
         inj = ', '.join(f'{esc(t)} ≈{_num_text(sport, x)}' for t, x in inj.items() if x)
     elif inj is not None:
@@ -443,8 +472,28 @@ def standard_block(sport, n, ours, sharp, home_name, away_name):
         parts.append(esc(num['pinnacle']))
     if num.get('gap_left') is not None:
         parts.append(f'gap left ≈{_num_text(sport, num["gap_left"])} {_u(sport)}')
-    if parts:
-        out.append('<b>Numbers:</b> ' + ' · '.join(parts))
+    elif auto.get('gap_after') is not None:
+        ga, g0 = auto['gap_after'], auto.get('gap') or 0
+        parts.append('injuries more than cover the gap' if ga * g0 < 0 else
+                     f'gap after injuries ≈{_num_text(sport, ga)} {_u(sport)}')
+    return ['<b>Numbers:</b> ' + ' · '.join(parts)] if parts else []
+
+
+def standard_block(sport, n, ours, sharp, home_name, away_name, auto=None):
+    """
+    The standard Research Assistant format for one game (Dylan, 2026-11-30), as card lines:
+      [VERDICT] one-line why
+      Numbers: injuries ≈X · Pinnacle moved Y toward us (when) · gap left ≈Z
+      Sources: linked names
+      Details (folded): the reason sentences
+    Reads both note formats: new ('why', 'numbers', 'sources') and old ('summary', 'reasons'), so older notes still show.
+    """
+    esc = theme.esc
+    v = n.get('verdict')
+    why = n.get('why') or n.get('summary') or ''
+    out = [f'<span class="gverdict {esc(v or "")}">{esc(VERDICT_TEXT.get(v, v or ""))}</span> {esc(why)}']
+    num = n.get('numbers') or {}
+    out += numbers_line(sport, num, auto, ours, sharp, home_name, away_name)
     srcs, seen = [], set()
     for r in list(n.get('sources') or []) + list(n.get('reasons') or []):
         url = r.get('url')
@@ -483,11 +532,16 @@ def card_row(sport, gid, ours, market, home, away, home_name, away_name, complet
     if watch:
         bits.append('<span class="gsub">Rating watch</span>')
         bits += watch
+    auto = None
     if big:
         bits.append('<span class="gsub">Why the market differs</span>')
+        hp, ap = injury_points(sport, gid, home, wire_items)[0], injury_points(sport, gid, away, wire_items)[0]
+        auto = {'injury_pts': {home_name: hp, away_name: ap},
+                'gap_after': (gap - hp + ap) if (hp or ap) else None, 'gap': gap}
     if big and n:
-        bits += standard_block(sport, n, ours, sharp, home_name, away_name)
+        bits += standard_block(sport, n, ours, sharp, home_name, away_name, auto)
     elif big:
+        bits += numbers_line(sport, {}, auto, ours, sharp, home_name, away_name)
         bits.append('<span class="hint">Not researched yet: the Research Assistant checks gaps like this on its next run.</span>')
     io = if_out_game(sport, gid, home, away, ours, wire_items)
     if io:          # what would move this line (Dylan, 2026-11-30): questionable key players, sized

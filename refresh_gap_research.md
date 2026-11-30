@@ -43,6 +43,12 @@ the numbers · sources · last verified, with `reasons` folded under "Details". 
   `[worth ≈X]` values / `player_values`; omit a team at 0). `numbers.gap_left`: your estimate of the points of our
   gap still unexplained after everything you found (0 when fully explained). Omit a number you can't size.
 - The Pinnacle move is drawn on the card by the build from live data, so don't put it in `numbers`; explain it in `why`.
+- **The build pre-fills the numbers** (2026-11-30): candidates carry `injury_pts` (CBB: out/doubtful player values;
+  NFL: non-QB starters newly out/doubtful/IR on this week's official report at the measured position values),
+  `injured_counted` (who is in them) and `gap_after_injuries`, and the card already shows "injuries ≈X · gap after
+  injuries ≈Y" before you write anything. Don't recompute them: judge them. Write `numbers.injury_pts` only to correct
+  the build (a player it missed, or a star worth more than his position's floor), and always write `gap_left` (your
+  read after everything, which replaces the build's "gap after injuries").
 - `sources`: the 1-3 best links (most official first), each with `source`, `url`, `date`.
 - `reasons`: the detail sentences, as before (at most 3).
 
