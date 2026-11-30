@@ -623,6 +623,11 @@ td.pos { color: var(--pos); font-weight: 600; } td.neg { color: var(--neg); font
 .bookpanel label { display: block; padding: 5px 0; border-top: 1px solid var(--line); cursor: pointer; }
 .bookpanel .bpb { display: flex; gap: 8px; margin-top: 10px; }
 .bookpanel .bpb button { flex: 1; padding: 6px; border: 1px solid var(--line); border-radius: 8px; background: var(--surface-2); color: var(--ink); cursor: pointer; }
+.bookpanel .bpg { margin-top: 10px; font: 700 10.5px/1.3 var(--display); letter-spacing: .6px; text-transform: uppercase; color: var(--muted); }
+.bookbar { display: flex; align-items: center; flex-wrap: wrap; gap: 6px 8px; margin: 0 0 12px; padding: 9px 12px; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); font-size: 13px; color: var(--ink); }
+.bookbar .bbl { font: 700 11px/1 var(--display); letter-spacing: 1px; text-transform: uppercase; color: var(--muted); }
+.bookbar .bbn { flex: 1; min-width: 0; }
+.bookbar .bookbtn { margin-left: 0; color: var(--ink); }
 .card.game.flash { outline: 3px solid var(--accent); outline-offset: 2px; transition: outline-color .4s; }
 .card.game { scroll-margin-top: 64px; }
 .whychart { display: block; max-width: 420px; margin-top: 6px; overflow: visible; }
@@ -1341,18 +1346,20 @@ document.querySelectorAll('table.sortable').forEach(t => {
 
 // Sharp & best lines: readers pick their sportsbooks (Dylan, 2026-11-29: books differ by state). Each card carries
 // every book's offer with its expected value; 'Best' is the highest-value offer among the chosen books. Saved in
-// this browser only; default = the state-regulated books.
+// this browser only; default = the state-regulated books. A bar at the top of the games list shows the choice.
 (function () {
   const blocks = Array.from(document.querySelectorAll('.oddsb[data-offers]'));
   if (!blocks.length) return;
   const KEY = 'ap_books';
-  const names = {}; let reg = [];
-  blocks.forEach(b => { try { Object.assign(names, JSON.parse(b.dataset.books || '{}')); reg = JSON.parse(b.dataset.reg || '[]'); } catch (e) {} });
+  const info = {}; let reg = [];
+  blocks.forEach(b => { try { Object.assign(info, JSON.parse(b.dataset.books || '{}')); reg = JSON.parse(b.dataset.reg || '[]'); } catch (e) {} });
+  const nm = k => (info[k] ? info[k][0] : k), grp = k => (info[k] ? info[k][1] : 'off');
   let mine = null;
   try { mine = JSON.parse(localStorage.getItem(KEY) || 'null'); } catch (e) { mine = null; }
   const chosen = () => mine || reg;
   const fmtPt = (p, pre) => pre ? pre + p : (p === 0 ? 'PK' : (p > 0 ? '+' : '−') + Math.abs(p));
   const fmtPr = p => (p > 0 ? '+' : '−') + Math.abs(p);
+  const bars = [];
   function render() {
     const on = chosen();
     blocks.forEach(b => {
@@ -1363,21 +1370,24 @@ document.querySelectorAll('table.sortable').forEach(t => {
         const x = xs.reduce((m, y) => (y[3] > m[3] ? y : m));
         const pre = r === 'o' ? 'o' : r === 'u' ? 'u' : '';
         td.className = '';
-        td.innerHTML = '<b>' + fmtPt(x[0], pre) + '</b> <span class="pr">' + fmtPr(x[1]) + '</span><span class="bk">' + (names[x[2]] || x[2]) + '</span>';
+        td.innerHTML = '<b>' + fmtPt(x[0], pre) + '</b> <span class="pr">' + fmtPr(x[1]) + '</span><span class="bk">' + nm(x[2]) + '</span>';
       });
     });
+    const list = on.filter(k => info[k]).map(nm);
+    bars.forEach(s => { s.textContent = list.length ? list.join(', ') : 'none selected'; });
   }
+  const GROUPS = [['reg', 'State-regulated sportsbooks'], ['ex', 'Exchanges & prediction markets'], ['off', 'Offshore sportsbooks']];
   function panel() {
     let p = document.getElementById('bookpanel');
     if (p) { p.remove(); return; }
     p = document.createElement('div'); p.id = 'bookpanel'; p.className = 'bookpanel';
-    const keys = Object.keys(names).sort((a, b) => (reg.indexOf(b) >= 0) - (reg.indexOf(a) >= 0) || names[a].localeCompare(names[b]));
     const on = chosen();
+    const box = k => '<label><input type="checkbox" value="' + k + '"' + (on.indexOf(k) >= 0 ? ' checked' : '') + '> ' + nm(k) + '</label>';
     p.innerHTML = '<div class="bph"><b>Your sportsbooks</b><button type="button" class="bpx" aria-label="Close">×</button></div>'
-      + '<p class="hint">Best shows the best-value line among the books you check. Saved in this browser.</p>'
-      + keys.map(k => '<label><input type="checkbox" value="' + k + '"' + (on.indexOf(k) >= 0 ? ' checked' : '') + '> ' + names[k]
-                 + (reg.indexOf(k) >= 0 ? '' : ' <span class="muted">(offshore)</span>') + '</label>').join('')
-      + '<div class="bpb"><button type="button" data-set="reg">State-regulated</button><button type="button" data-set="all">All</button></div>';
+      + '<p class="hint">Check the books you can bet at. Best shows the best-value line among them. Saved in this browser.</p>'
+      + GROUPS.map(([g, label]) => { const ks = Object.keys(info).filter(k => grp(k) === g).sort((a, b) => nm(a).localeCompare(nm(b)));
+                                     return ks.length ? '<div class="bpg">' + label + '</div>' + ks.map(box).join('') : ''; }).join('')
+      + '<div class="bpb"><button type="button" data-set="reg">State-regulated only</button><button type="button" data-set="all">All</button></div>';
     document.body.appendChild(p);
     const save = () => { mine = Array.from(p.querySelectorAll('input:checked')).map(i => i.value);
                          try { localStorage.setItem(KEY, JSON.stringify(mine)); } catch (e) {} render(); };
@@ -1386,8 +1396,17 @@ document.querySelectorAll('table.sortable').forEach(t => {
       p.querySelectorAll('input').forEach(i => { i.checked = btn.dataset.set === 'all' || reg.indexOf(i.value) >= 0; }); save(); }));
     p.querySelector('.bpx').addEventListener('click', () => p.remove());
   }
+  // the bar: top of each tab that has game cards with lines
+  const pages = new Set(blocks.map(b => b.closest('section.page') || document.body));
+  pages.forEach(pg => {
+    const bar = document.createElement('div'); bar.className = 'bookbar';
+    bar.innerHTML = '<span class="bbl">Your sportsbooks</span> <span class="bbn"></span> <button type="button" class="bookbtn">Change</button>';
+    const first = pg.querySelector('.sechead') || pg.firstChild;
+    pg.insertBefore(bar, first);
+    bars.push(bar.querySelector('.bbn'));
+  });
   document.querySelectorAll('.bookbtn').forEach(b => b.addEventListener('click', e => { e.stopPropagation(); panel(); }));
-  if (mine) render();
+  render();
 })();
 
 // First visit: how to read a card (Dylan, 2026-11-24). Shown once per browser; 'Got it' hides it for good.

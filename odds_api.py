@@ -9,7 +9,7 @@ reuse the saved copy otherwise:
   am    10:00-11:59 ET, the day's lines
   pm    17:00-18:59 ET, after practice and injury reports
   pre   within 90 minutes before a day's first kickoff (the nearest thing to a closing line)
-That is about 300 credits a month. Each response reports the credits left; below CREDIT_FLOOR the build stops
+With the exchanges region (us_ex) a fetch costs 6 credits: about 460 a month. Each response reports the credits left; below CREDIT_FLOOR the build stops
 calling and keeps showing the last fetch. On the paid plan, set SLOTS = None to fetch every build.
 
 Shown on game cards (derived values, which the terms allow): the sharp line (Pinnacle, a market-making book known for
@@ -37,6 +37,24 @@ ET = 'America/New_York'
 # Readers choose their books on the page (Dylan, 2026-11-29: a reader in CT has different books than one in NY); the
 # choice is saved in their browser. Default: the state-regulated books; the offshore ones can be switched on.
 REGULATED = ('draftkings', 'fanduel', 'betmgm', 'williamhill_us', 'betrivers', 'fanatics')
+# Exchanges and prediction markets (The Odds API's us_ex region), matched by key or title; listed in their own group,
+# off until the reader picks them.
+EXCHANGES = ('novig', 'prophetx', 'kalshi', 'polymarket', 'betopenly', 'limitless')
+
+
+def _book(bk):
+    """(our key, display name, group) for a US book or exchange, else None (EU books, Pinnacle)."""
+    k, title = bk.get('key') or '', bk.get('title') or ''
+    if k in US_BOOKS:
+        return k, US_BOOKS[k], 'reg' if k in REGULATED else 'off'
+    low = (k + ' ' + title).lower().replace(' ', '')
+    if any(x in low for x in EXCHANGES):
+        return k, title or k, 'ex'
+    return None
+
+
+BOOK_NAMES = dict(US_BOOKS)      # filled with exchange titles as they are seen
+BOOK_GROUP = {}
 
 
 def _key():
@@ -87,7 +105,7 @@ def load(sport, kicks=()):
         return saved
     try:
         r = requests.get(f'{BASE}/{SPORT_KEYS[sport]}/odds', timeout=30, params={
-            'apiKey': key, 'regions': 'us,eu', 'markets': 'spreads,totals', 'oddsFormat': 'american'})
+            'apiKey': key, 'regions': 'us,us_ex,eu', 'markets': 'spreads,totals', 'oddsFormat': 'american'})
         r.raise_for_status()
         events = r.json()
     except Exception as e:
@@ -239,9 +257,11 @@ def game_lines(data, team_name, sport='nfl'):
                 un = next((o for o in tt if o.get('name') == 'Under'), None)
                 if ov and un:
                     g['sharp_total'] = (ov['point'], ov['price'], un['price'])
-            title = bk.get('key') if bk.get('key') in US_BOOKS else None
-            if not title:
+            info = _book(bk)
+            if not info:
                 continue
+            title = info[0]
+            BOOK_NAMES[info[0]], BOOK_GROUP[info[0]] = info[1], info[2]
             ok = lambda o: o.get('point') is not None and PRICE_RANGE[0] <= o.get('price', 0) <= PRICE_RANGE[1]
             for o in sp:
                 t = names.get(o.get('name'))
@@ -271,7 +291,7 @@ def game_lines(data, team_name, sport='nfl'):
         def pick(role):
             xs = [x for x in g['offers'].get(role, []) if x[2] in REGULATED]
             x = max(xs, key=lambda x: x[3]) if xs else None
-            return (x[0], x[1], US_BOOKS[x[2]]) if x else None
+            return (x[0], x[1], BOOK_NAMES.get(x[2], x[2])) if x else None
         for role, t in (('h', h), ('a', a)):
             if (v := pick(role)):
                 g['best'][t] = v
@@ -328,7 +348,8 @@ def card_row(g, home, away, label, fetched, k, esc):
     head = (f'<tr><th></th><th>{esc(label(away))}</th><th>{esc(label(home))}</th><th>Over</th><th>Under</th></tr>')
     data = esc(json.dumps(g.get('offers') or {}, separators=(',', ':')))
     books = {x[2] for v in (g.get('offers') or {}).values() for x in v}
-    names = esc(json.dumps({b: US_BOOKS[b] for b in sorted(books) if b in US_BOOKS}, separators=(',', ':')))
+    names = esc(json.dumps({b: [BOOK_NAMES.get(b, b), BOOK_GROUP.get(b, 'reg' if b in REGULATED else 'off')]
+                            for b in sorted(books)}, separators=(',', ':')))
     reg = esc(json.dumps(list(REGULATED), separators=(',', ':')))
     return (f'<div class="lmove oddsb" data-offers="{data}" data-books="{names}" data-reg="{reg}"><div class="oddsh">{k("Sharp & best lines")}'
             f'<span>{when} <button type="button" class="bookbtn">Books</button></span></div>'
