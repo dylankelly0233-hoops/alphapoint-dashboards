@@ -1,6 +1,6 @@
 {
  "sport": "cbb",
- "generated": "2026-11-30T15:30:00-05:00",
+ "generated": "2026-11-30T16:47:39-05:00",
  "teams": {
   "Dayton": {
    "checked": "2026-11-29T11:48:59-05:00",
@@ -48,13 +48,13 @@
     {
      "direction": "too_low",
      "since": "2026-11-20",
-     "text": "7-foot C Cameron Fens missed the first four games over NCAA eligibility and is now playing under a temporary restraining order (through a hearing or Dec 1).",
-     "source": "WRAL",
-     "url": "https://www.wral.com/sports/northcarolina-mens-basketball-cameron-fens-first-game-vs-marshall-november-2026/",
-     "date": "2026-11-21"
+     "text": "7-foot C Cameron Fens missed the first four games over NCAA eligibility; he has played since Nov. 19 and won a preliminary injunction on Nov. 30 to keep playing.",
+     "source": "Tar Heel Tribune",
+     "url": "https://tarheeltribune.com/2026/11/30/fens-wins-injunction-to-continue-playing-for-unc/",
+     "date": "2026-11-30"
     }
    ],
-   "checked": "2026-11-23T18:43:45-05:00"
+   "checked": "2026-11-30T16:47:39-05:00"
   },
   "Tennessee": {
    "checked": "2026-11-29T08:47:58-05:00",
@@ -580,7 +580,7 @@
    "checked": "2026-11-25T11:45:40-05:00"
   },
   "Arkansas": {
-   "checked": "2026-11-25T15:42:24-05:00",
+   "checked": "2026-11-30T16:47:39-05:00",
    "watch": [
     {
      "direction": "too_low",
@@ -705,11 +705,11 @@
    "watch": []
   },
   "Murray State": {
-   "checked": "2026-11-30T11:43:59-05:00",
+   "checked": "2026-11-30T16:47:39-05:00",
    "watch": []
   },
   "Washington State": {
-   "checked": "2026-11-30T11:43:59-05:00",
+   "checked": "2026-11-30T16:47:39-05:00",
    "watch": []
   }
  },
@@ -1643,7 +1643,7 @@
    ]
   },
   "401927383": {
-   "checked": "2026-11-30T11:43:59-05:00",
+   "checked": "2026-11-30T16:47:39-05:00",
    "verdict": "unexplained",
    "summary": "No injury or lineup news explains Murray State -10.5 (opened -9.5) vs our -3.5; the market seems to be backing the Racers' 6-1 start at home.",
    "reasons": [
@@ -1669,18 +1669,35 @@
    "swings": {
     "Washington State": "Nothing found: no Washington State injury news; the gap grew because the market rates Murray State (6-1, beat Wisconsin 70-53) much higher than our ratings do.",
     "Murray State": "Nothing found: the market moved on Murray State without a clear reason."
-   }
+   },
+   "why": "No injury or lineup news explains Murray State -10.5 (opened -9.5) vs our -3.5; the market is backing the 6-1 Racers at home.",
+   "numbers": {
+    "gap_left": 7.0
+   },
+   "sources": [
+    {
+     "source": "VSiN",
+     "url": "https://vsin.com/college-basketball/washington-state-vs-murray-state-basketball-prediction-monday-november-30-2026/",
+     "date": "2026-11-29"
+    }
+   ]
   },
   "401912712": {
-   "checked": "2026-11-30T14:50:00-05:00",
+   "checked": "2026-11-30T16:47:39-05:00",
    "verdict": "unexplained",
-   "why": "We have UNC -4 vs a market of Arkansas -1.5 (opened UNC +1.5); I found no new news explaining the move.",
+   "why": "We have UNC -4 vs a market of Arkansas -1.5 (opened UNC -1.5); no injury news on either side explains the 3-point move.",
    "numbers": {
     "gap_left": 5.6
    },
    "reasons": [
     {
-     "text": "Possible factors from earlier notes: UNC guard Neo Avdalas is out about two months, and C Cameron Fens plays under a restraining order through a hearing on Dec 1, so he could be ruled out.",
+     "text": "A judge granted UNC C Cameron Fens a preliminary injunction on Nov. 30, so he can keep playing (he has played three games since Nov. 19); the eligibility case is still open.",
+     "source": "Tar Heel Tribune",
+     "url": "https://tarheeltribune.com/2026/11/30/fens-wins-injunction-to-continue-playing-for-unc/",
+     "date": "2026-11-30"
+    },
+    {
+     "text": "UNC guard Neo Avdalas (broken left wrist) is out about two months (reported Nov. 17).",
      "source": "ESPN",
      "url": "https://www.espn.com/mens-college-basketball/story/_/id/50511206/north-carolina-guard-neo-avdalas-wrist-2-months",
      "date": "2026-11-17"
@@ -1688,7 +1705,14 @@
    ],
    "swings": {
     "Arkansas": "Nothing found: the market moved about 3 points toward Arkansas since the open without a clear reason."
-   }
+   },
+   "sources": [
+    {
+     "source": "Tar Heel Tribune",
+     "url": "https://tarheeltribune.com/2026/11/30/fens-wins-injunction-to-continue-playing-for-unc/",
+     "date": "2026-11-30"
+    }
+   ]
   },
   "401906775": {
    "checked": "2026-11-30T14:50:00-05:00",
