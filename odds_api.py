@@ -121,16 +121,53 @@ def _ev_spread(sport, mu, side_home, point, price):
     return win * _payout(price) - lose
 
 
-def _ev_total(sport, fair, over, point, price):
+TOTAL_KEYS = 'total_keys.json'      # {sport: [weight per final total 0..119]}; build_total_keys() makes it
+
+
+def build_total_keys(first=2010):
+    """How often each final total happens vs a smooth curve (NFL key totals like 37, 41, 44, 47, 51), from
+    nflverse results since `first`, lightly shrunk toward 1 for thin counts. Writes TOTAL_KEYS."""
+    import numpy as np
+    g = pd.read_csv('https://github.com/nflverse/nfldata/raw/master/data/games.csv', low_memory=False)
+    g = g[(g.season >= first) & g.home_score.notna()]
+    cnt = (g.home_score + g.away_score).astype(int).value_counts().reindex(range(120), fill_value=0).astype(float)
+    smooth = cnt.rolling(7, center=True, min_periods=1).mean()
+    w = (cnt / smooth.replace(0, np.nan)).fillna(1.0)
+    w = 1 + (w - 1) * cnt / (cnt + 30)
+    json.dump({'nfl': [round(float(x), 3) for x in w], 'games': int(len(g)), 'since': first},
+              open(TOTAL_KEYS, 'w'), indent=0)
+
+
+def _total_weights(sport):
+    try:
+        return json.load(open(TOTAL_KEYS)).get(sport)
+    except (OSError, ValueError):
+        return None
+
+
+def _total_probs(sport, fair, point):
+    """(P over, P push, P under) at `point` when the fair total is `fair`: a bell curve with the sport's spread of
+    totals, reweighted by how often each final total actually happens (key totals), when that table exists."""
+    import numpy as np
     import totals as tot
     from math import erf, sqrt
-    t = tot.table(sport) or {}
-    sd = t.get('sigma') or 13.0
-    cdf = lambda x: 0.5 * (1 + erf(x / sqrt(2)))
-    whole = abs(point - round(point)) < 1e-9
-    p_over = 1 - cdf((point + (0.5 if whole else 0) - fair) / sd)
-    p_under = cdf((point - (0.5 if whole else 0) - fair) / sd)
-    win, lose = (p_over, p_under) if over else (p_under, p_over)
+    sd = (tot.table(sport) or {}).get('sigma') or 13.0
+    w = _total_weights(sport)
+    cdf = np.vectorize(lambda x: 0.5 * (1 + erf(x / sqrt(2))))
+    if not w:
+        whole = abs(point - round(point)) < 1e-9
+        po = float(1 - cdf((point + (0.5 if whole else 0) - fair) / sd))
+        pu = float(cdf((point - (0.5 if whole else 0) - fair) / sd))
+        return po, 1 - po - pu, pu
+    ks = np.arange(len(w))
+    p = (cdf((ks + 0.5 - fair) / sd) - cdf((ks - 0.5 - fair) / sd)) * np.array(w)
+    p = p / p.sum()
+    return float(p[ks > point].sum()), float(p[ks == point].sum()), float(p[ks < point].sum())
+
+
+def _ev_total(sport, fair, over, point, price):
+    po, _, pu = _total_probs(sport, fair, point)
+    win, lose = (po, pu) if over else (pu, po)
     return win * _payout(price) - lose
 
 
@@ -157,17 +194,14 @@ def _fair_mu(sport, home_point, home_price, away_price):
 
 
 def _fair_total(sport, point, over_price, under_price):
-    import totals as tot
-    from math import erf, sqrt
-    sd = (tot.table(sport) or {}).get('sigma') or 13.0
-    target = _novig(over_price, under_price)
-    cdf = lambda x: 0.5 * (1 + erf(x / sqrt(2)))
+    """Fair total implied by Pinnacle's total and both prices."""
+    target = _novig(over_price, under_price)            # P(over | no push)
     best, err = point, 9.0
     for step in range(-60, 61):
         f = point + step * 0.05
-        po, pu = 1 - cdf((point - f) / sd), cdf((point - f) / sd)
-        if abs(po / (po + pu) - target) < err:
-            best, err = f, abs(po / (po + pu) - target)
+        po, _, pu = _total_probs(sport, f, point)
+        if abs(po / max(1e-9, po + pu) - target) < err:
+            best, err = f, abs(po / max(1e-9, po + pu) - target)
     return best
 
 
