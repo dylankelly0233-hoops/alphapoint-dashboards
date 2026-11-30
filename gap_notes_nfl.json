@@ -1,6 +1,6 @@
 {
  "sport": "nfl",
- "generated": "2026-11-29T20:40:57-05:00",
+ "generated": "2026-11-29T22:41:27-05:00",
  "teams": {
   "ARI": {
    "watch": [
@@ -1020,6 +1020,23 @@
    "checked": "2026-11-29T18:55:00-05:00",
    "swings": {
     "HOU": "Nothing found: the market moved on Houston without a clear reason; no official Texans report for this game was available yet."
+   }
+  },
+  "2026_13_SF_NYG": {
+   "checked": "2026-11-29T22:41:27-05:00",
+   "verdict": "partly",
+   "summary": "The market is a bit more confident in San Francisco than we are; Purdy's ankle status is unconfirmed, so this may be QB uncertainty cutting the other way.",
+   "reasons": [
+    {
+     "text": "Brock Purdy (mid-ankle sprain) was ruled out vs Seattle with Mac Jones starting; Shanahan was reported optimistic about Week 13 but a return is not guaranteed until he practices.",
+     "source": "NFL.com",
+     "url": "https://www.nfl.com/news/brock-purdy-ankle-out-49ers-seahawks-mac-jones-start",
+     "date": "2026-11-29"
+    }
+   ],
+   "swings": {
+    "San Francisco 49ers": "Our gap on SF moved 5 pts since its last game; Purdy's ankle sprain (out vs Seattle, Week 13 not guaranteed) is the likely reason, but no post-game status was found.",
+    "New York Giants": "Our gap on the Giants moved 4.7 pts since their last game; nothing found that explains it beyond the Purdy uncertainty on the other side."
    }
   }
  }
