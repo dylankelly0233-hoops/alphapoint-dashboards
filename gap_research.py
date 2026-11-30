@@ -91,15 +91,24 @@ def history_text(h, name, sport=None):
     return ''
 
 
-def write_candidates(sport, games, wire_path=None):
+def _inj_text(item):
+    """An Injury Wire item's text, with its point value when the sport has player values."""
+    t, imp = item.get('text') or '', item.get('impact') or {}
+    if imp.get('value') is not None:
+        t += f" [worth ≈{imp['value']:g} pts/game" + (f"; {imp['adj']:g} counted tonight" if imp.get('adj') else '') + ']'
+    return t
+
+
+def write_candidates(sport, games, wire_path=None, wire=None):
     """
     games: [{gid, kick, home, away, home_name, away_name, ours, market, opened, sources: {name: home margin}, weather}]
     (home/away = the keys used in projections and the Injury Wire; *_name = display names).
     """
-    try:
-        wire = json.load(open(wire_path or f'injury_wire_{sport}.json', encoding='utf-8')).get('teams', {})
-    except (OSError, ValueError):
-        wire = {}
+    if wire is None:          # wire: {team: [items]} already in memory (CBB passes it with player values attached)
+        try:
+            wire = json.load(open(wire_path or f'injury_wire_{sport}.json', encoding='utf-8')).get('teams', {})
+        except (OSError, ValueError):
+            wire = {}
     out = []
     for g in games:
         o, m = g.get('ours'), g.get('market')
@@ -116,8 +125,14 @@ def write_candidates(sport, games, wire_path=None):
                     'ours_text': g.get('ours_text') or _line(g, o), 'market_text': g.get('market_text') or _line(g, m),
                     'unit': _u(sport),
                     'sources': {k: _r(sport, v) for k, v in (g.get('sources') or {}).items() if v == v},
-                    'injury_wire': {t: [i.get('text') for i in wire.get(t, [])] for t in (g['home'], g['away'])},
+                    'injury_wire': {t: [_inj_text(i) for i in wire.get(t, [])] for t in (g['home'], g['away'])},
                     'history': {g['home_name']: history(sport, g['home'], gap), g['away_name']: history(sport, g['away'], -gap)}})
+        # injuries in points (Dylan, 2026-11-30): what the out / doubtful players are worth, and the gap left once our
+        # line counts them (CBB / NBA player values; NFL quarterback changes are already inside our line)
+        pts = {t: round(sum(((i.get('impact') or {}).get('adj') or 0) for i in wire.get(t, [])), 1) for t in (g['home'], g['away'])}
+        if any(pts.values()):
+            rec['injury_pts'] = {g['home_name']: pts[g['home']], g['away_name']: pts[g['away']]}
+            rec['gap_after_injuries'] = _r(sport, gap - pts[g['home']] + pts[g['away']])
         out.append(rec)
     teams = sorted({t for r in out if r['gap_flag'] or sport in WATCH_ALL for t in (r['home'], r['away'])})
     swings = sorted({(r['gid'], side) for r in out for side, name in (('home', r['home_name']), ('away', r['away_name']))

@@ -755,7 +755,8 @@ def generate_html(power, metrics, days, info):
                                  'opened': p.get('opened'),
                                  'sources': {k: v for k, v in (p.get('sources') or {}).items() if '(shadow)' not in k}}
                                 for p in plog if pd.Timestamp(p['kickoff']) > now and 'lopsided' not in p['flags']
-                                and p['game_id'] in ra_scope])   # Research Assistant coverage: see ra_scope above
+                                and p['game_id'] in ra_scope],   # Research Assistant coverage: see ra_scope above
+                      wire=info['wire'].get('items'))          # with player values attached (injuries in points)
     featured_html = fx.tab(''.join(features), ('Featured games', 'Top 25 clashes and upset watch, next three game days'),
                            'No ranked-vs-ranked or upset-watch games in the next three game days.')
     games_html = (

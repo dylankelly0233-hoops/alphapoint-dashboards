@@ -34,7 +34,7 @@ re-check.
 ```
 
 ## 1. Rating watch (every team in `watch_teams`)
-Our ratings (our own models; college basketball also uses Haslametrics) are built from **past results**. Since 2026-11-24 only NFL and college basketball are published, and they no longer use TeamRankings, nfelo, Sagarin, Torvik or SP+: never name those sources in a note. They go wrong when the team that played those games is not the team taking the field now. For each team, look back over this week and the previous 4-6 weeks (whole season for long absences) and list anything that makes the past results a poor guide to the team today:
+Our ratings (our own models) are built from **past results**. Since 2026-11-24 only NFL and college basketball are published, and they no longer use TeamRankings, nfelo, Sagarin, Torvik, SP+ or Haslametrics: never name those sources in a note. They go wrong when the team that played those games is not the team taking the field now. For each team, look back over this week and the previous 4-6 weeks (whole season for long absences) and list anything that makes the past results a poor guide to the team today:
 - **A key player missed games and is back** (ratings built through his absence: `too_low`). Say how many games he missed and when he returned.
   **Who's back is a required check for every team, not an afterthought** (Dylan, 2026-11-22: nearly all items were
   `too_high`; returns are where ratings are most wrong). For each team ask: who missed games this season and is now
@@ -61,6 +61,14 @@ Then pick a verdict:
 - **unexplained**: nothing found that justifies the market's number. A valid, useful answer; don't stretch.
 
 **Swings (required, every game, flagged or not).** `swings_to_explain` lists every team whose gap against the market moved by `swing_min`+ points since its previous game (e.g. last game we were 3 pts higher on it than the market, now 4 pts lower = a 7-pt swing). For **each one**, write one sentence in `games[<gid>].swings[<team key>]` saying what changed: usually a player returning or going out (our ratings don't see it, the market does), sometimes a big result that moved the market, a coaching change, or a line move. Name the player or event and the date. Create the game entry if the game isn't flagged (it can hold only `swings`). If you find nothing: "Nothing found: the market moved on <team> without a clear reason." The game card shows this right under the swing; an unexplained swing shows "Not researched yet", so don't skip any.
+
+**Injuries in points (Dylan, 2026-11-30).** When an Injury Wire item ends with `[worth ≈X pts/game; Y counted tonight]`,
+that is our player-value estimate (CBB: points over a replacement-level player per game; the part already in his team's
+past results is discounted). Games with such items also carry `injury_pts` (points each team is weaker by tonight) and
+`gap_after_injuries` (the gap once our line counts those absences). Use them: say how much of the gap the absences
+account for and how much is left, e.g. "Purdue without Smith (≈3 pts) explains most of the 4-point gap; about 1 point
+is left." Count a gap as `explained` only when the injuries (or other reasons) account for most of it. Use the numbers
+as given; don't invent values for players without one, and size those with the rough guide above instead.
 
 Write `summary` as one plain sentence a bettor can read in five seconds. If a team's `history` shows we've been higher or lower on it for 4+ straight games, say whether you found a reason or not.
 
