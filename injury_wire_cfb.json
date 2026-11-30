@@ -1,16 +1,24 @@
 {
  "sport": "cfb",
- "week": 13,
- "generated": "2026-11-29T09:39:54-05:00",
+ "week": 14,
+ "generated": "2026-11-30T09:38:03-05:00",
  "movers": [
   {
    "team": "North Texas",
    "tag": "QB",
    "qb_status": "uncertain",
-   "text": "QB Tayven Jackson (upper body, had surgery) has missed 2 games; Neal Brown says his title-game status is 'to be determined', likely late in the week. WR-turned-QB James Tyre started vs UAB.",
-   "source": "Denton Record-Chronicle (via KTEN)",
-   "url": "https://www.kten.com/news/state/dominant-defensive-performances-gives-unt-spot-in-american-title-game-rematch-with-utsa/article_b9c08e85-2bbd-5f84-b51b-95993530904e.html",
-   "date": "2026-11-28"
+   "text": "QB Tayven Jackson (collarbone, had surgery) has missed 2 games and isn't cleared; Neal Brown: his chances are 'to be determined'. WR James Tyre started at QB vs UAB as an emergency fill-in.",
+   "source": "ESPN",
+   "url": "https://www.espn.com/college-football/story/_/id/50628522/emergency-qb-james-tyre-propels-north-texas-american-title-game",
+   "date": "2026-11-29"
+  },
+  {
+   "team": "Georgia",
+   "tag": "KEY",
+   "text": "Georgia RB Nate Frazier (ankle) left the Georgia Tech game after 3 carries and was in a walking boot; X-rays negative. Kirby Smart gave no status for the SEC title game vs Texas.",
+   "source": "Sports Illustrated",
+   "url": "https://www.si.com/college/georgia/georgia-football-waits-on-answers-to-injury-questions-on-nate-frazier-drew-bobo-01m8mzgmd095",
+   "date": "2026-11-30"
   },
   {
    "team": "Miami",
@@ -18,6 +26,14 @@
    "text": "WR Malachi Toney (high ankle sprain, surgery) missed the last 4 games; Mario Cristobal said Nov. 28 he 'looks great' and is 'ready to go' for the ACC title game.",
    "source": "Bleacher Report",
    "url": "https://bleacherreport.com/articles/25538586-malachi-toney-injury-update-latest-miami-wrs-status-acc-title-game-revealed-hc-cristobal",
+   "date": "2026-11-28"
+  },
+  {
+   "team": "Texas",
+   "tag": "KEY",
+   "text": "Edge Colin Simmons (high ankle sprain, team sack leader) has missed the last 2 games; no status yet for the SEC title game. S Kobe Black is out for the season.",
+   "source": "SB Nation via Yahoo Sports",
+   "url": "https://sports.yahoo.com/college-football/articles/no-3-texas-clinches-sec-043121644.html",
    "date": "2026-11-28"
   },
   {
@@ -35,9 +51,37 @@
     "team": "North Texas",
     "tag": "QB",
     "qb_status": "uncertain",
-    "text": "QB Tayven Jackson (upper body, had surgery) has missed 2 games; Neal Brown says his title-game status is 'to be determined', likely late in the week. WR-turned-QB James Tyre started vs UAB.",
-    "source": "Denton Record-Chronicle (via KTEN)",
-    "url": "https://www.kten.com/news/state/dominant-defensive-performances-gives-unt-spot-in-american-title-game-rematch-with-utsa/article_b9c08e85-2bbd-5f84-b51b-95993530904e.html",
+    "text": "QB Tayven Jackson (collarbone, had surgery) has missed 2 games and isn't cleared; Neal Brown: his chances are 'to be determined'. WR James Tyre started at QB vs UAB as an emergency fill-in.",
+    "source": "ESPN",
+    "url": "https://www.espn.com/college-football/story/_/id/50628522/emergency-qb-james-tyre-propels-north-texas-american-title-game",
+    "date": "2026-11-29"
+   }
+  ],
+  "Georgia": [
+   {
+    "team": "Georgia",
+    "tag": "KEY",
+    "text": "Georgia RB Nate Frazier (ankle) left the Georgia Tech game after 3 carries and was in a walking boot; X-rays negative. Kirby Smart gave no status for the SEC title game vs Texas.",
+    "source": "Sports Illustrated",
+    "url": "https://www.si.com/college/georgia/georgia-football-waits-on-answers-to-injury-questions-on-nate-frazier-drew-bobo-01m8mzgmd095",
+    "date": "2026-11-30"
+   },
+   {
+    "team": "Georgia",
+    "tag": "RETURNING",
+    "text": "C Drew Bobo (back) missed the last 2 games; Smart calls him day-to-day and he is expected to start vs Texas. The SEC availability report comes out Wednesday night.",
+    "source": "Sports Illustrated",
+    "url": "https://www.si.com/college/georgia/georgia-football-waits-on-answers-to-injury-questions-on-nate-frazier-drew-bobo-01m8mzgmd095",
+    "date": "2026-11-30"
+   }
+  ],
+  "Texas": [
+   {
+    "team": "Texas",
+    "tag": "KEY",
+    "text": "Edge Colin Simmons (high ankle sprain, team sack leader) has missed the last 2 games; no status yet for the SEC title game. S Kobe Black is out for the season.",
+    "source": "SB Nation via Yahoo Sports",
+    "url": "https://sports.yahoo.com/college-football/articles/no-3-texas-clinches-sec-043121644.html",
     "date": "2026-11-28"
    }
   ],
