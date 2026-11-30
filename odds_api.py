@@ -174,7 +174,7 @@ def sharp_lines(data, team_name):
         hp, tp = _pinnacle(ev)
         if not h or not a or (hp is None and tp is None):
             continue
-        f = first.get(ev.get('id')) or {}
+        f = first.get(ev.get('id')) or {'spread': hp, 'total': tp, 't': data.get('fetched')}   # first sight is now
         out[frozenset((h, a))] = {'home': h, 'away': a, 'now': (hp, tp),
                                   'first': (f.get('spread'), f.get('total'), f.get('t'))}
     return out
@@ -441,6 +441,10 @@ def sharp_row(g, label, fetched, k, esc):
         bits.append(f'total {t0:g} → <b>{t1:g}</b>' if t0 is not None and t0 != t1 else f'total <b>{t1:g}</b>')
     if not bits:
         return ''
-    when = (f' <span class="muted">· first seen {_when(ft)}' if ft else ' <span class="muted">') + (
-        f', now {_when(fetched)}</span>' if fetched else '</span>')
+    if ft and fetched and _when(ft) != _when(fetched):
+        when = f' <span class="muted">· first seen {_when(ft)}, now {_when(fetched)}</span>'
+    elif fetched or ft:
+        when = f' <span class="muted">· as of {_when(fetched or ft)}</span>'
+    else:
+        when = ''
     return f'<div class="lmove">{k("Sharp market")}Pinnacle {" · ".join(bits)}{when}</div>'
