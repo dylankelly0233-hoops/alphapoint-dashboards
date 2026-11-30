@@ -168,11 +168,10 @@ def injury_points(sport, gid, team, wire_items=None):
         try:
             wk = int(str(gid).split('_')[1])
         except (IndexError, ValueError):
-            return 0.0, []
-        if not d or d.get('week') != wk:
-            return 0.0, []
+            wk = None
         pts, who = 0.0, []
-        for r in ((d.get('teams') or {}).get(team) or {}).get('starters_on_report') or []:
+        rows = (((d.get('teams') or {}).get(team) or {}).get('starters_on_report') or []) if d and d.get('week') == wk else []
+        for r in rows:                                   # this week's official report only
             grp = NFL_GROUPS.get(str(r.get('pos', '')).upper())
             if (r.get('status') in NFL_OUT and grp in vals and grp != 'QB' and (r.get('pct') or 0) >= 0.6
                     and (r.get('days_old') or 0) < 7 and not r.get('qb1')):
