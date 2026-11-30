@@ -277,7 +277,9 @@ def write_candidates(sport, games, wire_path=None, wire=None, sharp=None):
             line_reg = o
             for t, nm, sign in ((g['home'], g['home_name'], 1), (g['away'], g['away_name'], -1)):
                 x = g['qb'].get(t) or {}
-                q[nm] = {'assumed': x.get('name'), 'regular': x.get('regular'), 'backup_adjustment_in_line': bool(x.get('backup')),
+                q[nm] = {'assumed': (f"the new starter per the Injury Wire ({x.get('name')} started last game)"
+                                     if x.get('why') == 'wire' else x.get('name')),
+                         'regular': x.get('regular'), 'backup_adjustment_in_line': bool(x.get('backup')),
                          'points': x.get('points') if x.get('backup') else 0.0}
                 if x.get('backup') and x.get('points'):
                     line_reg -= sign * x['points']          # take the backup adjustment back out
