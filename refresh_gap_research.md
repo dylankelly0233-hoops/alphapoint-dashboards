@@ -48,7 +48,7 @@ Our ratings (our own models) are built from **past results**. Since 2026-11-24 o
 
 Each item: `direction` = `too_low` (our rating likely understates the team now), `too_high` (overstates it), or `unclear`; `since` = when it started; one sentence of plain text naming the player or event, the games affected and the dates; and a source link and date. At most 3 items per team, the ones that move a rating most. Leave a team out entirely if nothing meaningful turned up. Don't repeat routine questionable tags with no effect.
 
-Rough sizes (point spread) for judging what is meaningful: NFL starting QB 4-7 pts for a top QB, 2-4 for an average one; CFB starting QB 3-7; an NBA star 3-6; a CBB leading scorer 2-4; other single starters 0.5-1.5; several starters in one unit 2-3; interim coach 0-2.
+Rough sizes (point spread) for judging what is meaningful: NFL starting QB 4-7 pts for a top QB, 2-4 for an average one; CFB starting QB 3-7; an NBA star 3-6; a CBB leading scorer 2-4; other single starters 0.5-1.5 (NFL: use the measured values below); several starters in one unit 2-3; interim coach 0-2.
 
 **NHL and EPL are in goals** (`unit` = `goals`; `ours` / `market` / `gap` are expected goal margins, positive = home; `ours_text` / `market_text` are win probabilities, and EPL's include the draw). Rough sizes: NHL starting goalie vs backup 0.2-0.4 goals (the card already uses the probable goalie, so only flag a goalie when the starter is unconfirmed, injured or changed late); an NHL top-line forward or No. 1 defenseman 0.1-0.2; EPL first-choice striker or keeper 0.15-0.3; another single starter 0.05-0.15; a new manager 0-0.2. NHL sources: the team's own injury and lineup announcements, the coach's morning-skate quotes, Daily Faceoff starting goalies. EPL sources: the manager's pre-match press conference (usually two days before), the club's official team news, the Premier League's injury page; the confirmed XI comes an hour before kickoff. EPL schedule spots to check: a European midweek game, an international break, a cup game, three games in a week.
 
@@ -69,6 +69,12 @@ past results is discounted). Games with such items also carry `injury_pts` (poin
 account for and how much is left, e.g. "Purdue without Smith (≈3 pts) explains most of the 4-point gap; about 1 point
 is left." Count a gap as `explained` only when the injuries (or other reasons) account for most of it. Use the numbers
 as given; don't invent values for players without one, and size those with the rough guide above instead.
+**NFL** (no per-player values): the candidates file's `player_values` gives the measured line move per newly missing
+starter by position (QB 1.2, RB 0.4, WR 0.4, TE 0.4, OL 0.3, DL 0.3, LB 0.2, CB 0.2, S 0.3; from 2,450 games of
+open-to-close moves). A starter = plays most snaps most weeks. Add them up for clusters (three OL out ≈ 0.9) and say so:
+"Cincinnati's two starting corners and a safety out (≈0.7) explain part of the 2-point gap." These are the typical
+market reaction, a floor: a star at his position (a top WR or edge rusher) can be worth more. A quarterback change is
+already inside our line (`ours`), so don't count it again; say whether it explains the gap.
 
 Write `summary` as one plain sentence a bettor can read in five seconds. If a team's `history` shows we've been higher or lower on it for 4+ straight games, say whether you found a reason or not.
 

@@ -138,7 +138,13 @@ def write_candidates(sport, games, wire_path=None, wire=None):
     swings = sorted({(r['gid'], side) for r in out for side, name in (('home', r['home_name']), ('away', r['away_name']))
                      if abs(((r['history'] or {}).get(name) or {}).get('swing') or 0) >= SWING[sport]})
     with open(f'gap_candidates_{sport}.json', 'w', encoding='utf-8') as f:
-        json.dump({'sport': sport, 'generated': datetime.now(timezone.utc).isoformat(timespec='seconds'),
+        extra = {}
+        if sport == 'nfl':        # measured value of a missing starter by position (nfl_player_values.json)
+            try:
+                extra['player_values'] = json.load(open('nfl_player_values.json', encoding='utf-8'))
+            except (OSError, ValueError):
+                pass
+        json.dump({'sport': sport, 'generated': datetime.now(timezone.utc).isoformat(timespec='seconds'), **extra,
                    'gap_min': GAP_MIN[sport], 'swing_min': SWING[sport], 'watch_teams': teams,
                    'swings_to_explain': [{'gid': g, 'team': next(r[side] for r in out if r['gid'] == g)} for g, side in swings],
                    'games': out}, f, ensure_ascii=False, indent=1, default=str)

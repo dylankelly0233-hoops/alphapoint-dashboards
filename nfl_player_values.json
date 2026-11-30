@@ -1,0 +1,15 @@
+{
+ "source": "nfl_player_value_test.py (2026-11-30): open-to-close line move per newly missing starter, 2,450 games 2012-2025; every group positive in both halves (2012-18, 2019-25); out of sample the open plus this move missed the close by 1.555 vs 1.617 pts",
+ "meaning": "typical market move when a starter (60%+ snaps in 3 of the last 4 games) is newly out; a lower bound on full value, since news before the opener is already in it",
+ "points": {
+  "QB": 1.19,
+  "RB": 0.4,
+  "WR": 0.37,
+  "TE": 0.4,
+  "OL": 0.29,
+  "DL": 0.32,
+  "LB": 0.2,
+  "CB": 0.19,
+  "S": 0.3
+ }
+}
