@@ -29,7 +29,7 @@ SPORT_KEYS = {'nfl': 'americanfootball_nfl'}
 CREDIT_FLOOR = 40
 SLOTS = True              # trial: three fetch windows a day (see above); None = every build
 SHARP = 'pinnacle'
-PRICE_RANGE = (-140, 120)   # 'best' ignores prices outside this: odd or alternate numbers, not the book's main line
+PRICE_RANGE = (-200, 170)   # 'best' ignores prices outside this: misquotes or alternate numbers, not main lines
 US_BOOKS = {'betonlineag': 'BetOnline', 'betmgm': 'BetMGM', 'betrivers': 'BetRivers', 'betus': 'BetUS',
             'bovada': 'Bovada', 'williamhill_us': 'Caesars', 'draftkings': 'DraftKings', 'fanatics': 'Fanatics',
             'fanduel': 'FanDuel', 'lowvig': 'LowVig', 'mybookie': 'MyBookie'}
@@ -102,19 +102,84 @@ def _market(book, name):
     return next((m.get('outcomes') or [] for m in book.get('markets') or [] if m.get('key') == name), [])
 
 
-def _better(a, b, more_points=True):
-    """Is outcome a a better bet than b? More points for spreads / unders, fewer for overs; then the better price."""
-    if b is None:
-        return True
-    if a['point'] != b['point']:
-        return (a['point'] > b['point']) if more_points else (a['point'] < b['point'])
-    return a['price'] > b['price']
+def _payout(price):
+    """Profit per 1 unit risked at American odds."""
+    return price / 100 if price > 0 else 100 / -price
 
 
-def game_lines(data, team_name):
+def _ev_spread(sport, mu, side_home, point, price):
+    """Expected profit per unit on a spread bet when the fair home margin is mu (key numbers and pushes counted)."""
+    import valuation as val
+    line = -point if side_home else point              # home covers above `line`, away below it
+    c = val.cover(sport, mu, line)
+    if c is None:
+        return None
+    win, push, lose = (c[0], c[1], c[2]) if side_home else (c[2], c[1], c[0])
+    return win * _payout(price) - lose
+
+
+def _ev_total(sport, fair, over, point, price):
+    import totals as tot
+    from math import erf, sqrt
+    t = tot.table(sport) or {}
+    sd = t.get('sigma') or 13.0
+    cdf = lambda x: 0.5 * (1 + erf(x / sqrt(2)))
+    whole = abs(point - round(point)) < 1e-9
+    p_over = 1 - cdf((point + (0.5 if whole else 0) - fair) / sd)
+    p_under = cdf((point - (0.5 if whole else 0) - fair) / sd)
+    win, lose = (p_over, p_under) if over else (p_under, p_over)
+    return win * _payout(price) - lose
+
+
+def _novig(p1, p2):
+    """No-vig chance of side 1 from two American prices."""
+    i1, i2 = 1 / (1 + _payout(p1)), 1 / (1 + _payout(p2))
+    return i1 / (i1 + i2)
+
+
+def _fair_mu(sport, home_point, home_price, away_price):
+    """Fair home margin implied by Pinnacle's spread and both prices (not just its number)."""
+    import valuation as val
+    target = _novig(home_price, away_price)            # P(home covers | no push)
+    best, err = -home_point, 9.0
+    for step in range(-60, 61):
+        mu = -home_point + step * 0.05
+        c = val.cover(sport, mu, -home_point)
+        if c is None:
+            return -home_point
+        p = c[0] / max(1e-9, c[0] + c[2])
+        if abs(p - target) < err:
+            best, err = mu, abs(p - target)
+    return best
+
+
+def _fair_total(sport, point, over_price, under_price):
+    import totals as tot
+    from math import erf, sqrt
+    sd = (tot.table(sport) or {}).get('sigma') or 13.0
+    target = _novig(over_price, under_price)
+    cdf = lambda x: 0.5 * (1 + erf(x / sqrt(2)))
+    best, err = point, 9.0
+    for step in range(-60, 61):
+        f = point + step * 0.05
+        po, pu = 1 - cdf((point - f) / sd), cdf((point - f) / sd)
+        if abs(po / (po + pu) - target) < err:
+            best, err = f, abs(po / (po + pu) - target)
+    return best
+
+
+def _median(xs):
+    xs = sorted(xs)
+    return xs[len(xs) // 2] if xs else None
+
+
+def game_lines(data, team_name, sport='nfl'):
     """
     {frozenset(team keys): {'sharp': {team: (point, price)}, 'sharp_total': (point, over price, under price),
      'best': {team: (point, price, book)}, 'best_over': (...), 'best_under': (...)}} from load()'s events.
+    'Best' = the US-book offer with the highest expected value at the fair number (Pinnacle's line, else the US
+    books' median), counting how often games land on each number and pushes: half a point is worth more at a key
+    number (NFL 3, 7) than elsewhere, so -3 -120 can beat -3.5 -105 and vice versa (Dylan, 2026-11-29).
     team_name: the Odds API's full team name -> our key (None if unknown).
     """
     out = {}
@@ -128,12 +193,13 @@ def game_lines(data, team_name):
             continue
         names = {ev['home_team']: h, ev['away_team']: a}
         g = {'sharp': {}, 'sharp_total': None, 'best': {}, 'best_over': None, 'best_under': None}
+        offers = {h: [], a: [], 'Over': [], 'Under': []}
         for bk in ev.get('bookmakers') or []:
-            sp, tot = _market(bk, 'spreads'), _market(bk, 'totals')
+            sp, tt = _market(bk, 'spreads'), _market(bk, 'totals')
             if bk.get('key') == SHARP:
                 g['sharp'] = {names[o['name']]: (o['point'], o['price']) for o in sp if o.get('name') in names}
-                ov = next((o for o in tot if o.get('name') == 'Over'), None)
-                un = next((o for o in tot if o.get('name') == 'Under'), None)
+                ov = next((o for o in tt if o.get('name') == 'Over'), None)
+                un = next((o for o in tt if o.get('name') == 'Under'), None)
                 if ov and un:
                     g['sharp_total'] = (ov['point'], ov['price'], un['price'])
             title = US_BOOKS.get(bk.get('key'))
@@ -143,17 +209,28 @@ def game_lines(data, team_name):
             for o in sp:
                 t = names.get(o.get('name'))
                 if t and ok(o):
-                    cur = g['best'].get(t)
-                    if _better(o, cur and {'point': cur[0], 'price': cur[1]}):
-                        g['best'][t] = (o['point'], o['price'], title)
-            for o in tot:
-                if not ok(o):
-                    continue
-                side = 'best_over' if o.get('name') == 'Over' else 'best_under' if o.get('name') == 'Under' else None
-                if side:
-                    cur = g[side]
-                    if _better(o, cur and {'point': cur[0], 'price': cur[1]}, more_points=(side == 'best_under')):
-                        g[side] = (o['point'], o['price'], title)
+                    offers[t].append((o['point'], o['price'], title))
+            for o in tt:
+                if o.get('name') in ('Over', 'Under') and ok(o):
+                    offers[o['name']].append((o['point'], o['price'], title))
+        # the fair numbers: Pinnacle's, else the US books' median
+        if h in g['sharp'] and a in g['sharp']:
+            mu = _fair_mu(sport, g['sharp'][h][0], g['sharp'][h][1], g['sharp'][a][1])
+        else:
+            mu = -_median([x[0] for x in offers[h]]) if offers[h] else None
+        st = g['sharp_total']
+        fair_t = (_fair_total(sport, st[0], st[1], st[2]) if st
+                  else _median([x[0] for x in offers['Over'] + offers['Under']]))
+        for t, home_side in ((h, True), (a, False)):
+            if offers[t] and mu is not None:
+                scored = [(_ev_spread(sport, mu, home_side, p, pr), (p, pr, bk)) for p, pr, bk in offers[t]]
+                scored = [x for x in scored if x[0] is not None]
+                if scored:
+                    g['best'][t] = max(scored, key=lambda x: x[0])[1]
+        for side, over in (('Over', True), ('Under', False)):
+            if offers[side] and fair_t is not None:
+                g['best_over' if over else 'best_under'] = max(
+                    offers[side], key=lambda x: _ev_total(sport, fair_t, over, x[0], x[1]))
         out[frozenset((h, a))] = g
     return out
 
