@@ -1,6 +1,6 @@
 {
  "sport": "nfl",
- "generated": "2026-11-30T14:50:00-05:00",
+ "generated": "2026-11-30T15:20:00-05:00",
  "teams": {
   "ARI": {
    "checked": "2026-11-30T10:45:00-05:00",
@@ -114,7 +114,7 @@
    ]
   },
   "DEN": {
-   "checked": "2026-11-30T10:45:00-05:00",
+   "checked": "2026-11-30T15:20:00-05:00",
    "watch": []
   },
   "DET": {
@@ -160,7 +160,7 @@
    ]
   },
   "HOU": {
-   "checked": "2026-11-30T10:45:00-05:00",
+   "checked": "2026-11-30T15:20:00-05:00",
    "watch": [
     {
      "direction": "too_high",
@@ -273,7 +273,7 @@
    ]
   },
   "MIA": {
-   "checked": "2026-11-30T10:45:00-05:00",
+   "checked": "2026-11-30T15:20:00-05:00",
    "watch": [
     {
      "direction": "too_high",
@@ -399,7 +399,7 @@
    ]
   },
   "PIT": {
-   "checked": "2026-11-30T10:45:00-05:00",
+   "checked": "2026-11-30T15:20:00-05:00",
    "watch": [
     {
      "direction": "too_high",
@@ -703,7 +703,7 @@
    ]
   },
   "2026_13_MIA_DEN": {
-   "checked": "2026-11-30T10:45:00-05:00",
+   "checked": "2026-11-30T15:20:00-05:00",
    "verdict": "partly",
    "summary": "The market makes Denver a 15.5-pt favorite to our 12.3; Miami is on backup QB Kyle McCord with a depleted defensive line and lost RT Austin Jackson Sunday, which covers part of it.",
    "reasons": [
@@ -729,7 +729,10 @@
    "verified_numbers": [
     "23-12",
     "27-5"
-   ]
+   ],
+   "swings": {
+    "DEN": "Denver's 27-5 loss at Pittsburgh on Nov 27 (Nix threw two interceptions, one a pick-six) cut our rating, while the market stayed near -15 because Miami is on backup QB McCord."
+   }
   },
   "2026_13_BUF_NE": {
    "checked": "2026-11-30T10:45:00-05:00",
@@ -797,10 +800,40 @@
    ]
   },
   "2026_13_HOU_PIT": {
-   "checked": "2026-11-30T10:45:00-05:00",
+   "checked": "2026-11-30T15:20:00-05:00",
    "swings": {
-    "HOU": "Pittsburgh released Aaron Rodgers before Week 12 and Mason Rudolph's 27-5 win over Denver lifted our Steelers rating; the market (Texans -3) prices the QB change. Will Anderson Jr.'s eye injury cuts the other way."
-   }
+    "HOU": "Pittsburgh released Aaron Rodgers before Week 12 and Mason Rudolph's 27-5 win over Denver lifted our Steelers rating; the market (Texans -3) prices the QB change. Will Anderson Jr.'s eye injury cuts the other way.",
+    "PIT": "Pittsburgh's rating jumped after the 27-5 win over Denver on Nov 27 with Rudolph replacing the released Rodgers; the market is still Houston -3."
+   },
+   "verdict": "partly",
+   "why": "Market has Houston -3 vs our Pittsburgh -1; Rudolph at QB covers about 2.5 of the 4 points, and Anderson's eye injury looks minor.",
+   "numbers": {
+    "injury_pts": {
+     "Pittsburgh Steelers": 2.5
+    },
+    "gap_left": 1.5
+   },
+   "sources": [
+    {
+     "source": "NBC Sports",
+     "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-11-30/texans-optimistic-anderson-eye-will-play-wk-13",
+     "date": "2026-11-30"
+    }
+   ],
+   "reasons": [
+    {
+     "text": "Pittsburgh released Aaron Rodgers and Mason Rudolph is the starter; our line carries Rodgers, so the backup-QB adjustment (about 2.5) is not in it.",
+     "source": "CBS Sports",
+     "url": "https://www.cbssports.com/nfl/news/steelers-vs-broncos-live-updates-score-highlights/live/",
+     "date": "2026-11-27"
+    },
+    {
+     "text": "Houston is optimistic DE Will Anderson Jr. (eye) plays Sunday; initial testing was good, so his absence is not priced into the gap.",
+     "source": "NBC Sports",
+     "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-11-30/texans-optimistic-anderson-eye-will-play-wk-13",
+     "date": "2026-11-30"
+    }
+   ]
   },
   "2026_13_SF_NYG": {
    "checked": "2026-11-30T15:30:00-05:00",
