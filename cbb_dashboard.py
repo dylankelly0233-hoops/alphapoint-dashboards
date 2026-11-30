@@ -941,7 +941,9 @@ def main():
     # sharp market (Pinnacle first seen -> now), The Odds API, budget-scheduled (odds_api.py)
     kicks = [g['kick'] for d in days for g in d[1] if not g['score']] if days and isinstance(days[0], tuple) else []
     odds = oa.load('cbb', kicks=kicks)
-    cbb_match = oa.name_matcher({t: [t, f'{t} {(mascots or {}).get(t, "")}'.strip()] for t in teams['team']}, mascots)
+    alias = {'Little Rock': ['Arkansas-Little Rock Trojans'], 'Southeast Missouri State': ['SE Missouri St Redhawks']}   # Odds API names
+    cbb_match = oa.name_matcher({t: [t, f'{t} {(mascots or {}).get(t, "")}'.strip()] + alias.get(t, [])
+                                 for t in teams['team']}, mascots)
     sharp = oa.sharp_lines(odds, cbb_match)
     miss = sorted({n for ev in odds.get('events') or [] for n in (ev.get('home_team'), ev.get('away_team')) if n and not cbb_match(n)})
     if miss:
