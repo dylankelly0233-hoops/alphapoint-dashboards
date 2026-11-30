@@ -3,17 +3,17 @@ odds_api.py
 AlphaPoint Sports: sportsbook lines from The Odds API (the-odds-api.com), licensed for display on a website.
 Dylan Kelly
 
-Trial since 2026-11-29 (free plan, 500 credits a month), NFL only. One fetch = spreads + totals from the US books
-plus Pinnacle (only in the 'eu' region) = 4 credits. The hourly builds call the API at most three times a day and
-reuse the saved copy otherwise:
-  am    10:00-11:59 ET, the day's lines
-  pm    17:00-18:59 ET, after practice and injury reports
+Since 2026-11-30 (Dylan: "the idea of this site isn't to be an oddsboard"; this replaces the Kalshi row as a quick
+view of what the sharp market is doing, at low or no cost): each card shows Pinnacle's line when we first saw it and
+now, spread and total. Only Pinnacle is requested (bookmakers=pinnacle): spreads + totals = 2 credits a fetch.
+Fetches (free plan, 500 credits a month):
+  am    10:00-11:59 ET, once a day
   pre   within 90 minutes before a day's first kickoff (the nearest thing to a closing line)
-With the exchanges region (us_ex) a fetch costs 6 credits: about 460 a month. Each response reports the credits left; below CREDIT_FLOOR the build stops
-calling and keeps showing the last fetch. On the paid plan, set SLOTS = None to fetch every build.
+About 90 credits a month for NFL. A budget guard keeps enough credits for every remaining day's pre-kickoff fetch
+(the am fetch is skipped first), and below CREDIT_FLOOR nothing is called; the last fetch keeps showing.
+The best-available-line grid and the reader's book picker (2026-11-29) are kept but off: SHOW_BEST = True brings
+them back (US books + exchanges, 6 credits a fetch) once there is a user base to justify it.
 
-Shown on game cards (derived values, which the terms allow): the sharp line (Pinnacle, a market-making book known for
-taking the largest bets) and the best price on each side among the US books.
 Key: the ODDS_API_KEY environment variable (a GitHub Actions secret; never commit it).
 """
 
@@ -27,7 +27,9 @@ import requests
 BASE = 'https://api.the-odds-api.com/v4/sports'
 SPORT_KEYS = {'nfl': 'americanfootball_nfl'}
 CREDIT_FLOOR = 40
-SLOTS = True              # trial: three fetch windows a day (see above); None = every build
+SLOTS = True              # the am + pre windows (see above); None = every build (paid plan)
+SHOW_BEST = False         # best available line + book picker: off since 2026-11-30 (see above)
+FETCH_COST = 2            # credits per fetch: Pinnacle only, spreads + totals
 SHARP = 'pinnacle'
 PRICE_RANGE = (-200, 170)   # 'best' ignores prices outside this: misquotes or alternate numbers, not main lines
 US_BOOKS = {'betonlineag': 'BetOnline', 'betmgm': 'BetMGM', 'betrivers': 'BetRivers', 'betus': 'BetUS',
@@ -79,7 +81,7 @@ def _slot(now, kicks):
         return day + ' pre'
     if 10 <= now.hour < 12:
         return day + ' am'
-    if 17 <= now.hour < 19:
+    if SHOW_BEST and 17 <= now.hour < 19:
         return day + ' pm'
     return None
 
@@ -100,12 +102,21 @@ def load(sport, kicks=()):
     key = _key()
     if not key or slot is None or slot == saved.get('slot'):
         return saved
-    if saved.get('remaining') is not None and saved['remaining'] < CREDIT_FLOOR:
-        print(f'  ! Odds API: {saved["remaining"]} credits left, below {CREDIT_FLOOR}; showing the last fetch')
+    left = saved.get('remaining')
+    if left is not None and saved.get('fetched') and pd.Timestamp(saved['fetched']).month != now.month:
+        left = None                                   # a new month: the quota has reset
+    if left is not None and left < CREDIT_FLOOR:
+        print(f'  ! Odds API: {left} credits left, below {CREDIT_FLOOR}; showing the last fetch')
         return saved
+    if left is not None and not slot.endswith('pre'):
+        days_left = (now + pd.offsets.MonthEnd(0)).day - now.day + 1
+        if left - FETCH_COST < CREDIT_FLOOR + days_left * FETCH_COST:      # keep every remaining pre-kickoff fetch
+            print(f'  Odds API: skipping the {slot} fetch to save credits for pre-kickoff ({left} left)')
+            return saved
     try:
+        where = {'regions': 'us,us_ex,eu'} if SHOW_BEST else {'bookmakers': SHARP}
         r = requests.get(f'{BASE}/{SPORT_KEYS[sport]}/odds', timeout=30, params={
-            'apiKey': key, 'regions': 'us,us_ex,eu', 'markets': 'spreads,totals', 'oddsFormat': 'american'})
+            'apiKey': key, **where, 'markets': 'spreads,totals', 'oddsFormat': 'american'})
         r.raise_for_status()
         events = r.json()
     except Exception as e:
@@ -113,9 +124,59 @@ def load(sport, kicks=()):
         return saved
     out = {'fetched': now.isoformat(timespec='seconds'), 'slot': slot,
            'remaining': int(float(r.headers['x-requests-remaining'])) if r.headers.get('x-requests-remaining') else None,
-           'used': r.headers.get('x-requests-used'), 'events': events}
+           'used': r.headers.get('x-requests-used'), 'events': events,
+           'first': _first_seen(saved, events, now)}
     json.dump(out, open(path, 'w', encoding='utf-8'))
     print(f'  Odds API: {len(events)} {sport.upper()} games ({slot}), {out["remaining"]} credits left this month')
+    return out
+
+
+def _pinnacle(ev):
+    """(home point, total) from Pinnacle in one event, either may be None."""
+    bk = next((b for b in ev.get('bookmakers') or [] if b.get('key') == SHARP), None)
+    if not bk:
+        return None, None
+    hp = next((o.get('point') for o in _market(bk, 'spreads') if o.get('name') == ev.get('home_team')), None)
+    tp = next((o.get('point') for o in _market(bk, 'totals') if o.get('name') == 'Over'), None)
+    return hp, tp
+
+
+def _first_seen(saved, events, now):
+    """{event id: {'t': time, 'spread': home point, 'total': points}}: Pinnacle's line the first time we saw each
+    game (kept across fetches; spread and total each filled the first time Pinnacle posts it). Past games dropped."""
+    first = dict(saved.get('first') or {})
+    for ev in saved.get('events') or []:              # games seen before first-seen tracking began
+        hp, tp = _pinnacle(ev)
+        if ev.get('id') and ev['id'] not in first and (hp is not None or tp is not None):
+            first[ev['id']] = {'t': saved.get('fetched'), 'spread': hp, 'total': tp}
+    live = set()
+    for ev in events:
+        live.add(ev.get('id'))
+        hp, tp = _pinnacle(ev)
+        f = first.setdefault(ev['id'], {'t': now.isoformat(timespec='seconds'), 'spread': None, 'total': None})
+        if f.get('spread') is None and hp is not None:
+            f['spread'] = hp
+        if f.get('total') is None and tp is not None:
+            f['total'] = tp
+    return {k: v for k, v in first.items() if k in live}
+
+
+def sharp_lines(data, team_name):
+    """{frozenset(team keys): {'home': key, 'first': (spread, total, time), 'now': (spread, total)}} for games not
+    yet started, spreads as the home team's number."""
+    out = {}
+    fetched = pd.Timestamp(data['fetched']) if data.get('fetched') else None
+    first = data.get('first') or {}
+    for ev in data.get('events') or []:
+        if fetched is not None and pd.Timestamp(ev.get('commence_time')) <= fetched:
+            continue
+        h, a = team_name(ev.get('home_team')), team_name(ev.get('away_team'))
+        hp, tp = _pinnacle(ev)
+        if not h or not a or (hp is None and tp is None):
+            continue
+        f = first.get(ev.get('id')) or {}
+        out[frozenset((h, a))] = {'home': h, 'away': a, 'now': (hp, tp),
+                                  'first': (f.get('spread'), f.get('total'), f.get('t'))}
     return out
 
 
@@ -354,3 +415,32 @@ def card_row(g, home, away, label, fetched, k, esc):
     return (f'<div class="lmove oddsb" data-offers="{data}" data-books="{names}" data-reg="{reg}"><div class="oddsh">{k("Sharp & best lines")}'
             f'<span>{when} <button type="button" class="bookbtn">Books</button></span></div>'
             f'<table class="oddst">{head}{rows}</table></div>')
+
+
+def _when(t):
+    t = pd.Timestamp(t).tz_convert(ET)
+    return t.strftime('%a %#I:%M %p' if os.name == 'nt' else '%a %-I:%M %p')
+
+
+def sharp_row(g, label, fetched, k, esc):
+    """Game-card row: Pinnacle's spread and total, first seen -> now. '' when there's nothing."""
+    if not g:
+        return ''
+    home, (s0, t0, ft), (s1, t1) = g['home'], g['first'], g['now']
+    fav = lambda pt: (g['home'], pt) if pt <= 0 else (g['away'], -pt)      # name the favorite
+    bits = []
+    if s1 is not None:
+        team, now = fav(s1)
+        if s0 is not None and s0 != s1:
+            t_first, was = fav(s0)
+            start = f'{esc(label(t_first))} {_pt(was)}' if t_first != team else _pt(was)
+            bits.append(f'{start} → <b>{esc(label(team))} {_pt(now)}</b>')
+        else:
+            bits.append(f'<b>{esc(label(team))} {_pt(now)}</b>' + (' <span class="muted">no move</span>' if s0 is not None else ''))
+    if t1 is not None:
+        bits.append(f'total {t0:g} → <b>{t1:g}</b>' if t0 is not None and t0 != t1 else f'total <b>{t1:g}</b>')
+    if not bits:
+        return ''
+    when = (f' <span class="muted">· first seen {_when(ft)}' if ft else ' <span class="muted">') + (
+        f', now {_when(fetched)}</span>' if fetched else '</span>')
+    return f'<div class="lmove">{k("Sharp market")}Pinnacle {" · ".join(bits)}{when}</div>'
