@@ -1,6 +1,6 @@
 {
  "sport": "nfl",
- "generated": "2026-11-29T22:41:27-05:00",
+ "generated": "2026-11-30T08:42:13-05:00",
  "teams": {
   "ARI": {
    "watch": [
@@ -1023,7 +1023,7 @@
    }
   },
   "2026_13_SF_NYG": {
-   "checked": "2026-11-29T22:41:27-05:00",
+   "checked": "2026-11-30T08:42:13-05:00",
    "verdict": "partly",
    "summary": "The market is a bit more confident in San Francisco than we are; Purdy's ankle status is unconfirmed, so this may be QB uncertainty cutting the other way.",
    "reasons": [
@@ -1036,7 +1036,9 @@
    ],
    "swings": {
     "San Francisco 49ers": "Our gap on SF moved 5 pts since its last game; Purdy's ankle sprain (out vs Seattle, Week 13 not guaranteed) is the likely reason, but no post-game status was found.",
-    "New York Giants": "Our gap on the Giants moved 4.7 pts since their last game; nothing found that explains it beyond the Purdy uncertainty on the other side."
+    "New York Giants": "Our gap on the Giants moved 4.7 pts since their last game; nothing found that explains it beyond the Purdy uncertainty on the other side.",
+    "SF": "Our gap on SF moved 5 pts since its last game: Purdy's ankle sprain kept him out of the 20-17 win over Seattle, and his Week 13 return is not guaranteed (ESPN's Schefter, 11/29).",
+    "NYG": "Our gap on the Giants moved 4.7 pts since their last game; nothing found beyond the market pricing SF's Purdy uncertainty."
    }
   }
  }
