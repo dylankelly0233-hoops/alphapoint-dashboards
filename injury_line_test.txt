@@ -1,0 +1,8 @@
+CBB: 512 logged games with a final; 501 matched to player boxes.
+  All games: n=501  MAE ours 10.41  ours+injuries 10.49  (gain -0.078)  close 10.00  |  distance to close: ours 2.57, ours+inj 2.69
+  Affected (|net| >= 0.5): n=221  MAE ours 10.66  ours+injuries 10.81  (gain -0.155)  close 10.31  |  distance to close: ours 2.44, ours+inj 2.69
+  Affected, first half: n=110  MAE ours 10.30  ours+injuries 10.50  (gain -0.205)  close 9.86  |  distance to close: ours 2.58, ours+inj 2.82
+  Affected, second half: n=111  MAE ours 11.02  ours+injuries 11.12  (gain -0.106)  close 10.75  |  distance to close: ours 2.30, ours+inj 2.56
+  Bootstrap 95% CI of MAE gain on affected games: -0.403 to +0.107
+  Rule: n >= 300 FAIL, both halves better FAIL, CI low end > 0 FAIL, all games not worse FAIL  ->  do not adopt
+NFL: 72 logged games, 41 with a final: below the 300-game bar; not testable on logged lines yet.
