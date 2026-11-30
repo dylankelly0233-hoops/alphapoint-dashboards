@@ -167,27 +167,42 @@ def _pr(p):
 
 
 def card_row(g, home, away, label, fetched, k, esc):
-    """Game-card row: the sharp line and the best price on each side (spread, then total). '' when there's nothing."""
-    if not g:
+    """
+    Game-card block: a small grid, one row for the sharp line (Pinnacle) and one for the best US-book price, with
+    columns for each team's spread and the over / under; the book sits under each best price. '' when empty.
+    """
+    if not g or not (g['sharp'] or g['best'] or g['best_over'] or g['best_under']):
         return ''
-    bits = []
-    sh = g['sharp'].get(home)
-    if sh:
-        st = g['sharp_total']
-        bits.append(f'<b>Sharp</b> (Pinnacle) {esc(label(home))} {_pt(sh[0])} {_pr(sh[1])}'
-                    + (f', total {st[0]:g}' if st else ''))
-    best = [f'{esc(label(t))} {_pt(v[0])} {_pr(v[1])} <span class="muted">{esc(v[2])}</span>'
-            for t in (away, home) if (v := g['best'].get(t))]
-    if best:
-        bits.append('<b>Best</b> ' + ' / '.join(best))
-    tot = [f'{s} {v[0]:g} {_pr(v[1])} <span class="muted">{esc(v[2])}</span>'
-           for s, v in (('o', g['best_over']), ('u', g['best_under'])) if v]
-    if tot:
-        bits.append('<b>Best total</b> ' + ' / '.join(tot))
-    if not bits:
-        return ''
+    st = g['sharp_total']
+
+    def cell(point, price, book=None, prefix=''):
+        if point is None:
+            return '<td class="na">—</td>'
+        num = f'{prefix}{point:g}' if prefix else _pt(point)
+        return (f'<td><b>{num}</b> <span class="pr">{_pr(price)}</span>'
+                + (f'<span class="bk">{esc(book)}</span>' if book else '') + '</td>')
+
+    def sharp(t):
+        v = g['sharp'].get(t)
+        return cell(*v) if v else cell(None, None)
+
+    def best(t):
+        v = g['best'].get(t)
+        return cell(*v) if v else cell(None, None)
+
+    rows = ''
+    if g['sharp'] or st:
+        rows += ('<tr><th>Pinnacle</th>' + sharp(away) + sharp(home)
+                 + (cell(st[0], st[1], prefix='o') + cell(st[0], st[2], prefix='u') if st else cell(None, None) * 2)
+                 + '</tr>')
+    bo, bu = g['best_over'], g['best_under']
+    rows += ('<tr><th>Best</th>' + best(away) + best(home)
+             + (cell(bo[0], bo[1], bo[2], 'o') if bo else cell(None, None))
+             + (cell(bu[0], bu[1], bu[2], 'u') if bu else cell(None, None)) + '</tr>')
     when = ''
     if fetched:
         t = pd.Timestamp(fetched).tz_convert(ET)
-        when = f' <span class="muted">· as of {t.strftime("%a %-I:%M %p") if os.name != "nt" else t.strftime("%a %#I:%M %p")} ET</span>'
-    return f'<div class="lmove">{k("Sharp & best lines")}{" · ".join(bits)}{when}</div>'
+        when = f'<span class="asof">as of {t.strftime("%a %#I:%M %p" if os.name == "nt" else "%a %-I:%M %p")} ET</span>'
+    head = (f'<tr><th></th><th>{esc(label(away))}</th><th>{esc(label(home))}</th><th>Over</th><th>Under</th></tr>')
+    return (f'<div class="lmove oddsb"><div class="oddsh">{k("Sharp & best lines")}{when}</div>'
+            f'<table class="oddst">{head}{rows}</table></div>')

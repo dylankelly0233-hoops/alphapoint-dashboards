@@ -605,6 +605,17 @@ td.pos { color: var(--pos); font-weight: 600; } td.neg { color: var(--neg); font
 .inj b { color: var(--muted); font-weight: 600; } .inj.ret { color: var(--pos, #1a7f37); }
 .lmove .k { font: 700 11px/1 var(--display); letter-spacing: 1px; text-transform: uppercase; margin-right: 8px; }
 .lmove b { color: var(--ink); }
+.oddsb .oddsh { display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 6px; }
+.oddsb .asof { font-size: 11.5px; color: var(--muted); }
+.oddst { width: 100%; border-collapse: collapse; table-layout: fixed; font-variant-numeric: tabular-nums; }
+.oddst th, .oddst td { padding: 4px 4px; text-align: left; vertical-align: top; border-top: 1px solid var(--line); }
+.oddst tr:first-child th { border-top: 0; font: 700 10.5px/1.2 var(--display); letter-spacing: .6px; text-transform: uppercase; color: var(--muted); padding-bottom: 5px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.oddst th:first-child { width: 22%; font: 700 10.5px/1.3 var(--display); letter-spacing: .6px; text-transform: uppercase; color: var(--muted); }
+.oddst td { font-size: 13px; color: var(--ink); }
+.oddst td b { font-weight: 700; }
+.oddst .pr { color: var(--muted); font-size: 12px; }
+.oddst .bk { display: block; color: var(--muted); font-size: 11px; line-height: 1.2; }
+.oddst .na { color: var(--muted); }
 .card.game.flash { outline: 3px solid var(--accent); outline-offset: 2px; transition: outline-color .4s; }
 .card.game { scroll-margin-top: 64px; }
 .whychart { display: block; max-width: 420px; margin-top: 6px; overflow: visible; }
