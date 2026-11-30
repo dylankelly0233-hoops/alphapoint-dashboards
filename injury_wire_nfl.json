@@ -1,14 +1,14 @@
 {
  "sport": "nfl",
  "week": 12,
- "generated": "2026-11-30T10:40:00-05:00",
+ "generated": "2026-11-30T17:39:22-05:00",
  "movers": [
   {
    "team": "CLE",
    "tag": "QB",
-   "text": "QB Deshaun Watson was carted off late in the 16-13 loss to Las Vegas with a 'significant' knee injury (ACL tear feared, per NFL Network/ESPN); Shedeur Sanders starts vs. Cincinnati.",
-   "source": "NFL.com",
-   "url": "https://www.nfl.com/news/browns-quarterback-deshaun-watson-carted-off-with-apparent-leg-injury-in-loss-to-raiders",
+   "text": "QB Deshaun Watson will have season-ending surgery for a fractured left tibial plateau and lateral ligament damage from the Raiders loss; Shedeur Sanders starts vs. Cincinnati.",
+   "source": "Cleveland Browns",
+   "url": "https://www.clevelandbrowns.com/news/deshaun-watson-to-undergo-season-ending-surgery-to-repair-fracture-and-lateral-ligaments",
    "date": "2026-11-30",
    "qb_status": "new_starter"
   },
@@ -24,28 +24,28 @@
   {
    "team": "SF",
    "tag": "QB",
-   "text": "QB Brock Purdy (mid-ankle sprain) missed the Seattle game; Shanahan is 'optimistic' for the Giants, but his status won't be known until he practices this week. Mac Jones started Week 12.",
-   "source": "NFL.com",
-   "url": "https://www.nfl.com/news/brock-purdy-ankle-out-49ers-seahawks-mac-jones-start",
-   "date": "2026-11-29",
+   "text": "QB Brock Purdy (mid-ankle sprain) missed Week 12; Shanahan said Monday he had a good weekend of rehab and will be reassessed Wednesday for practice. Mac Jones started Week 12.",
+   "source": "ESPN",
+   "url": "https://www.espn.com/nfl/story/_/id/50647675/49ers-optimistic-qb-purdy-return-practice-week",
+   "date": "2026-11-30",
    "qb_status": "uncertain"
   },
   {
-   "team": "LAC",
+   "team": "ARI",
    "tag": "QB",
-   "text": "QB Justin Herbert (concussion) missed the 35-10 loss to New England; his status for Tampa Bay is open. DJ Uiagalelei started Week 12.",
-   "source": "ESPN",
-   "url": "https://www.espn.com/nfl/story/_/id/50615818/qb-dj-uiagalelei-start-chargers-justin-herbert-concussion-protocol",
-   "date": "2026-11-27",
+   "text": "QB Carson Beck (back) missed Weeks 11-12; LaFleur said Monday Beck starts vs. Philadelphia if healthy, and if not Kedon Slovis, not Josh Johnson, will start.",
+   "source": "CBS Sports",
+   "url": "https://www.cbssports.com/fantasy/football/news/cardinals-carson-beck-will-start-in-week-13-if-healthy/",
+   "date": "2026-11-30",
    "qb_status": "uncertain"
   },
   {
    "team": "NO",
    "tag": "QB",
-   "text": "QB Tyler Shough hurt his right (throwing) arm/shoulder in the 19-9 loss at Cincinnati and returned; Kellen Moore gave no timeline for Green Bay.",
-   "source": "NBC Sports (PFT)",
-   "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/tyler-shough-exits-with-apparent-right-arm-injury",
-   "date": "2026-11-29",
+   "text": "QB Tyler Shough (right throwing shoulder) was still being evaluated Monday, per Kellen Moore; Spencer Rattler would start vs. Green Bay if tests find anything worrisome.",
+   "source": "NBC Sports",
+   "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-11-30/moore-saints-still-evaluating-shough-shoulder",
+   "date": "2026-11-30",
    "qb_status": "uncertain"
   }
  ],
@@ -54,9 +54,9 @@
    {
     "team": "CLE",
     "tag": "QB",
-    "text": "QB Deshaun Watson was carted off late in the 16-13 loss to Las Vegas with a 'significant' knee injury (ACL tear feared, per NFL Network/ESPN); Shedeur Sanders starts vs. Cincinnati.",
-    "source": "NFL.com",
-    "url": "https://www.nfl.com/news/browns-quarterback-deshaun-watson-carted-off-with-apparent-leg-injury-in-loss-to-raiders",
+    "text": "QB Deshaun Watson will have season-ending surgery for a fractured left tibial plateau and lateral ligament damage from the Raiders loss; Shedeur Sanders starts vs. Cincinnati.",
+    "source": "Cleveland Browns",
+    "url": "https://www.clevelandbrowns.com/news/deshaun-watson-to-undergo-season-ending-surgery-to-repair-fracture-and-lateral-ligaments",
     "date": "2026-11-30",
     "qb_status": "new_starter"
    }
@@ -76,18 +76,18 @@
    {
     "team": "SF",
     "tag": "QB",
-    "text": "QB Brock Purdy (mid-ankle sprain) missed the Seattle game; Shanahan is 'optimistic' for the Giants, but his status won't be known until he practices this week. Mac Jones started Week 12.",
-    "source": "NFL.com",
-    "url": "https://www.nfl.com/news/brock-purdy-ankle-out-49ers-seahawks-mac-jones-start",
-    "date": "2026-11-29",
+    "text": "QB Brock Purdy (mid-ankle sprain) missed Week 12; Shanahan said Monday he had a good weekend of rehab and will be reassessed Wednesday for practice. Mac Jones started Week 12.",
+    "source": "ESPN",
+    "url": "https://www.espn.com/nfl/story/_/id/50647675/49ers-optimistic-qb-purdy-return-practice-week",
+    "date": "2026-11-30",
     "qb_status": "uncertain"
    },
    {
     "team": "SF",
-    "tag": "KEY",
-    "text": "RT Colton McKivitz (fractured, dislocated ankle) is on IR.",
-    "source": "NFL injury report",
-    "url": "https://www.nfl.com/injuries/",
+    "tag": "CLUSTER",
+    "text": "OL: RG Dominick Puni (knee, hurt vs. Seattle) is week-to-week per ESPN's Jeremy Fowler, and RT Colton McKivitz (ankle) is on IR.",
+    "source": "49ers Webzone",
+    "url": "https://www.49erswebzone.com/articles/205684-report-dominick-considered-week-to-week-injury/",
     "date": "2026-11-30"
    }
   ],
@@ -114,10 +114,10 @@
    {
     "team": "NO",
     "tag": "QB",
-    "text": "QB Tyler Shough hurt his right (throwing) arm/shoulder in the 19-9 loss at Cincinnati and returned; Kellen Moore gave no timeline for Green Bay.",
-    "source": "NBC Sports (PFT)",
-    "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/tyler-shough-exits-with-apparent-right-arm-injury",
-    "date": "2026-11-29",
+    "text": "QB Tyler Shough (right throwing shoulder) was still being evaluated Monday, per Kellen Moore; Spencer Rattler would start vs. Green Bay if tests find anything worrisome.",
+    "source": "NBC Sports",
+    "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-11-30/moore-saints-still-evaluating-shough-shoulder",
+    "date": "2026-11-30",
     "qb_status": "uncertain"
    },
    {
@@ -133,10 +133,10 @@
    {
     "team": "ARI",
     "tag": "QB",
-    "text": "QB Carson Beck (back spasms) missed Weeks 11-12; Mike LaFleur says a return vs. Philadelphia is in play, depending on practice from Wednesday. Josh Johnson started both games.",
-    "source": "NBC Sports (PFT)",
-    "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/carson-beck-ruled-out-for-week-12-josh-johnson-to-start",
-    "date": "2026-11-27",
+    "text": "QB Carson Beck (back) missed Weeks 11-12; LaFleur said Monday Beck starts vs. Philadelphia if healthy, and if not Kedon Slovis, not Josh Johnson, will start.",
+    "source": "CBS Sports",
+    "url": "https://www.cbssports.com/fantasy/football/news/cardinals-carson-beck-will-start-in-week-13-if-healthy/",
+    "date": "2026-11-30",
     "qb_status": "uncertain"
    },
    {
@@ -171,20 +171,20 @@
    {
     "team": "CIN",
     "tag": "KEY",
-    "text": "WR Tee Higgins (hamstring) and G Dalton Risner (knee) were inactive vs. New Orleans. QB Joe Burrow picked up an ankle injury late but finished and said he'll 'be all right'.",
-    "source": "ESPN",
-    "url": "https://www.espn.com/nfl/story/_/id/50633582/bengals-wr-tee-higgins-inactive-due-hamstring-injury",
-    "date": "2026-11-29"
+    "text": "Zac Taylor (Monday) has no concern about QB Joe Burrow (ankle) playing in Cleveland. WR Tee Higgins (hamstring) and G Dalton Risner (knee) could return; Higgins' practice is unsure.",
+    "source": "Yahoo Sports",
+    "url": "https://sports.yahoo.com/nfl/articles/bengals-could-back-two-key-215313017.html",
+    "date": "2026-11-30"
    }
   ],
   "HOU": [
    {
     "team": "HOU",
     "tag": "KEY",
-    "text": "DE Will Anderson Jr. was poked in the eye vs. Baltimore, ruled out and checked at a hospital; no timeline yet. DE Danielle Hunter (hamstring) missed the game.",
-    "source": "ESPN",
-    "url": "https://www.espn.com/nfl/story/_/id/50636193/texans-all-pro-de-anderson-ruled-being-poked-eye",
-    "date": "2026-11-29"
+    "text": "DeMeco Ryans (Monday): initial testing on DE Will Anderson Jr.'s eye 'came back positive' and Houston expects him back this week. DE Danielle Hunter (hamstring) missed Week 12.",
+    "source": "Yahoo Sports",
+    "url": "https://sports.yahoo.com/nfl/articles/texans-hc-reveals-positive-anderson-173851731.html",
+    "date": "2026-11-30"
    },
    {
     "team": "HOU",
@@ -199,9 +199,9 @@
    {
     "team": "JAX",
     "tag": "CLUSTER",
-    "text": "Jacksonville lost LT Walker Little (knee, feared season-ending), TE Brenton Strange (concussion check) and CB Jarrian Jones (knee) in the win over Tennessee.",
+    "text": "Liam Coen confirmed LT Walker Little and CB Jarrian Jones (knees) are out for the season; TE Brenton Strange and OL Wyatt Milum are in the concussion protocol.",
     "source": "ESPN",
-    "url": "https://www.espn.com/nfl/story/_/id/50639379/jaguars-lose-three-more-key-players-win-titans",
+    "url": "https://www.espn.com/nfl/story/_/id/50644007/sources-walker-little-feared-season-ending-injury",
     "date": "2026-11-30"
    },
    {
@@ -217,9 +217,9 @@
    {
     "team": "WAS",
     "tag": "KEY",
-    "text": "Rookie WR Antonio Williams hurt his right knee in the win at Arizona and has an MRI Monday; WR Terry McLaurin is on IR. WR Treylon Burks (hip) returned.",
-    "source": "ESPN",
-    "url": "https://www.espn.com/nfl/story/_/id/50640898/commanders-antonio-williams-set-mri-right-knee",
+    "text": "Rookie WR Antonio Williams (right knee) is expected to have meniscus surgery this week and miss at least a few weeks (ACL intact); WR Terry McLaurin is on IR.",
+    "source": "CBS Sports",
+    "url": "https://www.cbssports.com/nfl/news/commanders-antonio-williams-expected-to-have-surgery-miss-few-weeks/",
     "date": "2026-11-30"
    },
    {
@@ -245,10 +245,10 @@
    {
     "team": "KC",
     "tag": "RETURNING",
-    "text": "RB Kenneth Walker III (grade-2 groin strain) has missed three straight games; the Rams game Thursday is his next chance to return. OT Jaylon Moore (ankle) was also out.",
-    "source": "ESPN",
-    "url": "https://www.espn.com/nfl/story/_/id/50594656/chiefs-rb-kenneth-walker-iii-groin-thursday-vs-bills",
-    "date": "2026-11-26"
+    "text": "RB Kenneth Walker III (groin), out three straight games, was a full participant on Monday's estimated report for the Rams game. RG Trey Smith and WR Jalen Royals (ankles) did not practice.",
+    "source": "Chiefs injury report",
+    "url": "https://www.chiefs.com/news/week-13-injury-report-chiefs-vs-rams-2026",
+    "date": "2026-11-30"
    }
   ],
   "LA": [
