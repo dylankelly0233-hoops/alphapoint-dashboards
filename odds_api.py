@@ -429,6 +429,7 @@ def sharp_row(g, label, fetched, k, esc):
     home, (s0, t0, ft), (s1, t1) = g['home'], g['first'], g['now']
     fav = lambda pt: (g['home'], pt) if pt <= 0 else (g['away'], -pt)      # name the favorite
     bits = []
+    compared = bool(ft and fetched and _when(ft) != _when(fetched))      # two different fetches to compare
     if s1 is not None:
         team, now = fav(s1)
         if s0 is not None and s0 != s1:
@@ -436,7 +437,7 @@ def sharp_row(g, label, fetched, k, esc):
             start = f'{esc(label(t_first))} {_pt(was)}' if t_first != team else _pt(was)
             bits.append(f'{start} → <b>{esc(label(team))} {_pt(now)}</b>')
         else:
-            bits.append(f'<b>{esc(label(team))} {_pt(now)}</b>' + (' <span class="muted">no move</span>' if s0 is not None else ''))
+            bits.append(f'<b>{esc(label(team))} {_pt(now)}</b>' + (' <span class="muted">no move</span>' if s0 is not None and compared else ''))
     if t1 is not None:
         bits.append(f'total {t0:g} → <b>{t1:g}</b>' if t0 is not None and t0 != t1 else f'total <b>{t1:g}</b>')
     if not bits:
