@@ -77,6 +77,12 @@ Action Network / Covers. Your job is the cause: match the move's window to the i
 e.g. "Pinnacle moved 1.5 toward us between Wed 10 AM and Thu 6 PM, after Smith was ruled out on Thursday's report."
 A move toward us with no news found is worth saying too. No `pinnacle` key = no sharp line yet; fall back to `opened`.
 
+**What would move this line (Dylan, 2026-11-30).** Games with questionable key players carry `if_out`: each player,
+`team`, `pts` (how far the line should move if he sits: NFL = the measured market move for a starter at his position,
+only from this week's official report; CBB = our player value) and `line_if_out` (our line if he sits, home margin).
+The card shows these. In the pre-game check, confirm who played and say which way it went ("Sarr is active: the
+2.2-point risk is gone"); if a questionable player is ruled out, count him like any absence.
+
 Then pick a verdict:
 - **explained**: what you found plausibly covers most of the gap (about two thirds or more), and it pushes the market's way.
 - **partly**: it covers some of the gap, or it's real but small.

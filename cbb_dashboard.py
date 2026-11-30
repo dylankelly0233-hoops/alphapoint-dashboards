@@ -687,7 +687,8 @@ def generate_html(power, metrics, days, info):
                                note='' if g['score'] else ex.LOPSIDED_NOTE if big else ex.NO_EDGE)
             if not big:
                 move += gr.card_row('cbb', g['game_id'], margin, g['market'], g['home'], g['away'], g['home'], g['away'],
-                                    bool(g['score']), sharp=(info.get('sharp') or {}).get(frozenset((g['home'], g['away']))))
+                                    bool(g['score']), sharp=(info.get('sharp') or {}).get(frozenset((g['home'], g['away']))),
+                                    wire_items=info['wire'].get('items'))
             if not g['score']:
                 move += ex.injury_card_row(info['wire'].get('items') if info['wire'].get('mode') == 'curated' else {},
                                            g['away'], g['home'], sport='cbb')

@@ -134,6 +134,75 @@ def pinnacle_facts(g, ours):
     return out
 
 
+NFL_GROUPS = {'QB': 'QB', 'RB': 'RB', 'FB': 'RB', 'WR': 'WR', 'TE': 'TE', 'T': 'OL', 'G': 'OL', 'C': 'OL', 'OT': 'OL',
+              'OG': 'OL', 'OL': 'OL', 'DE': 'DL', 'DT': 'DL', 'NT': 'DL', 'DL': 'DL', 'EDGE': 'DL', 'LB': 'LB',
+              'ILB': 'LB', 'OLB': 'LB', 'MLB': 'LB', 'CB': 'CB', 'DB': 'CB', 'S': 'S', 'SS': 'S', 'FS': 'S'}
+_NFL_INJ = {}
+
+
+def _nfl_inj():
+    if 'd' not in _NFL_INJ:
+        try:
+            _NFL_INJ['d'] = json.load(open('injury_candidates_nfl.json', encoding='utf-8'))
+            _NFL_INJ['v'] = json.load(open('nfl_player_values.json', encoding='utf-8'))['points']
+        except (OSError, ValueError, KeyError):
+            _NFL_INJ['d'], _NFL_INJ['v'] = {}, {}
+    return _NFL_INJ['d'], _NFL_INJ['v']
+
+
+def if_out(sport, gid, team, wire_items=None):
+    """
+    'What would move this line' (Dylan, 2026-11-30): each questionable key player on a team, and how many points the
+    line should move if he sits: [{'player', 'pos', 'status', 'pts', 'basis'}], biggest first.
+      NFL: starters (60%+ snaps) listed Questionable on this week's official report (only when the report is for this
+           game's week), valued at the measured market move for a newly missing starter at his position
+           (nfl_player_values.json: a floor; a star can be worth more).
+      CBB: curated Injury Wire items marked questionable with a player value, counted like 'out' tonight (value less
+           the share of games he already missed, phased in as in cbb_players).
+    """
+    out = []
+    if sport == 'nfl':
+        d, vals = _nfl_inj()
+        try:
+            wk = int(str(gid).split('_')[1])
+        except (IndexError, ValueError):
+            wk = None
+        if not d or wk is None or d.get('week') != wk:
+            return out
+        for r in ((d.get('teams') or {}).get(team) or {}).get('starters_on_report') or []:
+            grp = NFL_GROUPS.get(str(r.get('pos', '')).upper())
+            if r.get('status') == 'Questionable' and grp in vals and (r.get('pct') or 0) >= 0.6:
+                out.append({'player': r['name'], 'pos': r.get('pos'), 'status': 'questionable', 'pts': float(vals[grp]),
+                            'basis': 'typical market move for a missing starter at this position (a floor)'})
+    elif sport == 'cbb':
+        for it in (wire_items or {}).get(team) or []:
+            imp = it.get('impact') or {}
+            if str(it.get('status', '')).lower() != 'questionable' or imp.get('value') is None:
+                continue
+            tg, gp = int(imp.get('team_games') or 0), int(imp.get('games') or 0)
+            priced = ((tg - gp) / tg) * min(1.0, tg / 10) if tg else 0.0
+            pts = round(float(imp['value']) * (1 - priced), 1)
+            if pts > 0:
+                out.append({'player': it.get('player'), 'pos': None, 'status': 'questionable', 'pts': pts,
+                            'basis': 'our player value (points over a replacement player per game)'})
+    return sorted(out, key=lambda x: -x['pts'])
+
+
+def _line1(home_name, away_name, margin):
+    """'Duke −0.8' (home margin to one decimal, favorite named)."""
+    m = round(abs(margin), 1)
+    return f'{home_name if margin >= 0 else away_name} PK' if m == 0 else f'{home_name if margin >= 0 else away_name} −{m:.1f}'
+
+
+def if_out_game(sport, gid, home, away, ours, wire_items=None):
+    """if_out for both teams, each with the line we'd have if he sits ('line_if_out', home margin)."""
+    rows = []
+    for team, sign in ((home, -1), (away, 1)):
+        for x in if_out(sport, gid, team, wire_items):
+            rows.append({**x, 'team': team, 'line_if_out': None if ours is None else round(ours + sign * x['pts'], 1)})
+    return rows
+
+
 def write_candidates(sport, games, wire_path=None, wire=None, sharp=None):
     """
     games: [{gid, kick, home, away, home_name, away_name, ours, market, opened, sources: {name: home margin}, weather}]
@@ -169,6 +238,9 @@ def write_candidates(sport, games, wire_path=None, wire=None, sharp=None):
         if any(pts.values()):
             rec['injury_pts'] = {g['home_name']: pts[g['home']], g['away_name']: pts[g['away']]}
             rec['gap_after_injuries'] = _r(sport, gap - pts[g['home']] + pts[g['away']])
+        io = if_out_game(sport, g['gid'], g['home'], g['away'], o, wire)
+        if io:
+            rec['if_out'] = io
         pf = pinnacle_facts((sharp or {}).get(frozenset((g['home'], g['away']))), o)
         if pf:
             rec['pinnacle'] = pf
@@ -389,7 +461,7 @@ def standard_block(sport, n, ours, sharp, home_name, away_name):
     return out
 
 
-def card_row(sport, gid, ours, market, home, away, home_name, away_name, completed=False, sharp=None):
+def card_row(sport, gid, ours, market, home, away, home_name, away_name, completed=False, sharp=None, wire_items=None):
     """
     The Research Assistant block on a game card (Dylan, 2026-11-20: 'double and triple down'): on EVERY upcoming game
     that has something to say, (1) Rating watch: news this week or in recent weeks that could make our rating of either
@@ -417,6 +489,17 @@ def card_row(sport, gid, ours, market, home, away, home_name, away_name, complet
         bits += standard_block(sport, n, ours, sharp, home_name, away_name)
     elif big:
         bits.append('<span class="hint">Not researched yet: the Research Assistant checks gaps like this on its next run.</span>')
+    io = if_out_game(sport, gid, home, away, ours, wire_items)
+    if io:          # what would move this line (Dylan, 2026-11-30): questionable key players, sized
+        names = {home: home_name, away: away_name}
+        bits.append('<span class="gsub">What would move this line</span>')
+        for x in io[:4]:
+            pos = f"{x['pos']} " if x.get('pos') else ''
+            bits.append(f"· If {theme.esc(pos)}<b>{theme.esc(x['player'])}</b> ({theme.esc(names[x['team']])}, questionable) "
+                        f"sits: ≈{x['pts']:.1f} {_u(sport)} → our line <b>{theme.esc(_line1(home_name, away_name, x['line_if_out']))}</b>")
+        bits.append('<span class="hint">' + ('NFL: the typical market move when a starter at that position is out, '
+                                             'a floor for stars. ' if sport == 'nfl' else 'Our player value. ')
+                    + 'The pre-game check confirms who plays.</span>')
     for team, name, g in ((home, home_name, gap), (away, away_name, -gap)):
         h = history(sport, team, g)
         t = history_text(h, name, sport)
