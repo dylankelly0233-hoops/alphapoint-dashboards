@@ -521,6 +521,14 @@ def main():
                   'by the verdict logged?)'] + ra_scorecard(scored) + [''])
     except Exception as e:
         body += [f'Research Assistant scorecard: failed ({e})', '']
+    try:      # line movement and gap closed by verdict (ra_measure.py, questions fixed 2026-11-30; PRIVATE)
+        import ra_measure
+        df = pd.DataFrame([r for s in ra_measure.SPORTS for r in ra_measure.rows(s)])
+        if not df.empty:
+            body += ['Research Assistant measurement (PRIVATE; bar is 300+ researched games)'] + \
+                    ra_measure.summary(df, 'All sports') + ['']
+    except Exception as e:
+        body += [f'Research Assistant measurement: failed ({e})', '']
     try:
         import situational
         body += [f'Game situations in use (since {situational.SINCE})'] + situational.live_check(scored) + ['']
