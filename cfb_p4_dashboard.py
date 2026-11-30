@@ -60,6 +60,7 @@ import matchups as mu
 import weather as wx
 import injury_wire as wire
 import markets as mk
+import odds_api as oa
 
 # ==========================================
 # 1. CONFIGURATION
@@ -779,7 +780,8 @@ def generate_html(p4, vals, sched, week, season_type, info):
         if not r.completed and info['wire'].get('mode') == 'curated':
             move += ex.injury_card_row(info['wire'].get('items'), r.away, r.home, sport='cfb')
         if not r.completed:
-            move += ex.liquidity_row(next((x.get('spread') for x in info['market_rows'] if str(x.get('game_id')) == str(r.game_id)), None))
+            move += oa.sharp_row((info.get('sharp') or {}).get(frozenset((r.home, r.away))),
+                                 str, info.get('odds_fetched'), theme.k, theme.esc)
         pr = '' if big or r.completed else val.card_row('cfb', r.margin, mkt_margin, r.home, r.away, info['val_live'])
         pr += '' if r.completed else tot.card_row('cfb', t_ours, t_mkt)
         # since 2026-11-24 the line is our model's: its own home-field part (no separate crowd term), rating gap the rest
@@ -1042,6 +1044,12 @@ def main():
                if v and v[2] != 'dome' and not r.completed]
     weather = wx.forecasts(outdoor)
     print(f'  Weather: forecasts for {len(weather)} of {len(outdoor)} outdoor games.')
+    # sharp market (Pinnacle first seen -> now), The Odds API, budget-scheduled (odds_api.py)
+    odds = oa.load('cfb', kicks=[r.kick for r in both.itertuples() if not r.completed])
+    masc = {t: m[2] for t, m in meta.items() if m[2]}
+    sharp = oa.sharp_lines(odds, oa.name_matcher({t: [t, f'{t} {masc.get(t, "")}'.strip()] for t in meta}, masc))
+    print(f"  Sharp market (Pinnacle): {len(sharp)} of {len(odds.get('events') or [])} games matched, "
+          f"fetched {odds.get('fetched') or 'never'}")
     # Next week's bounce-back tags can only use a team's last game if it doesn't still have a game to play this week
     pending = set(sched.loc[~sched['completed'], 'home']) | set(sched.loc[~sched['completed'], 'away'])
     next_last = {t: v for t, v in last_results(results[0], week + 1, season_type).items() if t not in pending}
@@ -1059,7 +1067,7 @@ def main():
             'wire': wire_data, 'market_rows': market_rows, 'history': hist, 'freshness': freshness, 'results': results,
             'weeks': [(week, sched, last_results(results[0], week, season_type))]
                      + ([(week + 1, next_sched, next_last)] if not next_sched.empty else []),
-            'weather': weather, 'roofs': roofs, 'ranks': ranks,
+            'weather': weather, 'roofs': roofs, 'ranks': ranks, 'sharp': sharp, 'odds_fetched': odds.get('fetched'),
             'featured': {r.game_id: fx.college_reasons(r.away, r.home, ranks, -r.market if r.market == r.market else np.nan)
                          for r in sched.itertuples() if not r.completed},
             'by_source': {r.team: {MODEL_LABEL: r.model} for r in power.itertuples()},   # one source: no agreement chip

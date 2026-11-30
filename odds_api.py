@@ -25,12 +25,12 @@ import pandas as pd
 import requests
 
 BASE = 'https://api.the-odds-api.com/v4/sports'
-SPORT_KEYS = {'nfl': 'americanfootball_nfl', 'cbb': 'basketball_ncaab'}
+SPORT_KEYS = {'nfl': 'americanfootball_nfl', 'cbb': 'basketball_ncaab', 'cfb': 'americanfootball_ncaaf'}
 # Sport calendar (Dylan, 2026-11-30: keep calls low): months each sport is fetched in, how far ahead its lines matter,
 # and the hour (ET) the 'pre' fetch aims at: NFL the day's first kickoff; CBB the evening slate (first tip 6 PM+).
-SEASON_MONTHS = {'nfl': (9, 10, 11, 12, 1, 2), 'cbb': (11, 12, 1, 2, 3, 4)}
-AHEAD_H = {'nfl': 24 * 7, 'cbb': 36}
-PRE_FROM_HOUR = {'nfl': 0, 'cbb': 18}
+SEASON_MONTHS = {'nfl': (9, 10, 11, 12, 1, 2), 'cbb': (11, 12, 1, 2, 3, 4), 'cfb': (8, 9, 10, 11, 12, 1)}
+AHEAD_H = {'nfl': 24 * 7, 'cbb': 36, 'cfb': 24 * 7}
+PRE_FROM_HOUR = {'nfl': 0, 'cbb': 18, 'cfb': 0}
 CREDIT_FLOOR = 40
 SLOTS = True              # the am + pre windows (see above); None = every build (paid plan)
 SHOW_BEST = False         # best available line + book picker: off since 2026-11-30 (see above)
