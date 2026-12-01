@@ -1,6 +1,6 @@
 {
  "sport": "cbb",
- "generated": "2026-12-01T16:50:00-05:00",
+ "generated": "2026-12-01T16:47:48-05:00",
  "teams": {
   "Dayton": {
    "checked": "2026-11-29T11:48:59-05:00",
@@ -37,7 +37,7 @@
    "checked": "2026-12-01T11:44:51-05:00"
   },
   "North Carolina": {
-   "checked": "2026-12-01T11:44:51-05:00",
+   "checked": "2026-12-01T16:47:48-05:00",
    "watch": [
     {
      "direction": "too_high",
@@ -285,7 +285,7 @@
    "watch": []
   },
   "Oklahoma": {
-   "checked": "2026-12-01T11:44:51-05:00",
+   "checked": "2026-12-01T16:47:48-05:00",
    "watch": [
     {
      "direction": "too_high",
@@ -363,7 +363,7 @@
    "checked": "2026-11-24T16:50:54-05:00"
   },
   "Clemson": {
-   "checked": "2026-12-01T11:44:51-05:00",
+   "checked": "2026-12-01T16:47:48-05:00",
    "watch": [
     {
      "direction": "unclear",
@@ -380,7 +380,7 @@
    "checked": "2026-12-01T11:44:51-05:00"
   },
   "Duke": {
-   "checked": "2026-12-01T11:44:51-05:00",
+   "checked": "2026-12-01T16:47:48-05:00",
    "watch": [
     {
      "direction": "too_high",
@@ -415,7 +415,7 @@
   },
   "Grand Canyon": {
    "watch": [],
-   "checked": "2026-11-25T19:43:26-05:00"
+   "checked": "2026-12-01T16:47:48-05:00"
   },
   "High Point": {
    "watch": [],
@@ -472,8 +472,17 @@
    "checked": "2026-12-01T11:44:51-05:00"
   },
   "Penn State": {
-   "checked": "2026-12-01T11:44:51-05:00",
-   "watch": []
+   "checked": "2026-12-01T16:47:48-05:00",
+   "watch": [
+    {
+     "direction": "too_high",
+     "since": "2026-12-01",
+     "text": "Guard Roberts Blums (19 minutes a game) is listed out for the Dec. 1 UAlbany game; our rating comes from games he played.",
+     "source": "Victory Bell Rings",
+     "url": "https://victorybellrings.com/penn-state-vs-albany-men-s-basketball-how-to-watch-odds-injuries-and-more",
+     "date": "2026-12-01"
+    }
+   ]
   },
   "Providence": {
    "checked": "2026-11-29T08:47:58-05:00",
@@ -594,7 +603,7 @@
    "checked": "2026-11-25T11:45:40-05:00"
   },
   "Arkansas": {
-   "checked": "2026-12-01T11:44:51-05:00",
+   "checked": "2026-12-01T16:47:48-05:00",
    "watch": [
     {
      "direction": "too_low",
@@ -645,7 +654,7 @@
    ]
   },
   "Georgia": {
-   "checked": "2026-12-01T15:21:10-05:00",
+   "checked": "2026-12-01T16:47:48-05:00",
    "watch": [
     {
      "direction": "unclear",
@@ -736,7 +745,7 @@
    "watch": []
   },
   "Syracuse": {
-   "checked": "2026-12-01T11:44:51-05:00",
+   "checked": "2026-12-01T16:47:48-05:00",
    "watch": [
     {
      "direction": "too_high",
@@ -749,11 +758,11 @@
    ]
   },
   "UAlbany": {
-   "checked": "2026-12-01T11:44:51-05:00",
+   "checked": "2026-12-01T16:47:48-05:00",
    "watch": []
   },
   "Florida": {
-   "checked": "2026-12-01T11:44:51-05:00",
+   "checked": "2026-12-01T16:47:48-05:00",
    "watch": [
     {
      "direction": "too_low",
@@ -780,11 +789,11 @@
   },
   "Auburn": {
    "watch": [],
-   "checked": "2026-12-01T11:44:51-05:00"
+   "checked": "2026-12-01T16:47:48-05:00"
   },
   "Boston College": {
    "watch": [],
-   "checked": "2026-12-01T15:21:10-05:00"
+   "checked": "2026-12-01T16:47:48-05:00"
   },
   "George Washington": {
    "watch": [],
@@ -837,6 +846,18 @@
   "Virginia Tech": {
    "watch": [],
    "checked": "2026-12-01T11:44:51-05:00"
+  },
+  "Oklahoma State": {
+   "watch": [],
+   "checked": "2026-12-01T16:47:48-05:00"
+  },
+  "Texas State": {
+   "watch": [],
+   "checked": "2026-12-01T16:47:48-05:00"
+  },
+  "Louisiana Tech": {
+   "watch": [],
+   "checked": "2026-12-01T16:47:48-05:00"
   }
  },
  "games": {
@@ -1809,7 +1830,7 @@
    ]
   },
   "401912712": {
-   "checked": "2026-12-01T11:44:51-05:00",
+   "checked": "2026-12-01T16:47:48-05:00",
    "verdict": "partly",
    "why": "The market moved from North Carolina −1.5 to Arkansas −1.5 after UNC's 72-59 loss to West Virginia; Avdalas's injury explains little; ~5 pts unaccounted for.",
    "numbers": {
@@ -1852,7 +1873,7 @@
    }
   },
   "401906775": {
-   "checked": "2026-11-30T14:50:00-05:00",
+   "checked": "2026-12-01T16:47:48-05:00",
    "swings": {
     "Florida": "Guard Boogie Fland (shoulder, re-injured vs Notre Dame) has missed three recent Florida games and his status for Duke is unreported; he may be the cause of the swing."
    }
@@ -1867,10 +1888,10 @@
    "swings": {
     "Boston College": "Boston College beat UCF 75-73 on Nov 26, then lost 70-59 at Cincinnati on Nov 27; Georgia PG Marcus Millender (ankle) missed the UCF loss and his status is unknown, which the market may price."
    },
-   "checked": "2026-12-01T15:21:10-05:00"
+   "checked": "2026-12-01T16:47:48-05:00"
   },
   "401906808": {
-   "checked": "2026-12-01T11:44:51-05:00",
+   "checked": "2026-12-01T16:47:48-05:00",
    "verdict": "partly",
    "why": "If Syracuse's Garwey Dual (game-time decision, ankle; ≈2.6 pts) sits, that covers most of the 4-pt gap; if he plays, ~4 pts are unaccounted for.",
    "numbers": {
@@ -1954,13 +1975,21 @@
    "checked": "2026-12-01T11:44:51-05:00"
   },
   "401917178": {
-   "checked": "2026-12-01T11:44:51-05:00",
-   "verdict": "unexplained",
-   "why": "No injury or news found to justify the market's Penn State −19.5; our line is Penn State −24.5, ~4.8 pts unaccounted for.",
+   "checked": "2026-12-01T16:47:48-05:00",
+   "verdict": "partly",
+   "why": "Penn State lists Roberts Blums (≈2.9 pts) out tonight and the market has dropped to Penn State −17.5; ~3.9 pts of our 6.8-pt gap unaccounted for.",
    "numbers": {
-    "gap_left": 4.8
+    "injury_pts": {
+     "Penn State": 2.9
+    },
+    "gap_left": 3.9
    },
    "sources": [
+    {
+     "source": "Victory Bell Rings",
+     "url": "https://victorybellrings.com/penn-state-vs-albany-men-s-basketball-how-to-watch-odds-injuries-and-more",
+     "date": "2026-12-01"
+    },
     {
      "source": "Penn State Athletics game notes",
      "url": "https://gopsusports.com/news/2026/11/30/game-day-penn-state-mbb-vs-ualbany",
@@ -1969,20 +1998,20 @@
    ],
    "reasons": [
     {
-     "text": "Penn State's game notes (Nov. 30) list no injuries; Brant Byers missed the Nov. 18 win but scored 13 vs Mississippi State, so he is playing.",
-     "source": "Penn State Athletics",
-     "url": "https://gopsusports.com/news/2026/11/30/game-day-penn-state-mbb-vs-ualbany",
-     "date": "2026-11-30"
+     "text": "Penn State guard Roberts Blums (19 minutes a game) is listed out for UAlbany on the injury report in a Dec. 1 game preview; Penn State's Nov. 30 game notes had listed no injuries.",
+     "source": "Victory Bell Rings",
+     "url": "https://victorybellrings.com/penn-state-vs-albany-men-s-basketball-how-to-watch-odds-injuries-and-more",
+     "date": "2026-12-01"
     },
     {
-     "text": "Penn State lost 70-83 to Memphis on Nov. 25 (our rating fell 0.7) and then beat Mississippi State 68-63; UAlbany lost 53-74 at Syracuse on Nov. 25. The market opened Penn State -18.5 and is now -19.5, moving slightly toward us.",
+     "text": "Penn State lost 70-83 to Memphis on Nov. 25 (our rating fell 0.7) and then beat Mississippi State 68-63; UAlbany lost 53-74 at Syracuse on Nov. 25. The market opened Penn State −18.5 and is now −17.5, moving away from our line.",
      "source": "Penn State Athletics",
      "url": "https://gopsusports.com/news/2026/11/30/game-day-penn-state-mbb-vs-ualbany",
      "date": "2026-11-30"
     }
    ],
    "swings": {
-    "Penn State": "Our gap on Penn State grew from 0.1 to 4.8 pts since its Nov. 25 loss to Memphis: the market kept Penn State near -19.5 after the 68-63 comeback win over Mississippi State, while our rating moved little; Penn State's game notes list no injuries or returning players (Nov. 30)."
+    "Penn State": "Our gap on Penn State grew from 0.1 to 6.8 pts since its Nov. 25 loss to Memphis: the market sits at Penn State −17.5 (opened −18.5), and guard Roberts Blums is listed out tonight (Victory Bell Rings, Dec. 1)."
    }
   },
   "401918962": {
@@ -2002,6 +2031,22 @@
     "Washington": "Washington guard Wesley Yates III has missed 4 straight games and center Lathan Sommerville 2 straight (concussion) through Nov. 29; our ratings only see results, and no status for USC has been reported yet."
    },
    "checked": "2026-12-01T15:21:10-05:00"
+  },
+  "401911401": {
+   "checked": "2026-12-01T16:47:48-05:00",
+   "swings": {
+    "Oklahoma State": "Our Oklahoma State rating fell 1.7 pts this week, mostly after the 85-71 win over Tennessee State on Nov. 29 (smaller than we expected); the market's line has held at its −6.5 opener. No injury news found.",
+    "Grand Canyon": "Grand Canyon has won three straight (91-88 at Saint Louis, 79-73 over Colorado, 91-71 over Incarnate Word), and our line moved toward it while the market held at Oklahoma State −6.5. No injury news found."
+   }
+  },
+  "401928469": {
+   "checked": "2026-12-01T16:47:48-05:00",
+   "swings": {
+    "Texas State": "Our Texas State rating rose 2.4 pts this week, mostly after the 82-61 win over Nicholls on Nov. 29; the market's line has stayed at its Texas State −12.5 opener. No injury news found."
+   }
+  },
+  "401918077": {
+   "checked": "2026-12-01T16:47:48-05:00"
   }
  }
 }
