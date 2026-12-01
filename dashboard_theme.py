@@ -1450,7 +1450,8 @@ document.querySelectorAll('table.sortable').forEach(t => {
   const tip = document.createElement('div');
   tip.className = 'sincebar firsttip';
   tip.innerHTML = '<span><b>New here?</b> Each card shows <b>our number</b> next to the <b>market</b> line; the gap is research, ' +
-                  'not a pick. Tap <b>?</b> next to any label for what it means, <b>Details</b> for the research behind a game, ' +
+                  'not a pick. Tap <b>?</b> next to any label for what it means, <b>' +
+                  (document.querySelector('.gpop') ? 'Full details' : 'Details') + '</b> for the research behind a game, ' +
                   '<b>☆</b> to pin a team and <b>Share</b> for an image of the matchup.</span><button type="button">Got it</button>';
   tip.querySelector('button').addEventListener('click', () => { tip.remove(); try { localStorage.setItem('ap_tip_seen', '1'); } catch (e) {} });
   const sec = card.closest('section.page');
