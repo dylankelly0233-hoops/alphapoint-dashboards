@@ -39,6 +39,7 @@ re-check.
 **Standard card format (Dylan, 2026-11-30).** Each researched game shows one tight block: verdict · one-line `why` ·
 the numbers · sources · last verified, with `reasons` folded under "Details". Fill it like this:
 - `why`: one plain line a bettor reads in five seconds (replaces `summary`; older notes with only `summary` still show).
+  When part of the gap is unexplained, say "~X pts unaccounted for", never "pts left" (Dylan, 2026-11-30).
 - `numbers.injury_pts`: points each team is weaker by from the absences you counted (from `injury_pts` / the
   `[worth ≈X]` values / `player_values`; omit a team at 0). `numbers.gap_left`: your estimate of the points of our
   gap still unexplained after everything you found (0 when fully explained). Omit a number you can't size.

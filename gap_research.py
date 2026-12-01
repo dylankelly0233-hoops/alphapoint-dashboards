@@ -17,6 +17,7 @@ so we can test later whether unexplained gaps beat the line and explained ones d
 
 import json
 import os
+import re
 from datetime import datetime, timezone
 
 import pandas as pd
@@ -337,6 +338,15 @@ def verdict(sport, gid):
     return ((notes(sport).get('games') or {}).get(str(gid)) or {}).get('verdict')
 
 
+_LEFT = re.compile(r'(\d+(?:\.\d+)?\s*(?:pts?|points?))\s+left\b(?!\s+over)')
+
+
+def reword(why):
+    """'~1.5 pts left' -> '~1.5 pts unaccounted for' (Dylan, 2026-11-30), so notes written before the wording change read
+    the same as new ones."""
+    return _LEFT.sub(r'\1 unaccounted for', why or '')
+
+
 VERDICT_LABEL = {'explained': 'Explained', 'partly': 'Partly', 'unexplained': 'Unexplained'}
 
 
@@ -358,6 +368,7 @@ def blurb(sport, gid, ours, market, completed=False):
         if not big:
             return ''
         why = 'Not researched yet: our line is well off the market; the Research Assistant checks it on its next run.'
+    why = reword(why)
     return (f'<div class="gra"><div class="grh">{theme.k("Research Assistant")}</div>{theme.esc(why)}</div>')
 
 
@@ -514,7 +525,7 @@ def numbers_line(sport, num, auto, ours, sharp, home_name, away_name):
     elif num.get('pinnacle'):
         parts.append(esc(num['pinnacle']))
     if num.get('gap_left') is not None:
-        parts.append(f'gap left ≈{_num_text(sport, num["gap_left"])} {_u(sport)}')
+        parts.append(f'≈{_num_text(sport, num["gap_left"])} {_u(sport)} unaccounted for')
     elif auto.get('gap_after') is not None:
         ga, g0 = auto['gap_after'], auto.get('gap') or 0
         parts.append('injuries more than cover the gap' if ga * g0 < 0 else
@@ -526,14 +537,14 @@ def standard_block(sport, n, ours, sharp, home_name, away_name, auto=None):
     """
     The standard Research Assistant format for one game (Dylan, 2026-11-30), as card lines:
       [VERDICT] one-line why
-      Numbers: injuries ≈X · Pinnacle moved Y toward us (when) · gap left ≈Z
+      Numbers: injuries ≈X · Pinnacle moved Y toward us (when) · ≈Z pts unaccounted for
       Sources: linked names
       Details (folded): the reason sentences
     Reads both note formats: new ('why', 'numbers', 'sources') and old ('summary', 'reasons'), so older notes still show.
     """
     esc = theme.esc
     v = n.get('verdict')
-    why = n.get('why') or n.get('summary') or ''
+    why = reword(n.get('why') or n.get('summary') or '')
     out = [f'<span class="gverdict {esc(v or "")}">{esc(VERDICT_TEXT.get(v, v or ""))}</span> {esc(why)}']
     num = n.get('numbers') or {}
     out += numbers_line(sport, num, auto, ours, sharp, home_name, away_name)
