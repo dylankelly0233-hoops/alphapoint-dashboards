@@ -90,6 +90,7 @@ def esc(s):
 TIPS = {
     'Rating': 'Points above or below an average team. The gap between two teams is the projected margin on a neutral field.',
     'Projected': 'Our line: the rating gap plus home field, rounded to the half point.',
+    'AlphaPoint': 'Our line: the rating gap plus home field, rounded to the half point.',
     'Market': 'The posted spread right now.',
     'Kalshi liquidity': "Dollars resting in Kalshi's spread market near the current price, at the number closest to the posted spread. On Kalshi every resting order is a bet on one side that anyone can take from the other, so 'available to bet' a team is the money resting on its opponent. When one side has 3x the other (and $5K+), it's flagged: that often means a market maker is taking a position on the side with the big resting money.",
     'Injuries': "Key players out or questionable, cluster injuries (two or more regulars out), and players returning, from the official injury report (NFL, NBA, NHL; refreshed every build) or the curated Injury Wire (college sports, Premier League). The games-missed count shows how long a player has been out: the longer, the more likely the market and the ratings have already absorbed it. NHL counts are games missed this season.",
@@ -265,11 +266,13 @@ def edge_text(proj_margin, market_margin, home, away):
 
 
 def game_card(when, venue, away, home, projected, market, final='', edge='', tags='', move='', labels=('A', 'H'), gid=None,
-              group=None):
+              group=None, popup=False, blurb='', facts=''):
     """
     away / home: dict(name, logo, rating, sd, signal, color, key). key makes the name open the team page.
     projected / market / edge: already-formatted strings. tags: situational tag pills (extras.tag);
     move: line-movement row (extras.line_move).
+    popup (Dylan, 2026-11-30: cards too full): the card shows the essentials (blurb = the Research Assistant's one-line
+    answer, facts = a few short rows) and 'Full details' opens everything in `move` in a pop-up, like Matchup analysis.
     """
     def side(t, label):
         stripe = f' style="--team:{t["color"]}"' if t.get('color') else ''
@@ -291,14 +294,24 @@ def game_card(when, venue, away, home, projected, market, final='', edge='', tag
         chips.append('<span class="gchip warnc">Lopsided liquidity</span>')
     if 'BIG EDGE' in (move or '').upper() and 'Matchup' in (move or ''):
         chips.append('<span class="gchip">Matchup edge</span>')
-    toggle = ('<div class="gchips">' + ''.join(chips)
-              + '<button type="button" class="gmore" onclick="this.closest(\'.card\').classList.toggle(\'open\')">'
-                'Details</button></div>') if move else ''
+    if popup:
+        title = f'{esc(away["name"])} at {esc(home["name"])}'
+        toggle = ''
+        move = ((blurb or '') + (f'<div class="gfacts">{facts}</div>' if facts else '')
+                + ('<button type="button" class="gpop" onclick="this.nextElementSibling.showModal()">Full details</button>'
+                   f'<dialog class="tmodal gmodal" aria-label="{title}" onclick="if (event.target === this) this.close()">'
+                   '<button type="button" class="tclose" aria-label="Close" onclick="this.closest(\'dialog\').close()">×</button>'
+                   f'<div class="tbody"><div class="gmhead">{title}<span>{esc(when)}</span></div>{move}</div></dialog>'
+                   if move else ''))
+    else:
+        toggle = ('<div class="gchips">' + ''.join(chips)
+                  + '<button type="button" class="gmore" onclick="this.closest(\'.card\').classList.toggle(\'open\')">'
+                    'Details</button></div>') if move else ''
     gattr = f' data-gid="{esc(str(gid))}"' if gid is not None else ''      # Best spots links open this card
     gattr += f' data-group="{esc(group)}"' if group else ''                    # conference filter ('P4 SEC|G5 Sun Belt')
     return (f'<article class="card game{" final" if final else ""}"{gattr}><header><span>{esc(when)}</span><span>{esc(venue)}</span></header>'
             f'{tags_html}{side(away, labels[0])}{side(home, labels[1])}'
-            f'<footer><div>{k("Projected")}<b>{projected}</b></div>'
+            f'<footer><div>{k("AlphaPoint" if popup else "Projected")}<b>{projected}</b></div>'
             f'<div>{k("Market")}<span>{market}</span></div>'
             f'<div>{k("Edge")}{edge or "—"}</div>{final_html}</footer>{toggle}{move}</article>')
 
@@ -696,6 +709,23 @@ dialog.tmodal::backdrop { background: rgba(5, 10, 18, .6); }
            font: 600 13px/1 var(--display); letter-spacing: .8px; text-transform: uppercase; text-decoration: none; }
 .navlink:hover { color: var(--mast-ink); }
 
+/* Pop-up game cards (popup=True): Research Assistant blurb, a few short facts, and 'Full details' in a dialog */
+.card.game .gra { margin: 10px 14px 0; padding: 7px 10px; font-size: 13.5px; line-height: 1.45; border-left: 3px solid #64748b;
+                  border-radius: 0 6px 6px 0; background: var(--surface-2, #f8fafc); }
+.card.game .gra.explained { border-left-color: #15803d; background: #f0fdf4; }
+.card.game .gra.partly { border-left-color: #b45309; background: #fffbeb; }
+.card.game .gra.unexplained { border-left-color: #1d4ed8; background: #eff6ff; }
+.card.game .gra .grh { display: flex; align-items: center; gap: 8px; margin-bottom: 3px; }
+.card.game .gfacts { margin: 8px 14px 0; padding-top: 4px; border-top: 1px dashed var(--line); }
+.card.game .gfacts > .lmove { display: block; margin: 0; padding: 3px 0; border: 0; font-size: 13px; background: none; }
+.card.game .gfacts .newsflag { display: none; }
+.card.game .gpop { display: block; margin: 10px 14px 12px; font: 700 12px/1 var(--display); letter-spacing: .8px; text-transform: uppercase;
+                   color: var(--accent); background: none; border: 1px solid var(--accent); border-radius: 6px; padding: 8px 12px; cursor: pointer; }
+.card.game .gpop:hover { background: var(--surface-2); }
+dialog.gmodal .gmhead { font: 700 20px/1.2 var(--display); margin: 0 40px 8px 0; }
+dialog.gmodal .gmhead span { margin-left: 8px; font: 500 13px/1 var(--body); color: var(--muted); }
+dialog.gmodal .lmove { display: block; }
+
 /* Phones: summary cards swipe sideways in one row and the data strip is one scrolling line,
    so the main table or game list starts near the top instead of below a stack of cards */
 .gchips { display: none; }
@@ -926,6 +956,8 @@ document.querySelectorAll('nav.tabs button').forEach(b => b.onclick = () => {
       if (b) b.click();
     }
     el.classList.add('open', 'flash');
+    const dlg = el.querySelector('dialog.gmodal');          // pop-up cards: open the full details too
+    if (dlg) setTimeout(() => { try { dlg.showModal(); } catch (e) {} }, 700);
     try { history.scrollRestoration = 'manual'; } catch (e) {}
     // once quickly, then keep it in place while late layout (logos loading above it, phone column tweaks) settles:
     // re-anchor for a few seconds unless the reader starts scrolling or tapping
@@ -1147,7 +1179,7 @@ document.querySelectorAll('table.sortable').forEach(t => {
     const ra = c.querySelector('.gapwhy');
     if (ra) { const cl = ra.cloneNode(true); cl.querySelectorAll('.hint').forEach(h => h.remove()); r = hash(clean(cl.textContent)); }
     const inj = c.querySelector('.injrow .injlist'), qb = c.querySelector('.qbrow');
-    return { m: foot(c, 'Market'), p: foot(c, 'Projected'), i: hash(clean(inj ? inj.textContent : '')), r: r,
+    return { m: foot(c, 'Market'), p: (foot(c, 'Projected') || foot(c, 'AlphaPoint')), i: hash(clean(inj ? inj.textContent : '')), r: r,
              q: hash(clean(qb ? qb.textContent : '')) };
   };
   let base = null;
@@ -1260,7 +1292,7 @@ document.querySelectorAll('table.sortable').forEach(t => {
       x.fillStyle = '#93a0b2'; x.font = '700 22px ' + DISPLAY; x.fillText('LINE', 60, 352);
       x.fillStyle = '#e6ebf2'; x.font = fit(x, t, W - 190, 30, '600'); x.fillText(t, 130, 352);
     }
-    const boxes = [['OUR NUMBER', foot(c, 'Projected'), '#4b8dff'], ['MARKET', foot(c, 'Market'), '#e6ebf2'],
+    const boxes = [['OUR NUMBER', (foot(c, 'Projected') || foot(c, 'AlphaPoint')), '#4b8dff'], ['MARKET', foot(c, 'Market'), '#e6ebf2'],
                    ['GAP', em ? em[2] + ' pts · ' + em[1] : (edge || '—'), '#f5b942']];
     const bw = (W - 120 - 2 * 24) / 3;
     boxes.forEach((b, i) => {

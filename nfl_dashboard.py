@@ -547,36 +547,44 @@ def generate_html(power, vals, sched, week, info):
         if not held:
             extra += sy.flv_items('nfl', (sp or {}).get('priced'), (sp or {}).get('flags'))
         tag_html = ''
-        move = ex.line_move(info['opened'].get(str(r.game_id)), r.market, pm, nick(home), nick(away), 'First seen')
-        move += sy.hold_row(held, theme.esc, theme.k) if held else sy.tag_html(sysl, theme.esc, extra, k=theme.k, ctx={
+        # Pop-up card (Dylan, 2026-11-30): Full details in this order: Research Assistant, QB and what would move the
+        # line, sharp market and line, then the rest. The card front shows the blurb plus QB (backup), line and Pinnacle.
+        line_html = ex.line_move(info['opened'].get(str(r.game_id)), r.market, pm, nick(home), nick(away), 'First seen')
+        strat_html = sy.hold_row(held, theme.esc, theme.k) if held else sy.tag_html(sysl, theme.esc, extra, k=theme.k, ctx={
             'opened': info['opened'].get(str(r.game_id)), 'market': r.market,
             'open_total': ex.first_total('nfl', r.game_id, r.total), 'total': r.total}, hold=nh)
-        move += ex.rating_confidence(by_src.get(r.home, {}), by_src.get(r.away, {}), 0.0 if r.neutral else HFA_POINTS)
+        conf_html = ex.rating_confidence(by_src.get(r.home, {}), by_src.get(r.away, {}), 0.0 if r.neutral else HFA_POINTS)
+        qb_html = wx_html = inj_html = odds_html = ''
         if not r.score:
-            move += qb_row(info.get('qb') or {}, r.away, r.home)
+            qb_html = qb_row(info.get('qb') or {}, r.away, r.home)
         if not r.score and not r.neutral and r.home in wx.NFL_STADIUMS:
-            move += wx.weather_row(info['weather'].get(str(r.game_id)), wx.NFL_STADIUMS[r.home][2])
+            wx_html = wx.weather_row(info['weather'].get(str(r.game_id)), wx.NFL_STADIUMS[r.home][2])
         if not r.score:
-            move += ex.injury_card_row(info.get('inj_cards'), r.away, r.home, lambda t: nick(vm.full_name(t)), sport='nfl')
+            inj_html = ex.injury_card_row(info.get('inj_cards'), r.away, r.home, lambda t: nick(vm.full_name(t)), sport='nfl')
             if oa.SHOW_BEST:
-                move += oa.card_row(info['odds'].get(frozenset((r.home, r.away))), r.home, r.away,
-                                    lambda t: nick(vm.full_name(t)), info.get('odds_fetched'), theme.k, theme.esc)
+                odds_html = oa.card_row(info['odds'].get(frozenset((r.home, r.away))), r.home, r.away,
+                                        lambda t: nick(vm.full_name(t)), info.get('odds_fetched'), theme.k, theme.esc)
             else:
-                move += oa.sharp_row(info['sharp'].get(frozenset((r.home, r.away))),
-                                     lambda t: nick(vm.full_name(t)), info.get('odds_fetched'), theme.k, theme.esc)
+                odds_html = oa.sharp_row(info['sharp'].get(frozenset((r.home, r.away))),
+                                         lambda t: nick(vm.full_name(t)), info.get('odds_fetched'), theme.k, theme.esc)
         pr = '' if r.score else val.card_row('nfl', r.margin, r.market, r.home, r.away, info['val_live'], lambda t: nick(vm.full_name(t)))
         pr += '' if r.score else tot.card_row('nfl', t_ours, r.total)
         rest = getattr(r, 'rest', 0.0) or 0.0
-        move += ex.why_row([('Ratings', r.margin - (0.0 if r.neutral else HFA_POINTS) - rest), ('Home field', 0.0 if r.neutral else HFA_POINTS)]
-                           + ([('Rest edge', rest)] if abs(rest) >= 0.05 else []),
-                           r.margin, r.market, r.home, r.away, lambda t: nick(vm.full_name(t)), lead=pr,
-                           note='' if r.score else ex.NO_EDGE)
-        move += gr.card_row('nfl', r.game_id, r.margin, r.market, r.home, r.away, nick(home), nick(away), bool(r.score),
-                            sharp=info['sharp'].get(frozenset((r.home, r.away))))
+        why_html = ex.why_row([('Ratings', r.margin - (0.0 if r.neutral else HFA_POINTS) - rest), ('Home field', 0.0 if r.neutral else HFA_POINTS)]
+                              + ([('Rest edge', rest)] if abs(rest) >= 0.05 else []),
+                              r.margin, r.market, r.home, r.away, lambda t: nick(vm.full_name(t)), lead=pr,
+                              note='' if r.score else ex.NO_EDGE)
+        ra_html = gr.card_row('nfl', r.game_id, r.margin, r.market, r.home, r.away, nick(home), nick(away), bool(r.score),
+                              sharp=info['sharp'].get(frozenset((r.home, r.away))))
+        mu_html = ''
         prof = info['mu_prof']
         if r.home in prof and r.away in prof:
             short = lambda ab: nick(vm.full_name(ab))
-            move += mu.card_row(r.game_id, mu.headline(prof, MU_CATS, r.away, r.home, short))
+            mu_html = mu.card_row(r.game_id, mu.headline(prof, MU_CATS, r.away, r.home, short))
+        move = ra_html + qb_html + odds_html + line_html + strat_html + conf_html + wx_html + inj_html + why_html + mu_html
+        facts = (qb_html if 'backup' in qb_html or 'new starter' in qb_html else '') + line_html + odds_html
+        blurb = gr.blurb('nfl', r.game_id, r.margin, r.market, bool(r.score))
+        if r.home in prof and r.away in prof:
             panels[r.game_id] = mu.panel(r.away, r.home, short, prof, MU_CATS, MU_STYLES, info['mu_games'],
                                          theme.kick_text(r.kick), ex.line_text(nick(home), nick(away), pm) if not pd.isna(pm) else '')
         hfa_g = 0.0 if r.neutral else HFA_POINTS
@@ -602,7 +610,7 @@ def generate_html(power, vals, sched, week, info):
                                side(r.away, away, r.away_value), side(r.home, home, r.home_value),
                                proj, mkt, r.score,
                                theme.edge_text(pm, r.market, nick(home), nick(away)),   # spread_line is already the home margin
-                               tag_html, move, gid=r.game_id)
+                               tag_html, move, gid=r.game_id, popup=True, blurb=blurb, facts=facts)
         reasons = info['featured'].get(r.game_id)
         if reasons:
             hfa = 0.0 if r.neutral else HFA_POINTS

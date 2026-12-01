@@ -337,6 +337,31 @@ def verdict(sport, gid):
     return ((notes(sport).get('games') or {}).get(str(gid)) or {}).get('verdict')
 
 
+VERDICT_LABEL = {'explained': 'Explained', 'partly': 'Partly', 'unexplained': 'Unexplained'}
+
+
+def blurb(sport, gid, ours, market, completed=False):
+    """
+    The Research Assistant's one-line answer for the front of a pop-up game card (Dylan, 2026-11-30): verdict and why.
+    Shown when the game has a researched note, or 'Not researched yet' when the gap is GAP_MIN+ and nothing is in yet.
+    The full block (numbers, sources, last verified) stays in the card's Full details.
+    """
+    if completed or ours is None or ours != ours:
+        return ''
+    n = (notes(sport).get('games') or {}).get(str(gid)) or {}
+    v = n.get('verdict')
+    why = n.get('why') or ((n.get('reasons') or [{}])[0].get('text') or '')
+    big = market is not None and market == market and abs(ours - market) >= GAP_MIN[sport]
+    if v in VERDICT_LABEL and why:
+        cls, label = v, VERDICT_LABEL[v]
+    elif big:
+        cls, label, why = 'none', 'Not researched', 'Our line is well off the market; the Research Assistant checks it on its next run.'
+    else:
+        return ''
+    return (f'<div class="gra {cls}"><div class="grh">{theme.k("Research Assistant")}'
+            f'<span class="gverdict {cls}">{label}</span></div>{theme.esc(why)}</div>')
+
+
 QB_SPORTS = {'nfl', 'cfb'}
 
 
