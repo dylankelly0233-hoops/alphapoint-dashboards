@@ -570,9 +570,7 @@ def featured_games():
             if w:
                 story.append((tn, w[0]))
         if story or gr.verdict(key, s.get('gid')) == 'unexplained':
-            score += FEAT_POINTS['story']
-            for tn, it in story:
-                chips.append(('story', f'News: {tn}', it.get('text', '')))
+            score += FEAT_POINTS['story']       # news still helps a game get featured; no 'News: team' chip (Dylan, 2026-11-30)
             if gr.verdict(key, s.get('gid')) == 'unexplained':
                 chips.append(('story', 'Unexplained gap with the market'))
         proven = _proven_names(s)

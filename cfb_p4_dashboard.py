@@ -767,31 +767,38 @@ def generate_html(p4, vals, sched, week, season_type, info):
         if not held:
             extra += sy.flv_items('cfb', (sp or {}).get('priced'), (sp or {}).get('flags'))
         tag_html = ''
-        move = ex.line_move(info['opened'].get(str(r.game_id)), mkt_margin, pm, r.home, r.away)
-        move += sy.hold_row(held, theme.esc, theme.k) if held else sy.tag_html(sysl, theme.esc, extra, k=theme.k, ctx={
+        # Pop-up card (Dylan, 2026-11-30, same as NFL): Full details = Research Assistant, sharp market, line, then the rest
+        line_html = ex.line_move(info['opened'].get(str(r.game_id)), mkt_margin, pm, r.home, r.away)
+        strat_html = sy.hold_row(held, theme.esc, theme.k) if held else sy.tag_html(sysl, theme.esc, extra, k=theme.k, ctx={
             'opened': info['opened'].get(str(r.game_id)), 'market': mkt_margin,
             'open_total': ex.first_total('cfb', r.game_id, getattr(r, 'total', None)), 'total': getattr(r, 'total', None)},
             hold=nh)
-        move += ex.rating_confidence(info['by_source'].get(r.home, {}), info['by_source'].get(r.away, {}),
-                                     _hfa(r), big)
+        conf_html = ex.rating_confidence(info['by_source'].get(r.home, {}), info['by_source'].get(r.away, {}),
+                                         _hfa(r), big)
+        wx_html = inj_html = odds_html = ''
         stadium = info['roofs'].get(str(r.game_id))
         if stadium and not r.completed:
-            move += wx.weather_row(info['weather'].get(str(r.game_id)), stadium[2])
+            wx_html = wx.weather_row(info['weather'].get(str(r.game_id)), stadium[2])
         if not r.completed and info['wire'].get('mode') == 'curated':
-            move += ex.injury_card_row(info['wire'].get('items'), r.away, r.home, sport='cfb')
+            inj_html = ex.injury_card_row(info['wire'].get('items'), r.away, r.home, sport='cfb')
         if not r.completed:
-            move += oa.sharp_row((info.get('sharp') or {}).get(frozenset((r.home, r.away))),
-                                 str, info.get('odds_fetched'), theme.k, theme.esc)
+            odds_html = oa.sharp_row((info.get('sharp') or {}).get(frozenset((r.home, r.away))),
+                                     str, info.get('odds_fetched'), theme.k, theme.esc)
         pr = '' if big or r.completed else val.card_row('cfb', r.margin, mkt_margin, r.home, r.away, info['val_live'])
         pr += '' if r.completed else tot.card_row('cfb', t_ours, t_mkt)
         # since 2026-11-24 the line is our model's: its own home-field part (no separate crowd term), rating gap the rest
-        move += ex.why_row([('Ratings', r.margin - _hfa(r)), ('Home field', _hfa(r))], r.margin, mkt_margin, r.home, r.away, lead=pr,
-                           note='' if r.completed else ex.LOPSIDED_NOTE if big else ex.NO_EDGE)
-        move += gr.card_row('cfb', r.game_id, r.margin, mkt_margin, r.home, r.away, r.home, r.away, bool(r.completed),
-                            sharp=(info.get('sharp') or {}).get(frozenset((r.home, r.away))))
+        why_html = ex.why_row([('Ratings', r.margin - _hfa(r)), ('Home field', _hfa(r))], r.margin, mkt_margin, r.home, r.away, lead=pr,
+                              note='' if r.completed else ex.LOPSIDED_NOTE if big else ex.NO_EDGE)
+        ra_html = gr.card_row('cfb', r.game_id, r.margin, mkt_margin, r.home, r.away, r.home, r.away, bool(r.completed),
+                              sharp=(info.get('sharp') or {}).get(frozenset((r.home, r.away))))
+        mu_html = ''
         prof = info['mu_prof']
         if r.home in prof and r.away in prof:
-            move += mu.card_row(r.game_id, mu.headline(prof, MU_CATS, r.away, r.home, str))
+            mu_html = mu.card_row(r.game_id, mu.headline(prof, MU_CATS, r.away, r.home, str))
+        move = ra_html + odds_html + line_html + strat_html + conf_html + wx_html + inj_html + why_html + mu_html
+        facts = line_html + odds_html
+        blurb = gr.blurb('cfb', r.game_id, r.margin, mkt_margin, bool(r.completed))
+        if r.home in prof and r.away in prof:
             panels[r.game_id] = mu.panel(r.away, r.home, str, prof, MU_CATS, MU_STYLES, info['mu_games'], when,
                                          ex.line_text(r.home, r.away, pm) if not pd.isna(pm) else '')
         hfa_g = _hfa(r)
@@ -811,7 +818,8 @@ def generate_html(p4, vals, sched, week, season_type, info):
         spots.append(sp)
         card = theme.game_card(when, venue, side(r.away, r.away_rating, r.away_value),
                                side(r.home, r.home_rating, r.home_value), proj, mkt, r.score, edge, tag_html, move,
-                               gid=r.game_id, group=f'{group_of.get(r.home, "FCS")}|{group_of.get(r.away, "FCS")}')
+                               gid=r.game_id, group=f'{group_of.get(r.home, "FCS")}|{group_of.get(r.away, "FCS")}',
+                               popup=True, blurb=blurb, facts=facts)
         reasons = info['featured'].get(r.game_id)
         if reasons:
             hfa = _hfa(r)

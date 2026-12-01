@@ -352,14 +352,13 @@ def blurb(sport, gid, ours, market, completed=False):
     v = n.get('verdict')
     why = n.get('why') or ((n.get('reasons') or [{}])[0].get('text') or '')
     big = market is not None and market == market and abs(ours - market) >= GAP_MIN[sport]
-    if v in VERDICT_LABEL and why:
-        cls, label = v, VERDICT_LABEL[v]
-    elif big:
-        cls, label, why = 'none', 'Not researched', 'Our line is well off the market; the Research Assistant checks it on its next run.'
-    else:
-        return ''
-    return (f'<div class="gra {cls}"><div class="grh">{theme.k("Research Assistant")}'
-            f'<span class="gverdict {cls}">{label}</span></div>{theme.esc(why)}</div>')
+    # no verdict badge on the card front (Dylan, 2026-11-30: 'Partly' means little to a new reader; the sentence says
+    # it). The verdict stays in Full details, spelled out ('Partly explained').
+    if not (v in VERDICT_LABEL and why):
+        if not big:
+            return ''
+        why = 'Not researched yet: our line is well off the market; the Research Assistant checks it on its next run.'
+    return (f'<div class="gra"><div class="grh">{theme.k("Research Assistant")}</div>{theme.esc(why)}</div>')
 
 
 QB_SPORTS = {'nfl', 'cfb'}

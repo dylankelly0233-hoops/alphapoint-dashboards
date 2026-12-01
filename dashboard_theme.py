@@ -710,11 +710,8 @@ dialog.tmodal::backdrop { background: rgba(5, 10, 18, .6); }
 .navlink:hover { color: var(--mast-ink); }
 
 /* Pop-up game cards (popup=True): Research Assistant blurb, a few short facts, and 'Full details' in a dialog */
-.card.game .gra { margin: 10px 14px 0; padding: 7px 10px; font-size: 13.5px; line-height: 1.45; border-left: 3px solid #64748b;
+.card.game .gra { margin: 10px 14px 0; padding: 7px 10px; font-size: 13.5px; line-height: 1.45; border-left: 3px solid var(--accent);
                   border-radius: 0 6px 6px 0; background: var(--surface-2, #f8fafc); }
-.card.game .gra.explained { border-left-color: #15803d; background: #f0fdf4; }
-.card.game .gra.partly { border-left-color: #b45309; background: #fffbeb; }
-.card.game .gra.unexplained { border-left-color: #1d4ed8; background: #eff6ff; }
 .card.game .gra .grh { display: flex; align-items: center; gap: 8px; margin-bottom: 3px; }
 .card.game .gfacts { margin: 8px 14px 0; padding-top: 4px; border-top: 1px dashed var(--line); }
 .card.game .gfacts > .lmove { display: block; margin: 0; padding: 3px 0; border: 0; font-size: 13px; background: none; }

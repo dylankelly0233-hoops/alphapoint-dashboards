@@ -645,10 +645,11 @@ def generate_html(power, metrics, days, info):
                                        'signal': _pill(comp.get(t), games_played.get(t, 0)),
                                        'color': meta.get(t, (None, ''))[1]}
             when = 'Time TBD' if g.get('tbd') else g['kick'].strftime('%I:%M %p').lstrip('0') + ' ET'
-            move = ex.line_move(info['opened'].get(g['game_id']), g['market'], pm, g['home'], g['away'], 'Opened')
+            # Pop-up card (Dylan, 2026-11-30, same as NFL): Full details = Research Assistant, sharp market, line, the rest
+            line_html = ex.line_move(info['opened'].get(g['game_id']), g['market'], pm, g['home'], g['away'], 'Opened')
             big = ex.lopsided(g['market'], margin)
-            move += ex.rating_confidence(by_src.get(g['home'], {}), by_src.get(g['away'], {}),
-                                         g.get('hfa', 0.0 if g['neutral'] else HFA_POINTS), big)
+            move = ex.rating_confidence(by_src.get(g['home'], {}), by_src.get(g['away'], {}),
+                                        g.get('hfa', 0.0 if g['neutral'] else HFA_POINTS), big)
             move += injury_row(info['wire'], g, margin)
             v2 = cm2.line(info.get('v2'), g['home'], g['away'], g['neutral'])
             held = {t: d for t, d in (info.get('box_missing') or {}).items() if t in (g['home'], g['away'])}
@@ -685,15 +686,19 @@ def generate_html(power, metrics, days, info):
                                 ('Crowd', (g.get('crowd') or {}).get('adj'))] + list(g.get('spot_parts') or []),
                                margin, g['market'], g['home'], g['away'], lead=pr,
                                note='' if g['score'] else ex.LOPSIDED_NOTE if big else ex.NO_EDGE)
+            ra_html = odds_html = blurb = ''
             if not big:
-                move += gr.card_row('cbb', g['game_id'], margin, g['market'], g['home'], g['away'], g['home'], g['away'],
-                                    bool(g['score']), sharp=(info.get('sharp') or {}).get(frozenset((g['home'], g['away']))),
-                                    wire_items=info['wire'].get('items'))
+                ra_html = gr.card_row('cbb', g['game_id'], margin, g['market'], g['home'], g['away'], g['home'], g['away'],
+                                      bool(g['score']), sharp=(info.get('sharp') or {}).get(frozenset((g['home'], g['away']))),
+                                      wire_items=info['wire'].get('items'))
+                blurb = gr.blurb('cbb', g['game_id'], margin, g['market'], bool(g['score']))
             if not g['score']:
                 move += ex.injury_card_row(info['wire'].get('items') if info['wire'].get('mode') == 'curated' else {},
                                            g['away'], g['home'], sport='cbb')
-                move += oa.sharp_row((info.get('sharp') or {}).get(frozenset((g['home'], g['away']))),
-                                     str, info.get('odds_fetched'), theme.k, theme.esc)
+                odds_html = oa.sharp_row((info.get('sharp') or {}).get(frozenset((g['home'], g['away']))),
+                                         str, info.get('odds_fetched'), theme.k, theme.esc)
+            move = ra_html + odds_html + line_html + move
+            facts = line_html + odds_html
             mprof = info['mu_prof']
             if g['home'] in mprof and g['away'] in mprof:
                 move += mu.card_row(g['game_id'], mu.headline(mprof, mu.BASKETBALL_CATS, g['away'], g['home'], str))
@@ -706,7 +711,7 @@ def generate_html(power, metrics, days, info):
             card = theme.game_card(when, venue,
                                    side(g['away'], a_r, g['away_espn']), side(g['home'], h_r, g['home_espn']),
                                    proj, mkt, g['score'], theme.edge_text(pm, g['market'], g['home'], g['away']),
-                                   move=move, gid=g['game_id'],
+                                   move=move, gid=g['game_id'], popup=True, blurb=blurb, facts=facts,
                                    group=f'{group_of.get(g["home"], "MM Non-D1")}|{group_of.get(g["away"], "MM Non-D1")}')
             cards += card
             reasons = info['featured'].get(g['game_id'])
