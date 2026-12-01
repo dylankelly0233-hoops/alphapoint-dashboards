@@ -93,6 +93,11 @@ missing player once, with `pos` and `status_now` from this week's report). For e
   missed. "Not on the Injury Wire" means we have no news, not that he is healthy: check before saying he plays.
   Example: "Syracuse beat UAlbany without Garwey Dual (24 minutes a game); if he is back, Syracuse is a bit stronger
   than its recent results."
+- **College football** (2026-11-30): same shape, but college football has no snap counts, so `missing` comes from stat
+  lines: the team's main QB, main runner, top 2 receivers and top 3 tacklers, with `role`; `qb` is who threw the most
+  passes. No stat line usually means he didn't play, but a receiver can play without a catch: verify before saying he
+  was out. Offensive linemen aren't covered. Bowl season: opt-outs, transfers and coaching changes matter most, so
+  check them for every team even when nothing is missing.
 
 ## 1. Rating watch (every team in `watch_teams`)
 Our ratings (our own models) are built from **past results**. Since 2026-11-24 only NFL and college basketball are published, and they no longer use TeamRankings, nfelo, Sagarin, Torvik, SP+ or Haslametrics: never name those sources in a note. They go wrong when the team that played those games is not the team taking the field now. For each team, look back over this week and the previous 4-6 weeks (whole season for long absences) and list anything that makes the past results a poor guide to the team today:

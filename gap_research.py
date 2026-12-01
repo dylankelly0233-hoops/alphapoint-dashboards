@@ -422,6 +422,111 @@ def cbb_recent(teams, wire_items=None, n=3, min_mpg=20.0):
     return out
 
 
+CFB_RECENT = {}     # team -> cfb_recent() list, set by cfb_p4_dashboard for this build
+_CFB_STAT = {('passing', 'C/ATT'): 'att', ('rushing', 'CAR'): 'car', ('receiving', 'REC'): 'rec', ('defensive', 'TOT'): 'tkl'}
+
+
+def _cfb_player_games(season, through_week, max_age_h=12):
+    """
+    Per-game player usage for every game this season (CFBD /games/players, one call per week; Dylan: mind the call
+    limit), cached in cfbv_playergames_{season}.csv: week, game_id, team, athlete, name, att, car, rec, tkl.
+    Past weeks never change, so only missing weeks are fetched, plus the latest week again once the cache is
+    max_age_h old (late stat corrections).
+    """
+    import cfb_value_metrics as vm
+    path = f'cfbv_playergames_{season}.csv'
+    old = pd.read_csv(path, dtype={'athlete': str}) if os.path.exists(path) else pd.DataFrame(columns=['week'])
+    have = set(old['week'].astype(int)) if len(old) else set()
+    stale = os.path.exists(path) and (datetime.now().timestamp() - os.path.getmtime(path)) / 3600 >= max_age_h
+    want = [w for w in range(1, int(through_week) + 1) if w not in have] + ([max(have)] if have and stale else [])
+    fetched = []
+    for w in sorted(set(want)):
+        got = vm.cfbd_get('/games/players', {'year': season, 'week': w, 'seasonType': 'regular'}) or []
+        stats = {}
+        for g in got:
+            for t in g.get('teams') or []:
+                for c in t.get('categories') or []:
+                    for ty in c.get('types') or []:
+                        col = _CFB_STAT.get((c.get('name'), ty.get('name')))
+                        for a in ty.get('athletes') or []:
+                            k = (g.get('id'), t.get('team'), str(a.get('id')))
+                            row = stats.setdefault(k, {'week': w, 'game_id': g.get('id'), 'team': t.get('team'),
+                                                       'athlete': str(a.get('id')), 'name': a.get('name'),
+                                                       'att': 0, 'car': 0, 'rec': 0, 'tkl': 0})
+                            if col:
+                                v = str(a.get('stat') or '0')
+                                v = v.split('/')[-1] if col == 'att' else v
+                                try:
+                                    row[col] = float(v)
+                                except ValueError:
+                                    pass
+        if stats:
+            fetched.append(pd.DataFrame(list(stats.values())))
+    if fetched:
+        new = pd.concat(fetched, ignore_index=True)
+        keep = old[~old['week'].isin(new['week'].unique())] if len(old) else old
+        old = pd.concat([keep, new], ignore_index=True)
+        old.to_csv(path, index=False)
+    elif os.path.exists(path) and stale:
+        os.utime(path)
+    return old
+
+
+def cfb_recent(teams, wire_items=None, n=3):
+    """
+    CFB version of nfl_recent (Dylan, 2026-11-30; research only). College football has no snap counts, so who played
+    comes from stat lines: per team, its last n games, newest first:
+      {'week', 'date', 'opponent', 'home', 'result', 'qb' (most pass attempts), 'missing_regulars':
+       [{'player', 'role', 'status_now'}], 'rating_change'}
+    Regulars (this season, in at least half the team's games): the main QB (most attempts), the main runner (8+
+    carries a game), the top 2 receivers (2.5+ catches a game) and the top 3 tacklers (4+ a game). Missing = no stat
+    line that game, which usually means he didn't play (verify: a receiver can play without a catch).
+    """
+    try:
+        import cfb_value_metrics as vm
+        g = pd.read_csv(f'cfbv_v2games_{vm.YEAR}.csv')
+        g = g[g['homePoints'].notna() & (g['season_type'] == 'regular')]
+        pg = _cfb_player_games(vm.YEAR, int(g['week'].max()))
+    except Exception as ex:
+        print(f'  ! recent lineups unavailable: {ex}')
+        return {}
+    if pg is None or pg.empty:
+        return {}
+    out = {}
+    for team in teams:
+        tp = pg[pg['team'] == team]
+        tg = g[(g['homeTeam'] == team) | (g['awayTeam'] == team)].sort_values('startDate')
+        if tp.empty or tg.empty:
+            continue
+        ng = tp['game_id'].nunique()
+        s = tp.groupby('athlete').agg(name=('name', 'last'), games=('game_id', 'nunique'),
+                                      att=('att', 'sum'), car=('car', 'sum'), rec=('rec', 'sum'), tkl=('tkl', 'sum'))
+        s = s[s['games'] * 2 >= ng]
+        regs = {}
+        for col, role, k, per in (('att', 'QB', 1, 5), ('car', 'RB', 1, 8), ('rec', 'WR/TE', 2, 2.5), ('tkl', 'Defense', 3, 4)):
+            top = s[s[col] / ng >= per].sort_values(col, ascending=False).head(k)
+            for a, r in top.iterrows():
+                regs.setdefault(a, (r['name'], role))
+        items = (wire_items or {}).get(team) or []
+        rows = []
+        for gm in tg.tail(n).itertuples():
+            home = gm.homeTeam == team
+            us, them = (gm.homePoints, gm.awayPoints) if home else (gm.awayPoints, gm.homePoints)
+            here = tp[tp['game_id'] == gm.id]
+            played = set(here['athlete'])
+            qb = here.sort_values('att', ascending=False)
+            miss = [{'player': nm, 'role': role,
+                     'status_now': next((i.get('text') for i in items if nm in (i.get('text') or '')), 'not on the Injury Wire')}
+                    for a, (nm, role) in regs.items() if a not in played]
+            date = str(pd.Timestamp(gm.startDate).tz_convert('America/New_York').date())
+            rows.append({'week': int(gm.week), 'date': date, 'opponent': gm.awayTeam if home else gm.homeTeam,
+                         'home': bool(home), 'result': f"{'W' if us > them else 'L' if us < them else 'T'} {int(us)}-{int(them)}",
+                         'qb': qb.iloc[0]['name'] if len(qb) and qb.iloc[0]['att'] > 0 else None,
+                         'missing_regulars': miss, 'rating_change': _game_rating_change('cfb', team, date)})
+        out[team] = rows[::-1]
+    return out
+
+
 def _compact_recent(rows):
     """recent_games for the research file, kept small (Dylan, 2026-11-30: mind usage): each game lists who was missing
     by name only, and each missing player's status and value appear once per team in 'missing_now'."""
@@ -501,7 +606,7 @@ def write_candidates(sport, games, wire_path=None, wire=None, sharp=None):
                     'sources': {k: _r(sport, v) for k, v in (g.get('sources') or {}).items() if v == v},
                     'injury_wire': {t: [_inj_text(i) for i in wire.get(t, [])] for t in (g['home'], g['away'])},
                     'history': {g['home_name']: history(sport, g['home'], gap), g['away_name']: history(sport, g['away'], -gap)}})
-        recent = {'nfl': NFL_RECENT, 'cbb': CBB_RECENT}.get(sport)
+        recent = {'nfl': NFL_RECENT, 'cbb': CBB_RECENT, 'cfb': CFB_RECENT}.get(sport)
         if recent:      # who played in the last games vs who is healthy now (research only)
             rec['recent_games'] = {nm: _compact_recent(recent.get(t) or [])
                                    for t, nm in ((g['home'], g['home_name']), (g['away'], g['away_name']))}

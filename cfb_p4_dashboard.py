@@ -852,6 +852,9 @@ def generate_html(p4, vals, sched, week, season_type, info):
                       note + (f'<div class="games">{cards}</div>' if cards else '<p class="hint">No games found for this week.</p>')))
     ex.write_spots('cfb', spots)
     ex.log_projections('cfb', plog)
+    future = [p for p in plog if p['kickoff'] is not None and not pd.isna(p['kickoff'])
+              and pd.Timestamp(p['kickoff']) > pd.Timestamp.now(tz=pd.Timestamp(p['kickoff']).tz)]
+    gr.CFB_RECENT = gr.cfb_recent(sorted({t for p in future for t in (p['home'], p['away'])}), info['wire'].get('items'))
     gr.write_candidates('cfb', [{'gid': str(p['game_id']), 'kick': p['kickoff'], 'home': p['home'], 'away': p['away'],
                                  'home_name': p['home'], 'away_name': p['away'], 'ours': p['ours'], 'market': p['market'],
                                  'opened': p.get('opened'), 'sources': p.get('sources'),
