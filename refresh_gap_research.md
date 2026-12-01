@@ -40,6 +40,10 @@ re-check.
 the numbers · sources · last verified, with `reasons` folded under "Details". Fill it like this:
 - `why`: one plain line a bettor reads in five seconds (replaces `summary`; older notes with only `summary` still show).
   When part of the gap is unexplained, say "~X pts unaccounted for", never "pts left" (Dylan, 2026-11-30).
+  **Our line never includes the backup-QB adjustment** (since 2026-11-30 it is shown only as a proposed adjustment).
+  A backup QB reaches our line only through the games he played, which are in our ratings. So never write "our line
+  counts [backup]" or "the adjustment drops out if the starter plays"; say "our rating fell after [result] in
+  [backup]'s start" instead (Dylan, 2026-11-30, LAC @ TB).
 - `numbers.injury_pts`: points each team is weaker by from the absences you counted (from `injury_pts` / the
   `[worth ≈X]` values / `player_values`; omit a team at 0). `numbers.gap_left`: your estimate of the points of our
   gap still unexplained after everything you found (0 when fully explained). Omit a number you can't size.
