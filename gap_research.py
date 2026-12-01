@@ -422,6 +422,22 @@ def cbb_recent(teams, wire_items=None, n=3, min_mpg=20.0):
     return out
 
 
+def _compact_recent(rows):
+    """recent_games for the research file, kept small (Dylan, 2026-11-30: mind usage): each game lists who was missing
+    by name only, and each missing player's status and value appear once per team in 'missing_now'."""
+    games, now = [], {}
+    for r in rows:
+        miss = r.get('missing_starters') or r.get('missing_regulars') or []
+        x = {k: v for k, v in r.items() if k not in ('missing_starters', 'missing_regulars', 'home') and v not in (None, [])}
+        x['where'] = 'home' if r.get('home') else 'away'
+        if miss:
+            x['missing'] = [m['player'] for m in miss]
+            for m in miss:
+                now.setdefault(m['player'], {k: v for k, v in m.items() if k != 'player'})
+        games.append(x)
+    return {'games': games, 'missing_now': now} if now else {'games': games}
+
+
 _RHIST = {}
 
 
@@ -487,7 +503,8 @@ def write_candidates(sport, games, wire_path=None, wire=None, sharp=None):
                     'history': {g['home_name']: history(sport, g['home'], gap), g['away_name']: history(sport, g['away'], -gap)}})
         recent = {'nfl': NFL_RECENT, 'cbb': CBB_RECENT}.get(sport)
         if recent:      # who played in the last games vs who is healthy now (research only)
-            rec['recent_games'] = {nm: recent.get(t) or [] for t, nm in ((g['home'], g['home_name']), (g['away'], g['away_name']))}
+            rec['recent_games'] = {nm: _compact_recent(recent.get(t) or [])
+                                   for t, nm in ((g['home'], g['home_name']), (g['away'], g['away_name']))}
         rc = {nm: rating_change(sport, t) for t, nm in ((g['home'], g['home_name']), (g['away'], g['away_name']))}
         rc = {nm: v for nm, v in rc.items() if v}
         if rc:      # so a note can say 'our Chargers rating fell 2.2 pts after the 35-10 loss' (Dylan, 2026-11-30)

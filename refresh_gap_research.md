@@ -75,9 +75,9 @@ sense on its own.
 
 **Who played vs who plays now (NFL, Dylan, 2026-11-30; research only, our line is not changed).** Our ratings come from
 results, so a game played without a starter moves the rating as if the team were whole. Candidates carry
-`recent_games` per team (last 3 games, newest first): result, opponent, `qb` (who started), `missing_starters` (regular
-starters who didn't play, each with `status_now` from this week's report) and `rating_change` (how far that game moved
-our rating, when known). For every game you research and every watch team, check:
+`recent_games` per team: `games` (last 3, newest first: result, opponent, `qb` who started, `missing` = regular
+starters who didn't play, `rating_change` = how far that game moved our rating, when known) and `missing_now` (each
+missing player once, with `pos` and `status_now` from this week's report). For every game you research and every watch team, check:
 - Did a recent result come with a different lineup than this week's (a backup QB, two linemen out, a star back now)?
   Then that result is a poor guide to this week's team: say so, and say which way it pushes our rating.
 - **Lead with the explanation, then the number** (Dylan: the explanation is more powerful and easier to understand).
@@ -86,9 +86,9 @@ our rating, when known). For every game you research and every watch team, check
   Not: "Rating change −2.2 in Week 12 (QB DJ Uiagalelei)."
 - `status_now` is the official report as of the build; check the latest news before saying who plays. A starter "not on
   this week's injury report" may also have been released or traded: verify before calling him healthy.
-- **College basketball** (same idea, 2026-11-30): `recent_games` per team has each of the last 3 games' result,
-  `missing_regulars` (players averaging 20+ minutes who didn't play, with `mpg`, `value` = points per game the team
-  loses without him, an estimate, and `status_now` from the Injury Wire) and `rating_change`. Many teams play 2-3 times a
+- **College basketball** (same idea, 2026-11-30): `recent_games` has the same shape: `missing` = players averaging
+  20+ minutes who didn't play; `missing_now` gives each one's `mpg`, `value` (points per game the team loses without
+  him, an estimate) and `status_now` from the Injury Wire. Many teams play 2-3 times a
   week, so one game without a starter moves the rating less, but several in a row add up: say how many games he
   missed. "Not on the Injury Wire" means we have no news, not that he is healthy: check before saying he plays.
   Example: "Syracuse beat UAlbany without Garwey Dual (24 minutes a game); if he is back, Syracuse is a bit stronger
