@@ -1,6 +1,6 @@
 {
  "sport": "cbb",
- "generated": "2026-12-01T17:19:58-05:00",
+ "generated": "2026-12-01T18:30:00-05:00",
  "teams": {
   "Dayton": {
    "checked": "2026-11-29T11:48:59-05:00",
@@ -37,7 +37,7 @@
    "checked": "2026-12-01T11:44:51-05:00"
   },
   "North Carolina": {
-   "checked": "2026-12-01T16:47:48-05:00",
+   "checked": "2026-12-01T18:30:00-05:00",
    "watch": [
     {
      "direction": "too_high",
@@ -127,7 +127,7 @@
   },
   "Stephen F. Austin": {
    "watch": [],
-   "checked": "2026-12-01T11:44:51-05:00"
+   "checked": "2026-12-01T18:30:00-05:00"
   },
   "Louisville": {
    "checked": "2026-12-01T11:44:51-05:00",
@@ -501,7 +501,7 @@
    ]
   },
   "SMU": {
-   "checked": "2026-12-01T11:44:51-05:00",
+   "checked": "2026-12-01T18:30:00-05:00",
    "watch": []
   },
   "Saint Louis": {
@@ -603,7 +603,7 @@
    "checked": "2026-11-25T11:45:40-05:00"
   },
   "Arkansas": {
-   "checked": "2026-12-01T16:47:48-05:00",
+   "checked": "2026-12-01T18:30:00-05:00",
    "watch": [
     {
      "direction": "too_low",
@@ -801,7 +801,7 @@
   },
   "Indiana": {
    "watch": [],
-   "checked": "2026-12-01T11:44:51-05:00"
+   "checked": "2026-12-01T18:30:00-05:00"
   },
   "Iowa": {
    "watch": [],
@@ -821,7 +821,7 @@
   },
   "Rutgers": {
    "watch": [],
-   "checked": "2026-12-01T11:44:51-05:00"
+   "checked": "2026-12-01T18:30:00-05:00"
   },
   "SE Louisiana": {
    "watch": [],
@@ -858,6 +858,23 @@
   "Louisiana Tech": {
    "watch": [],
    "checked": "2026-12-01T16:47:48-05:00"
+  },
+  "California": {
+   "checked": "2026-12-01T18:30:00-05:00",
+   "watch": [
+    {
+     "direction": "too_low",
+     "since": "2026-11-28",
+     "text": "Center Lee Dort (23 mpg) missed the first seven games and made his debut in the 66-54 win at Minnesota on Nov. 28; our ratings carry those games without him.",
+     "source": "Cal Athletics",
+     "url": "https://calbears.com/news/2026/11/30/mens-basketball-cal-visits-utah-in-wednesday-road-test",
+     "date": "2026-11-30"
+    }
+   ]
+  },
+  "Utah": {
+   "checked": "2026-12-01T18:30:00-05:00",
+   "watch": []
   }
  },
  "games": {
@@ -1830,7 +1847,7 @@
    ]
   },
   "401912712": {
-   "checked": "2026-12-01T16:47:48-05:00",
+   "checked": "2026-12-01T18:30:00-05:00",
    "verdict": "partly",
    "why": "The market moved from North Carolina −1.5 to Arkansas −1.5 after UNC's 72-59 loss to West Virginia; Avdalas's injury explains little; ~5 pts unaccounted for.",
    "numbers": {
@@ -1862,10 +1879,10 @@
      "date": "2026-11-17"
     },
     {
-     "text": "Arkansas is at full strength: Jordan Smith Jr. returned from a wrist injury with 25 points in the 70-67 loss to Michigan State; no Arkansas injuries reported for tonight.",
-     "source": "WholeHogSports",
-     "url": "https://www.wholehogsports.com/news/2026/nov/26/arkansas-basketball-notebook-michigan-states-21-2-second-half-run-dooms-razorbacks/?_fcb=1796043299",
-     "date": "2026-11-26"
+     "text": "Arkansas is at full strength: Jordan Smith Jr. is available after scoring 25 points in the 70-67 loss to Michigan State; UNC's Cameron Fens is cleared to play (injunction, Nov. 30) and Avdalas is still out.",
+     "source": "Tar Heel Times",
+     "url": "https://www.tarheeltimes.com/article170229.aspx",
+     "date": "2026-12-01"
     }
    ],
    "swings": {
@@ -1939,9 +1956,9 @@
   },
   "401921873": {
    "swings": {
-    "Indiana": "Indiana beat Bowling Green 93-57 on Nov 27; nothing found: the market moved on Indiana without a clear reason."
+    "Indiana": "Indiana beat Bowling Green 93-57 on Nov. 27 and our rating rose 1.6 pts; nothing found: the market moved on Indiana without a clear reason."
    },
-   "checked": "2026-12-01T11:44:51-05:00"
+   "checked": "2026-12-01T18:30:00-05:00"
   },
   "401921874": {
    "swings": {
@@ -1970,9 +1987,9 @@
   },
   "401918973": {
    "swings": {
-    "SMU": "Our SMU rating fell 3.4 pts this week after the 93-59 loss to Utah State and the 95-86 overtime loss at LSU (Nov 26); no injuries are reported for SMU, so the market likely still prices the Mustangs closer to their earlier form."
+    "SMU": "Our SMU rating fell 3.4 pts this week after the 93-59 loss to Utah State and the 95-86 loss to LSU; no SMU injuries are reported, so the market likely still prices the Mustangs closer to their earlier form."
    },
-   "checked": "2026-12-01T11:44:51-05:00"
+   "checked": "2026-12-01T18:30:00-05:00"
   },
   "401917178": {
    "checked": "2026-12-01T17:19:58-05:00",
@@ -2050,6 +2067,44 @@
   },
   "401906854": {
    "checked": "2026-12-01T17:19:58-05:00"
+  },
+  "401918058": {
+   "checked": "2026-12-01T18:30:00-05:00",
+   "verdict": "unexplained",
+   "why": "Utah has lost three straight and Cal has won four; we found nothing that justifies Utah −1.5, so ~6 pts are unaccounted for.",
+   "numbers": {
+    "gap_left": 6.0
+   },
+   "sources": [
+    {
+     "source": "Cal Athletics (game notes)",
+     "url": "https://calbears.com/news/2026/11/30/mens-basketball-cal-visits-utah-in-wednesday-road-test",
+     "date": "2026-11-30"
+    },
+    {
+     "source": "Yahoo Sports (AP preview)",
+     "url": "https://sports.yahoo.com/mens-college-basketball/articles/cooper-leads-cal-against-utah-092749869.html",
+     "date": "2026-12-01"
+    }
+   ],
+   "reasons": [
+    {
+     "text": "Cal is 6-2 and won its last four, including 66-54 at Minnesota on Nov. 28, which raised our Cal rating 1.7 pts this week; Utah is 3-3 after losses to Eastern Washington, Dayton and Minnesota.",
+     "source": "Yahoo Sports (AP preview)",
+     "url": "https://sports.yahoo.com/mens-college-basketball/articles/cooper-leads-cal-against-utah-092749869.html",
+     "date": "2026-12-01"
+    },
+    {
+     "text": "Cal center Lee Dort made his season debut against Minnesota after missing the first seven games, so Cal is stronger than its early results; that widens the gap rather than explaining it.",
+     "source": "Cal Athletics",
+     "url": "https://calbears.com/news/2026/11/30/mens-basketball-cal-visits-utah-in-wednesday-road-test",
+     "date": "2026-11-30"
+    }
+   ],
+   "swings": {
+    "California": "Cal won 66-54 at Minnesota on Nov. 28 with Lee Dort back from injury; our Cal rating rose 1.7 pts.",
+    "Utah": "Nothing found: the market moved on Utah without a clear reason; Utah lost 77-62 at Minnesota on Nov. 22."
+   }
   }
  }
 }
