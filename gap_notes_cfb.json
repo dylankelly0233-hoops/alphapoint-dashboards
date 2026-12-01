@@ -1,29 +1,24 @@
 {
  "sport": "cfb",
- "generated": "2026-12-01T02:22:34-05:00",
+ "generated": "2026-12-01T09:45:00-05:00",
  "teams": {
   "San José State": {
    "checked": "2026-11-26T09:42:42-05:00",
    "watch": []
   },
   "North Dakota State": {
-   "checked": "2026-11-26T09:42:42-05:00",
+   "checked": "2026-12-01T09:45:00-05:00",
    "watch": [
     {
-     "direction": "unclear",
-     "since": "2026-11-24",
-     "text": "Tim Polasek said QB Nathan Hayes is 'dealing with like three different injuries' and working to get back out there this week; Hayes played all of the 31-25 win over NIU.",
-     "source": "InForum",
-     "url": "https://www.inforum.com/sports/bison-media-zone/mens-sports/bison-looking-to-make-history-in-first-fbs-season",
-     "date": "2026-11-24"
-    },
-    {
      "direction": "too_low",
-     "since": "2026-10-17",
-     "text": "S Darius Givance (back), out since leaving the Oct. 10 UNLV game, is trending toward returning for San José State; TEs Reis Kessel and Luke Kokat (ankles) are on track to play.",
+     "since": "2026-11-27",
+     "text": "QB Nathan Hayes (oblique) missed the 38-31 win at San José State, where Preston Brown started; Tim Polasek said there was 'a good chance he'll be up and running by Monday.'",
      "source": "InForum",
-     "url": "https://www.inforum.com/sports/bison-media-zone/mens-sports/bison-looking-to-make-history-in-first-fbs-season",
-     "date": "2026-11-24"
+     "url": "https://inforum.com/sports/bison-media-zone/mens-sports/its-official-bison-new-mexico-to-vie-for-mwc-title",
+     "date": "2026-11-29",
+     "verified_numbers": [
+      "38-31"
+     ]
     }
    ]
   },
@@ -49,7 +44,7 @@
    "watch": []
   },
   "Jacksonville State": {
-   "checked": "2026-11-29T08:46:46-05:00",
+   "checked": "2026-12-01T09:45:00-05:00",
    "watch": []
   },
   "Colorado State": {
@@ -57,7 +52,7 @@
    "watch": []
   },
   "Boise State": {
-   "checked": "2026-11-30T08:42:13-05:00",
+   "checked": "2026-12-01T09:45:00-05:00",
    "watch": []
   },
   "Hawai'i": {
@@ -78,7 +73,7 @@
    "watch": []
   },
   "Texas Tech": {
-   "checked": "2026-11-30T09:38:03-05:00",
+   "checked": "2026-12-01T09:45:00-05:00",
    "watch": []
   },
   "TCU": {
@@ -202,7 +197,7 @@
    "watch": []
   },
   "San Diego State": {
-   "checked": "2026-11-30T08:42:13-05:00",
+   "checked": "2026-12-01T09:45:00-05:00",
    "watch": []
   },
   "Alabama": {
@@ -276,14 +271,14 @@
    ]
   },
   "Georgia": {
-   "checked": "2026-11-30T09:38:03-05:00",
+   "checked": "2026-12-01T09:45:00-05:00",
    "watch": [
     {
      "direction": "too_high",
      "since": "2026-11-28",
-     "text": "RB Nate Frazier (ankle) left the 63-0 win over Georgia Tech after 3 carries and wore a walking boot; X-rays negative, no status yet for Texas.",
-     "source": "Sports Illustrated",
-     "url": "https://www.si.com/college/georgia/georgia-football-waits-on-answers-to-injury-questions-on-nate-frazier-drew-bobo-01m8mzgmd095",
+     "text": "RB Nate Frazier (left ankle) left the 63-0 win over Georgia Tech; Kirby Smart had 'no real updates' Monday and said Frazier would try to practice.",
+     "source": "Athens Banner-Herald (via Yahoo Sports)",
+     "url": "https://sports.yahoo.com/college-football/articles/kirby-smart-said-georgia-rb-171035710.html",
      "date": "2026-11-30",
      "verified_numbers": [
       "63-0"
@@ -292,13 +287,21 @@
     {
      "direction": "too_low",
      "since": "2026-11-14",
-     "text": "C Drew Bobo (back) missed the last two games; Kirby Smart calls him day-to-day and he is expected to start vs Texas.",
+     "text": "C Drew Bobo (back) missed the last two games; Smart calls him day-to-day and he is expected to start vs Texas.",
      "source": "Sports Illustrated",
      "url": "https://www.si.com/college/georgia/georgia-football-waits-on-answers-to-injury-questions-on-nate-frazier-drew-bobo-01m8mzgmd095",
      "date": "2026-11-30",
      "verified_numbers": [
       "two"
      ]
+    },
+    {
+     "direction": "unclear",
+     "since": "2026-11-23",
+     "text": "Defensive coordinator Glenn Schumann was named Florida State's head coach on Nov. 23 but is staying through Georgia's season, juggling both jobs.",
+     "source": "Fox Sports",
+     "url": "https://www.foxsports.com/articles/cfb/glenn-schumann-ready-to-juggle-two-jobs-says-he-has-championship-vision-for-florida-state",
+     "date": "2026-11-29"
     }
    ]
   },
@@ -332,20 +335,23 @@
    "watch": []
   },
   "Miami": {
-   "checked": "2026-12-01T02:22:34-05:00",
+   "checked": "2026-12-01T09:45:00-05:00",
    "watch": [
     {
      "direction": "too_low",
      "since": "2026-11-08",
-     "text": "WR Malachi Toney missed Miami's last four games (Nov. 8, 14, 22 and 28) after ankle surgery and is 'ready to go' for the ACC title game, per Mario Cristobal; our rating carries those games.",
-     "source": "Bleacher Report",
-     "url": "https://bleacherreport.com/articles/25538586-malachi-toney-injury-update-latest-miami-wrs-status-acc-title-game-revealed-hc-cristobal",
-     "date": "2026-11-28"
+     "text": "WR Malachi Toney (1,027 yards, 13 TDs) missed Miami's last four games after ankle surgery; Mario Cristobal says he is 'a go' for the ACC title game, so our rating carries those four games without him.",
+     "source": "CBS Sports",
+     "url": "https://www.cbssports.com/college-football/news/miami-wr-malachi-toney-acc-championship-game-injury-wake-forest/",
+     "date": "2026-11-29",
+     "verified_numbers": [
+      "four"
+     ]
     }
    ]
   },
   "Navy": {
-   "checked": "2026-11-25T09:47:48-05:00",
+   "checked": "2026-12-01T09:45:00-05:00",
    "watch": []
   },
   "Nebraska": {
@@ -390,7 +396,7 @@
    "watch": []
   },
   "Wake Forest": {
-   "checked": "2026-11-30T09:38:03-05:00",
+   "checked": "2026-12-01T09:45:00-05:00",
    "watch": [
     {
      "direction": "too_high",
@@ -597,23 +603,27 @@
    "watch": []
   },
   "New Mexico": {
-   "checked": "2026-11-25T09:47:29-05:00",
+   "checked": "2026-12-01T09:45:00-05:00",
    "watch": [
     {
      "direction": "unclear",
-     "since": "2026-11-21",
-     "text": "Jason Eck benched Toa Fa'avae for Luke Moga, who won his first career start 24-17 at Wyoming (234 yards passing, 1 TD, plus a rushing TD).",
+     "since": "2026-11-20",
+     "text": "Luke Moga replaced benched QB Toa Fa'avae and has started the last two games, both wins (24-17 at Wyoming, 42-19 over Air Force).",
      "source": "KRQE",
      "url": "https://www.krqe.com/sports/local-sports/luke-moga-shines-in-first-career-start-as-lobos-secure-second-straight-9-win-season/",
-     "date": "2026-11-22"
+     "date": "2026-11-22",
+     "verified_numbers": [
+      "24-17",
+      "42-19"
+     ]
     },
     {
      "direction": "too_high",
-     "since": "2026-11-21",
-     "text": "Leading rusher Scottre Humphrey (762 yards, 14 TDs) hurt his ankle in the first quarter at Wyoming; after an MRI Eck said he is neither ruled out nor ruled in for Air Force.",
-     "source": "Rotowire (Albuquerque Journal)",
-     "url": "https://www.rotowire.com/cfootball/headlines/scottre-humphrey-injury-set-for-mri-status-uncertain-for-friday-241391",
-     "date": "2026-11-24"
+     "since": "2026-11-20",
+     "text": "Leading rusher Scottre Humphrey (ankle) left the Wyoming game early and missed the Air Force game; no status yet for the title game.",
+     "source": "InForum",
+     "url": "https://inforum.com/sports/bison-media-zone/mens-sports/its-official-bison-new-mexico-to-vie-for-mwc-title",
+     "date": "2026-11-29"
     }
    ]
   },
@@ -626,7 +636,7 @@
    "watch": []
   },
   "Toledo": {
-   "checked": "2026-11-29T13:44:22-05:00",
+   "checked": "2026-12-01T09:45:00-05:00",
    "watch": []
   },
   "UNLV": {
@@ -638,14 +648,14 @@
    "watch": []
   },
   "UTSA": {
-   "checked": "2026-11-30T09:38:03-05:00",
+   "checked": "2026-12-01T09:45:00-05:00",
    "watch": [
     {
      "direction": "unclear",
-     "since": "2026-11-28",
-     "text": "Jeff Traylor is expected to be named Baylor's coach; per a source he stays through the Dec. 5 title game, his last at UTSA.",
-     "source": "San Antonio Express-News (via Yahoo Sports)",
-     "url": "https://sports.yahoo.com/college-football/articles/utsa-draws-north-texas-american-014016953.html",
+     "since": "2026-11-29",
+     "text": "Baylor hired Jeff Traylor on Nov. 29; he coaches the Dec. 5 title game, his last at UTSA.",
+     "source": "ESPN",
+     "url": "https://www.espn.com/college-football/story/_/id/50358611/2026-cfb-coaching-carousel-firings-hirings",
      "date": "2026-11-29"
     }
    ]
@@ -684,39 +694,47 @@
    ]
   },
   "Texas": {
-   "checked": "2026-11-30T09:38:03-05:00",
+   "checked": "2026-12-01T09:45:00-05:00",
    "watch": [
     {
      "direction": "too_high",
      "since": "2026-11-21",
-     "text": "S Kobe Black (knee, hurt vs Arkansas) is out for the season per Steve Sarkisian; DT Hero Kanu (biceps surgery) could 'potentially' return for the playoffs.",
-     "source": "Houston Chronicle",
-     "url": "https://sports.yahoo.com/articles/texas-defensive-back-kobe-black-233814243.html",
-     "date": "2026-11-23"
+     "text": "Edge Colin Simmons (high ankle sprain, 10.5 sacks) has missed the last two games, Arkansas and Texas A&M; no update for the SEC title game.",
+     "source": "CBS Sports",
+     "url": "https://www.cbssports.com/college-football/news/2026-sec-championship-game-texas-georgia/",
+     "date": "2026-11-27",
+     "verified_numbers": [
+      "two"
+     ]
     },
     {
      "direction": "too_high",
      "since": "2026-11-21",
-     "text": "Edge Colin Simmons (high ankle sprain) has missed the last two games, Arkansas and Texas A&M; Texas is without five major contributors for the SEC title game.",
-     "source": "SB Nation via Yahoo Sports",
-     "url": "https://sports.yahoo.com/college-football/articles/no-3-texas-clinches-sec-043121644.html",
-     "date": "2026-11-28",
-     "verified_numbers": [
-      "two"
-     ]
+     "text": "S Kobe Black (knee) is out for the season and LT Trevor Goosby remains out.",
+     "source": "CBS Sports",
+     "url": "https://www.cbssports.com/college-football/news/2026-sec-championship-game-texas-georgia/",
+     "date": "2026-11-27"
     }
    ]
   },
   "Utah": {
-   "checked": "2026-11-30T09:38:03-05:00",
+   "checked": "2026-12-01T09:45:00-05:00",
    "watch": [
     {
-     "direction": "unclear",
-     "since": "2026-11-15",
-     "text": "RB Wayshawn Parker (undisclosed injury) has one carry in the last 3 games and none on Nov. 22 or 28; no update found for the Big 12 title game. Daniel Bray has carried the load.",
-     "source": "ESPN box scores",
-     "url": "https://www.espn.com/college-football/team/schedule/_/id/254",
-     "date": "2026-11-28"
+     "direction": "too_low",
+     "since": "2026-11-14",
+     "text": "RB Wayshawn Parker (shin) played only limited snaps vs Arizona, TCU and West Virginia; Morgan Scalley expects him to be 'full go' for Texas Tech.",
+     "source": "The Salt Lake Tribune",
+     "url": "https://www.sltrib.com/sports/utah-utes/2026/12/01/wayshawn-parker-injury-update/",
+     "date": "2026-12-01"
+    },
+    {
+     "direction": "too_high",
+     "since": "2026-11-27",
+     "text": "DT Karson Kaufusi (10 starts, 3 sacks) left the West Virginia game with an ankle injury; Scalley is 'still getting updates.'",
+     "source": "The Salt Lake Tribune",
+     "url": "https://www.sltrib.com/sports/utah-utes/2026/12/01/wayshawn-parker-injury-update/",
+     "date": "2026-12-01"
     }
    ]
   },
@@ -835,7 +853,7 @@
    ]
   },
   "UCLA": {
-   "checked": "2026-11-30T09:38:03-05:00",
+   "checked": "2026-12-01T09:45:00-05:00",
    "watch": [
     {
      "direction": "too_high",
@@ -863,7 +881,7 @@
    "watch": []
   },
   "Indiana": {
-   "checked": "2026-11-30T09:38:03-05:00",
+   "checked": "2026-12-01T09:45:00-05:00",
    "watch": [
     {
      "direction": "too_low",
@@ -1023,8 +1041,20 @@
    "watch": []
   },
   "Liberty": {
-   "checked": "2026-11-29T08:46:46-05:00",
-   "watch": []
+   "checked": "2026-12-01T09:45:00-05:00",
+   "watch": [
+    {
+     "direction": "too_high",
+     "since": "2026-11-28",
+     "text": "Top WR Makai Jackson (850 yards, 8 TDs) sat out the 52-29 win at Missouri State with an undisclosed injury; his status for the CUSA title game is unknown.",
+     "source": "Rotowire",
+     "url": "https://www.rotowire.com/cfootball/headlines/makai-jackson-injury-misses-blowout-win-242083",
+     "date": "2026-11-29",
+     "verified_numbers": [
+      "52-29"
+     ]
+    }
+   ]
   },
   "Stanford": {
    "checked": "2026-11-26T09:41:56-05:00",
@@ -1167,15 +1197,27 @@
    "watch": []
   },
   "Buffalo": {
-   "checked": "2026-11-29T13:44:22-05:00",
+   "checked": "2026-12-01T09:45:00-05:00",
    "watch": []
   },
   "Georgia Southern": {
-   "checked": "2026-11-29T13:44:22-05:00",
-   "watch": []
+   "checked": "2026-12-01T09:45:00-05:00",
+   "watch": [
+    {
+     "direction": "too_high",
+     "since": "2026-11-21",
+     "text": "Star WR Jeremiah Ware broke his collarbone at Troy on Nov. 21 and needs surgery; he missed the 41-3 win over Louisiana Tech, so only one game in our rating is without him.",
+     "source": "WTOC",
+     "url": "https://www.wtoc.com/2026/11/24/georgia-southern-ready-clash-with-la-tech/",
+     "date": "2026-11-24",
+     "verified_numbers": [
+      "41-3"
+     ]
+    }
+   ]
   },
   "Louisiana Tech": {
-   "checked": "2026-11-29T13:44:22-05:00",
+   "checked": "2026-12-01T09:45:00-05:00",
    "watch": []
   },
   "Ohio State": {
@@ -1236,15 +1278,18 @@
    "watch": []
   },
   "Army": {
-   "checked": "2026-11-25T09:44:43-05:00",
+   "checked": "2026-12-01T09:45:00-05:00",
    "watch": [
     {
      "direction": "too_high",
      "since": "2026-11-21",
-     "text": "Army lost 10-6 to East Carolina on Nov. 21 without three starting offensive linemen (C Brady Small, Kyle Kloska, Henry Appleton); Paolo Gennarelli also left hurt. No update for Rice.",
+     "text": "Army played Rice on Nov. 28 (won 35-17) still missing three starting offensive linemen, and co-captain Stephen Nnandozie was carted off with a right-leg injury. No update for Navy.",
      "source": "Times Herald-Record (via Yahoo Sports)",
-     "url": "https://sports.yahoo.com/articles/army-football-bows-east-carolina-203414953.html",
-     "date": "2026-11-21"
+     "url": "https://sports.yahoo.com/college-football/articles/army-football-secures-bowl-eligibility-223254487.html",
+     "date": "2026-11-28",
+     "verified_numbers": [
+      "35-17"
+     ]
     }
    ]
   },
@@ -1295,15 +1340,18 @@
    "watch": []
   },
   "North Texas": {
-   "checked": "2026-11-30T09:38:03-05:00",
+   "checked": "2026-12-01T09:45:00-05:00",
    "watch": [
     {
      "direction": "too_high",
      "since": "2026-11-14",
-     "text": "QB Tayven Jackson (collarbone, surgery) left the Nov. 14 loss to UTSA and missed the last 2 games; not cleared, status 'to be determined'. Our rating is mostly built on his starts.",
-     "source": "ESPN",
-     "url": "https://www.espn.com/college-football/story/_/id/50628522/emergency-qb-james-tyre-propels-north-texas-american-title-game",
-     "date": "2026-11-29"
+     "text": "QB Tayven Jackson (broken collarbone) left the Nov. 14 loss to UTSA and missed the last 2 games; Neal Brown says doctors and his family will decide on the title game. Most of our rating comes from his starts.",
+     "source": "San Antonio Express-News (via Yahoo Sports)",
+     "url": "https://sports.yahoo.com/college-football/articles/utsa-draws-north-texas-american-014016953.html",
+     "date": "2026-11-29",
+     "verified_numbers": [
+      "2"
+     ]
     }
    ]
   },
@@ -1529,17 +1577,20 @@
    "checked": "2026-11-26T09:41:56-05:00"
   },
   "401869542": {
-   "checked": "2026-11-30T22:03:58-05:00",
+   "checked": "2026-12-01T09:45:00-05:00",
    "verdict": "unexplained",
-   "summary": "The market is 3.6 pts lower on Boise State than we are; no injury or lineup news found that explains it.",
    "reasons": [],
    "swings": {
-    "San Diego State": "Our gap on SDSU moved 7.7 pts since its last game: it lost 20-14 at Washington State on 11/28 while Boise State beat Colorado State 49-28; no injury news found."
+    "San Diego State": "San Diego State lost 20-14 at Washington State on Nov. 28 while Boise State beat Colorado State 49-28; no injury news found."
    },
    "why": "No injury or lineup news found for either team; the 2.1-pt gap on Boise State is unaccounted for.",
    "numbers": {
     "gap_left": 2.1
-   }
+   },
+   "verified_numbers": [
+    "20-14",
+    "49-28"
+   ]
   },
   "401862838": {
    "checked": "2026-11-26T09:41:56-05:00",
@@ -1662,15 +1713,14 @@
    "swings": {}
   },
   "401858318": {
-   "checked": "2026-11-30T22:03:58-05:00",
+   "checked": "2026-12-01T09:45:00-05:00",
    "verdict": "partly",
-   "summary": "The market leans Miami on two real changes, Malachi Toney's return and Ty Clark's season-ending injury, but they cover only part of our 6.6-point gap; the rest is how highly we rate Wake Forest's blowout wins.",
    "reasons": [
     {
-     "text": "Miami WR Malachi Toney missed the last 4 games after ankle surgery and is 'ready to go' for the ACC title game, Mario Cristobal said Nov. 28.",
-     "source": "Bleacher Report",
-     "url": "https://bleacherreport.com/articles/25538586-malachi-toney-injury-update-latest-miami-wrs-status-acc-title-game-revealed-hc-cristobal",
-     "date": "2026-11-28"
+     "text": "Miami WR Malachi Toney (1,027 yards, 13 TDs) missed the last 4 games after ankle surgery; Mario Cristobal said Nov. 29 he is 'a go' for the ACC title game.",
+     "source": "CBS Sports",
+     "url": "https://www.cbssports.com/college-football/news/miami-wr-malachi-toney-acc-championship-game-injury-wake-forest/",
+     "date": "2026-11-29"
     },
     {
      "text": "Wake Forest's leading rusher Ty Clark III (591 yds, 11 TD) is out for the season; he missed the 31-7 win over Duke.",
@@ -1679,7 +1729,7 @@
      "date": "2026-11-23"
     },
     {
-     "text": "Wake Forest won its last 4 FBS games by 24+ points (49-7 at SMU, 50-29 at Georgia Tech, 31-7 vs Duke); the line opened Miami -3 and has not moved.",
+     "text": "Wake Forest won its last 3 games by 21+ points (49-7 at SMU, 50-29 at Georgia Tech, 31-7 over Duke); the line opened Miami -3 and is now Miami -3.5.",
      "source": "ESPN schedule",
      "url": "https://www.espn.com/college-football/team/schedule/_/id/154",
      "date": "2026-11-28"
@@ -1689,33 +1739,34 @@
     {
      "team": "Miami",
      "player": "Malachi Toney",
-     "text": "WR back after missing Miami's last four games (Nov. 8, 14, 22 and 28) following ankle surgery.",
-     "url": "https://bleacherreport.com/articles/25538586-malachi-toney-injury-update-latest-miami-wrs-status-acc-title-game-revealed-hc-cristobal"
+     "text": "WR back after missing Miami's last four games following ankle surgery.",
+     "url": "https://www.cbssports.com/college-football/news/miami-wr-malachi-toney-acc-championship-game-injury-wake-forest/"
     }
    ],
    "swings": {
     "Miami": "Last game (45-11 over Boston College) we were 4.8 pts higher on Miami; now the opponent is Wake Forest, which we rate far above the market, and the market adds Malachi Toney's return (Nov. 28)."
    },
-   "why": "Miami's Toney returning and Wake Forest's Clark being out explain part of the 7-pt gap; the rest is our high rating of Wake's blowouts.",
+   "why": "Toney's return for Miami and Clark's injury at Wake Forest explain part of the 7-pt gap; ~4.5 pts unaccounted for.",
    "numbers": {
-    "gap_left": 3.5
+    "gap_left": 4.5
    },
    "sources": [
     {
-     "source": "Bleacher Report",
-     "url": "https://bleacherreport.com/articles/25538586-malachi-toney-injury-update-latest-miami-wrs-status-acc-title-game-revealed-hc-cristobal",
-     "date": "2026-11-28"
+     "source": "CBS Sports",
+     "url": "https://www.cbssports.com/college-football/news/miami-wr-malachi-toney-acc-championship-game-injury-wake-forest/",
+     "date": "2026-11-29"
     },
     {
      "source": "CBS Sports",
      "url": "https://www.cbssports.com/college-football/news/ty-clark-injury-wake-forest-college-football-playoff-hopes/",
      "date": "2026-11-23"
-    },
-    {
-     "source": "ESPN schedule",
-     "url": "https://www.espn.com/college-football/team/schedule/_/id/154",
-     "date": "2026-11-28"
     }
+   ],
+   "verified_numbers": [
+    "49-7",
+    "50-29",
+    "31-7",
+    "45-11"
    ]
   },
   "401856757": {
@@ -2412,10 +2463,15 @@
    "checked": "2026-11-25T09:44:43-05:00"
   },
   "401869535": {
-   "checked": "2026-11-30T22:03:58-05:00",
-   "verdict": "unexplained",
-   "summary": "Nothing found to explain the market's smaller Liberty number: both starting QBs are healthy and no injuries are reported; we have been higher than the market on Liberty in both of its last two games.",
+   "checked": "2026-12-01T09:45:00-05:00",
+   "verdict": "partly",
    "reasons": [
+    {
+     "text": "Liberty's top WR Makai Jackson (850 yards, 8 TDs) sat out the 52-29 win at Missouri State with an undisclosed injury; his status for the title game isn't known.",
+     "source": "Rotowire",
+     "url": "https://www.rotowire.com/cfootball/headlines/makai-jackson-injury-misses-blowout-win-242083",
+     "date": "2026-11-29"
+    },
     {
      "text": "No injuries reported for either team; QBs Deshawn Purdie (Liberty) and Caden Creel (Jacksonville State) have started every game, and Creel ran for three TDs in the 28-14 win at Delaware.",
      "source": "ABC News (AP)",
@@ -2430,17 +2486,24 @@
     }
    ],
    "verified_numbers": [
+    "52-29",
+    "28-14",
     "8-0",
     "303-113"
    ],
    "swings": {
     "Jacksonville State": "Nothing found on Jacksonville State: the swing comes from its opponent, as we rate Liberty well above the market (10.6 pts higher at Missouri State on Nov. 28), while the Gamecocks' 28-14 win at Delaware was routine."
    },
-   "why": "Nothing found: both quarterbacks are healthy, so ~8.8 pts of the gap to the market's Liberty -13 is unaccounted for.",
+   "why": "Liberty's top receiver Makai Jackson missed the last game and is uncertain, a small part of the gap; ~8 pts unaccounted for.",
    "numbers": {
-    "gap_left": 8.8
+    "gap_left": 8.0
    },
    "sources": [
+    {
+     "source": "Rotowire",
+     "url": "https://www.rotowire.com/cfootball/headlines/makai-jackson-injury-misses-blowout-win-242083",
+     "date": "2026-11-29"
+    },
     {
      "source": "ABC News (AP)",
      "url": "https://abcnews.com/Sports/wireStory/creel-leads-jacksonville-state-delaware-28-14-conference-138506555",
@@ -2454,9 +2517,8 @@
    ]
   },
   "401869532": {
-   "checked": "2026-11-30T22:03:58-05:00",
+   "checked": "2026-12-01T09:45:00-05:00",
    "verdict": "explained",
-   "summary": "The market prices North Texas without QB Tayven Jackson (out the last 2 games, status to be determined) and with WR-turned-QB James Tyre; our rating is mostly built on Jackson's starts.",
    "reasons": [
     {
      "text": "QB Tayven Jackson (upper body, surgery) left the Nov. 14 game vs UTSA and missed the last 2; Neal Brown: his status is 'to be determined', likely late in the week.",
@@ -2471,90 +2533,87 @@
      "date": "2026-11-29"
     },
     {
-     "text": "UTSA beat North Texas 35-16 on Nov. 14; Jeff Traylor coaches the rematch before an expected move to Baylor. The line opened UTSA -7.5 and has not moved.",
-     "source": "San Antonio Express-News (via Yahoo Sports)",
-     "url": "https://sports.yahoo.com/college-football/articles/utsa-draws-north-texas-american-014016953.html",
+     "text": "UTSA beat North Texas 35-16 on Nov. 14; Jeff Traylor, hired by Baylor on Nov. 29, coaches the rematch. The line opened UTSA -7.5 and is now -7.",
+     "source": "ESPN",
+     "url": "https://www.espn.com/college-football/story/_/id/50358611/2026-cfb-coaching-carousel-firings-hirings",
      "date": "2026-11-29"
     }
    ],
    "swings": {
     "UTSA": "Nothing changed on UTSA's side (28-22 over Tulsa, Nov. 27); the swing comes from North Texas, which the market prices without QB Tayven Jackson while our rating still mostly reflects his starts."
    },
-   "why": "The market prices North Texas without QB Tayven Jackson (status undecided); our line is higher on North Texas, built on his starts.",
+   "why": "The market prices North Texas without QB Tayven Jackson (status undecided); our rating of North Texas comes mostly from his starts.",
    "numbers": {
     "gap_left": 0.0
    },
    "sources": [
     {
-     "source": "Denton Record-Chronicle (via KTEN)",
-     "url": "https://www.kten.com/news/state/dominant-defensive-performances-gives-unt-spot-in-american-title-game-rematch-with-utsa/article_b9c08e85-2bbd-5f84-b51b-95993530904e.html",
-     "date": "2026-11-28"
-    },
-    {
      "source": "San Antonio Express-News (via Yahoo Sports)",
      "url": "https://sports.yahoo.com/college-football/articles/utsa-draws-north-texas-american-014016953.html",
      "date": "2026-11-29"
+    },
+    {
+     "source": "ESPN",
+     "url": "https://www.espn.com/college-football/story/_/id/50628522/emergency-qb-james-tyre-propels-north-texas-american-title-game",
+     "date": "2026-11-29"
     }
+   ],
+   "verified_numbers": [
+    "35-16",
+    "23-8"
    ]
   },
   "401869545": {
-   "checked": "2026-11-30T22:03:58-05:00",
+   "checked": "2026-12-01T09:45:00-05:00",
    "verdict": "unexplained",
-   "summary": "Nothing found that justifies Georgia only -9.5: Texas is missing edge Colin Simmons and others, and Georgia's RB Nate Frazier (ankle) is uncertain, but that is small next to our 4-point gap.",
    "reasons": [
     {
-     "text": "Neutral site (Mercedes-Benz Stadium, Atlanta); our line already has no home edge. The line opened Georgia -9.5 and hasn't moved.",
-     "source": "ESPN",
-     "url": "https://www.espn.com/college-football/game/_/gameId/401869545",
-     "date": "2026-11-29"
+     "text": "Neutral site in Atlanta; the line opened Georgia -9 and is now Georgia -10.",
+     "source": "CBS Sports",
+     "url": "https://www.cbssports.com/college-football/news/2026-sec-championship-game-texas-georgia/",
+     "date": "2026-11-27"
     },
     {
-     "text": "Texas edge Colin Simmons has missed two straight with a high ankle sprain; Texas is down five major contributors, which favors Georgia, not Texas.",
-     "source": "SB Nation via Yahoo Sports",
-     "url": "https://sports.yahoo.com/college-football/articles/no-3-texas-clinches-sec-043121644.html",
-     "date": "2026-11-28"
+     "text": "Texas is without edge Colin Simmons (missed the last two games), LT Trevor Goosby and RB Hollywood Smothers, which favors Georgia.",
+     "source": "CBS Sports",
+     "url": "https://www.cbssports.com/college-football/news/2026-sec-championship-game-texas-georgia/",
+     "date": "2026-11-27"
     },
     {
-     "text": "Georgia RB Nate Frazier (ankle) left the Georgia Tech game early and is uncertain; C Drew Bobo is expected back after missing two games.",
-     "source": "Sports Illustrated",
-     "url": "https://www.si.com/college/georgia/georgia-football-waits-on-answers-to-injury-questions-on-nate-frazier-drew-bobo-01m8mzgmd095",
+     "text": "Georgia RB Nate Frazier (left ankle) was trying to practice Monday; C Drew Bobo is expected back after missing two games.",
+     "source": "Athens Banner-Herald (via Yahoo Sports)",
+     "url": "https://sports.yahoo.com/college-football/articles/kirby-smart-said-georgia-rb-171035710.html",
      "date": "2026-11-30"
     }
    ],
    "swings": {
-    "Texas": "No injury news behind it: the swing follows our ratings reacting to Georgia's 63-0 rout of Georgia Tech and Texas's low-scoring 16-6 win at Texas A&M, while the market held Georgia -9.5."
+    "Texas": "No injury news behind it: the swing follows our ratings reacting to Georgia's 63-0 rout of Georgia Tech and Texas's low-scoring 16-6 win at Texas A&M; the market moved only from Georgia -9 to -10."
    },
    "verified_numbers": [
     "63-0",
     "16-6",
     "two"
    ],
-   "why": "Neutral site and small injuries on both sides explain little; ~3.3 pts of the gap on Georgia is unaccounted for.",
+   "why": "Texas's missing starters favor Georgia, not Texas; Frazier's ankle is small, so ~3 pts of the gap on Georgia is unaccounted for.",
    "numbers": {
-    "gap_left": 3.3
+    "gap_left": 3.0
    },
    "sources": [
     {
-     "source": "ESPN",
-     "url": "https://www.espn.com/college-football/game/_/gameId/401869545",
-     "date": "2026-11-29"
+     "source": "CBS Sports",
+     "url": "https://www.cbssports.com/college-football/news/2026-sec-championship-game-texas-georgia/",
+     "date": "2026-11-27"
     },
     {
-     "source": "SB Nation via Yahoo Sports",
-     "url": "https://sports.yahoo.com/college-football/articles/no-3-texas-clinches-sec-043121644.html",
-     "date": "2026-11-28"
-    },
-    {
-     "source": "Sports Illustrated",
-     "url": "https://www.si.com/college/georgia/georgia-football-waits-on-answers-to-injury-questions-on-nate-frazier-drew-bobo-01m8mzgmd095",
+     "source": "Athens Banner-Herald (via Yahoo Sports)",
+     "url": "https://sports.yahoo.com/college-football/articles/kirby-smart-said-georgia-rb-171035710.html",
      "date": "2026-11-30"
     }
    ]
   },
   "401869534": {
-   "checked": "2026-11-30T22:03:58-05:00",
+   "checked": "2026-12-01T09:45:00-05:00",
    "verdict": "partly",
-   "summary": "The Big Ten title game is in Indianapolis, near Bloomington, UCLA's QB is playing hurt after a 45-10 loss to USC and Indiana has Josh Hoover back; that covers part of a very large gap.",
    "reasons": [
     {
      "text": "The game is at Lucas Oil Stadium in Indianapolis on Dec. 5, about 50 miles from Indiana's campus, so it plays closer to an Indiana home game than a neutral one.",
@@ -2609,9 +2668,8 @@
    ]
   },
   "401869546": {
-   "checked": "2026-11-30T22:03:58-05:00",
+   "checked": "2026-12-01T09:45:00-05:00",
    "verdict": "unexplained",
-   "summary": "A Sun Belt title rematch six days after Georgia Southern beat Louisiana Tech 41-3 at home; no injury news found, and the market's smaller number looks like a rematch discount rather than news.",
    "reasons": [
     {
      "text": "Georgia Southern beat Louisiana Tech 41-3 on Nov. 28 with a school-record 12 sacks; the title game is back in Statesboro on Friday, Dec. 4.",
@@ -2624,12 +2682,18 @@
      "source": "Sun Belt Conference",
      "url": "https://sunbeltsports.org/news/2026/11/29/georgia-southern-punches-ticket-to-championship-game-clinches-hosting-rights-in-sun-belt-football-week-13-play.aspx",
      "date": "2026-11-29"
+    },
+    {
+     "text": "Georgia Southern WR Jeremiah Ware (collarbone) is out, but he already missed the 41-3 win, so that result was without him.",
+     "source": "WTOC",
+     "url": "https://www.wtoc.com/2026/11/24/georgia-southern-ready-clash-with-la-tech/",
+     "date": "2026-11-24"
     }
    ],
    "verified_numbers": [
     "41-3"
    ],
-   "why": "Looks like a rematch discount: Georgia Southern won 41-3 six days ago, yet the market has it only -2.5; ~6 pts unaccounted for.",
+   "why": "Looks like a rematch discount: Georgia Southern won 41-3 a week earlier, yet the market has it only -2.5; ~6 pts unaccounted for.",
    "numbers": {
     "gap_left": 6.0
    },
@@ -2647,12 +2711,11 @@
    ]
   },
   "401869536": {
-   "checked": "2026-11-30T22:03:58-05:00",
+   "checked": "2026-12-01T09:45:00-05:00",
    "verdict": "unexplained",
-   "summary": "Nothing found to explain the market's smaller Toledo number for the MAC title game at Ford Field; no injury news for either team.",
    "reasons": [
     {
-     "text": "Toledo (10-2) clinched its spot with a 34-31 win at Ohio on Nov. 27; Buffalo (9-3) won 17-9 at Akron. The line opened Toledo -7.5 and hasn't moved.",
+     "text": "Toledo (10-2) clinched its spot with a 34-31 win at Ohio on Nov. 27; Buffalo (9-3) won 17-9 at Akron. The line opened Toledo -7.5 and is now -7.",
      "source": "ESPN",
      "url": "https://www.espn.com/college-football/team/schedule/_/id/2649",
      "date": "2026-11-28"
@@ -2664,9 +2727,9 @@
     "10-2",
     "9-3"
    ],
-   "why": "No injury news for either team: the 3.1-pt gap on Toledo in the MAC title game is unaccounted for.",
+   "why": "No injury or coaching news for either team: the 3.6-pt gap on Toledo in the MAC title game is unaccounted for.",
    "numbers": {
-    "gap_left": 3.1
+    "gap_left": 3.6
    },
    "sources": [
     {
@@ -2677,17 +2740,52 @@
    ]
   },
   "401874049": {
-   "checked": "2026-11-30T22:03:58-05:00",
-   "verdict": "unexplained",
-   "summary": "Nothing found that justifies New Mexico -6.5 against our -15; no injury news turned up, and the line has not moved from its opener.",
-   "reasons": [],
+   "checked": "2026-12-01T09:45:00-05:00",
+   "verdict": "partly",
+   "reasons": [
+    {
+     "text": "New Mexico RB Scottre Humphrey (ankle) missed the 42-19 win over Air Force; no status yet for the title game in Albuquerque.",
+     "source": "InForum",
+     "url": "https://inforum.com/sports/bison-media-zone/mens-sports/its-official-bison-new-mexico-to-vie-for-mwc-title",
+     "date": "2026-11-29"
+    },
+    {
+     "text": "NDSU QB Nathan Hayes (oblique) missed the win at San José State; Tim Polasek expected him back running by Monday. If Hayes plays, NDSU is near full strength.",
+     "source": "InForum",
+     "url": "https://inforum.com/sports/bison-media-zone/mens-sports/its-official-bison-new-mexico-to-vie-for-mwc-title",
+     "date": "2026-11-29"
+    },
+    {
+     "text": "New Mexico beat NDSU 21-16 on Oct. 24. The line opened New Mexico -6.5 and is now -7.5.",
+     "source": "InForum",
+     "url": "https://inforum.com/sports/bison-media-zone/mens-sports/its-official-bison-new-mexico-to-vie-for-mwc-title",
+     "date": "2026-11-29"
+    }
+   ],
    "swings": {
-    "North Dakota State": "Nothing found: the market moved on North Dakota State without a clear reason (New Mexico beat them 21-16 on Oct 24)."
+    "North Dakota State": "Last game, with backup Preston Brown starting, we were 3.9 pts higher on NDSU than the market; now the market is higher on NDSU. QB Nathan Hayes's possible return from an oblique injury (Polasek, Nov. 29) could explain part of it."
    },
-   "why": "Nothing found to justify New Mexico -7.5 when our line says -14.8; ~7.3 pts unaccounted for.",
+   "why": "New Mexico's leading rusher Humphrey is hurt, a small part of it; ~6.5 pts of the gap on New Mexico is unaccounted for.",
    "numbers": {
-    "gap_left": 7.3
-   }
+    "gap_left": 6.5
+   },
+   "sources": [
+    {
+     "source": "InForum",
+     "url": "https://inforum.com/sports/bison-media-zone/mens-sports/its-official-bison-new-mexico-to-vie-for-mwc-title",
+     "date": "2026-11-29"
+    },
+    {
+     "source": "Rotowire",
+     "url": "https://www.rotowire.com/cfootball/headlines/scottre-humphrey-injury-unavailable-for-friday-241711",
+     "date": "2026-11-27"
+    }
+   ],
+   "verified_numbers": [
+    "42-19",
+    "21-16",
+    "38-31"
+   ]
   }
  }
 }

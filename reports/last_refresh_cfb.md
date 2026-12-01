@@ -1,6 +1,6 @@
-Date: 2026-11-30 09:38
+Date: 2026-12-01 09:47
 Status: pushed
-Week: 14 (conference championship week, Dec. 4-5, plus Army-Navy); inputs built 2026-11-30 09:19 ET.
-Injury Wire: 6 items, 5 teams (1 holding QB item); top movers North Texas QB Tayven Jackson (collarbone) still 'to be determined' for UTSA, Georgia RB Nate Frazier (ankle) uncertain for Texas.
-Research Assistant: 12 teams with rating-watch items; 8 gap games (1 explained, 2 partly, 5 unexplained)
-Full Injury Wire run (wire was from Nov 29) + re-check of the 8:42 AM cloud catch-up (gap notes): added Frazier/Bobo for Georgia, Hoover at 95-100% for Indiana, updated Georgia-Texas summary; re-verified 9 teams.
+Week: 14 (conference championship week, Dec. 4-5, plus Army-Navy Dec. 12); inputs built 2026-12-01 09:19 ET.
+Injury Wire: 9 items, 8 teams (2 holding QB items); top movers North Dakota State QB Nathan Hayes (oblique) uncertain for New Mexico, North Texas QB Tayven Jackson (collarbone) still undecided for UTSA.
+Research Assistant: 14 teams with rating-watch items; 8 gap games (1 explained, 4 partly, 3 unexplained)
+Full run (wire from Nov 30, notes from 2:22 AM): new Hayes QB hold, Liberty WR Makai Jackson, Utah Parker 'full go', Texas cluster (Simmons/Goosby/Smothers), Toney 'a go'; all 22 watch teams re-verified.
