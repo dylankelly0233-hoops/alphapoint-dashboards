@@ -161,8 +161,8 @@ def injury_points(sport, gid, team, wire_items=None):
     to judge (Dylan, 2026-11-30, 'numbers only').
       CBB / NBA: out / doubtful Injury Wire items' 'counted tonight' values (cbb_players / nba player values).
       NFL: non-QB starters (60%+ snaps) newly Out / Doubtful / IR / suspended on this week's official report (status
-           new this week), at the measured market move for the position (nfl_player_values.json: a floor). QB
-           changes are already inside our line, so they are not counted again.
+           new this week), at the measured market move for the position (nfl_player_values.json: a floor), plus a
+           backup QB at our proposed adjustment (NFL_QB), which is not in our line.
     """
     if sport == 'nfl':
         d, vals = _nfl_inj()
@@ -245,6 +245,74 @@ def if_out_game(sport, gid, home, away, ours, wire_items=None):
     return rows
 
 
+NFL_RECENT = {}     # team -> nfl_recent() list, set by nfl_dashboard for this build
+
+
+def nfl_recent(full, season, n=3):
+    """
+    Who played in each team's last n games, against who is healthy now (Dylan, 2026-11-30: our ratings come from
+    results, so a game played without a starter moves the rating as if the team were whole; research only, the line
+    is not changed). Per team, newest first:
+      {'week', 'date', 'opponent', 'home', 'result' ('L 10-35'), 'qb' (most QB snaps), 'missing_starters':
+       [{'player', 'pos', 'status_now'}] (regular starters with no snaps that game), 'rating_change' (our rating, last
+       snapshot before the game -> first after, when both exist)}
+    Regular starter: 60%+ of offense or defense snaps in at least half of his games for the team, 4+ games, and he
+    played for the team in one of the 3 weeks before. status_now: his line on this week's official report, else
+    'not on this week's injury report'.
+    """
+    try:
+        import injury_wire
+        snaps = injury_wire._nfl_snaps(season)
+    except Exception:
+        return {}
+    if snaps is None or snaps.empty:
+        return {}
+    s = snaps.copy()
+    s['share'] = s[['offense_pct', 'defense_pct']].max(axis=1)
+    report = (_nfl_inj()[0] or {}).get('teams') or {}
+    if 'nfl' not in _RHIST:
+        rating_change('nfl', '_')        # loads the history
+    hist = _RHIST.get('nfl')
+    done = full[full['home_score'].notna() & (full.get('game_type', 'REG') == 'REG')] if 'home_score' in full else full.iloc[0:0]
+    out = {}
+    for team in sorted(set(done['home_team']) | set(done['away_team'])):
+        ts = s[s['team'] == team]
+        if ts.empty:
+            continue
+        g = ts.groupby('player').agg(games=('week', 'nunique'), starts=('share', lambda x: int((x >= 0.6).sum())),
+                                     pos=('position', 'last'))
+        regulars = g[(g['games'] >= 4) & (g['starts'] * 2 >= g['games'])]
+        items = [it.get('text', '') for it in ((report.get(team) or {}).get('items') or [])]
+        games = done[(done['home_team'] == team) | (done['away_team'] == team)].sort_values('week').tail(n)
+        rows = []
+        for gm in games.itertuples():
+            home = gm.home_team == team
+            us, them = (gm.home_score, gm.away_score) if home else (gm.away_score, gm.home_score)
+            wk = ts[ts['week'] == gm.week]
+            played = set(wk['player'])
+            before = set(ts[(ts['week'] < gm.week) & (ts['week'] >= gm.week - 3)]['player'])
+            qbs = wk[wk['position'] == 'QB'].sort_values('offense_snaps', ascending=False)
+            miss = []
+            for p, r in regulars.iterrows():
+                if p in played or p not in before:
+                    continue
+                st = next((t for t in items if p in t), "not on this week's injury report")
+                miss.append({'player': p, 'pos': r['pos'], 'status_now': st, '_qb': r['pos'] != 'QB'})
+            miss = [{k: v for k, v in m.items() if k != '_qb'} for m in sorted(miss, key=lambda m: m['_qb'])][:5]
+            rc = None
+            if hist is not None:
+                th = hist[hist['team'] == team]
+                b, a = th[th['date'] < str(gm.gameday)], th[th['date'] > str(gm.gameday)]
+                if len(b) and len(a):
+                    rc = round(float(a.iloc[0]['rating']) - float(b.iloc[-1]['rating']), 1)
+            rows.append({'week': int(gm.week), 'date': str(gm.gameday), 'opponent': gm.away_team if home else gm.home_team,
+                         'home': bool(home), 'result': f"{'W' if us > them else 'L' if us < them else 'T'} {int(us)}-{int(them)}",
+                         'qb': qbs.iloc[0]['player'] if len(qbs) else None, 'missing_starters': miss,
+                         'rating_change': rc})
+        out[team] = rows[::-1]
+    return out
+
+
 _RHIST = {}
 
 
@@ -308,6 +376,8 @@ def write_candidates(sport, games, wire_path=None, wire=None, sharp=None):
                     'sources': {k: _r(sport, v) for k, v in (g.get('sources') or {}).items() if v == v},
                     'injury_wire': {t: [_inj_text(i) for i in wire.get(t, [])] for t in (g['home'], g['away'])},
                     'history': {g['home_name']: history(sport, g['home'], gap), g['away_name']: history(sport, g['away'], -gap)}})
+        if sport == 'nfl' and NFL_RECENT:      # who played in the last games vs who is healthy now (research only)
+            rec['recent_games'] = {nm: NFL_RECENT.get(t) or [] for t, nm in ((g['home'], g['home_name']), (g['away'], g['away_name']))}
         rc = {nm: rating_change(sport, t) for t, nm in ((g['home'], g['home_name']), (g['away'], g['away_name']))}
         rc = {nm: v for nm, v in rc.items() if v}
         if rc:      # so a note can say 'our Chargers rating fell 2.2 pts after the 35-10 loss' (Dylan, 2026-11-30)

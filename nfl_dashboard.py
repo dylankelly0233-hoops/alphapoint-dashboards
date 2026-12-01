@@ -751,6 +751,7 @@ def main():
     power, scale_info = build_own_ratings(nflm.team_ratings(vm.SEASON, pre_wire.get('items')))
     qb_info = nflm.qb_table(vm.SEASON, pre_wire.get('items'))       # who starts at QB and our proposed adjustment (cards)
     gr.NFL_QB = qb_info                                              # injury numbers count it like other absences
+    gr.NFL_RECENT = gr.nfl_recent(full, vm.SEASON)                   # who played lately vs who is healthy now (research)
     for src, names in scale_info['unmatched'].items():
         print(f'  ! {src} names not matched: {", ".join(names)}')
     missing = power.loc[power['composite'].isna(), 'abbr'].tolist()

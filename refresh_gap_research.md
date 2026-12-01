@@ -73,6 +73,20 @@ sense on its own.
 - **One idea per sentence, one hedge at most** ("likely", not "may possibly perhaps"). Points to one decimal at most.
 - **Don't overclaim.** Say "could explain part of" unless the numbers show it covers the whole gap.
 
+**Who played vs who plays now (NFL, Dylan, 2026-11-30; research only, our line is not changed).** Our ratings come from
+results, so a game played without a starter moves the rating as if the team were whole. Candidates carry
+`recent_games` per team (last 3 games, newest first): result, opponent, `qb` (who started), `missing_starters` (regular
+starters who didn't play, each with `status_now` from this week's report) and `rating_change` (how far that game moved
+our rating, when known). For every game you research and every watch team, check:
+- Did a recent result come with a different lineup than this week's (a backup QB, two linemen out, a star back now)?
+  Then that result is a poor guide to this week's team: say so, and say which way it pushes our rating.
+- **Lead with the explanation, then the number** (Dylan: the explanation is more powerful and easier to understand).
+  Good: "The Chargers lost 35-10 to New England with Uiagalelei at QB while Herbert was out; that loss dropped our
+  rating 2.2 pts. If Herbert is back, we are likely too low on the Chargers."
+  Not: "Rating change −2.2 in Week 12 (QB DJ Uiagalelei)."
+- `status_now` is the official report as of the build; check the latest news before saying who plays. A starter "not on
+  this week's injury report" may also have been released or traded: verify before calling him healthy.
+
 ## 1. Rating watch (every team in `watch_teams`)
 Our ratings (our own models) are built from **past results**. Since 2026-11-24 only NFL and college basketball are published, and they no longer use TeamRankings, nfelo, Sagarin, Torvik, SP+ or Haslametrics: never name those sources in a note. They go wrong when the team that played those games is not the team taking the field now. For each team, look back over this week and the previous 4-6 weeks (whole season for long absences) and list anything that makes the past results a poor guide to the team today:
 - **A key player missed games and is back** (ratings built through his absence: `too_low`). Say how many games he missed and when he returned.
