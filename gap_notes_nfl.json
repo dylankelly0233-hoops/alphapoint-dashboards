@@ -1,6 +1,6 @@
 {
  "sport": "nfl",
- "generated": "2026-11-30T17:39:22-05:00",
+ "generated": "2026-11-30T22:03:58-05:00",
  "teams": {
   "ARI": {
    "checked": "2026-11-30T17:39:22-05:00",
@@ -542,7 +542,7 @@
    "swings": {
     "KC": "Kansas City played Buffalo close in the 13-10 Thanksgiving loss, and the market moved this line 3 pts toward the Chiefs (Rams -1.5 to Chiefs -1.5) on the Rams' injury news, more than our ratings did."
    },
-   "why": "The market has the Chiefs \u22122.5; our line has the Rams \u22120.5. The Rams are without WRs Nacua and Adams and LG Murray, and Chiefs RB Walker practiced fully.",
+   "why": "The market has the Chiefs −2.5; our line has the Rams −0.5. The Rams are without WRs Nacua and Adams and LG Murray, and Chiefs RB Walker practiced fully.",
    "numbers": {
     "injury_pts": {
      "Los Angeles Rams": 1.1
@@ -563,7 +563,7 @@
    ]
   },
   "2026_13_DET_ATL": {
-   "checked": "2026-11-30T17:39:22-05:00",
+   "checked": "2026-11-30T22:03:58-05:00",
    "verdict": "partly",
    "summary": "The market is 2.5 pts lower on Detroit than we are; the Lions' defense has lost Hutchinson, Campbell and Gill-Howard and gave up 39 to Chicago on Thanksgiving.",
    "reasons": [
@@ -586,6 +586,22 @@
    "verified_numbers": [
     "39-35",
     "28-14"
+   ],
+   "why": "The market likes Detroit 1.4 pts less than our line, even though Detroit's defense has lost Hutchinson, Campbell and Gill-Howard.",
+   "numbers": {
+    "gap_left": 1.4
+   },
+   "sources": [
+    {
+     "source": "NFL.com",
+     "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-wednesday-nov-25",
+     "date": "2026-11-25"
+    },
+    {
+     "source": "NFL injury report",
+     "url": "https://www.nfl.com/injuries/",
+     "date": "2026-11-30"
+    }
    ]
   },
   "2026_13_JAX_CHI": {

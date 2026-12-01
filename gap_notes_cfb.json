@@ -1,6 +1,6 @@
 {
  "sport": "cfb",
- "generated": "2026-11-30T09:38:03-05:00",
+ "generated": "2026-11-30T22:03:58-05:00",
  "teams": {
   "San José State": {
    "checked": "2026-11-26T09:42:42-05:00",
@@ -1529,12 +1529,16 @@
    "checked": "2026-11-26T09:41:56-05:00"
   },
   "401869542": {
-   "checked": "2026-11-30T08:42:13-05:00",
+   "checked": "2026-11-30T22:03:58-05:00",
    "verdict": "unexplained",
    "summary": "The market is 3.6 pts lower on Boise State than we are; no injury or lineup news found that explains it.",
    "reasons": [],
    "swings": {
     "San Diego State": "Our gap on SDSU moved 7.7 pts since its last game: it lost 20-14 at Washington State on 11/28 while Boise State beat Colorado State 49-28; no injury news found."
+   },
+   "why": "No injury or lineup news found for either team; the 2.1-pt gap on Boise State is unaccounted for.",
+   "numbers": {
+    "gap_left": 2.1
    }
   },
   "401862838": {
@@ -1658,7 +1662,7 @@
    "swings": {}
   },
   "401858318": {
-   "checked": "2026-11-30T09:38:03-05:00",
+   "checked": "2026-11-30T22:03:58-05:00",
    "verdict": "partly",
    "summary": "The market leans Miami on two real changes, Malachi Toney's return and Ty Clark's season-ending injury, but they cover only part of our 6.6-point gap; the rest is how highly we rate Wake Forest's blowout wins.",
    "reasons": [
@@ -1691,7 +1695,28 @@
    ],
    "swings": {
     "Miami": "Last game (45-11 over Boston College) we were 4.8 pts higher on Miami; now the opponent is Wake Forest, which we rate far above the market, and the market adds Malachi Toney's return (Nov. 28)."
-   }
+   },
+   "why": "Miami's Toney returning and Wake Forest's Clark being out explain part of the 7-pt gap; the rest is our high rating of Wake's blowouts.",
+   "numbers": {
+    "gap_left": 3.5
+   },
+   "sources": [
+    {
+     "source": "Bleacher Report",
+     "url": "https://bleacherreport.com/articles/25538586-malachi-toney-injury-update-latest-miami-wrs-status-acc-title-game-revealed-hc-cristobal",
+     "date": "2026-11-28"
+    },
+    {
+     "source": "CBS Sports",
+     "url": "https://www.cbssports.com/college-football/news/ty-clark-injury-wake-forest-college-football-playoff-hopes/",
+     "date": "2026-11-23"
+    },
+    {
+     "source": "ESPN schedule",
+     "url": "https://www.espn.com/college-football/team/schedule/_/id/154",
+     "date": "2026-11-28"
+    }
+   ]
   },
   "401856757": {
    "checked": "2026-11-26T09:41:56-05:00",
@@ -2387,7 +2412,7 @@
    "checked": "2026-11-25T09:44:43-05:00"
   },
   "401869535": {
-   "checked": "2026-11-29T08:46:46-05:00",
+   "checked": "2026-11-30T22:03:58-05:00",
    "verdict": "unexplained",
    "summary": "Nothing found to explain the market's smaller Liberty number: both starting QBs are healthy and no injuries are reported; we have been higher than the market on Liberty in both of its last two games.",
    "reasons": [
@@ -2410,10 +2435,26 @@
    ],
    "swings": {
     "Jacksonville State": "Nothing found on Jacksonville State: the swing comes from its opponent, as we rate Liberty well above the market (10.6 pts higher at Missouri State on Nov. 28), while the Gamecocks' 28-14 win at Delaware was routine."
-   }
+   },
+   "why": "Nothing found: both quarterbacks are healthy, so ~8.8 pts of the gap to the market's Liberty -13 is unaccounted for.",
+   "numbers": {
+    "gap_left": 8.8
+   },
+   "sources": [
+    {
+     "source": "ABC News (AP)",
+     "url": "https://abcnews.com/Sports/wireStory/creel-leads-jacksonville-state-delaware-28-14-conference-138506555",
+     "date": "2026-11-28"
+    },
+    {
+     "source": "SportsBettingDime",
+     "url": "https://www.sportsbettingdime.com/news/college-football/jacksonville-state-vs-liberty-opening-odds-cusa-championship-2026/",
+     "date": "2026-11-28"
+    }
+   ]
   },
   "401869532": {
-   "checked": "2026-11-30T09:38:03-05:00",
+   "checked": "2026-11-30T22:03:58-05:00",
    "verdict": "explained",
    "summary": "The market prices North Texas without QB Tayven Jackson (out the last 2 games, status to be determined) and with WR-turned-QB James Tyre; our rating is mostly built on Jackson's starts.",
    "reasons": [
@@ -2438,10 +2479,26 @@
    ],
    "swings": {
     "UTSA": "Nothing changed on UTSA's side (28-22 over Tulsa, Nov. 27); the swing comes from North Texas, which the market prices without QB Tayven Jackson while our rating still mostly reflects his starts."
-   }
+   },
+   "why": "The market prices North Texas without QB Tayven Jackson (status undecided); our line is higher on North Texas, built on his starts.",
+   "numbers": {
+    "gap_left": 0.0
+   },
+   "sources": [
+    {
+     "source": "Denton Record-Chronicle (via KTEN)",
+     "url": "https://www.kten.com/news/state/dominant-defensive-performances-gives-unt-spot-in-american-title-game-rematch-with-utsa/article_b9c08e85-2bbd-5f84-b51b-95993530904e.html",
+     "date": "2026-11-28"
+    },
+    {
+     "source": "San Antonio Express-News (via Yahoo Sports)",
+     "url": "https://sports.yahoo.com/college-football/articles/utsa-draws-north-texas-american-014016953.html",
+     "date": "2026-11-29"
+    }
+   ]
   },
   "401869545": {
-   "checked": "2026-11-30T09:38:03-05:00",
+   "checked": "2026-11-30T22:03:58-05:00",
    "verdict": "unexplained",
    "summary": "Nothing found that justifies Georgia only -9.5: Texas is missing edge Colin Simmons and others, and Georgia's RB Nate Frazier (ankle) is uncertain, but that is small next to our 4-point gap.",
    "reasons": [
@@ -2471,10 +2528,31 @@
     "63-0",
     "16-6",
     "two"
+   ],
+   "why": "Neutral site and small injuries on both sides explain little; ~3.3 pts of the gap on Georgia is unaccounted for.",
+   "numbers": {
+    "gap_left": 3.3
+   },
+   "sources": [
+    {
+     "source": "ESPN",
+     "url": "https://www.espn.com/college-football/game/_/gameId/401869545",
+     "date": "2026-11-29"
+    },
+    {
+     "source": "SB Nation via Yahoo Sports",
+     "url": "https://sports.yahoo.com/college-football/articles/no-3-texas-clinches-sec-043121644.html",
+     "date": "2026-11-28"
+    },
+    {
+     "source": "Sports Illustrated",
+     "url": "https://www.si.com/college/georgia/georgia-football-waits-on-answers-to-injury-questions-on-nate-frazier-drew-bobo-01m8mzgmd095",
+     "date": "2026-11-30"
+    }
    ]
   },
   "401869534": {
-   "checked": "2026-11-30T09:38:03-05:00",
+   "checked": "2026-11-30T22:03:58-05:00",
    "verdict": "partly",
    "summary": "The Big Ten title game is in Indianapolis, near Bloomington, UCLA's QB is playing hurt after a 45-10 loss to USC and Indiana has Josh Hoover back; that covers part of a very large gap.",
    "reasons": [
@@ -2517,10 +2595,21 @@
    "verified_numbers": [
     "45-10",
     "41-14"
+   ],
+   "why": "Indianapolis is near Indiana's campus, UCLA's QB is hurt and Hoover is back for Indiana: part of an 8.5-pt gap.",
+   "numbers": {
+    "gap_left": 4.5
+   },
+   "sources": [
+    {
+     "source": "CBS Sports",
+     "url": "https://www.cbssports.com/college-football/news/2026-big-ten-championship-game-indiana-ucla/",
+     "date": "2026-11-29"
+    }
    ]
   },
   "401869546": {
-   "checked": "2026-11-29T13:44:22-05:00",
+   "checked": "2026-11-30T22:03:58-05:00",
    "verdict": "unexplained",
    "summary": "A Sun Belt title rematch six days after Georgia Southern beat Louisiana Tech 41-3 at home; no injury news found, and the market's smaller number looks like a rematch discount rather than news.",
    "reasons": [
@@ -2539,10 +2628,26 @@
    ],
    "verified_numbers": [
     "41-3"
+   ],
+   "why": "Looks like a rematch discount: Georgia Southern won 41-3 six days ago, yet the market has it only -2.5; ~6 pts unaccounted for.",
+   "numbers": {
+    "gap_left": 6.0
+   },
+   "sources": [
+    {
+     "source": "ESPN recap",
+     "url": "https://www.espn.com/college-football/recap/_/gameId/401869954",
+     "date": "2026-11-28"
+    },
+    {
+     "source": "Sun Belt Conference",
+     "url": "https://sunbeltsports.org/news/2026/11/29/georgia-southern-punches-ticket-to-championship-game-clinches-hosting-rights-in-sun-belt-football-week-13-play.aspx",
+     "date": "2026-11-29"
+    }
    ]
   },
   "401869536": {
-   "checked": "2026-11-29T13:44:22-05:00",
+   "checked": "2026-11-30T22:03:58-05:00",
    "verdict": "unexplained",
    "summary": "Nothing found to explain the market's smaller Toledo number for the MAC title game at Ford Field; no injury news for either team.",
    "reasons": [
@@ -2558,15 +2663,30 @@
     "17-9",
     "10-2",
     "9-3"
+   ],
+   "why": "No injury news for either team: the 3.1-pt gap on Toledo in the MAC title game is unaccounted for.",
+   "numbers": {
+    "gap_left": 3.1
+   },
+   "sources": [
+    {
+     "source": "ESPN",
+     "url": "https://www.espn.com/college-football/team/schedule/_/id/2649",
+     "date": "2026-11-28"
+    }
    ]
   },
   "401874049": {
-   "checked": "2026-11-29T20:40:57-05:00",
+   "checked": "2026-11-30T22:03:58-05:00",
    "verdict": "unexplained",
    "summary": "Nothing found that justifies New Mexico -6.5 against our -15; no injury news turned up, and the line has not moved from its opener.",
    "reasons": [],
    "swings": {
     "North Dakota State": "Nothing found: the market moved on North Dakota State without a clear reason (New Mexico beat them 21-16 on Oct 24)."
+   },
+   "why": "Nothing found to justify New Mexico -7.5 when our line says -14.8; ~7.3 pts unaccounted for.",
+   "numbers": {
+    "gap_left": 7.3
    }
   }
  }
