@@ -2,7 +2,7 @@
 gap_todo.py — AlphaPoint Sports: what the Research Assistant still owes, right now (Dylan, 2026-11-22: "for a real
 website we need to not have a day lag at any given point").
 
-Read by the hourly catch-up cloud run (refresh_catchup.md) and by gap_health.py. For each sport it compares the latest
+Read by the catch-up cloud run (refresh_catchup.md), ra_trigger.py (fires that run when there is work) and gap_health.py. For each sport it compares the latest
 candidates (gap_candidates_{sport}.json, from the hourly build) with the latest notes (gap_notes_{sport}.json) and lists:
   gaps    flagged gap games (gap_flag) with no verdict yet, kicking off within the sport's window
   swings  swings_to_explain entries with no sentence yet, same window
