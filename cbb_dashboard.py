@@ -758,6 +758,8 @@ def generate_html(power, metrics, days, info):
     ex.write_spots('cbb', spots)
     ex.log_projections('cbb', plog)
     now = pd.Timestamp.now(tz='America/New_York')
+    gr.CBB_RECENT = gr.cbb_recent(sorted({t for p in plog if pd.Timestamp(p['kickoff']) > now and p['game_id'] in ra_scope
+                                          for t in (p['home'], p['away'])}), info['wire'].get('items'))
     gr.write_candidates('cbb', [{'gid': str(p['game_id']), 'kick': p['kickoff'], 'home': p['home'], 'away': p['away'],
                                  'home_name': p['home'], 'away_name': p['away'], 'ours': p['ours'], 'market': p['market'],
                                  'opened': p.get('opened'),

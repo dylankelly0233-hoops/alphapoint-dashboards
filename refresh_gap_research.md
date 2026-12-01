@@ -86,6 +86,13 @@ our rating, when known). For every game you research and every watch team, check
   Not: "Rating change −2.2 in Week 12 (QB DJ Uiagalelei)."
 - `status_now` is the official report as of the build; check the latest news before saying who plays. A starter "not on
   this week's injury report" may also have been released or traded: verify before calling him healthy.
+- **College basketball** (same idea, 2026-11-30): `recent_games` per team has each of the last 3 games' result,
+  `missing_regulars` (players averaging 20+ minutes who didn't play, with `mpg`, `value` = points per game the team
+  loses without him, an estimate, and `status_now` from the Injury Wire) and `rating_change`. Many teams play 2-3 times a
+  week, so one game without a starter moves the rating less, but several in a row add up: say how many games he
+  missed. "Not on the Injury Wire" means we have no news, not that he is healthy: check before saying he plays.
+  Example: "Syracuse beat UAlbany without Garwey Dual (24 minutes a game); if he is back, Syracuse is a bit stronger
+  than its recent results."
 
 ## 1. Rating watch (every team in `watch_teams`)
 Our ratings (our own models) are built from **past results**. Since 2026-11-24 only NFL and college basketball are published, and they no longer use TeamRankings, nfelo, Sagarin, Torvik, SP+ or Haslametrics: never name those sources in a note. They go wrong when the team that played those games is not the team taking the field now. For each team, look back over this week and the previous 4-6 weeks (whole season for long absences) and list anything that makes the past results a poor guide to the team today:

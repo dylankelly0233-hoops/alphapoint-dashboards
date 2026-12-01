@@ -313,6 +313,115 @@ def nfl_recent(full, season, n=3):
     return out
 
 
+CBB_RECENT = {}     # team -> cbb_recent() list, set by cbb_dashboard for this build
+
+
+def _game_rating_change(sport, team, date):
+    """Our rating, last snapshot before `date` -> first snapshot after it (points), or None."""
+    if sport not in _RHIST:
+        rating_change(sport, '_')        # loads the history
+    h = _RHIST.get(sport)
+    if h is None:
+        return None
+    th = h[h['team'] == str(team)]
+    b, a = th[th['date'] < str(date)], th[th['date'] > str(date)]
+    return round(float(a.iloc[0]['rating']) - float(b.iloc[-1]['rating']), 1) if len(b) and len(a) else None
+
+
+def _cbb_player_games(season, days=12, max_age_h=6):
+    """
+    Who played in every D1 game over the last `days` days (collegebasketballdata /games/players), cached in
+    cbbv_playergames_{season}.csv: date, game_id, team, opponent, home, pts, player, minutes, starter. Incremental and
+    light on the API (Dylan: mind the call limit): only the days since the cache's last date (minus one, for late box
+    scores) are fetched, 3 days per call, and not more than every max_age_h hours.
+    """
+    import cbb_value_metrics as vm
+    path = f'cbbv_playergames_{season}.csv'
+    old = pd.read_csv(path, dtype={'date': str}) if os.path.exists(path) else pd.DataFrame()
+    fresh = os.path.exists(path) and (datetime.now().timestamp() - os.path.getmtime(path)) / 3600 < max_age_h
+    today = pd.Timestamp.now(tz='America/New_York').normalize().tz_localize(None)
+    start = today - pd.Timedelta(days=days)
+    if not fresh:
+        if len(old):
+            start = max(start, pd.Timestamp(old['date'].max()) - pd.Timedelta(days=1))
+        rows, d = [], start
+        while d <= today:
+            e = min(d + pd.Timedelta(days=2), today)
+            try:
+                got = vm.cbbd_get('/games/players', {'season': season, 'startDateRange': d.strftime('%Y-%m-%d'),
+                                                     'endDateRange': e.strftime('%Y-%m-%d')}) or []
+            except Exception as ex:
+                print(f'  ! player game stats unavailable: {ex}')
+                got = []
+            for tg in got:
+                for p in tg.get('players') or []:
+                    sd = pd.Timestamp(tg.get('startDate'))
+                    sd = sd.tz_convert('America/New_York') if sd.tzinfo else sd
+                    rows.append({'date': sd.strftime('%Y-%m-%d'), 'game_id': tg.get('gameId'),
+                                 'team': tg.get('team'), 'opponent': tg.get('opponent'), 'home': bool(tg.get('isHome')),
+                                 'player': p.get('name'), 'minutes': p.get('minutes') or 0, 'starter': bool(p.get('starter'))})
+            d = e + pd.Timedelta(days=1)
+        new = pd.DataFrame(rows)
+        if len(new):
+            keep = old[~old['game_id'].isin(new['game_id'])] if len(old) else old
+            old = pd.concat([keep, new], ignore_index=True)
+            old = old[old['date'] >= (today - pd.Timedelta(days=days + 7)).strftime('%Y-%m-%d')]
+            old.to_csv(path, index=False)
+        elif os.path.exists(path):
+            os.utime(path)               # nothing new: don't ask again for max_age_h hours
+    return old
+
+
+def cbb_recent(teams, wire_items=None, n=3, min_mpg=20.0):
+    """
+    CBB version of nfl_recent (Dylan, 2026-11-30; research only): per team, its last n games, newest first:
+      {'date', 'opponent', 'home', 'result', 'missing_regulars': [{'player', 'mpg', 'value', 'status_now'}],
+       'rating_change'}
+    Regular: averages min_mpg+ minutes this season. Missing: a regular with no minutes in that game. value: points per
+    game the team loses without him (cbb_players, an estimate). status_now: his Injury Wire item, else
+    'not on the Injury Wire'.
+    """
+    try:
+        import cbb_value_metrics as vm
+        import cbb_players as cp
+        pg = _cbb_player_games(vm.SEASON)
+        vals = cp.player_values()
+    except Exception as ex:
+        print(f'  ! recent lineups unavailable: {ex}')
+        return {}
+    if pg is None or pg.empty:
+        return {}
+    try:
+        box = pd.read_csv(f'cbbv_box2_{vm.SEASON}.csv', usecols=['game_id', 'team', 'pts', 'opp_pts'])
+        score = {(r.game_id, r.team): (int(r.pts), int(r.opp_pts)) for r in box.itertuples()}
+    except (OSError, ValueError):
+        score = {}
+    out = {}
+    for team in teams:
+        tg = pg[pg['team'] == team]
+        if tg.empty:
+            continue
+        regs = vals[(vals['team'] == team) & (vals['mpg'] >= min_mpg)]
+        items = (wire_items or {}).get(team) or []
+        games = tg.drop_duplicates('game_id').sort_values('date').tail(n)
+        rows = []
+        for gm in games.itertuples():
+            played = set(cp._norm(p) for p in tg[(tg['game_id'] == gm.game_id) & (tg['minutes'] > 0)]['player'])
+            miss = []
+            for r in regs.sort_values('value', ascending=False).itertuples():
+                if r.key in played:
+                    continue
+                it = next((i for i in items if cp._norm(i.get('player', '')) == r.key or r.name in i.get('text', '')), None)
+                miss.append({'player': r.name, 'mpg': float(r.mpg), 'value': float(r.value),
+                             'status_now': it.get('text') if it else 'not on the Injury Wire'})
+            sc = score.get((gm.game_id, team))
+            rows.append({'date': gm.date, 'opponent': gm.opponent, 'home': bool(gm.home),
+                         'result': f"{'W' if sc[0] > sc[1] else 'L'} {sc[0]}-{sc[1]}" if sc else None,
+                         'missing_regulars': miss[:4], 'rating_change': _game_rating_change('cbb', team, gm.date)})
+        out[team] = rows[::-1]
+    return out
+
+
 _RHIST = {}
 
 
@@ -376,8 +485,9 @@ def write_candidates(sport, games, wire_path=None, wire=None, sharp=None):
                     'sources': {k: _r(sport, v) for k, v in (g.get('sources') or {}).items() if v == v},
                     'injury_wire': {t: [_inj_text(i) for i in wire.get(t, [])] for t in (g['home'], g['away'])},
                     'history': {g['home_name']: history(sport, g['home'], gap), g['away_name']: history(sport, g['away'], -gap)}})
-        if sport == 'nfl' and NFL_RECENT:      # who played in the last games vs who is healthy now (research only)
-            rec['recent_games'] = {nm: NFL_RECENT.get(t) or [] for t, nm in ((g['home'], g['home_name']), (g['away'], g['away_name']))}
+        recent = {'nfl': NFL_RECENT, 'cbb': CBB_RECENT}.get(sport)
+        if recent:      # who played in the last games vs who is healthy now (research only)
+            rec['recent_games'] = {nm: recent.get(t) or [] for t, nm in ((g['home'], g['home_name']), (g['away'], g['away_name']))}
         rc = {nm: rating_change(sport, t) for t, nm in ((g['home'], g['home_name']), (g['away'], g['away_name']))}
         rc = {nm: v for nm, v in rc.items() if v}
         if rc:      # so a note can say 'our Chargers rating fell 2.2 pts after the 35-10 loss' (Dylan, 2026-11-30)
