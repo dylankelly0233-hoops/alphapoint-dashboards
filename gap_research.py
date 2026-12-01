@@ -700,7 +700,7 @@ def blurb(sport, gid, ours, market, completed=False):
         return ''
     n = (notes(sport).get('games') or {}).get(str(gid)) or {}
     v = n.get('verdict')
-    why = n.get('why') or ((n.get('reasons') or [{}])[0].get('text') or '')
+    why = n.get('why') or n.get('summary') or ((n.get('reasons') or [{}])[0].get('text') or '')
     big = market is not None and market == market and abs(ours - market) >= GAP_MIN[sport]
     # no verdict badge on the card front (Dylan, 2026-11-30: 'Partly' means little to a new reader; the sentence says
     # it). The verdict stays in Full details, spelled out ('Partly explained').

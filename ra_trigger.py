@@ -60,6 +60,8 @@ def items(cand_dir='.'):
             out[f"audit:{sp}:{a['where']}"] = 'audit'
         for g in t['final']:
             out[f"final:{sp}:{g['gid']}"] = 'final'
+        for g in t.get('nowhy') or []:
+            out[f"nowhy:{sp}:{g['gid']}"] = 'nowhy'
     return out
 
 

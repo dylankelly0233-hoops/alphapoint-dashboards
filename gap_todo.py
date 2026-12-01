@@ -66,6 +66,9 @@ def todo(sport, cand_dir='.', now=None):
     win = WINDOW_H.get(sport, 36)
     gaps = [g for g in games.values() if g.get('gap_flag') and upcoming(g, win)
             and not (notes.get(str(g['gid'])) or {}).get('verdict')]
+    # researched but no one-line 'why' for the card (Dylan, 2026-11-30: a card showed a news line instead of an answer)
+    nowhy = [g for g in games.values() if upcoming(g, win) and (notes.get(str(g['gid'])) or {}).get('verdict')
+             and not (notes.get(str(g['gid'])) or {}).get('why')]
     swings = []
     for s in c.get('swings_to_explain') or []:
         g = games.get(str(s['gid']))
@@ -112,6 +115,7 @@ def todo(sport, cand_dir='.', now=None):
             audit.append({'where': f.get('where'), 'issues': f.get('issues'), 'text': f.get('text')})
     return {'audit': audit, 'gaps': [{'gid': g['gid'], 'game': f"{g.get('away')} @ {g.get('home')}", 'kick': g.get('kick'),
                       'gap': g.get('gap')} for g in sorted(gaps, key=lambda g: -abs(g.get('gap') or 0))],
+            'nowhy': [{'gid': g['gid'], 'game': f"{g.get('away')} @ {g.get('home')}", 'kick': g.get('kick')} for g in nowhy],
             'swings': swings, 'stale': sorted({t for t in stale if t}), 'final': final, 'notes_age_h': age}
 
 
@@ -123,11 +127,12 @@ if __name__ == '__main__':
     else:
         any_ = False
         for sp, t in out.items():
-            if t['gaps'] or t['swings'] or t['stale'] or t['final'] or t['audit']:
+            if t['gaps'] or t['swings'] or t['stale'] or t['final'] or t['audit'] or t['nowhy']:
                 any_ = True
                 print(f"{sp.upper()}: {len(t['gaps'])} gap games to research, {len(t['swings'])} swings to explain, "
                       f"{len(t['stale'])} teams playing within {STALE_SOON}h with notes older than {STALE_H}h, "
-                      f"{len(t['final'])} games due their pre-game check, {len(t['audit'])} fact-check flags")
+                      f"{len(t['final'])} games due their pre-game check, {len(t['audit'])} fact-check flags, "
+                      f"{len(t['nowhy'])} researched games with no one-line why")
                 for g in t['gaps']:
                     print(f"  gap    {g['gid']}  {g['game']}  {g['kick']}  gap {g['gap']}")
                 for s in t['swings']:
@@ -136,6 +141,8 @@ if __name__ == '__main__':
                     print('  stale  ' + ', '.join(t['stale']))
                 for a in t['audit']:
                     print(f"  audit  {a['where']}  {'; '.join(a['issues'] or [])}")
+                for g in t['nowhy']:
+                    print(f"  nowhy  {g['gid']}  {g['game']}  {g['kick']}")
                 for g in t['final']:
                     print(f"  final  {g['gid']}  {g['game']}  {g['kick']}  last verified {g['last_verified']}")
         if not any_:

@@ -21,7 +21,11 @@ If it prints `NOTHING TO DO`, finish with the single line `Catch-up: nothing new
 ## 2. Research only those items
 For each sport with work, read `refresh_gap_research.md` (the rules, sources, verdicts and JSON format) and the
 sport's current `injury_wire_{sport}.json`, then use `/tmp/in/gap_candidates_{sport}.json` for each game's details:
-- **gap**: write the game's `verdict`, `summary`, `reasons` (and `returning`) exactly as the runbook describes.
+- **gap**: write the game's `verdict`, one-line `why`, `numbers`, `sources`, `reasons` (and `returning`) in the
+  standard card format the runbook describes (`why` is required: it is the sentence on the card).
+- **nowhy**: the game is researched but has no one-line `why`, so the card shows a detail sentence instead of an
+  answer. Write the `why` from the existing `reasons` (plain-language rules in the runbook; re-check the news only if
+  the reasons look out of date), add `numbers` and `sources` if missing, and stamp `checked`.
 - **swing**: write the one sentence in `games[<gid>].swings[<team>]`.
 - **stale**: re-check those teams' Rating watch for news since the notes were written (scratches, returns, status
   changes); update, add or remove their items.

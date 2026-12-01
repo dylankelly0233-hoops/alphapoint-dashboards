@@ -38,7 +38,8 @@ re-check.
 
 **Standard card format (Dylan, 2026-11-30).** Each researched game shows one tight block: verdict · one-line `why` ·
 the numbers · sources · last verified, with `reasons` folded under "Details". Fill it like this:
-- `why`: one plain line a bettor reads in five seconds (replaces `summary`; older notes with only `summary` still show).
+- `why`: one plain line a bettor reads in five seconds. **Required on every game entry with a verdict** (it is the
+  sentence on the card's front; without it the card falls back to a detail sentence). Replaces `summary`.
   When part of the gap is unexplained, say "~X pts unaccounted for", never "pts left" (Dylan, 2026-11-30).
   **Our line never includes the backup-QB adjustment** (since 2026-11-30 it is shown only as a proposed adjustment).
   A backup QB reaches our line only through the games he played, which are in our ratings. So never write "our line
