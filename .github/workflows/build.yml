@@ -95,6 +95,18 @@ jobs:
           git add line_history_*.csv ratings_history_*.csv projections_*.csv source_history_*.csv golf_log_*.csv totals_first_*.json best_spots_log.csv cbb_prior_*.json nba_prior_*.json
           git diff --cached --quiet || (git commit -m "Update line and rating history [skip ci]" && (git pull --rebase || (git rebase --abort; false)) && git push)
 
+      # Event-driven Research Assistant (2026-11-30): fire the cloud catch-up routine only when gap_todo has new work
+      # (ra_trigger.py has the rules). Its marker rides along to the data branch in the next step. Without the
+      # RA_TRIGGER_TOKEN secret it only logs what it would do.
+      - name: Fire the Research Assistant when it has work
+        continue-on-error: true
+        env:
+          RA_TRIGGER_TOKEN: ${{ secrets.RA_TRIGGER_TOKEN }}
+        run: |
+          mkdir -p /tmp/data
+          (git fetch -q origin data && git show origin/data:ra_fired.json > /tmp/ra_prev.json) 2>/dev/null || echo '{}' > /tmp/ra_prev.json
+          python ra_trigger.py --prev /tmp/ra_prev.json --out /tmp/data/ra_fired.json
+
       # The cloud Research Assistant / Injury Wire runs (Claude routines, 2026-11-21) can't run the dashboards,
       # so publish this build's inputs for them on the 'data' branch: one commit, replaced each build (no history).
       - name: Publish research inputs to the data branch
