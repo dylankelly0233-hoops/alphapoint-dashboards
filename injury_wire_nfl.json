@@ -1,8 +1,44 @@
 {
  "sport": "nfl",
- "week": 12,
- "generated": "2026-11-30T17:39:22-05:00",
+ "week": 13,
+ "generated": "2026-12-01T10:37:57-05:00",
  "movers": [
+  {
+   "team": "LAC",
+   "tag": "QB",
+   "text": "QB Justin Herbert (concussion) missed the 35-10 loss to New England and was still in the concussion protocol Monday, per Jim Harbaugh; DJ Uiagalelei starts again if he doesn't clear.",
+   "source": "RotoWire",
+   "url": "https://www.rotowire.com/football/headlines/justin-herbert-injury-remains-in-concussion-protocol-650710",
+   "date": "2026-11-30",
+   "qb_status": "uncertain"
+  },
+  {
+   "team": "SF",
+   "tag": "QB",
+   "text": "QB Brock Purdy (left ankle sprain) missed Week 12; Shanahan says he may practice Wednesday 'but we're not sure yet.' Mac Jones started the 20-17 win over Seattle.",
+   "source": "49ers Webzone / 4for4",
+   "url": "https://www.4for4.com/news/49ers-qb-brock-purdy-ankle-has-chance-practice-wednesday",
+   "date": "2026-11-30",
+   "qb_status": "uncertain"
+  },
+  {
+   "team": "NO",
+   "tag": "QB",
+   "text": "QB Tyler Shough (right throwing shoulder) had more tests Monday; Kellen Moore said 'we should know in the next day or so.' Spencer Rattler starts vs. Green Bay if Shough can't.",
+   "source": "RotoWire",
+   "url": "https://www.rotowire.com/football/headlines/spencer-rattler-news-will-start-if-shough-cant-play-650697",
+   "date": "2026-11-30",
+   "qb_status": "uncertain"
+  },
+  {
+   "team": "ARI",
+   "tag": "QB",
+   "text": "QB Carson Beck (back spasms, day-to-day) missed Weeks 11-12; LaFleur: Beck starts vs. Philadelphia if available, otherwise Kedon Slovis (not Josh Johnson).",
+   "source": "Arizona Sports",
+   "url": "https://arizonasports.com/nfl/arizona-cardinals/cardinals-to-start-kedon-slovis-at-qb-if-carson-beck-cannot-go",
+   "date": "2026-11-30",
+   "qb_status": "uncertain"
+  },
   {
    "team": "CLE",
    "tag": "QB",
@@ -11,42 +47,6 @@
    "url": "https://www.clevelandbrowns.com/news/deshaun-watson-to-undergo-season-ending-surgery-to-repair-fracture-and-lateral-ligaments",
    "date": "2026-11-30",
    "qb_status": "new_starter"
-  },
-  {
-   "team": "PIT",
-   "tag": "QB",
-   "text": "Pittsburgh benched and then released Aaron Rodgers last week; Mason Rudolph started the 27-5 Black Friday win over Denver and is the starter for Houston.",
-   "source": "CBS Sports",
-   "url": "https://www.cbssports.com/nfl/news/steelers-vs-broncos-live-updates-score-highlights/live/",
-   "date": "2026-11-27",
-   "qb_status": "new_starter"
-  },
-  {
-   "team": "SF",
-   "tag": "QB",
-   "text": "QB Brock Purdy (mid-ankle sprain) missed Week 12; Shanahan said Monday he had a good weekend of rehab and will be reassessed Wednesday for practice. Mac Jones started Week 12.",
-   "source": "ESPN",
-   "url": "https://www.espn.com/nfl/story/_/id/50647675/49ers-optimistic-qb-purdy-return-practice-week",
-   "date": "2026-11-30",
-   "qb_status": "uncertain"
-  },
-  {
-   "team": "ARI",
-   "tag": "QB",
-   "text": "QB Carson Beck (back) missed Weeks 11-12; LaFleur said Monday Beck starts vs. Philadelphia if healthy, and if not Kedon Slovis, not Josh Johnson, will start.",
-   "source": "CBS Sports",
-   "url": "https://www.cbssports.com/fantasy/football/news/cardinals-carson-beck-will-start-in-week-13-if-healthy/",
-   "date": "2026-11-30",
-   "qb_status": "uncertain"
-  },
-  {
-   "team": "NO",
-   "tag": "QB",
-   "text": "QB Tyler Shough (right throwing shoulder) was still being evaluated Monday, per Kellen Moore; Spencer Rattler would start vs. Green Bay if tests find anything worrisome.",
-   "source": "NBC Sports",
-   "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-11-30/moore-saints-still-evaluating-shough-shoulder",
-   "date": "2026-11-30",
-   "qb_status": "uncertain"
   }
  ],
  "teams": {
@@ -76,9 +76,9 @@
    {
     "team": "SF",
     "tag": "QB",
-    "text": "QB Brock Purdy (mid-ankle sprain) missed Week 12; Shanahan said Monday he had a good weekend of rehab and will be reassessed Wednesday for practice. Mac Jones started Week 12.",
-    "source": "ESPN",
-    "url": "https://www.espn.com/nfl/story/_/id/50647675/49ers-optimistic-qb-purdy-return-practice-week",
+    "text": "QB Brock Purdy (left ankle sprain) missed Week 12; Shanahan says he may practice Wednesday 'but we're not sure yet.' Mac Jones started the 20-17 win over Seattle.",
+    "source": "49ers Webzone / 4for4",
+    "url": "https://www.4for4.com/news/49ers-qb-brock-purdy-ankle-has-chance-practice-wednesday",
     "date": "2026-11-30",
     "qb_status": "uncertain"
    },
@@ -95,10 +95,10 @@
    {
     "team": "LAC",
     "tag": "QB",
-    "text": "QB Justin Herbert (concussion) missed the 35-10 loss to New England; his status for Tampa Bay is open. DJ Uiagalelei started Week 12.",
-    "source": "ESPN",
-    "url": "https://www.espn.com/nfl/story/_/id/50615818/qb-dj-uiagalelei-start-chargers-justin-herbert-concussion-protocol",
-    "date": "2026-11-27",
+    "text": "QB Justin Herbert (concussion) missed the 35-10 loss to New England and was still in the concussion protocol Monday, per Jim Harbaugh; DJ Uiagalelei starts again if he doesn't clear.",
+    "source": "RotoWire",
+    "url": "https://www.rotowire.com/football/headlines/justin-herbert-injury-remains-in-concussion-protocol-650710",
+    "date": "2026-11-30",
     "qb_status": "uncertain"
    },
    {
@@ -114,9 +114,9 @@
    {
     "team": "NO",
     "tag": "QB",
-    "text": "QB Tyler Shough (right throwing shoulder) was still being evaluated Monday, per Kellen Moore; Spencer Rattler would start vs. Green Bay if tests find anything worrisome.",
-    "source": "NBC Sports",
-    "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-11-30/moore-saints-still-evaluating-shough-shoulder",
+    "text": "QB Tyler Shough (right throwing shoulder) had more tests Monday; Kellen Moore said 'we should know in the next day or so.' Spencer Rattler starts vs. Green Bay if Shough can't.",
+    "source": "RotoWire",
+    "url": "https://www.rotowire.com/football/headlines/spencer-rattler-news-will-start-if-shough-cant-play-650697",
     "date": "2026-11-30",
     "qb_status": "uncertain"
    },
@@ -133,9 +133,9 @@
    {
     "team": "ARI",
     "tag": "QB",
-    "text": "QB Carson Beck (back) missed Weeks 11-12; LaFleur said Monday Beck starts vs. Philadelphia if healthy, and if not Kedon Slovis, not Josh Johnson, will start.",
-    "source": "CBS Sports",
-    "url": "https://www.cbssports.com/fantasy/football/news/cardinals-carson-beck-will-start-in-week-13-if-healthy/",
+    "text": "QB Carson Beck (back spasms, day-to-day) missed Weeks 11-12; LaFleur: Beck starts vs. Philadelphia if available, otherwise Kedon Slovis (not Josh Johnson).",
+    "source": "Arizona Sports",
+    "url": "https://arizonasports.com/nfl/arizona-cardinals/cardinals-to-start-kedon-slovis-at-qb-if-carson-beck-cannot-go",
     "date": "2026-11-30",
     "qb_status": "uncertain"
    },
@@ -171,7 +171,7 @@
    {
     "team": "CIN",
     "tag": "KEY",
-    "text": "Zac Taylor (Monday) has no concern about QB Joe Burrow (ankle) playing in Cleveland. WR Tee Higgins (hamstring) and G Dalton Risner (knee) could return; Higgins' practice is unsure.",
+    "text": "Zac Taylor has no concern about QB Joe Burrow (minor ankle sprain) playing in Cleveland and will watch him move Wednesday. WR Tee Higgins (hamstring) and G Dalton Risner (knee) could return.",
     "source": "Yahoo Sports",
     "url": "https://sports.yahoo.com/nfl/articles/bengals-could-back-two-key-215313017.html",
     "date": "2026-11-30"
@@ -245,9 +245,9 @@
    {
     "team": "KC",
     "tag": "RETURNING",
-    "text": "RB Kenneth Walker III (groin), out three straight games, was a full participant on Monday's estimated report for the Rams game. RG Trey Smith and WR Jalen Royals (ankles) did not practice.",
-    "source": "Chiefs injury report",
-    "url": "https://www.chiefs.com/news/week-13-injury-report-chiefs-vs-rams-2026",
+    "text": "RB Kenneth Walker III (groin), out three straight games, was a full participant on Monday's estimated report. RG Trey Smith (ankle) did not practice; Hunter Nourzad is the likely fill-in.",
+    "source": "Arrowhead Pride",
+    "url": "https://www.arrowheadpride.com/kansas-city-chiefs-injuries/218025/chiefs-rams-week-13-monday-injury-report-3-chiefs-miss-practice",
     "date": "2026-11-30"
    }
   ],
@@ -255,7 +255,7 @@
    {
     "team": "LA",
     "tag": "CLUSTER",
-    "text": "Receivers: Puka Nacua (MCL surgery) and Davante Adams (no practice window) are out for Kansas City. LG Bill Murray (Achilles) and TE Davis Allen are on IR; TE Tyler Higbee is a Wednesday call.",
+    "text": "Receivers: Puka Nacua (MCL surgery) and Davante Adams (no practice window) are out for Kansas City. LG Bill Murray (Achilles) and TE Davis Allen are on IR.",
     "source": "Rams",
     "url": "https://www.therams.com/news/rams-injury-updates-steve-avila-bill-murray-davis-allen-tyler-higbee-davante-adams-week-13-2026-chiefs",
     "date": "2026-11-28"
@@ -263,10 +263,10 @@
    {
     "team": "LA",
     "tag": "RETURNING",
-    "text": "LG Steve Avila (hamstring), out the last two games, is expected back at practice this week with the hope he plays Thursday, per Sean McVay.",
-    "source": "Rams",
-    "url": "https://www.therams.com/news/rams-injury-updates-steve-avila-bill-murray-davis-allen-tyler-higbee-davante-adams-week-13-2026-chiefs",
-    "date": "2026-11-28"
+    "text": "LG Steve Avila (hamstring), out the last two games, was limited on Monday's estimated report; TE Tyler Higbee (bruised lung) was limited too.",
+    "source": "Yahoo Sports",
+    "url": "https://sports.yahoo.com/nfl/articles/rams-handed-major-injury-boost-110341934.html",
+    "date": "2026-12-01"
    }
   ],
   "CHI": [
@@ -283,10 +283,10 @@
    {
     "team": "PHI",
     "tag": "KEY",
-    "text": "RB Saquon Barkley (stinger) and TE Dallas Goedert (shoulder, arm in a sling) left the Thanksgiving win at Dallas; S Marcus Epps (foot) was carted off. No Week 13 status yet.",
-    "source": "Yahoo Sports",
-    "url": "https://sports.yahoo.com/nfl/articles/eagles-saquon-barkley-dallas-goedert-005932137.html",
-    "date": "2026-11-26"
+    "text": "RB Saquon Barkley (stinger) and TE Dallas Goedert (shoulder, further tests) left the Thanksgiving win at Dallas; no Week 13 status yet. Will Shipley led the backfield in relief.",
+    "source": "Philadelphia Inquirer",
+    "url": "https://www.inquirer.com/eagles/live/eagles-cowboys-score-injury-report-next-game-sirianni-20261127.html",
+    "date": "2026-11-30"
    }
   ],
   "NYG": [
@@ -332,20 +332,20 @@
    {
     "team": "TB",
     "tag": "KEY",
-    "text": "S Antoine Winfield Jr. (ankle) and CB Benjamin Morrison (hamstring) are ruled out for Monday vs. Carolina; QB Baker Mayfield (foot, thumb) practiced fully.",
-    "source": "Tampa Bay Buccaneers",
-    "url": "https://www.buccaneers.com/news/buccaneers-panthers-injury-report-nov-28-week-12",
-    "date": "2026-11-28"
+    "text": "S Antoine Winfield Jr. (ankle) missed the last two games, including Monday's 38-20 loss to Carolina; QB Baker Mayfield said his poor game was 'not injury-related at all.'",
+    "source": "Yahoo Sports",
+    "url": "https://sports.yahoo.com/nfl/articles/baker-mayfield-gives-fiery-answer-120000200.html",
+    "date": "2026-12-01"
    }
   ],
   "CAR": [
    {
     "team": "CAR",
     "tag": "CLUSTER",
-    "text": "LBs Bobby Okereke (foot) and Patrick Jones II (ankle) are out Monday at Tampa Bay; CBs Jaycee Horn and Akayleb Evans are on IR.",
+    "text": "LB Patrick Jones II (ankle) missed Monday's 38-20 win at Tampa Bay; CBs Jaycee Horn and Akayleb Evans are on IR.",
     "source": "NFL injury report",
     "url": "https://www.nfl.com/injuries/",
-    "date": "2026-11-28"
+    "date": "2026-12-01"
    }
   ],
   "MIN": [
@@ -381,10 +381,10 @@
   "DAL": [
    {
     "team": "DAL",
-    "tag": "KEY",
-    "text": "G Tyler Booker (ankle) has missed two straight games and CB DaRon Bland is on IR.",
-    "source": "NFL injury report",
-    "url": "https://www.nfl.com/injuries/",
+    "tag": "CLUSTER",
+    "text": "OL: G TJ Bass (knee, may need surgery) will miss time and G Tyler Booker (high ankle) has missed two games; rookie Drew Shelton is in line to start. CB DaRon Bland is on IR.",
+    "source": "Dallas Cowboys",
+    "url": "https://www.dallascowboys.com/news/tj-bass-to-miss-time-cowboys-ol-options-explained",
     "date": "2026-11-30"
    }
   ]
