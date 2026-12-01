@@ -85,6 +85,12 @@ jobs:
       - name: Build dashboards
         run: python build_site.py 2>&1 | tee /tmp/build.log
 
+      # Page check (Dylan, 2026-11-30: a stamp of approval before adding NBA and NHL): every card has its numbers and
+      # its Full details, no broken text, pages fresh. Report only, never blocks publishing; the log builds a track record.
+      - name: Check the pages
+        continue-on-error: true
+        run: python site_check.py --log /tmp/build.log | tee /tmp/site_check.txt
+
       # If another build saved its history first, this save can conflict. Don't let that block publishing:
       # the snapshot is simply recorded again on the next run.
       - name: Save line history and rating history
@@ -92,7 +98,7 @@ jobs:
         run: |
           git config user.name "alphapoint-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add line_history_*.csv ratings_history_*.csv projections_*.csv source_history_*.csv golf_log_*.csv totals_first_*.json best_spots_log.csv cbb_prior_*.json nba_prior_*.json
+          git add line_history_*.csv ratings_history_*.csv projections_*.csv source_history_*.csv golf_log_*.csv totals_first_*.json best_spots_log.csv cbb_prior_*.json nba_prior_*.json reports/site_check_log.csv
           git diff --cached --quiet || (git commit -m "Update line and rating history [skip ci]" && (git pull --rebase || (git rebase --abort; false)) && git push)
 
       # Event-driven Research Assistant (2026-11-30): fire the cloud catch-up routine only when gap_todo has new work
@@ -116,6 +122,7 @@ jobs:
           # health reports for the cloud daily digest (refresh_digest_cloud.md); final scores for the cloud weekly email
           python -c "import model_performance as m; l, w = m.health_lines(); print('MODEL HEALTH'); [print('  ' + x) for x in l]; print('Warnings:' if w else 'Warnings: none'); [print('  ! ' + x) for x in w]" > /tmp/data/model_health.txt 2>&1 || true
           python gap_health.py > /tmp/data/gap_health.txt 2>&1 || true
+          cp /tmp/site_check.txt /tmp/data/site_check.txt 2>/dev/null || echo 'SITE CHECK did not run' > /tmp/data/site_check.txt
           grep -a "Site built:" /tmp/build.log > /tmp/data/pages.txt 2>/dev/null || echo "Site built: unknown" > /tmp/data/pages.txt
           date -Iseconds > /tmp/data/BUILT_AT.txt
           cd /tmp/data && git init -q -b data && git add -A

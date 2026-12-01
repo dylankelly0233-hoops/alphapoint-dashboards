@@ -12,7 +12,7 @@ All times are Eastern: `TZ=America/New_York date '+%Y-%m-%d %H:%M'`.
 ```
 git checkout main && git pull --rebase
 git fetch origin data
-for f in BUILT_AT.txt pages.txt model_health.txt gap_health.txt; do echo "== $f"; git show origin/data:$f; done
+for f in BUILT_AT.txt pages.txt model_health.txt gap_health.txt site_check.txt; do echo "== $f"; git show origin/data:$f; done
 for s in cfb nfl cbb; do echo "== $s"; cat reports/last_refresh_$s.md 2>/dev/null || echo "(no report)"; done
 curl -s "https://api.github.com/repos/dylankelly0233-hoops/alphapoint-dashboards/actions/runs?per_page=30" \
   | python3 -c "import json,sys; d=json.load(sys.stdin); [print(r['name'], r['conclusion'] or r['status'], r['created_at']) for r in d.get('workflow_runs', [])]"
@@ -56,7 +56,9 @@ Body:
    listing up to 3 of them if any (the 2-hourly catch-up fixes them), or `Fact-check: all confirmed`; then the lines of
    `gap_health.txt` as printed, including any "Watch:" lines (Dylan cares a lot
    about this feature; never drop the section).
-5. End with `— AlphaPoint Sports (automated)`.
+5. **Pages**: the `RESULT:` line of `site_check.txt` and each `FAIL` line as printed (or `Pages: all checks passed`);
+   skip `info` lines.
+6. End with `— AlphaPoint Sports (automated)`.
 
 If the send fails, say so in your final message. Don't retry more than once. Finish with one line: whether the
 email was sent and whether any Health problem was flagged.
