@@ -1,6 +1,6 @@
 {
  "sport": "cbb",
- "generated": "2026-12-01T08:20:50-05:00",
+ "generated": "2026-12-01T11:44:51-05:00",
  "teams": {
   "Dayton": {
    "checked": "2026-11-29T11:48:59-05:00",
@@ -34,14 +34,15 @@
      "date": "2026-11-17"
     }
    ],
-   "checked": "2026-12-01T02:22:13-05:00"
+   "checked": "2026-12-01T11:44:51-05:00"
   },
   "North Carolina": {
+   "checked": "2026-12-01T11:44:51-05:00",
    "watch": [
     {
      "direction": "too_high",
-     "since": "2026-11-17",
-     "text": "Starter Neo Avdalas (9.0 ppg, team-high 3.8 apg) broke his left wrist late in the 78-70 loss to Georgia; out about two months, so ratings built with him overstate UNC now.",
+     "since": "2026-11-14",
+     "text": "Starter Neo Avdalas (23.8 mpg) broke his left wrist in the 78-70 loss to Georgia and is out about two months; he has missed the last three games, which are in our ratings.",
      "source": "ESPN",
      "url": "https://www.espn.com/mens-college-basketball/story/_/id/50511206/north-carolina-guard-neo-avdalas-wrist-2-months",
      "date": "2026-11-17"
@@ -54,11 +55,10 @@
      "url": "https://tarheeltribune.com/2026/11/30/fens-wins-injunction-to-continue-playing-for-unc/",
      "date": "2026-11-30"
     }
-   ],
-   "checked": "2026-11-30T16:47:39-05:00"
+   ]
   },
   "Tennessee": {
-   "checked": "2026-11-29T08:47:58-05:00",
+   "checked": "2026-12-01T11:44:51-05:00",
    "watch": [
     {
      "direction": "too_low",
@@ -127,10 +127,10 @@
   },
   "Stephen F. Austin": {
    "watch": [],
-   "checked": "2026-11-23T18:43:45-05:00"
+   "checked": "2026-12-01T11:44:51-05:00"
   },
   "Louisville": {
-   "checked": "2026-11-25T09:42:25-05:00",
+   "checked": "2026-12-01T11:44:51-05:00",
    "watch": [
     {
      "direction": "too_low",
@@ -142,15 +142,10 @@
      "verified_numbers": [
       "72-64"
      ]
-    },
-    {
-     "direction": "too_high",
-     "since": "2026-11-20",
-     "text": "Reserve guard Isaac Ellis (13.5 mpg, ankle) is out for the whole Players Era Festival week.",
-     "source": "Courier-Journal (Yahoo)",
-     "url": "https://sports.yahoo.com/articles/louisvilles-isaac-ellis-miss-players-162521731.html",
-     "date": "2026-11-23"
     }
+   ],
+   "verified_numbers": [
+    "72-64"
    ]
   },
   "Texas Tech": {
@@ -271,7 +266,7 @@
   },
   "Colorado": {
    "watch": [],
-   "checked": "2026-11-25T19:43:26-05:00"
+   "checked": "2026-12-01T11:44:51-05:00"
   },
   "Stanford": {
    "checked": "2026-11-29T14:55:00-05:00",
@@ -290,12 +285,12 @@
    "watch": []
   },
   "Oklahoma": {
-   "checked": "2026-11-26T10:42:00-05:00",
+   "checked": "2026-12-01T11:44:51-05:00",
    "watch": [
     {
      "direction": "too_high",
      "since": "2026-11-16",
-     "text": "Starting F Duke Brennan broke his ankle in practice on 11/16 and is out for an extended period; he started Oklahoma's first four games and has missed the last two.",
+     "text": "Starting F Duke Brennan broke his ankle in practice on Nov. 16 and is out for an extended period; he started Oklahoma's first four games.",
      "source": "News 9",
      "url": "https://www.news9.com/sports/university-of-oklahoma/oklahoma-basketball-loses-duke-brennan-for-extended-time-with-broken-ankle",
      "date": "2026-11-16"
@@ -308,7 +303,7 @@
   },
   "Pittsburgh": {
    "watch": [],
-   "checked": "2026-11-24T11:44:03-05:00"
+   "checked": "2026-12-01T11:44:51-05:00"
   },
   "South Florida": {
    "checked": "2026-11-29T13:44:22-05:00",
@@ -324,7 +319,7 @@
   },
   "Purdue": {
    "watch": [],
-   "checked": "2026-11-26T10:42:00-05:00"
+   "checked": "2026-12-01T11:44:51-05:00"
   },
   "Illinois State": {
    "watch": [],
@@ -368,16 +363,34 @@
    "checked": "2026-11-24T16:50:54-05:00"
   },
   "Clemson": {
-   "watch": [],
-   "checked": "2026-11-24T16:50:54-05:00"
+   "checked": "2026-12-01T11:44:51-05:00",
+   "watch": [
+    {
+     "direction": "unclear",
+     "since": "2026-11-25",
+     "text": "Starter Liutauras Lelevicius (30.0 mpg, lower leg) missed the Nov. 25 loss to Colorado State; no update for Auburn. If he plays, that loss understates Clemson; if not, the rating is a bit high.",
+     "source": "Action Network",
+     "url": "https://www.actionnetwork.com/ncaab/auburn-tigers-vs-clemson-tigers-prediction-pick-odds-college-basketball-tuesday-december-1",
+     "date": "2026-12-01"
+    }
+   ]
   },
   "Colorado State": {
    "watch": [],
-   "checked": "2026-11-24T16:50:54-05:00"
+   "checked": "2026-12-01T11:44:51-05:00"
   },
   "Duke": {
-   "watch": [],
-   "checked": "2026-11-25T17:42:56-05:00"
+   "checked": "2026-12-01T11:44:51-05:00",
+   "watch": [
+    {
+     "direction": "too_high",
+     "since": "2026-11-25",
+     "text": "Starter Dame Sarr (24.9 mpg) hurt his left leg late in the Nov. 25 UConn win; no MRI result has been reported and his status for Florida is up in the air. If he sits, our Duke rating is a bit high.",
+     "source": "Ball Durham",
+     "url": "https://balldurham.com/duke-vs-florida-how-to-watch-odds-injuries-more-for-top-15-matchup-in-gainesville",
+     "date": "2026-11-30"
+    }
+   ]
   },
   "Duquesne": {
    "watch": [],
@@ -456,10 +469,10 @@
   },
   "Oregon": {
    "watch": [],
-   "checked": "2026-11-24T20:45:00-05:00"
+   "checked": "2026-12-01T11:44:51-05:00"
   },
   "Penn State": {
-   "checked": "2026-12-01T02:22:13-05:00",
+   "checked": "2026-12-01T11:44:51-05:00",
    "watch": []
   },
   "Providence": {
@@ -479,7 +492,7 @@
    ]
   },
   "SMU": {
-   "checked": "2026-11-25T16:43:39-05:00",
+   "checked": "2026-12-01T11:44:51-05:00",
    "watch": []
   },
   "Saint Louis": {
@@ -492,7 +505,7 @@
   },
   "South Carolina": {
    "watch": [],
-   "checked": "2026-11-24T16:50:54-05:00"
+   "checked": "2026-12-01T11:44:51-05:00"
   },
   "St. John's": {
    "watch": [],
@@ -524,7 +537,7 @@
   },
   "Wake Forest": {
    "watch": [],
-   "checked": "2026-11-24T16:50:54-05:00"
+   "checked": "2026-12-01T11:44:51-05:00"
   },
   "Xavier": {
    "watch": [],
@@ -539,15 +552,15 @@
    "checked": "2026-11-25T17:42:56-05:00"
   },
   "Wisconsin": {
-   "checked": "2026-11-25T17:42:56-05:00",
+   "checked": "2026-12-01T11:44:51-05:00",
    "watch": [
     {
      "direction": "too_high",
      "since": "2026-11-21",
-     "text": "Guard Jack Janicki (17.8 mpg) is out for the season after foot surgery; Wisconsin has 12 available players, with Manchester and Fenderson also out.",
-     "source": "NBC Sports",
-     "url": "https://nbcsports.com/mens-college-basketball/news/wisconsin-guard-jack-janicki-is-undergoing-season-ending-foot-surgery",
-     "date": "2026-11-23"
+     "text": "Wisconsin lost freshman guard Jackson Ball for the season (knee, hurt Nov. 25 vs Northeastern, announced Nov. 30), after guard Jack Janicki (foot, 17.8 mpg); the roster is thin at guard.",
+     "source": "WMTV 15 News",
+     "url": "https://www.wmtv15news.com/2026/12/01/wisconsin-guard-jackson-ball-out-season-with-knee-injury-brown-enroll-early/",
+     "date": "2026-11-30"
     }
    ]
   },
@@ -574,27 +587,27 @@
   },
   "Ole Miss": {
    "watch": [],
-   "checked": "2026-11-25T11:45:40-05:00"
+   "checked": "2026-12-01T11:44:51-05:00"
   },
   "TCU": {
    "watch": [],
    "checked": "2026-11-25T11:45:40-05:00"
   },
   "Arkansas": {
-   "checked": "2026-11-30T16:47:39-05:00",
+   "checked": "2026-12-01T11:44:51-05:00",
    "watch": [
     {
      "direction": "too_low",
-     "since": "2026-11-21",
-     "text": "Guard Jordan Smith Jr. (wrist inflammation) missed the Nov. 21 Mississippi Valley State win; he practiced and Calipari said he should be good to go vs Michigan State.",
-     "source": "Yahoo Sports",
-     "url": "https://sports.yahoo.com/articles/arkansas-john-calipari-gives-jordan-203141696.html",
-     "date": "2026-11-23"
+     "since": "2026-11-26",
+     "text": "Guard Jordan Smith Jr. (wrist) missed the Nov. 20 Mississippi Valley State win, then returned with 25 points and 11 rebounds in the 70-67 loss to Michigan State; our ratings carry the one game without him.",
+     "source": "WholeHogSports",
+     "url": "https://www.wholehogsports.com/news/2026/nov/26/arkansas-basketball-notebook-michigan-states-21-2-second-half-run-dooms-razorbacks/?_fcb=1796043299",
+     "date": "2026-11-26"
     }
    ]
   },
   "Texas": {
-   "checked": "2026-11-25T16:50:23-05:00",
+   "checked": "2026-12-01T11:44:51-05:00",
    "watch": [
     {
      "direction": "too_high",
@@ -612,7 +625,7 @@
   },
   "UCLA": {
    "watch": [],
-   "checked": "2026-11-25T16:50:23-05:00"
+   "checked": "2026-12-01T11:44:51-05:00"
   },
   "Saint Mary's": {
    "watch": [],
@@ -632,8 +645,17 @@
    ]
   },
   "Georgia": {
-   "watch": [],
-   "checked": "2026-11-26T09:52:00-05:00"
+   "checked": "2026-12-01T11:44:51-05:00",
+   "watch": [
+    {
+     "direction": "unclear",
+     "since": "2026-11-27",
+     "text": "PG Marcus Millender (30.3 mpg, 13 ppg) missed the Nov. 27 88-76 loss to UCF with an ankle injury and is questionable vs Boston College; if he is back, that loss understates Georgia.",
+     "source": "CBS Sports",
+     "url": "https://www.cbssports.com/betting/news/georgia-boston-college-prediction-odds-time-2026-sec-acc-challenge-college-basketball-picks/",
+     "date": "2026-12-01"
+    }
+   ]
   },
   "Cincinnati": {
    "watch": [],
@@ -714,12 +736,107 @@
    "watch": []
   },
   "Syracuse": {
-   "watch": [],
-   "checked": "2026-11-30T18:50:00-05:00"
+   "checked": "2026-12-01T11:44:51-05:00",
+   "watch": [
+    {
+     "direction": "too_high",
+     "since": "2026-11-25",
+     "text": "Guard Garwey Dual (24.2 mpg) rolled his ankle vs Lafayette, sat out the 74-53 UAlbany win and is a game-time decision at Oklahoma; if he sits, Syracuse is weaker than its recent results.",
+     "source": "Roundtable Sports (Yahoo)",
+     "url": "https://sports.yahoo.com/mens-college-basketball/articles/syracuse-mens-basketball-orange-set-132902054.html",
+     "date": "2026-12-01"
+    }
+   ]
   },
   "UAlbany": {
-   "checked": "2026-12-01T02:22:13-05:00",
+   "checked": "2026-12-01T11:44:51-05:00",
    "watch": []
+  },
+  "Florida": {
+   "checked": "2026-12-01T11:44:51-05:00",
+   "watch": [
+    {
+     "direction": "too_low",
+     "since": "2026-11-10",
+     "text": "Guard Boogie Fland (25.2 mpg, shoulder) has missed Florida's last games since re-injuring it; he is a game-time decision vs Duke. If he plays, Florida is a bit stronger than its recent results.",
+     "source": "Ball Durham",
+     "url": "https://balldurham.com/duke-vs-florida-how-to-watch-odds-injuries-more-for-top-15-matchup-in-gainesville",
+     "date": "2026-11-30"
+    }
+   ]
+  },
+  "Florida State": {
+   "checked": "2026-12-01T11:44:51-05:00",
+   "watch": [
+    {
+     "direction": "too_high",
+     "since": "2026-11-24",
+     "text": "Forward Shon Abaev (26.9 mpg, 13.1 ppg) is out indefinitely and needs surgery on a lower-leg injury from the Nov. 24 UNC Asheville win; most of our rating was built with him.",
+     "source": "Associated Press (Yahoo)",
+     "url": "https://sports.yahoo.com/mens-college-basketball/articles/florida-states-shon-abaev-indefinitely-234720148.html",
+     "date": "2026-11-27"
+    }
+   ]
+  },
+  "Auburn": {
+   "watch": [],
+   "checked": "2026-12-01T11:44:51-05:00"
+  },
+  "Boston College": {
+   "watch": [],
+   "checked": "2026-12-01T11:44:51-05:00"
+  },
+  "George Washington": {
+   "watch": [],
+   "checked": "2026-12-01T11:44:51-05:00"
+  },
+  "Indiana": {
+   "watch": [],
+   "checked": "2026-12-01T11:44:51-05:00"
+  },
+  "Iowa": {
+   "watch": [],
+   "checked": "2026-12-01T11:44:51-05:00"
+  },
+  "Jacksonville": {
+   "watch": [],
+   "checked": "2026-12-01T11:44:51-05:00"
+  },
+  "Missouri": {
+   "watch": [],
+   "checked": "2026-12-01T11:44:51-05:00"
+  },
+  "NC State": {
+   "watch": [],
+   "checked": "2026-12-01T11:44:51-05:00"
+  },
+  "Rutgers": {
+   "watch": [],
+   "checked": "2026-12-01T11:44:51-05:00"
+  },
+  "SE Louisiana": {
+   "watch": [],
+   "checked": "2026-12-01T11:44:51-05:00"
+  },
+  "UCF": {
+   "watch": [],
+   "checked": "2026-12-01T11:44:51-05:00"
+  },
+  "UT Arlington": {
+   "watch": [],
+   "checked": "2026-12-01T11:44:51-05:00"
+  },
+  "UTEP": {
+   "watch": [],
+   "checked": "2026-12-01T11:44:51-05:00"
+  },
+  "Villanova": {
+   "watch": [],
+   "checked": "2026-12-01T11:44:51-05:00"
+  },
+  "Virginia Tech": {
+   "watch": [],
+   "checked": "2026-12-01T11:44:51-05:00"
   }
  },
  "games": {
@@ -1692,36 +1809,47 @@
    ]
   },
   "401912712": {
-   "checked": "2026-11-30T16:47:39-05:00",
-   "verdict": "unexplained",
-   "why": "Our line has UNC −4; the market has Arkansas −1.5 (it opened UNC −1.5). No injury news on either team explains the 3-pt move.",
+   "checked": "2026-12-01T11:44:51-05:00",
+   "verdict": "partly",
+   "why": "The market moved from North Carolina −1.5 to Arkansas −1.5 after UNC's 72-59 loss to West Virginia; Avdalas's injury explains little; ~5 pts unaccounted for.",
    "numbers": {
-    "gap_left": 5.6
-   },
-   "reasons": [
-    {
-     "text": "A judge granted UNC C Cameron Fens a preliminary injunction on Nov. 30, so he can keep playing (he has played three games since Nov. 19); the eligibility case is still open.",
-     "source": "Tar Heel Tribune",
-     "url": "https://tarheeltribune.com/2026/11/30/fens-wins-injunction-to-continue-playing-for-unc/",
-     "date": "2026-11-30"
-    },
-    {
-     "text": "UNC guard Neo Avdalas (broken left wrist) is out about two months (reported Nov. 17).",
-     "source": "ESPN",
-     "url": "https://www.espn.com/mens-college-basketball/story/_/id/50511206/north-carolina-guard-neo-avdalas-wrist-2-months",
-     "date": "2026-11-17"
-    }
-   ],
-   "swings": {
-    "Arkansas": "Nothing found: the market moved about 3 points toward Arkansas since the open without a clear reason."
+    "gap_left": 5.0
    },
    "sources": [
     {
-     "source": "Tar Heel Tribune",
-     "url": "https://tarheeltribune.com/2026/11/30/fens-wins-injunction-to-continue-playing-for-unc/",
-     "date": "2026-11-30"
+     "source": "Field Level Media",
+     "url": "https://fieldlevelmedia.com/ncaab/arkansas-north-carolina-aim-for-first-power-conference-win/",
+     "date": "2026-12-01"
+    },
+    {
+     "source": "WholeHogSports",
+     "url": "https://www.wholehogsports.com/news/2026/nov/26/arkansas-basketball-notebook-michigan-states-21-2-second-half-run-dooms-razorbacks/?_fcb=1796043299",
+     "date": "2026-11-26"
     }
-   ]
+   ],
+   "reasons": [
+    {
+     "text": "North Carolina lost 72-59 to West Virginia on Nov. 27 with 20 turnovers; our UNC rating fell 3.0 pts this week, and the market moved about 3 pts toward Arkansas from the opener.",
+     "source": "Field Level Media",
+     "url": "https://fieldlevelmedia.com/ncaab/arkansas-north-carolina-aim-for-first-power-conference-win/",
+     "date": "2026-12-01"
+    },
+    {
+     "text": "UNC guard Neo Avdalas (broken wrist, out about two months) has already missed three games that are in our ratings, so his absence explains well under 1 pt of the gap.",
+     "source": "ESPN",
+     "url": "https://www.espn.com/mens-college-basketball/story/_/id/50511206/north-carolina-guard-neo-avdalas-wrist-2-months",
+     "date": "2026-11-17"
+    },
+    {
+     "text": "Arkansas is at full strength: Jordan Smith Jr. returned from a wrist injury with 25 points in the 70-67 loss to Michigan State; no Arkansas injuries reported for tonight.",
+     "source": "WholeHogSports",
+     "url": "https://www.wholehogsports.com/news/2026/nov/26/arkansas-basketball-notebook-michigan-states-21-2-second-half-run-dooms-razorbacks/?_fcb=1796043299",
+     "date": "2026-11-26"
+    }
+   ],
+   "swings": {
+    "Arkansas": "Arkansas lost 70-67 to Michigan State on Nov. 26 with Jordan Smith Jr. back; the bigger change is UNC's 72-59 loss to West Virginia, after which the market moved toward Arkansas."
+   }
   },
   "401906775": {
    "checked": "2026-11-30T14:50:00-05:00",
@@ -1730,9 +1858,9 @@
    }
   },
   "401906870": {
-   "checked": "2026-11-30T14:50:00-05:00",
+   "checked": "2026-12-01T11:44:51-05:00",
    "swings": {
-    "Louisville": "Nothing new found: Seth Trimble returned for the Nov. 24 Texas Tech win, which the ratings may not fully reflect yet; the market has stayed at Louisville -4.5."
+    "Louisville": "Our Louisville rating rose 3.4 pts after four wins in five days: Texas Tech 72-64, St. John's 93-90, Tennessee 84-64 and Creighton 96-69; the market stayed at Louisville −4.5."
    }
   },
   "401906785": {
@@ -1742,81 +1870,93 @@
    "checked": "2026-11-30T15:30:00-05:00"
   },
   "401906808": {
-   "swings": {
-    "Syracuse": "Syracuse G Garwey Dual sprained his ankle vs Lafayette and is day-to-day for Oklahoma (about 2.6 pts per our player value); Oklahoma beat Purdue 70-63 on Nov 26, so the market moved on both."
-   },
-   "checked": "2026-11-30T18:50:00-05:00",
+   "checked": "2026-12-01T11:44:51-05:00",
    "verdict": "partly",
-   "why": "Syracuse's Dual (day-to-day, ankle) is worth about 2.3 pts if he sits, which could explain part of the gap to the market's Oklahoma −5.5; nothing else found.",
+   "why": "If Syracuse's Garwey Dual (game-time decision, ankle; ≈2.6 pts) sits, that covers most of the 4-pt gap; if he plays, ~4 pts are unaccounted for.",
    "numbers": {
     "injury_pts": {
-     "Syracuse": 2.3
+     "Syracuse": 2.6
     },
-    "gap_left": 1.8
+    "gap_left": 1.5
    },
    "sources": [
     {
-     "source": "Syracuse Orange @ Oklahoma (cuse.com)",
-     "url": "https://cuse.com/news/2026/6/5/mens-basketball-orange-at-oklahoma-in-2026-acc-sec-challenge",
-     "date": "2026-06-05"
+     "source": "Roundtable Sports (Yahoo)",
+     "url": "https://sports.yahoo.com/mens-college-basketball/articles/syracuse-mens-basketball-orange-set-132902054.html",
+     "date": "2026-12-01"
     }
    ],
    "reasons": [
     {
-     "text": "Garwey Dual (24.2 mpg) is day-to-day with a right ankle sprain; if he sits our line moves to Oklahoma -3.7, which would leave about 1.8 pts of the gap. No official ACC/SEC availability report found yet.",
-     "source": "Injury Wire",
-     "url": "https://cuse.com/news/2026/6/5/mens-basketball-orange-at-oklahoma-in-2026-acc-sec-challenge",
-     "date": "2026-11-30"
+     "text": "Garwey Dual (24.2 mpg) rolled his ankle vs Lafayette, warmed up but sat out the Nov. 25 UAlbany win, and is a true game-time decision tonight.",
+     "source": "Roundtable Sports (Yahoo)",
+     "url": "https://sports.yahoo.com/mens-college-basketball/articles/syracuse-mens-basketball-orange-set-132902054.html",
+     "date": "2026-12-01"
+    },
+    {
+     "text": "Aiden Tobiason (hamstring) still hasn't made his Syracuse debut and is listed as a game-time decision; he isn't in our ratings either way.",
+     "source": "Roundtable Sports (Yahoo)",
+     "url": "https://sports.yahoo.com/mens-college-basketball/articles/syracuse-mens-basketball-orange-set-132902054.html",
+     "date": "2026-12-01"
+    },
+    {
+     "text": "Oklahoma remains without starting F Duke Brennan (broken ankle, Nov. 16); that pushes toward Syracuse, not the market's number.",
+     "source": "News 9",
+     "url": "https://www.news9.com/sports/university-of-oklahoma/oklahoma-basketball-loses-duke-brennan-for-extended-time-with-broken-ankle",
+     "date": "2026-11-16"
     }
-   ]
+   ],
+   "swings": {
+    "Syracuse": "Garwey Dual sprained his ankle vs Lafayette and missed the Nov. 25 UAlbany win; he is a game-time decision tonight, and Oklahoma beat Purdue 70-63 on Nov. 26."
+   }
   },
   "401921778": {
    "swings": {
     "Villanova": "Villanova lost 65-50 to Kansas on Nov 27 after beating Coppin State 70-52 on Nov 25; nothing found beyond that result explaining the market's move."
    },
-   "checked": "2026-11-30T15:30:00-05:00"
+   "checked": "2026-12-01T11:44:51-05:00"
   },
   "401921873": {
    "swings": {
     "Indiana": "Indiana beat Bowling Green 93-57 on Nov 27; nothing found: the market moved on Indiana without a clear reason."
    },
-   "checked": "2026-11-30T15:30:00-05:00"
+   "checked": "2026-12-01T11:44:51-05:00"
   },
   "401921874": {
    "swings": {
-    "Purdue": "Purdue lost 70-63 at Oklahoma on Nov 26; nothing else found for why the market moved on Purdue."
+    "Purdue": "Our Purdue rating fell 1.8 pts after losses at DePaul (65-56) and to Oklahoma (70-63); no Purdue injury news found."
    },
-   "checked": "2026-11-30T15:30:00-05:00"
+   "checked": "2026-12-01T11:44:51-05:00"
   },
   "401921876": {
-   "checked": "2026-12-01T02:22:13-05:00",
+   "checked": "2026-12-01T11:44:51-05:00",
    "swings": {
-    "Wisconsin": "Wisconsin lost guard Jack Janicki (17.8 mpg) for the season to foot surgery, a small loss (about 0.6 pts); the Badgers beat Northeastern 91-54 on Nov. 26.",
+    "Wisconsin": "Nothing found to explain the market's higher view: our rating rose 1.6 pts after a 91-54 win over Northeastern, and Wisconsin lost guard Jackson Ball for the season (Nov. 30).",
     "Northwestern": "Northwestern beat Northeastern only 65-61 on Nov. 28 (Wisconsin beat the same team 91-54), and our rating fell 1.1 pts; no new injury news found for the Wildcats."
    }
   },
   "401909710": {
-   "checked": "2026-11-30T18:50:00-05:00",
+   "checked": "2026-12-01T11:44:51-05:00",
    "swings": {
-    "Missouri": "Nothing found: no Missouri injury news turned up; the line moved from Missouri -5.5 to -7.5, so the gap to our number shrank after the market's move."
+    "Missouri": "Our Missouri rating fell 2.3 pts after home wins over Evansville (78-67) and Arkansas-Pine Bluff (97-61); no injury news, and the market moved from Missouri −5.5 to −7.5."
    }
   },
   "401920383": {
-   "checked": "2026-11-30T18:50:00-05:00",
+   "checked": "2026-12-01T11:44:51-05:00",
    "swings": {
-    "Virginia Tech": "Nothing found: no Virginia Tech injury news turned up; the market moved to Virginia Tech -1.5 while our line moved to Ole Miss -2, with no clear reason."
+    "Virginia Tech": "Nothing found: no Virginia Tech injury news; our rating fell 0.9 pts after a 70-61 win over Old Dominion while the market kept Virginia Tech a small favorite."
    }
   },
   "401918973": {
    "swings": {
     "SMU": "Our SMU rating fell 3.4 pts this week after the 93-59 loss to Utah State and the 95-86 overtime loss at LSU (Nov 26); no injuries are reported for SMU, so the market likely still prices the Mustangs closer to their earlier form."
    },
-   "checked": "2026-12-01T00:19:56-05:00"
+   "checked": "2026-12-01T11:44:51-05:00"
   },
   "401917178": {
-   "checked": "2026-12-01T08:20:50-05:00",
+   "checked": "2026-12-01T11:44:51-05:00",
    "verdict": "unexplained",
-   "why": "No injury or news found to justify the market's Penn State -19.5; our line is Penn State -24.5, ~4.8 pts unaccounted for.",
+   "why": "No injury or news found to justify the market's Penn State −19.5; our line is Penn State −24.5, ~4.8 pts unaccounted for.",
    "numbers": {
     "gap_left": 4.8
    },
@@ -1829,7 +1969,7 @@
    ],
    "reasons": [
     {
-     "text": "Official game notes list no injuries for either team and show guard Brant Byers (11.0 pts a game) in the mix; he missed the Nov. 18 win but nothing shows him out now.",
+     "text": "Penn State's game notes (Nov. 30) list no injuries; Brant Byers missed the Nov. 18 win but scored 13 vs Mississippi State, so he is playing.",
      "source": "Penn State Athletics",
      "url": "https://gopsusports.com/news/2026/11/30/game-day-penn-state-mbb-vs-ualbany",
      "date": "2026-11-30"
