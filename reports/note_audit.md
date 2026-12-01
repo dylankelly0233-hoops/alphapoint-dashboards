@@ -1,40 +1,12 @@
-Date: 2026-12-01 02:19
-Flagged: 31 note sentences could not be confirmed against the results feeds
+Date: 2026-12-01 11:39
+Flagged: 17 note sentences could not be confirmed against the results feeds
 
-CFB teams/Penn State/watch[0]: games-missed count ("missed recent games") last verified 5 days ago: re-count it from the game log
-    "Matt Campbell ruled out RB James Peoples for Maryland, RB Carson Hansen (missed Rutgers) is uncertain; CB Jahmir Joseph and DE Caleb Bacon practiced Tuesday after missing recent games."
-CFB teams/Oregon/watch[0]: games-missed count ("missed 3 games") last verified 5 days ago: re-count it from the game log
-    "RB Dierre Hill Jr. (left leg, in a boot) left the Michigan State win and RB Jordon Davison has missed 3 games; Dan Lanning doesn't expect Hill's injury to be long-term. Freshman Brandon Smith leads the backfield."
-CFB teams/Miami/watch[0]: 8-28: not found as a score or record in CFBD results
-    "WR Malachi Toney missed the last 4 games (Nov. 8-28) after ankle surgery and is 'ready to go' for the ACC title game, per Mario Cristobal; our rating carries those games."
-CFB teams/Northwestern/watch[0]: games-missed count ("missed three games") last verified 5 days ago: re-count it from the game log
-    "QB Aidan Chiles (upper body) has missed the last three games (all losses) and Braun gave no return date this week; Nicco Marchiol has started all three."
-CFB teams/UCF/watch[0]: games-missed count ("missed five games") last verified 5 days ago: re-count it from the game log
-    "QB Alonza Barnett III missed five games (Sept. 19-Oct. 24, hamstring) and has played the last four since Oct. 30; ratings still carry the games without him."
-CFB teams/Wyoming/watch[0]: 15-28: not found as a score or record in CFBD results
-    "QB Tyler Hughes (small right forearm fracture) missed the last three games (Nov. 15-28); backup Landon Sims went 1-2 and no return has been announced."
-CFB teams/Ole Miss/watch[0]: games-missed count ("missed 2 games") last verified 5 days ago: re-count it from the game log
-    "RB Kewan Lacy is out for the season and RB Shekai Mills-Knight (high ankle) is questionable on Tuesday's SEC availability report; OL Patrick Kutas, who missed the last 2 games, is doubtful."
-CFB teams/Mississippi State/watch[0]: games-missed count ("missed 4 games") last verified 5 days ago: re-count it from the game log
-    "Starter Kamario Taylor has missed the last 4 games (season over); AJ Swann (left foot) is doubtful on Tuesday's SEC report, so Puckett, who started the Tennessee Tech win, likely starts."
-CFB teams/Rutgers/watch[0]: games-missed count ("missed 5 games") last verified 5 days ago: re-count it from the game log
-    "Starter Dylan Lonergan (head injury) has missed the last 5 games; AJ Surace, who played through broken ribs, started all of them (1-4), including the 25-24 win at Penn State."
-CFB teams/Ohio State/watch[0]: games-missed count ("missed four games") last verified 5 days ago: re-count it from the game log
-    "QB Julian Sayin (right elbow) has missed four games since Oct. 17 (OSU 1-3) and is not expected back for Michigan; Luke Fahey starts. Ratings still carry Sayin's games."
-CFB teams/BYU/watch[0]: games-missed count ("missed four games") last verified 5 days ago: re-count it from the game log
-    "RB LJ Martin (high ankle sprain Oct. 3 at TCU) missed four games, returned on light work Nov. 7 and ran 25 times for 127 yards at Kansas on Nov. 21; Sitake says BYU is near full strength."
-CFB games/401858537/reasons[0]: games-missed count ("missed three games") last verified 5 days ago: re-count it from the game log
-    "Chiles (upper body) has missed the last three games, Nicco Marchiol starting; Northwestern lost all three and has lost four straight."
-CFB games/401856760/reasons[1]: games-missed count ("missed two games") last verified 5 days ago: re-count it from the game log
-    "Georgia C Drew Bobo (back) missed two games; Kirby Smart expects him available, so his absence would explain little of the gap."
-CFB games/401858318/returning[0]: 8-28: not found as a score or record in CFBD results
-    "WR back after missing 4 games (Nov. 8-28) following ankle surgery."
-CFB games/401858311/reasons[1]: games-missed count ("missed 3 games") last verified 5 days ago: re-count it from the game log
-    "WR Malachi Toney (ankle surgery) has missed the last 3 games and was upgraded only to doubtful on Wednesday's ACC report for Boston College."
-CFB games/401858540/reasons[0]: games-missed count ("missed four games") last verified 5 days ago: re-count it from the game log
-    "Sayin (right elbow) has missed four games and is not expected to play Michigan; Fahey starts. RB Ja'Kobi Jackson (out since Oct. 10) is also unlikely."
-CFB games/401869535/reasons[1]: "beat liberty": no such game this season in CFBD results
-    "Liberty went 8-0 in CUSA (303-113); Jacksonville State (9-3) has won 8 of its last 9 and beat Liberty in 2024 and 2025. The line opened Liberty -12.5 and moved to -13.5."
+CFB games/401858537/reasons[0]: games-missed count ("missed recent games") last verified 5 days ago: re-count it from the game log
+    "Chiles (upper body) has missed recent games, Nicco Marchiol starting; Northwestern lost those games and has lost four straight."
+CFB games/401858311/reasons[1]: games-missed count ("missed recent games") last verified 5 days ago: re-count it from the game log
+    "WR Malachi Toney (ankle surgery) has missed recent games and was upgraded only to doubtful on Wednesday's ACC report for Boston College."
+CFB games/401858540/reasons[0]: games-missed count ("missed several games") last verified 5 days ago: re-count it from the game log
+    "Sayin (right elbow) has missed several games and is not expected to play Michigan; Fahey starts. RB Ja'Kobi Jackson (out since Oct. 10) is also unlikely."
 NBA teams/ATL/watch[0]: 18-11: not found as a score or record in ESPN results
     "CJ McCollum (calf, at least four weeks) has missed four straight, all Atlanta wins (11/18-11/27); he, Jock Landale (toe), Mouhamed Gueye and Asa Newell are out at NY, NBA 11:30 AM ET report."
 NBA teams/CLE/watch[0]: 3-4: not found as a score or record in ESPN results
