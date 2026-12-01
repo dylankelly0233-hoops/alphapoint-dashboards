@@ -57,6 +57,22 @@ the numbers · sources · last verified, with `reasons` folded under "Details". 
 - `sources`: the 1-3 best links (most official first), each with `source`, `url`, `date`.
 - `reasons`: the detail sentences, as before (at most 3).
 
+**Plain, accurate language (Dylan, 2026-11-30).** Write `why`, `reasons`, `swings` and rating-watch text for a reader
+who is new to the site and knows nothing about how our model works. Every sentence must be true and make intuitive
+sense on its own.
+- **Say what moved, by how much, and why, then tie it to the gap.** Candidates carry `rating_change` per team (our
+  rating `from` → `to` between two dates, in points; only when it moved 0.5+). Use it:
+  "Our Chargers rating fell 2.3 pts after the 35-10 loss in Uiagalelei's first start. If Herbert starts, that one game
+  likely makes us too low on the Chargers, which could explain part of the 3.5-pt difference."
+- **Describe our model only with facts the candidates give you** (`qb.in_our_line`, `rating_change`, `injury_pts`,
+  `history`). Never guess at what our line "counts", "assumes" or "includes". Our ratings come from past results; news
+  changes our line only after games are played.
+- **Plain words, no shorthand.** Team names, not abbreviations ("Buccaneers −6.5", not "TB -6.5"). "Our line" and
+  "the market's line", not "ours" / "mkt". No betting jargon (steam, sharp money, fade, priced in, juice): say what
+  happened ("the line moved from Buccaneers −4.5 to −6.5"). Use "unaccounted for", never "left".
+- **One idea per sentence, one hedge at most** ("likely", not "may possibly perhaps"). Points to one decimal at most.
+- **Don't overclaim.** Say "could explain part of" unless the numbers show it covers the whole gap.
+
 ## 1. Rating watch (every team in `watch_teams`)
 Our ratings (our own models) are built from **past results**. Since 2026-11-24 only NFL and college basketball are published, and they no longer use TeamRankings, nfelo, Sagarin, Torvik, SP+ or Haslametrics: never name those sources in a note. They go wrong when the team that played those games is not the team taking the field now. For each team, look back over this week and the previous 4-6 weeks (whole season for long absences) and list anything that makes the past results a poor guide to the team today:
 - **A key player missed games and is back** (ratings built through his absence: `too_low`). Say how many games he missed and when he returned.

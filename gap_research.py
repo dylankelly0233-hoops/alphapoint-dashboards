@@ -245,6 +245,40 @@ def if_out_game(sport, gid, home, away, ours, wire_items=None):
     return rows
 
 
+_RHIST = {}
+
+
+def rating_change(sport, team, days=7, min_change=0.5):
+    """
+    How far our rating of a team moved over about the last week, from ratings_history_{sport}.csv:
+    {'from_date', 'from', 'to_date', 'to', 'change'} in points, or None when it moved less than min_change.
+    Compared only within the current rating method (extras.RATING_RESET), so the start date can be under a week back.
+    """
+    if sport not in _RHIST:
+        try:
+            h = pd.read_csv(f'ratings_history_{sport}.csv', dtype={'team': str, 'date': str})
+            import extras        # lazy: extras imports this module's neighbours
+            since = extras.RATING_RESET.get(sport)
+            _RHIST[sport] = h[h['date'] >= since] if since else h
+        except (OSError, ValueError, ImportError):
+            _RHIST[sport] = None
+    h = _RHIST[sport]
+    if h is None:
+        return None
+    t = h[h['team'] == str(team)].sort_values('date')
+    if len(t) < 2:
+        return None
+    end = t.iloc[-1]
+    cutoff = (pd.Timestamp(end['date']) - pd.Timedelta(days=days)).strftime('%Y-%m-%d')
+    before = t[t['date'] <= cutoff]
+    start = before.iloc[-1] if len(before) else t.iloc[0]
+    d = float(end['rating']) - float(start['rating'])
+    if abs(d) < min_change:
+        return None
+    return {'from_date': start['date'], 'from': round(float(start['rating']), 1), 'to_date': end['date'],
+            'to': round(float(end['rating']), 1), 'change': round(d, 1)}
+
+
 def write_candidates(sport, games, wire_path=None, wire=None, sharp=None):
     """
     games: [{gid, kick, home, away, home_name, away_name, ours, market, opened, sources: {name: home margin}, weather}]
@@ -274,8 +308,12 @@ def write_candidates(sport, games, wire_path=None, wire=None, sharp=None):
                     'sources': {k: _r(sport, v) for k, v in (g.get('sources') or {}).items() if v == v},
                     'injury_wire': {t: [_inj_text(i) for i in wire.get(t, [])] for t in (g['home'], g['away'])},
                     'history': {g['home_name']: history(sport, g['home'], gap), g['away_name']: history(sport, g['away'], -gap)}})
+        rc = {nm: rating_change(sport, t) for t, nm in ((g['home'], g['home_name']), (g['away'], g['away_name']))}
+        rc = {nm: v for nm, v in rc.items() if v}
+        if rc:      # so a note can say 'our Chargers rating fell 2.2 pts after the 35-10 loss' (Dylan, 2026-11-30)
+            rec['rating_change'] = rc
         # injuries in points (Dylan, 2026-11-30): what the out / doubtful players are worth, and the gap left once our
-        # line counts them (CBB / NBA player values; NFL quarterback changes are already inside our line)
+        # line counts them (CBB / NBA player values; an NFL backup QB at our proposed adjustment, which is NOT in our line)
         ip = {t: injury_points(sport, g['gid'], t, wire) for t in (g['home'], g['away'])}
         pts = {t: v[0] for t, v in ip.items()}
         if any(pts.values()):
