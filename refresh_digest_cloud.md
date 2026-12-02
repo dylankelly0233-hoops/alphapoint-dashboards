@@ -12,7 +12,7 @@ All times are Eastern: `TZ=America/New_York date '+%Y-%m-%d %H:%M'`.
 ```
 git checkout main && git pull --rebase
 git fetch origin data
-for f in BUILT_AT.txt pages.txt model_health.txt gap_health.txt site_check.txt; do echo "== $f"; git show origin/data:$f; done
+for f in BUILT_AT.txt pages.txt model_health.txt gap_health.txt site_check.txt rollover.txt; do echo "== $f"; git show origin/data:$f; done
 for s in cfb nfl cbb; do echo "== $s"; cat reports/last_refresh_$s.md 2>/dev/null || echo "(no report)"; done
 curl -s "https://api.github.com/repos/dylankelly0233-hoops/alphapoint-dashboards/actions/runs?per_page=30" \
   | python3 -c "import json,sys; d=json.load(sys.stdin); [print(r['name'], r['conclusion'] or r['status'], r['created_at']) for r in d.get('workflow_runs', [])]"
@@ -42,6 +42,8 @@ Body:
      GitHub schedules are in UTC, so they run an hour off after the clocks change. Add `Clocks changed Sunday: confirm
      the schedules were shifted (the laptop task "AlphaPoint: shift cloud schedules" does it, or ask Claude)` and treat
      it as a Health problem. Also flag it if this digest itself arrives at 11:20 AM or 1:20 PM instead of 12:20 PM ET.
+   - Preseason files: from `rollover.txt` (the new-season starting files the build makes itself, `rollover.py`); flag
+     each line starting with `!` as written (a model has no ratings without its file). `all OK` = nothing to flag.
    If nothing is wrong, write the single line `Health: all OK`.
 2. One short section per published sport (CFB, NFL, CBB; NBA, NHL and EPL are "coming soon" and no longer researched
    since 2026-11-29, so leave them out):

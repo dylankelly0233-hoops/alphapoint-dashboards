@@ -1459,6 +1459,11 @@ def coming_soon(name):
 def main():
     os.makedirs(SITE, exist_ok=True)
     results = {}
+    try:                                            # new-season preseason files (NFL, CFB) before the models run
+        import rollover
+        rollover.ensure()
+    except Exception as e:                          # never block the build
+        print(f'  ! rollover: {e}')
     for page, script, output, _, name, *_ in DASHBOARDS:
         src = os.path.join(HERE, output)
         before = os.path.getmtime(src) if os.path.exists(src) else 0

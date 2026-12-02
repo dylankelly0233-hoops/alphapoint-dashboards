@@ -257,7 +257,9 @@ def build_params(year):
            'stats': ALL, 'stage2': _stage2(late[cols].values, late.margin.values),
            'stage2_early': _stage2(early[cols].values, early.margin.values),
            'settings': {'HL': v2t.HL, 'RIDGE': v2t.RIDGE, 'PRIOR_W': v2t.PRIOR_W, 'PRIOR_FADE': v2t.PRIOR_FADE, 'CAP': v2t.CAP},
-           'prior': prior}
+           'prior': prior,
+           # carried forward by rollover.py to build next season's start (a, b, c per rating)
+           'prior_coefs': {k: [round(float(x), 6) for x in v[:3]] for k, v in co.items()}}
     return out
 
 

@@ -53,7 +53,7 @@ CFBD_API_KEY   = _load_key()
 CFBD_BASE      = 'https://api.collegefootballdata.com'
 CFBD_HEADERS   = {'Authorization': f'Bearer {CFBD_API_KEY}', 'accept': 'application/json'}
 
-YEAR           = 2026
+YEAR           = datetime.now().year if datetime.now().month >= 8 else datetime.now().year - 1   # season (bowls in Jan = last year's); was fixed at 2026 until 2026-12-02
 MIN_GAMES      = 4       # minimum games for a team to be included
 CACHE_HOURS    = 6       # re-fetch after 6 hours
 HTML_OUTPUT    = 'cfb_value_metrics.html'

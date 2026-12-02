@@ -48,6 +48,7 @@ MIN_POSS  = 50       # ignore box scores with implausible possession counts
 PRIOR_W   = 6.0      # last season's rating counts as this many games (walk-forward best of 3 / 6 / 10)
 PRIOR_PATH = 'cbb_prior_{season}.json'
 ROSTER_COEF = (0.715, 0.42, 2.95)   # a, b, c above
+MIN_ROSTERS = 330    # D1 teams with a CBBD roster before the roster adjustment runs (2026-27: 365)
 
 
 def _games(box, teams, asof=None):
@@ -81,13 +82,18 @@ def roster_turnover(season, cbbd_get):
     pl = pl[pl.minutes > 0].copy()
     pl['val'] = pl.porpag.fillna(0).clip(-2, 8) * pl.minutes
     ro = pd.DataFrame([{'team': t['team'], 'athlete': p.get('id')} for t in rosters for p in t.get('players') or []])
+    # 2026-12-02 (rollover.py): rosters trickle in over the summer; a team with no roster yet would count as losing
+    # everyone, so wait until nearly every team has one, and adjust only teams that do.
+    if ro.empty or ro['team'].nunique() < MIN_ROSTERS:
+        return {}
+    has_roster = set(ro['team'])
     team_min, team_val = pl.groupby('team').minutes.sum(), pl.groupby('team').val.sum()
     on = ro.merge(pl, on='athlete', how='left', suffixes=('', '_prev'))
     stay = on[on.team == on.team_prev].groupby('team').minutes.sum()
     roster_val = on.groupby('team').val.sum()
     out = {}
     for t, tm in team_min.items():
-        if tm > 0:
+        if tm > 0 and t in has_roster:
             out[t] = (float(stay.get(t, 0.0) / tm), float((roster_val.get(t, 0.0) - team_val.get(t, 0.0)) / tm))
     return out
 
@@ -104,6 +110,24 @@ def adjust_for_roster(prior, turnover, coef=ROSTER_COEF):
     return {**prior, 'O': O, 'D': D, 'roster_adjusted': True}
 
 
+def _em(prior):
+    return {t: prior['O'][t] + prior['D'][t] for t in prior['O']}
+
+
+def _checked(adjusted, base):
+    """The roster-adjusted start if it passes rollover.check against last season's final ratings, else None."""
+    import rollover
+    ok, msg = rollover.check('cbb', _em(adjusted), _em(base))
+    print(f"  CBB season start {'adjusted for roster turnover' if ok else 'roster adjustment REFUSED'}: {msg}")
+    return adjusted if ok else None
+
+
+def _save_prior(path, prior):
+    with open(path, 'w') as f:
+        json.dump({k: ({t: round(v, 4) for t, v in x.items()} if isinstance(x, dict) else
+                       (round(x, 4) if isinstance(x, float) else x)) for k, x in prior.items()}, f)
+
+
 def load_prior(season, prev_box=None, prev_teams=None, cbbd_get=None):
     """
     This season's starting point: the saved file, or built from last season's box scores (and saved). With cbbd_get,
@@ -116,23 +140,25 @@ def load_prior(season, prev_box=None, prev_teams=None, cbbd_get=None):
         if prior.get('roster_adjusted') or cbbd_get is None:
             return prior
         turnover = roster_turnover(season, cbbd_get)
-        if not turnover:
+        adj = _checked(adjust_for_roster(prior, turnover), prior) if turnover else None
+        if not adj:
             return prior
-        prior = adjust_for_roster(prior, turnover)
-        with open(path, 'w') as f:
-            json.dump({k: ({t: round(v, 4) for t, v in x.items()} if isinstance(x, dict) else
-                           (round(x, 4) if isinstance(x, float) else x)) for k, x in prior.items()}, f)
-        return prior
+        _save_prior(path, adj)
+        return adj
     if prev_box is None or prev_box.empty:
         return None
     prior = build_prior(prev_box, prev_teams)
-    if prior and cbbd_get is not None:
+    if not prior:
+        return None
+    import rollover
+    ok, msg = rollover.check('cbb', _em(prior), _em(prior))      # team count, finite values
+    if not ok:
+        print(f'  ! CBB season start from {season - 1} box scores REFUSED: {msg}')
+        return None
+    if cbbd_get is not None:
         turnover = roster_turnover(season, cbbd_get)
-        prior = adjust_for_roster(prior, turnover) if turnover else prior
-    if prior:
-        with open(path, 'w') as f:
-            json.dump({k: ({t: round(v, 4) for t, v in x.items()} if isinstance(x, dict) else
-                           (round(x, 4) if isinstance(x, float) else x)) for k, x in prior.items()}, f)
+        prior = (_checked(adjust_for_roster(prior, turnover), prior) or prior) if turnover else prior
+    _save_prior(path, prior)
     return prior
 
 
