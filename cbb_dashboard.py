@@ -281,6 +281,40 @@ def _log_sides():
         return {}
 
 
+def _flipped(x, ref):
+    """True when a spread fits `ref` far better with its sign reversed (teams swapped)."""
+    return abs(x - ref) - abs(x + ref) > 6
+
+
+def _history_last():
+    """{game id: last spread we logged (home margin, logged orientation)} from line_history_cbb.csv."""
+    try:
+        h = pd.read_csv('line_history_cbb.csv', dtype={'game_id': str}).dropna(subset=['market'])
+        return h.sort_values('ts').groupby('game_id')['market'].last().astype(float).to_dict()
+    except (OSError, ValueError, KeyError):
+        return {}
+
+
+def _pick_book(game_lines, last_logged=None, swap=False):
+    """The first LINE_BOOKS line whose favorite agrees with the other books. CBBD sometimes leaves one book's line the
+    other way round on neutral-site games (DraftKings near tip on Colorado-Stanford, Maryland-San Diego State and
+    Arizona State-South Carolina, Nov 2026, while Bovada was right). When two books disagree, our last logged line
+    (a real line doesn't change sides by 7+ points between hourly snapshots) settles it; nothing to settle it: no line."""
+    cands = [x for b in LINE_BOOKS for x in game_lines if x.get('provider') == b and x.get('spread') is not None]
+    if not cands:
+        return None
+    sp = [-float(x['spread']) * (-1 if swap else 1) for x in cands]     # home margins, logged orientation
+    if not any(_flipped(a, b) for a in sp for b in sp):
+        return cands[0]
+    for i, c in enumerate(cands):
+        others = [v for j, v in enumerate(sp) if j != i]
+        ref = float(np.median(others)) if len(others) >= 2 else last_logged
+        if ref is not None and ref == ref and not _flipped(sp[i], ref):
+            print(f"  ! CBB {c.get('provider')} line kept over a book pointing the other way")
+            return c
+    return None
+
+
 def slate(back=6):
     """
     Every D1 game from `back` days ago through LOOKAHEAD_DAYS ahead: dicts with game_id (ESPN id), kick (Eastern),
@@ -296,17 +330,21 @@ def slate(back=6):
     lines = {x.get('gameId'): x.get('lines') or [] for x in (vm.cbbd_get('/lines', q) or [])}
     media = {x.get('gameId'): x.get('broadcasts') or [] for x in (vm.cbbd_get('/games/media', q) or [])}
     logged = _log_sides()
+    hist_last = _history_last()
     out = []
     for g in games:
         gid = str(g.get('sourceId') or f"cbbd{g.get('id')}")
         home, away = g.get('homeTeam'), g.get('awayTeam')
-        book = next((x for b in LINE_BOOKS for x in lines.get(g.get('id'), []) if x.get('provider') == b), None)
         num = lambda v: float(v) if v is not None else np.nan
+        swap = logged.get(gid) == (away, home)                          # keep the logged orientation
+        book = _pick_book(lines.get(g.get('id'), []), hist_last.get(gid), swap)
         market = -num(book.get('spread')) if book else np.nan          # CBBD: home team's spread (- = home favored)
         opened = -num(book.get('spreadOpen')) if book else np.nan
+        if market == market and opened == opened and _flipped(opened, market):
+            opened = np.nan                                             # opener left the other way round by CBBD
         total = num(book.get('overUnder')) if book else np.nan
         hs, as_ = g.get('homePoints'), g.get('awayPoints')
-        if logged.get(gid) == (away, home):                             # keep the logged orientation
+        if swap:
             home, away, market, opened, hs, as_ = away, home, -market, -opened, as_, hs
         start = pd.Timestamp(g['startDate'])
         start = start.tz_localize('UTC') if start.tzinfo is None else start.tz_convert('UTC')
