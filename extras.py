@@ -233,6 +233,13 @@ def log_projections(sport, rows):
                 'flags': ','.join(r.get('flags') or []), 'sources_last': json.dumps(r.get('sources') or {}), 'hfa': r2(r.get('hfa')),
                 'context': json.dumps(r.get('context') or {})}
         gid = str(r['game_id'])
+        if gid in idx and df.at[idx[gid], 'home'] == r['away'] and df.at[idx[gid], 'away'] == r['home']:
+            # the source swapped home/away (CFBD did on a neutral-site title game, 2026-12-02): re-orient what we stored
+            i = idx[gid]
+            df.at[i, 'home'], df.at[i, 'away'] = r['home'], r['away']
+            for c in ('ours_first', 'market_first'):
+                if not _nan(df.at[i, c]):
+                    df.at[i, c] = -float(df.at[i, c])
         if gid in idx:
             for c, v in last.items():
                 df.at[idx[gid], c] = v

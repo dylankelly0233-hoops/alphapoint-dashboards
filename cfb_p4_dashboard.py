@@ -352,19 +352,68 @@ def current_week():
     return 1, 'regular'
 
 
+def _flipped(x, ref):
+    """True when a home-perspective spread fits `ref` far better with its sign reversed (team order swapped)."""
+    return abs(x - ref) - abs(x + ref) > 6
+
+
 def fetch_week_lines(week, season_type):
-    """(spread, book, opening spread) per game id, home perspective, preferred books first."""
+    """[(spread, book, opening spread, total), ...] per game id, home perspective, preferred books first.
+    CFBD sometimes swaps a neutral-site game's home/away without re-orienting every book's stored line (Indiana-UCLA,
+    Big Ten title game, 2026-12-02: Bovada kept +14 with Indiana now home), so openers that point the other way from
+    the same book's current line are dropped, and pick_line() checks each book against the others."""
     data = vm.cfbd_get('/lines', params={'year': YEAR, 'week': week, 'seasonType': season_type})
     rank = {b: i for i, b in enumerate(vm.BOOK_PRIORITY)}
     out = {}
     for g in data:
         lines = sorted(g.get('lines') or [], key=lambda l: rank.get(l.get('provider') or '', len(rank)))
-        hit = next((l for l in lines if l.get('spread') is not None), None)
-        if hit:
-            opened = hit.get('spreadOpen')
-            out[g['id']] = (float(hit['spread']), hit.get('provider', ''), float(opened) if opened is not None else None,
-                            float(hit['overUnder']) if hit.get('overUnder') is not None else np.nan)
+        cands = []
+        for l in lines:
+            if l.get('spread') is None:
+                continue
+            sp, opened = float(l['spread']), l.get('spreadOpen')
+            opened = float(opened) if opened is not None else None
+            if opened is not None and _flipped(opened, sp):
+                opened = None
+            cands.append((sp, l.get('provider', ''), opened,
+                          float(l['overUnder']) if l.get('overUnder') is not None else np.nan))
+        if cands:
+            out[g['id']] = cands
     return out
+
+
+def pick_line(cands, ref=None):
+    """The first book whose spread points the same way as `ref` (Pinnacle's line for this game, home perspective,
+    when we have it) or, without one, as the other books. Two books that disagree and nothing to settle it: None."""
+    if not cands:
+        return None
+    for i, c in enumerate(cands):
+        others = [o[0] for j, o in enumerate(cands) if j != i]
+        r = ref if ref is not None else (float(np.median(others)) if len(others) >= 2 else None)
+        if r is None and len(others) == 1 and _flipped(c[0], others[0]):
+            return None
+        if r is None or not _flipped(c[0], r):
+            return c
+    return None
+
+
+def recheck_lines(df, sharp):
+    """Re-pick each game's CFBD line against Pinnacle's (The Odds API, oriented to our home team)."""
+    if df.empty or 'market_alts' not in df:
+        return df
+    for i, r in df.iterrows():
+        s = (sharp or {}).get(frozenset((r['home'], r['away'])))
+        hp = (s or {}).get('now', (None,))[0]
+        if hp is None:
+            continue
+        ref = float(hp) if s.get('home') == r['home'] else -float(hp)
+        mkt = pick_line(r['market_alts'], ref)
+        if mkt and mkt[1] != r['market_book']:
+            print(f"  ! {r['away']} at {r['home']}: {r['market_book'] or 'CFBD books split, their'} line checked against Pinnacle; "
+                  f"using {mkt[1]} {mkt[0]:+g}")
+        df.at[i, 'market'], df.at[i, 'market_book'] = (mkt[0], mkt[1]) if mkt else (np.nan, '')
+        df.at[i, 'market_open'], df.at[i, 'total'] = (mkt[2], mkt[3]) if mkt else (None, np.nan)
+    return df
 
 
 def _hfa(r):
@@ -437,14 +486,15 @@ def build_schedule(week, season_type, p4_names, power, fcs, metrics, model=None)
             margin, hfa = own, own - (h_r - a_r)
 
         kick = pd.Timestamp(g['startDate']).tz_convert('America/New_York') if g.get('startDate') else None
-        mkt = lines.get(g.get('id'))
+        alts = lines.get(g.get('id')) or []
+        mkt = pick_line(alts)
         rows.append({
             'game_id': g.get('id'), 'kick': kick, 'tbd': bool(g.get('startTimeTBD')), 'home': home, 'away': away, 'neutral': bool(g.get('neutralSite')),
             'venue_id': g.get('venueId'), 'hfa': hfa, 'crowd': crowd_info, 'conf': bool(g.get('conferenceGame')),
             'tv': tv.get(g.get('id')),
             'home_rating': h_r, 'away_rating': a_r, 'margin': margin,
             'market': mkt[0] if mkt else np.nan, 'market_book': mkt[1] if mkt else '',
-            'market_open': mkt[2] if mkt else None, 'total': mkt[3] if mkt else np.nan,
+            'market_open': mkt[2] if mkt else None, 'total': mkt[3] if mkt else np.nan, 'market_alts': alts,
             'home_value': comp.get(home), 'away_value': comp.get(away),
             'completed': bool(g.get('completed')),
             'score': f"{g.get('awayPoints')}-{g.get('homePoints')}" if g.get('completed') else '',
@@ -1037,6 +1087,15 @@ def main():
 
     print('  Markets...')
     meta = fetch_team_meta()
+    # sharp market (Pinnacle first seen -> now), The Odds API, budget-scheduled (odds_api.py); also the referee for
+    # CFBD book lines whose sign doesn't match the game's home/away (recheck_lines)
+    kicks = [k for d in (sched, next_sched) if not d.empty for k, done in zip(d['kick'], d['completed']) if not done]
+    odds = oa.load('cfb', kicks=kicks)
+    masc = {t: m[2] for t, m in meta.items() if m[2]}
+    sharp = oa.sharp_lines(odds, oa.name_matcher({t: [t, f'{t} {masc.get(t, "")}'.strip()] for t in meta}, masc))
+    print(f"  Sharp market (Pinnacle): {len(sharp)} of {len(odds.get('events') or [])} games matched, "
+          f"fetched {odds.get('fetched') or 'never'}")
+    sched, next_sched = recheck_lines(sched, sharp), recheck_lines(next_sched, sharp)
     market_rows, no_kalshi = build_markets(sched, meta)
     print(f'  Kalshi prices for {len(market_rows) - len(no_kalshi)} of {len(market_rows)} games.')
 
@@ -1057,12 +1116,6 @@ def main():
                if v and v[2] != 'dome' and not r.completed]
     weather = wx.forecasts(outdoor)
     print(f'  Weather: forecasts for {len(weather)} of {len(outdoor)} outdoor games.')
-    # sharp market (Pinnacle first seen -> now), The Odds API, budget-scheduled (odds_api.py)
-    odds = oa.load('cfb', kicks=[r.kick for r in both.itertuples() if not r.completed])
-    masc = {t: m[2] for t, m in meta.items() if m[2]}
-    sharp = oa.sharp_lines(odds, oa.name_matcher({t: [t, f'{t} {masc.get(t, "")}'.strip()] for t in meta}, masc))
-    print(f"  Sharp market (Pinnacle): {len(sharp)} of {len(odds.get('events') or [])} games matched, "
-          f"fetched {odds.get('fetched') or 'never'}")
     # Next week's bounce-back tags can only use a team's last game if it doesn't still have a game to play this week
     pending = set(sched.loc[~sched['completed'], 'home']) | set(sched.loc[~sched['completed'], 'away'])
     next_last = {t: v for t, v in last_results(results[0], week + 1, season_type).items() if t not in pending}
