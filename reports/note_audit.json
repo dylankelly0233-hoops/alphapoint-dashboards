@@ -1,28 +1,44 @@
 {
- "generated": "2026-12-01T16:39:24+00:00",
+ "generated": "2026-12-02T14:10:47+00:00",
  "items": [
   {
    "sport": "cfb",
-   "where": "games/401858537/reasons[0]",
-   "text": "Chiles (upper body) has missed recent games, Nicco Marchiol starting; Northwestern lost those games and has lost four straight.",
+   "where": "teams/South Alabama/watch[0]",
+   "text": "QB Bishop Davenport missed 6 games (Sept. 19-Oct. 31) and started the last 4 after returning Nov. 7 (3-1); the games without him still weigh on our rating.",
    "issues": [
-    "games-missed count (\"missed recent games\") last verified 5 days ago: re-count it from the game log"
+    "games-missed count (\"missed 6 games\") last verified 3 days ago: re-count it from the game log"
    ]
   },
   {
    "sport": "cfb",
-   "where": "games/401858311/reasons[1]",
-   "text": "WR Malachi Toney (ankle surgery) has missed recent games and was upgraded only to doubtful on Wednesday's ACC report for Boston College.",
+   "where": "teams/Central Michigan/watch[0]",
+   "text": "Starting QB Angel Flores (concussion, then ankle surgery) is out for the rest of 2026 and missed the last 5 games (Oct. 24-Nov. 28); Jadyn Glasser starts. Our rating still carries Flores' starts.",
    "issues": [
-    "games-missed count (\"missed recent games\") last verified 5 days ago: re-count it from the game log"
+    "games-missed count (\"missed 5 games\") last verified 3 days ago: re-count it from the game log"
    ]
   },
   {
    "sport": "cfb",
-   "where": "games/401858540/reasons[0]",
-   "text": "Sayin (right elbow) has missed several games and is not expected to play Michigan; Fahey starts. RB Ja'Kobi Jackson (out since Oct. 10) is also unlikely.",
+   "where": "games/401869939/reasons[1]",
+   "text": "Troy QB Goose Crowder missed two games (Oct. 29, Nov. 7) and started the last three since returning, though Troy lost 45-7 to Georgia Southern on Nov. 21.",
    "issues": [
-    "games-missed count (\"missed several games\") last verified 5 days ago: re-count it from the game log"
+    "games-missed count (\"missed two games\") last verified 3 days ago: re-count it from the game log"
+   ]
+  },
+  {
+   "sport": "cfb",
+   "where": "games/401869939/returning[0]",
+   "text": "Starting QB back since Nov. 15 after missing two games (Oct. 29, Nov. 7).",
+   "issues": [
+    "games-missed count (\"missed two games\") last verified 3 days ago: re-count it from the game log"
+   ]
+  },
+  {
+   "sport": "cbb",
+   "where": "teams/Providence/watch[0]",
+   "text": "Leading scorer Devin Vanterpool (shoulder, 16 ppg) has missed the last 5 games since playing Nov. 11, per ESPN box scores; if he is cleared, our rating built without him understates the Friars.",
+   "issues": [
+    "games-missed count (\"missed 5 games\") last verified 3 days ago: re-count it from the game log"
    ]
   },
   {
@@ -110,7 +126,8 @@
    "where": "teams/LA/watch[0]",
    "text": "LW Artemi Panarin (personal) returned Nov 24 at Montreal after missing 4 games (Nov 15-22) and has played all three games since; our rating still carries those games.",
    "issues": [
-    "15-22: not found as a score or record in ESPN results"
+    "15-22: not found as a score or record in ESPN results",
+    "games-missed count (\"missed 4 games\") last verified 3 days ago: re-count it from the game log"
    ]
   },
   {
@@ -126,7 +143,7 @@
    "where": "teams/COL/watch[1]",
    "text": "D Cale Makar (lower body) returned Nov 25 in a 6-0 win over Montreal after missing three games; our ratings carry the games he missed.",
    "issues": [
-    "games-missed count (\"missed three games\") last verified 5 days ago: re-count it from the game log"
+    "games-missed count (\"missed three games\") last verified 6 days ago: re-count it from the game log"
    ]
   },
   {
