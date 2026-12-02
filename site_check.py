@@ -58,11 +58,12 @@ def _updated_age_h(page):
 
 
 def _owed(sport):
+    """Gaps the Research Assistant owes right now: flagged, unresearched and inside its window (gap_todo: football
+    7 days before kickoff, basketball 36 h), so a game next week isn't counted as late."""
     try:
-        import json
-        c = json.load(open(os.path.join(_arg('--cand', '.'), f'gap_candidates_{sport}.json'), encoding='utf-8'))
-        return {str(g['gid']) for g in c.get('games') or [] if g.get('gap_flag')}
-    except (OSError, ValueError, KeyError):
+        import gap_todo
+        return {str(g['gid']) for g in gap_todo.todo(sport, _arg('--cand', '.')).get('gaps') or []}
+    except Exception:
         return set()
 
 
@@ -90,7 +91,7 @@ def check_page(sport, path):
     if not cards:
         warns.append('no game cards (off day?)')
     no_line, no_pop, broken, no_mkt, no_pin, unresearched = [], [], [], 0, 0, []
-    owed = _owed(sport)       # flagged gaps in the Research Assistant's scope (gap_candidates), upcoming
+    owed = _owed(sport)       # gaps the Research Assistant owes now (gap_todo)
     for c in cards:
         gid = (re.search(r'data-gid="([^"]+)"', c) or [None, '?'])[1]
         ours = _foot(c, 'AlphaPoint') or _foot(c, 'Projected')
