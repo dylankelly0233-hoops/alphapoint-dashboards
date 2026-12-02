@@ -1,13 +1,13 @@
 {
  "sport": "cfb",
- "generated": "2026-12-02T04:20:07-05:00",
+ "generated": "2026-12-02T09:39:54-05:00",
  "teams": {
   "San José State": {
    "checked": "2026-11-26T09:42:42-05:00",
    "watch": []
   },
   "North Dakota State": {
-   "checked": "2026-12-01T09:45:00-05:00",
+   "checked": "2026-12-02T09:39:54-05:00",
    "watch": [
     {
      "direction": "too_low",
@@ -44,7 +44,7 @@
    "watch": []
   },
   "Jacksonville State": {
-   "checked": "2026-12-01T09:45:00-05:00",
+   "checked": "2026-12-02T09:39:54-05:00",
    "watch": []
   },
   "Colorado State": {
@@ -52,7 +52,7 @@
    "watch": []
   },
   "Boise State": {
-   "checked": "2026-12-01T09:45:00-05:00",
+   "checked": "2026-12-02T09:39:54-05:00",
    "watch": []
   },
   "Hawai'i": {
@@ -73,7 +73,7 @@
    "watch": []
   },
   "Texas Tech": {
-   "checked": "2026-12-01T09:45:00-05:00",
+   "checked": "2026-12-02T09:39:54-05:00",
    "watch": []
   },
   "TCU": {
@@ -197,7 +197,7 @@
    "watch": []
   },
   "San Diego State": {
-   "checked": "2026-12-01T09:45:00-05:00",
+   "checked": "2026-12-02T09:39:54-05:00",
    "watch": []
   },
   "Alabama": {
@@ -271,7 +271,7 @@
    ]
   },
   "Georgia": {
-   "checked": "2026-12-01T09:45:00-05:00",
+   "checked": "2026-12-02T09:39:54-05:00",
    "watch": [
     {
      "direction": "too_high",
@@ -335,7 +335,7 @@
    "watch": []
   },
   "Miami": {
-   "checked": "2026-12-01T09:45:00-05:00",
+   "checked": "2026-12-02T09:39:54-05:00",
    "watch": [
     {
      "direction": "too_low",
@@ -351,7 +351,7 @@
    ]
   },
   "Navy": {
-   "checked": "2026-12-01T09:45:00-05:00",
+   "checked": "2026-12-02T09:39:54-05:00",
    "watch": []
   },
   "Nebraska": {
@@ -396,7 +396,7 @@
    "watch": []
   },
   "Wake Forest": {
-   "checked": "2026-12-01T09:45:00-05:00",
+   "checked": "2026-12-02T09:39:54-05:00",
    "watch": [
     {
      "direction": "too_high",
@@ -603,7 +603,7 @@
    "watch": []
   },
   "New Mexico": {
-   "checked": "2026-12-01T09:45:00-05:00",
+   "checked": "2026-12-02T09:39:54-05:00",
    "watch": [
     {
      "direction": "unclear",
@@ -636,7 +636,7 @@
    "watch": []
   },
   "Toledo": {
-   "checked": "2026-12-01T09:45:00-05:00",
+   "checked": "2026-12-02T09:39:54-05:00",
    "watch": []
   },
   "UNLV": {
@@ -648,7 +648,7 @@
    "watch": []
   },
   "UTSA": {
-   "checked": "2026-12-01T09:45:00-05:00",
+   "checked": "2026-12-02T09:39:54-05:00",
    "watch": [
     {
      "direction": "unclear",
@@ -694,7 +694,7 @@
    ]
   },
   "Texas": {
-   "checked": "2026-12-01T09:45:00-05:00",
+   "checked": "2026-12-02T09:39:54-05:00",
    "watch": [
     {
      "direction": "too_high",
@@ -714,11 +714,19 @@
      "source": "CBS Sports",
      "url": "https://www.cbssports.com/college-football/news/2026-sec-championship-game-texas-georgia/",
      "date": "2026-11-27"
+    },
+    {
+     "direction": "too_high",
+     "since": "2026-11-27",
+     "text": "RG Brandon Baker (high ankle sprain, hurt at Texas A&M) is questionable for Georgia, adding to an offensive line already without LT Trevor Goosby.",
+     "source": "Newsweek",
+     "url": "https://www.aol.com/articles/texas-faces-uncertainty-over-key-183643000.html",
+     "date": "2026-11-30"
     }
    ]
   },
   "Utah": {
-   "checked": "2026-12-01T09:45:00-05:00",
+   "checked": "2026-12-02T09:39:54-05:00",
    "watch": [
     {
      "direction": "too_low",
@@ -731,9 +739,9 @@
     {
      "direction": "too_high",
      "since": "2026-11-27",
-     "text": "DT Karson Kaufusi (10 starts, 3 sacks) left the West Virginia game with an ankle injury; Scalley is 'still getting updates.'",
-     "source": "The Salt Lake Tribune",
-     "url": "https://www.sltrib.com/sports/utah-utes/2026/12/01/wayshawn-parker-injury-update/",
+     "text": "DT Karson Kaufusi (10 starts, 3 sacks) left the West Virginia game with an ankle injury and is doubtful on Utah's first Big 12 title-game availability report.",
+     "source": "KSL Sports (Big 12 availability report)",
+     "url": "https://sports.ksl.com/uncategorized/utah-tech-availability-report/579325",
      "date": "2026-12-01"
     }
    ]
@@ -853,15 +861,15 @@
    ]
   },
   "UCLA": {
-   "checked": "2026-12-01T09:45:00-05:00",
+   "checked": "2026-12-02T09:39:54-05:00",
    "watch": [
     {
      "direction": "too_high",
      "since": "2026-11-21",
-     "text": "QB Ty Dieffenbach (hip), the backup since Nico Iamaleava's season-ending injury, played through it in the 45-10 loss to USC on Nov. 28 and is not 100% for Indiana.",
-     "source": "CBS Sports",
-     "url": "https://www.cbssports.com/college-football/news/2026-big-ten-championship-game-indiana-ucla/",
-     "date": "2026-11-29",
+     "text": "QB Ty Dieffenbach (hip), the backup since Nico Iamaleava's season-ending knee injury, played hurt in the 45-10 loss to USC on Nov. 28; he is expected to start vs Indiana but may not be 100%.",
+     "source": "AP",
+     "url": "https://www.dailygazette.com/ap/sports/no-10-indiana-and-no-15-ucla-are-relying-on-quarterbacks-fighting-through-late-season/article_f8ac40bd-4ad2-51f4-a8a2-64194bb61681.html",
+     "date": "2026-12-01",
      "verified_numbers": [
       "45-10"
      ]
@@ -881,7 +889,7 @@
    "watch": []
   },
   "Indiana": {
-   "checked": "2026-12-01T09:45:00-05:00",
+   "checked": "2026-12-02T09:39:54-05:00",
    "watch": [
     {
      "direction": "too_low",
@@ -1041,7 +1049,7 @@
    "watch": []
   },
   "Liberty": {
-   "checked": "2026-12-01T09:45:00-05:00",
+   "checked": "2026-12-02T09:39:54-05:00",
    "watch": [
     {
      "direction": "too_high",
@@ -1197,11 +1205,11 @@
    "watch": []
   },
   "Buffalo": {
-   "checked": "2026-12-01T09:45:00-05:00",
+   "checked": "2026-12-02T09:39:54-05:00",
    "watch": []
   },
   "Georgia Southern": {
-   "checked": "2026-12-01T09:45:00-05:00",
+   "checked": "2026-12-02T09:39:54-05:00",
    "watch": [
     {
      "direction": "too_high",
@@ -1217,7 +1225,7 @@
    ]
   },
   "Louisiana Tech": {
-   "checked": "2026-12-01T09:45:00-05:00",
+   "checked": "2026-12-02T09:39:54-05:00",
    "watch": []
   },
   "Ohio State": {
@@ -1278,7 +1286,7 @@
    "watch": []
   },
   "Army": {
-   "checked": "2026-12-01T09:45:00-05:00",
+   "checked": "2026-12-02T09:39:54-05:00",
    "watch": [
     {
      "direction": "too_high",
@@ -1340,15 +1348,15 @@
    "watch": []
   },
   "North Texas": {
-   "checked": "2026-12-01T09:45:00-05:00",
+   "checked": "2026-12-02T09:39:54-05:00",
    "watch": [
     {
      "direction": "too_high",
      "since": "2026-11-14",
-     "text": "QB Tayven Jackson (broken collarbone) left the Nov. 14 loss to UTSA and missed the last 2 games; Neal Brown says doctors and his family will decide on the title game. Most of our rating comes from his starts.",
-     "source": "San Antonio Express-News (via Yahoo Sports)",
-     "url": "https://sports.yahoo.com/college-football/articles/utsa-draws-north-texas-american-014016953.html",
-     "date": "2026-11-29",
+     "text": "QB Tayven Jackson (collarbone) left the Nov. 14 loss to UTSA and missed the last 2 games; he is practicing and hopes to play, but the call is the doctors' and his family's. Most of our rating comes from his starts.",
+     "source": "Rotowire (citing North Texas Daily)",
+     "url": "https://www.rotowire.com/cfootball/headlines/tayven-jackson-injury-practicing-hoping-to-play-in-aac-title-game-242464",
+     "date": "2026-12-01",
      "verified_numbers": [
       "2"
      ]
@@ -1577,7 +1585,7 @@
    "checked": "2026-11-26T09:41:56-05:00"
   },
   "401869542": {
-   "checked": "2026-12-01T09:45:00-05:00",
+   "checked": "2026-12-02T09:39:54-05:00",
    "verdict": "unexplained",
    "reasons": [],
    "swings": {
@@ -1713,7 +1721,7 @@
    "swings": {}
   },
   "401858318": {
-   "checked": "2026-12-01T09:45:00-05:00",
+   "checked": "2026-12-02T09:39:54-05:00",
    "verdict": "partly",
    "reasons": [
     {
@@ -2463,7 +2471,7 @@
    "checked": "2026-11-25T09:44:43-05:00"
   },
   "401869535": {
-   "checked": "2026-12-01T09:45:00-05:00",
+   "checked": "2026-12-02T09:39:54-05:00",
    "verdict": "partly",
    "reasons": [
     {
@@ -2517,14 +2525,14 @@
    ]
   },
   "401869532": {
-   "checked": "2026-12-01T09:45:00-05:00",
+   "checked": "2026-12-02T09:39:54-05:00",
    "verdict": "explained",
    "reasons": [
     {
-     "text": "QB Tayven Jackson (upper body, surgery) left the Nov. 14 game vs UTSA and missed the last 2; Neal Brown: his status is 'to be determined', likely late in the week.",
-     "source": "Denton Record-Chronicle (via KTEN)",
-     "url": "https://www.kten.com/news/state/dominant-defensive-performances-gives-unt-spot-in-american-title-game-rematch-with-utsa/article_b9c08e85-2bbd-5f84-b51b-95993530904e.html",
-     "date": "2026-11-28"
+     "text": "QB Tayven Jackson (collarbone surgery) missed the last 2 games; he is practicing and hopes to play, but Neal Brown says the medical staff and his family will decide.",
+     "source": "Rotowire (citing North Texas Daily)",
+     "url": "https://www.rotowire.com/cfootball/headlines/tayven-jackson-injury-practicing-hoping-to-play-in-aac-title-game-242464",
+     "date": "2026-12-01"
     },
     {
      "text": "James Tyre, North Texas' fourth option at QB and a converted WR, went 9-of-10 for 122 yards in the 23-8 win over UAB; backup Chris Jimerson Jr. is out for the season.",
@@ -2542,7 +2550,7 @@
    "swings": {
     "UTSA": "Nothing changed on UTSA's side (28-22 over Tulsa, Nov. 27); the swing comes from North Texas, which the market prices without QB Tayven Jackson while our rating still mostly reflects his starts."
    },
-   "why": "The market prices North Texas without QB Tayven Jackson (status undecided); our rating of North Texas comes mostly from his starts.",
+   "why": "The market prices doubt about North Texas QB Tayven Jackson, practicing but undecided; our rating of North Texas comes mostly from his starts.",
    "numbers": {
     "gap_left": 0.0
    },
@@ -2564,7 +2572,7 @@
    ]
   },
   "401869545": {
-   "checked": "2026-12-01T09:45:00-05:00",
+   "checked": "2026-12-02T09:39:54-05:00",
    "verdict": "unexplained",
    "reasons": [
     {
@@ -2574,10 +2582,10 @@
      "date": "2026-11-27"
     },
     {
-     "text": "Texas is without edge Colin Simmons (missed the last two games), LT Trevor Goosby and RB Hollywood Smothers, which favors Georgia.",
-     "source": "CBS Sports",
-     "url": "https://www.cbssports.com/college-football/news/2026-sec-championship-game-texas-georgia/",
-     "date": "2026-11-27"
+     "text": "Texas is without edge Colin Simmons (missed the last two games), LT Trevor Goosby and RB Hollywood Smothers, and RG Brandon Baker (high ankle sprain) is questionable: all favor Georgia.",
+     "source": "Newsweek",
+     "url": "https://www.aol.com/articles/texas-faces-uncertainty-over-key-183643000.html",
+     "date": "2026-11-30"
     },
     {
      "text": "Georgia RB Nate Frazier (left ankle) was trying to practice Monday; C Drew Bobo is expected back after missing two games.",
@@ -2612,7 +2620,7 @@
    ]
   },
   "401869534": {
-   "checked": "2026-12-02T04:20:07-05:00",
+   "checked": "2026-12-02T09:39:54-05:00",
    "verdict": "partly",
    "reasons": [
     {
@@ -2622,10 +2630,10 @@
      "date": "2026-11-29"
     },
     {
-     "text": "UCLA's Ty Dieffenbach, the backup since Nico Iamaleava's season-ending injury, played through a hip injury in the 45-10 loss to USC on Nov. 28 and is described as not 100% healthy.",
-     "source": "CBS Sports",
-     "url": "https://www.cbssports.com/college-football/news/2026-big-ten-championship-game-indiana-ucla/",
-     "date": "2026-11-29"
+     "text": "UCLA QB Ty Dieffenbach (hip, left leg) is expected to start; Bob Chesney said he 'was feeling very good about being able to go,' but admitted he was never fully healthy vs USC.",
+     "source": "AP",
+     "url": "https://www.dailygazette.com/ap/sports/no-10-indiana-and-no-15-ucla-are-relying-on-quarterbacks-fighting-through-late-season/article_f8ac40bd-4ad2-51f4-a8a2-64194bb61681.html",
+     "date": "2026-12-01"
     },
     {
      "text": "Indiana's Josh Hoover returned as the starter after his shoulder injury and played well in the 41-14 win over Purdue; LB Rolijah Hardy also returned after missing three games.",
@@ -2656,20 +2664,25 @@
     "45-10",
     "41-14"
    ],
-   "why": "Indianapolis is near Indiana's campus, UCLA's QB is hurt and Hoover is back for Indiana: part of an 8.5-pt gap.",
+   "why": "Indianapolis is near Indiana's campus, UCLA's QB is still hurt and Hoover is back for Indiana: part of a 7-pt gap; ~4 pts unaccounted for.",
    "numbers": {
-    "gap_left": 4.5
+    "gap_left": 4.0
    },
    "sources": [
     {
      "source": "CBS Sports",
      "url": "https://www.cbssports.com/college-football/news/2026-big-ten-championship-game-indiana-ucla/",
      "date": "2026-11-29"
+    },
+    {
+     "source": "AP",
+     "url": "https://www.dailygazette.com/ap/sports/no-10-indiana-and-no-15-ucla-are-relying-on-quarterbacks-fighting-through-late-season/article_f8ac40bd-4ad2-51f4-a8a2-64194bb61681.html",
+     "date": "2026-12-01"
     }
    ]
   },
   "401869546": {
-   "checked": "2026-12-01T09:45:00-05:00",
+   "checked": "2026-12-02T09:39:54-05:00",
    "verdict": "unexplained",
    "reasons": [
     {
@@ -2712,7 +2725,7 @@
    ]
   },
   "401869536": {
-   "checked": "2026-12-01T09:45:00-05:00",
+   "checked": "2026-12-02T09:39:54-05:00",
    "verdict": "unexplained",
    "reasons": [
     {
@@ -2741,7 +2754,7 @@
    ]
   },
   "401874049": {
-   "checked": "2026-12-01T09:45:00-05:00",
+   "checked": "2026-12-02T09:39:54-05:00",
    "verdict": "partly",
    "reasons": [
     {

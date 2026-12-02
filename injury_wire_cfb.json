@@ -1,7 +1,7 @@
 {
  "sport": "cfb",
  "week": 14,
- "generated": "2026-12-01T09:40:00-05:00",
+ "generated": "2026-12-02T09:39:54-05:00",
  "movers": [
   {
    "team": "North Dakota State",
@@ -15,11 +15,11 @@
   {
    "team": "North Texas",
    "tag": "QB",
-   "text": "QB Tayven Jackson (broken collarbone, surgery Nov. 14) has missed 2 games; Neal Brown says the medical staff and his family will decide on the title game. WR James Tyre started vs UAB.",
-   "source": "San Antonio Express-News (via Yahoo Sports)",
-   "url": "https://sports.yahoo.com/college-football/articles/utsa-draws-north-texas-american-014016953.html",
-   "date": "2026-11-29",
-   "qb_status": "uncertain"
+   "qb_status": "uncertain",
+   "text": "QB Tayven Jackson (collarbone surgery) missed the last 2 games but is practicing and hopes to play vs UTSA; Neal Brown says medical staff and family will decide. James Tyre started vs UAB.",
+   "source": "Rotowire (citing North Texas Daily)",
+   "url": "https://www.rotowire.com/cfootball/headlines/tayven-jackson-injury-practicing-hoping-to-play-in-aac-title-game-242464",
+   "date": "2026-12-01"
   },
   {
    "team": "Georgia",
@@ -62,11 +62,11 @@
    {
     "team": "North Texas",
     "tag": "QB",
-    "text": "QB Tayven Jackson (broken collarbone, surgery Nov. 14) has missed 2 games; Neal Brown says the medical staff and his family will decide on the title game. WR James Tyre started vs UAB.",
-    "source": "San Antonio Express-News (via Yahoo Sports)",
-    "url": "https://sports.yahoo.com/college-football/articles/utsa-draws-north-texas-american-014016953.html",
-    "date": "2026-11-29",
-    "qb_status": "uncertain"
+    "qb_status": "uncertain",
+    "text": "QB Tayven Jackson (collarbone surgery) missed the last 2 games but is practicing and hopes to play vs UTSA; Neal Brown says medical staff and family will decide. James Tyre started vs UAB.",
+    "source": "Rotowire (citing North Texas Daily)",
+    "url": "https://www.rotowire.com/cfootball/headlines/tayven-jackson-injury-practicing-hoping-to-play-in-aac-title-game-242464",
+    "date": "2026-12-01"
    }
   ],
   "Georgia": [
@@ -105,6 +105,14 @@
     "source": "CBS Sports",
     "url": "https://www.cbssports.com/college-football/news/2026-sec-championship-game-texas-georgia/",
     "date": "2026-11-27"
+   },
+   {
+    "team": "Texas",
+    "tag": "KEY",
+    "text": "Texas RG Brandon Baker has a high ankle sprain from the Texas A&M game and is questionable for Georgia, per Orangebloods; he has not been ruled out. LT Trevor Goosby is out for the season.",
+    "source": "Newsweek",
+    "url": "https://www.aol.com/articles/texas-faces-uncertainty-over-key-183643000.html",
+    "date": "2026-11-30"
    }
   ],
   "Wake Forest": [
@@ -130,10 +138,10 @@
   "Utah": [
    {
     "team": "Utah",
-    "tag": "RETURNING",
-    "text": "RB Wayshawn Parker (shin) played limited snaps the last 3 games; Morgan Scalley expects him 'full go' for the Big 12 title game. DT Karson Kaufusi (ankle) is uncertain.",
-    "source": "The Salt Lake Tribune",
-    "url": "https://www.sltrib.com/sports/utah-utes/2026/12/01/wayshawn-parker-injury-update/",
+    "tag": "KEY",
+    "text": "DT Karson Kaufusi (ankle; 10 starts, 3 sacks) is doubtful on Utah's first Big 12 title-game availability report; RB Wayshawn Parker is not on it after Scalley called him 'full go'.",
+    "source": "KSL Sports (Big 12 availability report)",
+    "url": "https://sports.ksl.com/uncategorized/utah-tech-availability-report/579325",
     "date": "2026-12-01"
    }
   ]
