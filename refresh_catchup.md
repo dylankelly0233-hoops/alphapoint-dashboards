@@ -2,8 +2,9 @@
 
 Dylan, 2026-11-22: "for a real website we need to not have a day lag at any given point". The scheduled runs research
 everything at fixed times; between them, new lines get posted and lines move, so new gap games and swings appear with
-no note. This run fires every 2 hours (8:40 AM to 10:40 PM ET, after the hourly build at :17 publishes new inputs;
-it was hourly until 2026-11-29, cut to save Claude usage) and researches **only what is missing**, for the published sports (NFL, CFB,
+no note. Since 2026-12-01 this run has no fixed schedule: after each hourly build, `ra_trigger.py` runs gap_todo and fires
+this routine through its API trigger only when there is new work (pre-game checks right away, other items at least
+110 minutes apart; it replaced the 2-hourly schedule, which mostly started up with nothing to do). It researches **only what is missing**, for the published sports (NFL, CFB,
 CBB). The pre-game check still reaches every game: it lists games starting within 2 hours. When there is nothing to do, stop right away, without committing.
 **Don't edit code, don't run the dashboard scripts, and send no email.**
 
