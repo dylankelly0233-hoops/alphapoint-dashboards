@@ -1,8 +1,17 @@
 {
  "sport": "nfl",
  "week": 13,
- "generated": "2026-12-01T10:37:57-05:00",
+ "generated": "2026-12-02T10:38:07-05:00",
  "movers": [
+  {
+   "team": "NO",
+   "tag": "QB",
+   "text": "QB Tyler Shough is out indefinitely with a significant AC joint sprain in his throwing shoulder (hurt at Cincinnati); Spencer Rattler is expected to start vs. Green Bay.",
+   "source": "NBC Sports (Tom Pelissero report)",
+   "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-01/pelissero-shough-shoulder-out-indefinitely",
+   "date": "2026-12-01",
+   "qb_status": "new_starter"
+  },
   {
    "team": "LAC",
    "tag": "QB",
@@ -15,19 +24,10 @@
   {
    "team": "SF",
    "tag": "QB",
-   "text": "QB Brock Purdy (left ankle sprain) missed Week 12; Shanahan says he may practice Wednesday 'but we're not sure yet.' Mac Jones started the 20-17 win over Seattle.",
-   "source": "49ers Webzone / 4for4",
-   "url": "https://www.4for4.com/news/49ers-qb-brock-purdy-ankle-has-chance-practice-wednesday",
-   "date": "2026-11-30",
-   "qb_status": "uncertain"
-  },
-  {
-   "team": "NO",
-   "tag": "QB",
-   "text": "QB Tyler Shough (right throwing shoulder) had more tests Monday; Kellen Moore said 'we should know in the next day or so.' Spencer Rattler starts vs. Green Bay if Shough can't.",
-   "source": "RotoWire",
-   "url": "https://www.rotowire.com/football/headlines/spencer-rattler-news-will-start-if-shough-cant-play-650697",
-   "date": "2026-11-30",
+   "text": "QB Brock Purdy (mid-ankle sprain) missed Week 12; Shanahan said he could return to practice Wednesday, with no call yet on the Giants game. Mac Jones started the 20-17 win over Seattle.",
+   "source": "ESPN",
+   "url": "https://www.espn.com/nfl/story/_/id/50647675/49ers-optimistic-qb-purdy-return-practice-week",
+   "date": "2026-12-01",
    "qb_status": "uncertain"
   },
   {
@@ -76,10 +76,10 @@
    {
     "team": "SF",
     "tag": "QB",
-    "text": "QB Brock Purdy (left ankle sprain) missed Week 12; Shanahan says he may practice Wednesday 'but we're not sure yet.' Mac Jones started the 20-17 win over Seattle.",
-    "source": "49ers Webzone / 4for4",
-    "url": "https://www.4for4.com/news/49ers-qb-brock-purdy-ankle-has-chance-practice-wednesday",
-    "date": "2026-11-30",
+    "text": "QB Brock Purdy (mid-ankle sprain) missed Week 12; Shanahan said he could return to practice Wednesday, with no call yet on the Giants game. Mac Jones started the 20-17 win over Seattle.",
+    "source": "ESPN",
+    "url": "https://www.espn.com/nfl/story/_/id/50647675/49ers-optimistic-qb-purdy-return-practice-week",
+    "date": "2026-12-01",
     "qb_status": "uncertain"
    },
    {
@@ -114,11 +114,11 @@
    {
     "team": "NO",
     "tag": "QB",
-    "text": "QB Tyler Shough (right throwing shoulder) had more tests Monday; Kellen Moore said 'we should know in the next day or so.' Spencer Rattler starts vs. Green Bay if Shough can't.",
-    "source": "RotoWire",
-    "url": "https://www.rotowire.com/football/headlines/spencer-rattler-news-will-start-if-shough-cant-play-650697",
-    "date": "2026-11-30",
-    "qb_status": "uncertain"
+    "text": "QB Tyler Shough is out indefinitely with a significant AC joint sprain in his throwing shoulder (hurt at Cincinnati); Spencer Rattler is expected to start vs. Green Bay.",
+    "source": "NBC Sports (Tom Pelissero report)",
+    "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-01/pelissero-shough-shoulder-out-indefinitely",
+    "date": "2026-12-01",
+    "qb_status": "new_starter"
    },
    {
     "team": "NO",
@@ -161,10 +161,10 @@
    {
     "team": "NE",
     "tag": "KEY",
-    "text": "WR A.J. Brown (hamstring) is back on IR and CB Carlton Davis III (knee) missed Week 12; G Alijah Vera-Tucker was activated from IR.",
-    "source": "New England Patriots",
-    "url": "https://www.patriots.com/news/week-12-injury-report-patriots-at-chargers",
-    "date": "2026-11-28"
+    "text": "WR A.J. Brown (hamstring) is back on IR; CB Carlton Davis III (knee) missed Week 12 and is questionable, and WR Mack Hollins (ankle) was helped off in Week 12.",
+    "source": "Sports Illustrated",
+    "url": "https://www.si.com/betting/bills-vs-patriots-prediction-odds-spread-injuries-trends-for-nfl-week-13-2026",
+    "date": "2026-12-01"
    }
   ],
   "CIN": [
@@ -181,9 +181,9 @@
    {
     "team": "HOU",
     "tag": "KEY",
-    "text": "DeMeco Ryans (Monday): initial testing on DE Will Anderson Jr.'s eye 'came back positive' and Houston expects him back this week. DE Danielle Hunter (hamstring) missed Week 12.",
-    "source": "Yahoo Sports",
-    "url": "https://sports.yahoo.com/nfl/articles/texans-hc-reveals-positive-anderson-173851731.html",
+    "text": "DeMeco Ryans expects DE Will Anderson Jr. (eye) back vs. Pittsburgh; DE Danielle Hunter (hamstring) is week-to-week and hasn't practiced in nearly three weeks.",
+    "source": "NBC Sports",
+    "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-11-30/texans-optimistic-anderson-eye-will-play-wk-13",
     "date": "2026-11-30"
    },
    {
@@ -245,17 +245,17 @@
    {
     "team": "KC",
     "tag": "RETURNING",
-    "text": "RB Kenneth Walker III (groin), out three straight games, was a full participant on Monday's estimated report. RG Trey Smith (ankle) did not practice; Hunter Nourzad is the likely fill-in.",
-    "source": "Arrowhead Pride",
-    "url": "https://www.arrowheadpride.com/kansas-city-chiefs-injuries/218025/chiefs-rams-week-13-monday-injury-report-3-chiefs-miss-practice",
-    "date": "2026-11-30"
+    "text": "RB Kenneth Walker III (groin), out three straight games, is expected to play, per Andy Reid. RG Trey Smith (ankle) has 'a good chance' to be inactive; LT Josh Simmons is still out.",
+    "source": "Yahoo Sports",
+    "url": "https://sports.yahoo.com/nfl/articles/andy-reid-just-handed-la-023000268.html",
+    "date": "2026-12-02"
    }
   ],
   "LA": [
    {
     "team": "LA",
     "tag": "CLUSTER",
-    "text": "Receivers: Puka Nacua (MCL surgery) and Davante Adams (no practice window) are out for Kansas City. LG Bill Murray (Achilles) and TE Davis Allen are on IR.",
+    "text": "Receivers: Puka Nacua (MCL surgery) and Davante Adams (IR, no practice window) are out for the Chiefs game. LG Bill Murray (Achilles) and TE Davis Allen are on IR.",
     "source": "Rams",
     "url": "https://www.therams.com/news/rams-injury-updates-steve-avila-bill-murray-davis-allen-tyler-higbee-davante-adams-week-13-2026-chiefs",
     "date": "2026-11-28"
@@ -263,10 +263,10 @@
    {
     "team": "LA",
     "tag": "RETURNING",
-    "text": "LG Steve Avila (hamstring), out the last two games, was limited on Monday's estimated report; TE Tyler Higbee (bruised lung) was limited too.",
+    "text": "LG Steve Avila (hamstring), out the last two games, was a full participant on Tuesday's report and is expected to play; C Coleman Shelton did not practice.",
     "source": "Yahoo Sports",
-    "url": "https://sports.yahoo.com/nfl/articles/rams-handed-major-injury-boost-110341934.html",
-    "date": "2026-12-01"
+    "url": "https://sports.yahoo.com/nfl/articles/rams-chiefs-injury-report-one-001625644.html",
+    "date": "2026-12-02"
    }
   ],
   "CHI": [
@@ -311,10 +311,10 @@
    {
     "team": "SEA",
     "tag": "CLUSTER",
-    "text": "OL: G Quenton Nelson (knee) and RT Abraham Lucas (ankle) missed the 20-17 loss at San Francisco; DT Leonard Williams left that game with another stinger.",
-    "source": "Sports Illustrated",
-    "url": "https://www.si.com/nfl/seahawks/onsi/leonard-williams-injury-update-seahawks-star-dt-leaves-game-in-third-quarter",
-    "date": "2026-11-29"
+    "text": "OL: G Quenton Nelson (knee) could return Monday vs. Dallas if he gets enough practice, per Mike Macdonald; RT Abraham Lucas (ankle) missed Week 12 and is day to day. DT Leonard Williams has a stinger.",
+    "source": "ClutchPoints",
+    "url": "https://clutchpoints.com/nfl/seattle-seahawks/seahawks-news-quenton-nelson-already-out-49ers-showdown-but-will-be-back-from-injury-cowboys",
+    "date": "2026-12-01"
    }
   ],
   "MIA": [
@@ -351,11 +351,11 @@
   "MIN": [
    {
     "team": "MIN",
-    "tag": "CLUSTER",
-    "text": "LT Christian Darrisaw (shoulder), WR Jordan Addison (thumb), CB Isaiah Rodgers and LB Blake Cashman (back) were inactive vs. Atlanta; no Week 13 status yet.",
-    "source": "ESPN game-day inactives",
-    "url": "https://www.espn.com/nfl/game/_/gameId/401873084",
-    "date": "2026-11-29"
+    "tag": "RETURNING",
+    "text": "WR Jordan Addison (thumb), out three games, has a realistic chance to return vs. Carolina; O'Connell was less sure about LT Christian Darrisaw (shoulder). CB Rodgers, LB Cashman progressing.",
+    "source": "Sports Illustrated",
+    "url": "https://www.si.com/nfl/vikings/onsi/breaking-down-vikings-injuries-week-13-who-s-hurt-who-could-return-panthers-01m8pz0v8tmt",
+    "date": "2026-12-01"
    }
   ],
   "DET": [

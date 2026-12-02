@@ -1,6 +1,6 @@
-Date: 2026-12-01 10:45
+Date: 2026-12-02 10:40
 Status: pushed
-Week 13 · inputs built 2026-12-01 10:19 ET · full run (wire and notes were older than 90 min).
-Injury Wire: 35 items on 25 teams; top movers: LAC Herbert still in concussion protocol (Uiagalelei if not cleared), SF Purdy may practice Wed (uncertain).
-Also new: NO Shough tests pending (Rattler if out), ARI Beck day-to-day (Slovis fallback), DAL G TJ Bass out (knee); TB lost 38-20 to CAR on MNF.
-Research Assistant: 26 teams with rating-watch items; 8 gap games (1 explained, 7 partly, 0 unexplained)
+Week 13 (inputs built 2026-12-02 10:22 ET); full run (laptop notes were from Dec 1).
+Injury Wire: 35 items; top movers: Saints QB Tyler Shough out indefinitely (AC joint sprain), Spencer Rattler starts vs. Green Bay; Chargers QB Justin Herbert still in the concussion protocol.
+Also: Purdy could practice Wednesday (no call on the Giants game); Chiefs RG Trey Smith likely inactive Thursday, Walker and Rams LG Avila expected back.
+Research Assistant: 29 teams with rating-watch items; 13 gap games (4 explained, 9 partly, 0 unexplained)
