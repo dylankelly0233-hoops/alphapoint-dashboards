@@ -1,5 +1,6 @@
-Date: 2026-12-03 09:38
+Date: 2026-12-03 18:36
 Status: pushed
-Week 14 (title games); inputs built 2026-12-03 09:20 ET; Injury Wire 11 items (movers: Miami WR Toney cleared, NDSU QB Hayes questionable).
-Research Assistant: 20 teams checked, 9 re-researched with new reports (SEC/ACC/Big Ten/Big 12 availability reports); 8 gap games researched (0 explained-by-new, 6 partly, 2 prior verdicts kept).
-Full run (laptop had not run); Liberty, Jacksonville State, Ga Southern, La Tech, Boise, SDSU, Buffalo, Toledo, Army, Navy not re-checked (prior stamps kept).
+Week 14 (conference title games); inputs built 2026-12-03 18:22 ET. Evening full run (wire was 9h old).
+Injury Wire: 10 teams; movers Georgia/Texas questionable lists, Toney (Miami) returning, NDSU Hayes and North Texas Jackson QB uncertain. New: Guyton (Texas Tech) game-time decision, Kaufusi (Utah) coin flip.
+Research Assistant: 18 teams re-verified; 9 gap games re-checked (no verdict changes). Web search found little newer than the morning's notes; Hayes and Jackson still unconfirmed.
+Warning: official Friday availability reports weren't found yet; Buffalo-Toledo and Army-Navy not re-checked.
