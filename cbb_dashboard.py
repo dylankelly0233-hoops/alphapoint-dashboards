@@ -354,7 +354,8 @@ def slate(back=6):
         out.append({'game_id': gid, 'start': start, 'kick': start.tz_convert('America/New_York'),
                     'tbd': bool(g.get('startTimeTbd')), 'home': home, 'away': away,
                     'neutral': bool(g.get('neutralSite')), 'market': market, 'opened': opened, 'total': total,
-                    'tv': tv, 'final': final, 'score': f'{as_}-{hs}' if final else ''})
+                    'tv': tv, 'final': final, 'score': f'{as_}-{hs}' if final else '',
+                    'city': g.get('city'), 'state': g.get('state')})      # venue: schedule facts (travel)
     _SLATE['games'] = out
     return out
 
@@ -447,7 +448,8 @@ def upcoming_games(by_espn, focus):
             games.append({'game_id': g['game_id'], 'kick': g['kick'], 'home': g['home'], 'away': g['away'],
                           'home_espn': espn_of.get(g['home']), 'away_espn': espn_of.get(g['away']),
                           'neutral': g['neutral'], 'market': g['market'], 'tv': g['tv'], 'total': g['total'],
-                          'opened_cbbd': g['opened'], 'score': g['score'], 'tbd': g.get('tbd', False)})
+                          'opened_cbbd': g['opened'], 'score': g['score'], 'tbd': g.get('tbd', False),
+                          'city': g.get('city'), 'state': g.get('state')})
         if games:      # a game with only its date set sits at midnight: list it after the day's timed games
             days.append((day, sorted(games, key=lambda g: g['kick'] + pd.Timedelta(hours=23, minutes=59) if g['tbd']
                                      else g['kick'])))
@@ -537,6 +539,65 @@ def build_markets(days, rating, names):
         o = cbbd_open.get(str(row['game_id']))
         row['opened'] = o if o is not None and o == o else firsts.get(str(row['game_id']))
     return rows, sorted(n for n in unmatched if n)
+
+
+STATE_CENTER = {      # rough state centers (lat, lon): travel is only a ballpark, to the nearest 50 miles
+    'AL': (32.8, -86.8), 'AK': (64.2, -149.5), 'AZ': (34.2, -111.7), 'AR': (34.9, -92.4), 'CA': (37.2, -119.5),
+    'CO': (39.0, -105.5), 'CT': (41.6, -72.7), 'DE': (39.0, -75.5), 'DC': (38.9, -77.0), 'FL': (28.6, -82.4),
+    'GA': (32.7, -83.4), 'HI': (20.8, -156.3), 'ID': (44.4, -114.6), 'IL': (40.0, -89.2), 'IN': (39.9, -86.3),
+    'IA': (42.1, -93.5), 'KS': (38.5, -98.4), 'KY': (37.5, -85.3), 'LA': (31.1, -92.0), 'ME': (45.3, -69.2),
+    'MD': (39.0, -76.8), 'MA': (42.3, -71.8), 'MI': (44.3, -85.4), 'MN': (46.3, -94.3), 'MS': (32.7, -89.7),
+    'MO': (38.4, -92.5), 'MT': (47.0, -109.6), 'NE': (41.5, -99.8), 'NV': (39.3, -116.6), 'NH': (43.7, -71.6),
+    'NJ': (40.1, -74.7), 'NM': (34.4, -106.1), 'NY': (42.9, -75.5), 'NC': (35.6, -79.4), 'ND': (47.5, -100.5),
+    'OH': (40.3, -82.8), 'OK': (35.6, -97.5), 'OR': (43.9, -120.6), 'PA': (40.9, -77.8), 'RI': (41.7, -71.5),
+    'SC': (33.9, -80.9), 'SD': (44.4, -100.2), 'TN': (35.9, -86.4), 'TX': (31.5, -99.3), 'UT': (39.3, -111.7),
+    'VT': (44.0, -72.7), 'VA': (37.5, -78.8), 'WA': (47.4, -120.5), 'WV': (38.6, -80.6), 'WI': (44.6, -89.9),
+    'WY': (43.0, -107.5)}
+
+
+def _miles(st_a, st_b):
+    """Rough distance between two states' centers; None when either is unknown or they are the same state."""
+    a, b = STATE_CENTER.get(st_a), STATE_CENTER.get(st_b)
+    if not a or not b or st_a == st_b:
+        return None
+    import math
+    p1, p2, dl = math.radians(a[0]), math.radians(b[0]), math.radians(b[1] - a[1])
+    d = math.acos(min(1.0, math.sin(p1) * math.sin(p2) + math.cos(p1) * math.cos(p2) * math.cos(dl))) * 3959
+    return int(round(d / 50.0) * 50)
+
+
+def schedule_facts(g, box):
+    """
+    Card row of plain schedule facts for an upcoming game (Dylan, 2026-12-03): days since each team's last game, where
+    that game was and roughly how far that is (CBBD venue state, so only a ballpark), and a tag when it is the team's
+    3rd game in 5 days. Facts only: nothing here is in the model, Best spots or any edge.
+    """
+    if g['score'] or box is None or box.empty or 'date' not in box:
+        return ''
+    day = pd.Timestamp(g['kick'].date())
+    here = g.get('state')
+    seen = {}
+    for x in slate():                    # last game's venue, from the slate window (the past week)
+        if x['final'] and x['score']:
+            seen[(x['home'], x['kick'].date())] = seen[(x['away'], x['kick'].date())] = (x.get('city'), x.get('state'))
+    parts = []
+    for team in (g['away'], g['home']):
+        d = pd.to_datetime(box.loc[box['team'] == team, 'date']).dt.normalize()
+        d = d[d < day]
+        if d.empty:
+            continue
+        last = d.max()
+        rest = int((day - last).days) - 1
+        bit = f'<b>{theme.esc(team)}</b> {rest} rest day{"" if rest == 1 else "s"}'
+        loc = seen.get((team, last.date()))
+        if loc and loc[0]:
+            mi = _miles(loc[1], here)
+            bit += (f', last played in {theme.esc(loc[0])}, {theme.esc(loc[1] or "")}'.rstrip(', ')
+                    + (f' (about {mi:,} mi away)' if mi else ' (same state)' if loc[1] and loc[1] == here else ''))
+        if int(((d >= day - pd.Timedelta(days=4))).sum()) >= 2:
+            bit += ' · <span class="gchip">3rd game in 5 days</span>'
+        parts.append(bit)
+    return f'<div class="lmove">{theme.k("Schedule")}{" · ".join(parts)}</div>' if parts else ''
 
 
 def team_log(box, spreads, team):
@@ -741,7 +802,9 @@ def generate_html(power, metrics, days, info):
                 odds_html = oa.sharp_row((info.get('sharp') or {}).get(frozenset((g['home'], g['away']))),
                                          str, info.get('odds_fetched'), theme.k, theme.esc)
             move = ra_html + odds_html + line_html + move
-            facts = line_html + odds_html
+            sched_html = schedule_facts(g, info['results'][0])
+            move += sched_html
+            facts = line_html + odds_html + sched_html
             mprof = info['mu_prof']
             if g['home'] in mprof and g['away'] in mprof:
                 move += mu.card_row(g['game_id'], mu.headline(mprof, mu.BASKETBALL_CATS, g['away'], g['home'], str))
