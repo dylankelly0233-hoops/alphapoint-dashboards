@@ -1,21 +1,21 @@
 {
  "sport": "cfb",
- "generated": "2026-12-02T10:20:00-05:00",
+ "generated": "2026-12-03T09:38:10-05:00",
  "teams": {
   "San José State": {
    "checked": "2026-11-26T09:42:42-05:00",
    "watch": []
   },
   "North Dakota State": {
-   "checked": "2026-12-02T09:39:54-05:00",
+   "checked": "2026-12-03T09:38:10-05:00",
    "watch": [
     {
      "direction": "too_low",
      "since": "2026-11-27",
-     "text": "QB Nathan Hayes (oblique) missed the 38-31 win at San José State, where Preston Brown started; Tim Polasek said there was 'a good chance he'll be up and running by Monday.'",
-     "source": "InForum",
-     "url": "https://inforum.com/sports/bison-media-zone/mens-sports/its-official-bison-new-mexico-to-vie-for-mwc-title",
-     "date": "2026-11-29",
+     "text": "QB Nathan Hayes (oblique) missed the win at San José State; he is questionable for the title game and says he will play. Preston Brown started that game.",
+     "source": "Rotowire",
+     "url": "https://www.rotowire.com/cfootball/headlines/nathan-hayes-injury-says-hell-play-in-mwc-title-game-242556",
+     "date": "2026-12-03",
      "verified_numbers": [
       "38-31"
      ]
@@ -73,8 +73,17 @@
    "watch": []
   },
   "Texas Tech": {
-   "checked": "2026-12-02T09:39:54-05:00",
-   "watch": []
+   "checked": "2026-12-03T09:38:10-05:00",
+   "watch": [
+    {
+     "direction": "too_high",
+     "since": "2026-12-02",
+     "text": "OLB LaDamion Guyton (5 sacks) and LB Wesley Smith are questionable on the Big 12 report; RB Quinten Joyner moved up to probable.",
+     "source": "On3",
+     "url": "https://www.on3.com/teams/utah-utes/news/second-availability-report-released-for-utah-texas-tech/",
+     "date": "2026-12-03"
+    }
+   ]
   },
   "TCU": {
    "checked": "2026-11-26T09:41:56-05:00",
@@ -275,8 +284,16 @@
    ]
   },
   "Georgia": {
-   "checked": "2026-12-02T09:39:54-05:00",
+   "checked": "2026-12-03T09:38:10-05:00",
    "watch": [
+    {
+     "direction": "too_high",
+     "since": "2026-11-28",
+     "text": "RB Nate Frazier and C Drew Bobo (missed 3 games) are both questionable on the first SEC availability report; three defenders are out.",
+     "source": "247Sports",
+     "url": "https://247sports.com/college/georgia/article/6-georgia-bulldogs-included-in-initial-injury-update-report-for-sec-championship-game-nate-frazier-drew-bobo-colin-simmons-kirby-smart-texas-longhorns-293805712/",
+     "date": "2026-12-02"
+    },
     {
      "direction": "too_high",
      "since": "2026-11-28",
@@ -287,25 +304,6 @@
      "verified_numbers": [
       "63-0"
      ]
-    },
-    {
-     "direction": "too_low",
-     "since": "2026-11-14",
-     "text": "C Drew Bobo (back) missed the last two games; Smart calls him day-to-day and he is expected to start vs Texas.",
-     "source": "Sports Illustrated",
-     "url": "https://www.si.com/college/georgia/georgia-football-waits-on-answers-to-injury-questions-on-nate-frazier-drew-bobo-01m8mzgmd095",
-     "date": "2026-11-30",
-     "verified_numbers": [
-      "two"
-     ]
-    },
-    {
-     "direction": "unclear",
-     "since": "2026-11-23",
-     "text": "Defensive coordinator Glenn Schumann was named Florida State's head coach on Nov. 23 but is staying through Georgia's season, juggling both jobs.",
-     "source": "Fox Sports",
-     "url": "https://www.foxsports.com/articles/cfb/glenn-schumann-ready-to-juggle-two-jobs-says-he-has-championship-vision-for-florida-state",
-     "date": "2026-11-29"
     }
    ]
   },
@@ -339,15 +337,15 @@
    "watch": []
   },
   "Miami": {
-   "checked": "2026-12-02T09:39:54-05:00",
+   "checked": "2026-12-03T09:38:10-05:00",
    "watch": [
     {
      "direction": "too_low",
      "since": "2026-11-08",
-     "text": "WR Malachi Toney (1,027 yards, 13 TDs) missed Miami's last four games after ankle surgery; Mario Cristobal says he is 'a go' for the ACC title game, so our rating carries those four games without him.",
-     "source": "CBS Sports",
-     "url": "https://www.cbssports.com/college-football/news/miami-wr-malachi-toney-acc-championship-game-injury-wake-forest/",
-     "date": "2026-11-29",
+     "text": "WR Malachi Toney missed Miami's last four games after ankle surgery and was cleared; Rotowire lists him probable on the ACC report (sources conflict), so our rating likely understates Miami if he plays.",
+     "source": "Rotowire",
+     "url": "https://www.rotowire.com/cfootball/headlines/malachi-toney-injury-officially-listed-as-probable-242591",
+     "date": "2026-12-03",
      "verified_numbers": [
       "four"
      ]
@@ -698,15 +696,15 @@
    ]
   },
   "Texas": {
-   "checked": "2026-12-02T09:39:54-05:00",
+   "checked": "2026-12-03T09:38:10-05:00",
    "watch": [
     {
      "direction": "too_high",
      "since": "2026-11-21",
-     "text": "Edge Colin Simmons (high ankle sprain, 10.5 sacks) has missed the last two games, Arkansas and Texas A&M; no update for the SEC title game.",
-     "source": "CBS Sports",
-     "url": "https://www.cbssports.com/college-football/news/2026-sec-championship-game-texas-georgia/",
-     "date": "2026-11-27",
+     "text": "Edge Colin Simmons (high ankle sprain, 10.5 sacks) missed the last two games and is questionable on the first SEC availability report.",
+     "source": "Saturday Down South",
+     "url": "https://www.saturdaydownsouth.com/news/college-football/3-key-players-listed-as-questionable-on-sec-championship-game-injury-report/",
+     "date": "2026-12-02",
      "verified_numbers": [
       "two"
      ]
@@ -730,8 +728,16 @@
    ]
   },
   "Utah": {
-   "checked": "2026-12-02T09:39:54-05:00",
+   "checked": "2026-12-03T09:38:10-05:00",
    "watch": [
+    {
+     "direction": "too_high",
+     "since": "2026-12-01",
+     "text": "DT Karson Kaufusi (ankle) was doubtful on the first Big 12 report and questionable on the second.",
+     "source": "On3",
+     "url": "https://www.on3.com/teams/utah-utes/news/second-availability-report-released-for-utah-texas-tech/",
+     "date": "2026-12-03"
+    },
     {
      "direction": "too_low",
      "since": "2026-11-14",
@@ -865,8 +871,16 @@
    ]
   },
   "UCLA": {
-   "checked": "2026-12-02T09:39:54-05:00",
+   "checked": "2026-12-03T09:38:10-05:00",
    "watch": [
+    {
+     "direction": "too_high",
+     "since": "2026-12-03",
+     "text": "LB Jalen Woods is doubtful and RT Hall Schmidt is out on the first Big Ten report; QB Ty Dieffenbach is not listed.",
+     "source": "247Sports",
+     "url": "https://247sports.com/college/ucla/article/ucla-football-injury-report-jalen-woods-doubtful-for-big-ten-championship-game-293803007/",
+     "date": "2026-12-03"
+    },
     {
      "direction": "too_high",
      "since": "2026-11-21",
@@ -893,7 +907,7 @@
    "watch": []
   },
   "Indiana": {
-   "checked": "2026-12-02T09:39:54-05:00",
+   "checked": "2026-12-03T09:38:10-05:00",
    "watch": [
     {
      "direction": "too_low",
@@ -1352,15 +1366,15 @@
    "watch": []
   },
   "North Texas": {
-   "checked": "2026-12-02T09:39:54-05:00",
+   "checked": "2026-12-03T09:38:10-05:00",
    "watch": [
     {
      "direction": "too_high",
      "since": "2026-11-14",
-     "text": "QB Tayven Jackson (collarbone) left the Nov. 14 loss to UTSA and missed the last 2 games; he is practicing and hopes to play, but the call is the doctors' and his family's. Most of our rating comes from his starts.",
-     "source": "Rotowire (citing North Texas Daily)",
+     "text": "QB Tayven Jackson (collarbone) missed 2 games and practiced two days running; he is trending toward playing vs UTSA but the call is not final. Backup James Tyre started vs UAB.",
+     "source": "Rotowire",
      "url": "https://www.rotowire.com/cfootball/headlines/tayven-jackson-injury-practicing-hoping-to-play-in-aac-title-game-242464",
-     "date": "2026-12-01",
+     "date": "2026-12-02",
      "verified_numbers": [
       "2"
      ]
@@ -1725,9 +1739,15 @@
    "swings": {}
   },
   "401858318": {
-   "checked": "2026-12-02T09:39:54-05:00",
+   "checked": "2026-12-03T09:38:10-05:00",
    "verdict": "partly",
    "reasons": [
+    {
+     "text": "WR Malachi Toney was cleared per Cristobal; Rotowire lists him probable on the first ACC availability report (SI says doubtful), after missing 4 games.",
+     "source": "Rotowire",
+     "url": "https://www.rotowire.com/cfootball/headlines/malachi-toney-injury-officially-listed-as-probable-242591",
+     "date": "2026-12-03"
+    },
     {
      "text": "Miami WR Malachi Toney (1,027 yards, 13 TDs) missed the last 4 games after ankle surgery; Mario Cristobal said Nov. 29 he is 'a go' for the ACC title game.",
      "source": "CBS Sports",
@@ -1739,12 +1759,6 @@
      "source": "CBS Sports",
      "url": "https://www.cbssports.com/college-football/news/ty-clark-injury-wake-forest-college-football-playoff-hopes/",
      "date": "2026-11-23"
-    },
-    {
-     "text": "Wake Forest won its last 3 games by 21+ points (49-7 at SMU, 50-29 at Georgia Tech, 31-7 over Duke); the line opened Miami -3 and is now Miami -3.5.",
-     "source": "ESPN schedule",
-     "url": "https://www.espn.com/college-football/team/schedule/_/id/154",
-     "date": "2026-11-28"
     }
    ],
    "returning": [
@@ -1756,22 +1770,17 @@
     }
    ],
    "swings": {
-    "Miami": "Last game (45-11 over Boston College) we were 4.8 pts higher on Miami; now the opponent is Wake Forest, which we rate far above the market, and the market adds Malachi Toney's return (Nov. 28)."
+    "Miami": "Miami's gap vs the market moved 11 points: the market prices WR Toney back from ankle surgery and Miami's 45-11 win over Boston College (ACC availability report, Dec. 3)."
    },
-   "why": "Toney's return for Miami and Clark's injury at Wake Forest explain part of the 7-pt gap; ~4.5 pts unaccounted for.",
+   "why": "Miami's WR Toney is cleared to return after 4 games out, which our ratings do not see; ~4 pts of the 6.5-pt gap are unaccounted for.",
    "numbers": {
-    "gap_left": 4.5
+    "gap_left": 4.0
    },
    "sources": [
     {
-     "source": "CBS Sports",
-     "url": "https://www.cbssports.com/college-football/news/miami-wr-malachi-toney-acc-championship-game-injury-wake-forest/",
-     "date": "2026-11-29"
-    },
-    {
-     "source": "CBS Sports",
-     "url": "https://www.cbssports.com/college-football/news/ty-clark-injury-wake-forest-college-football-playoff-hopes/",
-     "date": "2026-11-23"
+     "source": "Rotowire",
+     "url": "https://www.rotowire.com/cfootball/headlines/malachi-toney-injury-officially-listed-as-probable-242591",
+     "date": "2026-12-03"
     }
    ],
    "verified_numbers": [
@@ -2533,9 +2542,15 @@
    ]
   },
   "401869532": {
-   "checked": "2026-12-02T09:39:54-05:00",
+   "checked": "2026-12-03T09:38:10-05:00",
    "verdict": "explained",
    "reasons": [
+    {
+     "text": "QB Tayven Jackson (collarbone) practiced two days in a row and may return; backup James Tyre started the 23-8 win over UAB. Not confirmed.",
+     "source": "Rotowire",
+     "url": "https://www.rotowire.com/cfootball/headlines/tayven-jackson-injury-practicing-hoping-to-play-in-aac-title-game-242464",
+     "date": "2026-12-02"
+    },
     {
      "text": "QB Tayven Jackson (collarbone surgery) missed the last 2 games; he is practicing and hopes to play, but Neal Brown says the medical staff and his family will decide.",
      "source": "Rotowire (citing North Texas Daily)",
@@ -2547,31 +2562,20 @@
      "source": "San Antonio Express-News (via Yahoo Sports)",
      "url": "https://sports.yahoo.com/college-football/articles/utsa-draws-north-texas-american-014016953.html",
      "date": "2026-11-29"
-    },
-    {
-     "text": "UTSA beat North Texas 35-16 on Nov. 14; Jeff Traylor, hired by Baylor on Nov. 29, coaches the rematch. The line opened UTSA -7.5 and is now -7.",
-     "source": "ESPN",
-     "url": "https://www.espn.com/college-football/story/_/id/50358611/2026-cfb-coaching-carousel-firings-hirings",
-     "date": "2026-11-29"
     }
    ],
    "swings": {
-    "UTSA": "Nothing changed on UTSA's side (28-22 over Tulsa, Nov. 27); the swing comes from North Texas, which the market prices without QB Tayven Jackson while our rating still mostly reflects his starts."
+    "UTSA": "UTSA's gap vs the market moved 8 points; the market gave UTSA more credit when Jackson was out, and the line has fallen from UTSA -7.5 to -6 as he returned to practice."
    },
-   "why": "The market prices doubt about North Texas QB Tayven Jackson, practicing but undecided; our rating of North Texas comes mostly from his starts.",
+   "why": "North Texas QB Jackson is trending toward playing and is not yet confirmed; the market has UTSA -6, so ~2 pts of the 5.7-pt gap are unaccounted for.",
    "numbers": {
-    "gap_left": 0.0
+    "gap_left": 2.0
    },
    "sources": [
     {
-     "source": "San Antonio Express-News (via Yahoo Sports)",
-     "url": "https://sports.yahoo.com/college-football/articles/utsa-draws-north-texas-american-014016953.html",
-     "date": "2026-11-29"
-    },
-    {
-     "source": "ESPN",
-     "url": "https://www.espn.com/college-football/story/_/id/50628522/emergency-qb-james-tyre-propels-north-texas-american-title-game",
-     "date": "2026-11-29"
+     "source": "Rotowire",
+     "url": "https://www.rotowire.com/cfootball/headlines/tayven-jackson-injury-practicing-hoping-to-play-in-aac-title-game-242464",
+     "date": "2026-12-02"
     }
    ],
    "verified_numbers": [
@@ -2580,9 +2584,15 @@
    ]
   },
   "401869545": {
-   "checked": "2026-12-02T09:39:54-05:00",
-   "verdict": "unexplained",
+   "checked": "2026-12-03T09:38:10-05:00",
+   "verdict": "partly",
    "reasons": [
+    {
+     "text": "First SEC availability report (Dec. 2): Georgia RB Frazier and C Bobo and Texas edge Simmons are questionable; Georgia has three defenders out.",
+     "source": "Saturday Down South",
+     "url": "https://www.saturdaydownsouth.com/news/college-football/3-key-players-listed-as-questionable-on-sec-championship-game-injury-report/",
+     "date": "2026-12-02"
+    },
     {
      "text": "Neutral site in Atlanta; the line opened Georgia -9 and is now Georgia -10.",
      "source": "CBS Sports",
@@ -2594,43 +2604,38 @@
      "source": "Newsweek",
      "url": "https://www.aol.com/articles/texas-faces-uncertainty-over-key-183643000.html",
      "date": "2026-11-30"
-    },
-    {
-     "text": "Georgia RB Nate Frazier (left ankle) was trying to practice Monday; C Drew Bobo is expected back after missing two games.",
-     "source": "Athens Banner-Herald (via Yahoo Sports)",
-     "url": "https://sports.yahoo.com/college-football/articles/kirby-smart-said-georgia-rb-171035710.html",
-     "date": "2026-11-30"
     }
    ],
    "swings": {
-    "Texas": "No injury news behind it: the swing follows our ratings reacting to Georgia's 63-0 rout of Georgia Tech and Texas's low-scoring 16-6 win at Texas A&M; the market moved only from Georgia -9 to -10."
+    "Texas": "Texas' gap vs the market moved 9 points since its last game: the market now prices a thinner team, with Simmons, LT Goosby and RB Smothers out or doubtful (first SEC report, Dec. 2)."
    },
    "verified_numbers": [
     "63-0",
     "16-6",
     "two"
    ],
-   "why": "Texas's missing starters favor Georgia, not Texas; Frazier's ankle is small, so ~3 pts of the gap on Georgia is unaccounted for.",
+   "why": "Texas is without edge Simmons (questionable), LT Goosby and RB Smothers, which favors Georgia; ~3 pts of the 5.2-pt gap are unaccounted for.",
    "numbers": {
     "gap_left": 3.0
    },
    "sources": [
     {
-     "source": "CBS Sports",
-     "url": "https://www.cbssports.com/college-football/news/2026-sec-championship-game-texas-georgia/",
-     "date": "2026-11-27"
-    },
-    {
-     "source": "Athens Banner-Herald (via Yahoo Sports)",
-     "url": "https://sports.yahoo.com/college-football/articles/kirby-smart-said-georgia-rb-171035710.html",
-     "date": "2026-11-30"
+     "source": "247Sports",
+     "url": "https://247sports.com/college/georgia/article/6-georgia-bulldogs-included-in-initial-injury-update-report-for-sec-championship-game-nate-frazier-drew-bobo-colin-simmons-kirby-smart-texas-longhorns-293805712/",
+     "date": "2026-12-02"
     }
    ]
   },
   "401869534": {
-   "checked": "2026-12-02T09:39:54-05:00",
+   "checked": "2026-12-03T09:38:10-05:00",
    "verdict": "partly",
    "reasons": [
+    {
+     "text": "First Big Ten report: UCLA LB Jalen Woods doubtful and RT Hall Schmidt out; Indiana CB A.J. Harris doubtful, DE Kellan Wyatt questionable, QB Hoover back.",
+     "source": "247Sports",
+     "url": "https://247sports.com/college/ucla/article/ucla-football-injury-report-jalen-woods-doubtful-for-big-ten-championship-game-293803007/",
+     "date": "2026-12-03"
+    },
     {
      "text": "The game is at Lucas Oil Stadium in Indianapolis on Dec. 5, about 50 miles from Indiana's campus, so it plays closer to an Indiana home game than a neutral one.",
      "source": "CBS Sports",
@@ -2642,12 +2647,6 @@
      "source": "AP",
      "url": "https://www.dailygazette.com/ap/sports/no-10-indiana-and-no-15-ucla-are-relying-on-quarterbacks-fighting-through-late-season/article_f8ac40bd-4ad2-51f4-a8a2-64194bb61681.html",
      "date": "2026-12-01"
-    },
-    {
-     "text": "Indiana's Josh Hoover returned as the starter after his shoulder injury and played well in the 41-14 win over Purdue; LB Rolijah Hardy also returned after missing three games.",
-     "source": "CBS Sports",
-     "url": "https://www.cbssports.com/college-football/news/2026-big-ten-championship-game-indiana-ucla/",
-     "date": "2026-11-29"
     }
    ],
    "returning": [
@@ -2665,27 +2664,22 @@
     }
    ],
    "swings": {
-    "Indiana": "UCLA lost 45-10 to USC on Nov. 28 with a hobbled QB, Indiana got Josh Hoover back in a 41-14 win over Purdue, and the title game is in Indianapolis: the market jumped to Indiana -14.",
+    "Indiana": "Indiana's gap vs the market moved 11.5 points: QB Hoover returned from his shoulder injury and Indiana beat Purdue 41-14 (On3, Dec. 2).",
     "UCLA": "Our rating of UCLA fell 5.7 points after the 45-10 loss to USC on Nov. 28, played with QB Ty Dieffenbach hobbled by a hip injury; the market moved UCLA to a 14-point underdog in the Indianapolis title game (CBS Sports, Nov. 29)."
    },
    "verified_numbers": [
     "45-10",
     "41-14"
    ],
-   "why": "Indianapolis is near Indiana's campus, UCLA's QB is still hurt and Hoover is back for Indiana: part of a 7-pt gap; ~4 pts unaccounted for.",
+   "why": "The title game is about 50 miles from Indiana and UCLA is relying on a hurt QB, but ~5 pts of the 6.9-pt gap are unaccounted for.",
    "numbers": {
-    "gap_left": 4.0
+    "gap_left": 5.0
    },
    "sources": [
     {
-     "source": "CBS Sports",
-     "url": "https://www.cbssports.com/college-football/news/2026-big-ten-championship-game-indiana-ucla/",
-     "date": "2026-11-29"
-    },
-    {
-     "source": "AP",
-     "url": "https://www.dailygazette.com/ap/sports/no-10-indiana-and-no-15-ucla-are-relying-on-quarterbacks-fighting-through-late-season/article_f8ac40bd-4ad2-51f4-a8a2-64194bb61681.html",
-     "date": "2026-12-01"
+     "source": "On3",
+     "url": "https://www.on3.com/teams/indiana-hoosiers/news/initial-availability-report-is-positive-for-hoosiers-ahead-of-big-ten-championship/",
+     "date": "2026-12-02"
     }
    ]
   },
@@ -2762,9 +2756,15 @@
    ]
   },
   "401874049": {
-   "checked": "2026-12-02T09:39:54-05:00",
+   "checked": "2026-12-03T09:38:10-05:00",
    "verdict": "partly",
    "reasons": [
+    {
+     "text": "NDSU QB Nathan Hayes is questionable on the availability report and says he will play; Polasek has not committed. Preston Brown is the backup.",
+     "source": "Rotowire",
+     "url": "https://www.rotowire.com/cfootball/headlines/nathan-hayes-injury-says-hell-play-in-mwc-title-game-242556",
+     "date": "2026-12-03"
+    },
     {
      "text": "New Mexico RB Scottre Humphrey (ankle) missed the 42-19 win over Air Force; no status yet for the title game in Albuquerque.",
      "source": "InForum",
@@ -2776,31 +2776,20 @@
      "source": "InForum",
      "url": "https://inforum.com/sports/bison-media-zone/mens-sports/its-official-bison-new-mexico-to-vie-for-mwc-title",
      "date": "2026-11-29"
-    },
-    {
-     "text": "New Mexico beat NDSU 21-16 on Oct. 24. The line opened New Mexico -6.5 and is now -7.5.",
-     "source": "InForum",
-     "url": "https://inforum.com/sports/bison-media-zone/mens-sports/its-official-bison-new-mexico-to-vie-for-mwc-title",
-     "date": "2026-11-29"
     }
    ],
    "swings": {
     "North Dakota State": "Last game, with backup Preston Brown starting, we were 3.9 pts higher on NDSU than the market; now the market is higher on NDSU. QB Nathan Hayes's possible return from an oblique injury (Polasek, Nov. 29) could explain part of it."
    },
-   "why": "New Mexico's leading rusher Humphrey is hurt, a small part of it; ~6.5 pts of the gap on New Mexico is unaccounted for.",
+   "why": "NDSU QB Hayes is questionable but says he will play; New Mexico is favored by 7, and ~5 pts of our 7.8-pt gap are unaccounted for.",
    "numbers": {
-    "gap_left": 6.5
+    "gap_left": 5.0
    },
    "sources": [
     {
-     "source": "InForum",
-     "url": "https://inforum.com/sports/bison-media-zone/mens-sports/its-official-bison-new-mexico-to-vie-for-mwc-title",
-     "date": "2026-11-29"
-    },
-    {
      "source": "Rotowire",
-     "url": "https://www.rotowire.com/cfootball/headlines/scottre-humphrey-injury-unavailable-for-friday-241711",
-     "date": "2026-11-27"
+     "url": "https://www.rotowire.com/cfootball/headlines/nathan-hayes-injury-says-hell-play-in-mwc-title-game-242556",
+     "date": "2026-12-03"
     }
    ],
    "verified_numbers": [
@@ -2808,6 +2797,32 @@
     "21-16",
     "38-31"
    ]
+  },
+  "401869533": {
+   "checked": "2026-12-03T09:38:10-05:00",
+   "verdict": "partly",
+   "why": "Utah's DT Kaufusi is questionable and Texas Tech's OLB Guyton questionable; those are small, so ~2 pts of the 2.9-pt gap are unaccounted for.",
+   "numbers": {
+    "gap_left": 2.0
+   },
+   "sources": [
+    {
+     "source": "On3",
+     "url": "https://www.on3.com/teams/utah-utes/news/second-availability-report-released-for-utah-texas-tech/",
+     "date": "2026-12-03"
+    }
+   ],
+   "reasons": [
+    {
+     "text": "Second Big 12 report: Utah DT Kaufusi moved to questionable; Texas Tech OLB Guyton and LB Wesley Smith questionable, RB Joyner probable.",
+     "source": "On3",
+     "url": "https://www.on3.com/teams/utah-utes/news/second-availability-report-released-for-utah-texas-tech/",
+     "date": "2026-12-03"
+    }
+   ],
+   "swings": {
+    "Texas Tech": "Nothing found: Texas Tech's gap moved 3.6 points after its 48-27 win over TCU with no lineup change on the report."
+   }
   }
  }
 }
