@@ -67,6 +67,40 @@ def _owed(sport):
         return set()
 
 
+def _fav(txt):
+    """'Indiana −14' / 'PK' -> (team, signed spread of that team); team None for a pick'em; None if unparseable."""
+    t = (txt or '').replace('−', '-').replace('–', '-').strip()
+    if re.fullmatch(r'(?i)pk|pick.?em', t):
+        return (None, 0.0)
+    m = re.match(r'^(.*?)\s*([+-]\d+(?:\.\d+)?)\s*$', t)
+    return (m.group(1).strip(), float(m.group(2))) if m else None
+
+
+def _pin_line(card):
+    """Pinnacle's current spread shown on a card's Sharp market row ('A -3 -> B -4' keeps the last one)."""
+    m = re.search(r'Sharp market.*?Pinnacle\s*(.*?)</div>', card, re.S)
+    if not m:
+        return None
+    t = _text(re.sub(r'<span class="muted">.*?</span>', '', m.group(1), flags=re.S)).split('·')[0]
+    t = t.split('total')[0].split('→')[-1].strip(' ·')     # last number after an arrow; before the total
+    return _fav(t.replace('no move', '').strip())
+
+
+def _disagree(market, pin):
+    """Describe a market-vs-Pinnacle disagreement (different favorites, or 3+ points apart); '' when they agree."""
+    a, b = _fav(market), pin
+    if not a or not b:
+        return ''
+    (ta, na), (tb, nb) = a, b
+    if ta and tb and ta.lower() != tb.lower():
+        return f'different favorites: market {ta} {na:+g}, Pinnacle {tb} {nb:+g}'
+    if (ta is None) != (tb is None):       # one is a pick'em: the other is its distance from 0
+        d = abs(na) + abs(nb)
+    else:
+        d = abs(na - nb)
+    return f'{d:g} points apart: market {market}, Pinnacle {tb or "PK"} {nb:+g}' if d >= 3 else ''
+
+
 def check_page(sport, path):
     fails, warns, stats = [], [], {}
     if not os.path.exists(path) or os.path.getsize(path) < 20000:
@@ -91,6 +125,7 @@ def check_page(sport, path):
     if not cards:
         warns.append('no game cards (off day?)')
     no_line, no_pop, broken, no_mkt, no_pin, unresearched = [], [], [], 0, 0, []
+    disagree = []
     owed = _owed(sport)       # gaps the Research Assistant owes now (gap_todo)
     for c in cards:
         gid = (re.search(r'data-gid="([^"]+)"', c) or [None, '?'])[1]
@@ -112,6 +147,10 @@ def check_page(sport, path):
             continue
         if 'Sharp market' not in c:
             no_pin += 1
+        else:
+            dv = _disagree(mkt, _pin_line(c))
+            if dv:
+                disagree.append(f'{gid} ({dv})')
         if gid in owed and ('class="gra' not in c or 'Not researched yet' in c):
             unresearched.append(gid)
     if no_line:
@@ -127,6 +166,8 @@ def check_page(sport, path):
     if priced and no_pin:
         info.append(f'{no_pin} of {priced} priced games have no Pinnacle line yet')
     stats['info'] = info
+    if disagree:
+        warns.append(f'{len(disagree)} games where our market and Pinnacle disagree (check the market source): {"; ".join(disagree[:4])}')
     if unresearched:
         warns.append(f'{len(unresearched)} big gaps not researched yet (e.g. {unresearched[0]})')
     stats.update(no_market=no_mkt, no_pinnacle=no_pin, unresearched=len(unresearched))
