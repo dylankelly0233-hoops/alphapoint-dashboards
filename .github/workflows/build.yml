@@ -85,6 +85,16 @@ jobs:
           key: data-${{ github.run_id }}
           restore-keys: data-
 
+      # Pinnacle fetches and first-seen lines (odds_api_*.json) also ride on the data branch (saved in the publish step),
+      # so a reset cache doesn't lose them: restore any that the cache didn't bring back.
+      - name: Restore Pinnacle files from the data branch if the cache has none
+        continue-on-error: true
+        run: |
+          git fetch -q origin data 2>/dev/null || exit 0
+          for f in nfl cfb cbb; do
+            [ -f odds_api_$f.json ] || (git show origin/data:odds_api_$f.json > odds_api_$f.json 2>/dev/null && echo "restored odds_api_$f.json from data branch") || rm -f odds_api_$f.json
+          done
+
       - name: Build dashboards
         run: python build_site.py 2>&1 | tee /tmp/build.log
 
@@ -122,6 +132,7 @@ jobs:
         continue-on-error: true
         run: |
           mkdir -p /tmp/data && cp injury_candidates_*.json gap_candidates_*.json results_*.csv /tmp/data/ 2>/dev/null || true
+          cp odds_api_*.json /tmp/data/ 2>/dev/null || true   # Pinnacle files survive a cache reset
           # health reports for the cloud daily digest (refresh_digest_cloud.md); final scores for the cloud weekly email
           python -c "import model_performance as m; l, w = m.health_lines(); print('MODEL HEALTH'); [print('  ' + x) for x in l]; print('Warnings:' if w else 'Warnings: none'); [print('  ! ' + x) for x in w]" > /tmp/data/model_health.txt 2>&1 || true
           python gap_health.py > /tmp/data/gap_health.txt 2>&1 || true
