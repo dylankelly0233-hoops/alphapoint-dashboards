@@ -986,7 +986,14 @@ def main():
     # sharp market (Pinnacle first seen -> now), The Odds API, budget-scheduled (odds_api.py)
     kicks = [g['kick'] for d in days for g in d[1] if not g['score']] if days and isinstance(days[0], tuple) else []
     odds = oa.load('cbb', kicks=kicks)
-    alias = {'Little Rock': ['Arkansas-Little Rock Trojans'], 'Southeast Missouri State': ['SE Missouri St Redhawks']}   # Odds API names
+    alias = {'Little Rock': ['Arkansas-Little Rock Trojans'], 'Southeast Missouri State': ['SE Missouri St Redhawks'],
+             'American University': ['American Eagles'], 'Cal State Bakersfield': ['CSU Bakersfield Roadrunners'],
+             'Cal State Fullerton': ['CSU Fullerton Titans'], 'Cal State Northridge': ['CSU Northridge Matadors'],
+             'California Baptist': ['Cal Baptist Lancers'], 'Florida International': ["Florida Int'l Golden Panthers"],
+             'Purdue Fort Wayne': ['Fort Wayne Mastodons'], 'Grand Canyon': ['Grand Canyon Antelopes'],
+             'IU Indianapolis': ['IUPUI Jaguars'], 'Long Island University': ['LIU Sharks'],
+             'Long Beach State': ['Long Beach St 49ers'], 'Loyola Maryland': ['Loyola (MD) Greyhounds'],
+             'Northern Colorado': ['N Colorado Bears'], 'UT Martin': ['Tenn-Martin Skyhawks']}   # Odds API names
     cbb_match = oa.name_matcher({t: [t, f'{t} {(mascots or {}).get(t, "")}'.strip()] + alias.get(t, [])
                                  for t in teams['team']}, mascots)
     sharp = oa.sharp_lines(odds, cbb_match)
