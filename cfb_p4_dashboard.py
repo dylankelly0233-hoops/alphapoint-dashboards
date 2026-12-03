@@ -382,6 +382,15 @@ def fetch_week_lines(week, season_type):
     return out
 
 
+def _history_last():
+    """{game id: last spread we logged, CFBD terms (home spread, - = home favored)} from line_history_cfb.csv."""
+    try:
+        h = pd.read_csv('line_history_cfb.csv', dtype={'game_id': str}).dropna(subset=['market'])
+        return (-h.sort_values('ts').groupby('game_id')['market'].last().astype(float)).to_dict()
+    except (OSError, ValueError, KeyError):
+        return {}
+
+
 def pick_line(cands, ref=None):
     """The first book whose spread points the same way as `ref` (Pinnacle's line for this game, home perspective,
     when we have it) or, without one, as the other books. Two books that disagree and nothing to settle it: None."""
@@ -468,6 +477,7 @@ def build_schedule(week, season_type, p4_names, power, fcs, metrics, model=None)
     games = vm.cfbd_get('/games', params={'year': YEAR, 'week': week, 'seasonType': season_type})
     tv = week_tv(week, season_type)
     lines = fetch_week_lines(week, season_type)
+    hist_last = _history_last()
     comp  = dict(zip(metrics['Team'], metrics['Composite'])) if not metrics.empty else {}
 
     rows = []
@@ -488,6 +498,10 @@ def build_schedule(week, season_type, p4_names, power, fcs, metrics, model=None)
         kick = pd.Timestamp(g['startDate']).tz_convert('America/New_York') if g.get('startDate') else None
         alts = lines.get(g.get('id')) or []
         mkt = pick_line(alts)
+        if mkt is None and alts and str(g.get('id')) in hist_last:
+            # Books split with nothing to settle it (no Pinnacle line yet, e.g. 2026-12-03 when a cache reset lost the
+            # saved fetch): our last logged line breaks the tie instead of showing 'not posted'. Pinnacle re-checks later.
+            mkt = pick_line(alts, hist_last[str(g.get('id'))])
         rows.append({
             'game_id': g.get('id'), 'kick': kick, 'tbd': bool(g.get('startTimeTBD')), 'home': home, 'away': away, 'neutral': bool(g.get('neutralSite')),
             'venue_id': g.get('venueId'), 'hfa': hfa, 'crowd': crowd_info, 'conf': bool(g.get('conferenceGame')),

@@ -50,6 +50,8 @@ jobs:
 
       # Downloaded data (box scores, play-by-play, ratings pages, logos) carries over between runs,
       # so each run only re-fetches what has gone stale — this keeps API usage low.
+      # Careful: changing this path list changes the cache's version, so the next run starts with NO saved data
+      # (2026-12-02: adding rollover_state.json dropped the saved NFL/CFB Pinnacle fetches and first-seen lines).
       - uses: actions/cache@v4
         with:
           path: |
