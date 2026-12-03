@@ -1106,7 +1106,9 @@ def main():
     kicks = [k for d in (sched, next_sched) if not d.empty for k, done in zip(d['kick'], d['completed']) if not done]
     odds = oa.load('cfb', kicks=kicks)
     masc = {t: m[2] for t, m in meta.items() if m[2]}
-    sharp = oa.sharp_lines(odds, oa.name_matcher({t: [t, f'{t} {masc.get(t, "")}'.strip()] for t in meta}, masc))
+    cfb_match = oa.name_matcher({t: [t, f'{t} {masc.get(t, "")}'.strip()] for t in meta}, masc)
+    sharp = oa.sharp_lines(odds, cfb_match)
+    oa.report_unmatched(odds, cfb_match, 'CFB')          # '  !' lines reach the digest's Health section
     print(f"  Sharp market (Pinnacle): {len(sharp)} of {len(odds.get('events') or [])} games matched, "
           f"fetched {odds.get('fetched') or 'never'}")
     sched, next_sched = recheck_lines(sched, sharp), recheck_lines(next_sched, sharp)

@@ -181,8 +181,71 @@ def name_matcher(variants, mascots=None):
             k = idx.get(norm(' '.join(words[:cut])))
             if k and masc.get(k) == norm(' '.join(words[cut:])):
                 return k
-        return None
+        return _fuzzy(name, variants, masc, idx)
     return match
+
+
+_ABBR = [(r"\bint'?l\b", 'international'), (r'\bmt\b\.?', 'mount'), (r'\bcsu\b', 'cal state'), (r'\bsaint\b', 'st'),
+         (r'\bstate\b', 'st'), (r'\buniv(ersity)?\b', ''), (r'\bst\.', 'st'), (r'&', ' and '), (r'[-/]', ' ')]
+_QUAL = {'st', 'north', 'south', 'east', 'west', 'northern', 'southern', 'eastern', 'western', 'central', 'international',
+         'tech', 'am', 'oh', 'ohio', 'fl', 'fla', 'ny', 'pa', 'md', 'mo', 'la', 'ca', 'cal', 'mount', 'new', 'old'}
+
+
+def _words(t):
+    import re
+    t = str(t).lower()
+    for a, b in _ABBR:
+        t = re.sub(a, b, t)
+    return re.sub(r"[^a-z0-9 ]", '', t).split()
+
+
+def _fuzzy(name, variants, masc, idx):
+    """
+    Last resort for names the exact and mascot steps miss ('Grambling St Tigers', 'Tenn-Martin Skyhawks'). Only accepts a
+    match that is unambiguous: (1) the trailing words are exactly one school's mascot and, among schools with that mascot,
+    one is clearly the closest name (so 'Grambling St' -> Grambling); or (2) a near-identical name whose State / North /
+    (OH)-style qualifiers agree, with a clear lead over the runner-up (so 'Miami (OH)' never becomes Miami). Else None.
+    """
+    from difflib import SequenceMatcher
+    import re
+    words = str(name).split()
+    sq = lambda ws: ''.join(ws)
+    best = {}                                              # key -> best score
+    for cut in range(len(words), 0, -1):                    # the school part; the rest is a possible mascot
+        school, tail = _words(' '.join(words[:cut])), re.sub(r'[^a-z0-9]', '', ' '.join(words[cut:]).lower())
+        if not school:
+            continue
+        for key, names in variants.items():
+            m = masc.get(key)
+            mascot_ok = bool(m and tail and (tail == m or tail.endswith(m) or m.endswith(tail)))   # 'Golden Panthers'
+            for n in names:
+                cw = _words(n)
+                if not cw:
+                    continue
+                r = SequenceMatcher(None, sq(school), sq(cw)).ratio()
+                if mascot_ok:                                        # (1) mascot confirmed
+                    need = 0.7
+                elif cut == len(words) and set(school) & _QUAL == set(cw) & _QUAL:      # (2) the whole name, qualifiers agree
+                    need = 0.93
+                else:
+                    continue
+                if r >= need and r > best.get(key, 0):
+                    best[key] = r
+    if not best:
+        return None
+    ranked = sorted(best.items(), key=lambda kv: -kv[1])
+    top = ranked[0]
+    if len(ranked) > 1 and top[1] - ranked[1][1] < 0.1:
+        return None                                         # not clearly the best
+    return top[0]
+
+
+def report_unmatched(odds, match, sport):
+    """Print Odds API team names we could not settle ('  ! ' lines reach the build log's warnings and the daily digest)."""
+    miss = sorted({n for ev in odds.get('events') or [] for n in (ev.get('home_team'), ev.get('away_team')) if n and not match(n)})
+    if miss:
+        print(f"  ! Sharp market ({sport}): {len(miss)} Odds API names not matched: {'; '.join(miss[:40])}")
+    return miss
 
 
 def _pinnacle(ev):

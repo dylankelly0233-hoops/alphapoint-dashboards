@@ -894,9 +894,7 @@ def load_sharp(days, teams):
     cbb_match = oa.name_matcher({t: [t, f'{t} {(mascots or {}).get(t, "")}'.strip()] + alias.get(t, [])
                                  for t in teams['team']}, mascots)
     sharp = oa.sharp_lines(odds, cbb_match)
-    miss = sorted({n for ev in odds.get('events') or [] for n in (ev.get('home_team'), ev.get('away_team')) if n and not cbb_match(n)})
-    if miss:
-        print(f"  Sharp market: {len(miss)} Odds API names not matched: {'; '.join(miss[:40])}")
+    oa.report_unmatched(odds, cbb_match, 'CBB')          # '  !' lines reach the digest's Health section
     print(f"  Sharp market (Pinnacle): {len(sharp)} of {len(odds.get('events') or [])} games matched, "
           f"fetched {odds.get('fetched') or 'never'}")
     return odds, sharp
