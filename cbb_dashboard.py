@@ -993,7 +993,9 @@ def main():
              'Purdue Fort Wayne': ['Fort Wayne Mastodons'], 'Grand Canyon': ['Grand Canyon Antelopes'],
              'IU Indianapolis': ['IUPUI Jaguars'], 'Long Island University': ['LIU Sharks'],
              'Long Beach State': ['Long Beach St 49ers'], 'Loyola Maryland': ['Loyola (MD) Greyhounds'],
-             'Northern Colorado': ['N Colorado Bears'], 'UT Martin': ['Tenn-Martin Skyhawks']}   # Odds API names
+             'Northern Colorado': ['N Colorado Bears'], 'UT Martin': ['Tenn-Martin Skyhawks'],
+             'Grambling': ['Grambling St Tigers'], "Mount St. Mary's": ["Mt. St. Mary's Mountaineers"],
+             'Nicholls': ['Nicholls St Colonels'], 'Sam Houston': ['Sam Houston St Bearkats']}   # Odds API names
     cbb_match = oa.name_matcher({t: [t, f'{t} {(mascots or {}).get(t, "")}'.strip()] + alias.get(t, [])
                                  for t in teams['team']}, mascots)
     sharp = oa.sharp_lines(odds, cbb_match)
