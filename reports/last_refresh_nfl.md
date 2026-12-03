@@ -1,6 +1,6 @@
-Date: 2026-12-02 17:41
+Date: 2026-12-03 10:50
 Status: pushed
-Week 13 evening run (inputs built 2026-12-02 17:22 ET); full Injury Wire run (wire was from 10:38 AM), re-check of the 5:20 PM Research Assistant catch-up with Wednesday's practice reports.
-Injury Wire: 37 items; top movers: Herbert back at practice but still in the concussion protocol; Purdy and Mac Jones both limited (ankles), 49ers starter unknown.
-Also: Arizona proceeding as if Beck won't play (Slovis likely); Chiefs ruled out RG Trey Smith and OT Jaylon Moore for TNF, Rams out C Shelton; Patriots LT Will Campbell and CB Davis DNP; Eagles TE Goedert out.
-Research Assistant: 29 teams with rating-watch items; 15 gap games (6 explained, 9 partly, 0 unexplained)
+Week 13 daily run (inputs built 2026-12-03 10:17 ET); full run, no laptop run today. Thursday practice reports not yet published; checked against Wednesday's.
+Injury Wire: 38 items; top movers: Cleveland Sanders starts, Steelers Rudolph, Purdy/Mac Jones both limited, Herbert in protocol, Arizona Slovis likely over Beck.
+Also: Saints Rattler starts (Shough out indefinitely); Chiefs OL Smith/Moore out for TNF; Eagles WR Smith DNP.
+Research Assistant: 29 teams with rating-watch items; 15 gap games (6 explained, 9 partly, 0 unexplained); stamps refreshed on 9 games, 14 teams
