@@ -515,6 +515,8 @@ def build_markets(days, rating, names):
         for g in gs:
             kg = kalshi.get(frozenset((g['home'], g['away'])))
             posted = g['market'] if g['market'] == g['market'] else None      # home margin, positive = home favored
+            if g.get('market_src'):
+                posted = None            # Pinnacle's line is never logged as a CBBD first-seen / opening line
             spread = None
             if kg and posted is not None and abs(posted) >= 0.5:
                 fav, dog = (g['home'], g['away']) if posted > 0 else (g['away'], g['home'])
@@ -678,6 +680,9 @@ def generate_html(power, metrics, days, info):
             pm = theme.round_half(margin)
             proj = '—' if pd.isna(pm) else _line_text(g['home'] if pm >= 0 else g['away'], abs(pm))
             mkt = '—' if pd.isna(g['market']) else _line_text(g['home'] if g['market'] >= 0 else g['away'], abs(g['market']))
+            if g.get('market_src') and mkt != '—':
+                mkt += f' ({g["market_src"]})'          # CBBD has no line for this game: Pinnacle's, labeled
+            mk_t = np.nan if g.get('market_src') else g['market']        # tested strategies / Best spots / priced value: CBBD lines only
             side = lambda t, rt, eid: {'name': t, 'logo': logo(t), 'rating': rt, 'sd': sd,
                                        'key': t if t in focus_set else None,
                                        'signal': _pill(comp.get(t), games_played.get(t, 0)),
@@ -694,14 +699,14 @@ def generate_html(power, metrics, days, info):
             if held:      # a team's latest game isn't in the stats yet: hold every stat-based strategy for this game
                 sysl = []
             else:
-                sysl = sy.cbb(cm2.season_day(g['kick'].date(), SEASON), v2, info['opened'].get(g['game_id']), g['market'],
+                sysl = sy.cbb(cm2.season_day(g['kick'].date(), SEASON), v2, info['opened'].get(g['game_id']), mk_t,
                               g['home'], g['away'], bool(g['score']))
-                sysl += sy.cbb_3p(info.get('p3') or {}, g['market'], g['home'], g['away'], bool(g['score']))
-                sysl += sy.cbb_track(game_last(info, g), g['kick'].date(), g['market'], g['home'], g['away'], bool(g['score']))
+                sysl += sy.cbb_3p(info.get('p3') or {}, mk_t, g['home'], g['away'], bool(g['score']))
+                sysl += sy.cbb_track(game_last(info, g), g['kick'].date(), mk_t, g['home'], g['away'], bool(g['score']))
             t_ours = info['total_fn'](g['home'], g['away'], g['neutral']) if info.get('total_fn') else np.nan
             nh = None if g['score'] else gr.lean_hold('cbb', g['game_id'], g['home'], g['away'], g['home'], g['away'], {})
             # the Best spots entry first, so the card's Strategies row can carry its Fair Line Value line too
-            sp = ex.spot('CBB', 'cbb.html#games', g['kick'], g['away'], g['home'], margin, g['market'], [],
+            sp = ex.spot('CBB', 'cbb.html#games', g['kick'], g['away'], g['home'], margin, mk_t, [],
                          [(t, _signal(comp.get(t), games_played.get(t, 0))) for t in (g['away'], g['home'])],
                          info['opened'].get(g['game_id']), big, tbd=bool(g.get('tbd')), key='cbb', total=(t_ours, g.get('total')),
                          gid=g['game_id'], ctx={'p4': g['home'] in p4set or g['away'] in p4set}, systems=sysl,
@@ -717,7 +722,7 @@ def generate_html(power, metrics, days, info):
                                     k=theme.k, ctx={
                     'opened': info['opened'].get(g['game_id']), 'market': g['market'],
                     'open_total': ex.first_total('cbb', g['game_id'], g.get('total')), 'total': g.get('total')}, hold=nh)
-            pr = '' if big or g['score'] else val.card_row('cbb', margin, g['market'], g['home'], g['away'], info['val_live'])
+            pr = '' if big or g['score'] else val.card_row('cbb', margin, mk_t, g['home'], g['away'], info['val_live'])
             pr += '' if g['score'] else tot.card_row('cbb', t_ours, g.get('total', np.nan))
             hfa_all = g.get('hfa', 0.0 if g['neutral'] else HFA_POINTS)
             move += ex.why_row([('Ratings', margin - hfa_all), ('Home court', 0.0 if g['neutral'] else HFA_POINTS),
@@ -776,7 +781,7 @@ def generate_html(power, metrics, days, info):
                          'opened': info['opened'].get(g['game_id']),
                          'confidence': ex.confidence_level(by_src.get(g['home'], {}), by_src.get(g['away'], {}), hfa_g, big),
                          'flags': (['news'] if ex.news_move(info['opened'].get(g['game_id']), g['market']) else [])
-                                  + (['lopsided'] if big else []),
+                                  + (['lopsided'] if big else []) + (['pinnacle_market'] if g.get('market_src') else []),
                          'sources': {**ex.source_lines(all_src.get(g['home'], {}), all_src.get(g['away'], {}), hfa_g),
                                      **({cm2.SHADOW_LABEL: v2} if v2 is not None else {}),   # logged, never blended
                                      **({HS_SHADOW_LABEL: round(HS_SHADOW[g['home']] - HS_SHADOW[g['away']] + hfa_g, 2)}
@@ -870,6 +875,54 @@ def generate_html(power, metrics, days, info):
 # ==========================================
 # 6. MAIN
 # ==========================================
+def load_sharp(days, teams):
+    """Pinnacle (The Odds API) for the upcoming games: (odds file contents, {frozenset(teams): sharp line})."""
+    # sharp market (Pinnacle first seen -> now), The Odds API, budget-scheduled (odds_api.py)
+    mascots = dict(zip(teams['team'], teams['mascot'].fillna(''))) if 'mascot' in teams else {}
+    kicks = [g['kick'] for d in days for g in d[1] if not g['score']] if days and isinstance(days[0], tuple) else []
+    odds = oa.load('cbb', kicks=kicks)
+    alias = {'Little Rock': ['Arkansas-Little Rock Trojans'], 'Southeast Missouri State': ['SE Missouri St Redhawks'],
+             'American University': ['American Eagles'], 'Cal State Bakersfield': ['CSU Bakersfield Roadrunners'],
+             'Cal State Fullerton': ['CSU Fullerton Titans'], 'Cal State Northridge': ['CSU Northridge Matadors'],
+             'California Baptist': ['Cal Baptist Lancers'], 'Florida International': ["Florida Int'l Golden Panthers"],
+             'Purdue Fort Wayne': ['Fort Wayne Mastodons'], 'Grand Canyon': ['Grand Canyon Antelopes'],
+             'IU Indianapolis': ['IUPUI Jaguars'], 'Long Island University': ['LIU Sharks'],
+             'Long Beach State': ['Long Beach St 49ers'], 'Loyola Maryland': ['Loyola (MD) Greyhounds'],
+             'Northern Colorado': ['N Colorado Bears'], 'UT Martin': ['Tenn-Martin Skyhawks'],
+             'Grambling': ['Grambling St Tigers'], "Mount St. Mary's": ["Mt. St. Mary's Mountaineers"],
+             'Nicholls': ['Nicholls St Colonels'], 'Sam Houston': ['Sam Houston St Bearkats']}   # Odds API names
+    cbb_match = oa.name_matcher({t: [t, f'{t} {(mascots or {}).get(t, "")}'.strip()] + alias.get(t, [])
+                                 for t in teams['team']}, mascots)
+    sharp = oa.sharp_lines(odds, cbb_match)
+    miss = sorted({n for ev in odds.get('events') or [] for n in (ev.get('home_team'), ev.get('away_team')) if n and not cbb_match(n)})
+    if miss:
+        print(f"  Sharp market: {len(miss)} Odds API names not matched: {'; '.join(miss[:40])}")
+    print(f"  Sharp market (Pinnacle): {len(sharp)} of {len(odds.get('events') or [])} games matched, "
+          f"fetched {odds.get('fetched') or 'never'}")
+    return odds, sharp
+
+
+def pinnacle_fallback(days, sharp):
+    """
+    CBBD has no book line for some upcoming games (small schools, early in the day) while Pinnacle does: show Pinnacle's
+    as the market, labeled on the card (g['market_src']). It is not CBBD's opener (opened stays empty) and the tested
+    strategies, Best spots and priced value keep to CBBD lines only. Returns how many games got one.
+    """
+    n = 0
+    for _, gs in days:
+        for g in gs:
+            if g['score'] or g['market'] == g['market'] and g['market'] is not None:
+                continue
+            s = (sharp or {}).get(frozenset((g['home'], g['away'])))
+            hp = (s or {}).get('now', (None,))[0]
+            if hp is None:
+                continue
+            g['market'] = -float(hp) if s.get('home') == g['home'] else float(hp)       # home margin, positive = home favored
+            g['market_src'], g['opened'] = 'Pinnacle', None
+            n += 1
+    return n
+
+
 def main():
     os.chdir(os.path.dirname(os.path.abspath(__file__)))
     print('\n' + '█' * 80)
@@ -922,6 +975,10 @@ def main():
     print(f'  Game situations: {n_sp} games with a senior night, road trip or altitude adjustment.')
 
     print('[4/4] Markets, Injury Wire & dashboard...')
+    odds, sharp = load_sharp(days, teams)
+    n_pin = pinnacle_fallback(days, sharp)
+    if n_pin:
+        print(f'  Pinnacle used as the market for {n_pin} games CollegeBasketballData has no line for.')
     rating = dict(zip(power['team'], power['composite']))
     market_rows, unmatched_k = build_markets(days, rating, teams['team'])
     print(f"  Kalshi prices for {sum(1 for r in market_rows if r['kalshi'])} of {len(market_rows)} games.")
@@ -983,27 +1040,6 @@ def main():
     except Exception as e:
         print(f'  ! totals model failed: {e}')
         total_fn = None
-    # sharp market (Pinnacle first seen -> now), The Odds API, budget-scheduled (odds_api.py)
-    kicks = [g['kick'] for d in days for g in d[1] if not g['score']] if days and isinstance(days[0], tuple) else []
-    odds = oa.load('cbb', kicks=kicks)
-    alias = {'Little Rock': ['Arkansas-Little Rock Trojans'], 'Southeast Missouri State': ['SE Missouri St Redhawks'],
-             'American University': ['American Eagles'], 'Cal State Bakersfield': ['CSU Bakersfield Roadrunners'],
-             'Cal State Fullerton': ['CSU Fullerton Titans'], 'Cal State Northridge': ['CSU Northridge Matadors'],
-             'California Baptist': ['Cal Baptist Lancers'], 'Florida International': ["Florida Int'l Golden Panthers"],
-             'Purdue Fort Wayne': ['Fort Wayne Mastodons'], 'Grand Canyon': ['Grand Canyon Antelopes'],
-             'IU Indianapolis': ['IUPUI Jaguars'], 'Long Island University': ['LIU Sharks'],
-             'Long Beach State': ['Long Beach St 49ers'], 'Loyola Maryland': ['Loyola (MD) Greyhounds'],
-             'Northern Colorado': ['N Colorado Bears'], 'UT Martin': ['Tenn-Martin Skyhawks'],
-             'Grambling': ['Grambling St Tigers'], "Mount St. Mary's": ["Mt. St. Mary's Mountaineers"],
-             'Nicholls': ['Nicholls St Colonels'], 'Sam Houston': ['Sam Houston St Bearkats']}   # Odds API names
-    cbb_match = oa.name_matcher({t: [t, f'{t} {(mascots or {}).get(t, "")}'.strip()] + alias.get(t, [])
-                                 for t in teams['team']}, mascots)
-    sharp = oa.sharp_lines(odds, cbb_match)
-    miss = sorted({n for ev in odds.get('events') or [] for n in (ev.get('home_team'), ev.get('away_team')) if n and not cbb_match(n)})
-    if miss:
-        print(f"  Sharp market: {len(miss)} Odds API names not matched: {'; '.join(miss[:40])}")
-    print(f"  Sharp market (Pinnacle): {len(sharp)} of {len(odds.get('events') or [])} games matched, "
-          f"fetched {odds.get('fetched') or 'never'}")
     generate_html(power, metrics, days, {'sharp': sharp, 'odds_fetched': odds.get('fetched'), 'total_fn': total_fn, 'val_live': val.live_records('cbb'), 'scale': scale, 'history': hist, 'freshness': freshness, 'wire': wire_data,
                                          'market_rows': market_rows, 'results': (box, spreads),
                                          'mu_units': units, 'mu_games': mu.cover_log_box(box, sp), 'ranks': ranks,

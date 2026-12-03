@@ -243,11 +243,12 @@ def log_projections(sport, rows):
         if gid in idx:
             for c, v in last.items():
                 df.at[idx[gid], c] = v
-            if _nan(df.at[idx[gid], 'market_first']) and last['market_last'] is not None:
+            if _nan(df.at[idx[gid], 'market_first']) and last['market_last'] is not None and 'pinnacle_market' not in (r.get('flags') or []):
                 df.at[idx[gid], 'market_first'] = last['market_last']     # first line we saw for a game logged before posting
         else:
             new.append({'game_id': gid, 'home': r['home'], 'away': r['away'], 'neutral': int(bool(r.get('neutral'))),
-                        'first_logged': stamp, 'ours_first': last['ours_last'], 'market_first': last['market_last'], **last})
+                        'first_logged': stamp, 'ours_first': last['ours_last'],
+                        'market_first': None if 'pinnacle_market' in (r.get('flags') or []) else last['market_last'], **last})   # a Pinnacle stand-in is never the first book line
     if new:
         df = pd.concat([df, pd.DataFrame(new)], ignore_index=True)
     df.to_csv(path, index=False)
