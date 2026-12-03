@@ -261,7 +261,7 @@ def guide():
             "<p><b>Verdict:</b> mixed. A real lean, but the line move and the wind are open questions to run down first.</p>")
     return ('<div class="guide"><section class="card guide-intro"><h2>How to use AlphaPoint</h2>'
             '<p>A research routine for any game, about five minutes. Tap any <b>?</b> on the dashboards for a quick '
-            'definition.</p></section>'
+            'definition. On any sport page, <b>How to read a card</b> in the header replays a 30-second walkthrough of one real card.</p></section>'
             f'<ol class="steps">{steps}</ol>'
             f'<div class="example"><span class="label">Example game (made-up numbers)</span>{card}'
             f'<section class="card read">{read}</section></div></div>')

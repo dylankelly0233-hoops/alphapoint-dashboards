@@ -708,6 +708,19 @@ dialog.tmodal::backdrop { background: rgba(5, 10, 18, .6); }
 .navlink { margin-left: 4px; align-self: center; padding: 4px 4px; white-space: nowrap; color: var(--mast-muted);
            font: 600 13px/1 var(--display); letter-spacing: .8px; text-transform: uppercase; text-decoration: none; }
 .navlink:hover { color: var(--mast-ink); }
+.tourbtn { background: none; border: 0; cursor: pointer; }
+.tour-on { outline: 3px solid var(--accent); outline-offset: 3px; border-radius: 6px; position: relative; z-index: 2; }
+.tourpop { position: fixed; left: 50%; bottom: 16px; transform: translateX(-50%); z-index: 60; width: min(440px, calc(100vw - 24px));
+  padding: 12px 14px; background: var(--surface, #fff); color: var(--ink, #111); border: 1px solid var(--accent); border-radius: 10px;
+  box-shadow: 0 8px 28px rgba(0, 0, 0, .35); }
+.tourpop.inline { position: static; transform: none; width: auto; margin: 8px 0; z-index: auto; box-shadow: none; }
+.tourpop p { margin: 4px 0 10px; font-size: 14px; line-height: 1.45; }
+.tourh { font: 700 11px/1 var(--display); letter-spacing: 1px; text-transform: uppercase; color: var(--muted); }
+.tourb { display: flex; gap: 8px; justify-content: flex-end; }
+.tourb button { font: 700 12px/1 var(--display); letter-spacing: .6px; text-transform: uppercase; padding: 8px 12px; border-radius: 6px;
+  border: 1px solid var(--line, #8886); background: none; color: inherit; cursor: pointer; }
+.tourb button.go { background: var(--accent); color: #fff; border-color: var(--accent); }
+.tourb button[data-a="skip"] { margin-right: auto; border-color: transparent; color: var(--muted); }
 
 /* Pop-up game cards (popup=True): Research Assistant blurb, a few short facts, and 'Full details' in a dialog */
 .card.game .gra { margin: 10px 14px 0; padding: 7px 10px; font-size: 13.5px; line-height: 1.45; border-left: 3px solid var(--accent);
@@ -1439,20 +1452,64 @@ document.querySelectorAll('table.sortable').forEach(t => {
   render();
 })();
 
-// First visit: how to read a card (Dylan, 2026-11-24). Shown once per browser; 'Got it' hides it for good.
+// How to read a card (Dylan, 2026-11-24 banner; 2026-12-03 walkthrough on one real card). Starts by itself on the first
+// visit (once per browser), Skip or Done ends it for good, and the 'How to read a card' link in the header replays it.
 (function () {
-  const card = document.querySelector('article.card.game:not(.final)');
-  if (!card) return;
-  try { if (localStorage.getItem('ap_tip_seen')) return; } catch (e) { return; }
-  const tip = document.createElement('div');
-  tip.className = 'sincebar firsttip';
-  tip.innerHTML = '<span><b>New here?</b> Each card shows <b>our number</b> next to the <b>market</b> line; the gap is research, ' +
-                  'not a pick. Tap <b>?</b> next to any label for what it means, <b>' +
-                  (document.querySelector('.gpop') ? 'Full details' : 'Details') + '</b> for the research behind a game, ' +
-                  '<b>☆</b> to pin a team and <b>Share</b> for an image of the matchup.</span><button type="button">Got it</button>';
-  tip.querySelector('button').addEventListener('click', () => { tip.remove(); try { localStorage.setItem('ap_tip_seen', '1'); } catch (e) {} });
-  const sec = card.closest('section.page');
-  if (sec) sec.insertBefore(tip, sec.firstChild);
+  const SEEN = 'ap_tip_seen';
+  const pick = () => {
+    const cards = Array.from(document.querySelectorAll('section.page.on article.card.game:not(.final)')).filter(c => c.offsetParent);
+    const has = (c, t) => { const d = c.querySelector('dialog'); return d && d.textContent.indexOf(t) >= 0; };
+    return cards.find(c => c.querySelector('.gra') && has(c, 'Sharp market')) || cards.find(c => c.querySelector('.gra')) || cards[0];
+  };
+  let stepNo = 0, steps = [], card = null, pop = null, on = null, note = null;
+  const clear = () => {
+    if (on) on.classList.remove('tour-on'); on = null;
+    if (note) note.remove(); note = null;
+    const d = card && card.querySelector('dialog'); if (d && d.open) d.close();
+  };
+  const end = () => { clear(); if (pop) pop.remove(); pop = null; try { localStorage.setItem(SEEN, '1'); } catch (e) {} };
+  const show = () => {
+    clear();
+    const s = steps[stepNo];
+    if (s.modal) { const d = card.querySelector('dialog'); if (d && !d.open) d.showModal(); }
+    on = s.el(); if (on) { on.classList.add('tour-on'); on.scrollIntoView({ block: 'center', behavior: 'smooth' }); }
+    pop.innerHTML = '<div class="tourh">' + (stepNo + 1) + ' of ' + steps.length + ' · ' + s.t + '</div><p>' + s.b + '</p>' +
+      '<div class="tourb"><button type="button" data-a="skip">Skip</button>' + (stepNo ? '<button type="button" data-a="back">Back</button>' : '') +
+      '<button type="button" data-a="next" class="go">' + (stepNo === steps.length - 1 ? 'Done' : 'Next') + '</button></div>';
+    if (s.modal) {       // the pop-up covers the page: put the explanation inside it, above the highlighted row
+      note = pop; pop.classList.add('inline');
+      if (on) on.parentNode.insertBefore(pop, on);
+    } else { pop.classList.remove('inline'); document.body.appendChild(pop); }
+  };
+  const start = () => {
+    card = pick(); if (!card) return;
+    const f = card.querySelectorAll('footer > div');
+    const dlg = card.querySelector('dialog');
+    const sharp = dlg && Array.from(dlg.querySelectorAll('.lmove')).find(x => x.textContent.indexOf('Sharp market') >= 0);
+    steps = [
+      { t: 'Our line', b: 'AlphaPoint is the number our ratings project for this game: the favorite and by how many points.', el: () => f[0] },
+      { t: 'The market', b: 'Market is the posted line from the sportsbooks. Same format as ours, so you can compare them at a glance.', el: () => f[1] },
+      { t: 'The gap', b: 'Edge is how far apart the two numbers are, and which side our number likes. 3+ points is highlighted. It is a reason to look closer, not a bet.', el: () => f[2] }
+    ];
+    const ra = card.querySelector('.gra');
+    if (ra) steps.push({ t: 'Research Assistant', b: 'A one-line read on why the gap exists: news, injuries, matchup or a stale number. Researched only when a gap is big enough to matter.', el: () => ra });
+    if (sharp) steps.push({ t: 'Pinnacle move', modal: true, b: 'Pinnacle is a sharp sportsbook. This row shows its line when we first saw the game and now. If it has moved toward our number, informed money may agree; if away, ask what it knows.', el: () => sharp });
+    stepNo = 0;
+    try { localStorage.setItem(SEEN, '1'); } catch (e) {}
+    if (pop) pop.remove();
+    pop = document.createElement('div'); pop.className = 'tourpop'; pop.setAttribute('role', 'dialog'); pop.setAttribute('aria-label', 'How to read a card');
+    pop.addEventListener('click', e => {
+      const a = e.target.getAttribute && e.target.getAttribute('data-a'); if (!a) return;
+      if (a === 'skip' || (a === 'next' && stepNo === steps.length - 1)) end();
+      else { stepNo += a === 'next' ? 1 : -1; show(); }
+    });
+    show();
+  };
+  document.querySelectorAll('.tourbtn').forEach(b => b.addEventListener('click', () => { end(); start(); }));
+  document.addEventListener('keydown', e => { if (e.key === 'Escape' && pop && pop.isConnected) end(); });
+  let seen = true;
+  try { seen = !!localStorage.getItem(SEEN); } catch (e) {}
+  if (!seen) start();
 })();
 """
 
@@ -1487,6 +1544,7 @@ def render_page(*, title, league, headline, meta_items, tabs, footer, extra='', 
     meta = ''.join(f'<span>{esc(k)} <b>{esc(v)}</b></span>' for k, v in meta_items)
     if league != 'Home':   # outside the tab bar: a role="tablist" may only contain tabs (screen readers)
         meta += '<a class="navlink" href="index.html#guide">How to use</a>'
+        meta += '<button type="button" class="navlink tourbtn">How to read a card</button>'
     nav = ''.join(f'<button data-page="{tid}" role="tab">{esc(lbl)}</button>' for tid, lbl, _ in tabs)
     pages = ''.join(f'<section class="page" id="{tid}">{body}</section>' for tid, _, body in tabs)
     logo_css = badge_css()
