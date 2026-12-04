@@ -1,6 +1,6 @@
 {
  "sport": "cbb",
- "generated": "2026-12-04T09:30:00-05:00",
+ "generated": "2026-12-04T11:25:00-05:00",
  "teams": {
   "Dayton": {
    "checked": "2026-12-02T17:20:34-05:00",
@@ -2420,6 +2420,29 @@
    ],
    "returning": [],
    "swings": {}
+  },
+  "401911708": {
+   "verdict": "unexplained",
+   "why": "Our model has Tennessee State by 4.5 vs the market's 8.5; no injury or lineup news found for either team to justify the gap.",
+   "summary": "Our model has Tennessee State by 4.5; the market is Tennessee State -8.5 (opened -7.5). No injury or availability news found for either team before tip.",
+   "numbers": "Gap 4.0 pts; line moved 1.0 toward Tennessee State since the open.",
+   "reasons": [
+    {
+     "text": "Grambling won at Southern Miss 70-59 on 11/29 (rating up 1.1); Tennessee State lost at Oklahoma State 85-71 the same day. No current injury report found for either team.",
+     "source": "CollegeBasketballData scores",
+     "url": "https://github.com/dylankelly0233-hoops/alphapoint-dashboards/blob/main/reports/scores_cbb.csv",
+     "date": "2026-11-29"
+    }
+   ],
+   "returning": [],
+   "swings": {
+    "Grambling": "Nothing found: the market moved on Grambling without a clear reason; its 70-59 win at Southern Miss on 11/29 is the only new result."
+   },
+   "checked": "2026-12-04T11:25:00-05:00",
+   "verified_numbers": [
+    "70-59",
+    "85-71"
+   ]
   }
  }
 }
