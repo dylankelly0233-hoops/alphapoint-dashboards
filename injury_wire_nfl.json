@@ -1,51 +1,52 @@
 {
  "sport": "nfl",
  "week": 13,
- "generated": "2026-12-04T10:36:35-05:00",
+ "generated": "2026-12-04T17:55:00-05:00",
  "movers": [
-  {
-   "team": "LAC",
-   "tag": "QB",
-   "text": "QB Justin Herbert (concussion) was a full participant Thursday but is still in the concussion protocol; his Sunday status is open, DJ Uiagalelei starts if he isn't cleared.",
-   "source": "Chargers.com",
-   "url": "https://www.chargers.com/news/justin-herbert-fantasy-buccaneers-injury-report-2026",
-   "date": "2026-12-04",
-   "qb_status": "uncertain"
-  },
-  {
-   "team": "SF",
-   "tag": "QB",
-   "text": "QB Brock Purdy (ankle) is trending toward playing; GM John Lynch said he starts vs. the Giants if he passes all his markers. Mac Jones (ankle) was also limited.",
-   "source": "Niners Nation",
-   "url": "https://www.ninersnation.com/san-francisco-49ers-injuries/166684/mike-evans-and-deebo-samuel-miss-practice-brock-purdy-is-trending-in-the-right-direction",
-   "date": "2026-12-04",
-   "qb_status": "uncertain"
-  },
   {
    "team": "ARI",
    "tag": "QB",
-   "text": "QB Carson Beck (back spasms) missed practice again Thursday; Kedon Slovis is expected to make his first NFL start vs. the Eagles. RB Jeremiyah Love will not be activated.",
-   "source": "Cardinals Week 13 report (via Yahoo Sports)",
-   "url": "https://sports.yahoo.com/nfl/articles/cardinals-eagles-week-13-injury-110000234.html",
+   "text": "QB Carson Beck (back spasms) is out for Sunday per Friday's report; Kedon Slovis is set for his first NFL start vs. the Eagles. RB Jeremiyah Love not activated.",
+   "source": "Yahoo Sports injury tracker",
+   "url": "https://ca.sports.yahoo.com/news/nfl-injury-tracker-week-13-latest-news-fantasy-implications-as-cam-skattebo-ruled-out-tee-higgins-hamstring-questionable-brock-purdy-ankle-to-start-vs-giants-211246911.html",
+   "date": "2026-12-04",
+   "qb_status": "new_starter"
+  },
+  {
+   "team": "NE",
+   "tag": "QB",
+   "text": "QB Drake Maye (fibula) is out for the Bills game on the Friday report; Tommy DeVito starts. CB Carlton Davis III and DT Christian Barmore are also out.",
+   "source": "Yahoo Sports injury tracker",
+   "url": "https://ca.sports.yahoo.com/news/nfl-injury-tracker-week-13-latest-news-fantasy-implications-as-cam-skattebo-ruled-out-tee-higgins-hamstring-questionable-brock-purdy-ankle-to-start-vs-giants-211246911.html",
+   "date": "2026-12-04",
+   "qb_status": "new_starter"
+  },
+  {
+   "team": "LAC",
+   "tag": "QB",
+   "text": "QB Justin Herbert (concussion) was a full participant Friday and is listed questionable; DJ Uiagalelei starts if Herbert isn't cleared from the protocol.",
+   "source": "Yahoo Sports injury tracker",
+   "url": "https://ca.sports.yahoo.com/news/nfl-injury-tracker-week-13-latest-news-fantasy-implications-as-cam-skattebo-ruled-out-tee-higgins-hamstring-questionable-brock-purdy-ankle-to-start-vs-giants-211246911.html",
+   "date": "2026-12-04",
+   "qb_status": "uncertain"
+  },
+  {
+   "team": "ATL",
+   "tag": "QB",
+   "text": "QB Michael Penix Jr. (back, did not practice) is questionable vs. Detroit; Andy Dalton starts if he can't go. WR Jahan Dotson out, WR Zachariah Branch questionable.",
+   "source": "Falcons Wire (Yahoo) final Week 13 report",
+   "url": "https://sports.yahoo.com/nfl/articles/falcons-vs-lions-final-week-204829075.html",
    "date": "2026-12-04",
    "qb_status": "uncertain"
   },
   {
    "team": "NO",
    "tag": "QB",
-   "text": "QB Tyler Shough (throwing-shoulder AC sprain, out indefinitely) did not practice Wednesday; Spencer Rattler starts vs. Green Bay.",
-   "source": "Saints injury report",
-   "url": "https://www.neworleanssaints.com/news/injury-report-green-bay-packers-vs-new-orleans-saints-2026-nfl-week-13-wednesday",
-   "date": "2026-12-02",
+   "text": "QB Tyler Shough (shoulder) is out on the Friday report; Spencer Rattler starts vs. Green Bay. CBs Martin Emerson and Quincy Riley are questionable; both tackles have no game status.",
+   "source": "Packers.com Week 13 injury report",
+   "url": "https://packers.com/news/packers-list-10-players-questionable-vs-saints-week-13-injury-report",
+   "date": "2026-12-04",
    "qb_status": "new_starter"
-  },
-  {
-   "team": "KC",
-   "tag": "CLUSTER",
-   "text": "Chiefs ruled out RG Trey Smith and OT Jaylon Moore (ankles), WR Jalen Royals and DT Omarr Norman-Lott for the Rams game; RB Kenneth Walker III (groin, out three games) is expected to play.",
-   "source": "NFL injury report",
-   "url": "https://www.nfl.com/news/nfl-week-13-injury-report-2026-season",
-   "date": "2026-12-02"
   }
  ],
  "teams": {
@@ -83,11 +84,11 @@
    {
     "team": "SF",
     "tag": "QB",
-    "text": "QB Brock Purdy (ankle) is trending toward playing; GM John Lynch said he starts vs. the Giants if he passes all his markers. Mac Jones (ankle) was also limited.",
-    "source": "Niners Nation",
-    "url": "https://www.ninersnation.com/san-francisco-49ers-injuries/166684/mike-evans-and-deebo-samuel-miss-practice-brock-purdy-is-trending-in-the-right-direction",
+    "text": "QB Brock Purdy (ankle) is good to go per Kyle Shanahan; Mac Jones (ankle) is questionable. WR Mike Evans (Achilles), G Dominick Puni (knee), DT Buckner (stinger) questionable.",
+    "source": "Yahoo Sports injury tracker",
+    "url": "https://ca.sports.yahoo.com/news/nfl-injury-tracker-week-13-latest-news-fantasy-implications-as-cam-skattebo-ruled-out-tee-higgins-hamstring-questionable-brock-purdy-ankle-to-start-vs-giants-211246911.html",
     "date": "2026-12-04",
-    "qb_status": "uncertain"
+    "qb_status": "returning"
    },
    {
     "team": "SF",
@@ -102,9 +103,9 @@
    {
     "team": "LAC",
     "tag": "QB",
-    "text": "QB Justin Herbert (concussion) was a full participant Thursday but is still in the concussion protocol; his Sunday status is open, DJ Uiagalelei starts if he isn't cleared.",
-    "source": "Chargers.com",
-    "url": "https://www.chargers.com/news/justin-herbert-fantasy-buccaneers-injury-report-2026",
+    "text": "QB Justin Herbert (concussion) was a full participant Friday and is listed questionable; DJ Uiagalelei starts if Herbert isn't cleared from the protocol.",
+    "source": "Yahoo Sports injury tracker",
+    "url": "https://ca.sports.yahoo.com/news/nfl-injury-tracker-week-13-latest-news-fantasy-implications-as-cam-skattebo-ruled-out-tee-higgins-hamstring-questionable-brock-purdy-ankle-to-start-vs-giants-211246911.html",
     "date": "2026-12-04",
     "qb_status": "uncertain"
    },
@@ -121,10 +122,10 @@
    {
     "team": "NO",
     "tag": "QB",
-    "text": "QB Tyler Shough (throwing-shoulder AC sprain, out indefinitely) did not practice Wednesday; Spencer Rattler starts vs. Green Bay.",
-    "source": "Saints injury report",
-    "url": "https://www.neworleanssaints.com/news/injury-report-green-bay-packers-vs-new-orleans-saints-2026-nfl-week-13-wednesday",
-    "date": "2026-12-02",
+    "text": "QB Tyler Shough (shoulder) is out on the Friday report; Spencer Rattler starts vs. Green Bay. CBs Martin Emerson and Quincy Riley are questionable; both tackles have no game status.",
+    "source": "Packers.com Week 13 injury report",
+    "url": "https://packers.com/news/packers-list-10-players-questionable-vs-saints-week-13-injury-report",
+    "date": "2026-12-04",
     "qb_status": "new_starter"
    },
    {
@@ -140,11 +141,11 @@
    {
     "team": "ARI",
     "tag": "QB",
-    "text": "QB Carson Beck (back spasms) missed practice again Thursday; Kedon Slovis is expected to make his first NFL start vs. the Eagles. RB Jeremiyah Love will not be activated.",
-    "source": "Cardinals Week 13 report (via Yahoo Sports)",
-    "url": "https://sports.yahoo.com/nfl/articles/cardinals-eagles-week-13-injury-110000234.html",
+    "text": "QB Carson Beck (back spasms) is out for Sunday per Friday's report; Kedon Slovis is set for his first NFL start vs. the Eagles. RB Jeremiyah Love not activated.",
+    "source": "Yahoo Sports injury tracker",
+    "url": "https://ca.sports.yahoo.com/news/nfl-injury-tracker-week-13-latest-news-fantasy-implications-as-cam-skattebo-ruled-out-tee-higgins-hamstring-questionable-brock-purdy-ankle-to-start-vs-giants-211246911.html",
     "date": "2026-12-04",
-    "qb_status": "uncertain"
+    "qb_status": "new_starter"
    },
    {
     "team": "ARI",
@@ -159,9 +160,9 @@
    {
     "team": "NE",
     "tag": "QB",
-    "text": "QB Drake Maye (fractured fibula) missed a second straight practice; Tommy DeVito stays the starter vs. Buffalo. LT Will Campbell and CB Carlton Davis III returned as limited.",
-    "source": "Patriots.com",
-    "url": "https://www.patriots.com/news/week-13-injury-report-patriots-vs-bills",
+    "text": "QB Drake Maye (fibula) is out for the Bills game on the Friday report; Tommy DeVito starts. CB Carlton Davis III and DT Christian Barmore are also out.",
+    "source": "Yahoo Sports injury tracker",
+    "url": "https://ca.sports.yahoo.com/news/nfl-injury-tracker-week-13-latest-news-fantasy-implications-as-cam-skattebo-ruled-out-tee-higgins-hamstring-questionable-brock-purdy-ankle-to-start-vs-giants-211246911.html",
     "date": "2026-12-04",
     "qb_status": "new_starter"
    },
@@ -178,9 +179,9 @@
    {
     "team": "CIN",
     "tag": "KEY",
-    "text": "QB Joe Burrow (ankle) was a full participant Thursday; WR Tee Higgins (hamstring) was upgraded to limited.",
-    "source": "Bengals injury report",
-    "url": "https://www.bengals.com/news/week-13-2026-injury-report-browns-bengals",
+    "text": "QB Joe Burrow (ankle) is questionable after a limited Friday (full Thursday); WR Tee Higgins (hamstring) also questionable. Zac Taylor expects both to play.",
+    "source": "Yahoo Sports injury tracker",
+    "url": "https://ca.sports.yahoo.com/news/nfl-injury-tracker-week-13-latest-news-fantasy-implications-as-cam-skattebo-ruled-out-tee-higgins-hamstring-questionable-brock-purdy-ankle-to-start-vs-giants-211246911.html",
     "date": "2026-12-04"
    }
   ],
@@ -242,10 +243,10 @@
    {
     "team": "GB",
     "tag": "RETURNING",
-    "text": "RB Josh Jacobs (finger, out two of the last three games) was limited Wednesday and expected back; WR Christian Watson (concussion) was limited, still in the protocol. G Kevin Zeitler DNP.",
-    "source": "Saints injury report",
-    "url": "https://www.neworleanssaints.com/news/injury-report-green-bay-packers-vs-new-orleans-saints-2026-nfl-week-13-wednesday",
-    "date": "2026-12-02"
+    "text": "RB Josh Jacobs (finger) is questionable and may return; WR Christian Watson (concussion), G Kevin Zeitler and 8 others questionable. Micah Parsons has no game status, expected to play.",
+    "source": "Packers.com Week 13 injury report",
+    "url": "https://packers.com/news/packers-list-10-players-questionable-vs-saints-week-13-injury-report",
+    "date": "2026-12-04"
    }
   ],
   "KC": [
@@ -308,10 +309,10 @@
    {
     "team": "NYG",
     "tag": "KEY",
-    "text": "WR Malik Nabers (heel), Edge Abdul Carter (neck) and RB Cam Skattebo did not practice Wednesday; Harbaugh expects Nabers and Carter to 'probably' play.",
-    "source": "Sports Illustrated",
-    "url": "https://www.si.com/nfl/giants/onsi/giants-injury-report-week-13-carter-nabers-skattebo-49ers-01m8wa5qc9g7",
-    "date": "2026-12-02"
+    "text": "RB Cam Skattebo (calf) is out and RB Tyrone Tracy doubtful; WR Malik Nabers (heel) and OLB Abdul Carter (neck) are questionable after missing Friday practice.",
+    "source": "Yahoo Sports injury tracker",
+    "url": "https://ca.sports.yahoo.com/news/nfl-injury-tracker-week-13-latest-news-fantasy-implications-as-cam-skattebo-ruled-out-tee-higgins-hamstring-questionable-brock-purdy-ankle-to-start-vs-giants-211246911.html",
+    "date": "2026-12-04"
    },
    {
     "team": "NYG",
@@ -347,9 +348,9 @@
    {
     "team": "TB",
     "tag": "KEY",
-    "text": "S Antoine Winfield Jr. (ankle), out the last two games, did not practice Thursday, casting doubt on his Sunday availability vs. the Chargers.",
-    "source": "Buccaneers.com",
-    "url": "https://buccaneers.com/news/buccaneers-chargers-injury-report-dec-3-week-13",
+    "text": "S Antoine Winfield Jr. (ankle) is out again Sunday vs. the Chargers on the Friday report (third straight game).",
+    "source": "Yahoo Sports injury tracker",
+    "url": "https://ca.sports.yahoo.com/news/nfl-injury-tracker-week-13-latest-news-fantasy-implications-as-cam-skattebo-ruled-out-tee-higgins-hamstring-questionable-brock-purdy-ankle-to-start-vs-giants-211246911.html",
     "date": "2026-12-04"
    }
   ],
@@ -385,10 +386,10 @@
    {
     "team": "DET",
     "tag": "KEY",
-    "text": "G Tate Ratledge (knee) and DE Derrick Moore (ankle) did not practice Wednesday; Dan Campbell hopes Moore returns Thursday.",
-    "source": "Pride of Detroit",
-    "url": "https://www.prideofdetroit.com/detroit-lions-injuries/183216/lions-falcons-week-13-injury-report-several-starters-trending-right-way",
-    "date": "2026-12-02"
+    "text": "CB Ennis Rakestraw Jr. and LB Malcolm Rodriguez are out; S Brian Branch, G Tate Ratledge and DE Derrick Moore are questionable on Friday's report.",
+    "source": "Falcons Wire (Yahoo) final Week 13 report",
+    "url": "https://sports.yahoo.com/nfl/articles/falcons-vs-lions-final-week-204829075.html",
+    "date": "2026-12-04"
    }
   ],
   "TEN": [
@@ -409,6 +410,27 @@
     "source": "The Big Lead",
     "url": "https://www.thebiglead.com/cowboys-season-ending-injury-bass-mnf-seahawks-nfl-week-13/",
     "date": "2026-12-02"
+   }
+  ],
+  "ATL": [
+   {
+    "team": "ATL",
+    "tag": "QB",
+    "text": "QB Michael Penix Jr. (back, did not practice) is questionable vs. Detroit; Andy Dalton starts if he can't go. WR Jahan Dotson out, WR Zachariah Branch questionable.",
+    "source": "Falcons Wire (Yahoo) final Week 13 report",
+    "url": "https://sports.yahoo.com/nfl/articles/falcons-vs-lions-final-week-204829075.html",
+    "date": "2026-12-04",
+    "qb_status": "uncertain"
+   }
+  ],
+  "BUF": [
+   {
+    "team": "BUF",
+    "tag": "KEY",
+    "text": "CB Christian Benford (groin) and DL T.J. Sanders (shoulder) are questionable; RB James Cook (illness) is available on Friday's report.",
+    "source": "Buffalo Down final Week 13 report",
+    "url": "https://buffalowdown.com/bills-vs-patriots-final-week-13-injury-report-christian-benford-questionable-to-play-01m8wg8vsmdj",
+    "date": "2026-12-04"
    }
   ]
  }
