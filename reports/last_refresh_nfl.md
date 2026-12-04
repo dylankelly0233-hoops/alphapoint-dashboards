@@ -1,5 +1,5 @@
-Date: 2026-12-03 17:50
+Date: 2026-12-04 10:36
 Status: pushed
-Week 13 (TNF KC @ LA tonight); inputs built 2026-12-03 17:19 ET; Injury Wire unchanged (35 items, from 10:36 AM run; movers: CLE Watson out, PIT Rodgers released, SF Purdy/Jones limited).
-Research Assistant: unchanged from the 1:25 PM run (21 games, 32 teams); no stamps refreshed.
-Evening re-check only: searches found no Thursday reports newer than Wednesday's, and the candidates' statuses match the wire. Thursday/Friday reports (SF, LAC, ARI QBs) not yet confirmed.
+Week 13 (KC beat LA 17-10 Thu); inputs built 2026-12-04 10:19 ET; Injury Wire 35 items, full run (prior run was 24h old); updated LAC Herbert (full practice Thu, still in protocol), SF Purdy (trending to play), ARI Beck (DNP, Slovis expected), NE Maye out/DeVito, TB Winfield, CIN Burrow full.
+Research Assistant: 32 teams with rating-watch items; 21 game entries kept, Thursday-report facts and stamps refreshed only for LAC-TB, SF-NYG, PHI-ARI, BUF-NE, CIN-CLE; other games/teams not re-checked.
+! Friday final reports (game designations) not out at run time; limited research (searches only, no per-game full re-check).
