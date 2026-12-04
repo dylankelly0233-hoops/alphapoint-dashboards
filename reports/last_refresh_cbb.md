@@ -1,6 +1,5 @@
-Date: 2026-12-03 16:55
+Date: 2026-12-04 11:55
 Status: pushed
-Week 20261203 (late, cbb); inputs built 2026-12-03 16:19 ET. Re-check of the 3:19 PM notes; wire carried from 11:42.
-Injury Wire: 8 items; mover Florida State Abaev (out indefinitely). Changed: dropped Texas A&M Phillips (Dec 2 game already played), reworded Washington/Kentucky/Notre Dame items (no newer status found; Washington lost 77-72 at USC Dec 2).
-Research Assistant: 1 team with rating-watch item (Washington); 1 gap game (0 explained, 0 partly, 1 unexplained); swings 3/3 answered; all 5 candidate games stamped checked.
-! Web search thin: no confirmed Dec 3 status for Yates, Sommerville, Moreno, Shrewsberry, Solo Ball found.
+Week 20261204; inputs built 2026-12-04 11:24 ET; Injury Wire full run (previous wire was from 12/3): 12 items on 7 teams; movers: Oregon (Johnson, Bol Bowen out), Florida State (Abaev out, Rancik questionable), Gonzaga (Harwell day-to-day).
+Research Assistant: not re-run, gap_candidates_cbb.json is missing from the data branch; kept the 11:25 ET gap_notes_cbb.json unchanged.
+! Warning: no CBB gap candidates in build inputs; Kentucky/Notre Dame/Washington items dropped as unverified or stale.
