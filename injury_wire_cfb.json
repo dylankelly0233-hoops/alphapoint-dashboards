@@ -1,17 +1,8 @@
 {
  "sport": "cfb",
  "week": 14,
- "generated": "2026-12-04T18:50:00-05:00",
+ "generated": "2026-12-05T18:45:00-05:00",
  "movers": [
-  {
-   "team": "North Dakota State",
-   "tag": "QB",
-   "text": "QB Nathan Hayes (oblique) missed the San José State win (Preston Brown started); he says 'ready to go' but Polasek wants him at 75% of practice before naming a starter for Friday's game.",
-   "source": "Rotowire",
-   "url": "https://www.rotowire.com/cfootball/headlines/nathan-hayes-injury-says-hell-play-in-mwc-title-game-242556",
-   "date": "2026-12-04",
-   "qb_status": "uncertain"
-  },
   {
    "team": "North Texas",
    "tag": "QB",
@@ -36,28 +27,9 @@
    "source": "Yahoo Sports (SEC availability report)",
    "url": "https://sports.yahoo.com/college-football/articles/seven-sec-players-status-doubt-180906942.html",
    "date": "2026-12-04"
-  },
-  {
-   "team": "Miami",
-   "tag": "RETURNING",
-   "text": "WR Malachi Toney (ankle surgery, missed 4 games) held his probable tag on Thursday's ACC report and Cristobal says he is 'ready to go' for Wake Forest.",
-   "source": "Athlon Sports",
-   "url": "https://athlonsports.com/college-football/miami-malachi-toney-injury-update-probable-wake-forest-acc-championship",
-   "date": "2026-12-04"
   }
  ],
  "teams": {
-  "North Dakota State": [
-   {
-    "team": "North Dakota State",
-    "tag": "QB",
-    "text": "QB Nathan Hayes (oblique) missed the San José State win (Preston Brown started); he says 'ready to go' but Polasek wants him at 75% of practice before naming a starter for Friday's game.",
-    "source": "Rotowire",
-    "url": "https://www.rotowire.com/cfootball/headlines/nathan-hayes-injury-says-hell-play-in-mwc-title-game-242556",
-    "date": "2026-12-04",
-    "qb_status": "uncertain"
-   }
-  ],
   "North Texas": [
    {
     "team": "North Texas",
@@ -79,16 +51,6 @@
     "date": "2026-12-04"
    }
   ],
-  "Miami": [
-   {
-    "team": "Miami",
-    "tag": "RETURNING",
-    "text": "WR Malachi Toney (ankle surgery, missed 4 games) held his probable tag on Thursday's ACC report and Cristobal says he is 'ready to go' for Wake Forest.",
-    "source": "Athlon Sports",
-    "url": "https://athlonsports.com/college-football/miami-malachi-toney-injury-update-probable-wake-forest-acc-championship",
-    "date": "2026-12-04"
-   }
-  ],
   "Texas": [
    {
     "team": "Texas",
@@ -97,36 +59,6 @@
     "source": "Yahoo Sports (SEC availability report)",
     "url": "https://sports.yahoo.com/college-football/articles/seven-sec-players-status-doubt-180906942.html",
     "date": "2026-12-04"
-   }
-  ],
-  "Wake Forest": [
-   {
-    "team": "Wake Forest",
-    "tag": "KEY",
-    "text": "Leading rusher Ty Clark III (591 yds, 11 TD) is out for the season and missed the Duke game; Deuce Lawrence starts for Wake Forest in the ACC title game.",
-    "source": "CBS Sports",
-    "url": "https://www.cbssports.com/college-football/news/ty-clark-injury-wake-forest-college-football-playoff-hopes/",
-    "date": "2026-11-23"
-   }
-  ],
-  "Liberty": [
-   {
-    "team": "Liberty",
-    "tag": "KEY",
-    "text": "Top WR Makai Jackson (42 catches, 850 yds, 8 TD; undisclosed) was questionable and sat out the 52-29 win at Missouri State; status for the CUSA title game not announced.",
-    "source": "Rotowire",
-    "url": "https://www.rotowire.com/cfootball/headlines/makai-jackson-injury-misses-blowout-win-242083",
-    "date": "2026-11-29"
-   }
-  ],
-  "Utah": [
-   {
-    "team": "Utah",
-    "tag": "KEY",
-    "text": "DT Karson Kaufusi (ankle) went from doubtful to questionable on the second Big 12 title-game report and is described as a coin flip to play; RB Wayshawn Parker is not on it.",
-    "source": "On3",
-    "url": "https://www.on3.com/teams/utah-utes/news/second-availability-report-released-for-utah-texas-tech/",
-    "date": "2026-12-03"
    }
   ],
   "UCLA": [
@@ -147,16 +79,6 @@
     "source": "247Sports (Big Ten availability report)",
     "url": "https://247sports.com/college/indiana/article/indiana-iu-football-ucla-bruins-availability-injury-report-big-ten-championship-game-293855711/",
     "date": "2026-12-04"
-   }
-  ],
-  "Texas Tech": [
-   {
-    "team": "Texas Tech",
-    "tag": "KEY",
-    "text": "OLB LaDamion Guyton (5 sacks, knee) is questionable on the Big 12 report and reported a game-time decision, likely to return; LB Wesley Smith questionable, RB Quinten Joyner probable.",
-    "source": "Heartland College Sports (citing On3)",
-    "url": "https://www.heartlandcollegesports.com/2026/12/03/texas-techs-ladamion-guyton-trending-upward-for-big-12-showdown-with-utah/",
-    "date": "2026-12-03"
    }
   ]
  }
