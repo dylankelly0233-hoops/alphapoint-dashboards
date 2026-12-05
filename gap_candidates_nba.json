@@ -1,0 +1,571 @@
+{
+ "sport": "nba",
+ "generated": "2026-12-05T23:37:12+00:00",
+ "gap_min": 3.0,
+ "swing_min": 4.0,
+ "watch_teams": [
+  "BOS",
+  "CLE",
+  "DEN",
+  "DET",
+  "HOU",
+  "LAC",
+  "LAL",
+  "MEM",
+  "MIL",
+  "MIN",
+  "NY",
+  "OKC",
+  "ORL",
+  "PHX",
+  "POR",
+  "SAC",
+  "UTAH",
+  "WSH"
+ ],
+ "swings_to_explain": [
+  {
+   "gid": "401909452",
+   "team": "BOS"
+  },
+  {
+   "gid": "401909452",
+   "team": "DET"
+  },
+  {
+   "gid": "401937102",
+   "team": "DEN"
+  }
+ ],
+ "games": [
+  {
+   "gid": "401909452",
+   "home": "DET",
+   "away": "BOS",
+   "home_name": "Pistons",
+   "away_name": "Celtics",
+   "weather": null,
+   "kick": "2026-12-05T19:30:00-05:00",
+   "ours": 0.9,
+   "market": -5.5,
+   "opened": -2.5,
+   "gap": 6.4,
+   "gap_flag": true,
+   "we_like": "Pistons",
+   "ours_text": "Pistons −1",
+   "market_text": "Celtics −5.5",
+   "unit": "pts",
+   "sources": {
+    "Sagarin": 1.3,
+    "TeamRankings": 0.7,
+    "Net rating": 0.6
+   },
+   "injury_wire": {
+    "DET": [
+     "Detroit has Cade Cunningham (34.9 mpg, right knee tendinopathy) out vs ORL for a third straight game and Duncan Robinson (30.6, quad) doubtful; Jalen Duren is out too, NBA 11:30 AM ET report."
+    ],
+    "BOS": []
+   },
+   "history": {
+    "Pistons": {
+     "n": 6,
+     "higher": 5,
+     "lower": 0,
+     "avg": 3.6,
+     "last": 1.9,
+     "swing": 4.4
+    },
+    "Celtics": {
+     "n": 6,
+     "higher": 0,
+     "lower": 5,
+     "avg": -2.7,
+     "last": -0.1,
+     "swing": -6.2
+    }
+   }
+  },
+  {
+   "gid": "401909453",
+   "home": "POR",
+   "away": "MEM",
+   "home_name": "Trail Blazers",
+   "away_name": "Grizzlies",
+   "weather": null,
+   "kick": "2026-12-05T22:00:00-05:00",
+   "ours": 4.0,
+   "market": 3.5,
+   "opened": 4.5,
+   "gap": 0.5,
+   "gap_flag": false,
+   "we_like": "Trail Blazers",
+   "ours_text": "Trail Blazers −4",
+   "market_text": "Trail Blazers −3.5",
+   "unit": "pts",
+   "sources": {
+    "Sagarin": 4.5,
+    "TeamRankings": 4.0,
+    "Net rating": 3.4
+   },
+   "injury_wire": {
+    "POR": [
+     "Portland has Damian Lillard (28.4 mpg, right calf) out vs NO for a second straight game, NBA 11:30 AM ET report.",
+     "Portland upgraded Ja Morant (26.0 mpg, left hamstring) to questionable vs NO; he has not played since 10/29 and has been doing 5-on-5 work in practice (Blazer's Edge)."
+    ],
+    "MEM": [
+     "Memphis has Zach Edey (19.8 mpg, left ankle) downgraded to out vs LAL on the NBA's 11:30 AM ET report, with Cameron Boozer (30.8) and Jerami Grant (22.1) out; Isaiah Stewart is questionable."
+    ]
+   },
+   "history": {
+    "Trail Blazers": {
+     "n": 6,
+     "higher": 1,
+     "lower": 3,
+     "avg": -0.9,
+     "last": -1.0,
+     "swing": 1.5
+    },
+    "Grizzlies": {
+     "n": 6,
+     "higher": 4,
+     "lower": 2,
+     "avg": 1.4,
+     "last": -1.9,
+     "swing": 1.5
+    }
+   },
+   "rating_change": {
+    "Trail Blazers": {
+     "from_date": "2026-11-28",
+     "from": 5.5,
+     "to_date": "2026-12-05",
+     "to": 4.5,
+     "change": -1.0
+    },
+    "Grizzlies": {
+     "from_date": "2026-11-28",
+     "from": 3.0,
+     "to_date": "2026-12-05",
+     "to": 2.1,
+     "change": -0.9
+    }
+   }
+  },
+  {
+   "gid": "401937096",
+   "home": "HOU",
+   "away": "PHX",
+   "home_name": "Rockets",
+   "away_name": "Suns",
+   "weather": null,
+   "kick": "2026-12-06T15:30:00-05:00",
+   "ours": 9.6,
+   "market": 9.5,
+   "opened": 8.5,
+   "gap": 0.1,
+   "gap_flag": false,
+   "we_like": "Rockets",
+   "ours_text": "Rockets −9.5",
+   "market_text": "Rockets −9.5",
+   "unit": "pts",
+   "sources": {
+    "Sagarin": 9.5,
+    "TeamRankings": 9.6,
+    "Net rating": 9.7
+   },
+   "injury_wire": {
+    "HOU": [],
+    "PHX": []
+   },
+   "history": {
+    "Rockets": {
+     "n": 6,
+     "higher": 1,
+     "lower": 2,
+     "avg": -0.8,
+     "last": 0.0,
+     "swing": 0.0
+    },
+    "Suns": {
+     "n": 6,
+     "higher": 2,
+     "lower": 3,
+     "avg": -0.6,
+     "last": -1.1,
+     "swing": 1.1
+    }
+   },
+   "rating_change": {
+    "Rockets": {
+     "from_date": "2026-11-28",
+     "from": 5.8,
+     "to_date": "2026-12-05",
+     "to": 6.7,
+     "change": 0.9
+    },
+    "Suns": {
+     "from_date": "2026-11-28",
+     "from": -0.4,
+     "to_date": "2026-12-05",
+     "to": -1.3,
+     "change": -0.9
+    }
+   }
+  },
+  {
+   "gid": "401937097",
+   "home": "UTAH",
+   "away": "MIL",
+   "home_name": "Jazz",
+   "away_name": "Bucks",
+   "weather": null,
+   "kick": "2026-12-06T17:00:00-05:00",
+   "ours": 3.4,
+   "market": 3.5,
+   "opened": 2.5,
+   "gap": -0.1,
+   "gap_flag": false,
+   "we_like": "Bucks",
+   "ours_text": "Jazz −3.5",
+   "market_text": "Jazz −3.5",
+   "unit": "pts",
+   "sources": {
+    "Sagarin": 3.6,
+    "TeamRankings": 4.1,
+    "Net rating": 2.5
+   },
+   "injury_wire": {
+    "UTAH": [],
+    "MIL": []
+   },
+   "history": {
+    "Jazz": {
+     "n": 6,
+     "higher": 5,
+     "lower": 0,
+     "avg": 2.0,
+     "last": 1.0,
+     "swing": -1.1
+    },
+    "Bucks": {
+     "n": 6,
+     "higher": 1,
+     "lower": 1,
+     "avg": -0.0,
+     "last": 2.4,
+     "swing": -2.3
+    }
+   },
+   "rating_change": {
+    "Jazz": {
+     "from_date": "2026-11-28",
+     "from": -4.5,
+     "to_date": "2026-12-05",
+     "to": -3.8,
+     "change": 0.7
+    },
+    "Bucks": {
+     "from_date": "2026-11-28",
+     "from": -7.5,
+     "to_date": "2026-12-05",
+     "to": -5.6,
+     "change": 1.9
+    }
+   }
+  },
+  {
+   "gid": "401937098",
+   "home": "CLE",
+   "away": "ORL",
+   "home_name": "Cavaliers",
+   "away_name": "Magic",
+   "weather": null,
+   "kick": "2026-12-06T18:00:00-05:00",
+   "ours": 2.3,
+   "market": 1.5,
+   "opened": 3.5,
+   "gap": 0.8,
+   "gap_flag": false,
+   "we_like": "Cavaliers",
+   "ours_text": "Cavaliers −2.5",
+   "market_text": "Cavaliers −1.5",
+   "unit": "pts",
+   "sources": {
+    "Sagarin": 2.0,
+    "TeamRankings": 2.9,
+    "Net rating": 2.0
+   },
+   "injury_wire": {
+    "CLE": [
+     "Cleveland has Evan Mobley (32.1 mpg, left great toe sprain) out vs MIA for an eighth straight game; Nae'Qwan Tomlin is out too, NBA 11:30 AM ET report."
+    ],
+    "ORL": [
+     "Orlando's Anthony Black (32.9 mpg, back soreness) sat Saturday at WSH and told the Orlando Sentinel he'd decide Sunday at DET; Orlando's official report was not yet submitted at 11:30 AM ET."
+    ]
+   },
+   "history": {
+    "Cavaliers": {
+     "n": 6,
+     "higher": 1,
+     "lower": 2,
+     "avg": -0.4,
+     "last": -3.0,
+     "swing": 3.8
+    },
+    "Magic": {
+     "n": 6,
+     "higher": 0,
+     "lower": 5,
+     "avg": -3.8,
+     "last": -0.7,
+     "swing": -0.1
+    }
+   },
+   "rating_change": {
+    "Cavaliers": {
+     "from_date": "2026-11-28",
+     "from": 0.9,
+     "to_date": "2026-12-05",
+     "to": 0.1,
+     "change": -0.8
+    },
+    "Magic": {
+     "from_date": "2026-11-28",
+     "from": -2.2,
+     "to_date": "2026-12-05",
+     "to": -0.6,
+     "change": 1.6
+    }
+   }
+  },
+  {
+   "gid": "401937099",
+   "home": "NY",
+   "away": "WSH",
+   "home_name": "Knicks",
+   "away_name": "Wizards",
+   "weather": null,
+   "kick": "2026-12-06T18:00:00-05:00",
+   "ours": 9.8,
+   "market": 11.5,
+   "opened": 12.5,
+   "gap": -1.7,
+   "gap_flag": false,
+   "we_like": "Wizards",
+   "ours_text": "Knicks −10",
+   "market_text": "Knicks −11.5",
+   "unit": "pts",
+   "sources": {
+    "Sagarin": 9.1,
+    "TeamRankings": 9.4,
+    "Net rating": 11.0
+   },
+   "injury_wire": {
+    "NY": [
+     "New York lists OG Anunoby (34.0 mpg, left calf) questionable vs ATL after missing four straight; Josh Hart (31.1, calf tightness), Clarkson and McBride are questionable too, NBA 11:30 AM ET report."
+    ],
+    "WSH": []
+   },
+   "history": {
+    "Knicks": {
+     "n": 6,
+     "higher": 2,
+     "lower": 3,
+     "avg": 0.1,
+     "last": -2.4,
+     "swing": 0.7
+    },
+    "Wizards": {
+     "n": 6,
+     "higher": 5,
+     "lower": 0,
+     "avg": 1.9,
+     "last": 1.3,
+     "swing": 0.5
+    }
+   },
+   "rating_change": {
+    "Knicks": {
+     "from_date": "2026-11-28",
+     "from": 5.0,
+     "to_date": "2026-12-05",
+     "to": 2.9,
+     "change": -2.1
+    }
+   }
+  },
+  {
+   "gid": "401937100",
+   "home": "MIN",
+   "away": "LAC",
+   "home_name": "Timberwolves",
+   "away_name": "Clippers",
+   "weather": null,
+   "kick": "2026-12-06T19:00:00-05:00",
+   "ours": 12.4,
+   "market": 6.5,
+   "opened": 7.5,
+   "gap": 5.9,
+   "gap_flag": true,
+   "we_like": "Timberwolves",
+   "ours_text": "Timberwolves −12.5",
+   "market_text": "Timberwolves −6.5",
+   "unit": "pts",
+   "sources": {
+    "Sagarin": 12.9,
+    "TeamRankings": 12.9,
+    "Net rating": 11.4
+   },
+   "injury_wire": {
+    "MIN": [
+     "Minnesota has LaMelo Ball (28.5 mpg, left ankle sprain) out at SAC for a second straight game and Rudy Gobert (29.7, right foot) questionable, NBA 11:30 AM ET report."
+    ],
+    "LAC": []
+   },
+   "history": {
+    "Timberwolves": {
+     "n": 6,
+     "higher": 6,
+     "lower": 0,
+     "avg": 4.2,
+     "last": 5.5,
+     "swing": 0.3
+    },
+    "Clippers": {
+     "n": 6,
+     "higher": 0,
+     "lower": 3,
+     "avg": -1.4,
+     "last": -5.5,
+     "swing": -0.3
+    }
+   },
+   "rating_change": {
+    "Clippers": {
+     "from_date": "2026-11-28",
+     "from": -5.4,
+     "to_date": "2026-12-05",
+     "to": -4.4,
+     "change": 1.0
+    }
+   }
+  },
+  {
+   "gid": "401937101",
+   "home": "OKC",
+   "away": "LAL",
+   "home_name": "Thunder",
+   "away_name": "Lakers",
+   "weather": null,
+   "kick": "2026-12-06T19:00:00-05:00",
+   "ours": 0.8,
+   "market": -2.5,
+   "opened": -2.5,
+   "gap": 3.3,
+   "gap_flag": true,
+   "we_like": "Thunder",
+   "ours_text": "Thunder −1",
+   "market_text": "Lakers −2.5",
+   "unit": "pts",
+   "sources": {
+    "Sagarin": 0.1,
+    "TeamRankings": 2.0,
+    "Net rating": 0.4
+   },
+   "injury_wire": {
+    "OKC": [],
+    "LAL": []
+   },
+   "history": {
+    "Thunder": {
+     "n": 6,
+     "higher": 1,
+     "lower": 1,
+     "avg": 1.1,
+     "last": -0.3,
+     "swing": 3.6
+    },
+    "Lakers": {
+     "n": 6,
+     "higher": 1,
+     "lower": 3,
+     "avg": -1.4,
+     "last": -0.9,
+     "swing": -2.4
+    }
+   },
+   "rating_change": {
+    "Thunder": {
+     "from_date": "2026-11-28",
+     "from": 3.9,
+     "to_date": "2026-12-05",
+     "to": 2.8,
+     "change": -1.1
+    }
+   }
+  },
+  {
+   "gid": "401937102",
+   "home": "DEN",
+   "away": "SAC",
+   "home_name": "Nuggets",
+   "away_name": "Kings",
+   "weather": null,
+   "kick": "2026-12-06T21:00:00-05:00",
+   "ours": 11.9,
+   "market": 14.5,
+   "opened": 14.5,
+   "gap": -2.6,
+   "gap_flag": false,
+   "we_like": "Kings",
+   "ours_text": "Nuggets −12",
+   "market_text": "Nuggets −14.5",
+   "unit": "pts",
+   "sources": {
+    "Sagarin": 12.7,
+    "TeamRankings": 12.2,
+    "Net rating": 11.0
+   },
+   "injury_wire": {
+    "DEN": [],
+    "SAC": [
+     "Sacramento lists Zach LaVine (32.9 mpg, right knee soreness) questionable vs MIN after he missed the 11/25 game at GS; Maxime Raynaud and Ben Simmons are out, NBA 11:30 AM ET report."
+    ]
+   },
+   "history": {
+    "Nuggets": {
+     "n": 6,
+     "higher": 0,
+     "lower": 6,
+     "avg": -3.7,
+     "last": -6.8,
+     "swing": 4.2
+    },
+    "Kings": {
+     "n": 6,
+     "higher": 2,
+     "lower": 4,
+     "avg": -1.6,
+     "last": 1.1,
+     "swing": 1.5
+    }
+   },
+   "rating_change": {
+    "Nuggets": {
+     "from_date": "2026-11-28",
+     "from": 2.0,
+     "to_date": "2026-12-05",
+     "to": 0.6,
+     "change": -1.4
+    },
+    "Kings": {
+     "from_date": "2026-11-28",
+     "from": -8.9,
+     "to_date": "2026-12-05",
+     "to": -9.8,
+     "change": -0.9
+    }
+   }
+  }
+ ]
+}

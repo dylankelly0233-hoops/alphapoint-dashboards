@@ -1,0 +1,644 @@
+{
+ "sport": "nhl",
+ "generated": "2026-12-05T23:37:14+00:00",
+ "gap_min": 0.3,
+ "swing_min": 0.6,
+ "watch_teams": [
+  "ANA",
+  "BUF",
+  "CAR",
+  "CHI",
+  "COL",
+  "DAL",
+  "EDM",
+  "LA",
+  "MIN",
+  "MTL",
+  "NSH",
+  "NYR",
+  "OTT",
+  "PHI",
+  "PIT",
+  "SEA",
+  "SJ",
+  "STL",
+  "TB",
+  "TOR",
+  "UTAH",
+  "VAN",
+  "VGK",
+  "WPG"
+ ],
+ "swings_to_explain": [
+  {
+   "gid": "401892869",
+   "team": "UTAH"
+  }
+ ],
+ "games": [
+  {
+   "gid": "401892864",
+   "home": "OTT",
+   "away": "TB",
+   "home_name": "Senators",
+   "away_name": "Lightning",
+   "weather": null,
+   "kick": "2026-12-05T19:00:00-05:00",
+   "ours": 0.06,
+   "market": 0.539,
+   "opened": 0.025,
+   "gap": -0.48,
+   "gap_flag": true,
+   "we_like": "Lightning",
+   "ours_text": "Senators 51% (−104)",
+   "market_text": "Senators 59% (−146)",
+   "unit": "goals",
+   "sources": {
+    "Sagarin": 0.15,
+    "xG model": -0.04
+   },
+   "injury_wire": {
+    "OTT": [],
+    "TB": [
+     "RW Nikita Kucherov is day-to-day; coach Jon Cooper had no update after Saturday's game, so his status for Wednesday vs Montreal is uncertain."
+    ]
+   },
+   "history": {
+    "Senators": {
+     "n": 6,
+     "higher": 1,
+     "lower": 3,
+     "avg": -0.07,
+     "last": -0.31,
+     "swing": -0.17
+    },
+    "Lightning": {
+     "n": 6,
+     "higher": 1,
+     "lower": 0,
+     "avg": 0.06,
+     "last": 0.38,
+     "swing": 0.1
+    }
+   }
+  },
+  {
+   "gid": "401892865",
+   "home": "NYR",
+   "away": "COL",
+   "home_name": "Rangers",
+   "away_name": "Avalanche",
+   "weather": null,
+   "kick": "2026-12-05T19:00:00-05:00",
+   "ours": -0.49,
+   "market": -0.524,
+   "opened": -0.324,
+   "gap": 0.04,
+   "gap_flag": false,
+   "we_like": "Rangers",
+   "ours_text": "Avalanche 58% (−138)",
+   "market_text": "Avalanche 58% (−140)",
+   "unit": "goals",
+   "sources": {
+    "Sagarin": -0.8,
+    "xG model": -0.26
+   },
+   "injury_wire": {
+    "NYR": [],
+    "COL": [
+     "C Nathan MacKinnon (lower body) went on IR Saturday after missing 6 straight games and isn't expected back before February; C Martin Necas (19.6 TOI) is day-to-day, out the last 2."
+    ]
+   },
+   "history": {
+    "Rangers": {
+     "n": 6,
+     "higher": 4,
+     "lower": 1,
+     "avg": 0.13,
+     "last": -0.05,
+     "swing": 0.09
+    },
+    "Avalanche": {
+     "n": 6,
+     "higher": 2,
+     "lower": 1,
+     "avg": 0.1,
+     "last": 0.14,
+     "swing": -0.18
+    }
+   }
+  },
+  {
+   "gid": "401892866",
+   "home": "CAR",
+   "away": "TOR",
+   "home_name": "Hurricanes",
+   "away_name": "Maple Leafs",
+   "weather": null,
+   "kick": "2026-12-05T19:00:00-05:00",
+   "ours": 1.43,
+   "market": 1.305,
+   "opened": 1.432,
+   "gap": 0.12,
+   "gap_flag": false,
+   "we_like": "Hurricanes",
+   "ours_text": "Hurricanes 72% (−258)",
+   "market_text": "Hurricanes 70% (−234)",
+   "unit": "goals",
+   "sources": {
+    "Sagarin": 1.35,
+    "xG model": 1.67
+   },
+   "injury_wire": {
+    "CAR": [],
+    "TOR": []
+   },
+   "history": {
+    "Hurricanes": {
+     "n": 6,
+     "higher": 1,
+     "lower": 2,
+     "avg": -0.04,
+     "last": 0.21,
+     "swing": -0.09
+    },
+    "Maple Leafs": {
+     "n": 6,
+     "higher": 2,
+     "lower": 1,
+     "avg": -0.0,
+     "last": 0.18,
+     "swing": -0.3
+    }
+   }
+  },
+  {
+   "gid": "401892867",
+   "home": "VGK",
+   "away": "WPG",
+   "home_name": "Golden Knights",
+   "away_name": "Jets",
+   "weather": null,
+   "kick": "2026-12-05T19:00:00-05:00",
+   "ours": 0.55,
+   "market": 0.591,
+   "opened": 0.694,
+   "gap": -0.04,
+   "gap_flag": false,
+   "we_like": "Jets",
+   "ours_text": "Golden Knights 59% (−142)",
+   "market_text": "Golden Knights 59% (−146)",
+   "unit": "goals",
+   "sources": {
+    "Sagarin": 0.69,
+    "xG model": 0.45
+   },
+   "injury_wire": {
+    "VGK": [
+     "RW Mark Stone (18.9 TOI) is day-to-day after missing his last game."
+    ],
+    "WPG": [
+     "D Josh Morrissey (23.7 TOI) is day-to-day after missing his last game, and D Dylan DeMelo (19.4) is out 4-6 weeks (lower body), per the Jets."
+    ]
+   },
+   "history": {
+    "Golden Knights": {
+     "n": 6,
+     "higher": 1,
+     "lower": 4,
+     "avg": -0.18,
+     "last": -0.47,
+     "swing": 0.43
+    },
+    "Jets": {
+     "n": 6,
+     "higher": 0,
+     "lower": 2,
+     "avg": -0.16,
+     "last": -0.19,
+     "swing": 0.23
+    }
+   }
+  },
+  {
+   "gid": "401892868",
+   "home": "MIN",
+   "away": "PHI",
+   "home_name": "Wild",
+   "away_name": "Flyers",
+   "weather": null,
+   "kick": "2026-12-05T20:00:00-05:00",
+   "ours": 0.99,
+   "market": 0.797,
+   "opened": 0.992,
+   "gap": 0.19,
+   "gap_flag": false,
+   "we_like": "Wild",
+   "ours_text": "Wild 66% (−193)",
+   "market_text": "Wild 64% (−175)",
+   "unit": "goals",
+   "sources": {
+    "Sagarin": 0.99,
+    "xG model": 1.09
+   },
+   "injury_wire": {
+    "MIN": [
+     "No. 1 D Quinn Hughes (27.8 TOI, IR) has missed 4 games; he skated Saturday and made the trip, but coach John Hynes is not sure he plays today at Chicago.",
+     "D Olli Maatta (19.3 TOI, upper body, IR) has missed 6 straight games; he practiced Saturday and travels on the 3-game road trip."
+    ],
+    "PHI": []
+   },
+   "history": {
+    "Wild": {
+     "n": 6,
+     "higher": 5,
+     "lower": 0,
+     "avg": 0.28,
+     "last": 0.19,
+     "swing": 0.0
+    },
+    "Flyers": {
+     "n": 6,
+     "higher": 0,
+     "lower": 1,
+     "avg": -0.09,
+     "last": -0.05,
+     "swing": -0.14
+    }
+   }
+  },
+  {
+   "gid": "401892869",
+   "home": "LA",
+   "away": "UTAH",
+   "home_name": "Kings",
+   "away_name": "Mammoth",
+   "weather": null,
+   "kick": "2026-12-05T22:00:00-05:00",
+   "ours": 0.17,
+   "market": 0.0,
+   "opened": 0.068,
+   "gap": 0.17,
+   "gap_flag": false,
+   "we_like": "Kings",
+   "ours_text": "Kings 53% (−112)",
+   "market_text": "Kings 50% (−100)",
+   "unit": "goals",
+   "sources": {
+    "Sagarin": 0.28,
+    "xG model": 0.06
+   },
+   "injury_wire": {
+    "LA": [],
+    "UTAH": [
+     "Out: D John Marino (20.4 TOI, likely the whole road trip), D Nate Schmidt (19.1, week-to-week) and C Nick Schmaltz (17.1, IR); D Mikhail Sergachev (24.2) is day-to-day."
+    ]
+   },
+   "history": {
+    "Kings": {
+     "n": 6,
+     "higher": 0,
+     "lower": 2,
+     "avg": -0.08,
+     "last": -0.19,
+     "swing": 0.36
+    },
+    "Mammoth": {
+     "n": 6,
+     "higher": 3,
+     "lower": 2,
+     "avg": 0.01,
+     "last": 0.47,
+     "swing": -0.64
+    }
+   }
+  },
+  {
+   "gid": "401892870",
+   "home": "VAN",
+   "away": "DAL",
+   "home_name": "Canucks",
+   "away_name": "Stars",
+   "weather": null,
+   "kick": "2026-12-05T22:00:00-05:00",
+   "ours": -1.37,
+   "market": -1.788,
+   "opened": -1.543,
+   "gap": 0.42,
+   "gap_flag": true,
+   "we_like": "Canucks",
+   "ours_text": "Stars 71% (−247)",
+   "market_text": "Stars 77% (−327)",
+   "unit": "goals",
+   "sources": {
+    "Sagarin": -1.4,
+    "xG model": -1.55
+   },
+   "injury_wire": {
+    "VAN": [
+     "C Elias Pettersson (20.7 TOI, upper body) is on IR retroactive to Nov 19 and misses a 5th straight game at BOS; C Filip Chytil (18.4) is questionable after leaving Friday's loss at PHI."
+    ],
+    "DAL": []
+   },
+   "history": {
+    "Canucks": {
+     "n": 6,
+     "higher": 1,
+     "lower": 1,
+     "avg": 0.07,
+     "last": 0.02,
+     "swing": 0.4
+    },
+    "Stars": {
+     "n": 6,
+     "higher": 0,
+     "lower": 3,
+     "avg": -0.34,
+     "last": -0.8,
+     "swing": 0.38
+    }
+   }
+  },
+  {
+   "gid": "401892871",
+   "home": "PIT",
+   "away": "SJ",
+   "home_name": "Penguins",
+   "away_name": "Sharks",
+   "weather": null,
+   "kick": "2026-12-06T15:00:00-05:00",
+   "ours": 0.52,
+   "market": 0.324,
+   "opened": 0.324,
+   "gap": 0.19,
+   "gap_flag": false,
+   "we_like": "Penguins",
+   "ours_text": "Penguins 58% (−138)",
+   "market_text": "Penguins 55% (−123)",
+   "unit": "goals",
+   "sources": {
+    "Sagarin": 0.44,
+    "xG model": 0.64
+   },
+   "injury_wire": {
+    "PIT": [
+     "RW Rickard Rakell (19.7 TOI) is day-to-day after missing his last game; RW Bryan Rust (17.4) and RW Egor Chinakhov (15.3) are on IR."
+    ],
+    "SJ": [
+     "D Jacob Trouba (22.1 TOI) is day-to-day and has missed the last 4 games."
+    ]
+   },
+   "history": {
+    "Penguins": {
+     "n": 6,
+     "higher": 1,
+     "lower": 2,
+     "avg": -0.12,
+     "last": -0.14,
+     "swing": 0.33
+    },
+    "Sharks": {
+     "n": 6,
+     "higher": 1,
+     "lower": 0,
+     "avg": 0.03,
+     "last": 0.07,
+     "swing": -0.26
+    }
+   }
+  },
+  {
+   "gid": "401892872",
+   "home": "STL",
+   "away": "NSH",
+   "home_name": "Blues",
+   "away_name": "Predators",
+   "weather": null,
+   "kick": "2026-12-06T17:00:00-05:00",
+   "ours": 0.32,
+   "market": 0.525,
+   "opened": 0.455,
+   "gap": -0.21,
+   "gap_flag": false,
+   "we_like": "Predators",
+   "ours_text": "Blues 55% (−124)",
+   "market_text": "Blues 58% (−140)",
+   "unit": "goals",
+   "sources": {
+    "Sagarin": 0.37,
+    "xG model": 0.28
+   },
+   "injury_wire": {
+    "STL": [],
+    "NSH": []
+   },
+   "history": {
+    "Blues": {
+     "n": 6,
+     "higher": 3,
+     "lower": 1,
+     "avg": 0.08,
+     "last": -0.6,
+     "swing": 0.39
+    },
+    "Predators": {
+     "n": 6,
+     "higher": 3,
+     "lower": 1,
+     "avg": 0.09,
+     "last": 0.26,
+     "swing": -0.05
+    }
+   }
+  },
+  {
+   "gid": "401892873",
+   "home": "MTL",
+   "away": "OTT",
+   "home_name": "Canadiens",
+   "away_name": "Senators",
+   "weather": null,
+   "kick": "2026-12-06T19:00:00-05:00",
+   "ours": 0.13,
+   "market": 0.137,
+   "opened": 0.137,
+   "gap": -0.01,
+   "gap_flag": false,
+   "we_like": "Senators",
+   "ours_text": "Canadiens 52% (−108)",
+   "market_text": "Canadiens 52% (−109)",
+   "unit": "goals",
+   "sources": {
+    "Sagarin": 0.01,
+    "xG model": 0.24
+   },
+   "injury_wire": {
+    "MTL": [
+     "D Kaiden Guhle (21.7 TOI) is day-to-day after missing his last game; D Mike Matheson (23.5) is on long-term IR. RW Ivan Demidov is close to a return."
+    ],
+    "OTT": []
+   },
+   "history": {
+    "Canadiens": {
+     "n": 6,
+     "higher": 0,
+     "lower": 4,
+     "avg": -0.22,
+     "last": 0.07,
+     "swing": -0.08
+    },
+    "Senators": {
+     "n": 6,
+     "higher": 1,
+     "lower": 3,
+     "avg": -0.07,
+     "last": -0.31,
+     "swing": 0.32
+    }
+   }
+  },
+  {
+   "gid": "401892874",
+   "home": "CHI",
+   "away": "EDM",
+   "home_name": "Blackhawks",
+   "away_name": "Oilers",
+   "weather": null,
+   "kick": "2026-12-06T19:00:00-05:00",
+   "ours": -0.61,
+   "market": -0.926,
+   "opened": -0.926,
+   "gap": 0.31,
+   "gap_flag": true,
+   "we_like": "Blackhawks",
+   "ours_text": "Oilers 60% (−152)",
+   "market_text": "Oilers 64% (−181)",
+   "unit": "goals",
+   "sources": {
+    "Sagarin": -0.92,
+    "xG model": -0.41
+   },
+   "injury_wire": {
+    "CHI": [
+     "Out today vs MIN: C Connor Bedard (shoulder surgery, ~4 months), RW Patrick Kane (IR, blocked shot Nov 25) and D Bowen Byram; LW Jordan Greenway is a game-time call.",
+     "LW Tyler Bertuzzi (16.9 TOI, illness) could return today vs MIN after missing 2 games, and D Wyatt Kaiser (19.3 TOI) is back from a 3-game suspension."
+    ],
+    "EDM": []
+   },
+   "history": {
+    "Blackhawks": {
+     "n": 6,
+     "higher": 3,
+     "lower": 0,
+     "avg": 0.31,
+     "last": 0.6,
+     "swing": -0.29
+    },
+    "Oilers": {
+     "n": 6,
+     "higher": 1,
+     "lower": 2,
+     "avg": 0.0,
+     "last": 0.1,
+     "swing": -0.41
+    }
+   }
+  },
+  {
+   "gid": "401892875",
+   "home": "ANA",
+   "away": "WPG",
+   "home_name": "Ducks",
+   "away_name": "Jets",
+   "weather": null,
+   "kick": "2026-12-06T20:00:00-05:00",
+   "ours": 0.04,
+   "market": 0.401,
+   "opened": 0.401,
+   "gap": -0.36,
+   "gap_flag": true,
+   "we_like": "Jets",
+   "ours_text": "Ducks 51% (−102)",
+   "market_text": "Ducks 56% (−129)",
+   "unit": "goals",
+   "sources": {
+    "Sagarin": 0.19,
+    "xG model": -0.14
+   },
+   "injury_wire": {
+    "ANA": [
+     "C Leo Carlsson (19.8 TOI, upper body) is on IR and has missed the last 4 games."
+    ],
+    "WPG": [
+     "D Josh Morrissey (23.7 TOI) is day-to-day after missing his last game, and D Dylan DeMelo (19.4) is out 4-6 weeks (lower body), per the Jets."
+    ]
+   },
+   "history": {
+    "Ducks": {
+     "n": 6,
+     "higher": 1,
+     "lower": 2,
+     "avg": -0.02,
+     "last": -0.65,
+     "swing": 0.29
+    },
+    "Jets": {
+     "n": 6,
+     "higher": 0,
+     "lower": 2,
+     "avg": -0.16,
+     "last": -0.19,
+     "swing": 0.55
+    }
+   }
+  },
+  {
+   "gid": "401892876",
+   "home": "SEA",
+   "away": "BUF",
+   "home_name": "Kraken",
+   "away_name": "Sabres",
+   "weather": null,
+   "kick": "2026-12-06T20:00:00-05:00",
+   "ours": -0.32,
+   "market": -0.524,
+   "opened": -0.455,
+   "gap": 0.2,
+   "gap_flag": false,
+   "we_like": "Kraken",
+   "ours_text": "Sabres 55% (−123)",
+   "market_text": "Sabres 58% (−140)",
+   "unit": "goals",
+   "sources": {
+    "Sagarin": -0.34,
+    "xG model": -0.37
+   },
+   "injury_wire": {
+    "SEA": [
+     "G Philipp Grubauer (52% of starts) is on injured reserve and missed the last game."
+    ],
+    "BUF": [
+     "LW Zach Benson (20.3 TOI) is day-to-day and C Noah Ostlund (17.8, top-six) is on IR and will miss more time; both missed Friday's game."
+    ]
+   },
+   "history": {
+    "Kraken": {
+     "n": 6,
+     "higher": 5,
+     "lower": 0,
+     "avg": 0.38,
+     "last": 0.65,
+     "swing": -0.45
+    },
+    "Sabres": {
+     "n": 6,
+     "higher": 1,
+     "lower": 2,
+     "avg": -0.08,
+     "last": -0.02,
+     "swing": -0.18
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,2836 @@
+{
+ "sport": "cbb",
+ "generated": "2026-12-05T23:37:06+00:00",
+ "gap_min": 4.0,
+ "swing_min": 4.5,
+ "watch_teams": [
+  "American University",
+  "Boise State",
+  "Boston College",
+  "Butler",
+  "Cal Poly",
+  "California",
+  "Charleston",
+  "Cincinnati",
+  "Colorado",
+  "Colorado State",
+  "Davidson",
+  "Georgia Tech",
+  "Gonzaga",
+  "Grand Canyon",
+  "Iowa State",
+  "Kansas",
+  "Maryland",
+  "Massachusetts",
+  "Missouri",
+  "Murray State",
+  "NC State",
+  "North Carolina",
+  "Ohio State",
+  "Oregon State",
+  "Pacific",
+  "Purdue",
+  "Saint Joseph's",
+  "San José State",
+  "Santa Clara",
+  "Seattle U",
+  "South Carolina",
+  "Southern Miss",
+  "Stanford",
+  "Tennessee",
+  "UC Santa Barbara",
+  "UCF",
+  "UCLA",
+  "UMass Lowell",
+  "UT Martin",
+  "Vanderbilt",
+  "Villanova",
+  "Wake Forest",
+  "Wichita State",
+  "Xavier"
+ ],
+ "swings_to_explain": [
+  {
+   "gid": "401902284",
+   "team": "Butler"
+  },
+  {
+   "gid": "401906855",
+   "team": "Tennessee"
+  },
+  {
+   "gid": "401909547",
+   "team": "Cincinnati"
+  },
+  {
+   "gid": "401909557",
+   "team": "UMass Lowell"
+  },
+  {
+   "gid": "401909777",
+   "team": "Purdue"
+  },
+  {
+   "gid": "401918059",
+   "team": "California"
+  },
+  {
+   "gid": "401919035",
+   "team": "Wichita State"
+  },
+  {
+   "gid": "401921881",
+   "team": "Ohio State"
+  }
+ ],
+ "games": [
+  {
+   "gid": "401919035",
+   "home": "Wichita State",
+   "away": "Boise State",
+   "home_name": "Wichita State",
+   "away_name": "Boise State",
+   "weather": null,
+   "kick": "2026-12-05T19:00:00-05:00",
+   "ours": 3.1,
+   "market": 4.5,
+   "opened": 5.5,
+   "gap": -1.4,
+   "gap_flag": false,
+   "we_like": "Boise State",
+   "ours_text": "Wichita State −3",
+   "market_text": "Wichita State −4.5",
+   "unit": "pts",
+   "sources": {
+    "AlphaPoint model": 3.0
+   },
+   "injury_wire": {
+    "Wichita State": [],
+    "Boise State": []
+   },
+   "history": {
+    "Wichita State": {
+     "n": 6,
+     "higher": 3,
+     "lower": 1,
+     "avg": 1.6,
+     "last": 4.7,
+     "swing": -6.1
+    },
+    "Boise State": {
+     "n": 6,
+     "higher": 5,
+     "lower": 0,
+     "avg": 2.2,
+     "last": 2.4,
+     "swing": -1.0
+    }
+   },
+   "recent_games": {
+    "Wichita State": {
+     "games": [
+      {
+       "date": "2026-11-30",
+       "opponent": "Southeast Missouri State",
+       "result": "W 97-70",
+       "rating_change": 0.3,
+       "where": "home"
+      },
+      {
+       "date": "2026-11-23",
+       "opponent": "Texas A&M-Corpus Christi",
+       "result": "W 91-73",
+       "where": "home"
+      },
+      {
+       "date": "2026-11-21",
+       "opponent": "New Mexico",
+       "result": "W 85-60",
+       "where": "home"
+      }
+     ]
+    },
+    "Boise State": {
+     "games": [
+      {
+       "date": "2026-11-29",
+       "opponent": "North Dakota State",
+       "result": "W 97-73",
+       "rating_change": 2.0,
+       "where": "home"
+      },
+      {
+       "date": "2026-11-27",
+       "opponent": "Drake",
+       "result": "W 88-71",
+       "rating_change": 0.9,
+       "where": "home"
+      },
+      {
+       "date": "2026-11-20",
+       "opponent": "Sam Houston",
+       "result": "L 69-83",
+       "where": "home"
+      }
+     ]
+    }
+   },
+   "rating_change": {
+    "Wichita State": {
+     "from_date": "2026-11-28",
+     "from": 11.1,
+     "to_date": "2026-12-05",
+     "to": 11.6,
+     "change": 0.5
+    },
+    "Boise State": {
+     "from_date": "2026-11-28",
+     "from": 10.1,
+     "to_date": "2026-12-05",
+     "to": 12.2,
+     "change": 2.1
+    }
+   },
+   "pinnacle": {
+    "first": {
+     "spread_home": -4.5,
+     "total": 160.5,
+     "seen": "2026-12-04T16:47:24-05:00"
+    },
+    "now": {
+     "spread_home": -4.5,
+     "total": 160.5,
+     "as_of": "2026-12-05T16:48:01-05:00"
+    },
+    "spread_move": 0.0,
+    "gap_vs_pinnacle_now": -1.4,
+    "total_move": 0.0,
+    "changes": []
+   }
+  },
+  {
+   "gid": "401929280",
+   "home": "Saint Joseph's",
+   "away": "Villanova",
+   "home_name": "Saint Joseph's",
+   "away_name": "Villanova",
+   "weather": null,
+   "kick": "2026-12-05T19:00:00-05:00",
+   "ours": -10.5,
+   "market": -9.5,
+   "opened": -10.5,
+   "gap": -1.0,
+   "gap_flag": false,
+   "we_like": "Villanova",
+   "ours_text": "Villanova −10.5",
+   "market_text": "Villanova −9.5",
+   "unit": "pts",
+   "sources": {
+    "AlphaPoint model": -10.5
+   },
+   "injury_wire": {
+    "Saint Joseph's": [],
+    "Villanova": []
+   },
+   "history": {
+    "Saint Joseph's": {
+     "n": 3,
+     "higher": 2,
+     "lower": 1,
+     "avg": 0.5,
+     "last": -2.7,
+     "swing": 1.6
+    },
+    "Villanova": {
+     "n": 6,
+     "higher": 3,
+     "lower": 2,
+     "avg": 0.1,
+     "last": 1.3,
+     "swing": -0.3
+    }
+   },
+   "recent_games": {
+    "Saint Joseph's": {
+     "games": [
+      {
+       "date": "2026-11-28",
+       "opponent": "Monmouth",
+       "result": "W 79-68",
+       "rating_change": 0.5,
+       "where": "away"
+      },
+      {
+       "date": "2026-11-20",
+       "opponent": "Drexel",
+       "result": "L 64-75",
+       "where": "away"
+      }
+     ]
+    },
+    "Villanova": {
+     "games": [
+      {
+       "date": "2026-12-01",
+       "opponent": "Temple",
+       "result": "W 82-76",
+       "rating_change": -0.1,
+       "where": "away"
+      },
+      {
+       "date": "2026-11-27",
+       "opponent": "Kansas",
+       "result": "L 50-65",
+       "rating_change": 0.1,
+       "where": "away"
+      },
+      {
+       "date": "2026-11-24",
+       "opponent": "Coppin State",
+       "result": "W 70-52",
+       "where": "home"
+      }
+     ]
+    }
+   },
+   "rating_change": {
+    "Villanova": {
+     "from_date": "2026-11-28",
+     "from": 11.9,
+     "to_date": "2026-12-05",
+     "to": 12.7,
+     "change": 0.8
+    }
+   },
+   "pinnacle": {
+    "first": {
+     "spread_home": 10.0,
+     "total": 147.0,
+     "seen": "2026-12-04T16:47:24-05:00"
+    },
+    "now": {
+     "spread_home": 10.0,
+     "total": 147.0,
+     "as_of": "2026-12-05T16:48:01-05:00"
+    },
+    "spread_move": 0.0,
+    "gap_vs_pinnacle_now": -0.5,
+    "total_move": 0.0,
+    "changes": []
+   }
+  },
+  {
+   "gid": "401909557",
+   "home": "Boston College",
+   "away": "UMass Lowell",
+   "home_name": "Boston College",
+   "away_name": "UMass Lowell",
+   "weather": null,
+   "kick": "2026-12-05T19:00:00-05:00",
+   "ours": 17.8,
+   "market": 15.5,
+   "opened": 17.5,
+   "gap": 2.3,
+   "gap_flag": false,
+   "we_like": "Boston College",
+   "ours_text": "Boston College −18",
+   "market_text": "Boston College −15.5",
+   "unit": "pts",
+   "sources": {
+    "AlphaPoint model": 18.4
+   },
+   "injury_wire": {
+    "Boston College": [],
+    "UMass Lowell": []
+   },
+   "history": {
+    "Boston College": {
+     "n": 6,
+     "higher": 4,
+     "lower": 1,
+     "avg": 0.7,
+     "last": 1.0,
+     "swing": 1.2
+    },
+    "UMass Lowell": {
+     "n": 6,
+     "higher": 1,
+     "lower": 2,
+     "avg": -0.5,
+     "last": 2.5,
+     "swing": -4.8
+    }
+   },
+   "recent_games": {
+    "Boston College": {
+     "games": [
+      {
+       "date": "2026-12-01",
+       "opponent": "Georgia",
+       "result": "L 61-68",
+       "rating_change": 0.2,
+       "where": "away"
+      },
+      {
+       "date": "2026-11-27",
+       "opponent": "Cincinnati",
+       "result": "L 59-70",
+       "rating_change": 0.1,
+       "where": "home"
+      },
+      {
+       "date": "2026-11-26",
+       "opponent": "UCF",
+       "result": "W 75-73",
+       "rating_change": -0.1,
+       "where": "away"
+      }
+     ]
+    },
+    "UMass Lowell": {
+     "games": [
+      {
+       "date": "2026-12-02",
+       "opponent": "Georgetown",
+       "result": "L 82-93",
+       "rating_change": 0.2,
+       "where": "away",
+       "missing": [
+        "Jakai Newton"
+       ]
+      },
+      {
+       "date": "2026-11-29",
+       "opponent": "Radford",
+       "result": "L 69-76",
+       "rating_change": -0.7,
+       "where": "home"
+      },
+      {
+       "date": "2026-11-27",
+       "opponent": "Hampton",
+       "result": "W 72-55",
+       "rating_change": 1.8,
+       "where": "home"
+      }
+     ],
+     "missing_now": {
+      "Jakai Newton": {
+       "mpg": 30.3,
+       "value": 1.8,
+       "status_now": "not on the Injury Wire"
+      }
+     }
+    }
+   },
+   "rating_change": {
+    "Boston College": {
+     "from_date": "2026-11-28",
+     "from": 7.7,
+     "to_date": "2026-12-05",
+     "to": 9.5,
+     "change": 1.8
+    },
+    "UMass Lowell": {
+     "from_date": "2026-11-28",
+     "from": -5.0,
+     "to_date": "2026-12-05",
+     "to": -5.7,
+     "change": -0.7
+    }
+   },
+   "pinnacle": {
+    "first": {
+     "spread_home": -16.5,
+     "total": 136.0,
+     "seen": "2026-12-05T10:17:53-05:00"
+    },
+    "now": {
+     "spread_home": -16.5,
+     "total": 136.0,
+     "as_of": "2026-12-05T16:48:01-05:00"
+    },
+    "spread_move": 0.0,
+    "gap_vs_pinnacle_now": 1.3,
+    "total_move": 0.0,
+    "changes": []
+   }
+  },
+  {
+   "gid": "401909547",
+   "home": "Cincinnati",
+   "away": "Xavier",
+   "home_name": "Cincinnati",
+   "away_name": "Xavier",
+   "weather": null,
+   "kick": "2026-12-05T20:00:00-05:00",
+   "ours": 10.5,
+   "market": 3.5,
+   "opened": 5.5,
+   "gap": 7.0,
+   "gap_flag": true,
+   "we_like": "Cincinnati",
+   "ours_text": "Cincinnati −10.5",
+   "market_text": "Cincinnati −3.5",
+   "unit": "pts",
+   "sources": {
+    "AlphaPoint model": 10.3
+   },
+   "injury_wire": {
+    "Cincinnati": [],
+    "Xavier": []
+   },
+   "history": {
+    "Cincinnati": {
+     "n": 6,
+     "higher": 2,
+     "lower": 2,
+     "avg": 0.3,
+     "last": -0.3,
+     "swing": 7.3
+    },
+    "Xavier": {
+     "n": 6,
+     "higher": 1,
+     "lower": 5,
+     "avg": -1.4,
+     "last": -3.7,
+     "swing": -3.3
+    }
+   },
+   "recent_games": {
+    "Cincinnati": {
+     "games": [
+      {
+       "date": "2026-12-02",
+       "opponent": "Monmouth",
+       "result": "W 75-53",
+       "rating_change": 0.1,
+       "where": "home"
+      },
+      {
+       "date": "2026-11-27",
+       "opponent": "Boston College",
+       "result": "W 70-59",
+       "rating_change": -0.2,
+       "where": "away"
+      },
+      {
+       "date": "2026-11-26",
+       "opponent": "Georgia",
+       "result": "W 83-81",
+       "rating_change": -0.3,
+       "where": "home"
+      }
+     ]
+    },
+    "Xavier": {
+     "games": [
+      {
+       "date": "2026-12-02",
+       "opponent": "Texas Southern",
+       "result": "W 96-68",
+       "rating_change": -0.0,
+       "where": "home"
+      },
+      {
+       "date": "2026-11-27",
+       "opponent": "Virginia",
+       "result": "L 71-83",
+       "rating_change": -0.1,
+       "where": "away"
+      },
+      {
+       "date": "2026-11-20",
+       "opponent": "Iowa",
+       "result": "L 65-83",
+       "where": "home"
+      }
+     ]
+    }
+   },
+   "rating_change": {
+    "Cincinnati": {
+     "from_date": "2026-11-28",
+     "from": 17.2,
+     "to_date": "2026-12-05",
+     "to": 18.3,
+     "change": 1.1
+    },
+    "Xavier": {
+     "from_date": "2026-11-28",
+     "from": 12.6,
+     "to_date": "2026-12-05",
+     "to": 11.8,
+     "change": -0.8
+    }
+   },
+   "pinnacle": {
+    "first": {
+     "spread_home": -3.5,
+     "total": 152.5,
+     "seen": "2026-12-04T16:47:24-05:00"
+    },
+    "now": {
+     "spread_home": -3.5,
+     "total": 153.5,
+     "as_of": "2026-12-05T16:48:01-05:00"
+    },
+    "spread_move": 0.0,
+    "gap_vs_pinnacle_now": 7.0,
+    "total_move": 1.0,
+    "changes": [
+     {
+      "between": [
+       "2026-12-05T10:17:53-05:00",
+       "2026-12-05T16:48:01-05:00"
+      ],
+      "total": [
+       152.5,
+       153.5
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "gid": "401911350",
+   "home": "Grand Canyon",
+   "away": "Santa Clara",
+   "home_name": "Grand Canyon",
+   "away_name": "Santa Clara",
+   "weather": null,
+   "kick": "2026-12-05T20:00:00-05:00",
+   "ours": 6.2,
+   "market": 7.5,
+   "opened": 7.5,
+   "gap": -1.3,
+   "gap_flag": false,
+   "we_like": "Santa Clara",
+   "ours_text": "Grand Canyon −6",
+   "market_text": "Grand Canyon −7.5",
+   "unit": "pts",
+   "sources": {
+    "AlphaPoint model": 6.1
+   },
+   "injury_wire": {
+    "Grand Canyon": [],
+    "Santa Clara": []
+   },
+   "history": {
+    "Grand Canyon": {
+     "n": 4,
+     "higher": 0,
+     "lower": 3,
+     "avg": -1.7,
+     "last": 0.8,
+     "swing": -2.1
+    },
+    "Santa Clara": {
+     "n": 5,
+     "higher": 0,
+     "lower": 2,
+     "avg": -0.7,
+     "last": -2.3,
+     "swing": 3.6
+    }
+   },
+   "recent_games": {
+    "Grand Canyon": {
+     "games": [
+      {
+       "date": "2026-12-02",
+       "opponent": "Oklahoma State",
+       "result": "L 58-77",
+       "rating_change": -0.8,
+       "where": "away"
+      },
+      {
+       "date": "2026-11-29",
+       "opponent": "Incarnate Word",
+       "result": "W 91-71",
+       "rating_change": -0.9,
+       "where": "home"
+      },
+      {
+       "date": "2026-11-25",
+       "opponent": "Colorado",
+       "result": "W 79-73",
+       "rating_change": 0.3,
+       "where": "home"
+      }
+     ]
+    },
+    "Santa Clara": {
+     "games": [
+      {
+       "date": "2026-12-02",
+       "opponent": "Fresno State",
+       "result": "W 101-76",
+       "rating_change": 0.5,
+       "where": "home",
+       "missing": [
+        "Sash Gavalyugov",
+        "Fedor Zugic"
+       ]
+      },
+      {
+       "date": "2026-11-28",
+       "opponent": "Utah Tech",
+       "result": "W 79-52",
+       "rating_change": -0.0,
+       "where": "home",
+       "missing": [
+        "Sash Gavalyugov"
+       ]
+      },
+      {
+       "date": "2026-11-24",
+       "opponent": "Nevada",
+       "result": "L 66-85",
+       "where": "away",
+       "missing": [
+        "KJ Cochran"
+       ]
+      }
+     ],
+     "missing_now": {
+      "Sash Gavalyugov": {
+       "mpg": 27.4,
+       "value": 2.3,
+       "status_now": "not on the Injury Wire"
+      },
+      "Fedor Zugic": {
+       "mpg": 22.6,
+       "value": 2.0,
+       "status_now": "not on the Injury Wire"
+      },
+      "KJ Cochran": {
+       "mpg": 21.0,
+       "value": 2.4,
+       "status_now": "not on the Injury Wire"
+      }
+     }
+    }
+   },
+   "rating_change": {
+    "Grand Canyon": {
+     "from_date": "2026-11-28",
+     "from": 13.7,
+     "to_date": "2026-12-05",
+     "to": 12.2,
+     "change": -1.5
+    }
+   },
+   "pinnacle": {
+    "first": {
+     "spread_home": -7.5,
+     "total": 165.0,
+     "seen": "2026-12-04T16:47:24-05:00"
+    },
+    "now": {
+     "spread_home": -7.5,
+     "total": 165.0,
+     "as_of": "2026-12-05T16:48:01-05:00"
+    },
+    "spread_move": 0.0,
+    "gap_vs_pinnacle_now": -1.3,
+    "total_move": 0.0,
+    "changes": []
+   }
+  },
+  {
+   "gid": "401909777",
+   "home": "Iowa State",
+   "away": "Purdue",
+   "home_name": "Iowa State",
+   "away_name": "Purdue",
+   "weather": null,
+   "kick": "2026-12-05T20:00:00-05:00",
+   "ours": 8.1,
+   "market": 9.5,
+   "opened": 6.5,
+   "gap": -1.4,
+   "gap_flag": false,
+   "we_like": "Purdue",
+   "ours_text": "Iowa State −8",
+   "market_text": "Iowa State −9.5",
+   "unit": "pts",
+   "sources": {
+    "AlphaPoint model": 8.4
+   },
+   "injury_wire": {
+    "Iowa State": [],
+    "Purdue": []
+   },
+   "history": {
+    "Iowa State": {
+     "n": 6,
+     "higher": 2,
+     "lower": 3,
+     "avg": -1.6,
+     "last": 2.4,
+     "swing": -3.8
+    },
+    "Purdue": {
+     "n": 6,
+     "higher": 5,
+     "lower": 1,
+     "avg": 2.2,
+     "last": -3.5,
+     "swing": 5.0
+    }
+   },
+   "recent_games": {
+    "Iowa State": {
+     "games": [
+      {
+       "date": "2026-12-01",
+       "opponent": "Alcorn State",
+       "result": "W 96-50",
+       "rating_change": 0.2,
+       "where": "home"
+      },
+      {
+       "date": "2026-11-27",
+       "opponent": "St. John's",
+       "result": "L 75-80",
+       "rating_change": -1.5,
+       "where": "away"
+      },
+      {
+       "date": "2026-11-26",
+       "opponent": "Tennessee",
+       "result": "L 64-75",
+       "rating_change": -1.7,
+       "where": "home"
+      }
+     ]
+    },
+    "Purdue": {
+     "games": [
+      {
+       "date": "2026-12-01",
+       "opponent": "Iowa",
+       "result": "L 66-67",
+       "rating_change": -0.1,
+       "where": "home"
+      },
+      {
+       "date": "2026-11-26",
+       "opponent": "Oklahoma",
+       "result": "L 63-70",
+       "rating_change": -1.6,
+       "where": "away"
+      },
+      {
+       "date": "2026-11-24",
+       "opponent": "DePaul",
+       "result": "L 56-65",
+       "where": "away"
+      }
+     ]
+    }
+   },
+   "pinnacle": {
+    "first": {
+     "spread_home": -8.5,
+     "total": 138.0,
+     "seen": "2026-12-04T10:18:18-05:00"
+    },
+    "now": {
+     "spread_home": -9.0,
+     "total": 139.0,
+     "as_of": "2026-12-05T16:48:01-05:00"
+    },
+    "spread_move": 0.5,
+    "toward_us": false,
+    "gap_vs_pinnacle_now": -0.9,
+    "total_move": 1.0,
+    "changes": [
+     {
+      "between": [
+       "2026-12-05T10:17:53-05:00",
+       "2026-12-05T16:48:01-05:00"
+      ],
+      "spread_home": [
+       -8.5,
+       -9.0
+      ],
+      "total": [
+       138.0,
+       139.0
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "gid": "401929193",
+   "home": "Oregon State",
+   "away": "Southern Miss",
+   "home_name": "Oregon State",
+   "away_name": "Southern Miss",
+   "weather": null,
+   "kick": "2026-12-05T20:30:00-05:00",
+   "ours": 19.7,
+   "market": 17.5,
+   "opened": 17.5,
+   "gap": 2.2,
+   "gap_flag": false,
+   "we_like": "Oregon State",
+   "ours_text": "Oregon State −19.5",
+   "market_text": "Oregon State −17.5",
+   "unit": "pts",
+   "sources": {
+    "AlphaPoint model": 19.1
+   },
+   "injury_wire": {
+    "Oregon State": [],
+    "Southern Miss": []
+   },
+   "history": {
+    "Oregon State": {
+     "n": 5,
+     "higher": 3,
+     "lower": 2,
+     "avg": -0.5,
+     "last": 2.4,
+     "swing": -0.2
+    },
+    "Southern Miss": {
+     "n": 6,
+     "higher": 2,
+     "lower": 2,
+     "avg": 0.4,
+     "last": 0.7,
+     "swing": -2.9
+    }
+   },
+   "recent_games": {
+    "Oregon State": {
+     "games": [
+      {
+       "date": "2026-11-29",
+       "opponent": "Milwaukee",
+       "result": "W 85-76",
+       "rating_change": 1.5,
+       "where": "home",
+       "missing": [
+        "Daniel Freitag"
+       ]
+      },
+      {
+       "date": "2026-11-24",
+       "opponent": "San Francisco",
+       "result": "W 87-73",
+       "where": "away"
+      },
+      {
+       "date": "2026-11-23",
+       "opponent": "Tulsa",
+       "result": "W 69-66",
+       "where": "home"
+      }
+     ],
+     "missing_now": {
+      "Daniel Freitag": {
+       "mpg": 25.4,
+       "value": 5.7,
+       "status_now": "not on the Injury Wire"
+      }
+     }
+    },
+    "Southern Miss": {
+     "games": [
+      {
+       "date": "2026-12-02",
+       "opponent": "Tulane",
+       "result": "L 84-94",
+       "rating_change": -0.8,
+       "where": "home"
+      },
+      {
+       "date": "2026-11-29",
+       "opponent": "Grambling",
+       "result": "L 59-70",
+       "rating_change": 0.4,
+       "where": "home"
+      },
+      {
+       "date": "2026-11-21",
+       "opponent": "Nicholls",
+       "result": "W 80-69",
+       "where": "away"
+      }
+     ]
+    }
+   },
+   "rating_change": {
+    "Oregon State": {
+     "from_date": "2026-11-28",
+     "from": 9.6,
+     "to_date": "2026-12-05",
+     "to": 11.0,
+     "change": 1.4
+    }
+   },
+   "pinnacle": {
+    "first": {
+     "spread_home": -17.0,
+     "total": 158.0,
+     "seen": "2026-12-04T16:47:24-05:00"
+    },
+    "now": {
+     "spread_home": -17.5,
+     "total": 158.0,
+     "as_of": "2026-12-05T16:48:01-05:00"
+    },
+    "spread_move": 0.5,
+    "toward_us": true,
+    "gap_vs_pinnacle_now": 2.2,
+    "total_move": 0.0,
+    "changes": [
+     {
+      "between": [
+       "2026-12-05T10:17:53-05:00",
+       "2026-12-05T16:48:01-05:00"
+      ],
+      "spread_home": [
+       -17.0,
+       -17.5
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "gid": "401917380",
+   "home": "UC Santa Barbara",
+   "away": "Cal Poly",
+   "home_name": "UC Santa Barbara",
+   "away_name": "Cal Poly",
+   "weather": null,
+   "kick": "2026-12-05T21:00:00-05:00",
+   "ours": 13.1,
+   "market": 11.5,
+   "opened": 11.5,
+   "gap": 1.6,
+   "gap_flag": false,
+   "we_like": "UC Santa Barbara",
+   "ours_text": "UC Santa Barbara −13",
+   "market_text": "UC Santa Barbara −11.5",
+   "unit": "pts",
+   "sources": {
+    "AlphaPoint model": 12.8
+   },
+   "injury_wire": {
+    "UC Santa Barbara": [],
+    "Cal Poly": []
+   },
+   "history": {
+    "UC Santa Barbara": {
+     "n": 4,
+     "higher": 3,
+     "lower": 0,
+     "avg": 1.9,
+     "last": 1.4,
+     "swing": 0.2
+    },
+    "Cal Poly": {
+     "n": 3,
+     "higher": 1,
+     "lower": 0,
+     "avg": 2.4,
+     "last": -0.4,
+     "swing": -1.2
+    }
+   },
+   "recent_games": {
+    "UC Santa Barbara": {
+     "games": [
+      {
+       "date": "2026-12-03",
+       "opponent": "Cal State Bakersfield",
+       "result": "L 67-72",
+       "rating_change": -1.1,
+       "where": "away"
+      },
+      {
+       "date": "2026-11-27",
+       "opponent": "Lehigh",
+       "result": "W 75-43",
+       "rating_change": 1.5,
+       "where": "home"
+      },
+      {
+       "date": "2026-11-19",
+       "opponent": "Pepperdine",
+       "result": "W 88-80",
+       "where": "away"
+      }
+     ]
+    },
+    "Cal Poly": {
+     "games": [
+      {
+       "date": "2026-12-03",
+       "opponent": "Cal State Northridge",
+       "result": "L 92-96",
+       "rating_change": 0.1,
+       "where": "away"
+      },
+      {
+       "date": "2026-11-21",
+       "opponent": "Northern Arizona",
+       "result": "W 89-88",
+       "where": "home"
+      }
+     ]
+    }
+   },
+   "rating_change": {
+    "UC Santa Barbara": {
+     "from_date": "2026-11-28",
+     "from": 8.6,
+     "to_date": "2026-12-05",
+     "to": 6.1,
+     "change": -2.5
+    },
+    "Cal Poly": {
+     "from_date": "2026-11-28",
+     "from": -2.3,
+     "to_date": "2026-12-05",
+     "to": -3.5,
+     "change": -1.3
+    }
+   },
+   "pinnacle": {
+    "first": {
+     "spread_home": -11.5,
+     "total": 159.0,
+     "seen": "2026-12-04T16:47:24-05:00"
+    },
+    "now": {
+     "spread_home": -11.5,
+     "total": 160.0,
+     "as_of": "2026-12-05T16:48:01-05:00"
+    },
+    "spread_move": 0.0,
+    "gap_vs_pinnacle_now": 1.6,
+    "total_move": 1.0,
+    "changes": [
+     {
+      "between": [
+       "2026-12-05T10:17:53-05:00",
+       "2026-12-05T16:48:01-05:00"
+      ],
+      "total": [
+       159.0,
+       160.0
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "gid": "401911474",
+   "home": "San José State",
+   "away": "Seattle U",
+   "home_name": "San José State",
+   "away_name": "Seattle U",
+   "weather": null,
+   "kick": "2026-12-05T21:00:00-05:00",
+   "ours": -3.9,
+   "market": -2.5,
+   "opened": -2.5,
+   "gap": -1.4,
+   "gap_flag": false,
+   "we_like": "Seattle U",
+   "ours_text": "Seattle U −4",
+   "market_text": "Seattle U −2.5",
+   "unit": "pts",
+   "sources": {
+    "AlphaPoint model": -4.0
+   },
+   "injury_wire": {
+    "San José State": [],
+    "Seattle U": []
+   },
+   "history": {
+    "San José State": {
+     "n": 3,
+     "higher": 1,
+     "lower": 2,
+     "avg": -1.7,
+     "last": -4.5,
+     "swing": 3.1
+    },
+    "Seattle U": {
+     "n": 5,
+     "higher": 3,
+     "lower": 0,
+     "avg": 0.8,
+     "last": 1.0,
+     "swing": 0.4
+    }
+   },
+   "recent_games": {
+    "San José State": {
+     "games": [
+      {
+       "date": "2026-11-23",
+       "opponent": "UC San Diego",
+       "result": "W 88-79",
+       "where": "away",
+       "missing": [
+        "Pasha Goodarzi"
+       ]
+      },
+      {
+       "date": "2026-11-22",
+       "opponent": "Loyola Chicago",
+       "result": "L 63-72",
+       "where": "away",
+       "missing": [
+        "Pasha Goodarzi"
+       ]
+      }
+     ],
+     "missing_now": {
+      "Pasha Goodarzi": {
+       "mpg": 24.0,
+       "value": 2.2,
+       "status_now": "not on the Injury Wire"
+      }
+     }
+    },
+    "Seattle U": {
+     "games": [
+      {
+       "date": "2026-12-01",
+       "opponent": "Norfolk State",
+       "result": "W 89-38",
+       "rating_change": 1.9,
+       "where": "home",
+       "missing": [
+        "Maleek Arington"
+       ]
+      },
+      {
+       "date": "2026-11-23",
+       "opponent": "Loyola Chicago",
+       "result": "W 76-63",
+       "where": "home"
+      },
+      {
+       "date": "2026-11-22",
+       "opponent": "UC San Diego",
+       "result": "W 90-64",
+       "where": "away"
+      }
+     ],
+     "missing_now": {
+      "Maleek Arington": {
+       "mpg": 23.3,
+       "value": 0.8,
+       "status_now": "not on the Injury Wire"
+      }
+     }
+    }
+   },
+   "rating_change": {
+    "San José State": {
+     "from_date": "2026-11-28",
+     "from": -1.7,
+     "to_date": "2026-12-05",
+     "to": 0.1,
+     "change": 1.8
+    },
+    "Seattle U": {
+     "from_date": "2026-11-28",
+     "from": 4.8,
+     "to_date": "2026-12-05",
+     "to": 7.1,
+     "change": 2.3
+    }
+   },
+   "pinnacle": {
+    "first": {
+     "spread_home": 2.5,
+     "total": 145.0,
+     "seen": "2026-12-04T16:47:24-05:00"
+    },
+    "now": {
+     "spread_home": 3.0,
+     "total": 145.0,
+     "as_of": "2026-12-05T16:48:01-05:00"
+    },
+    "spread_move": -0.5,
+    "toward_us": true,
+    "gap_vs_pinnacle_now": -0.9,
+    "total_move": 0.0,
+    "changes": [
+     {
+      "between": [
+       "2026-12-05T10:17:53-05:00",
+       "2026-12-05T16:48:01-05:00"
+      ],
+      "spread_home": [
+       2.5,
+       3.0
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "gid": "401909765",
+   "home": "Colorado",
+   "away": "Colorado State",
+   "home_name": "Colorado",
+   "away_name": "Colorado State",
+   "weather": null,
+   "kick": "2026-12-05T22:00:00-05:00",
+   "ours": 4.3,
+   "market": 3.5,
+   "opened": 3.5,
+   "gap": 0.8,
+   "gap_flag": false,
+   "we_like": "Colorado",
+   "ours_text": "Colorado −4.5",
+   "market_text": "Colorado −3.5",
+   "unit": "pts",
+   "sources": {
+    "AlphaPoint model": 4.4
+   },
+   "injury_wire": {
+    "Colorado": [],
+    "Colorado State": []
+   },
+   "history": {
+    "Colorado": {
+     "n": 6,
+     "higher": 3,
+     "lower": 1,
+     "avg": 0.7,
+     "last": -0.2,
+     "swing": 0.9
+    },
+    "Colorado State": {
+     "n": 5,
+     "higher": 2,
+     "lower": 0,
+     "avg": 0.6,
+     "last": 0.2,
+     "swing": -1.0
+    }
+   },
+   "recent_games": {
+    "Colorado": {
+     "games": [
+      {
+       "date": "2026-12-01",
+       "opponent": "UTEP",
+       "result": "W 88-56",
+       "rating_change": 1.7,
+       "where": "home"
+      },
+      {
+       "date": "2026-11-25",
+       "opponent": "Grand Canyon",
+       "result": "L 73-79",
+       "rating_change": 0.5,
+       "where": "away"
+      }
+     ]
+    },
+    "Colorado State": {
+     "games": [
+      {
+       "date": "2026-12-01",
+       "opponent": "UT Arlington",
+       "result": "W 95-74",
+       "rating_change": 0.7,
+       "where": "home"
+      },
+      {
+       "date": "2026-11-26",
+       "opponent": "Clemson",
+       "result": "W 77-75",
+       "rating_change": 0.4,
+       "where": "home"
+      },
+      {
+       "date": "2026-11-23",
+       "opponent": "Arizona",
+       "result": "L 83-96",
+       "where": "away"
+      }
+     ]
+    }
+   },
+   "rating_change": {
+    "Colorado": {
+     "from_date": "2026-11-28",
+     "from": 7.6,
+     "to_date": "2026-12-05",
+     "to": 9.8,
+     "change": 2.2
+    },
+    "Colorado State": {
+     "from_date": "2026-11-28",
+     "from": 7.7,
+     "to_date": "2026-12-05",
+     "to": 8.7,
+     "change": 1.0
+    }
+   },
+   "pinnacle": {
+    "first": {
+     "spread_home": -4.5,
+     "total": 151.5,
+     "seen": "2026-12-04T16:47:24-05:00"
+    },
+    "now": {
+     "spread_home": -4.0,
+     "total": 151.5,
+     "as_of": "2026-12-05T16:48:01-05:00"
+    },
+    "spread_move": -0.5,
+    "toward_us": true,
+    "gap_vs_pinnacle_now": 0.3,
+    "total_move": 0.0,
+    "changes": [
+     {
+      "between": [
+       "2026-12-05T10:17:53-05:00",
+       "2026-12-05T16:48:01-05:00"
+      ],
+      "spread_home": [
+       -4.5,
+       -4.0
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "gid": "401926138",
+   "home": "UCLA",
+   "away": "Gonzaga",
+   "home_name": "UCLA",
+   "away_name": "Gonzaga",
+   "weather": null,
+   "kick": "2026-12-05T23:30:00-05:00",
+   "ours": -1.5,
+   "market": 1.5,
+   "opened": 1.5,
+   "gap": -3.0,
+   "gap_flag": false,
+   "we_like": "Gonzaga",
+   "ours_text": "Gonzaga −1.5",
+   "market_text": "UCLA −1.5",
+   "unit": "pts",
+   "sources": {
+    "AlphaPoint model": -1.5
+   },
+   "injury_wire": {
+    "UCLA": [],
+    "Gonzaga": [
+     "Gonzaga G Isiah Harwell (26.6 mpg) missed the Eastern Oregon game with a lower-back injury and is day-to-day; his status for UCLA is unclear. [worth ≈1.2 pts/game]",
+     "Gonzaga's Javon Bennett (16.5 mpg) has a right knee sprain, missed the Eastern Oregon game and is expected to be out longer. [worth ≈2.7 pts/game; 1.6 counted tonight]"
+    ]
+   },
+   "history": {
+    "UCLA": {
+     "n": 6,
+     "higher": 1,
+     "lower": 2,
+     "avg": -0.3,
+     "last": -0.7,
+     "swing": -2.3
+    },
+    "Gonzaga": {
+     "n": 5,
+     "higher": 1,
+     "lower": 2,
+     "avg": 0.2,
+     "last": 0.5,
+     "swing": 2.5
+    }
+   },
+   "recent_games": {
+    "UCLA": {
+     "games": [
+      {
+       "date": "2026-12-01",
+       "opponent": "Oregon",
+       "result": "W 88-73",
+       "rating_change": 0.1,
+       "where": "home"
+      },
+      {
+       "date": "2026-11-27",
+       "opponent": "Georgetown",
+       "result": "W 75-63",
+       "rating_change": -0.5,
+       "where": "away"
+      },
+      {
+       "date": "2026-11-26",
+       "opponent": "Saint Mary's",
+       "result": "L 70-85",
+       "rating_change": -1.3,
+       "where": "home"
+      }
+     ]
+    },
+    "Gonzaga": {
+     "games": [
+      {
+       "date": "2026-12-02",
+       "opponent": "Eastern Oregon",
+       "result": "W 113-70",
+       "rating_change": 0.0,
+       "where": "home",
+       "missing": [
+        "Isiah Harwell"
+       ]
+      },
+      {
+       "date": "2026-11-26",
+       "opponent": "Baylor",
+       "result": "W 72-64",
+       "rating_change": 0.4,
+       "where": "away"
+      }
+     ],
+     "missing_now": {
+      "Isiah Harwell": {
+       "mpg": 26.6,
+       "value": 1.2,
+       "status_now": "Gonzaga G Isiah Harwell (26.6 mpg) missed the Eastern Oregon game with a lower-back injury and is day-to-day; his status for UCLA is unclear."
+      }
+     }
+    }
+   },
+   "injury_pts": {
+    "UCLA": 0,
+    "Gonzaga": 1.6
+   },
+   "injured_counted": {
+    "UCLA": [],
+    "Gonzaga": [
+     "Javon Bennett"
+    ]
+   },
+   "gap_after_injuries": -1.4,
+   "if_out": [
+    {
+     "player": "Isiah Harwell",
+     "pos": null,
+     "status": "questionable",
+     "pts": 1.1,
+     "basis": "our player value (points over a replacement player per game)",
+     "team": "Gonzaga",
+     "line_if_out": -0.4
+    }
+   ],
+   "pinnacle": {
+    "first": {
+     "spread_home": -1.5,
+     "total": 151.0,
+     "seen": "2026-12-04T10:18:18-05:00"
+    },
+    "now": {
+     "spread_home": -1.5,
+     "total": 151.0,
+     "as_of": "2026-12-05T16:48:01-05:00"
+    },
+    "spread_move": 0.0,
+    "gap_vs_pinnacle_now": -3.0,
+    "total_move": 0.0,
+    "changes": []
+   }
+  },
+  {
+   "gid": "401921822",
+   "home": "South Carolina",
+   "away": "UT Martin",
+   "home_name": "South Carolina",
+   "away_name": "UT Martin",
+   "weather": null,
+   "kick": "2026-12-06T12:00:00-05:00",
+   "ours": 16.0,
+   "market": 14.5,
+   "opened": 13.5,
+   "gap": 1.5,
+   "gap_flag": false,
+   "we_like": "South Carolina",
+   "ours_text": "South Carolina −16",
+   "market_text": "South Carolina −14.5",
+   "unit": "pts",
+   "sources": {
+    "AlphaPoint model": 16.5
+   },
+   "injury_wire": {
+    "South Carolina": [],
+    "UT Martin": []
+   },
+   "history": {
+    "South Carolina": {
+     "n": 6,
+     "higher": 2,
+     "lower": 3,
+     "avg": -0.5,
+     "last": -1.7,
+     "swing": 3.2
+    },
+    "UT Martin": {
+     "n": 3,
+     "higher": 0,
+     "lower": 3,
+     "avg": -2.1,
+     "last": -1.5,
+     "swing": -0.1
+    }
+   },
+   "recent_games": {
+    "South Carolina": {
+     "games": [
+      {
+       "date": "2026-12-01",
+       "opponent": "NC State",
+       "result": "W 72-68",
+       "rating_change": 1.1,
+       "where": "away"
+      },
+      {
+       "date": "2026-11-26",
+       "opponent": "Arizona State",
+       "result": "W 80-73",
+       "rating_change": 1.6,
+       "where": "away"
+      }
+     ]
+    },
+    "UT Martin": {
+     "games": [
+      {
+       "date": "2026-12-02",
+       "opponent": "Eastern Kentucky",
+       "result": "W 72-67",
+       "rating_change": 0.3,
+       "where": "away"
+      },
+      {
+       "date": "2026-11-23",
+       "opponent": "Temple",
+       "result": "W 90-81",
+       "where": "away"
+      },
+      {
+       "date": "2026-11-22",
+       "opponent": "Utah Valley",
+       "result": "L 76-78",
+       "where": "away"
+      }
+     ]
+    }
+   },
+   "rating_change": {
+    "South Carolina": {
+     "from_date": "2026-11-28",
+     "from": 9.7,
+     "to_date": "2026-12-05",
+     "to": 10.5,
+     "change": 0.7
+    },
+    "UT Martin": {
+     "from_date": "2026-11-28",
+     "from": -2.5,
+     "to_date": "2026-12-05",
+     "to": -1.7,
+     "change": 0.8
+    }
+   }
+  },
+  {
+   "gid": "401921881",
+   "home": "Ohio State",
+   "away": "Maryland",
+   "home_name": "Ohio State",
+   "away_name": "Maryland",
+   "weather": null,
+   "kick": "2026-12-06T12:00:00-05:00",
+   "ours": 10.1,
+   "market": 7.5,
+   "opened": 7.5,
+   "gap": 2.6,
+   "gap_flag": false,
+   "we_like": "Ohio State",
+   "ours_text": "Ohio State −10",
+   "market_text": "Ohio State −7.5",
+   "unit": "pts",
+   "sources": {
+    "AlphaPoint model": 10.2
+   },
+   "injury_wire": {
+    "Ohio State": [],
+    "Maryland": []
+   },
+   "history": {
+    "Ohio State": {
+     "n": 6,
+     "higher": 2,
+     "lower": 3,
+     "avg": -0.6,
+     "last": -3.3,
+     "swing": 5.9
+    },
+    "Maryland": {
+     "n": 6,
+     "higher": 0,
+     "lower": 5,
+     "avg": -4.3,
+     "last": -1.7,
+     "swing": -0.9
+    }
+   },
+   "recent_games": {
+    "Ohio State": {
+     "games": [
+      {
+       "date": "2026-12-02",
+       "opponent": "Nebraska",
+       "result": "W 85-75",
+       "rating_change": 1.4,
+       "where": "away"
+      },
+      {
+       "date": "2026-11-29",
+       "opponent": "Lipscomb",
+       "result": "W 93-71",
+       "rating_change": 0.1,
+       "where": "home"
+      },
+      {
+       "date": "2026-11-24",
+       "opponent": "Vanderbilt",
+       "result": "L 66-72",
+       "where": "home"
+      }
+     ]
+    },
+    "Maryland": {
+     "games": [
+      {
+       "date": "2026-12-02",
+       "opponent": "American University",
+       "result": "W 89-81",
+       "rating_change": -0.4,
+       "where": "home"
+      },
+      {
+       "date": "2026-11-27",
+       "opponent": "Oregon",
+       "result": "L 73-88",
+       "rating_change": -1.7,
+       "where": "home"
+      },
+      {
+       "date": "2026-11-26",
+       "opponent": "San Diego State",
+       "result": "L 71-75",
+       "rating_change": -0.7,
+       "where": "home"
+      }
+     ]
+    }
+   },
+   "rating_change": {
+    "Ohio State": {
+     "from_date": "2026-11-28",
+     "from": 13.6,
+     "to_date": "2026-12-05",
+     "to": 15.2,
+     "change": 1.7
+    },
+    "Maryland": {
+     "from_date": "2026-11-28",
+     "from": 8.3,
+     "to_date": "2026-12-05",
+     "to": 8.8,
+     "change": 0.5
+    }
+   }
+  },
+  {
+   "gid": "401909732",
+   "home": "Wake Forest",
+   "away": "Massachusetts",
+   "home_name": "Wake Forest",
+   "away_name": "Massachusetts",
+   "weather": null,
+   "kick": "2026-12-06T13:00:00-05:00",
+   "ours": 11.9,
+   "market": 10.5,
+   "opened": 9.5,
+   "gap": 1.4,
+   "gap_flag": false,
+   "we_like": "Wake Forest",
+   "ours_text": "Wake Forest −12",
+   "market_text": "Wake Forest −10.5",
+   "unit": "pts",
+   "sources": {
+    "AlphaPoint model": 11.7
+   },
+   "injury_wire": {
+    "Wake Forest": [],
+    "Massachusetts": []
+   },
+   "history": {
+    "Wake Forest": {
+     "n": 6,
+     "higher": 3,
+     "lower": 1,
+     "avg": 0.8,
+     "last": 2.8,
+     "swing": -1.3
+    },
+    "Massachusetts": {
+     "n": 5,
+     "higher": 3,
+     "lower": 0,
+     "avg": 1.8,
+     "last": 1.0,
+     "swing": -2.4
+    }
+   },
+   "recent_games": {
+    "Wake Forest": {
+     "games": [
+      {
+       "date": "2026-12-01",
+       "opponent": "LSU",
+       "result": "L 80-84",
+       "rating_change": 0.3,
+       "where": "away"
+      },
+      {
+       "date": "2026-11-27",
+       "opponent": "Memphis",
+       "result": "L 85-88",
+       "rating_change": 0.4,
+       "where": "away"
+      },
+      {
+       "date": "2026-11-25",
+       "opponent": "Mississippi State",
+       "result": "W 78-71",
+       "rating_change": 1.1,
+       "where": "away"
+      }
+     ]
+    },
+    "Massachusetts": {
+     "games": [
+      {
+       "date": "2026-12-02",
+       "opponent": "Eastern Michigan",
+       "result": "L 64-68",
+       "rating_change": 0.0,
+       "where": "away"
+      },
+      {
+       "date": "2026-11-29",
+       "opponent": "Loyola Chicago",
+       "result": "W 66-62",
+       "rating_change": -0.5,
+       "where": "home"
+      },
+      {
+       "date": "2026-11-21",
+       "opponent": "Maine",
+       "result": "W 76-44",
+       "where": "home"
+      }
+     ]
+    }
+   },
+   "rating_change": {
+    "Wake Forest": {
+     "from_date": "2026-11-28",
+     "from": 11.1,
+     "to_date": "2026-12-05",
+     "to": 10.2,
+     "change": -0.9
+    },
+    "Massachusetts": {
+     "from_date": "2026-11-28",
+     "from": -0.9,
+     "to_date": "2026-12-05",
+     "to": -1.6,
+     "change": -0.7
+    }
+   }
+  },
+  {
+   "gid": "401912217",
+   "home": "UCF",
+   "away": "American University",
+   "home_name": "UCF",
+   "away_name": "American University",
+   "weather": null,
+   "kick": "2026-12-06T13:00:00-05:00",
+   "ours": 18.2,
+   "market": 15.5,
+   "opened": 15.5,
+   "gap": 2.7,
+   "gap_flag": false,
+   "we_like": "UCF",
+   "ours_text": "UCF −18",
+   "market_text": "UCF −15.5",
+   "unit": "pts",
+   "sources": {
+    "AlphaPoint model": 18.2
+   },
+   "injury_wire": {
+    "UCF": [],
+    "American University": []
+   },
+   "history": {
+    "UCF": {
+     "n": 6,
+     "higher": 2,
+     "lower": 2,
+     "avg": 0.2,
+     "last": 2.6,
+     "swing": 0.1
+    },
+    "American University": {
+     "n": 6,
+     "higher": 1,
+     "lower": 3,
+     "avg": -0.4,
+     "last": 1.7,
+     "swing": -4.4
+    }
+   },
+   "recent_games": {
+    "UCF": {
+     "games": [
+      {
+       "date": "2026-12-01",
+       "opponent": "Jacksonville",
+       "result": "W 97-72",
+       "rating_change": 0.4,
+       "where": "home"
+      },
+      {
+       "date": "2026-11-27",
+       "opponent": "Georgia",
+       "result": "W 88-76",
+       "rating_change": 0.5,
+       "where": "home"
+      },
+      {
+       "date": "2026-11-26",
+       "opponent": "Boston College",
+       "result": "L 73-75",
+       "rating_change": 0.3,
+       "where": "home"
+      }
+     ]
+    },
+    "American University": {
+     "games": [
+      {
+       "date": "2026-12-02",
+       "opponent": "Maryland",
+       "result": "L 81-89",
+       "rating_change": 0.3,
+       "where": "away"
+      },
+      {
+       "date": "2026-11-29",
+       "opponent": "Hampton",
+       "result": "W 78-61",
+       "rating_change": -0.9,
+       "where": "home"
+      },
+      {
+       "date": "2026-11-27",
+       "opponent": "Radford",
+       "result": "W 64-62",
+       "rating_change": -0.1,
+       "where": "home"
+      }
+     ]
+    }
+   },
+   "rating_change": {
+    "UCF": {
+     "from_date": "2026-11-28",
+     "from": 9.2,
+     "to_date": "2026-12-05",
+     "to": 10.6,
+     "change": 1.3
+    },
+    "American University": {
+     "from_date": "2026-11-28",
+     "from": -2.9,
+     "to_date": "2026-12-05",
+     "to": -3.8,
+     "change": -0.9
+    }
+   }
+  },
+  {
+   "gid": "401925776",
+   "home": "Charleston",
+   "away": "Davidson",
+   "home_name": "Charleston",
+   "away_name": "Davidson",
+   "weather": null,
+   "kick": "2026-12-06T14:00:00-05:00",
+   "ours": -3.3,
+   "market": -1.5,
+   "opened": -1.5,
+   "gap": -1.8,
+   "gap_flag": false,
+   "we_like": "Davidson",
+   "ours_text": "Davidson −3.5",
+   "market_text": "Davidson −1.5",
+   "unit": "pts",
+   "sources": {
+    "AlphaPoint model": -3.4
+   },
+   "injury_wire": {
+    "Charleston": [],
+    "Davidson": []
+   },
+   "history": {
+    "Charleston": {
+     "n": 5,
+     "higher": 2,
+     "lower": 1,
+     "avg": 0.0,
+     "last": -0.7,
+     "swing": -1.1
+    },
+    "Davidson": {
+     "n": 5,
+     "higher": 1,
+     "lower": 3,
+     "avg": -0.6,
+     "last": 3.9,
+     "swing": -2.0
+    }
+   },
+   "recent_games": {
+    "Charleston": {
+     "games": [
+      {
+       "date": "2026-12-02",
+       "opponent": "Charlotte",
+       "result": "L 65-75",
+       "rating_change": -0.3,
+       "where": "away",
+       "missing": [
+        "Eli Ellis"
+       ]
+      },
+      {
+       "date": "2026-11-29",
+       "opponent": "Howard",
+       "result": "W 86-78",
+       "rating_change": -0.3,
+       "where": "home",
+       "missing": [
+        "Eli Ellis"
+       ]
+      },
+      {
+       "date": "2026-11-19",
+       "opponent": "Drake",
+       "result": "L 70-86",
+       "where": "away",
+       "missing": [
+        "Eli Ellis"
+       ]
+      }
+     ],
+     "missing_now": {
+      "Eli Ellis": {
+       "mpg": 20.5,
+       "value": 2.2,
+       "status_now": "not on the Injury Wire"
+      }
+     }
+    },
+    "Davidson": {
+     "games": [
+      {
+       "date": "2026-12-02",
+       "opponent": "Dartmouth",
+       "result": "W 74-59",
+       "rating_change": -0.1,
+       "where": "home"
+      },
+      {
+       "date": "2026-11-29",
+       "opponent": "Florida Atlantic",
+       "result": "W 78-72",
+       "rating_change": 1.4,
+       "where": "away"
+      },
+      {
+       "date": "2026-11-23",
+       "opponent": "Northern Iowa",
+       "result": "W 79-48",
+       "where": "home"
+      }
+     ]
+    }
+   },
+   "rating_change": {
+    "Charleston": {
+     "from_date": "2026-11-28",
+     "from": 1.4,
+     "to_date": "2026-12-05",
+     "to": 0.7,
+     "change": -0.7
+    },
+    "Davidson": {
+     "from_date": "2026-11-28",
+     "from": 6.2,
+     "to_date": "2026-12-05",
+     "to": 7.4,
+     "change": 1.2
+    }
+   }
+  },
+  {
+   "gid": "401902284",
+   "home": "North Carolina",
+   "away": "Butler",
+   "home_name": "North Carolina",
+   "away_name": "Butler",
+   "weather": null,
+   "kick": "2026-12-06T15:00:00-05:00",
+   "ours": 7.7,
+   "market": 6.5,
+   "opened": 6.5,
+   "gap": 1.2,
+   "gap_flag": false,
+   "we_like": "North Carolina",
+   "ours_text": "North Carolina −7.5",
+   "market_text": "North Carolina −6.5",
+   "unit": "pts",
+   "sources": {
+    "AlphaPoint model": 7.6
+   },
+   "injury_wire": {
+    "North Carolina": [],
+    "Butler": []
+   },
+   "history": {
+    "North Carolina": {
+     "n": 6,
+     "higher": 5,
+     "lower": 0,
+     "avg": 3.7,
+     "last": 5.6,
+     "swing": -4.4
+    },
+    "Butler": {
+     "n": 6,
+     "higher": 2,
+     "lower": 2,
+     "avg": 0.1,
+     "last": 3.7,
+     "swing": -4.9
+    }
+   },
+   "recent_games": {
+    "North Carolina": {
+     "games": [
+      {
+       "date": "2026-12-01",
+       "opponent": "Arkansas",
+       "result": "L 82-83",
+       "rating_change": -0.3,
+       "where": "home",
+       "missing": [
+        "Neo Avdalas"
+       ]
+      },
+      {
+       "date": "2026-11-27",
+       "opponent": "West Virginia",
+       "result": "L 59-72",
+       "rating_change": -1.8,
+       "where": "home",
+       "missing": [
+        "Neo Avdalas"
+       ]
+      },
+      {
+       "date": "2026-11-23",
+       "opponent": "Monmouth",
+       "result": "W 85-45",
+       "where": "home",
+       "missing": [
+        "Neo Avdalas"
+       ]
+      }
+     ],
+     "missing_now": {
+      "Neo Avdalas": {
+       "mpg": 23.8,
+       "value": 1.3,
+       "status_now": "not on the Injury Wire"
+      }
+     }
+    },
+    "Butler": {
+     "games": [
+      {
+       "date": "2026-12-02",
+       "opponent": "Presbyterian",
+       "result": "W 74-70",
+       "rating_change": -0.9,
+       "where": "home"
+      },
+      {
+       "date": "2026-11-27",
+       "opponent": "Bellarmine",
+       "result": "W 92-56",
+       "rating_change": 2.6,
+       "where": "home"
+      },
+      {
+       "date": "2026-11-19",
+       "opponent": "Northeastern",
+       "result": "W 84-77",
+       "where": "home"
+      }
+     ]
+    }
+   },
+   "rating_change": {
+    "North Carolina": {
+     "from_date": "2026-11-28",
+     "from": 14.6,
+     "to_date": "2026-12-05",
+     "to": 13.1,
+     "change": -1.4
+    },
+    "Butler": {
+     "from_date": "2026-11-28",
+     "from": 10.7,
+     "to_date": "2026-12-05",
+     "to": 9.8,
+     "change": -0.9
+    }
+   }
+  },
+  {
+   "gid": "401920311",
+   "home": "Georgia Tech",
+   "away": "Murray State",
+   "home_name": "Georgia Tech",
+   "away_name": "Murray State",
+   "weather": null,
+   "kick": "2026-12-06T16:00:00-05:00",
+   "ours": -5.0,
+   "market": -8.5,
+   "opened": -8.5,
+   "gap": 3.5,
+   "gap_flag": false,
+   "we_like": "Georgia Tech",
+   "ours_text": "Murray State −5",
+   "market_text": "Murray State −8.5",
+   "unit": "pts",
+   "sources": {
+    "AlphaPoint model": -4.1
+   },
+   "injury_wire": {
+    "Georgia Tech": [],
+    "Murray State": []
+   },
+   "history": {
+    "Georgia Tech": {
+     "n": 6,
+     "higher": 3,
+     "lower": 2,
+     "avg": 0.3,
+     "last": 0.2,
+     "swing": 3.3
+    },
+    "Murray State": {
+     "n": 5,
+     "higher": 0,
+     "lower": 5,
+     "avg": -4.4,
+     "last": -4.1,
+     "swing": 0.5
+    }
+   },
+   "recent_games": {
+    "Georgia Tech": {
+     "games": [
+      {
+       "date": "2026-12-02",
+       "opponent": "Mississippi State",
+       "result": "L 80-90",
+       "rating_change": 0.4,
+       "where": "away"
+      },
+      {
+       "date": "2026-11-24",
+       "opponent": "Samford",
+       "result": "L 81-92",
+       "where": "home"
+      },
+      {
+       "date": "2026-11-20",
+       "opponent": "Georgia",
+       "result": "L 82-88",
+       "where": "home"
+      }
+     ]
+    },
+    "Murray State": {
+     "games": [
+      {
+       "date": "2026-12-02",
+       "opponent": "Chicago State",
+       "result": "W 89-53",
+       "rating_change": 0.6,
+       "where": "home"
+      },
+      {
+       "date": "2026-11-30",
+       "opponent": "Washington State",
+       "result": "W 76-72",
+       "rating_change": -0.5,
+       "where": "home"
+      },
+      {
+       "date": "2026-11-20",
+       "opponent": "Wisconsin",
+       "result": "W 70-53",
+       "where": "home"
+      }
+     ]
+    }
+   },
+   "rating_change": {
+    "Georgia Tech": {
+     "from_date": "2026-11-28",
+     "from": 0.8,
+     "to_date": "2026-12-05",
+     "to": 2.4,
+     "change": 1.7
+    },
+    "Murray State": {
+     "from_date": "2026-11-28",
+     "from": 5.5,
+     "to_date": "2026-12-05",
+     "to": 6.5,
+     "change": 1.0
+    }
+   }
+  },
+  {
+   "gid": "401917561",
+   "home": "Stanford",
+   "away": "Pacific",
+   "home_name": "Stanford",
+   "away_name": "Pacific",
+   "weather": null,
+   "kick": "2026-12-06T16:00:00-05:00",
+   "ours": 9.1,
+   "market": 11.5,
+   "opened": 11.5,
+   "gap": -2.4,
+   "gap_flag": false,
+   "we_like": "Pacific",
+   "ours_text": "Stanford −9",
+   "market_text": "Stanford −11.5",
+   "unit": "pts",
+   "sources": {
+    "AlphaPoint model": 9.6
+   },
+   "injury_wire": {
+    "Stanford": [],
+    "Pacific": []
+   },
+   "history": {
+    "Stanford": {
+     "n": 6,
+     "higher": 0,
+     "lower": 4,
+     "avg": -2.1,
+     "last": -0.8,
+     "swing": -1.6
+    },
+    "Pacific": {
+     "n": 5,
+     "higher": 1,
+     "lower": 3,
+     "avg": -0.5,
+     "last": 0.2,
+     "swing": 2.2
+    }
+   },
+   "recent_games": {
+    "Stanford": {
+     "games": [
+      {
+       "date": "2026-12-02",
+       "opponent": "Texas A&M",
+       "result": "L 72-75",
+       "rating_change": 0.7,
+       "where": "away"
+      },
+      {
+       "date": "2026-11-29",
+       "opponent": "Portland",
+       "result": "W 81-60",
+       "rating_change": 0.9,
+       "where": "home"
+      },
+      {
+       "date": "2026-11-26",
+       "opponent": "Saint Louis",
+       "result": "L 64-66",
+       "rating_change": 0.7,
+       "where": "away"
+      }
+     ]
+    },
+    "Pacific": {
+     "games": [
+      {
+       "date": "2026-12-02",
+       "opponent": "Nevada",
+       "result": "L 64-79",
+       "rating_change": -0.3,
+       "where": "away"
+      },
+      {
+       "date": "2026-11-26",
+       "opponent": "Omaha",
+       "result": "W 71-62",
+       "rating_change": -0.3,
+       "where": "away"
+      },
+      {
+       "date": "2026-11-25",
+       "opponent": "Jacksonville State",
+       "result": "L 76-83",
+       "rating_change": -1.1,
+       "where": "away"
+      }
+     ]
+    }
+   },
+   "rating_change": {
+    "Stanford": {
+     "from_date": "2026-11-28",
+     "from": 7.3,
+     "to_date": "2026-12-05",
+     "to": 9.0,
+     "change": 1.7
+    },
+    "Pacific": {
+     "from_date": "2026-11-28",
+     "from": 0.8,
+     "to_date": "2026-12-05",
+     "to": 2.5,
+     "change": 1.7
+    }
+   }
+  },
+  {
+   "gid": "401909791",
+   "home": "Kansas",
+   "away": "Missouri",
+   "home_name": "Kansas",
+   "away_name": "Missouri",
+   "weather": null,
+   "kick": "2026-12-06T17:00:00-05:00",
+   "ours": 5.8,
+   "market": 6.5,
+   "opened": 5.5,
+   "gap": -0.7,
+   "gap_flag": false,
+   "we_like": "Missouri",
+   "ours_text": "Kansas −6",
+   "market_text": "Kansas −6.5",
+   "unit": "pts",
+   "sources": {
+    "AlphaPoint model": 5.8
+   },
+   "injury_wire": {
+    "Kansas": [
+     "Kansas F Tyran Stokes (25.0 mpg) sat out the Northern Iowa game with a knee issue by design; Bill Self says 'I anticipate him being available' Sunday vs Missouri. [worth ≈1.6 pts/game]"
+    ],
+    "Missouri": []
+   },
+   "history": {
+    "Kansas": {
+     "n": 6,
+     "higher": 5,
+     "lower": 0,
+     "avg": 3.6,
+     "last": -0.5,
+     "swing": -0.2
+    },
+    "Missouri": {
+     "n": 6,
+     "higher": 5,
+     "lower": 0,
+     "avg": 3.0,
+     "last": 0.4,
+     "swing": 0.2
+    }
+   },
+   "recent_games": {
+    "Kansas": {
+     "games": [
+      {
+       "date": "2026-12-01",
+       "opponent": "Northern Iowa",
+       "result": "W 80-57",
+       "rating_change": 0.1,
+       "where": "home",
+       "missing": [
+        "Melvin Council Jr.",
+        "Tyran Stokes"
+       ]
+      },
+      {
+       "date": "2026-11-27",
+       "opponent": "Villanova",
+       "result": "W 65-50",
+       "rating_change": 0.0,
+       "where": "home",
+       "missing": [
+        "Melvin Council Jr."
+       ]
+      },
+      {
+       "date": "2026-11-23",
+       "opponent": "Denver",
+       "result": "W 84-67",
+       "where": "home",
+       "missing": [
+        "Melvin Council Jr."
+       ]
+      }
+     ],
+     "missing_now": {
+      "Melvin Council Jr.": {
+       "mpg": 21.5,
+       "value": 2.2,
+       "status_now": "not on the Injury Wire"
+      },
+      "Tyran Stokes": {
+       "mpg": 25.0,
+       "value": 1.6,
+       "status_now": "Kansas F Tyran Stokes (25.0 mpg) sat out the Northern Iowa game with a knee issue by design; Bill Self says 'I anticipate him being available' Sunday vs Missouri."
+      }
+     }
+    },
+    "Missouri": {
+     "games": [
+      {
+       "date": "2026-12-01",
+       "opponent": "Pittsburgh",
+       "result": "L 61-74",
+       "rating_change": -1.5,
+       "where": "home"
+      },
+      {
+       "date": "2026-11-27",
+       "opponent": "Arkansas-Pine Bluff",
+       "result": "W 97-61",
+       "rating_change": -0.8,
+       "where": "home"
+      },
+      {
+       "date": "2026-11-20",
+       "opponent": "Le Moyne",
+       "result": "W 91-64",
+       "where": "home"
+      }
+     ]
+    }
+   },
+   "rating_change": {
+    "Kansas": {
+     "from_date": "2026-11-28",
+     "from": 23.0,
+     "to_date": "2026-12-05",
+     "to": 21.8,
+     "change": -1.2
+    },
+    "Missouri": {
+     "from_date": "2026-11-28",
+     "from": 18.0,
+     "to_date": "2026-12-05",
+     "to": 16.0,
+     "change": -2.0
+    }
+   },
+   "if_out": [
+    {
+     "player": "Tyran Stokes",
+     "pos": null,
+     "status": "questionable",
+     "pts": 1.3,
+     "basis": "our player value (points over a replacement player per game)",
+     "team": "Kansas",
+     "line_if_out": 4.5
+    }
+   ]
+  },
+  {
+   "gid": "401906855",
+   "home": "Tennessee",
+   "away": "NC State",
+   "home_name": "Tennessee",
+   "away_name": "NC State",
+   "weather": null,
+   "kick": "2026-12-06T19:00:00-05:00",
+   "ours": 2.9,
+   "market": 4.5,
+   "opened": 3.5,
+   "gap": -1.6,
+   "gap_flag": false,
+   "we_like": "NC State",
+   "ours_text": "Tennessee −3",
+   "market_text": "Tennessee −4.5",
+   "unit": "pts",
+   "sources": {
+    "AlphaPoint model": 3.0
+   },
+   "injury_wire": {
+    "Tennessee": [],
+    "NC State": []
+   },
+   "history": {
+    "Tennessee": {
+     "n": 6,
+     "higher": 5,
+     "lower": 0,
+     "avg": 4.1,
+     "last": 3.0,
+     "swing": -4.6
+    },
+    "NC State": {
+     "n": 6,
+     "higher": 5,
+     "lower": 1,
+     "avg": 3.5,
+     "last": 1.7,
+     "swing": -0.1
+    }
+   },
+   "recent_games": {
+    "Tennessee": {
+     "games": [
+      {
+       "date": "2026-12-01",
+       "opponent": "Florida State",
+       "result": "W 87-75",
+       "rating_change": 0.1,
+       "where": "home"
+      },
+      {
+       "date": "2026-11-26",
+       "opponent": "Iowa State",
+       "result": "W 75-64",
+       "rating_change": 0.8,
+       "where": "away",
+       "missing": [
+        "Jalen Washington"
+       ]
+      },
+      {
+       "date": "2026-11-24",
+       "opponent": "Maryland",
+       "result": "W 72-64",
+       "where": "away",
+       "missing": [
+        "Jalen Haralson",
+        "Jalen Washington"
+       ]
+      }
+     ],
+     "missing_now": {
+      "Jalen Washington": {
+       "mpg": 23.0,
+       "value": 2.4,
+       "status_now": "not on the Injury Wire"
+      },
+      "Jalen Haralson": {
+       "mpg": 21.1,
+       "value": 2.5,
+       "status_now": "not on the Injury Wire"
+      }
+     }
+    },
+    "NC State": {
+     "games": [
+      {
+       "date": "2026-12-01",
+       "opponent": "South Carolina",
+       "result": "L 68-72",
+       "rating_change": -1.0,
+       "where": "home"
+      },
+      {
+       "date": "2026-11-25",
+       "opponent": "Norfolk State",
+       "result": "W 80-49",
+       "rating_change": -0.3,
+       "where": "home"
+      },
+      {
+       "date": "2026-11-20",
+       "opponent": "Seton Hall",
+       "result": "L 81-87",
+       "where": "home"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "gid": "401918059",
+   "home": "California",
+   "away": "Vanderbilt",
+   "home_name": "California",
+   "away_name": "Vanderbilt",
+   "weather": null,
+   "kick": "2026-12-06T20:00:00-05:00",
+   "ours": -8.1,
+   "market": -9.5,
+   "opened": -9.5,
+   "gap": 1.4,
+   "gap_flag": false,
+   "we_like": "California",
+   "ours_text": "Vanderbilt −8",
+   "market_text": "Vanderbilt −9.5",
+   "unit": "pts",
+   "sources": {
+    "AlphaPoint model": -8.1
+   },
+   "injury_wire": {
+    "California": [],
+    "Vanderbilt": []
+   },
+   "history": {
+    "California": {
+     "n": 6,
+     "higher": 5,
+     "lower": 0,
+     "avg": 2.8,
+     "last": 6.1,
+     "swing": -4.7
+    },
+    "Vanderbilt": {
+     "n": 6,
+     "higher": 2,
+     "lower": 1,
+     "avg": -0.1,
+     "last": 0.9,
+     "swing": -2.3
+    }
+   },
+   "recent_games": {
+    "California": {
+     "games": [
+      {
+       "date": "2026-12-02",
+       "opponent": "Utah",
+       "result": "W 78-74",
+       "rating_change": -0.0,
+       "where": "away",
+       "missing": [
+        "Nojus Indrusaitis"
+       ]
+      },
+      {
+       "date": "2026-11-28",
+       "opponent": "Minnesota",
+       "result": "W 66-54",
+       "rating_change": 1.6,
+       "where": "away"
+      },
+      {
+       "date": "2026-11-23",
+       "opponent": "Alabama State",
+       "result": "W 96-54",
+       "where": "home",
+       "missing": [
+        "Lee Dort"
+       ]
+      }
+     ],
+     "missing_now": {
+      "Nojus Indrusaitis": {
+       "mpg": 29.6,
+       "value": 3.5,
+       "status_now": "not on the Injury Wire"
+      },
+      "Lee Dort": {
+       "mpg": 20.0,
+       "value": 1.6,
+       "status_now": "not on the Injury Wire"
+      }
+     }
+    },
+    "Vanderbilt": {
+     "games": [
+      {
+       "date": "2026-12-02",
+       "opponent": "Notre Dame",
+       "result": "W 82-67",
+       "rating_change": 0.9,
+       "where": "away"
+      },
+      {
+       "date": "2026-11-27",
+       "opponent": "Southern",
+       "result": "W 111-56",
+       "rating_change": 1.2,
+       "where": "home"
+      },
+      {
+       "date": "2026-11-24",
+       "opponent": "Ohio State",
+       "result": "W 72-66",
+       "where": "away"
+      }
+     ]
+    }
+   },
+   "rating_change": {
+    "California": {
+     "from_date": "2026-11-28",
+     "from": 9.9,
+     "to_date": "2026-12-05",
+     "to": 10.7,
+     "change": 0.8
+    }
+   }
+  }
+ ]
+}

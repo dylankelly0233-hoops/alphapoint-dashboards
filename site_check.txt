@@ -1,0 +1,13 @@
+SITE CHECK 2026-12-05T18:38
+  NFL  PASS  29 cards (28 upcoming), updated 0.0 h ago
+       info  15 of 28 priced games have no Pinnacle line yet
+  CFB  PASS  11 cards (4 upcoming), updated 0.0 h ago
+       info  1 of 4 priced games have no Pinnacle line yet
+  CBB  PASS  182 cards (108 upcoming), updated 0.0 h ago
+       info  29 of 108 upcoming games have no market posted yet
+       info  37 of 79 priced games have no Pinnacle line yet
+  HOME PASS
+  BUILD LOG: 2 source warnings
+       ! Sharp market (CBB): 2 Odds API names not matched: Texas A&M-CC Islanders; UMKC Kangaroos
+       ! api.clubelo.com: HTTPConnectionPool(host='api.clubelo.com', port=80): Max retries exceeded with url: /2026-12-05 (Caused by ConnectTimeoutError(<HTTPConnectio
+RESULT: OK

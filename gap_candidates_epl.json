@@ -1,0 +1,645 @@
+{
+ "sport": "epl",
+ "generated": "2026-12-05T23:38:22+00:00",
+ "gap_min": 0.4,
+ "swing_min": 0.6,
+ "watch_teams": [
+  "ARS",
+  "AVL",
+  "BHA",
+  "BOU",
+  "BRE",
+  "CHE",
+  "COV",
+  "CRY",
+  "EVE",
+  "FUL",
+  "HUL",
+  "IPS",
+  "LEE",
+  "LIV",
+  "MAN",
+  "MNC",
+  "NEW",
+  "NFO",
+  "SUN",
+  "TOT"
+ ],
+ "swings_to_explain": [
+  {
+   "gid": "401878746",
+   "team": "BOU"
+  }
+ ],
+ "games": [
+  {
+   "gid": "401879212",
+   "home": "EVE",
+   "away": "FUL",
+   "home_name": "Everton",
+   "away_name": "Fulham",
+   "weather": null,
+   "kick": "2026-12-06T09:00:00-05:00",
+   "ours": 0.16,
+   "market": 0.194,
+   "opened": 0.199,
+   "gap": -0.04,
+   "gap_flag": false,
+   "we_like": "Fulham",
+   "ours_text": "Everton 39% · Draw 30% · Fulham 31%",
+   "market_text": "Everton 41% · Draw 28% · Fulham 31%",
+   "unit": "goals",
+   "sources": {
+    "xG model": 0.17
+   },
+   "injury_wire": {
+    "EVE": [
+     "Everton captain James Tarkowski (centre-back) is serving a three-match ban for his red card at Brentford on 11/23; he missed the derby and also misses Aston Villa on 12/2."
+    ],
+    "FUL": [
+     "Fulham winger Oscar Bobb, a regular starter, has a groin injury that could keep him out for up to 12 games; he missed the Bournemouth game on 11/29."
+    ]
+   },
+   "history": {
+    "Everton": {
+     "n": 3,
+     "higher": 1,
+     "lower": 0,
+     "avg": 0.15,
+     "last": 0.05,
+     "swing": -0.09
+    },
+    "Fulham": {
+     "n": 3,
+     "higher": 1,
+     "lower": 0,
+     "avg": 0.16,
+     "last": 0.15,
+     "swing": -0.11
+    }
+   }
+  },
+  {
+   "gid": "401878748",
+   "home": "NEW",
+   "away": "SUN",
+   "home_name": "Newcastle",
+   "away_name": "Sunderland",
+   "weather": null,
+   "kick": "2026-12-06T09:00:00-05:00",
+   "ours": 0.41,
+   "market": 0.755,
+   "opened": 0.546,
+   "gap": -0.35,
+   "gap_flag": false,
+   "we_like": "Sunderland",
+   "ours_text": "Newcastle 46% · Draw 27% · Sunderland 27%",
+   "market_text": "Newcastle 54% · Draw 26% · Sunderland 20%",
+   "unit": "goals",
+   "sources": {
+    "xG model": 0.39
+   },
+   "injury_wire": {
+    "NEW": [
+     "Newcastle midfielder Joelinton (thigh) missed the 1-0 win at Brighton on 11/29 and was not in the squad."
+    ],
+    "SUN": [
+     "Sunderland right-back Thomas Meunier, a regular starter, was sent off (straight red, upgraded by VAR) 12 minutes into the 0-2 loss to Spurs on 11/29 and misses Liverpool on 12/2.",
+     "Sunderland's joint-top scorer Brian Brobbey (thigh) and midfielder Granit Xhaka (calf) are out with no return date; defender Dan Ballard and winger Romaine Mundle are also out."
+    ]
+   },
+   "history": {
+    "Newcastle": {
+     "n": 3,
+     "higher": 2,
+     "lower": 0,
+     "avg": 0.24,
+     "last": 0.2,
+     "swing": -0.55
+    },
+    "Sunderland": {
+     "n": 3,
+     "higher": 3,
+     "lower": 0,
+     "avg": 0.57,
+     "last": 0.59,
+     "swing": -0.24
+    }
+   }
+  },
+  {
+   "gid": "401879209",
+   "home": "TOT",
+   "away": "ARS",
+   "home_name": "Spurs",
+   "away_name": "Arsenal",
+   "weather": null,
+   "kick": "2026-12-06T11:30:00-05:00",
+   "ours": -0.42,
+   "market": -0.503,
+   "opened": -0.38,
+   "gap": 0.08,
+   "gap_flag": false,
+   "we_like": "Spurs",
+   "ours_text": "Spurs 24% · Draw 30% · Arsenal 45%",
+   "market_text": "Spurs 24% · Draw 27% · Arsenal 49%",
+   "unit": "goals",
+   "sources": {
+    "xG model": -0.33
+   },
+   "injury_wire": {
+    "TOT": [
+     "Spurs attackers Xavi Simons and Wilson Odobert (knees), Mathys Tel and Mykhailo Mudryk were again absent in the 2-0 win at Sunderland on 11/29; Sandro Tonali recovered from illness and started."
+    ],
+    "ARS": [
+     "Arsenal midfielder Declan Rice (dead leg) missed Man City on 11/29; Arteta expects him back in 'a matter of days', but Brentford on 12/2 is unclear. Raya (shoulder) started in goal.",
+     "Arsenal winger Bukayo Saka (thigh, about an 8-week injury from late October) is back in training but was not in the squad vs City; midfielder Martín Zubimendi (hamstring) is out."
+    ]
+   },
+   "history": {
+    "Spurs": {
+     "n": 3,
+     "higher": 0,
+     "lower": 2,
+     "avg": -0.34,
+     "last": -0.15,
+     "swing": 0.23
+    },
+    "Arsenal": {
+     "n": 3,
+     "higher": 0,
+     "lower": 2,
+     "avg": -0.3,
+     "last": -0.38,
+     "swing": 0.3
+    }
+   }
+  },
+  {
+   "gid": "401879206",
+   "home": "FUL",
+   "away": "BRE",
+   "home_name": "Fulham",
+   "away_name": "Brentford",
+   "weather": null,
+   "kick": "2026-12-12T10:00:00-05:00",
+   "ours": -0.07,
+   "market": 0.015,
+   "opened": 0.031,
+   "gap": -0.09,
+   "gap_flag": false,
+   "we_like": "Brentford",
+   "ours_text": "Fulham 34% · Draw 28% · Brentford 37%",
+   "market_text": "Fulham 37% · Draw 27% · Brentford 36%",
+   "unit": "goals",
+   "sources": {
+    "xG model": -0.03
+   },
+   "injury_wire": {
+    "FUL": [
+     "Fulham winger Oscar Bobb, a regular starter, has a groin injury that could keep him out for up to 12 games; he missed the Bournemouth game on 11/29."
+    ],
+    "BRE": [
+     "Brentford's first-choice striker Igor Thiago serves the last game of his three-match league ban (began vs Everton 11/23) at home to Arsenal on 12/2.",
+     "Brentford striker Callum Wilson, Thiago's stand-in, went off early in the 2nd half at Man United on 11/28 with a knock; midfielder Yehor Yarmoliuk (knock) missed that game. Andrews: day by day.",
+     "Brentford defenders Nathan Collins (centre-back), Aaron Hickey and Rico Henry (full-backs) remain sidelined, per Keith Andrews before the Man United trip."
+    ]
+   },
+   "history": {
+    "Fulham": {
+     "n": 3,
+     "higher": 1,
+     "lower": 0,
+     "avg": 0.16,
+     "last": 0.15,
+     "swing": -0.24
+    },
+    "Brentford": {
+     "n": 4,
+     "higher": 3,
+     "lower": 0,
+     "avg": 0.28,
+     "last": 0.38,
+     "swing": -0.29
+    }
+   }
+  },
+  {
+   "gid": "401878744",
+   "home": "IPS",
+   "away": "NEW",
+   "home_name": "Ipswich",
+   "away_name": "Newcastle",
+   "weather": null,
+   "kick": "2026-12-12T10:00:00-05:00",
+   "ours": -0.35,
+   "market": -0.241,
+   "opened": -0.246,
+   "gap": -0.11,
+   "gap_flag": false,
+   "we_like": "Newcastle",
+   "ours_text": "Ipswich 29% · Draw 26% · Newcastle 45%",
+   "market_text": "Ipswich 32% · Draw 26% · Newcastle 42%",
+   "unit": "goals",
+   "sources": {
+    "xG model": -0.27
+   },
+   "injury_wire": {
+    "IPS": [],
+    "NEW": [
+     "Newcastle midfielder Joelinton (thigh) missed the 1-0 win at Brighton on 11/29 and was not in the squad."
+    ]
+   },
+   "history": {
+    "Ipswich": {
+     "n": 4,
+     "higher": 2,
+     "lower": 1,
+     "avg": 0.04,
+     "last": -0.04,
+     "swing": -0.07
+    },
+    "Newcastle": {
+     "n": 3,
+     "higher": 2,
+     "lower": 0,
+     "avg": 0.24,
+     "last": 0.2,
+     "swing": -0.09
+    }
+   }
+  },
+  {
+   "gid": "401878743",
+   "home": "LIV",
+   "away": "LEE",
+   "home_name": "Liverpool",
+   "away_name": "Leeds",
+   "weather": null,
+   "kick": "2026-12-12T10:00:00-05:00",
+   "ours": 0.38,
+   "market": 0.645,
+   "opened": 0.795,
+   "gap": -0.26,
+   "gap_flag": false,
+   "we_like": "Leeds",
+   "ours_text": "Liverpool 45% · Draw 28% · Leeds 27%",
+   "market_text": "Liverpool 52% · Draw 25% · Leeds 23%",
+   "unit": "goals",
+   "sources": {
+    "xG model": 0.37
+   },
+   "injury_wire": {
+    "LIV": [
+     "Liverpool forward Cody Gakpo (muscle) and midfielder Ryan Gravenberch (no game since late October, still in pain per Iraola) were not in the squad for the Everton derby on 11/29."
+    ],
+    "LEE": []
+   },
+   "history": {
+    "Liverpool": {
+     "n": 4,
+     "higher": 0,
+     "lower": 2,
+     "avg": -0.32,
+     "last": -0.07,
+     "swing": -0.19
+    },
+    "Leeds": {
+     "n": 4,
+     "higher": 2,
+     "lower": 1,
+     "avg": 0.14,
+     "last": 0.04,
+     "swing": 0.22
+    }
+   }
+  },
+  {
+   "gid": "401878742",
+   "home": "MNC",
+   "away": "CHE",
+   "home_name": "Man City",
+   "away_name": "Chelsea",
+   "weather": null,
+   "kick": "2026-12-12T12:30:00-05:00",
+   "ours": 0.84,
+   "market": 1.117,
+   "opened": 1.088,
+   "gap": -0.28,
+   "gap_flag": false,
+   "we_like": "Chelsea",
+   "ours_text": "Man City 56% · Draw 23% · Chelsea 21%",
+   "market_text": "Man City 63% · Draw 20% · Chelsea 17%",
+   "unit": "goals",
+   "sources": {
+    "xG model": 0.77
+   },
+   "injury_wire": {
+    "MNC": [
+     "Man City forward Antoine Semenyo (knee) has missed five league games since going off vs Ipswich on 10/17, including Arsenal on 11/29; Maresca says he is very close to a return."
+    ],
+    "CHE": [
+     "Chelsea striker João Pedro (thigh) is out until about January, per Xabi Alonso; right-back Reece James (knee) is also out until about January.",
+     "Chelsea midfielder Moisés Caicedo shook off the back knock from the Leeds game and started the 3-2 loss at Forest on 11/27."
+    ]
+   },
+   "history": {
+    "Man City": {
+     "n": 4,
+     "higher": 0,
+     "lower": 3,
+     "avg": -0.29,
+     "last": -0.38,
+     "swing": 0.1
+    },
+    "Chelsea": {
+     "n": 4,
+     "higher": 0,
+     "lower": 2,
+     "avg": -0.17,
+     "last": 0.07,
+     "swing": 0.21
+    }
+   }
+  },
+  {
+   "gid": "401878746",
+   "home": "ARS",
+   "away": "BOU",
+   "home_name": "Arsenal",
+   "away_name": "Bournemouth",
+   "weather": null,
+   "kick": "2026-12-13T09:00:00-05:00",
+   "ours": 0.74,
+   "market": 0.977,
+   "opened": 0.994,
+   "gap": -0.24,
+   "gap_flag": false,
+   "we_like": "Bournemouth",
+   "ours_text": "Arsenal 54% · Draw 26% · Bournemouth 20%",
+   "market_text": "Arsenal 60% · Draw 23% · Bournemouth 17%",
+   "unit": "goals",
+   "sources": {
+    "xG model": 0.68
+   },
+   "injury_wire": {
+    "ARS": [
+     "Arsenal midfielder Declan Rice (dead leg) missed Man City on 11/29; Arteta expects him back in 'a matter of days', but Brentford on 12/2 is unclear. Raya (shoulder) started in goal.",
+     "Arsenal winger Bukayo Saka (thigh, about an 8-week injury from late October) is back in training but was not in the squad vs City; midfielder Martín Zubimendi (hamstring) is out."
+    ],
+    "BOU": [
+     "Bournemouth winger Justin Kluivert was sent off (second yellow, 90+6') in the 2-1 win at Fulham on 11/29, so he is suspended for Brighton on 12/2."
+    ]
+   },
+   "history": {
+    "Arsenal": {
+     "n": 3,
+     "higher": 0,
+     "lower": 2,
+     "avg": -0.3,
+     "last": -0.38,
+     "swing": 0.14
+    },
+    "Bournemouth": {
+     "n": 4,
+     "higher": 0,
+     "lower": 1,
+     "avg": -0.06,
+     "last": -0.37,
+     "swing": 0.61
+    }
+   }
+  },
+  {
+   "gid": "401878745",
+   "home": "BHA",
+   "away": "EVE",
+   "home_name": "Brighton",
+   "away_name": "Everton",
+   "weather": null,
+   "kick": "2026-12-13T09:00:00-05:00",
+   "ours": 0.97,
+   "market": 0.885,
+   "opened": 0.895,
+   "gap": 0.08,
+   "gap_flag": false,
+   "we_like": "Brighton",
+   "ours_text": "Brighton 59% · Draw 24% · Everton 17%",
+   "market_text": "Brighton 58% · Draw 23% · Everton 19%",
+   "unit": "goals",
+   "sources": {
+    "xG model": 0.88
+   },
+   "injury_wire": {
+    "BHA": [
+     "Brighton full-back Costinha, suspended for the Newcastle game after his red card at Hull on 11/22, is available again for Bournemouth on 12/2."
+    ],
+    "EVE": [
+     "Everton captain James Tarkowski (centre-back) is serving a three-match ban for his red card at Brentford on 11/23; he missed the derby and also misses Aston Villa on 12/2."
+    ]
+   },
+   "history": {
+    "Brighton": {
+     "n": 4,
+     "higher": 0,
+     "lower": 1,
+     "avg": -0.16,
+     "last": -0.14,
+     "swing": 0.22
+    },
+    "Everton": {
+     "n": 3,
+     "higher": 1,
+     "lower": 0,
+     "avg": 0.15,
+     "last": 0.05,
+     "swing": -0.13
+    }
+   }
+  },
+  {
+   "gid": "401878741",
+   "home": "SUN",
+   "away": "NFO",
+   "home_name": "Sunderland",
+   "away_name": "Nottm Forest",
+   "weather": null,
+   "kick": "2026-12-13T09:00:00-05:00",
+   "ours": -0.07,
+   "market": -0.205,
+   "opened": -0.154,
+   "gap": 0.14,
+   "gap_flag": false,
+   "we_like": "Sunderland",
+   "ours_text": "Sunderland 34% · Draw 29% · Nottm Forest 37%",
+   "market_text": "Sunderland 31% · Draw 29% · Nottm Forest 40%",
+   "unit": "goals",
+   "sources": {
+    "xG model": -0.02
+   },
+   "injury_wire": {
+    "SUN": [
+     "Sunderland right-back Thomas Meunier, a regular starter, was sent off (straight red, upgraded by VAR) 12 minutes into the 0-2 loss to Spurs on 11/29 and misses Liverpool on 12/2.",
+     "Sunderland's joint-top scorer Brian Brobbey (thigh) and midfielder Granit Xhaka (calf) are out with no return date; defender Dan Ballard and winger Romaine Mundle are also out."
+    ],
+    "NFO": []
+   },
+   "history": {
+    "Sunderland": {
+     "n": 3,
+     "higher": 3,
+     "lower": 0,
+     "avg": 0.57,
+     "last": 0.59,
+     "swing": -0.45
+    },
+    "Nottm Forest": {
+     "n": 4,
+     "higher": 1,
+     "lower": 1,
+     "avg": 0.06,
+     "last": 0.14,
+     "swing": -0.28
+    }
+   }
+  },
+  {
+   "gid": "401879208",
+   "home": "COV",
+   "away": "AVL",
+   "home_name": "Coventry",
+   "away_name": "Aston Villa",
+   "weather": null,
+   "kick": "2026-12-13T11:30:00-05:00",
+   "ours": -0.28,
+   "market": -0.512,
+   "opened": -0.573,
+   "gap": 0.23,
+   "gap_flag": false,
+   "we_like": "Coventry",
+   "ours_text": "Coventry 31% · Draw 25% · Aston Villa 43%",
+   "market_text": "Coventry 27% · Draw 25% · Aston Villa 48%",
+   "unit": "goals",
+   "sources": {
+    "xG model": -0.21
+   },
+   "injury_wire": {
+    "COV": [],
+    "AVL": []
+   },
+   "history": {
+    "Coventry": {
+     "n": 4,
+     "higher": 4,
+     "lower": 0,
+     "avg": 0.23,
+     "last": 0.31,
+     "swing": -0.08
+    },
+    "Aston Villa": {
+     "n": 4,
+     "higher": 0,
+     "lower": 3,
+     "avg": -0.24,
+     "last": -0.25,
+     "swing": 0.02
+    }
+   }
+  },
+  {
+   "gid": "401879207",
+   "home": "CRY",
+   "away": "MAN",
+   "home_name": "C Palace",
+   "away_name": "Man Utd",
+   "weather": null,
+   "kick": "2026-12-13T14:00:00-05:00",
+   "ours": -0.1,
+   "market": -0.405,
+   "opened": -0.481,
+   "gap": 0.31,
+   "gap_flag": false,
+   "we_like": "C Palace",
+   "ours_text": "C Palace 37% · Draw 22% · Man Utd 41%",
+   "market_text": "C Palace 30% · Draw 26% · Man Utd 45%",
+   "unit": "goals",
+   "sources": {
+    "xG model": -0.05
+   },
+   "injury_wire": {
+    "CRY": [
+     "Palace striker Jean-Philippe Mateta has served his three-match ban (red card at Spurs; missed Liverpool, Coventry and Hull) and is available for Chelsea on 12/2.",
+     "Palace winger Ismaïla Sarr (groin) missed the 3-2 loss to Hull on 11/29 with no return date given; Yéremy Pino sat out a suspension in that game."
+    ],
+    "MAN": [
+     "Man United striker Benjamin Šeško (shin) has been out since the autumn and is not expected back until about January; Marcus Rashford (groin) is also out."
+    ]
+   },
+   "history": {
+    "C Palace": {
+     "n": 4,
+     "higher": 1,
+     "lower": 2,
+     "avg": -0.07,
+     "last": 0.25,
+     "swing": 0.06
+    },
+    "Man Utd": {
+     "n": 4,
+     "higher": 0,
+     "lower": 3,
+     "avg": -0.16,
+     "last": -0.31,
+     "swing": 0.0
+    }
+   }
+  },
+  {
+   "gid": "401879205",
+   "home": "HUL",
+   "away": "TOT",
+   "home_name": "Hull",
+   "away_name": "Spurs",
+   "weather": null,
+   "kick": "2026-12-14T15:00:00-05:00",
+   "ours": 0.04,
+   "market": -0.676,
+   "opened": -0.825,
+   "gap": 0.71,
+   "gap_flag": true,
+   "we_like": "Hull",
+   "ours_text": "Hull 35% · Draw 32% · Spurs 33%",
+   "market_text": "Hull 21% · Draw 25% · Spurs 54%",
+   "unit": "goals",
+   "sources": {
+    "xG model": 0.07
+   },
+   "injury_wire": {
+    "HUL": [
+     "Hull midfielder Tim Iroegbunam has had hamstring surgery; the Premier League's matchweek update puts him out for about three months."
+    ],
+    "TOT": [
+     "Spurs attackers Xavi Simons and Wilson Odobert (knees), Mathys Tel and Mykhailo Mudryk were again absent in the 2-0 win at Sunderland on 11/29; Sandro Tonali recovered from illness and started."
+    ]
+   },
+   "history": {
+    "Hull": {
+     "n": 4,
+     "higher": 4,
+     "lower": 0,
+     "avg": 0.38,
+     "last": 0.37,
+     "swing": 0.34
+    },
+    "Spurs": {
+     "n": 3,
+     "higher": 0,
+     "lower": 2,
+     "avg": -0.34,
+     "last": -0.15,
+     "swing": -0.56
+    }
+   }
+  }
+ ]
+}

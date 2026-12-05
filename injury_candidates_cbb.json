@@ -1,0 +1,5801 @@
+{
+ "sport": "cbb",
+ "week": 20261205,
+ "collected": "2026-12-05T23:37+00:00",
+ "games": [
+  [
+   "Arizona",
+   "St. John's"
+  ],
+  [
+   "Memphis",
+   "Baylor"
+  ],
+  [
+   "Dayton",
+   "Florida State"
+  ],
+  [
+   "Providence",
+   "Rhode Island"
+  ],
+  [
+   "Arizona State",
+   "Oklahoma"
+  ],
+  [
+   "Michigan",
+   "Louisville"
+  ],
+  [
+   "Nebraska",
+   "Creighton"
+  ],
+  [
+   "App State",
+   "Kentucky"
+  ],
+  [
+   "Wisconsin",
+   "Marquette"
+  ],
+  [
+   "Hofstra",
+   "LSU"
+  ],
+  [
+   "TCU",
+   "Notre Dame"
+  ],
+  [
+   "Drake",
+   "Michigan State"
+  ],
+  [
+   "Washington",
+   "Utah"
+  ],
+  [
+   "Tarleton State",
+   "Pittsburgh"
+  ],
+  [
+   "Saint Mary's",
+   "Oklahoma State"
+  ],
+  [
+   "Northwestern",
+   "BYU"
+  ],
+  [
+   "USC",
+   "Oregon"
+  ],
+  [
+   "Oral Roberts",
+   "Arkansas"
+  ],
+  [
+   "Virginia Tech",
+   "West Virginia"
+  ],
+  [
+   "Stetson",
+   "Miami"
+  ],
+  [
+   "Texas State",
+   "Houston"
+  ],
+  [
+   "SMU",
+   "DePaul"
+  ],
+  [
+   "Villanova",
+   "Saint Joseph's"
+  ],
+  [
+   "UMass Lowell",
+   "Boston College"
+  ],
+  [
+   "Xavier",
+   "Cincinnati"
+  ],
+  [
+   "Purdue",
+   "Iowa State"
+  ],
+  [
+   "Colorado State",
+   "Colorado"
+  ],
+  [
+   "Gonzaga",
+   "UCLA"
+  ],
+  [
+   "UT Martin",
+   "South Carolina"
+  ],
+  [
+   "Vermont",
+   "Florida"
+  ],
+  [
+   "Maryland",
+   "Ohio State"
+  ],
+  [
+   "Le Moyne",
+   "Clemson"
+  ],
+  [
+   "Massachusetts",
+   "Wake Forest"
+  ],
+  [
+   "American University",
+   "UCF"
+  ],
+  [
+   "Butler",
+   "North Carolina"
+  ],
+  [
+   "Murray State",
+   "Georgia Tech"
+  ],
+  [
+   "Pacific",
+   "Stanford"
+  ],
+  [
+   "Arkansas-Pine Bluff",
+   "Texas A&M"
+  ],
+  [
+   "Eastern Kentucky",
+   "Auburn"
+  ],
+  [
+   "Missouri",
+   "Kansas"
+  ],
+  [
+   "NC State",
+   "Tennessee"
+  ],
+  [
+   "Vanderbilt",
+   "California"
+  ],
+  [
+   "Indiana",
+   "Iowa"
+  ],
+  [
+   "NJIT",
+   "Seton Hall"
+  ],
+  [
+   "Alabama A&M",
+   "Mississippi State"
+  ],
+  [
+   "William & Mary",
+   "Ole Miss"
+  ],
+  [
+   "Alabama State",
+   "Oklahoma"
+  ]
+ ],
+ "teams": {
+  "American University": {
+   "name": "American University",
+   "items": [],
+   "headlines": [],
+   "roster": [
+    {
+     "name": "Madden Collins",
+     "mpg": 30.8,
+     "value": 4.6
+    },
+    {
+     "name": "Julen Iturbe",
+     "mpg": 28.1,
+     "value": 2.1
+    },
+    {
+     "name": "Matt Mayock",
+     "mpg": 26.6,
+     "value": 2.2
+    },
+    {
+     "name": "Greg Jones",
+     "mpg": 24.5,
+     "value": 2.8
+    },
+    {
+     "name": "Eric Michaels",
+     "mpg": 21.4,
+     "value": 0.2
+    },
+    {
+     "name": "Wyatt Nausadis",
+     "mpg": 20.5,
+     "value": 0.6
+    },
+    {
+     "name": "Dean Hogans",
+     "mpg": 13.3,
+     "value": 1.2
+    },
+    {
+     "name": "Kade Sebastian",
+     "mpg": 11.4,
+     "value": 0.6
+    },
+    {
+     "name": "DJ Sandi",
+     "mpg": 10.4,
+     "value": 0.2
+    }
+   ]
+  },
+  "App State": {
+   "name": "App State",
+   "items": [],
+   "headlines": [],
+   "roster": [
+    {
+     "name": "Jaylen Colon",
+     "mpg": 31.1,
+     "value": 2.4
+    },
+    {
+     "name": "Ben Kopetzki",
+     "mpg": 29.1,
+     "value": 1.4
+    },
+    {
+     "name": "Eren Banks",
+     "mpg": 26.4,
+     "value": 1.4
+    },
+    {
+     "name": "Chad Moodie",
+     "mpg": 21.9,
+     "value": 1.0
+    },
+    {
+     "name": "Da'Mori Lytch",
+     "mpg": 17.7,
+     "value": 1.8
+    },
+    {
+     "name": "Ted Neal",
+     "mpg": 16.7,
+     "value": 0.7
+    },
+    {
+     "name": "Jonathan Moss",
+     "mpg": 15.8,
+     "value": 1.8
+    },
+    {
+     "name": "Andrin Njock",
+     "mpg": 10.5,
+     "value": 0.6
+    },
+    {
+     "name": "Rrezon Elezaj",
+     "mpg": 10.2,
+     "value": 0.7
+    }
+   ]
+  },
+  "Arizona": {
+   "name": "Arizona",
+   "items": [
+    {
+     "team": "Arizona",
+     "tag": "NEWS",
+     "text": "Arizona Wildcats forward Ivan Kharchenkov available to play vs. St John’s",
+     "source": "Arizona Sports",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNWTJiN0JvT0ZYVmdZeHY1RjFuTWxPWHhhOUVVQkd5ZW9JR0dWS3I1VXBDZzFLdm9xQjRYekNwNzBNUGNVTldmMEVNZ2xxSjNJd3llLXBGZWxOZnJYOU9vUTQ2b0taUFFIaVJCb0U4OXBIZkZVTjNrUnFlZlRKTm5UTmVCRmVlM2hQUHhlenc0cTNGaVpPaF93?oc=5",
+     "date": "2026-12-05"
+    },
+    {
+     "team": "Arizona",
+     "tag": "NEWS",
+     "text": "More players contribute in Arizona’s win over LSU New Orleans with Kharchenkov out with injury",
+     "source": "ALLSPORTSTUCSON.com",
+     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOSERfWXgtdm5KTWxaNXNSemxseFdiLW15YXRSYXlabEVtcGZjQ2p4R1pRbXJ2ajhrWnEtd3NrTFcyS0tGam1qNjBqODhDTFpXZmtHQUZnX1U2cmpwODB4ZmpIZEtQcmktMVFrSHRfY09oZ01ubWRlOWlxOG9LR3lIMGpuT19Ea1JHTVpRQzFodmxVOVZBeVNmYmoxak5YMEtNZ1pBTVMzOUNwWmV6TlBoRHV3dDBENERzN1JPWi10OGJ3ckNQRTVJZC03b0UzQQ?oc=5",
+     "date": "2026-12-02"
+    }
+   ],
+   "headlines": [
+    {
+     "title": "Arizona Wildcats forward Ivan Kharchenkov available to play vs. St John’s",
+     "source": "Arizona Sports",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNWTJiN0JvT0ZYVmdZeHY1RjFuTWxPWHhhOUVVQkd5ZW9JR0dWS3I1VXBDZzFLdm9xQjRYekNwNzBNUGNVTldmMEVNZ2xxSjNJd3llLXBGZWxOZnJYOU9vUTQ2b0taUFFIaVJCb0U4OXBIZkZVTjNrUnFlZlRKTm5UTmVCRmVlM2hQUHhlenc0cTNGaVpPaF93?oc=5",
+     "date": "2026-12-05"
+    },
+    {
+     "title": "More players contribute in Arizona’s win over LSU New Orleans with Kharchenkov out with injury",
+     "source": "ALLSPORTSTUCSON.com",
+     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOSERfWXgtdm5KTWxaNXNSemxseFdiLW15YXRSYXlabEVtcGZjQ2p4R1pRbXJ2ajhrWnEtd3NrTFcyS0tGam1qNjBqODhDTFpXZmtHQUZnX1U2cmpwODB4ZmpIZEtQcmktMVFrSHRfY09oZ01ubWRlOWlxOG9LR3lIMGpuT19Ea1JHTVpRQzFodmxVOVZBeVNmYmoxak5YMEtNZ1pBTVMzOUNwWmV6TlBoRHV3dDBENERzN1JPWi10OGJ3ckNQRTVJZC03b0UzQQ?oc=5",
+     "date": "2026-12-02"
+    },
+    {
+     "title": "No. 6 Arizona routs LSU New Orleans despite injured Kharchenkov out due to game-time decision",
+     "source": "ALLSPORTSTUCSON.com",
+     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPUllMZ0o3Y2JUTWxPUFphNDg3ai1vNDB3Q093RU5oYS15RnEtSU1SeFVmOF9qcmNMTG1RYVFlenpkOVdYRWFOSFVXZWhjU292bTFENmN1cGJnTEp4TWZneHRpTjlxM1FXcFBiVzBQMkRZd3JncGE1Q1dPbVRtUmRFcDFzTElJcVFxRzAtZUxLR21YblpWejIzZXYzMHJ1MWtjYzh6Q3VKaTQ3V0M0Ulp1cHhUeWU2X0xZcWd6MVgyY2pZckR0RWlITlBwSnI?oc=5",
+     "date": "2026-12-02"
+    }
+   ],
+   "roster": [
+    {
+     "name": "Ivan Kharchenkov",
+     "mpg": 34.2,
+     "value": 4.3
+    },
+    {
+     "name": "Derek Dixon",
+     "mpg": 31.8,
+     "value": 1.7
+    },
+    {
+     "name": "Caleb Holt",
+     "mpg": 30.1,
+     "value": 3.6
+    },
+    {
+     "name": "JJ Mandaquit",
+     "mpg": 29.9,
+     "value": 2.4
+    },
+    {
+     "name": "Motiejus Krivas",
+     "mpg": 28.1,
+     "value": 4.9
+    },
+    {
+     "name": "Cameron Holmes",
+     "mpg": 16.9,
+     "value": 0.3
+    },
+    {
+     "name": "Maksim Brnovic",
+     "mpg": 12.8,
+     "value": 0.6
+    },
+    {
+     "name": "Bryce James",
+     "mpg": 10.3,
+     "value": 0.4
+    },
+    {
+     "name": "Ugnius Jarusevicius",
+     "mpg": 7.8,
+     "value": 0.4
+    }
+   ]
+  },
+  "Arizona State": {
+   "name": "Arizona State",
+   "items": [],
+   "headlines": [],
+   "roster": [
+    {
+     "name": "Paulius Murauskas",
+     "mpg": 38.0,
+     "value": 6.3
+    },
+    {
+     "name": "Dillan Shaw",
+     "mpg": 36.2,
+     "value": 2.3
+    },
+    {
+     "name": "Joel Foxwell",
+     "mpg": 35.8,
+     "value": 3.7
+    },
+    {
+     "name": "Emmanuel Innocenti",
+     "mpg": 21.4,
+     "value": 1.2
+    },
+    {
+     "name": "JRob Croy",
+     "mpg": 20.0,
+     "value": 1.1
+    },
+    {
+     "name": "Ben Defty",
+     "mpg": 18.8,
+     "value": 2.4
+    },
+    {
+     "name": "Jonathan Griman",
+     "mpg": 17.5,
+     "value": 1.2
+    },
+    {
+     "name": "Bryce Ford",
+     "mpg": 14.9,
+     "value": 1.4
+    },
+    {
+     "name": "Filip Malesevic",
+     "mpg": 12.6,
+     "value": 0.7
+    }
+   ]
+  },
+  "Arkansas": {
+   "name": "Arkansas",
+   "items": [],
+   "headlines": [],
+   "roster": [
+    {
+     "name": "Billy Richmond III",
+     "mpg": 31.5,
+     "value": 4.3
+    },
+    {
+     "name": "Jordan Smith Jr.",
+     "mpg": 30.4,
+     "value": 2.1
+    },
+    {
+     "name": "Davion Thompson",
+     "mpg": 27.1,
+     "value": 2.4
+    },
+    {
+     "name": "Cooper Bowser",
+     "mpg": 26.5,
+     "value": 3.4
+    },
+    {
+     "name": "Jeremiah Wilkinson",
+     "mpg": 21.2,
+     "value": 3.2
+    },
+    {
+     "name": "JJ Andrews",
+     "mpg": 19.0,
+     "value": 0.7
+    },
+    {
+     "name": "Miikka Muurinen",
+     "mpg": 18.4,
+     "value": 0.5
+    },
+    {
+     "name": "Abdou Toure",
+     "mpg": 11.6,
+     "value": 0.8
+    },
+    {
+     "name": "Maper Maker",
+     "mpg": 11.1,
+     "value": 0.3
+    }
+   ]
+  },
+  "Arkansas-Pine Bluff": {
+   "name": "Arkansas-Pine Bluff",
+   "items": [],
+   "headlines": [],
+   "roster": [
+    {
+     "name": "Elijah Hernandez",
+     "mpg": 36.0,
+     "value": 0.4
+    },
+    {
+     "name": "Jalen Tatum",
+     "mpg": 35.8,
+     "value": 0.6
+    },
+    {
+     "name": "Creed Williamson",
+     "mpg": 27.6,
+     "value": 0.2
+    },
+    {
+     "name": "Jai'chaunn Hayes",
+     "mpg": 24.1,
+     "value": 0.4
+    },
+    {
+     "name": "CJ Smith",
+     "mpg": 23.3,
+     "value": 0.2
+    },
+    {
+     "name": "Harrison Pickett",
+     "mpg": 22.6,
+     "value": 0.3
+    },
+    {
+     "name": "Macaleab Rich",
+     "mpg": 19.9,
+     "value": 0.5
+    },
+    {
+     "name": "Kalli Johnson",
+     "mpg": 17.2,
+     "value": 0.3
+    },
+    {
+     "name": "Jahmari Hamilton-Brown",
+     "mpg": 14.8,
+     "value": 0.2
+    }
+   ]
+  },
+  "Auburn": {
+   "name": "Auburn",
+   "items": [
+    {
+     "team": "Auburn",
+     "tag": "NEWS",
+     "text": "Rough season for Clemson basketball continues. Tigers blown out at home by Auburn",
+     "source": "The State",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPc2liMGo1T25faU5tVjV5b3k2VDM5SHRxakFQZW42LWVfVmo1bS1GMXRsTTg1Ukt5SjlieFd6VThzYkYzY01GMkxqdUFPNXZOTkJ1bVp3SUg5ajZoeEtTN3NhSmFiWFJiaTVSM2YxS1luTHVoamVrVjlqVjFxLWdMTjhmUXJkam5kc2tXatIBjAFBVV95cUxPdzY0R2N1Ukt1TkZLZUh1WmZySVcwTGFUOWlTZDZ3bTNKb1dCUTI5OTlvNHBJcFktOGwzRUxtM1ZCRG1xY21nRXppOTF0cWxUVUVOT243TkdMSkJXM1BWR2ZyY1NtdWEwRFp4ZUdwWmwxQVRTbmZTZDhnM3dUZ0VMa0lZOVRzMXc0TXVpcg?oc=5",
+     "date": "2026-12-02"
+    }
+   ],
+   "headlines": [
+    {
+     "title": "Rough season for Clemson basketball continues. Tigers blown out at home by Auburn",
+     "source": "The State",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPc2liMGo1T25faU5tVjV5b3k2VDM5SHRxakFQZW42LWVfVmo1bS1GMXRsTTg1Ukt5SjlieFd6VThzYkYzY01GMkxqdUFPNXZOTkJ1bVp3SUg5ajZoeEtTN3NhSmFiWFJiaTVSM2YxS1luTHVoamVrVjlqVjFxLWdMTjhmUXJkam5kc2tXatIBjAFBVV95cUxPdzY0R2N1Ukt1TkZLZUh1WmZySVcwTGFUOWlTZDZ3bTNKb1dCUTI5OTlvNHBJcFktOGwzRUxtM1ZCRG1xY21nRXppOTF0cWxUVUVOT243TkdMSkJXM1BWR2ZyY1NtdWEwRFp4ZUdwWmwxQVRTbmZTZDhnM3dUZ0VMa0lZOVRzMXc0TXVpcg?oc=5",
+     "date": "2026-12-02"
+    }
+   ],
+   "roster": [
+    {
+     "name": "Thomas Dowd",
+     "mpg": 25.8,
+     "value": 2.9
+    },
+    {
+     "name": "Tahaad Pettiford",
+     "mpg": 24.8,
+     "value": 3.6
+    },
+    {
+     "name": "Adam Olsen",
+     "mpg": 23.8,
+     "value": 2.9
+    },
+    {
+     "name": "Kevin Overton",
+     "mpg": 20.8,
+     "value": 2.5
+    },
+    {
+     "name": "Caleb Williams",
+     "mpg": 18.6,
+     "value": 0.6
+    },
+    {
+     "name": "George Kimble III",
+     "mpg": 18.6,
+     "value": 1.1
+    },
+    {
+     "name": "Kolby King",
+     "mpg": 18.5,
+     "value": 2.4
+    },
+    {
+     "name": "Bukky Oboye",
+     "mpg": 18.0,
+     "value": 2.4
+    },
+    {
+     "name": "Narcisse Ngoy",
+     "mpg": 15.2,
+     "value": 0.3
+    }
+   ]
+  },
+  "BYU": {
+   "name": "BYU",
+   "items": [],
+   "headlines": [],
+   "roster": [
+    {
+     "name": "Robert Wright III",
+     "mpg": 30.2,
+     "value": 5.7
+    },
+    {
+     "name": "Collin Chandler",
+     "mpg": 28.6,
+     "value": 4.8
+    },
+    {
+     "name": "Bruce Branch III",
+     "mpg": 27.5,
+     "value": 1.3
+    },
+    {
+     "name": "Tyler Betsey",
+     "mpg": 26.9,
+     "value": 2.6
+    },
+    {
+     "name": "Jaxon Kohler",
+     "mpg": 22.8,
+     "value": 3.0
+    },
+    {
+     "name": "Jake Wahlin",
+     "mpg": 21.0,
+     "value": 1.1
+    },
+    {
+     "name": "Khadim Mboup",
+     "mpg": 16.8,
+     "value": 0.4
+    },
+    {
+     "name": "Nate Pickens",
+     "mpg": 16.4,
+     "value": 0.8
+    },
+    {
+     "name": "Brooks Bahr",
+     "mpg": 15.1,
+     "value": 1.1
+    }
+   ]
+  },
+  "Baylor": {
+   "name": "Baylor",
+   "items": [],
+   "headlines": [],
+   "roster": [
+    {
+     "name": "Kayden Mingo",
+     "mpg": 27.6,
+     "value": 3.8
+    },
+    {
+     "name": "Isaac Williams IV",
+     "mpg": 24.0,
+     "value": 2.4
+    },
+    {
+     "name": "Brett Decker Jr.",
+     "mpg": 23.8,
+     "value": 4.4
+    },
+    {
+     "name": "Dylan Mingo",
+     "mpg": 23.4,
+     "value": 1.2
+    },
+    {
+     "name": "Isaac Celiscar",
+     "mpg": 23.2,
+     "value": 3.3
+    },
+    {
+     "name": "Elijah Williams",
+     "mpg": 19.4,
+     "value": 1.5
+    },
+    {
+     "name": "Caden Powell",
+     "mpg": 18.4,
+     "value": 1.8
+    },
+    {
+     "name": "Evan Chatman",
+     "mpg": 16.5,
+     "value": 1.4
+    },
+    {
+     "name": "Juslin Bodo Bodo",
+     "mpg": 14.6,
+     "value": 0.2
+    }
+   ]
+  },
+  "Boston College": {
+   "name": "Boston College",
+   "items": [],
+   "headlines": [],
+   "roster": [
+    {
+     "name": "Money Williams",
+     "mpg": 37.7,
+     "value": 5.6
+    },
+    {
+     "name": "Armoni Zeigler",
+     "mpg": 34.8,
+     "value": 2.0
+    },
+    {
+     "name": "Zak Smrekar",
+     "mpg": 33.1,
+     "value": 2.1
+    },
+    {
+     "name": "Ernest Shelton",
+     "mpg": 25.7,
+     "value": 2.2
+    },
+    {
+     "name": "Colby Duggan",
+     "mpg": 22.0,
+     "value": 1.7
+    },
+    {
+     "name": "Brandon Benjamin",
+     "mpg": 20.6,
+     "value": 2.9
+    },
+    {
+     "name": "Luke Hunger",
+     "mpg": 20.1,
+     "value": 2.5
+    },
+    {
+     "name": "Jacob Furphy",
+     "mpg": 17.0,
+     "value": 0.2
+    },
+    {
+     "name": "JB Frankel",
+     "mpg": 9.2,
+     "value": 0.4
+    }
+   ]
+  },
+  "Butler": {
+   "name": "Butler",
+   "items": [],
+   "headlines": [],
+   "roster": [
+    {
+     "name": "Jalen Jackson",
+     "mpg": 31.6,
+     "value": 2.5
+    },
+    {
+     "name": "Eduardo Klafke",
+     "mpg": 29.3,
+     "value": 2.6
+    },
+    {
+     "name": "Asim Djulovic",
+     "mpg": 27.1,
+     "value": 3.7
+    },
+    {
+     "name": "Samis Calderon",
+     "mpg": 24.2,
+     "value": 0.6
+    },
+    {
+     "name": "Drayton Jones",
+     "mpg": 23.7,
+     "value": 1.6
+    },
+    {
+     "name": "Treyson Anderson",
+     "mpg": 19.3,
+     "value": 2.0
+    },
+    {
+     "name": "Samu Adler",
+     "mpg": 18.0,
+     "value": 1.2
+    },
+    {
+     "name": "Jordan Ellerbee",
+     "mpg": 17.0,
+     "value": 1.9
+    },
+    {
+     "name": "Baron Walker",
+     "mpg": 7.7,
+     "value": 0.2
+    }
+   ]
+  },
+  "California": {
+   "name": "California",
+   "items": [],
+   "headlines": [],
+   "roster": [
+    {
+     "name": "Nojus Indrusaitis",
+     "mpg": 29.6,
+     "value": 3.5
+    },
+    {
+     "name": "Jordan Ross",
+     "mpg": 27.2,
+     "value": 1.8
+    },
+    {
+     "name": "Michael Cooper",
+     "mpg": 26.9,
+     "value": 4.4
+    },
+    {
+     "name": "Jake Wilkins",
+     "mpg": 23.3,
+     "value": 2.0
+    },
+    {
+     "name": "Sammie Yeanay",
+     "mpg": 21.3,
+     "value": 1.3
+    },
+    {
+     "name": "Lee Dort",
+     "mpg": 20.0,
+     "value": 1.6
+    },
+    {
+     "name": "Semetri Carr",
+     "mpg": 19.7,
+     "value": 1.3
+    },
+    {
+     "name": "Jovani Ruff",
+     "mpg": 14.7,
+     "value": 0.5
+    },
+    {
+     "name": "Dominykas Daubaris",
+     "mpg": 14.6,
+     "value": 1.1
+    }
+   ]
+  },
+  "Cincinnati": {
+   "name": "Cincinnati",
+   "items": [
+    {
+     "team": "Cincinnati",
+     "tag": "NEWS",
+     "text": "Cincinnati vs. Monmouth preview: Tyler Tejada's surge, Tylen Riley's injury and 3-point test",
+     "source": "247Sports",
+     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPa2x6d24xQjFVVFRBbkpnRUlMWXdUZVRKT3R2NTI1RWhVbmVYVDNHaWUxYklGblZBcVM5UHVOYnBiNlFYUzFCcXdKa0lvek5fSjhlNEIwOTRTMjY0QWl2TlhqamN4Wjh5Y2ppcWdfT3ZqTF9ZZDZlZkt3MHZKZVZVdEVLWDdGczlyOV9GXzhoVHNleW9ycXhCZG9ERzJGSVhGUFp4TnBvc3lINFM5dEUzeS14aVN5ejhMZ0hFMzdMYUFjSmFTQ2l5VkpqUkNqblNLWXJRYTh2UjRTd0RVbEV6Tg?oc=5",
+     "date": "2026-12-01"
+    }
+   ],
+   "headlines": [
+    {
+     "title": "Cincinnati vs. Monmouth preview: Tyler Tejada's surge, Tylen Riley's injury and 3-point test",
+     "source": "247Sports",
+     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPa2x6d24xQjFVVFRBbkpnRUlMWXdUZVRKT3R2NTI1RWhVbmVYVDNHaWUxYklGblZBcVM5UHVOYnBiNlFYUzFCcXdKa0lvek5fSjhlNEIwOTRTMjY0QWl2TlhqamN4Wjh5Y2ppcWdfT3ZqTF9ZZDZlZkt3MHZKZVZVdEVLWDdGczlyOV9GXzhoVHNleW9ycXhCZG9ERzJGSVhGUFp4TnBvc3lINFM5dEUzeS14aVN5ejhMZ0hFMzdMYUFjSmFTQ2l5VkpqUkNqblNLWXJRYTh2UjRTd0RVbEV6Tg?oc=5",
+     "date": "2026-12-01"
+    }
+   ],
+   "roster": [
+    {
+     "name": "MJ Collins Jr.",
+     "mpg": 28.1,
+     "value": 3.8
+    },
+    {
+     "name": "Tyler Tejada",
+     "mpg": 25.0,
+     "value": 4.9
+    },
+    {
+     "name": "Myles Colvin",
+     "mpg": 20.0,
+     "value": 2.6
+    },
+    {
+     "name": "Tylen Riley",
+     "mpg": 19.9,
+     "value": 3.4
+    },
+    {
+     "name": "Eric Mahaffey",
+     "mpg": 17.4,
+     "value": 1.8
+    },
+    {
+     "name": "Elijah Perryman",
+     "mpg": 17.4,
+     "value": 1.0
+    },
+    {
+     "name": "Jayden Hastings",
+     "mpg": 15.2,
+     "value": 1.1
+    },
+    {
+     "name": "Akai Fleming",
+     "mpg": 13.6,
+     "value": 0.7
+    },
+    {
+     "name": "David Iweze",
+     "mpg": 12.2,
+     "value": 0.7
+    }
+   ]
+  },
+  "Clemson": {
+   "name": "Clemson",
+   "items": [
+    {
+     "team": "Clemson",
+     "tag": "NEWS",
+     "text": "Rough season for Clemson basketball continues. Tigers blown out at home by Auburn",
+     "source": "The State",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPc2liMGo1T25faU5tVjV5b3k2VDM5SHRxakFQZW42LWVfVmo1bS1GMXRsTTg1Ukt5SjlieFd6VThzYkYzY01GMkxqdUFPNXZOTkJ1bVp3SUg5ajZoeEtTN3NhSmFiWFJiaTVSM2YxS1luTHVoamVrVjlqVjFxLWdMTjhmUXJkam5kc2tXatIBjAFBVV95cUxPdzY0R2N1Ukt1TkZLZUh1WmZySVcwTGFUOWlTZDZ3bTNKb1dCUTI5OTlvNHBJcFktOGwzRUxtM1ZCRG1xY21nRXppOTF0cWxUVUVOT243TkdMSkJXM1BWR2ZyY1NtdWEwRFp4ZUdwWmwxQVRTbmZTZDhnM3dUZ0VMa0lZOVRzMXc0TXVpcg?oc=5",
+     "date": "2026-12-02"
+    },
+    {
+     "team": "Clemson",
+     "tag": "NEWS",
+     "text": "Clemson Basketball Gets Blown Out By Auburn 76-51 in SEC-ACC Challenge",
+     "source": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQQ0daWUhNc3NTTDJiTkxGWGE3Y0gxcXlDY3ltM0dxZEpZVFdhTGZjV2JBWkZ0X194YkplN3hIa0p3QVZyaWZDcmtLRGZaems1d1VGRmQ0NkViRWlVUVVDM3h6bFZxNVYwUHJEbFM1aFJVLTRES0JJeGd0YW53U3NZbk5uY1hOckxveHRqTE8ySEw4MXFjckdndHVzSFowYjl0RFU4MzRTSVRxcGk5cFE?oc=5",
+     "date": "2026-12-02"
+    }
+   ],
+   "headlines": [
+    {
+     "title": "Rough season for Clemson basketball continues. Tigers blown out at home by Auburn",
+     "source": "The State",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPc2liMGo1T25faU5tVjV5b3k2VDM5SHRxakFQZW42LWVfVmo1bS1GMXRsTTg1Ukt5SjlieFd6VThzYkYzY01GMkxqdUFPNXZOTkJ1bVp3SUg5ajZoeEtTN3NhSmFiWFJiaTVSM2YxS1luTHVoamVrVjlqVjFxLWdMTjhmUXJkam5kc2tXatIBjAFBVV95cUxPdzY0R2N1Ukt1TkZLZUh1WmZySVcwTGFUOWlTZDZ3bTNKb1dCUTI5OTlvNHBJcFktOGwzRUxtM1ZCRG1xY21nRXppOTF0cWxUVUVOT243TkdMSkJXM1BWR2ZyY1NtdWEwRFp4ZUdwWmwxQVRTbmZTZDhnM3dUZ0VMa0lZOVRzMXc0TXVpcg?oc=5",
+     "date": "2026-12-02"
+    },
+    {
+     "title": "Clemson Basketball Gets Blown Out By Auburn 76-51 in SEC-ACC Challenge",
+     "source": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQQ0daWUhNc3NTTDJiTkxGWGE3Y0gxcXlDY3ltM0dxZEpZVFdhTGZjV2JBWkZ0X194YkplN3hIa0p3QVZyaWZDcmtLRGZaems1d1VGRmQ0NkViRWlVUVVDM3h6bFZxNVYwUHJEbFM1aFJVLTRES0JJeGd0YW53U3NZbk5uY1hOckxveHRqTE8ySEw4MXFjckdndHVzSFowYjl0RFU4MzRTSVRxcGk5cFE?oc=5",
+     "date": "2026-12-02"
+    }
+   ],
+   "roster": [
+    {
+     "name": "Ace Buckner",
+     "mpg": 33.7,
+     "value": 2.7
+    },
+    {
+     "name": "Cole Certa",
+     "mpg": 33.0,
+     "value": 2.6
+    },
+    {
+     "name": "Liutauras Lelevicius",
+     "mpg": 29.6,
+     "value": 3.6
+    },
+    {
+     "name": "Chase Thompson",
+     "mpg": 27.9,
+     "value": 1.2
+    },
+    {
+     "name": "Dylan Faulkner",
+     "mpg": 26.9,
+     "value": 3.9
+    },
+    {
+     "name": "Dallas Thomas",
+     "mpg": 21.6,
+     "value": 0.2
+    },
+    {
+     "name": "David Fuchs",
+     "mpg": 17.8,
+     "value": 2.7
+    },
+    {
+     "name": "Harris Reynolds",
+     "mpg": 14.2,
+     "value": 0.7
+    },
+    {
+     "name": "Blake Davidson",
+     "mpg": 12.5,
+     "value": 0.6
+    }
+   ]
+  },
+  "Colorado": {
+   "name": "Colorado",
+   "items": [],
+   "headlines": [],
+   "roster": [
+    {
+     "name": "Barrington Hargress",
+     "mpg": 32.1,
+     "value": 4.6
+    },
+    {
+     "name": "Alex Dickeson",
+     "mpg": 28.1,
+     "value": 1.1
+    },
+    {
+     "name": "Josiah Sanders",
+     "mpg": 27.8,
+     "value": 1.7
+    },
+    {
+     "name": "Noah Feddersen",
+     "mpg": 27.6,
+     "value": 1.7
+    },
+    {
+     "name": "Jalin Holland",
+     "mpg": 23.8,
+     "value": 1.2
+    },
+    {
+     "name": "Ian Inman",
+     "mpg": 22.8,
+     "value": 0.8
+    },
+    {
+     "name": "Justin Neely",
+     "mpg": 19.2,
+     "value": 4.1
+    },
+    {
+     "name": "Goc Malual",
+     "mpg": 11.8,
+     "value": 0.3
+    },
+    {
+     "name": "David Gomez",
+     "mpg": 8.6,
+     "value": 0.2
+    }
+   ]
+  },
+  "Colorado State": {
+   "name": "Colorado State",
+   "items": [],
+   "headlines": [],
+   "roster": [
+    {
+     "name": "Jase Butler",
+     "mpg": 32.1,
+     "value": 3.6
+    },
+    {
+     "name": "Josh Pascarelli",
+     "mpg": 29.9,
+     "value": 2.6
+    },
+    {
+     "name": "Carey Booth",
+     "mpg": 29.2,
+     "value": 3.2
+    },
+    {
+     "name": "Kyle Jorgensen",
+     "mpg": 24.8,
+     "value": 3.0
+    },
+    {
+     "name": "Justin Menard",
+     "mpg": 22.3,
+     "value": 2.0
+    },
+    {
+     "name": "Jojo McIver",
+     "mpg": 18.2,
+     "value": 0.1
+    },
+    {
+     "name": "Rashaan Mbemba",
+     "mpg": 15.6,
+     "value": 1.5
+    },
+    {
+     "name": "Jaden Ghoreishi",
+     "mpg": 13.4,
+     "value": 0.7
+    },
+    {
+     "name": "Pops Dunson",
+     "mpg": 10.2,
+     "value": 1.5
+    }
+   ]
+  },
+  "Creighton": {
+   "name": "Creighton",
+   "items": [],
+   "headlines": [],
+   "roster": [
+    {
+     "name": "Wes Enis",
+     "mpg": 30.6,
+     "value": 3.5
+    },
+    {
+     "name": "BJ Davis",
+     "mpg": 28.1,
+     "value": 4.4
+    },
+    {
+     "name": "Austin Swartz",
+     "mpg": 26.9,
+     "value": 1.9
+    },
+    {
+     "name": "Katrelle Harmon",
+     "mpg": 20.3,
+     "value": 0.4
+    },
+    {
+     "name": "Jasen Green",
+     "mpg": 19.6,
+     "value": 1.7
+    },
+    {
+     "name": "Hudson Greer",
+     "mpg": 18.7,
+     "value": 1.4
+    },
+    {
+     "name": "Jackson McAndrew",
+     "mpg": 17.1,
+     "value": 1.3
+    },
+    {
+     "name": "Oswin Erhunmwunse",
+     "mpg": 12.8,
+     "value": 0.9
+    },
+    {
+     "name": "Fredrick King",
+     "mpg": 12.8,
+     "value": 2.1
+    }
+   ]
+  },
+  "Dayton": {
+   "name": "Dayton",
+   "items": [
+    {
+     "team": "Dayton",
+     "tag": "NEWS",
+     "text": "Florida State basketball battling injuries ahead of key game vs Dayton",
+     "source": "Tallahassee Democrat",
+     "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNa21lNnljbWY4T0xkZldteExOdWl3VlZ3Zk5Ka3hjblVtSXMwZVZNcXZ4MGxoZGptUW8xSUt5ODhvMTBHUDZhMzFzZUdzYzRzVmp6UTVEdkR6ckNIYXZxVGZTblNPdFhoY0ZrbTJUVzQ0dlNSdDhyX09jR2VmQWFZSFAzMlFpTC1LZ0F1S3RUdVlnT2YwSEstbWt2cnRHVURta1JTUmJqdVk4Q3RwMVhPTWF2WmpHSFdEN3dNWjQ0RFFud2MxaDE2elEyYktRWVFPSGY0MFE0V2JzLUlGTGlVdkRSWnhFaUU?oc=5",
+     "date": "2026-12-04"
+    },
+    {
+     "team": "Dayton",
+     "tag": "NEWS",
+     "text": "FSU Basketball Battles Injury While Looking to Get Back in Win Column Against Dayton",
+     "source": "Sports Illustrated",
+     "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOY25HeUNyTlRMcGg5UEpJZ2s0N1hnTV9mbC1MdXNzTDltWmYzT1RCZHA4WEREcFNCeHh1RS02QTl4Yy1iSVlIRDJGLXdhbGZwUnNtb1U0YVNXOUtZV0JvOTFHWDNxWUdpQnMybmFyMUY2ZWUweDVOamYydUNVb0dZOFllM3FJUmdxSTZBeUVlUkJLWGRwQXVlTE5hcG1nU0JqeF9tUWZwUGdfbWNfLWpJQVNrV3MyMU04M0ZqUzVwajUwS3NyeUtLRXYzNzhhQ3NoUVlpNnI1T2gwTkFnTm9YR19aT1E2dw?oc=5",
+     "date": "2026-12-05"
+    }
+   ],
+   "headlines": [
+    {
+     "title": "Florida State basketball battling injuries ahead of key game vs Dayton",
+     "source": "Tallahassee Democrat",
+     "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNa21lNnljbWY4T0xkZldteExOdWl3VlZ3Zk5Ka3hjblVtSXMwZVZNcXZ4MGxoZGptUW8xSUt5ODhvMTBHUDZhMzFzZUdzYzRzVmp6UTVEdkR6ckNIYXZxVGZTblNPdFhoY0ZrbTJUVzQ0dlNSdDhyX09jR2VmQWFZSFAzMlFpTC1LZ0F1S3RUdVlnT2YwSEstbWt2cnRHVURta1JTUmJqdVk4Q3RwMVhPTWF2WmpHSFdEN3dNWjQ0RFFud2MxaDE2elEyYktRWVFPSGY0MFE0V2JzLUlGTGlVdkRSWnhFaUU?oc=5",
+     "date": "2026-12-04"
+    },
+    {
+     "title": "FSU Basketball Battles Injury While Looking to Get Back in Win Column Against Dayton",
+     "source": "Sports Illustrated",
+     "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOY25HeUNyTlRMcGg5UEpJZ2s0N1hnTV9mbC1MdXNzTDltWmYzT1RCZHA4WEREcFNCeHh1RS02QTl4Yy1iSVlIRDJGLXdhbGZwUnNtb1U0YVNXOUtZV0JvOTFHWDNxWUdpQnMybmFyMUY2ZWUweDVOamYydUNVb0dZOFllM3FJUmdxSTZBeUVlUkJLWGRwQXVlTE5hcG1nU0JqeF9tUWZwUGdfbWNfLWpJQVNrV3MyMU04M0ZqUzVwajUwS3NyeUtLRXYzNzhhQ3NoUVlpNnI1T2gwTkFnTm9YR19aT1E2dw?oc=5",
+     "date": "2026-12-05"
+    },
+    {
+     "title": "Florida State Dealing With Injuries Ahead of Dayton Matchup : College Basketball : JKN",
+     "source": "재경일보",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBELUR4RzZ4ck1QLUpjUzYwek1rNDBSX2pGanZsYjB2bUxVTmIwVFJpSnJPeE1TU3JGTmpIVWZYeURacG1wR0dmQTFPNEZlY1FJVWczaHVzbjIwNVZmU1dqRXVB?oc=5",
+     "date": "2026-12-05"
+    },
+    {
+     "title": "Florida State basketball battling injuries ahead of key game vs Dayton",
+     "source": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNNDdQbXBNQzFvOUZWRHM4bmxGY1FHZl9JUWQxUXNGVU5lTkRTdE1DU1pVaXNjVWMySTQ3NjlBRDNlUFpNbEVrZW90Sk9hQTFldmhjZkhyZjFhS01XNGdQMWxwVFVQX2xJYUs0ZG9IMnBKVTVRaUFnLXUtVTFYUTM1dmE5VnVhSEZMc2RaQ2FaM1BGQ1h5Z0dxZGgzYmx2T2pCTEFOUS1DYXdzd3pYaXhlMXhZM1I1QQ?oc=5",
+     "date": "2026-12-04"
+    }
+   ],
+   "roster": [
+    {
+     "name": "Tristian Ford",
+     "mpg": 29.9,
+     "value": 2.1
+    },
+    {
+     "name": "Aiden Derkack",
+     "mpg": 28.9,
+     "value": 2.4
+    },
+    {
+     "name": "Grant Randall",
+     "mpg": 27.3,
+     "value": 2.4
+    },
+    {
+     "name": "Zaide Lowery",
+     "mpg": 27.2,
+     "value": 2.3
+    },
+    {
+     "name": "Landen Joseph",
+     "mpg": 26.4,
+     "value": 1.8
+    },
+    {
+     "name": "Amal L'Etang",
+     "mpg": 24.4,
+     "value": 2.4
+    },
+    {
+     "name": "Travis Perry",
+     "mpg": 14.1,
+     "value": 0.4
+    },
+    {
+     "name": "Jalen Haynes",
+     "mpg": 13.2,
+     "value": 0.6
+    },
+    {
+     "name": "Jaiun Simon",
+     "mpg": 12.5,
+     "value": 0.7
+    }
+   ]
+  },
+  "DePaul": {
+   "name": "DePaul",
+   "items": [],
+   "headlines": [],
+   "roster": [
+    {
+     "name": "Ade Popoola",
+     "mpg": 28.6,
+     "value": 2.8
+    },
+    {
+     "name": "Layden Blocker",
+     "mpg": 28.4,
+     "value": 1.8
+    },
+    {
+     "name": "Noah Meeusen",
+     "mpg": 27.7,
+     "value": 1.9
+    },
+    {
+     "name": "Koree Cotton",
+     "mpg": 26.2,
+     "value": 2.9
+    },
+    {
+     "name": "Kruz McClure",
+     "mpg": 23.9,
+     "value": 1.8
+    },
+    {
+     "name": "Fabian Flores",
+     "mpg": 18.0,
+     "value": 1.0
+    },
+    {
+     "name": "Magoon Gwath",
+     "mpg": 17.8,
+     "value": 2.6
+    },
+    {
+     "name": "Kahmare Holmes",
+     "mpg": 17.2,
+     "value": 2.7
+    },
+    {
+     "name": "Theo Pierre-Justin",
+     "mpg": 8.0,
+     "value": 0.7
+    }
+   ]
+  },
+  "Drake": {
+   "name": "Drake",
+   "items": [],
+   "headlines": [],
+   "roster": [
+    {
+     "name": "Owen Larson",
+     "mpg": 32.2,
+     "value": 2.7
+    },
+    {
+     "name": "Dre Kindell",
+     "mpg": 30.7,
+     "value": 2.5
+    },
+    {
+     "name": "Andrew Alia",
+     "mpg": 29.8,
+     "value": 2.0
+    },
+    {
+     "name": "Jon Carroll",
+     "mpg": 25.9,
+     "value": 2.9
+    },
+    {
+     "name": "Gabe Oldham",
+     "mpg": 25.8,
+     "value": 1.6
+    },
+    {
+     "name": "Eli Shetlar",
+     "mpg": 19.7,
+     "value": 1.7
+    },
+    {
+     "name": "Justin Burns",
+     "mpg": 18.5,
+     "value": 0.6
+    },
+    {
+     "name": "Mason Matulis",
+     "mpg": 9.0,
+     "value": 0.4
+    },
+    {
+     "name": "Griffen Goodbary",
+     "mpg": 9.0,
+     "value": 0.5
+    }
+   ]
+  },
+  "Eastern Kentucky": {
+   "name": "Eastern Kentucky",
+   "items": [],
+   "headlines": [],
+   "roster": [
+    {
+     "name": "Shadrak Lasu",
+     "mpg": 24.8,
+     "value": 0.5
+    },
+    {
+     "name": "Josh Lowe",
+     "mpg": 24.7,
+     "value": 1.2
+    },
+    {
+     "name": "Damone King",
+     "mpg": 21.7,
+     "value": 1.9
+    },
+    {
+     "name": "Austin Ball",
+     "mpg": 19.9,
+     "value": 2.1
+    },
+    {
+     "name": "Drae Vasser",
+     "mpg": 19.2,
+     "value": 1.4
+    },
+    {
+     "name": "Yvens Paul",
+     "mpg": 19.2,
+     "value": 1.0
+    },
+    {
+     "name": "Jackson Holt",
+     "mpg": 19.1,
+     "value": 2.5
+    },
+    {
+     "name": "Justin McCarter",
+     "mpg": 18.5,
+     "value": 0.9
+    },
+    {
+     "name": "Omer Hamama",
+     "mpg": 17.7,
+     "value": 0.6
+    }
+   ]
+  },
+  "Florida": {
+   "name": "Florida",
+   "items": [
+    {
+     "team": "Florida",
+     "tag": "NEWS",
+     "text": "Florida vs. Duke basketball: How to watch, injuries, odds, announcers, and more",
+     "source": "Hail Florida Hail",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNX1A1Q3lsenRMVmNXZTFoaFVPVjhmN2Jtd0Uxd0JhbVB4bUZLamU0aWhOZzhnZi1KYUQ3YUFZRlFGdGJRdTZiY3RMMUdtMFFFbHJObnVIVDAzQndKb1RCWmRxcmc0WlR6QUVyeUpYYkZEeWpHVnpSbHoyZUI5eFp0eG1JWUZaVTdIREQ1QWNUWENzMWxaZExhMWctZ3lWV1pKTE9v?oc=5",
+     "date": "2026-12-01"
+    }
+   ],
+   "headlines": [
+    {
+     "title": "Florida vs. Duke basketball: How to watch, injuries, odds, announcers, and more",
+     "source": "Hail Florida Hail",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNX1A1Q3lsenRMVmNXZTFoaFVPVjhmN2Jtd0Uxd0JhbVB4bUZLamU0aWhOZzhnZi1KYUQ3YUFZRlFGdGJRdTZiY3RMMUdtMFFFbHJObnVIVDAzQndKb1RCWmRxcmc0WlR6QUVyeUpYYkZEeWpHVnpSbHoyZUI5eFp0eG1JWUZaVTdIREQ1QWNUWENzMWxaZExhMWctZ3lWV1pKTE9v?oc=5",
+     "date": "2026-12-01"
+    }
+   ],
+   "roster": [
+    {
+     "name": "Thomas Haugh",
+     "mpg": 34.0,
+     "value": 5.6
+    },
+    {
+     "name": "Alex Condon",
+     "mpg": 30.4,
+     "value": 3.4
+    },
+    {
+     "name": "Denzel Aberdeen",
+     "mpg": 29.9,
+     "value": 3.5
+    },
+    {
+     "name": "Rueben Chinyelu",
+     "mpg": 25.7,
+     "value": 3.1
+    },
+    {
+     "name": "Boogie Fland",
+     "mpg": 25.2,
+     "value": 2.2
+    },
+    {
+     "name": "Urban Klavzar",
+     "mpg": 25.1,
+     "value": 3.4
+    },
+    {
+     "name": "Isaiah Brown",
+     "mpg": 13.0,
+     "value": 1.6
+    },
+    {
+     "name": "Alex Lloyd",
+     "mpg": 12.7,
+     "value": 1.0
+    },
+    {
+     "name": "Domen Petrovic",
+     "mpg": 9.1,
+     "value": 0.4
+    }
+   ]
+  },
+  "Florida State": {
+   "name": "Florida State",
+   "items": [
+    {
+     "team": "Florida State",
+     "tag": "NEWS",
+     "text": "FSU Basketball Battles Injury While Looking to Get Back in Win Column Against Dayton",
+     "source": "Sports Illustrated",
+     "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOY25HeUNyTlRMcGg5UEpJZ2s0N1hnTV9mbC1MdXNzTDltWmYzT1RCZHA4WEREcFNCeHh1RS02QTl4Yy1iSVlIRDJGLXdhbGZwUnNtb1U0YVNXOUtZV0JvOTFHWDNxWUdpQnMybmFyMUY2ZWUweDVOamYydUNVb0dZOFllM3FJUmdxSTZBeUVlUkJLWGRwQXVlTE5hcG1nU0JqeF9tUWZwUGdfbWNfLWpJQVNrV3MyMU04M0ZqUzVwajUwS3NyeUtLRXYzNzhhQ3NoUVlpNnI1T2gwTkFnTm9YR19aT1E2dw?oc=5",
+     "date": "2026-12-05"
+    },
+    {
+     "team": "Florida State",
+     "tag": "NEWS",
+     "text": "Florida State basketball battling injuries ahead of key game vs Dayton",
+     "source": "Tallahassee Democrat",
+     "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNa21lNnljbWY4T0xkZldteExOdWl3VlZ3Zk5Ka3hjblVtSXMwZVZNcXZ4MGxoZGptUW8xSUt5ODhvMTBHUDZhMzFzZUdzYzRzVmp6UTVEdkR6ckNIYXZxVGZTblNPdFhoY0ZrbTJUVzQ0dlNSdDhyX09jR2VmQWFZSFAzMlFpTC1LZ0F1S3RUdVlnT2YwSEstbWt2cnRHVURta1JTUmJqdVk4Q3RwMVhPTWF2WmpHSFdEN3dNWjQ0RFFud2MxaDE2elEyYktRWVFPSGY0MFE0V2JzLUlGTGlVdkRSWnhFaUU?oc=5",
+     "date": "2026-12-04"
+    }
+   ],
+   "headlines": [
+    {
+     "title": "FSU Basketball Battles Injury While Looking to Get Back in Win Column Against Dayton",
+     "source": "Sports Illustrated",
+     "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOY25HeUNyTlRMcGg5UEpJZ2s0N1hnTV9mbC1MdXNzTDltWmYzT1RCZHA4WEREcFNCeHh1RS02QTl4Yy1iSVlIRDJGLXdhbGZwUnNtb1U0YVNXOUtZV0JvOTFHWDNxWUdpQnMybmFyMUY2ZWUweDVOamYydUNVb0dZOFllM3FJUmdxSTZBeUVlUkJLWGRwQXVlTE5hcG1nU0JqeF9tUWZwUGdfbWNfLWpJQVNrV3MyMU04M0ZqUzVwajUwS3NyeUtLRXYzNzhhQ3NoUVlpNnI1T2gwTkFnTm9YR19aT1E2dw?oc=5",
+     "date": "2026-12-05"
+    },
+    {
+     "title": "Florida State basketball battling injuries ahead of key game vs Dayton",
+     "source": "Tallahassee Democrat",
+     "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNa21lNnljbWY4T0xkZldteExOdWl3VlZ3Zk5Ka3hjblVtSXMwZVZNcXZ4MGxoZGptUW8xSUt5ODhvMTBHUDZhMzFzZUdzYzRzVmp6UTVEdkR6ckNIYXZxVGZTblNPdFhoY0ZrbTJUVzQ0dlNSdDhyX09jR2VmQWFZSFAzMlFpTC1LZ0F1S3RUdVlnT2YwSEstbWt2cnRHVURta1JTUmJqdVk4Q3RwMVhPTWF2WmpHSFdEN3dNWjQ0RFFud2MxaDE2elEyYktRWVFPSGY0MFE0V2JzLUlGTGlVdkRSWnhFaUU?oc=5",
+     "date": "2026-12-04"
+    },
+    {
+     "title": "FSU basketball freshman forward Collin Paul suffers an additional injury",
+     "source": "247Sports",
+     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNRXB4eFNoMHlqb19peTBWR3JsTFJwYkg2T3lqRC1QZE0wMGhyaDZDaGJFQzhobVB2bzVCM2t5eDZNb0dHVWxudFlmQ2hzSlBwbkpRSC1aVVprUUpGWkNENTFuak9ZVmpYRFRwLVRQZGNISEtpS3VCVGNnV2VHQTV5ckFJbUNzSmc3NmpOQ0JSZ0tsbkxOdEwtbmRPX2tQRVJxMlpwTHk2d3A0cUQwZC1IWTU0OURocWNnUENpMGNwRHNzclpNTHdyV21oTmNrUDFF?oc=5",
+     "date": "2026-12-03"
+    },
+    {
+     "title": "Florida State basketball battling injuries ahead of key game vs Dayton",
+     "source": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNNDdQbXBNQzFvOUZWRHM4bmxGY1FHZl9JUWQxUXNGVU5lTkRTdE1DU1pVaXNjVWMySTQ3NjlBRDNlUFpNbEVrZW90Sk9hQTFldmhjZkhyZjFhS01XNGdQMWxwVFVQX2xJYUs0ZG9IMnBKVTVRaUFnLXUtVTFYUTM1dmE5VnVhSEZMc2RaQ2FaM1BGQ1h5Z0dxZGgzYmx2T2pCTEFOUS1DYXdzd3pYaXhlMXhZM1I1QQ?oc=5",
+     "date": "2026-12-04"
+    },
+    {
+     "title": "Brandon Bass Jr. might be Florida State's best option to replace the injured Shon Abaev",
+     "source": "Chop Chat",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQaV9YTWZwUTAwMWRhR194RWNsblhab0x3Y1JxV1VlZ3Z2d3lWcXNSX3gtck9Dcm8zMnJjaDd2Q1NGaXVJRkFnVXJWOHRWdTE5VVZuQ3hyR2FnVG1jWTdKR0cwemlYczlHUGFGY2Jvek13UWpjUEJFQ2RyYkFyWTdKRHBrR09zUzdSMHBmTllSMHVfV181Xzg5SEZDeS05R1ZHbnlpemJrVnlHWEk?oc=5",
+     "date": "2026-12-01"
+    },
+    {
+     "title": "FSU veteran guard AJ Swinton returns from team suspension",
+     "source": "On3",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOV3JKemtacDVwc3Y4aVMtM0pwcDh3dUU4Y2VlRU1XRUdEZUNvRUNRdUY3WWJ4Y3NqVDNaN25nMWdXakczNk04VU81SFN0dUxaT2tsdTNndGlxbWZMTEpxdFh5RWpBOGxoMWpUblNSbnFpbFRrbEtzWWtmTmJTNUl1ZmNjXzZpRVlnUWxYT0pSZlNDdGNFT3VWS3dGWlhSRmZWekUxUm1nOEx6LXhUOGhOb3FKYw?oc=5",
+     "date": "2026-12-02"
+    }
+   ],
+   "roster": [
+    {
+     "name": "Sebastian Rancik",
+     "mpg": 29.8,
+     "value": 5.2
+    },
+    {
+     "name": "Kam Taylor",
+     "mpg": 27.7,
+     "value": 3.9
+    },
+    {
+     "name": "Anthony Robinson II",
+     "mpg": 27.2,
+     "value": 3.0
+    },
+    {
+     "name": "Shon Abaev",
+     "mpg": 26.9,
+     "value": 2.2
+    },
+    {
+     "name": "Elise Assui",
+     "mpg": 19.9,
+     "value": 1.2
+    },
+    {
+     "name": "Marcis Ponder",
+     "mpg": 19.6,
+     "value": 1.6
+    },
+    {
+     "name": "Brandon Bass Jr.",
+     "mpg": 16.4,
+     "value": 1.7
+    },
+    {
+     "name": "Alex Steen",
+     "mpg": 16.0,
+     "value": 2.2
+    },
+    {
+     "name": "Cooper Schwieger",
+     "mpg": 12.4,
+     "value": 0.6
+    }
+   ]
+  },
+  "Georgia Tech": {
+   "name": "Georgia Tech",
+   "items": [],
+   "headlines": [],
+   "roster": [
+    {
+     "name": "Tylis Jordan",
+     "mpg": 30.8,
+     "value": 2.5
+    },
+    {
+     "name": "Kam Craft",
+     "mpg": 28.1,
+     "value": 2.2
+    },
+    {
+     "name": "Colby Garland",
+     "mpg": 25.5,
+     "value": 4.0
+    },
+    {
+     "name": "Jackson Fields",
+     "mpg": 25.3,
+     "value": 1.3
+    },
+    {
+     "name": "Victor Valdes",
+     "mpg": 18.9,
+     "value": 2.2
+    },
+    {
+     "name": "Nasir Whitlock",
+     "mpg": 18.4,
+     "value": 2.2
+    },
+    {
+     "name": "Cole Kirouac",
+     "mpg": 13.9,
+     "value": 0.2
+    },
+    {
+     "name": "Courtland Muldrew",
+     "mpg": 12.0,
+     "value": 0.9
+    },
+    {
+     "name": "Kayden Allen",
+     "mpg": 11.4,
+     "value": 0.9
+    }
+   ]
+  },
+  "Gonzaga": {
+   "name": "Gonzaga",
+   "items": [
+    {
+     "team": "Gonzaga",
+     "tag": "NEWS",
+     "text": "Gonzaga's Isiah Harwell to miss Eastern Oregon game, listed day-to-day with lower back injury",
+     "source": "The Spokesman-Review",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQLXVkLTFBSk94YVVMNWFWcFVNZkdPZWdQYmxTMGp6cTRJVDVsdlV1Z3Z3b015MFpuTWhzRDNUREtJTTB3cFFVQ0c5T3RNcERwdUdlV0FybHhVY2VEUEx1a0NOM1FteVQ0TnlJVWtzTHJDaEY3cUZjNkVWQzlFRUFSZkJQRWRmbjBQUTJTSUYwTk83VU1kQXJsNnZfdHhHdw?oc=5",
+     "date": "2026-12-03"
+    }
+   ],
+   "headlines": [
+    {
+     "title": "Gonzaga's Isiah Harwell to miss Eastern Oregon game, listed day-to-day with lower back injury",
+     "source": "The Spokesman-Review",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQLXVkLTFBSk94YVVMNWFWcFVNZkdPZWdQYmxTMGp6cTRJVDVsdlV1Z3Z3b015MFpuTWhzRDNUREtJTTB3cFFVQ0c5T3RNcERwdUdlV0FybHhVY2VEUEx1a0NOM1FteVQ0TnlJVWtzTHJDaEY3cUZjNkVWQzlFRUFSZkJQRWRmbjBQUTJTSUYwTk83VU1kQXJsNnZfdHhHdw?oc=5",
+     "date": "2026-12-03"
+    }
+   ],
+   "roster": [
+    {
+     "name": "Davis Fogle",
+     "mpg": 31.2,
+     "value": 3.4
+    },
+    {
+     "name": "Braden Huff",
+     "mpg": 28.6,
+     "value": 4.4
+    },
+    {
+     "name": "Isiah Harwell",
+     "mpg": 26.6,
+     "value": 1.2
+    },
+    {
+     "name": "Izan Almansa",
+     "mpg": 25.7,
+     "value": 1.7
+    },
+    {
+     "name": "Xaivian Lee",
+     "mpg": 23.9,
+     "value": 3.2
+    },
+    {
+     "name": "Massamba Diop",
+     "mpg": 22.0,
+     "value": 1.9
+    },
+    {
+     "name": "Chauncey Wiggins",
+     "mpg": 21.3,
+     "value": 3.4
+    },
+    {
+     "name": "Javon Bennett",
+     "mpg": 16.5,
+     "value": 2.7
+    },
+    {
+     "name": "Nathan De Sousa",
+     "mpg": 15.9,
+     "value": 1.6
+    }
+   ]
+  },
+  "Hofstra": {
+   "name": "Hofstra",
+   "items": [],
+   "headlines": [],
+   "roster": [
+    {
+     "name": "Justin Moore",
+     "mpg": 30.2,
+     "value": 2.1
+    },
+    {
+     "name": "Nick Jefferson",
+     "mpg": 30.2,
+     "value": 1.1
+    },
+    {
+     "name": "Joshua DeCady",
+     "mpg": 30.0,
+     "value": 0.7
+    },
+    {
+     "name": "Tanner Thomas",
+     "mpg": 28.0,
+     "value": 0.7
+    },
+    {
+     "name": "Trey Boyd III",
+     "mpg": 18.7,
+     "value": 0.5
+    },
+    {
+     "name": "Spence Wewe",
+     "mpg": 16.8,
+     "value": 0.3
+    },
+    {
+     "name": "Imanuel Zorgvol",
+     "mpg": 16.6,
+     "value": 1.9
+    },
+    {
+     "name": "Carlos Lopez",
+     "mpg": 15.8,
+     "value": 0.5
+    },
+    {
+     "name": "Deywilk Tavarez",
+     "mpg": 14.1,
+     "value": 1.1
+    }
+   ]
+  },
+  "Houston": {
+   "name": "Houston",
+   "items": [
+    {
+     "team": "Houston",
+     "tag": "NEWS",
+     "text": "UH forward Chase McCarty to return for Cougars against Texas State",
+     "source": "Houston Chronicle",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQM2RSY3BVanZiY3lNM0c3cGYybGV1Q19mNDEzOFlLaDMwTU5qWlJ4aFpFZm5KcVczWjE0Vlp2LWpTU2hKcVY5aExNTEdYZGhtZmNfV3ZwSXRoZm5rbmFQX0lVc2JHMFdrYzZwMWFBemkxekp5a2FYUEtZaTktVWpyMUQtcXh1bkVTZWMwd3VTOFVWZUljZUNOT1d1UXdQWnppYUt1amgzbTZ0Vlk?oc=5",
+     "date": "2026-12-05"
+    }
+   ],
+   "headlines": [
+    {
+     "title": "UH forward Chase McCarty to return for Cougars against Texas State",
+     "source": "Houston Chronicle",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQM2RSY3BVanZiY3lNM0c3cGYybGV1Q19mNDEzOFlLaDMwTU5qWlJ4aFpFZm5KcVczWjE0Vlp2LWpTU2hKcVY5aExNTEdYZGhtZmNfV3ZwSXRoZm5rbmFQX0lVc2JHMFdrYzZwMWFBemkxekp5a2FYUEtZaTktVWpyMUQtcXh1bkVTZWMwd3VTOFVWZUljZUNOT1d1UXdQWnppYUt1amgzbTZ0Vlk?oc=5",
+     "date": "2026-12-05"
+    }
+   ],
+   "roster": [
+    {
+     "name": "Dedan Thomas Jr.",
+     "mpg": 30.7,
+     "value": 5.3
+    },
+    {
+     "name": "Mercy Miller",
+     "mpg": 27.8,
+     "value": 4.3
+    },
+    {
+     "name": "Joseph Tugler",
+     "mpg": 25.4,
+     "value": 2.0
+    },
+    {
+     "name": "Delrecco Gillespie",
+     "mpg": 24.2,
+     "value": 3.6
+    },
+    {
+     "name": "Chase McCarty",
+     "mpg": 22.3,
+     "value": 1.8
+    },
+    {
+     "name": "Chendall Weaver",
+     "mpg": 18.8,
+     "value": 3.0
+    },
+    {
+     "name": "Corey Hadnot II",
+     "mpg": 17.0,
+     "value": 3.5
+    },
+    {
+     "name": "Arafan Diane",
+     "mpg": 13.9,
+     "value": 1.0
+    },
+    {
+     "name": "Braden East",
+     "mpg": 13.6,
+     "value": 1.9
+    }
+   ]
+  },
+  "Indiana": {
+   "name": "Indiana",
+   "items": [
+    {
+     "team": "Indiana",
+     "tag": "NEWS",
+     "text": "Ben McCollum Previews Iowa Basketball's Showdown With Indiana, Provides Injury Updates",
+     "source": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOcHFmR2JoMFkxZkp0WWFnTHdkeFFYUzI5N0t3OUhYcGpKbWwwZzNoY3h2dGZUdjIxQjlwbEt0QTNPanhxbThZVlBGbTZUUVY4TEhUdzdJdEtfS1ZDR3BCbHVXSXJ5UFNrNktpSzZpbmRKM0J4aDA1VFhIQ3EtanM3b0QwSzFnOVNxZ0NYVjRfTDR6dWJTSHFZWUtxV2JHay1IVkV0TWFaQkFhUV9Cckp4bA?oc=5",
+     "date": "2026-12-04"
+    }
+   ],
+   "headlines": [
+    {
+     "title": "Ben McCollum Previews Iowa Basketball's Showdown With Indiana, Provides Injury Updates",
+     "source": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOcHFmR2JoMFkxZkp0WWFnTHdkeFFYUzI5N0t3OUhYcGpKbWwwZzNoY3h2dGZUdjIxQjlwbEt0QTNPanhxbThZVlBGbTZUUVY4TEhUdzdJdEtfS1ZDR3BCbHVXSXJ5UFNrNktpSzZpbmRKM0J4aDA1VFhIQ3EtanM3b0QwSzFnOVNxZ0NYVjRfTDR6dWJTSHFZWUtxV2JHay1IVkV0TWFaQkFhUV9Cckp4bA?oc=5",
+     "date": "2026-12-04"
+    }
+   ],
+   "roster": [
+    {
+     "name": "Darren Harris",
+     "mpg": 27.4,
+     "value": 3.3
+    },
+    {
+     "name": "Aiden Sherrell",
+     "mpg": 26.8,
+     "value": 3.9
+    },
+    {
+     "name": "Jaeden Mustaf",
+     "mpg": 26.4,
+     "value": 2.6
+    },
+    {
+     "name": "Markus Burton",
+     "mpg": 26.3,
+     "value": 4.3
+    },
+    {
+     "name": "Bryce Lindsay",
+     "mpg": 24.4,
+     "value": 3.3
+    },
+    {
+     "name": "Samet Yigitoglu",
+     "mpg": 20.6,
+     "value": 2.8
+    },
+    {
+     "name": "Sam Alexis",
+     "mpg": 17.5,
+     "value": 2.3
+    },
+    {
+     "name": "Trevor Manhertz",
+     "mpg": 11.9,
+     "value": 1.2
+    },
+    {
+     "name": "Trent Sisley",
+     "mpg": 10.0,
+     "value": 0.4
+    }
+   ]
+  },
+  "Iowa": {
+   "name": "Iowa",
+   "items": [
+    {
+     "team": "Iowa",
+     "tag": "NEWS",
+     "text": "Trevin Jirak injury update after Iowa basketball's victory at Purdue",
+     "source": "Hawk Central",
+     "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPQUh0WjVNSnhORjFHdDNmVTNROGpJSm9DNGVOUHM1SklYS3h6ZTR0OFo1ZXR3VTRZMExtSi11aTRSZjBheklkbXR0aC04WTVmV3BQc283b3cyaW5QWEw2UmxLVk9mZEYwdjg5NXhSa0JybXRObHNnNERhYUR1MGo2a1hreUVXd21VLS1YTjc1SHRZZ21vcjJvWlpHZU1pYmRoU2Y0d3N5S281Sjh1d0xJQTFfOVNaNDAtSEcySEc4aDZKMk9qTDBjQzlhd2RucGRYdndueGhlYTdGdkg3UEdvVnpOOHlaRWNTUzYxUw?oc=5",
+     "date": "2026-12-02"
+    },
+    {
+     "team": "Iowa",
+     "tag": "NEWS",
+     "text": "Injury updates on Iowa basketball's Trevin Jirak, Drew McKeever",
+     "source": "The Des Moines Register",
+     "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQNlNOcmdPLVMyZGZKeDBuSHVwemhTNlVUcTkwZlNwTzNDLXNUVnVNaUZiLU1xVWVfTFZoQWVVaUNCNWVzbTFfRlFVUFF6NkpqU3Njc0JxLVNpTzMxTVBlVmtRdDduSVN1VjRfOWN6MkViZ2ZnOVRqc0xuN3V2Mk5Zc21MZUpyMklwWGRnb1p1RU1LbWRaZ1QwZEdkVUx5dzlWaGNZcUd1R1lVOEFIbWtlcDh6bFRwREpfM3I3VTEycW1xS3VrZkVXckxub2VLemp3Z29BMERuX2xscTBSaHd5RXlEVV9aQ1h1Z1RGeXIxQjRRM2JHUV93?oc=5",
+     "date": "2026-12-04"
+    }
+   ],
+   "headlines": [
+    {
+     "title": "Trevin Jirak injury update after Iowa basketball's victory at Purdue",
+     "source": "Hawk Central",
+     "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPQUh0WjVNSnhORjFHdDNmVTNROGpJSm9DNGVOUHM1SklYS3h6ZTR0OFo1ZXR3VTRZMExtSi11aTRSZjBheklkbXR0aC04WTVmV3BQc283b3cyaW5QWEw2UmxLVk9mZEYwdjg5NXhSa0JybXRObHNnNERhYUR1MGo2a1hreUVXd21VLS1YTjc1SHRZZ21vcjJvWlpHZU1pYmRoU2Y0d3N5S281Sjh1d0xJQTFfOVNaNDAtSEcySEc4aDZKMk9qTDBjQzlhd2RucGRYdndueGhlYTdGdkg3UEdvVnpOOHlaRWNTUzYxUw?oc=5",
+     "date": "2026-12-02"
+    },
+    {
+     "title": "Injury updates on Iowa basketball's Trevin Jirak, Drew McKeever",
+     "source": "The Des Moines Register",
+     "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQNlNOcmdPLVMyZGZKeDBuSHVwemhTNlVUcTkwZlNwTzNDLXNUVnVNaUZiLU1xVWVfTFZoQWVVaUNCNWVzbTFfRlFVUFF6NkpqU3Njc0JxLVNpTzMxTVBlVmtRdDduSVN1VjRfOWN6MkViZ2ZnOVRqc0xuN3V2Mk5Zc21MZUpyMklwWGRnb1p1RU1LbWRaZ1QwZEdkVUx5dzlWaGNZcUd1R1lVOEFIbWtlcDh6bFRwREpfM3I3VTEycW1xS3VrZkVXckxub2VLemp3Z29BMERuX2xscTBSaHd5RXlEVV9aQ1h1Z1RGeXIxQjRRM2JHUV93?oc=5",
+     "date": "2026-12-04"
+    },
+    {
+     "title": "What’s the latest on Trevin Jirak after Iowa center suffered injury against Purdue?",
+     "source": "The Quad-City Times",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPNmhyY2hvT0pGWWM4d3BzY2xwQ19HZ1g3Q0J5Z0dWblZaeVNfNm8wZnVFTkJOZFhXdHhKWEVaV3Q3ajJzZENUcEtYQnlzcjhGdUhfNExNZHplM01zY0FmMmpqcEs5RUJPbW1rZUZjd0JQWlcydWZOaHBpcjBGTjVGdTgtVzJNb1VRc1hGZjRnbVV4UmxkLW1DTTBReGpaTGNTWkJGdmo3QQ?oc=5",
+     "date": "2026-12-02"
+    },
+    {
+     "title": "Iowa basketball vs. Purdue game day availability report released",
+     "source": "Hawk Central",
+     "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOYjRvdlVreHVySG0waEpVbGdmRzdrbUxlVXN4eWRrektRbUlobDBxazRZaEo4TzktZkpXUU5hcmNLUC05OFo3cm9pN3AyeUhqLXI1U1B4dkVYRXVqckdtVk9fWTRVb1IzQjN2T05Yd0p6eC05Wm1XMVM5THFxVmJ5NFBVSUlDVktFcWthNTJtbHVpNk1ndEM5bnR3anNOX1REcGpIekhXd3Z2OVcyRGVGUk5OYXpWbzZVVzF2ektLRUd6UUJCY2MzNTVqTUIxOTEwSWtMVzY3dXV1TzN4ZDVlNUJSd0lkUQ?oc=5",
+     "date": "2026-12-01"
+    }
+   ],
+   "roster": [
+    {
+     "name": "Cooper Koch",
+     "mpg": 33.2,
+     "value": 3.8
+    },
+    {
+     "name": "Isaia Howard",
+     "mpg": 27.6,
+     "value": 1.8
+    },
+    {
+     "name": "Tate Sage",
+     "mpg": 23.1,
+     "value": 2.3
+    },
+    {
+     "name": "Kael Combs",
+     "mpg": 21.6,
+     "value": 2.2
+    },
+    {
+     "name": "Trevin Jirak",
+     "mpg": 20.4,
+     "value": 2.6
+    },
+    {
+     "name": "Ty'Reek Coleman",
+     "mpg": 20.0,
+     "value": 2.4
+    },
+    {
+     "name": "Peyton McCollum",
+     "mpg": 18.5,
+     "value": 0.6
+    },
+    {
+     "name": "Jaidyn Coon",
+     "mpg": 11.8,
+     "value": 1.4
+    },
+    {
+     "name": "Andrew McKeever",
+     "mpg": 11.3,
+     "value": 1.2
+    }
+   ]
+  },
+  "Iowa State": {
+   "name": "Iowa State",
+   "items": [
+    {
+     "team": "Iowa State",
+     "tag": "NEWS",
+     "text": "Iowa State basketball guard Killyan Toure injury update, timetable",
+     "source": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQX1pRNTZMd2t2bHpfeFE3N0xJZDNPTHYyZ1Z5U0hfb04zbDN1QWlNeEw0M2dVMHEzTERsZEtRU29JZzNNY0lWMUU2SjBSVlhkOENDUGxsM1NHdm0tWkhfOEM5bzhPU24tSWVvM2I4bFRhLU5OcXBhbFhJWTlfUm1BVWhiU1VSdDlOM0RxUXdjbzRnMU9DSE16RW5UbFR4ZHBOelNsajM2ZS1lMFhv?oc=5",
+     "date": "2026-12-04"
+    },
+    {
+     "team": "Iowa State",
+     "tag": "NEWS",
+     "text": "Buchanan, Lipsey, Iowa State basketball fight to return to standard",
+     "source": "The Des Moines Register",
+     "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQaGVoWE4tMkd3QnJDTlhiQVhmWlJhX084WFlGSUlEcTBVcXFLU041aUpPVGhKbXp4S09rM3NqakpmVFVKMGNuMkxQMkpWalJOM0NmbTFzVVp5MjNUS3NHb2I2WXFWZ2NEZ3NCQS1BcUZBSmk2MndUSjJjUlFCTkh5NTUtcjRkd1hrRVlIdndoN2pkSENhdTV1b0UtbDB2Z0o1UXpWNng2X1FHdEEtQ3BsWnFweUJpOEpEU3YxOXdWMHJzMWNNMDlycDVoelVYVzJJcW5LR2xlUHI3dzMzME1BeDVCeU9MdXE1eGhUWFJ6WlpKMGF5Y0F2NzRzUlRBcGhhalRVM294OA?oc=5",
+     "date": "2026-12-04"
+    }
+   ],
+   "headlines": [
+    {
+     "title": "Iowa State basketball guard Killyan Toure injury update, timetable",
+     "source": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQX1pRNTZMd2t2bHpfeFE3N0xJZDNPTHYyZ1Z5U0hfb04zbDN1QWlNeEw0M2dVMHEzTERsZEtRU29JZzNNY0lWMUU2SjBSVlhkOENDUGxsM1NHdm0tWkhfOEM5bzhPU24tSWVvM2I4bFRhLU5OcXBhbFhJWTlfUm1BVWhiU1VSdDlOM0RxUXdjbzRnMU9DSE16RW5UbFR4ZHBOelNsajM2ZS1lMFhv?oc=5",
+     "date": "2026-12-04"
+    },
+    {
+     "title": "Buchanan, Lipsey, Iowa State basketball fight to return to standard",
+     "source": "The Des Moines Register",
+     "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQaGVoWE4tMkd3QnJDTlhiQVhmWlJhX084WFlGSUlEcTBVcXFLU041aUpPVGhKbXp4S09rM3NqakpmVFVKMGNuMkxQMkpWalJOM0NmbTFzVVp5MjNUS3NHb2I2WXFWZ2NEZ3NCQS1BcUZBSmk2MndUSjJjUlFCTkh5NTUtcjRkd1hrRVlIdndoN2pkSENhdTV1b0UtbDB2Z0o1UXpWNng2X1FHdEEtQ3BsWnFweUJpOEpEU3YxOXdWMHJzMWNNMDlycDVoelVYVzJJcW5LR2xlUHI3dzMzME1BeDVCeU9MdXE1eGhUWFJ6WlpKMGF5Y0F2NzRzUlRBcGhhalRVM294OA?oc=5",
+     "date": "2026-12-04"
+    }
+   ],
+   "roster": [
+    {
+     "name": "Ryan Prather Jr.",
+     "mpg": 30.6,
+     "value": 4.9
+    },
+    {
+     "name": "Tamin Lipsey",
+     "mpg": 29.5,
+     "value": 1.8
+    },
+    {
+     "name": "Tre Singleton",
+     "mpg": 29.2,
+     "value": 3.4
+    },
+    {
+     "name": "Jamarion Batemon",
+     "mpg": 23.5,
+     "value": 1.2
+    },
+    {
+     "name": "Blake Buchanan",
+     "mpg": 19.0,
+     "value": 1.5
+    },
+    {
+     "name": "Jaquan Johnson",
+     "mpg": 18.6,
+     "value": 2.3
+    },
+    {
+     "name": "Dominykas Pleta",
+     "mpg": 18.6,
+     "value": 1.6
+    },
+    {
+     "name": "Taj Manning",
+     "mpg": 15.0,
+     "value": 0.8
+    },
+    {
+     "name": "Leon Bond III",
+     "mpg": 12.6,
+     "value": 1.1
+    }
+   ]
+  },
+  "Kansas": {
+   "name": "Kansas",
+   "items": [
+    {
+     "team": "Kansas",
+     "tag": "NEWS",
+     "text": "Kansas guard Dennis Parker Jr. is out for the season after tearing a knee ligament in practice",
+     "source": "The Winchester Star",
+     "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxQbEtMNWZfWVk2ZjJ2LUFSWXJjUnlTcUViajJ4MVdjaGN2VWJfT0ExMV9QZ0kzNFQtVExsRTRvTllxbzl1RjFxVk9ybThIQWRRUjFIZVI2RDVZU1dVSU9WMEFIQk5maDk3ODlUVUFpY0xqWlRZLXNFR2lvWWZPYzQ1bU1PLUpHSFZBQm1ldE05ZjB4bW11cHlxSWJaaU4zNXhyUnJsaEFzQ3ExTTJfUjg0Ynl6UkZkTThrMWdVOF9SeGlrSE1GRHFDR3I3MzcwdS1QS0NPeVg3RHpMelF1YUh5eXotRDA1NVB4VTN4N1VId3dpYmwzXzJQaXQtN051MGd0ZGZxamRGTGxXX0l6b0Q1YzlYZmhTTUpJM3Nnb05IaUg?oc=5",
+     "date": "2026-12-05"
+    },
+    {
+     "team": "Kansas",
+     "tag": "NEWS",
+     "text": "Tyran Stokes Injury Update: Kansas Freshman to Sit vs. Northern Iowa",
+     "source": "Sports Illustrated",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOY3B2YWgzTzltdHlZT05mcWFmSVRVSUh4U05udHFPVEhCSzJFVzBRNU5hZ0RvaERzX3NyWGUyNkUwTUlVVlQ0dVZ6WUhVR1R1VzVOWmRnZXI4blVaUzdkTnpFVjBPMndpNmJESG5sRzRSOHFzNGZiZHdLV0J6TC1fb2FDN2hGaVBuLURjclBvX2wxeGM0bzdwNWNTdEt3RHpFUTR3TVVHYVFGQU9WY01DVA?oc=5",
+     "date": "2026-11-30"
+    }
+   ],
+   "headlines": [
+    {
+     "title": "Kansas guard Dennis Parker Jr. is out for the season after tearing a knee ligament in practice",
+     "source": "The Winchester Star",
+     "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxQbEtMNWZfWVk2ZjJ2LUFSWXJjUnlTcUViajJ4MVdjaGN2VWJfT0ExMV9QZ0kzNFQtVExsRTRvTllxbzl1RjFxVk9ybThIQWRRUjFIZVI2RDVZU1dVSU9WMEFIQk5maDk3ODlUVUFpY0xqWlRZLXNFR2lvWWZPYzQ1bU1PLUpHSFZBQm1ldE05ZjB4bW11cHlxSWJaaU4zNXhyUnJsaEFzQ3ExTTJfUjg0Ynl6UkZkTThrMWdVOF9SeGlrSE1GRHFDR3I3MzcwdS1QS0NPeVg3RHpMelF1YUh5eXotRDA1NVB4VTN4N1VId3dpYmwzXzJQaXQtN051MGd0ZGZxamRGTGxXX0l6b0Q1YzlYZmhTTUpJM3Nnb05IaUg?oc=5",
+     "date": "2026-12-05"
+    },
+    {
+     "title": "Tyran Stokes Injury Update: Kansas Freshman to Sit vs. Northern Iowa",
+     "source": "Sports Illustrated",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOY3B2YWgzTzltdHlZT05mcWFmSVRVSUh4U05udHFPVEhCSzJFVzBRNU5hZ0RvaERzX3NyWGUyNkUwTUlVVlQ0dVZ6WUhVR1R1VzVOWmRnZXI4blVaUzdkTnpFVjBPMndpNmJESG5sRzRSOHFzNGZiZHdLV0J6TC1fb2FDN2hGaVBuLURjclBvX2wxeGM0bzdwNWNTdEt3RHpFUTR3TVVHYVFGQU9WY01DVA?oc=5",
+     "date": "2026-11-30"
+    },
+    {
+     "title": "Keanu Dawes scores 22 in place of injured Tyran Stokes, leading No. 10 Kansas to 80-57 win over UNI",
+     "source": "The Killeen Daily Herald",
+     "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQQXdadTZYSW1ud1ZUNEwtamRfVFBnT0hiMEdEY0xxWkNNa19DSk9kdGUybTBTTVBBSkY0SS1aRVBvUmllb1k0Sms0ZkMtelR3clJ5ZTBtSWgwaVB1ZnBveFhWRE15OXZPc2EtTm5mSlMzSVRjblRhakNVaWt0SnNzODl1QzNJWGFBTU8yLUJPbVI5ODVKUGJ1aWtfYm5JN3hVVHRpblFoVzZpTG1wbjltY0hHWWFMSmtEZWFUX1p3U015b3kxaTkwRlJnYmx5RWtRSm40eU1KUEtySXJHVkVJUDhJbUsxUEc2UWtNUElFZ0ZLODYzQkE?oc=5",
+     "date": "2026-12-02"
+    }
+   ],
+   "roster": [
+    {
+     "name": "Tre White",
+     "mpg": 28.3,
+     "value": 4.0
+    },
+    {
+     "name": "Leroy Blyden Jr.",
+     "mpg": 27.6,
+     "value": 3.9
+    },
+    {
+     "name": "Tyran Stokes",
+     "mpg": 25.0,
+     "value": 1.6
+    },
+    {
+     "name": "Trey Kaufman-Renn",
+     "mpg": 25.0,
+     "value": 3.8
+    },
+    {
+     "name": "Taylen Kinney",
+     "mpg": 24.6,
+     "value": 0.4
+    },
+    {
+     "name": "Melvin Council Jr.",
+     "mpg": 21.5,
+     "value": 2.2
+    },
+    {
+     "name": "Keanu Dawes",
+     "mpg": 20.8,
+     "value": 2.7
+    },
+    {
+     "name": "Dennis Parker Jr.",
+     "mpg": 13.0,
+     "value": 1.9
+    },
+    {
+     "name": "Trent Perry",
+     "mpg": 12.3,
+     "value": 0.9
+    }
+   ]
+  },
+  "Kentucky": {
+   "name": "Kentucky",
+   "items": [
+    {
+     "team": "Kentucky",
+     "tag": "NEWS",
+     "text": "Positive Malachi Moreno injury update ahead of Kentucky vs. No. 2 Virginia",
+     "source": "A Sea Of Blue",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZVB2REU5MkFoTHhtWmdxZjdIdUI5ZzduUFpEZkFsTXY2QnBVcVdMMFNTaFgtVl8zZzVxNndLTTA2cVZqR0F2YWZvTWo3aldaV1k1VkpHOHNiM2hJVTN4YncwSDNJdDd0WVRPOXY3TmU1eUxKd0xXYzk3cGE2VmRqMGdqSDY5dS1kOUw0OTJWNjczSVJlbzAyUFhRRV9yVGo3UWRoZ0xtM1lTN1MtVDRFUWRsVQ?oc=5",
+     "date": "2026-11-30"
+    }
+   ],
+   "headlines": [
+    {
+     "title": "Positive Malachi Moreno injury update ahead of Kentucky vs. No. 2 Virginia",
+     "source": "A Sea Of Blue",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZVB2REU5MkFoTHhtWmdxZjdIdUI5ZzduUFpEZkFsTXY2QnBVcVdMMFNTaFgtVl8zZzVxNndLTTA2cVZqR0F2YWZvTWo3aldaV1k1VkpHOHNiM2hJVTN4YncwSDNJdDd0WVRPOXY3TmU1eUxKd0xXYzk3cGE2VmRqMGdqSDY5dS1kOUw0OTJWNjczSVJlbzAyUFhRRV9yVGo3UWRoZ0xtM1lTN1MtVDRFUWRsVQ?oc=5",
+     "date": "2026-11-30"
+    }
+   ],
+   "roster": [
+    {
+     "name": "Milan Momcilovic",
+     "mpg": 34.8,
+     "value": 5.2
+    },
+    {
+     "name": "Malachi Moreno",
+     "mpg": 28.7,
+     "value": 3.2
+    },
+    {
+     "name": "Alex Wilkins",
+     "mpg": 26.5,
+     "value": 2.3
+    },
+    {
+     "name": "Zoom Diallo",
+     "mpg": 25.4,
+     "value": 3.1
+    },
+    {
+     "name": "Mason Williams",
+     "mpg": 21.2,
+     "value": 1.7
+    },
+    {
+     "name": "Ousmane N'Diaye",
+     "mpg": 17.9,
+     "value": 0.3
+    },
+    {
+     "name": "Kam Williams",
+     "mpg": 16.0,
+     "value": 1.7
+    },
+    {
+     "name": "Braydon Hawthorne",
+     "mpg": 15.6,
+     "value": 0.4
+    },
+    {
+     "name": "Justin McBride",
+     "mpg": 11.1,
+     "value": 2.1
+    }
+   ]
+  },
+  "LSU": {
+   "name": "LSU",
+   "items": [],
+   "headlines": [],
+   "roster": [
+    {
+     "name": "Donovan Dent",
+     "mpg": 35.9,
+     "value": 4.0
+    },
+    {
+     "name": "Skyy Clark",
+     "mpg": 32.6,
+     "value": 3.0
+    },
+    {
+     "name": "Mo Dioubate",
+     "mpg": 25.1,
+     "value": 3.3
+    },
+    {
+     "name": "Saliou Niang",
+     "mpg": 24.9,
+     "value": 1.0
+    },
+    {
+     "name": "Abdi Bashir Jr.",
+     "mpg": 24.3,
+     "value": 2.8
+    },
+    {
+     "name": "Michael Ruzic",
+     "mpg": 23.6,
+     "value": 2.8
+    },
+    {
+     "name": "Divine Ugochukwu",
+     "mpg": 19.8,
+     "value": 1.5
+    },
+    {
+     "name": "Brice Dessert",
+     "mpg": 17.6,
+     "value": 1.2
+    },
+    {
+     "name": "RJ Luis Jr.",
+     "mpg": 15.0,
+     "value": 0.8
+    }
+   ]
+  },
+  "Le Moyne": {
+   "name": "Le Moyne",
+   "items": [],
+   "headlines": [],
+   "roster": [
+    {
+     "name": "Trevor Roe",
+     "mpg": 29.4,
+     "value": 1.5
+    },
+    {
+     "name": "Ty Francis",
+     "mpg": 26.6,
+     "value": 1.7
+    },
+    {
+     "name": "Jayden Teat",
+     "mpg": 25.4,
+     "value": 0.8
+    },
+    {
+     "name": "Leandro Gysel",
+     "mpg": 23.4,
+     "value": 0.2
+    },
+    {
+     "name": "Khalil Williams",
+     "mpg": 22.0,
+     "value": 1.4
+    },
+    {
+     "name": "Kole Williams",
+     "mpg": 17.9,
+     "value": 0.6
+    },
+    {
+     "name": "Damien King",
+     "mpg": 16.9,
+     "value": 0.7
+    },
+    {
+     "name": "Kaden Stuckey",
+     "mpg": 13.1,
+     "value": 0.3
+    },
+    {
+     "name": "Jeremy Clayville",
+     "mpg": 11.0,
+     "value": 0.4
+    }
+   ]
+  },
+  "Louisville": {
+   "name": "Louisville",
+   "items": [
+    {
+     "team": "Louisville",
+     "tag": "NEWS",
+     "text": "Louisville basketball loses Seth Trimble to ankle injury vs. Michigan",
+     "source": "Lexington Herald Leader",
+     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9MU3BSTHhUcU5FRXRJNzgzaU5MNl8zcnJRWld2T3FZcENRLVY3YWRzTHZHTDRuaDB4alVOVkhDRmRkSWJocDNQc2JzV012WUhfNm1scm4weHk1SnoxMkdEZmNCTQ?oc=5",
+     "date": "2026-12-05"
+    },
+    {
+     "team": "Louisville",
+     "tag": "NEWS",
+     "text": "De'Shayne Montgomery available for Louisville basketball vs. Michigan",
+     "source": "The Courier-Journal",
+     "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNOVhlcDBvV0ZyeVo3NkwwbThxRUQwZnJ5ZjZ2UTlFVWQwTEh4ZlhmOU5tSEJubHUxWS1FeFFfVV9fUnBxNVNMR0dkQW1EeDJuMHNQaUFLU3pfanNXX2gydEVaTmFwdWhBbkRFNHVkSERDNWVxNkxsdU1LQXVqUlQwc280QzMyRFJVUzk0ZVhsbTBnRV8wREduSXFVRzZtenJXSzNITFZiQlRyNDJzYlVPczdVN0loM0pmbXNQRnB0TUdzclpCQ3dHUE5udkVidUFvYWhGaGtid0xlcEZhTjhzSjJWY2dxcWR2aFdJ?oc=5",
+     "date": "2026-12-05"
+    }
+   ],
+   "headlines": [
+    {
+     "title": "Louisville basketball loses Seth Trimble to ankle injury vs. Michigan",
+     "source": "Lexington Herald Leader",
+     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9MU3BSTHhUcU5FRXRJNzgzaU5MNl8zcnJRWld2T3FZcENRLVY3YWRzTHZHTDRuaDB4alVOVkhDRmRkSWJocDNQc2JzV012WUhfNm1scm4weHk1SnoxMkdEZmNCTQ?oc=5",
+     "date": "2026-12-05"
+    },
+    {
+     "title": "De'Shayne Montgomery available for Louisville basketball vs. Michigan",
+     "source": "The Courier-Journal",
+     "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNOVhlcDBvV0ZyeVo3NkwwbThxRUQwZnJ5ZjZ2UTlFVWQwTEh4ZlhmOU5tSEJubHUxWS1FeFFfVV9fUnBxNVNMR0dkQW1EeDJuMHNQaUFLU3pfanNXX2gydEVaTmFwdWhBbkRFNHVkSERDNWVxNkxsdU1LQXVqUlQwc280QzMyRFJVUzk0ZVhsbTBnRV8wREduSXFVRzZtenJXSzNITFZiQlRyNDJzYlVPczdVN0loM0pmbXNQRnB0TUdzclpCQ3dHUE5udkVidUFvYWhGaGtid0xlcEZhTjhzSjJWY2dxcWR2aFdJ?oc=5",
+     "date": "2026-12-05"
+    },
+    {
+     "title": "No. 7 Louisville guard Seth Trimble injuries ankle and does not return in 91-74 loss to Michigan",
+     "source": "The Killeen Daily Herald",
+     "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPdjJhbGNzUWVkSHVzZzA2U0F3Z2YtM05jZWE0QzNuRzJCRERkeHYzUXlCWGYxTWlZMXdBdVlzdDE2ZW53T3RHUlBmZG5LMVRleHRya2lteTUzbGlrYlpHSEF0NUtyR0FqZFhSRzM1T3R2TDZMdFIxV1Zsa0N6dng2enBRdXdMbmU1amd2Y3gxLTY4OEQyVE9TcWhnWEVDekpGMER3RXJDbWJCdV9GNnIwWVV4S1VKVDNIWU5RRFdpSlR1VmZPR0hWSkZmejBLMGpjcnB0djdQbk9lQTF1ZXNyaGdleElrdXdMaW5xeEYwenJ0U2VWcmc?oc=5",
+     "date": "2026-12-05"
+    },
+    {
+     "title": "No. 7 Louisville guard Seth Trimble injuries ankle and does not return in 91-74 loss to Michigan",
+     "source": "AOL.com",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB0Q1NyTER0eFp0V2ZyY1NNWm9DUTBlVzdKOF9Rb0s1TXhyeGRZV2FiMTIwMV9rakxxMEJidkVsWDcxNE9BWno1S0J4cFE4Qm9JVDJBTDFpU3ZoYmVDTjY4WEtHSkhrQkxHa2dub0trQ0hoX0tfWnIxUUJn?oc=5",
+     "date": "2026-12-05"
+    }
+   ],
+   "roster": [
+    {
+     "name": "Jackson Shelstad",
+     "mpg": 33.1,
+     "value": 3.4
+    },
+    {
+     "name": "Adrian Wooley",
+     "mpg": 30.9,
+     "value": 3.3
+    },
+    {
+     "name": "Seth Trimble",
+     "mpg": 29.4,
+     "value": 4.0
+    },
+    {
+     "name": "Flory Bidunga",
+     "mpg": 27.7,
+     "value": 3.7
+    },
+    {
+     "name": "Alvaro Folgueiras",
+     "mpg": 26.1,
+     "value": 1.8
+    },
+    {
+     "name": "Karter Knox",
+     "mpg": 24.8,
+     "value": 3.3
+    },
+    {
+     "name": "Obinna Ekezie Jr.",
+     "mpg": 13.7,
+     "value": 0.6
+    },
+    {
+     "name": "Isaac Ellis",
+     "mpg": 13.5,
+     "value": 0.8
+    },
+    {
+     "name": "LJ Wells",
+     "mpg": 8.7,
+     "value": 1.8
+    }
+   ]
+  },
+  "Marquette": {
+   "name": "Marquette",
+   "items": [],
+   "headlines": [],
+   "roster": [
+    {
+     "name": "Royce Parham",
+     "mpg": 28.3,
+     "value": 3.3
+    },
+    {
+     "name": "Adrien Stevens",
+     "mpg": 27.8,
+     "value": 2.0
+    },
+    {
+     "name": "Nigel James Jr.",
+     "mpg": 24.8,
+     "value": 2.0
+    },
+    {
+     "name": "Sananda Fru",
+     "mpg": 24.7,
+     "value": 2.5
+    },
+    {
+     "name": "Nolan Minessale",
+     "mpg": 17.1,
+     "value": 2.8
+    },
+    {
+     "name": "Joshua Clark",
+     "mpg": 15.1,
+     "value": 1.4
+    },
+    {
+     "name": "Damarius Owens",
+     "mpg": 14.8,
+     "value": 1.2
+    },
+    {
+     "name": "Colin Porter",
+     "mpg": 12.6,
+     "value": 2.5
+    },
+    {
+     "name": "Michael Phillips II",
+     "mpg": 12.1,
+     "value": 0.8
+    }
+   ]
+  },
+  "Maryland": {
+   "name": "Maryland",
+   "items": [],
+   "headlines": [],
+   "roster": [
+    {
+     "name": "DJ Wagner",
+     "mpg": 28.2,
+     "value": 2.4
+    },
+    {
+     "name": "Pharrel Payne",
+     "mpg": 26.0,
+     "value": 4.7
+    },
+    {
+     "name": "Mike McNair Jr.",
+     "mpg": 23.7,
+     "value": 4.0
+    },
+    {
+     "name": "Kaden House",
+     "mpg": 23.2,
+     "value": 2.2
+    },
+    {
+     "name": "Tomislav Buljan",
+     "mpg": 21.1,
+     "value": 2.0
+    },
+    {
+     "name": "Andre Mills",
+     "mpg": 20.8,
+     "value": 2.4
+    },
+    {
+     "name": "Bishop Boswell",
+     "mpg": 18.8,
+     "value": 0.6
+    },
+    {
+     "name": "Baba Oladotun",
+     "mpg": 15.6,
+     "value": 0.6
+    },
+    {
+     "name": "Robert Jennings II",
+     "mpg": 11.2,
+     "value": 0.4
+    }
+   ]
+  },
+  "Massachusetts": {
+   "name": "Massachusetts",
+   "items": [],
+   "headlines": [],
+   "roster": [
+    {
+     "name": "Jordan Clayton",
+     "mpg": 32.6,
+     "value": 2.2
+    },
+    {
+     "name": "Dwayne Wimbley Jr.",
+     "mpg": 32.3,
+     "value": 0.7
+    },
+    {
+     "name": "Danny Carbuccia",
+     "mpg": 30.4,
+     "value": 0.6
+    },
+    {
+     "name": "Junjie Wang",
+     "mpg": 29.0,
+     "value": 1.6
+    },
+    {
+     "name": "Abdullah Ahmed",
+     "mpg": 19.6,
+     "value": 0.0
+    },
+    {
+     "name": "Jayden Ndjigue",
+     "mpg": 16.5,
+     "value": 1.4
+    },
+    {
+     "name": "Cheick Sylla",
+     "mpg": 10.6,
+     "value": 1.0
+    },
+    {
+     "name": "Noa Zemljić",
+     "mpg": 10.2,
+     "value": 0.6
+    },
+    {
+     "name": "Dimitri Clerc",
+     "mpg": 10.1,
+     "value": 0.2
+    }
+   ]
+  },
+  "Memphis": {
+   "name": "Memphis",
+   "items": [
+    {
+     "team": "Memphis",
+     "tag": "NEWS",
+     "text": "Memphis basketball Nemanja Popović injury update",
+     "source": "The Commercial Appeal",
+     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOdEJma214eHVlU2JGN0N2dzRWdlpwU0Q3VnFuVnpzc200c2tFOVRlY213UmpUdFY0V1NIZUNlOHpHSlNmTm9hMzFtQ1dySDY4VmltM2RRVm52S2JVZ01YSWZ3akxjM1lQaTd5RnhTSHhlM3F1cDZ5alJ4UFM2M093TEVCWGhiOUJxcUQzN0VUbTZJY1VTOXZZQ29tZnJ0d3k0aUxTZlllc292WnBlNmdCb2ZUMExfY183cWdsZDVObnhTcm1zMmNxand0M3FIelZ6WjhXNTI3ZEFBQnEwdGc?oc=5",
+     "date": "2026-12-05"
+    },
+    {
+     "team": "Memphis",
+     "tag": "NEWS",
+     "text": "Tigers’ Nemanaj Popovic suffers Achilles injury in loss to Baylor",
+     "source": "Daily Memphian",
+     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9iNi0wcm9ScXp5ZU0zck1Cb3N0MjJsd1JDX2NLRi1SY1pnM2ZIbWdQYmNnNEVXeUd2SDhBS3ZFNmJvOTZhWXlRZ3JDU3VYQ2R6?oc=5",
+     "date": "2026-12-05"
+    }
+   ],
+   "headlines": [
+    {
+     "title": "Memphis basketball Nemanja Popović injury update",
+     "source": "The Commercial Appeal",
+     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOdEJma214eHVlU2JGN0N2dzRWdlpwU0Q3VnFuVnpzc200c2tFOVRlY213UmpUdFY0V1NIZUNlOHpHSlNmTm9hMzFtQ1dySDY4VmltM2RRVm52S2JVZ01YSWZ3akxjM1lQaTd5RnhTSHhlM3F1cDZ5alJ4UFM2M093TEVCWGhiOUJxcUQzN0VUbTZJY1VTOXZZQ29tZnJ0d3k0aUxTZlllc292WnBlNmdCb2ZUMExfY183cWdsZDVObnhTcm1zMmNxand0M3FIelZ6WjhXNTI3ZEFBQnEwdGc?oc=5",
+     "date": "2026-12-05"
+    },
+    {
+     "title": "Tigers’ Nemanaj Popovic suffers Achilles injury in loss to Baylor",
+     "source": "Daily Memphian",
+     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9iNi0wcm9ScXp5ZU0zck1Cb3N0MjJsd1JDX2NLRi1SY1pnM2ZIbWdQYmNnNEVXeUd2SDhBS3ZFNmJvOTZhWXlRZ3JDU3VYQ2R6?oc=5",
+     "date": "2026-12-05"
+    },
+    {
+     "title": "Memphis basketball Luke Almodovar injury update for Jackson State game",
+     "source": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZ0ZzNHFrNDNkSHJpeWM3akhKRndlRVQzMF93Y2h3dWhyRW1fYy1ySXlWdWx4enhVMG9pcy1uM2tYWHlxMGlReTVMbWNlRjVqcF93VGJtdGJxblc0ZENBaFdoeVF2cVpTakJ4d3NPVnBySVNFUld6NVA4eVFZTmphOHNCdEdQY0Z3WlZtQ1lneUdhdFNoQnhPSlV5NXZVZXhYeFNteUZuamRtaTl2cE1YcTd4NA?oc=5",
+     "date": "2026-12-02"
+    },
+    {
+     "title": "Memphis Guard Almodovar Sits Out Jackson State",
+     "source": "Wisevoter",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPVWRUOFdsNWN1WXlFWDlsUWdRU19JSUdiM2lJUkRhWEdnSlhGRTRId3NOalAzQ2k3TThKaE1ydEtER2pHRWQtWC1VYXhuSFhxamhQNUxxU2dQeXczSjluRXhkeXRxY0kyMUxqLXNoNzBrdVdXZzVPUVpMUDI5UVk0Rl83NENmeTg5b2dEblN6Zm9XUQ?oc=5",
+     "date": "2026-12-02"
+    }
+   ],
+   "roster": [
+    {
+     "name": "Jayden Reid",
+     "mpg": 32.8,
+     "value": 4.7
+    },
+    {
+     "name": "Tylik Weeks",
+     "mpg": 29.6,
+     "value": 2.3
+    },
+    {
+     "name": "Rihards Vavers",
+     "mpg": 29.0,
+     "value": 2.8
+    },
+    {
+     "name": "Luke Almodovar",
+     "mpg": 25.4,
+     "value": 3.7
+    },
+    {
+     "name": "Nemanja Popovic",
+     "mpg": 20.7,
+     "value": 0.7
+    },
+    {
+     "name": "Julius Thedford",
+     "mpg": 19.0,
+     "value": 1.5
+    },
+    {
+     "name": "Corneilous Williams",
+     "mpg": 14.7,
+     "value": 1.9
+    },
+    {
+     "name": "Brandin Cummings",
+     "mpg": 12.9,
+     "value": 1.5
+    },
+    {
+     "name": "Josh Holloway",
+     "mpg": 11.6,
+     "value": 0.3
+    }
+   ]
+  },
+  "Miami": {
+   "name": "Miami",
+   "items": [
+    {
+     "team": "Miami",
+     "tag": "NEWS",
+     "text": "Nate Oats reveals Alabama basketball freshman suffered injury vs Miami",
+     "source": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNMzdmdTJkR3daYnRnR1VOVTZfa2VvQ0gtRUhOZnh2NUFERzg0MGxTOFBxN2owUGY1WjMya1ZmcWRMLXZtd0x2dnhmbW43LWJPS2pwN1JQZnN4bWl3eGZsQXVGbHhhVDJiTWRuc203Q0M0LTV3M3Rqakg5cTc4NzVFemJRTkZTZ1pVNjdQQlMzbFhwa0xRYVpIcENfVWpWdmUwSXV5YVJOckplOWlZMHc?oc=5",
+     "date": "2026-12-03"
+    },
+    {
+     "team": "Miami",
+     "tag": "NEWS",
+     "text": "Alabama basketball's attempt to draw even with Miami could be complicated with 2 key injuries",
+     "source": "Bama Hammer",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPU0NHUlNkOWV0SnAtbWl5c0x5N1p1czdOQlpKYXE3eFB5RmVRbXNkWmJ6d2lVTHJ4OTRMZV80dUJLczFTU2lzeGRHXzZqSEF4SzVja3pGdmIwdVFzYkVRVjYySnpfS1YzclRZMFl0dW54QXY5NHNuWHlvaTNZUUFTcXVVQlVnR05CbDNaQXpUODgzWTlGWFdUVXFmellRcDBSdWlBQ0JZUk54QXhtQ2pweXluaHllSUU?oc=5",
+     "date": "2026-12-01"
+    }
+   ],
+   "headlines": [
+    {
+     "title": "Nate Oats reveals Alabama basketball freshman suffered injury vs Miami",
+     "source": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNMzdmdTJkR3daYnRnR1VOVTZfa2VvQ0gtRUhOZnh2NUFERzg0MGxTOFBxN2owUGY1WjMya1ZmcWRMLXZtd0x2dnhmbW43LWJPS2pwN1JQZnN4bWl3eGZsQXVGbHhhVDJiTWRuc203Q0M0LTV3M3Rqakg5cTc4NzVFemJRTkZTZ1pVNjdQQlMzbFhwa0xRYVpIcENfVWpWdmUwSXV5YVJOckplOWlZMHc?oc=5",
+     "date": "2026-12-03"
+    },
+    {
+     "title": "Alabama basketball's attempt to draw even with Miami could be complicated with 2 key injuries",
+     "source": "Bama Hammer",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPU0NHUlNkOWV0SnAtbWl5c0x5N1p1czdOQlpKYXE3eFB5RmVRbXNkWmJ6d2lVTHJ4OTRMZV80dUJLczFTU2lzeGRHXzZqSEF4SzVja3pGdmIwdVFzYkVRVjYySnpfS1YzclRZMFl0dW54QXY5NHNuWHlvaTNZUUFTcXVVQlVnR05CbDNaQXpUODgzWTlGWFdUVXFmellRcDBSdWlBQ0JZUk54QXhtQ2pweXluaHllSUU?oc=5",
+     "date": "2026-12-01"
+    },
+    {
+     "title": "Alabama basketball F Brandon Garrison injury update for Miami rematch",
+     "source": "Sun Herald",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBVOE5McTd4QW5UWWlIMHJnb2dCdVhGQ1UtV2lFWmQ5b2hISVJOeVVvd2lwTjZKY1N2bXE1TG5rSVdQcHFWR0FGeHc0SXk3TUdZbWhyR3loVng0dW9fUDRwQTEyRm4?oc=5",
+     "date": "2026-12-01"
+    },
+    {
+     "title": "Injury updates on four Alabama basketball players before game at Miami",
+     "source": "On3",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPa2oxUzJyLUp4cjhGTGM3cUx6M010Z3l1WVljMlJyRlRDYy15UEZMZFR6QWsxQWVmTU43UlBaYmF2a3NvdE9ZaHIzNEpzSGRWMmpocnhWNENUZXVMTVRfZ3hsZnpYdFlxeHVMeXpDVWRaN3dub2p2YUMwVFpPaHhzM2N1N0tqZFNEM3RITUZndFVNQmZjcE5GaVJXNnY0LXhsbUhnNGlTNVpmamY4OW1iUDA3TWxkbC1wNHZDclJOdmU?oc=5",
+     "date": "2026-12-03"
+    },
+    {
+     "title": "Alabama basketball HC Nate Oats provides injury updates before rematch with Miami",
+     "source": "247Sports",
+     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOdlNFN2J5azFTSDdvc2d5cWhHT0FRWEtMbnNzTlgxbEtWSzlZTm5nRnBkb3JJUHRmb012OUdJU0l3MW9rZnJHeTFwbXo2c1laN3hDRGxXdTNpRTF3NlRkQ2xxenJlV2FMMS1KeHd0bmt3QjlVekJBQlBPbWYyV1YzYkpLSTVaMjZwZ0dkcnZScUpHTzdITXZkQ0RnTnIyaHdzcGRzcmNjRkZBOXd3NC1lVnRPT0pmb3JSR3E1QlpWWjRKMnZydVN4QnJfZE5LTkpyUklF?oc=5",
+     "date": "2026-12-01"
+    }
+   ],
+   "roster": [
+    {
+     "name": "Acaden Lewis",
+     "mpg": 31.5,
+     "value": 1.7
+    },
+    {
+     "name": "Shelton Henderson",
+     "mpg": 28.1,
+     "value": 3.7
+    },
+    {
+     "name": "Dante Allen",
+     "mpg": 25.8,
+     "value": 3.1
+    },
+    {
+     "name": "Caleb Gaskins",
+     "mpg": 25.0,
+     "value": 1.5
+    },
+    {
+     "name": "Malik Reneau",
+     "mpg": 20.4,
+     "value": 3.2
+    },
+    {
+     "name": "Somto Cyril",
+     "mpg": 19.5,
+     "value": 2.4
+    },
+    {
+     "name": "Nick Dorn",
+     "mpg": 17.3,
+     "value": 2.8
+    },
+    {
+     "name": "Robert Miller III",
+     "mpg": 15.7,
+     "value": 1.8
+    },
+    {
+     "name": "Brent Bland",
+     "mpg": 15.4,
+     "value": 2.1
+    }
+   ]
+  },
+  "Michigan": {
+   "name": "Michigan",
+   "items": [
+    {
+     "team": "Michigan",
+     "tag": "NEWS",
+     "text": "No. 7 Louisville guard Seth Trimble injuries ankle and does not return against Michigan",
+     "source": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNelYxT0JrM2ZGS2Y4c3g4Y2ZPTmdRbUFGeFgxSjFQbFFqRGhkc1FVMExpTXBGaUpnVkppa2sxRkVqNS1KV3lLM3JDMWNIcC1Bb1ZsemVGR2FRUDRyai1wdjI1VFB3c3FxWE81YTU0LXVCSGxOUXpacGw1VEVBd2MwajVhd0k1akd3Vzg5ZTlQdlpibkRUOGZkVnFhS094YW5V?oc=5",
+     "date": "2026-12-05"
+    },
+    {
+     "team": "Michigan",
+     "tag": "NEWS",
+     "text": "Louisville basketball loses Seth Trimble to ankle injury vs. Michigan",
+     "source": "Lexington Herald Leader",
+     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9MU3BSTHhUcU5FRXRJNzgzaU5MNl8zcnJRWld2T3FZcENRLVY3YWRzTHZHTDRuaDB4alVOVkhDRmRkSWJocDNQc2JzV012WUhfNm1scm4weHk1SnoxMkdEZmNCTQ?oc=5",
+     "date": "2026-12-05"
+    }
+   ],
+   "headlines": [
+    {
+     "title": "No. 7 Louisville guard Seth Trimble injuries ankle and does not return against Michigan",
+     "source": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNelYxT0JrM2ZGS2Y4c3g4Y2ZPTmdRbUFGeFgxSjFQbFFqRGhkc1FVMExpTXBGaUpnVkppa2sxRkVqNS1KV3lLM3JDMWNIcC1Bb1ZsemVGR2FRUDRyai1wdjI1VFB3c3FxWE81YTU0LXVCSGxOUXpacGw1VEVBd2MwajVhd0k1akd3Vzg5ZTlQdlpibkRUOGZkVnFhS094YW5V?oc=5",
+     "date": "2026-12-05"
+    },
+    {
+     "title": "Louisville basketball loses Seth Trimble to ankle injury vs. Michigan",
+     "source": "Lexington Herald Leader",
+     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9MU3BSTHhUcU5FRXRJNzgzaU5MNl8zcnJRWld2T3FZcENRLVY3YWRzTHZHTDRuaDB4alVOVkhDRmRkSWJocDNQc2JzV012WUhfNm1scm4weHk1SnoxMkdEZmNCTQ?oc=5",
+     "date": "2026-12-05"
+    },
+    {
+     "title": "De'Shayne Montgomery available for Louisville basketball vs. Michigan",
+     "source": "The Courier-Journal",
+     "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNOVhlcDBvV0ZyeVo3NkwwbThxRUQwZnJ5ZjZ2UTlFVWQwTEh4ZlhmOU5tSEJubHUxWS1FeFFfVV9fUnBxNVNMR0dkQW1EeDJuMHNQaUFLU3pfanNXX2gydEVaTmFwdWhBbkRFNHVkSERDNWVxNkxsdU1LQXVqUlQwc280QzMyRFJVUzk0ZVhsbTBnRV8wREduSXFVRzZtenJXSzNITFZiQlRyNDJzYlVPczdVN0loM0pmbXNQRnB0TUdzclpCQ3dHUE5udkVidUFvYWhGaGtid0xlcEZhTjhzSjJWY2dxcWR2aFdJ?oc=5",
+     "date": "2026-12-05"
+    },
+    {
+     "title": "No. 7 Louisville guard Seth Trimble injuries ankle and does not return in 91-74 loss to Michigan",
+     "source": "The Killeen Daily Herald",
+     "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOZTJHQjgyTFJWWlc4YkNjaW9LYnI0c0w1M245VmdhV053RkpMeVpJZUl1OGNyV2ZHMlFzaC1hQ1ZIakdDYmNWRkVQdVFnTzE5NXdfeHRZUEVyVmJfaERZVHhJNlVBeVZFMkJmZzZMcWh1M0FWT3laNTZ6RGVRVUFGSU5NNGl4RndjSUNoLXkxeDNxdG1vTGtRYnVGS0pyNEkxQ3FpQkRpUEhtU09SMVFTTG5FbWF2b3R0UTRqR3czQ1ZoVVhSVVg5WGpRMEtod0RLa00yNHBBaTFfWWhNZEFKTklXdFFvVXJsTVE0WVNzb24?oc=5",
+     "date": "2026-12-05"
+    }
+   ],
+   "roster": [
+    {
+     "name": "Trey McKenney",
+     "mpg": 30.3,
+     "value": 3.4
+    },
+    {
+     "name": "Elliot Cadeau",
+     "mpg": 29.3,
+     "value": 1.8
+    },
+    {
+     "name": "Roddy Gayle Jr.",
+     "mpg": 26.0,
+     "value": 1.7
+    },
+    {
+     "name": "J.P. Estrella",
+     "mpg": 25.8,
+     "value": 4.4
+    },
+    {
+     "name": "Moustapha Thiam",
+     "mpg": 23.2,
+     "value": 1.9
+    },
+    {
+     "name": "Quinn Costello",
+     "mpg": 21.8,
+     "value": 1.4
+    },
+    {
+     "name": "Ricky Liburd",
+     "mpg": 17.3,
+     "value": 0.3
+    },
+    {
+     "name": "Joseph Hartman",
+     "mpg": 14.2,
+     "value": 0.7
+    },
+    {
+     "name": "Kenny Noland",
+     "mpg": 11.2,
+     "value": 2.4
+    }
+   ]
+  },
+  "Michigan State": {
+   "name": "Michigan State",
+   "items": [
+    {
+     "team": "Michigan State",
+     "tag": "NEWS",
+     "text": "Tom Izzo said Michigan State basketball's Jesse McCulloch underwent an MRI for a left knee injury he suffered in the Spartans' win over Minnesota. See link below ⬇️ 📸 Nick King/Lansing State Journal",
+     "source": "Facebook",
+     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPZXVTUXVDQzJIbmxfS0F4ZVctd3daWDVWcmVBdGZfWEtRQl9CRjc3b29yVzNPb3YxckxmNWJFS3loaHB0NEZkUHZ2bnpnQjV4RFNkbms4MU95ODFSTWJYa09GYkpzOGkzRGx3VkxmY3ZwTFY0WFNXMlRLekFoUDNGTUZrWUd5RzFVakI2MmJKa0Q4YXRhRmotNDFDSDZpaUJnUGRsNExmYmhiWkNwSkhwdjZLTXg4T1p3Q1ZFalNmWEdaUDAyYVkyNkc4SDNSTTZpdEZBMk9OanBoZ20zR3Uw?oc=5",
+     "date": "2026-12-04"
+    },
+    {
+     "team": "Michigan State",
+     "tag": "NEWS",
+     "text": "Michigan State HC Tom Izzo provides injury update on Jesse McCulloch",
+     "source": "On3",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQOVp0NlVfNW92My1KVjh1Y19mam5FRjV4dzdmNnNQWTlzZGxLRnRSb1BpZ01Lakw1OVAtd3JETXJacWowQnNNTlp0MUwxSHdwY1pqSFpCUHMxc0I0NVpoNTZ4R3NkN0dvYTRwQ1BNbWlpU1kzcF92ZGF5Rkc4YWZmRnp5bmljLWxDZVo5ZElzZHBQRkxZN1ZQRjI2WHlLbHhGVFZvRXdUcXpOUkthbmZFS0pSdjU0LVJ0b2NIa3lrajlKZw?oc=5",
+     "date": "2026-12-04"
+    }
+   ],
+   "headlines": [
+    {
+     "title": "Tom Izzo said Michigan State basketball's Jesse McCulloch underwent an MRI for a left knee injury he suffered in the Spartans' win over Minnesota. See link below ⬇️ 📸 Nick King/Lansing State Journal",
+     "source": "Facebook",
+     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPZXVTUXVDQzJIbmxfS0F4ZVctd3daWDVWcmVBdGZfWEtRQl9CRjc3b29yVzNPb3YxckxmNWJFS3loaHB0NEZkUHZ2bnpnQjV4RFNkbms4MU95ODFSTWJYa09GYkpzOGkzRGx3VkxmY3ZwTFY0WFNXMlRLekFoUDNGTUZrWUd5RzFVakI2MmJKa0Q4YXRhRmotNDFDSDZpaUJnUGRsNExmYmhiWkNwSkhwdjZLTXg4T1p3Q1ZFalNmWEdaUDAyYVkyNkc4SDNSTTZpdEZBMk9OanBoZ20zR3Uw?oc=5",
+     "date": "2026-12-04"
+    },
+    {
+     "title": "Michigan State HC Tom Izzo provides injury update on Jesse McCulloch",
+     "source": "On3",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQOVp0NlVfNW92My1KVjh1Y19mam5FRjV4dzdmNnNQWTlzZGxLRnRSb1BpZ01Lakw1OVAtd3JETXJacWowQnNNTlp0MUwxSHdwY1pqSFpCUHMxc0I0NVpoNTZ4R3NkN0dvYTRwQ1BNbWlpU1kzcF92ZGF5Rkc4YWZmRnp5bmljLWxDZVo5ZElzZHBQRkxZN1ZQRjI2WHlLbHhGVFZvRXdUcXpOUkthbmZFS0pSdjU0LVJ0b2NIa3lrajlKZw?oc=5",
+     "date": "2026-12-04"
+    }
+   ],
+   "roster": [
+    {
+     "name": "Jeremy Fears Jr.",
+     "mpg": 29.0,
+     "value": 6.2
+    },
+    {
+     "name": "Jordan Scott",
+     "mpg": 26.3,
+     "value": 2.0
+    },
+    {
+     "name": "Coen Carr",
+     "mpg": 24.3,
+     "value": 2.3
+    },
+    {
+     "name": "Jasiah Jervis",
+     "mpg": 24.2,
+     "value": 1.0
+    },
+    {
+     "name": "Cam Ward",
+     "mpg": 18.5,
+     "value": 1.1
+    },
+    {
+     "name": "Kur Teng",
+     "mpg": 15.9,
+     "value": 2.1
+    },
+    {
+     "name": "Kaleb Glenn",
+     "mpg": 14.6,
+     "value": 0.7
+    },
+    {
+     "name": "Jesse McCulloch",
+     "mpg": 13.1,
+     "value": 0.8
+    },
+    {
+     "name": "Carlos Medlock Jr.",
+     "mpg": 12.8,
+     "value": 1.4
+    }
+   ]
+  },
+  "Mississippi State": {
+   "name": "Mississippi State",
+   "items": [
+    {
+     "team": "Mississippi State",
+     "tag": "NEWS",
+     "text": "Grace’s return ignites Bulldogs in SEC/ACC Challenge win",
+     "source": "Northeast Mississippi Daily Journal",
+     "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNZUlWejVkaEowaGEyMHBQOHlLeWNNODl1QTBpOXJBUV85QTBENDhNeTNva0dzcjhnWEw0bmtZSlFKOV9KbmdaNk1RR25xUG8wM0hfMDhZcmlWdnF4dmdoY3AwVGhpcFRZV2ozLV8wUjNyU3AzaGEzYnh4Y3VEU21yNnJsMEZENEg5U0lJOWRVVDI3SjF0WlRRUzFQMWZoR3hMUUlsVlJIeHJRcm13R1BCNXBIaWNyWFBxRndodVNfeEFwRWZOZVZVdEZndnRUa1dBM0d1U1pWSmhQcnhnc3AzaVRkaFVlRk9TWGxBN1dGSWhIMW53cWtJ?oc=5",
+     "date": "2026-12-03"
+    }
+   ],
+   "headlines": [
+    {
+     "title": "Grace’s return ignites Bulldogs in SEC/ACC Challenge win",
+     "source": "Northeast Mississippi Daily Journal",
+     "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNZUlWejVkaEowaGEyMHBQOHlLeWNNODl1QTBpOXJBUV85QTBENDhNeTNva0dzcjhnWEw0bmtZSlFKOV9KbmdaNk1RR25xUG8wM0hfMDhZcmlWdnF4dmdoY3AwVGhpcFRZV2ozLV8wUjNyU3AzaGEzYnh4Y3VEU21yNnJsMEZENEg5U0lJOWRVVDI3SjF0WlRRUzFQMWZoR3hMUUlsVlJIeHJRcm13R1BCNXBIaWNyWFBxRndodVNfeEFwRWZOZVZVdEZndnRUa1dBM0d1U1pWSmhQcnhnc3AzaVRkaFVlRk9TWGxBN1dGSWhIMW53cWtJ?oc=5",
+     "date": "2026-12-03"
+    }
+   ],
+   "roster": [
+    {
+     "name": "Josh Hubbard",
+     "mpg": 31.4,
+     "value": 4.4
+    },
+    {
+     "name": "Kimani Hamilton",
+     "mpg": 24.8,
+     "value": 2.5
+    },
+    {
+     "name": "RJ Johnson",
+     "mpg": 24.5,
+     "value": 2.6
+    },
+    {
+     "name": "King Grace",
+     "mpg": 20.9,
+     "value": 3.6
+    },
+    {
+     "name": "Thomas Bassong",
+     "mpg": 20.0,
+     "value": 1.5
+    },
+    {
+     "name": "Tajuan Simpkins",
+     "mpg": 19.4,
+     "value": 2.2
+    },
+    {
+     "name": "Tristan Reed",
+     "mpg": 17.5,
+     "value": 1.4
+    },
+    {
+     "name": "ND Okafor",
+     "mpg": 14.2,
+     "value": 0.8
+    },
+    {
+     "name": "Jalyn Collingwood",
+     "mpg": 10.6,
+     "value": 0.2
+    }
+   ]
+  },
+  "Missouri": {
+   "name": "Missouri",
+   "items": [],
+   "headlines": [],
+   "roster": [
+    {
+     "name": "Jason Crowe Jr.",
+     "mpg": 31.0,
+     "value": 3.6
+    },
+    {
+     "name": "Bryson Tiller",
+     "mpg": 27.1,
+     "value": 2.3
+    },
+    {
+     "name": "Toni Bryant",
+     "mpg": 27.1,
+     "value": 2.5
+    },
+    {
+     "name": "Trent Pierce",
+     "mpg": 26.1,
+     "value": 1.7
+    },
+    {
+     "name": "Kennard Davis Jr.",
+     "mpg": 26.1,
+     "value": 2.8
+    },
+    {
+     "name": "Mark Mitchell Jr.",
+     "mpg": 24.0,
+     "value": 4.5
+    },
+    {
+     "name": "Jamier Jones",
+     "mpg": 18.8,
+     "value": 3.0
+    },
+    {
+     "name": "Cord Stansberry",
+     "mpg": 8.2,
+     "value": 1.9
+    },
+    {
+     "name": "Aaron Rowe",
+     "mpg": 7.3,
+     "value": 0.3
+    }
+   ]
+  },
+  "Murray State": {
+   "name": "Murray State",
+   "items": [],
+   "headlines": [],
+   "roster": [
+    {
+     "name": "Roman Domon",
+     "mpg": 31.9,
+     "value": 4.1
+    },
+    {
+     "name": "Brigham Rogers",
+     "mpg": 24.6,
+     "value": 1.9
+    },
+    {
+     "name": "Brayden Shorter",
+     "mpg": 23.9,
+     "value": 2.6
+    },
+    {
+     "name": "Talis Soulhac",
+     "mpg": 21.9,
+     "value": 0.7
+    },
+    {
+     "name": "Lachlan Crate",
+     "mpg": 18.7,
+     "value": 0.9
+    },
+    {
+     "name": "Christian Jones",
+     "mpg": 17.8,
+     "value": 1.3
+    },
+    {
+     "name": "Ben Shtolzberg",
+     "mpg": 12.3,
+     "value": 1.0
+    },
+    {
+     "name": "Mathis Courbon",
+     "mpg": 12.3,
+     "value": 0.8
+    },
+    {
+     "name": "Jonas Boulefaa",
+     "mpg": 11.9,
+     "value": 1.2
+    }
+   ]
+  },
+  "NC State": {
+   "name": "NC State",
+   "items": [],
+   "headlines": [],
+   "roster": [
+    {
+     "name": "Paul McNeil Jr.",
+     "mpg": 32.8,
+     "value": 5.9
+    },
+    {
+     "name": "Preston Edmead",
+     "mpg": 31.0,
+     "value": 4.3
+    },
+    {
+     "name": "Ven-Allen Lubin",
+     "mpg": 29.2,
+     "value": 4.6
+    },
+    {
+     "name": "Christian Hammond",
+     "mpg": 25.2,
+     "value": 2.7
+    },
+    {
+     "name": "Darius Adams",
+     "mpg": 19.9,
+     "value": 1.1
+    },
+    {
+     "name": "Eemeli Yalaho",
+     "mpg": 18.1,
+     "value": 1.6
+    },
+    {
+     "name": "Kyle Evans",
+     "mpg": 16.4,
+     "value": 2.5
+    },
+    {
+     "name": "Zymicah Wilkins",
+     "mpg": 14.7,
+     "value": 2.0
+    },
+    {
+     "name": "R.J. Keene II",
+     "mpg": 9.2,
+     "value": 0.6
+    }
+   ]
+  },
+  "Nebraska": {
+   "name": "Nebraska",
+   "items": [
+    {
+     "team": "Nebraska",
+     "tag": "NEWS",
+     "text": "'It Gives Other Guys Opportunities': Nebraska HC Fred Hoiberg Discusses Lanier Injury and More",
+     "source": "Sports Illustrated",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNMmVxQ2JQSGxSUnJkNV9SUzZYTVFZUWlhWnp1M3lvNVM4NENMT2h0X0V4WWljcWhyYVdISnpzVjU0bG1vaThVTFgwOFJDUzhHRXlaR1dEdjhYckNUSFpxcWV1U2RhUWUza2R0UV9YOGV2VGF0eGdLSWo2eTZwS2dvYkpuVThvU0tDVWtGZThqSGNZRWxiSVNHcGp0R054QlR3bUZ1cF9SN1BldkdzV1k1RWQzV0lxc0djcHZ1cQ?oc=5",
+     "date": "2026-11-30"
+    }
+   ],
+   "headlines": [
+    {
+     "title": "'It Gives Other Guys Opportunities': Nebraska HC Fred Hoiberg Discusses Lanier Injury and More",
+     "source": "Sports Illustrated",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNMmVxQ2JQSGxSUnJkNV9SUzZYTVFZUWlhWnp1M3lvNVM4NENMT2h0X0V4WWljcWhyYVdISnpzVjU0bG1vaThVTFgwOFJDUzhHRXlaR1dEdjhYckNUSFpxcWV1U2RhUWUza2R0UV9YOGV2VGF0eGdLSWo2eTZwS2dvYkpuVThvU0tDVWtGZThqSGNZRWxiSVNHcGp0R054QlR3bUZ1cF9SN1BldkdzV1k1RWQzV0lxc0djcHZ1cQ?oc=5",
+     "date": "2026-11-30"
+    }
+   ],
+   "roster": [
+    {
+     "name": "Pryce Sandfort",
+     "mpg": 31.5,
+     "value": 6.4
+    },
+    {
+     "name": "Braden Frager",
+     "mpg": 29.0,
+     "value": 3.9
+    },
+    {
+     "name": "Cale Jacobsen",
+     "mpg": 25.9,
+     "value": 1.9
+    },
+    {
+     "name": "Trevan Leonhardt",
+     "mpg": 19.2,
+     "value": 2.0
+    },
+    {
+     "name": "Sam Orme",
+     "mpg": 18.7,
+     "value": 2.4
+    },
+    {
+     "name": "Boden Kapke",
+     "mpg": 18.5,
+     "value": 1.7
+    },
+    {
+     "name": "Damon Wilkinson",
+     "mpg": 18.4,
+     "value": 3.6
+    },
+    {
+     "name": "Taj DeGourville",
+     "mpg": 16.2,
+     "value": 0.5
+    },
+    {
+     "name": "Jacob Lanier",
+     "mpg": 14.1,
+     "value": 1.0
+    }
+   ]
+  },
+  "North Carolina": {
+   "name": "North Carolina",
+   "items": [],
+   "headlines": [],
+   "roster": [
+    {
+     "name": "Terrence Brown",
+     "mpg": 27.6,
+     "value": 3.3
+    },
+    {
+     "name": "Matt Able",
+     "mpg": 27.0,
+     "value": 2.9
+    },
+    {
+     "name": "Jarin Stevenson",
+     "mpg": 24.9,
+     "value": 1.9
+    },
+    {
+     "name": "Maximo Adams",
+     "mpg": 24.9,
+     "value": 1.4
+    },
+    {
+     "name": "Neo Avdalas",
+     "mpg": 23.8,
+     "value": 1.3
+    },
+    {
+     "name": "Sayon Keita",
+     "mpg": 20.2,
+     "value": 0.9
+    },
+    {
+     "name": "Jaydon Young",
+     "mpg": 14.9,
+     "value": 1.2
+    },
+    {
+     "name": "Isaiah Denis",
+     "mpg": 14.9,
+     "value": 0.6
+    },
+    {
+     "name": "Cameron Fens",
+     "mpg": 14.8,
+     "value": 1.8
+    }
+   ]
+  },
+  "Northwestern": {
+   "name": "Northwestern",
+   "items": [
+    {
+     "team": "Northwestern",
+     "tag": "NEWS",
+     "text": "Gamethread/How to watch Northwestern men’s basketball vs. BYU: TV, streaming, radio, injury report, betting line",
+     "source": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQN01qY1NPdXV5S2ViWkZSbnhZaXZfejhtYUxKbzc1aVBhWmxIY3kteEk4VjhuZXVxTTRZQmVRb1NmbjlVZy1PU0lmOEZzWUR5ZGVuWHVKNEFiaEhhaEVISTVqU25xOXpZMHhfMVJINF9yclRpZ3dJUHdiNmhUdGhiZ2E0b0JkcWhhSzVURnctcTYyME9IYy0yV19NOHNuNFlKRnJYdTYyUkcwZm5YU2tjcFlUc3VRbHhZ?oc=5",
+     "date": "2026-12-05"
+    },
+    {
+     "team": "Northwestern",
+     "tag": "NEWS",
+     "text": "Why injury-plagued Wisconsin basketball used short bench vs Northwestern",
+     "source": "Milwaukee Journal Sentinel",
+     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPYXFSS1BfNVhaUU1rSkoxOFF6eS16TUNnWnRpMDVtUm1sMk51d3pSQ1UxdGVXNGxYSDYzeHp5YmJYZDBseEFtOGpGSUVJMkY1dS1nV0lQSXNkX3JZTGVfcUQ1NGtJcWpsOFNlcUZkV1hTOGRqQzNUczEwWUZFMDZRd0dDYzhCTkxPTXJCQnVNSDJ2YkhRS3VxS1JsOThYZDFrYnhNX0VZcFpmWWJkZmdVN3hyN3BxQUxQYzVVeW1ob0lJbXB0eFZ0akExNmJhdVJBY1RfMF9HRWQ0QmdLUVhPbA?oc=5",
+     "date": "2026-12-02"
+    }
+   ],
+   "headlines": [
+    {
+     "title": "Gamethread/How to watch Northwestern men’s basketball vs. BYU: TV, streaming, radio, injury report, betting line",
+     "source": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQN01qY1NPdXV5S2ViWkZSbnhZaXZfejhtYUxKbzc1aVBhWmxIY3kteEk4VjhuZXVxTTRZQmVRb1NmbjlVZy1PU0lmOEZzWUR5ZGVuWHVKNEFiaEhhaEVISTVqU25xOXpZMHhfMVJINF9yclRpZ3dJUHdiNmhUdGhiZ2E0b0JkcWhhSzVURnctcTYyME9IYy0yV19NOHNuNFlKRnJYdTYyUkcwZm5YU2tjcFlUc3VRbHhZ?oc=5",
+     "date": "2026-12-05"
+    },
+    {
+     "title": "Why injury-plagued Wisconsin basketball used short bench vs Northwestern",
+     "source": "Milwaukee Journal Sentinel",
+     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPYXFSS1BfNVhaUU1rSkoxOFF6eS16TUNnWnRpMDVtUm1sMk51d3pSQ1UxdGVXNGxYSDYzeHp5YmJYZDBseEFtOGpGSUVJMkY1dS1nV0lQSXNkX3JZTGVfcUQ1NGtJcWpsOFNlcUZkV1hTOGRqQzNUczEwWUZFMDZRd0dDYzhCTkxPTXJCQnVNSDJ2YkhRS3VxS1JsOThYZDFrYnhNX0VZcFpmWWJkZmdVN3hyN3BxQUxQYzVVeW1ob0lJbXB0eFZ0akExNmJhdVJBY1RfMF9HRWQ0QmdLUVhPbA?oc=5",
+     "date": "2026-12-02"
+    }
+   ],
+   "roster": [
+    {
+     "name": "Jake West",
+     "mpg": 35.8,
+     "value": 4.2
+    },
+    {
+     "name": "LA Pratt",
+     "mpg": 32.9,
+     "value": 1.7
+    },
+    {
+     "name": "Angelo Ciaravino",
+     "mpg": 31.4,
+     "value": 1.2
+    },
+    {
+     "name": "Okku Federiko",
+     "mpg": 26.0,
+     "value": 1.1
+    },
+    {
+     "name": "Jack Karasinski",
+     "mpg": 25.7,
+     "value": 5.4
+    },
+    {
+     "name": "Phoenix Gill",
+     "mpg": 19.1,
+     "value": 1.5
+    },
+    {
+     "name": "Colin Smith",
+     "mpg": 15.6,
+     "value": 1.2
+    },
+    {
+     "name": "Ryan Soulis",
+     "mpg": 11.0,
+     "value": 0.7
+    },
+    {
+     "name": "Symon Ghai",
+     "mpg": 10.5,
+     "value": 0.6
+    }
+   ]
+  },
+  "Notre Dame": {
+   "name": "Notre Dame",
+   "items": [],
+   "headlines": [],
+   "roster": [
+    {
+     "name": "Braeden Shrewsberry",
+     "mpg": 31.7,
+     "value": 3.8
+    },
+    {
+     "name": "Braeden Smith",
+     "mpg": 30.7,
+     "value": 3.8
+    },
+    {
+     "name": "Brady Koehler",
+     "mpg": 29.9,
+     "value": 3.8
+    },
+    {
+     "name": "Ethan Roberts",
+     "mpg": 25.5,
+     "value": 4.1
+    },
+    {
+     "name": "Logan Duncomb",
+     "mpg": 23.8,
+     "value": 3.4
+    },
+    {
+     "name": "Logan Imes",
+     "mpg": 19.7,
+     "value": 1.2
+    },
+    {
+     "name": "Jonathan Sanderson",
+     "mpg": 14.8,
+     "value": 0.8
+    },
+    {
+     "name": "Tommy Ahneman",
+     "mpg": 11.7,
+     "value": 0.8
+    },
+    {
+     "name": "Bryce Ruglass Dortch",
+     "mpg": 10.9,
+     "value": 0.3
+    }
+   ]
+  },
+  "Ohio State": {
+   "name": "Ohio State",
+   "items": [],
+   "headlines": [],
+   "roster": [
+    {
+     "name": "John Mobley Jr.",
+     "mpg": 31.9,
+     "value": 5.6
+    },
+    {
+     "name": "Amare Bynum",
+     "mpg": 31.0,
+     "value": 3.0
+    },
+    {
+     "name": "Justin Pippen",
+     "mpg": 28.0,
+     "value": 2.8
+    },
+    {
+     "name": "Andrija Jelavic",
+     "mpg": 23.1,
+     "value": 2.1
+    },
+    {
+     "name": "Jimmie Williams",
+     "mpg": 19.9,
+     "value": 2.7
+    },
+    {
+     "name": "Anthony Thompson",
+     "mpg": 18.4,
+     "value": 0.8
+    },
+    {
+     "name": "LJ Smith",
+     "mpg": 16.3,
+     "value": 0.7
+    },
+    {
+     "name": "Josh Ojianwuna",
+     "mpg": 11.7,
+     "value": 0.3
+    },
+    {
+     "name": "Curtis Givens III",
+     "mpg": 10.3,
+     "value": 0.7
+    }
+   ]
+  },
+  "Oklahoma": {
+   "name": "Oklahoma",
+   "items": [
+    {
+     "team": "Oklahoma",
+     "tag": "NEWS",
+     "text": "Syracuse basketball adds to its injury issues in win over Oklahoma",
+     "source": "Syracuse.com",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPNWg3Rk50YnlBaGdkLVM1dDZESzVIV2lSSHJ0NzBJYmNMV3J2S3dRSl9JRG1kSEx3WFVHZktYMDNBT3JjdEM1YWlOeVNNeV9yaG9idzEwWFAzNi1HQlM5ZUpNTHRBUWhyMWQ1cEdLQlFDWWk0ME5zTEMyc1NRcUl6MFg1MVl5OHVPakxvMHFKUzNUc2NqT3dMRDRxQjdyNm9Sa2FOWUtuT2toMUhnTFh3?oc=5",
+     "date": "2026-12-02"
+    },
+    {
+     "team": "Oklahoma",
+     "tag": "NEWS",
+     "text": "Syracuse basketball: Gavin Doty sits Oklahoma game with injury",
+     "source": "Troy Nunes Is An Absolute Magician",
+     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxObC1VMHV6ZmRvQTVWZjYtUDRVY1RlUkQ2dDV2c1BONFRzMUM3SDc1MDhZQkhyVlMyaVBheUJyTWRQZi14ekZza1kzaEFiWkdRVDZoOV9ZaTltUUp4UjFvVnhFQmpoRUFQSlhYZGE0SWg2TE1aOUlKVl90R1YwblZtRmJhSFNDZlhIcl8wemRMUnJJbzJwTHpIRlF0dEZBRUVOcExVRC1rS3EtN1hjZW1tOHRhdy1tMmQzSmQ0aHdCTkR1RzF6VnVYd1JDaUc0ZkFJQnRNbm1B?oc=5",
+     "date": "2026-12-02"
+    }
+   ],
+   "headlines": [
+    {
+     "title": "Syracuse basketball adds to its injury issues in win over Oklahoma",
+     "source": "Syracuse.com",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPNWg3Rk50YnlBaGdkLVM1dDZESzVIV2lSSHJ0NzBJYmNMV3J2S3dRSl9JRG1kSEx3WFVHZktYMDNBT3JjdEM1YWlOeVNNeV9yaG9idzEwWFAzNi1HQlM5ZUpNTHRBUWhyMWQ1cEdLQlFDWWk0ME5zTEMyc1NRcUl6MFg1MVl5OHVPakxvMHFKUzNUc2NqT3dMRDRxQjdyNm9Sa2FOWUtuT2toMUhnTFh3?oc=5",
+     "date": "2026-12-02"
+    },
+    {
+     "title": "Syracuse basketball: Gavin Doty sits Oklahoma game with injury",
+     "source": "Troy Nunes Is An Absolute Magician",
+     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxObC1VMHV6ZmRvQTVWZjYtUDRVY1RlUkQ2dDV2c1BONFRzMUM3SDc1MDhZQkhyVlMyaVBheUJyTWRQZi14ekZza1kzaEFiWkdRVDZoOV9ZaTltUUp4UjFvVnhFQmpoRUFQSlhYZGE0SWg2TE1aOUlKVl90R1YwblZtRmJhSFNDZlhIcl8wemRMUnJJbzJwTHpIRlF0dEZBRUVOcExVRC1rS3EtN1hjZW1tOHRhdy1tMmQzSmQ0aHdCTkR1RzF6VnVYd1JDaUc0ZkFJQnRNbm1B?oc=5",
+     "date": "2026-12-02"
+    },
+    {
+     "title": "Syracuse men’s basketball: Orange scratch out a 66-62 win over Oklahoma",
+     "source": "Troy Nunes Is An Absolute Magician",
+     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNS1h5blVIcWNaNjFZQjBRcjExdmJJOTlTN0c3cnhLSVk1MFFOQmdyakpnTW1TbW9vWXcwQlhEWjBxQWZoTmFHd3pXeFZtbnVfVkRvMVNNRDAtc3ByNHlweUdkN096SXlaU2tqVy1sN1MxdEVraG8zV2l3VHc4T2FLZHhqWmNwbWNxa3VwRHhTNF9TazdQbjd5QnBvbnBHRG9vRTN4eHNBRUhSUHBSZjVNNG5ELWlfZGRWTDh0U1pUZkpuVDZfbk5kX0w0czZUdUNGeVlMYUpDeFZUSldmeXI1Tw?oc=5",
+     "date": "2026-12-02"
+    }
+   ],
+   "roster": [
+    {
+     "name": "Xzayvier Brown",
+     "mpg": 33.1,
+     "value": 4.3
+    },
+    {
+     "name": "Pop Isaacs",
+     "mpg": 30.0,
+     "value": 3.0
+    },
+    {
+     "name": "Derrion Reid",
+     "mpg": 29.8,
+     "value": 3.4
+    },
+    {
+     "name": "B.J. Edwards",
+     "mpg": 29.4,
+     "value": 3.4
+    },
+    {
+     "name": "Khani Rooths",
+     "mpg": 22.0,
+     "value": 1.2
+    },
+    {
+     "name": "Duke Brennan",
+     "mpg": 19.2,
+     "value": 2.6
+    },
+    {
+     "name": "Kai Rogers",
+     "mpg": 16.9,
+     "value": 0.2
+    },
+    {
+     "name": "Dayton Forsythe",
+     "mpg": 14.7,
+     "value": 1.0
+    },
+    {
+     "name": "Quincy Wadley",
+     "mpg": 10.9,
+     "value": 0.6
+    }
+   ]
+  },
+  "Oklahoma State": {
+   "name": "Oklahoma State",
+   "items": [],
+   "headlines": [],
+   "roster": [
+    {
+     "name": "Anthony Felesi",
+     "mpg": 26.1,
+     "value": 1.5
+    },
+    {
+     "name": "Jacob Walker",
+     "mpg": 25.6,
+     "value": 3.3
+    },
+    {
+     "name": "Kashie Natt",
+     "mpg": 25.2,
+     "value": 3.4
+    },
+    {
+     "name": "Jordan Burks",
+     "mpg": 21.3,
+     "value": 2.7
+    },
+    {
+     "name": "Julius Halaifonua",
+     "mpg": 20.2,
+     "value": 3.4
+    },
+    {
+     "name": "Kanye Clary",
+     "mpg": 17.2,
+     "value": 1.5
+    },
+    {
+     "name": "Latrell Allmond",
+     "mpg": 14.2,
+     "value": 0.9
+    },
+    {
+     "name": "Luka Bogavac",
+     "mpg": 13.3,
+     "value": 1.8
+    },
+    {
+     "name": "Andrija Grbovic",
+     "mpg": 13.0,
+     "value": 1.7
+    }
+   ]
+  },
+  "Ole Miss": {
+   "name": "Ole Miss",
+   "items": [],
+   "headlines": [],
+   "roster": [
+    {
+     "name": "Adam Clark",
+     "mpg": 31.1,
+     "value": 3.3
+    },
+    {
+     "name": "Ilias Kamardine",
+     "mpg": 28.2,
+     "value": 1.8
+    },
+    {
+     "name": "Patton Pinkins",
+     "mpg": 26.1,
+     "value": 2.7
+    },
+    {
+     "name": "Corey Stephenson",
+     "mpg": 25.0,
+     "value": 2.4
+    },
+    {
+     "name": "Ben Henshall",
+     "mpg": 23.1,
+     "value": 1.7
+    },
+    {
+     "name": "Santiago Trouet",
+     "mpg": 21.0,
+     "value": 2.8
+    },
+    {
+     "name": "Roman Siulepa",
+     "mpg": 16.9,
+     "value": 0.9
+    },
+    {
+     "name": "Christian Brown",
+     "mpg": 8.2,
+     "value": 1.0
+    },
+    {
+     "name": "Zach Day",
+     "mpg": 6.8,
+     "value": 0.0
+    }
+   ]
+  },
+  "Oral Roberts": {
+   "name": "Oral Roberts",
+   "items": [],
+   "headlines": [],
+   "roster": [
+    {
+     "name": "Boden Williams",
+     "mpg": 33.8,
+     "value": 2.3
+    },
+    {
+     "name": "Cal Furnish",
+     "mpg": 30.4,
+     "value": 3.0
+    },
+    {
+     "name": "Connor Dow",
+     "mpg": 28.2,
+     "value": 1.6
+    },
+    {
+     "name": "Luke Gray",
+     "mpg": 27.4,
+     "value": 3.4
+    },
+    {
+     "name": "Chase Martin",
+     "mpg": 20.5,
+     "value": 0.7
+    },
+    {
+     "name": "Martins Kilups",
+     "mpg": 17.5,
+     "value": 0.5
+    },
+    {
+     "name": "Amire Robinson",
+     "mpg": 13.9,
+     "value": 0.4
+    },
+    {
+     "name": "Thomas Zorbas",
+     "mpg": 13.6,
+     "value": 1.1
+    },
+    {
+     "name": "Alex Couto",
+     "mpg": 13.3,
+     "value": 0.5
+    }
+   ]
+  },
+  "Oregon": {
+   "name": "Oregon",
+   "items": [
+    {
+     "team": "Oregon",
+     "tag": "NEWS",
+     "text": "Tony Stubblefield provides injury updates on four Oregon basketball players",
+     "source": "BVM Sports",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOM0cwYzhYeGJ4NWhxaXJmSm4zSlk0Ukh5M2dpeGNqS3lqNDIwcS1WajFPNEVQeVowdkVSUmhCSFZkSVlLX2dNQnhMa2VHdlhsQktKQ0h0OWF4d25waEVuaGlDZDVVejNlM19ldGU0RngwU2EweHdkSFo5cGg4U2VySHZ4N1RTOEZUOXFWdnRhNW9SdFpnVnhDT1ZfOXZReHVoS3FRdDVnZnRPd0JVTkE?oc=5",
+     "date": "2026-12-03"
+    },
+    {
+     "team": "Oregon",
+     "tag": "NEWS",
+     "text": "Oregon basketball loses two starters for extended period as injuries mount",
+     "source": "247Sports",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNT2tLWUpuZXRZWExFbGxia0NvRTgxOHd4VTZtM2xTM3FqX1ZjWjU3aUlDVzZVWFQtMkk1c1phQ2I1YllSNnJ6VGZVTm1PdnppMVNqZzJyRy1vNlp6T1dxQlVYdHE2YUdNbjV4bFlLRHJ1Tm5OaE9jTzR5djdEd1d1amJHaWFscTdYOUl5TG9kUUxpSmc4SXlvZjMxSnl3NS1XUWxWbXlITE5WNXYxS0VUa29PRG81TzdDRGRfMFNfejkxeHFDUjN5LWh3?oc=5",
+     "date": "2026-12-03"
+    }
+   ],
+   "headlines": [
+    {
+     "title": "Tony Stubblefield provides injury updates on four Oregon basketball players",
+     "source": "BVM Sports",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOM0cwYzhYeGJ4NWhxaXJmSm4zSlk0Ukh5M2dpeGNqS3lqNDIwcS1WajFPNEVQeVowdkVSUmhCSFZkSVlLX2dNQnhMa2VHdlhsQktKQ0h0OWF4d25waEVuaGlDZDVVejNlM19ldGU0RngwU2EweHdkSFo5cGg4U2VySHZ4N1RTOEZUOXFWdnRhNW9SdFpnVnhDT1ZfOXZReHVoS3FRdDVnZnRPd0JVTkE?oc=5",
+     "date": "2026-12-03"
+    },
+    {
+     "title": "Oregon basketball loses two starters for extended period as injuries mount",
+     "source": "247Sports",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNT2tLWUpuZXRZWExFbGxia0NvRTgxOHd4VTZtM2xTM3FqX1ZjWjU3aUlDVzZVWFQtMkk1c1phQ2I1YllSNnJ6VGZVTm1PdnppMVNqZzJyRy1vNlp6T1dxQlVYdHE2YUdNbjV4bFlLRHJ1Tm5OaE9jTzR5djdEd1d1amJHaWFscTdYOUl5TG9kUUxpSmc4SXlvZjMxSnl3NS1XUWxWbXlITE5WNXYxS0VUa29PRG81TzdDRGRfMFNfejkxeHFDUjN5LWh3?oc=5",
+     "date": "2026-12-03"
+    },
+    {
+     "title": "Oregon's Jasper Johnson, Taylor Bol Bowen to miss time with injuries",
+     "source": "Ducks Wire",
+     "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNMHN1VUdqZDVIbWVZM1dSd19lSGRiaklrMHBDOTJtNHhJeDkzUnM0eUY3Nk1GdWhWUkdkbXBUMEZWX2dLbTY5Q1BMdkhQbnYxeVBibnRSNHpYLXg0SEdMWGxLZ0YtaVYweENUUnJ5WHBOY0ZfRWtscm5zUVdzQmR2SHdvZ1k0ZEVwWVh2NXV2MG1OaXJkZkFkZ2gyZXFUb0lhcG5VLVV6N1BOM3FhZU1FeUFQSlZtZTBuTnFhZlozQTgtZkM3dGpCN3F2aWhBd0M4Rl9oX3BlQmp0NFlKME1kUF9UelNPb0dIdW9McVZ6aXNWek4wUDlQSktR?oc=5",
+     "date": "2026-12-03"
+    },
+    {
+     "title": "Defensive struggles, injuries continue to limit Oregon basketball's potential",
+     "source": "247Sports",
+     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPZk9UMXFJcmg1TkVZekg1RklkZllfMVg1SXE4RzFGUjN4bnk3VWxpWndCcnBidHRNdHBabDd6V21WY2lFZ3o5X2dXOUZlTlAxWFk5M2ZHcUdnbDZ3UkZycDZkQm5oc0lHUldDaUMzM1FvS1dIQmRwOFliM2ZFckl3akl2dkhVWDI3cFpVSVR2dWtuNmxSVWwtMEc2TVd1c29zMllPTTZGckRwQ2lKcGptTXdyMG1mSjBPZ01tLTBJeEFUeWc3dlVhd3VHZw?oc=5",
+     "date": "2026-12-01"
+    }
+   ],
+   "roster": [
+    {
+     "name": "Tyrone Riley IV",
+     "mpg": 33.0,
+     "value": 3.3
+    },
+    {
+     "name": "Fred Payne",
+     "mpg": 27.4,
+     "value": 3.1
+    },
+    {
+     "name": "Andrew Meadow",
+     "mpg": 24.6,
+     "value": 3.6
+    },
+    {
+     "name": "Jasper Johnson",
+     "mpg": 22.9,
+     "value": 1.7
+    },
+    {
+     "name": "Malique Ewin",
+     "mpg": 21.8,
+     "value": 2.8
+    },
+    {
+     "name": "Dwayne Aristode",
+     "mpg": 18.0,
+     "value": 1.0
+    },
+    {
+     "name": "Taylor Bol Bowen",
+     "mpg": 17.7,
+     "value": 1.5
+    },
+    {
+     "name": "Wei Lin",
+     "mpg": 17.7,
+     "value": 2.0
+    },
+    {
+     "name": "Sean Stewart",
+     "mpg": 16.8,
+     "value": 0.9
+    }
+   ]
+  },
+  "Pacific": {
+   "name": "Pacific",
+   "items": [],
+   "headlines": [],
+   "roster": [
+    {
+     "name": "Adriel Nyorha",
+     "mpg": 34.3,
+     "value": 2.7
+    },
+    {
+     "name": "CJ Jones",
+     "mpg": 29.6,
+     "value": 1.3
+    },
+    {
+     "name": "Gavin Ripp",
+     "mpg": 29.3,
+     "value": 1.7
+    },
+    {
+     "name": "Jaion Pitt",
+     "mpg": 28.7,
+     "value": 3.4
+    },
+    {
+     "name": "Jaden Winston",
+     "mpg": 24.6,
+     "value": 2.9
+    },
+    {
+     "name": "Jaylen Thompson",
+     "mpg": 20.9,
+     "value": 1.5
+    },
+    {
+     "name": "Jacob McFarland",
+     "mpg": 11.1,
+     "value": 0.9
+    },
+    {
+     "name": "Damarion Vann-Kelly",
+     "mpg": 11.1,
+     "value": 1.6
+    },
+    {
+     "name": "Jorge Carot",
+     "mpg": 9.2,
+     "value": 0.5
+    }
+   ]
+  },
+  "Pittsburgh": {
+   "name": "Pittsburgh",
+   "items": [],
+   "headlines": [],
+   "roster": [
+    {
+     "name": "Jonathan Powell",
+     "mpg": 36.6,
+     "value": 2.0
+    },
+    {
+     "name": "Naithan George",
+     "mpg": 31.2,
+     "value": 3.1
+    },
+    {
+     "name": "A'lahn Sumler",
+     "mpg": 30.1,
+     "value": 3.0
+    },
+    {
+     "name": "Baye Ndongo",
+     "mpg": 29.8,
+     "value": 4.1
+    },
+    {
+     "name": "Chase Foster",
+     "mpg": 28.4,
+     "value": 2.1
+    },
+    {
+     "name": "Jalil Bethea",
+     "mpg": 20.3,
+     "value": 1.7
+    },
+    {
+     "name": "Akir Souare",
+     "mpg": 12.6,
+     "value": 0.0
+    },
+    {
+     "name": "Armani Mighty",
+     "mpg": 7.4,
+     "value": 1.6
+    },
+    {
+     "name": "Dominique Diomande",
+     "mpg": 3.7,
+     "value": 0.5
+    }
+   ]
+  },
+  "Providence": {
+   "name": "Providence",
+   "items": [],
+   "headlines": [],
+   "roster": [
+    {
+     "name": "Malik Mack",
+     "mpg": 32.3,
+     "value": 3.4
+    },
+    {
+     "name": "Miles Byrd",
+     "mpg": 30.6,
+     "value": 0.9
+    },
+    {
+     "name": "Ryan Mela",
+     "mpg": 25.4,
+     "value": 1.8
+    },
+    {
+     "name": "Devin Vanterpool",
+     "mpg": 24.5,
+     "value": 3.6
+    },
+    {
+     "name": "Arrinten Page",
+     "mpg": 20.9,
+     "value": 2.2
+    },
+    {
+     "name": "Jacob Bannarbie",
+     "mpg": 20.7,
+     "value": 1.6
+    },
+    {
+     "name": "Gavin Hightower",
+     "mpg": 20.3,
+     "value": 0.2
+    },
+    {
+     "name": "Leonardo Marangon",
+     "mpg": 16.3,
+     "value": 0.7
+    },
+    {
+     "name": "Clyde Walters",
+     "mpg": 14.8,
+     "value": 0.8
+    }
+   ]
+  },
+  "Purdue": {
+   "name": "Purdue",
+   "items": [
+    {
+     "team": "Purdue",
+     "tag": "NEWS",
+     "text": "Iowa basketball vs. Purdue game day availability report released",
+     "source": "Hawk Central",
+     "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOYjRvdlVreHVySG0waEpVbGdmRzdrbUxlVXN4eWRrektRbUlobDBxazRZaEo4TzktZkpXUU5hcmNLUC05OFo3cm9pN3AyeUhqLXI1U1B4dkVYRXVqckdtVk9fWTRVb1IzQjN2T05Yd0p6eC05Wm1XMVM5THFxVmJ5NFBVSUlDVktFcWthNTJtbHVpNk1ndEM5bnR3anNOX1REcGpIekhXd3Z2OVcyRGVGUk5OYXpWbzZVVzF2ektLRUd6UUJCY2MzNTVqTUIxOTEwSWtMVzY3dXV1TzN4ZDVlNUJSd0lkUQ?oc=5",
+     "date": "2026-12-01"
+    },
+    {
+     "team": "Purdue",
+     "tag": "NEWS",
+     "text": "What’s the latest on Trevin Jirak after Iowa center suffered injury against Purdue?",
+     "source": "The Quad-City Times",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPNmhyY2hvT0pGWWM4d3BzY2xwQ19HZ1g3Q0J5Z0dWblZaeVNfNm8wZnVFTkJOZFhXdHhKWEVaV3Q3ajJzZENUcEtYQnlzcjhGdUhfNExNZHplM01zY0FmMmpqcEs5RUJPbW1rZUZjd0JQWlcydWZOaHBpcjBGTjVGdTgtVzJNb1VRc1hGZjRnbVV4UmxkLW1DTTBReGpaTGNTWkJGdmo3QQ?oc=5",
+     "date": "2026-12-02"
+    }
+   ],
+   "headlines": [
+    {
+     "title": "Iowa basketball vs. Purdue game day availability report released",
+     "source": "Hawk Central",
+     "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOYjRvdlVreHVySG0waEpVbGdmRzdrbUxlVXN4eWRrektRbUlobDBxazRZaEo4TzktZkpXUU5hcmNLUC05OFo3cm9pN3AyeUhqLXI1U1B4dkVYRXVqckdtVk9fWTRVb1IzQjN2T05Yd0p6eC05Wm1XMVM5THFxVmJ5NFBVSUlDVktFcWthNTJtbHVpNk1ndEM5bnR3anNOX1REcGpIekhXd3Z2OVcyRGVGUk5OYXpWbzZVVzF2ektLRUd6UUJCY2MzNTVqTUIxOTEwSWtMVzY3dXV1TzN4ZDVlNUJSd0lkUQ?oc=5",
+     "date": "2026-12-01"
+    },
+    {
+     "title": "What’s the latest on Trevin Jirak after Iowa center suffered injury against Purdue?",
+     "source": "The Quad-City Times",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPNmhyY2hvT0pGWWM4d3BzY2xwQ19HZ1g3Q0J5Z0dWblZaeVNfNm8wZnVFTkJOZFhXdHhKWEVaV3Q3ajJzZENUcEtYQnlzcjhGdUhfNExNZHplM01zY0FmMmpqcEs5RUJPbW1rZUZjd0JQWlcydWZOaHBpcjBGTjVGdTgtVzJNb1VRc1hGZjRnbVV4UmxkLW1DTTBReGpaTGNTWkJGdmo3QQ?oc=5",
+     "date": "2026-12-02"
+    },
+    {
+     "title": "Trevin Jirak injury update after Iowa basketball's victory at Purdue",
+     "source": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPVWdlUWo0dGU2ZHJBRi1KVlY3d3hpS21DRTFSMTlJMllaNmR3Uk91dUY1RTZ4WS0wNGx2LUd3NUduZ3B6RGp2cWFFbFFDQ0tHZTFlOTZldy1rNlVscjR1R2JHa2VNclg4aEMyazl4VzdMS2RoWU04MXIxX1VVYjlIdWwteTY2OHVyMmlGejVSclNPRHZKVjg2OF94S1ZqZ3I5VF9yaFZGalVqR3F1S1E?oc=5",
+     "date": "2026-12-02"
+    }
+   ],
+   "roster": [
+    {
+     "name": "C.J. Cox",
+     "mpg": 29.9,
+     "value": 2.8
+    },
+    {
+     "name": "Daniel Jacobsen",
+     "mpg": 28.4,
+     "value": 3.8
+    },
+    {
+     "name": "Antione West Jr",
+     "mpg": 27.3,
+     "value": 1.9
+    },
+    {
+     "name": "Jack Benter",
+     "mpg": 24.8,
+     "value": 1.8
+    },
+    {
+     "name": "Gicarri Harris",
+     "mpg": 24.3,
+     "value": 3.0
+    },
+    {
+     "name": "Caden Pierce",
+     "mpg": 23.1,
+     "value": 1.1
+    },
+    {
+     "name": "Luke Ertel",
+     "mpg": 17.4,
+     "value": 1.3
+    },
+    {
+     "name": "Omer Mayer",
+     "mpg": 15.7,
+     "value": 0.3
+    },
+    {
+     "name": "Enzo Shahrvin",
+     "mpg": 8.9,
+     "value": 0.2
+    }
+   ]
+  },
+  "Rhode Island": {
+   "name": "Rhode Island",
+   "items": [],
+   "headlines": [],
+   "roster": [
+    {
+     "name": "Jonah Hinton",
+     "mpg": 30.4,
+     "value": 3.9
+    },
+    {
+     "name": "Dylan Williamson",
+     "mpg": 29.3,
+     "value": 2.9
+    },
+    {
+     "name": "Jason Fontenet II",
+     "mpg": 26.8,
+     "value": 1.3
+    },
+    {
+     "name": "Jahmere Tripp",
+     "mpg": 25.6,
+     "value": 2.8
+    },
+    {
+     "name": "Matas Deniusas",
+     "mpg": 25.0,
+     "value": 3.8
+    },
+    {
+     "name": "Nedas Raupelis",
+     "mpg": 18.2,
+     "value": 1.1
+    },
+    {
+     "name": "Mouhamed Sow",
+     "mpg": 12.0,
+     "value": 0.6
+    },
+    {
+     "name": "Jaen Chatman",
+     "mpg": 10.7,
+     "value": 1.0
+    },
+    {
+     "name": "Barrett Loer",
+     "mpg": 10.4,
+     "value": 0.9
+    }
+   ]
+  },
+  "SMU": {
+   "name": "SMU",
+   "items": [],
+   "headlines": [],
+   "roster": [
+    {
+     "name": "Oziyah Sellers",
+     "mpg": 29.3,
+     "value": 4.3
+    },
+    {
+     "name": "Jaden Toombs",
+     "mpg": 23.8,
+     "value": 2.0
+    },
+    {
+     "name": "Rowan Brumbaugh",
+     "mpg": 23.1,
+     "value": 2.7
+    },
+    {
+     "name": "Jermaine O'Neal Jr.",
+     "mpg": 22.8,
+     "value": 2.2
+    },
+    {
+     "name": "Jakub Szumert",
+     "mpg": 21.3,
+     "value": 1.6
+    },
+    {
+     "name": "Billy White III",
+     "mpg": 19.7,
+     "value": 1.1
+    },
+    {
+     "name": "David Terrell Jr.",
+     "mpg": 18.7,
+     "value": 1.9
+    },
+    {
+     "name": "Jaylin Stewart",
+     "mpg": 17.3,
+     "value": 1.2
+    },
+    {
+     "name": "Johan Munch",
+     "mpg": 15.7,
+     "value": 1.3
+    }
+   ]
+  },
+  "Saint Joseph's": {
+   "name": "Saint Joseph's",
+   "items": [],
+   "headlines": [],
+   "roster": [
+    {
+     "name": "Khaafiq Myers",
+     "mpg": 32.3,
+     "value": 2.0
+    },
+    {
+     "name": "Sean Logan",
+     "mpg": 29.9,
+     "value": 0.6
+    },
+    {
+     "name": "BJ Ranson",
+     "mpg": 29.5,
+     "value": 2.9
+    },
+    {
+     "name": "Jaiden Glover-Toscano",
+     "mpg": 28.1,
+     "value": 2.0
+    },
+    {
+     "name": "Austin Williford",
+     "mpg": 24.9,
+     "value": 0.5
+    },
+    {
+     "name": "Logan Carey",
+     "mpg": 18.0,
+     "value": 1.7
+    },
+    {
+     "name": "Mekai Johnson",
+     "mpg": 11.8,
+     "value": 0.6
+    },
+    {
+     "name": "Davis Kemper",
+     "mpg": 11.2,
+     "value": 0.7
+    },
+    {
+     "name": "Donovan Flamer",
+     "mpg": 10.7,
+     "value": 0.6
+    }
+   ]
+  },
+  "Saint Mary's": {
+   "name": "Saint Mary's",
+   "items": [],
+   "headlines": [],
+   "roster": [
+    {
+     "name": "Mantas Juzenas",
+     "mpg": 35.3,
+     "value": 3.7
+    },
+    {
+     "name": "Joshua Dent",
+     "mpg": 34.4,
+     "value": 4.5
+    },
+    {
+     "name": "Vangelis Zougris",
+     "mpg": 28.1,
+     "value": 2.6
+    },
+    {
+     "name": "Darius Bivins",
+     "mpg": 27.3,
+     "value": 2.9
+    },
+    {
+     "name": "Jeremy Dent-Smith",
+     "mpg": 27.0,
+     "value": 2.3
+    },
+    {
+     "name": "Rory Hawke",
+     "mpg": 14.1,
+     "value": 0.6
+    },
+    {
+     "name": "Jazz Gardner",
+     "mpg": 13.9,
+     "value": 0.6
+    },
+    {
+     "name": "Thomas Ndong",
+     "mpg": 10.8,
+     "value": 1.2
+    },
+    {
+     "name": "Salih Altuntas",
+     "mpg": 9.8,
+     "value": 0.2
+    }
+   ]
+  },
+  "Seton Hall": {
+   "name": "Seton Hall",
+   "items": [
+    {
+     "team": "Seton Hall",
+     "tag": "NEWS",
+     "text": "Seton Hall basketball guts out shorthanded win over Kansas State",
+     "source": "Asbury Park Press",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQMEdPTXFGQ1g5ZjF5ZnB4SHNXSmlpVGtGcUg1X0xXZ1U0YzZWWDNtSVZ0bklDdkNNRUxvMlM5Z0xGUWUzSzFEa2JrTlFwbG9GdDkwUDhVeno1c3UzX0NRTkFvX0tveXpoaFhvdXdhajRNM0tyb3c1ZkZLaEVrcElzeU11ejNQT1V6VGt1c21LbDRvekVwTXlsUW9YQUhVNzh6Umd0ZDJYdkJNWHd1ZGNVN2liN1c4dndNb2UtVldvSzdnTnFwVTFkWllR?oc=5",
+     "date": "2026-12-05"
+    }
+   ],
+   "headlines": [
+    {
+     "title": "Seton Hall basketball guts out shorthanded win over Kansas State",
+     "source": "Asbury Park Press",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQMEdPTXFGQ1g5ZjF5ZnB4SHNXSmlpVGtGcUg1X0xXZ1U0YzZWWDNtSVZ0bklDdkNNRUxvMlM5Z0xGUWUzSzFEa2JrTlFwbG9GdDkwUDhVeno1c3UzX0NRTkFvX0tveXpoaFhvdXdhajRNM0tyb3c1ZkZLaEVrcElzeU11ejNQT1V6VGt1c21LbDRvekVwTXlsUW9YQUhVNzh6Umd0ZDJYdkJNWHd1ZGNVN2liN1c4dndNb2UtVldvSzdnTnFwVTFkWllR?oc=5",
+     "date": "2026-12-05"
+    }
+   ],
+   "roster": [
+    {
+     "name": "Elijah Fisher",
+     "mpg": 29.2,
+     "value": 2.4
+    },
+    {
+     "name": "Roddie Anderson",
+     "mpg": 25.0,
+     "value": 2.1
+    },
+    {
+     "name": "Devin Williams",
+     "mpg": 22.2,
+     "value": 1.6
+    },
+    {
+     "name": "Simeon Wilcher",
+     "mpg": 22.0,
+     "value": 0.5
+    },
+    {
+     "name": "Trey Parker",
+     "mpg": 21.7,
+     "value": 1.5
+    },
+    {
+     "name": "Mihailo Petrovic",
+     "mpg": 20.3,
+     "value": 1.2
+    },
+    {
+     "name": "Terry Copeland Jr.",
+     "mpg": 18.4,
+     "value": 1.7
+    },
+    {
+     "name": "Rodney Brown Jr.",
+     "mpg": 17.0,
+     "value": 2.2
+    },
+    {
+     "name": "Del Jones",
+     "mpg": 12.8,
+     "value": 1.2
+    }
+   ]
+  },
+  "South Carolina": {
+   "name": "South Carolina",
+   "items": [],
+   "headlines": [],
+   "roster": [
+    {
+     "name": "Camden Heide",
+     "mpg": 30.6,
+     "value": 1.6
+    },
+    {
+     "name": "Kory Mincy",
+     "mpg": 30.0,
+     "value": 2.9
+    },
+    {
+     "name": "Marcus Johnson",
+     "mpg": 28.7,
+     "value": 2.9
+    },
+    {
+     "name": "Aleksas Bieliauskas",
+     "mpg": 26.8,
+     "value": 3.3
+    },
+    {
+     "name": "Juan Fernandez",
+     "mpg": 26.2,
+     "value": 1.9
+    },
+    {
+     "name": "Jakub Necas",
+     "mpg": 25.9,
+     "value": 2.1
+    },
+    {
+     "name": "Shane Blakeney",
+     "mpg": 16.4,
+     "value": 0.9
+    },
+    {
+     "name": "Davion Hannah",
+     "mpg": 13.0,
+     "value": 0.8
+    },
+    {
+     "name": "Eli Sparkman",
+     "mpg": 10.0,
+     "value": 0.4
+    }
+   ]
+  },
+  "St. John's": {
+   "name": "St. John's",
+   "items": [
+    {
+     "team": "St. John's",
+     "tag": "NEWS",
+     "text": "Depth For St. John's Basketball Will Be Tested Following Injury to Zsombor Maronka",
+     "source": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNdk92aUNXNnBfRmI5RUlzOVhoNmU3a0N6YjhiYUhhQmV5SmpQU1g0QUJLaVVqc1hfbzh5NWRTZm9PS296eGtvZDBZNUNBSy12WXFWN3ZVRXlZcnJtMkI0eFlvQ3NUNjFvZER1TVpneG1yMjFwTHVJUndiRlQ4M3FkY1FoMm1ES21MeXJwN2kzMDFkWW11N2RnNXpwMjRYekR2Z3dnQUUzT3g?oc=5",
+     "date": "2026-12-03"
+    }
+   ],
+   "headlines": [
+    {
+     "title": "Depth For St. John's Basketball Will Be Tested Following Injury to Zsombor Maronka",
+     "source": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNdk92aUNXNnBfRmI5RUlzOVhoNmU3a0N6YjhiYUhhQmV5SmpQU1g0QUJLaVVqc1hfbzh5NWRTZm9PS296eGtvZDBZNUNBSy12WXFWN3ZVRXlZcnJtMkI0eFlvQ3NUNjFvZER1TVpneG1yMjFwTHVJUndiRlQ4M3FkY1FoMm1ES21MeXJwN2kzMDFkWW11N2RnNXpwMjRYekR2Z3dnQUUzT3g?oc=5",
+     "date": "2026-12-03"
+    }
+   ],
+   "roster": [
+    {
+     "name": "Quinn Ellis",
+     "mpg": 32.2,
+     "value": 2.5
+    },
+    {
+     "name": "Keyshawn Hall",
+     "mpg": 29.4,
+     "value": 4.9
+    },
+    {
+     "name": "Ian Jackson",
+     "mpg": 25.1,
+     "value": 3.5
+    },
+    {
+     "name": "Tounde Yessoufou",
+     "mpg": 24.1,
+     "value": 4.5
+    },
+    {
+     "name": "Ruben Prey",
+     "mpg": 24.1,
+     "value": 1.1
+    },
+    {
+     "name": "Lefteris Liotopoulos",
+     "mpg": 15.7,
+     "value": 1.9
+    },
+    {
+     "name": "Zsombor Maronka",
+     "mpg": 12.4,
+     "value": 1.1
+    },
+    {
+     "name": "Babacar Sane",
+     "mpg": 11.5,
+     "value": 1.0
+    },
+    {
+     "name": "Reed Bailey",
+     "mpg": 11.2,
+     "value": 1.3
+    }
+   ]
+  },
+  "Stanford": {
+   "name": "Stanford",
+   "items": [],
+   "headlines": [],
+   "roster": [
+    {
+     "name": "Julius Price",
+     "mpg": 33.5,
+     "value": 2.4
+    },
+    {
+     "name": "Nick Townsend",
+     "mpg": 33.0,
+     "value": 4.3
+    },
+    {
+     "name": "Aziz Olajuwon",
+     "mpg": 23.7,
+     "value": 0.2
+    },
+    {
+     "name": "Austin Maurer",
+     "mpg": 22.5,
+     "value": 1.8
+    },
+    {
+     "name": "Christian Bliss",
+     "mpg": 19.4,
+     "value": 2.9
+    },
+    {
+     "name": "Evan Stinson",
+     "mpg": 18.7,
+     "value": 1.0
+    },
+    {
+     "name": "Aidan Cammann",
+     "mpg": 15.7,
+     "value": 1.6
+    },
+    {
+     "name": "Isaiah Rogers",
+     "mpg": 14.7,
+     "value": 0.2
+    },
+    {
+     "name": "Elias Obenyah",
+     "mpg": 14.0,
+     "value": 0.9
+    }
+   ]
+  },
+  "Stetson": {
+   "name": "Stetson",
+   "items": [],
+   "headlines": [],
+   "roster": [
+    {
+     "name": "Collin Kuhl",
+     "mpg": 26.7,
+     "value": 4.2
+    },
+    {
+     "name": "Thiago Sucatzky",
+     "mpg": 25.7,
+     "value": 0.8
+    },
+    {
+     "name": "Magnus Entenmann",
+     "mpg": 25.3,
+     "value": 2.1
+    },
+    {
+     "name": "Alex Doyle",
+     "mpg": 20.0,
+     "value": 0.3
+    },
+    {
+     "name": "Sean Morgan",
+     "mpg": 17.8,
+     "value": 1.0
+    },
+    {
+     "name": "Makhi Myles",
+     "mpg": 16.3,
+     "value": 0.7
+    },
+    {
+     "name": "Roman Miller",
+     "mpg": 12.2,
+     "value": 0.4
+    },
+    {
+     "name": "Mason Fuentes",
+     "mpg": 12.0,
+     "value": 0.7
+    },
+    {
+     "name": "Finley Sheridan",
+     "mpg": 11.7,
+     "value": 0.7
+    }
+   ]
+  },
+  "TCU": {
+   "name": "TCU",
+   "items": [],
+   "headlines": [],
+   "roster": [
+    {
+     "name": "Brock Harding",
+     "mpg": 33.9,
+     "value": 3.0
+    },
+    {
+     "name": "Micah Robinson",
+     "mpg": 33.9,
+     "value": 2.9
+    },
+    {
+     "name": "Tanner Toolson",
+     "mpg": 27.0,
+     "value": 2.2
+    },
+    {
+     "name": "Gavin Sykes",
+     "mpg": 26.9,
+     "value": 4.3
+    },
+    {
+     "name": "Xavier Edmonds",
+     "mpg": 24.9,
+     "value": 2.2
+    },
+    {
+     "name": "DJ Thomas",
+     "mpg": 24.8,
+     "value": 2.6
+    },
+    {
+     "name": "Robbie Avila",
+     "mpg": 23.3,
+     "value": 3.5
+    },
+    {
+     "name": "Trent Lincoln",
+     "mpg": 13.2,
+     "value": 0.8
+    },
+    {
+     "name": "Ryan Hunt",
+     "mpg": 13.0,
+     "value": 0.7
+    }
+   ]
+  },
+  "Tarleton State": {
+   "name": "Tarleton State",
+   "items": [],
+   "headlines": [],
+   "roster": [
+    {
+     "name": "Leroy Kelly IV",
+     "mpg": 32.2,
+     "value": 2.0
+    },
+    {
+     "name": "Franck Emmou",
+     "mpg": 30.7,
+     "value": 2.2
+    },
+    {
+     "name": "Adrian Shackleton",
+     "mpg": 26.3,
+     "value": 0.2
+    },
+    {
+     "name": "TJ Cope",
+     "mpg": 24.7,
+     "value": 1.3
+    },
+    {
+     "name": "Trey Harris",
+     "mpg": 22.2,
+     "value": 1.5
+    },
+    {
+     "name": "Kade Douglas",
+     "mpg": 21.5,
+     "value": 0.7
+    },
+    {
+     "name": "Brett Freeman",
+     "mpg": 19.3,
+     "value": 0.9
+    },
+    {
+     "name": "Josh Hayes",
+     "mpg": 18.2,
+     "value": 0.9
+    },
+    {
+     "name": "JaVar Daniel",
+     "mpg": 14.5,
+     "value": 2.3
+    }
+   ]
+  },
+  "Tennessee": {
+   "name": "Tennessee",
+   "items": [
+    {
+     "team": "Tennessee",
+     "tag": "NEWS",
+     "text": "Tennessee Basketball Forward Out vs. Florida State With Knee Injury",
+     "source": "Rocky Top Insider",
+     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQSFR1czNncEc5MUlDTUJHZThhOGZjbTZBYmJVazg4S3NxdnVkV2tMZVFrRVRUVnNYZjFKUWlTeTRRUFZ3b1AtdFRWWVA4OUE0SmROLXM4NVJtZUNpV1pXTnk0VXZlVTY1WW52UjM4NGh3T3VGcXNwUi1lVFJNdG9ueHkycnNQR3NwcVh1MDZqTXltclhKUmlJMXB2eURybEh2b1JvUkpKSEwzZ0NVcEczcDF1NVpkOGRTbzNqQnFpZGxST0hrNkE?oc=5",
+     "date": "2026-12-01"
+    },
+    {
+     "team": "Tennessee",
+     "tag": "NEWS",
+     "text": "Rick Barnes updates status of injured Tennessee basketball forward",
+     "source": "247Sports",
+     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNeXozVUk1RTk2MnhUMnduVzc3NnFMeF9LM1lyRmd6cjh5QlRieWNqVmR0SjJHNm1PZTUzdjZwVjFUZGtadzFfel91Njg0U3dFNHBqdlZMREYxa3B6UlFrdTNsc0lPZkFfZ2tja2UzTFRpS0lGcHcwYm56Yktka0FyZ2lBd0ZHakNLNHBDWU90S3dYUmdFcU5zbTZiTEozMnJBLVRoVXBnNW1NYVg2VU9PVGFOLXdacmREcTl4aTBNeTlkWGNLM3BoQVhIZXN0cUVNeGltd1FERmxNdw?oc=5",
+     "date": "2026-12-04"
+    }
+   ],
+   "headlines": [
+    {
+     "title": "Tennessee Basketball Forward Out vs. Florida State With Knee Injury",
+     "source": "Rocky Top Insider",
+     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQSFR1czNncEc5MUlDTUJHZThhOGZjbTZBYmJVazg4S3NxdnVkV2tMZVFrRVRUVnNYZjFKUWlTeTRRUFZ3b1AtdFRWWVA4OUE0SmROLXM4NVJtZUNpV1pXTnk0VXZlVTY1WW52UjM4NGh3T3VGcXNwUi1lVFJNdG9ueHkycnNQR3NwcVh1MDZqTXltclhKUmlJMXB2eURybEh2b1JvUkpKSEwzZ0NVcEczcDF1NVpkOGRTbzNqQnFpZGxST0hrNkE?oc=5",
+     "date": "2026-12-01"
+    },
+    {
+     "title": "Rick Barnes updates status of injured Tennessee basketball forward",
+     "source": "247Sports",
+     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNeXozVUk1RTk2MnhUMnduVzc3NnFMeF9LM1lyRmd6cjh5QlRieWNqVmR0SjJHNm1PZTUzdjZwVjFUZGtadzFfel91Njg0U3dFNHBqdlZMREYxa3B6UlFrdTNsc0lPZkFfZ2tja2UzTFRpS0lGcHcwYm56Yktka0FyZ2lBd0ZHakNLNHBDWU90S3dYUmdFcU5zbTZiTEozMnJBLVRoVXBnNW1NYVg2VU9PVGFOLXdacmREcTl4aTBNeTlkWGNLM3BoQVhIZXN0cUVNeGltd1FERmxNdw?oc=5",
+     "date": "2026-12-04"
+    }
+   ],
+   "roster": [
+    {
+     "name": "DeWayne Brown II",
+     "mpg": 27.4,
+     "value": 1.6
+    },
+    {
+     "name": "Terrence Hill Jr.",
+     "mpg": 26.4,
+     "value": 4.0
+    },
+    {
+     "name": "Juke Harris",
+     "mpg": 25.6,
+     "value": 2.9
+    },
+    {
+     "name": "Jalen Washington",
+     "mpg": 23.0,
+     "value": 2.4
+    },
+    {
+     "name": "Miles Rubin",
+     "mpg": 23.0,
+     "value": 1.9
+    },
+    {
+     "name": "Dai Dai Ames",
+     "mpg": 22.2,
+     "value": 2.9
+    },
+    {
+     "name": "Jalen Haralson",
+     "mpg": 21.1,
+     "value": 2.5
+    },
+    {
+     "name": "Tyler Lundblade",
+     "mpg": 20.3,
+     "value": 2.7
+    },
+    {
+     "name": "Braedan Lue",
+     "mpg": 17.3,
+     "value": 0.9
+    }
+   ]
+  },
+  "Texas A&M": {
+   "name": "Texas A&M",
+   "items": [
+    {
+     "team": "Texas A&M",
+     "tag": "NEWS",
+     "text": "Texas A&M F Cade Phillips expected to return against Stanford",
+     "source": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPaTNndXdram1sTE1yb1lvSDJPbF9JYURuUGpVM3FMWjNxNTdsV0s1SEtraFNwdWFJZkVScWhFakVkcFNyQnE4V1RpU210VFR6LUNKb1UzNzFaa01qMFIxSTY1MkxtUjk3WG1ITC0zcmR5c3gzamhrNHFXLUhDd2RlMm5YZ2N1ZmR4WW1OOXBTSU1rYzNGaTY0NDBvbVA?oc=5",
+     "date": "2026-12-01"
+    }
+   ],
+   "headlines": [
+    {
+     "title": "Texas A&M F Cade Phillips expected to return against Stanford",
+     "source": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPaTNndXdram1sTE1yb1lvSDJPbF9JYURuUGpVM3FMWjNxNTdsV0s1SEtraFNwdWFJZkVScWhFakVkcFNyQnE4V1RpU210VFR6LUNKb1UzNzFaa01qMFIxSTY1MkxtUjk3WG1ITC0zcmR5c3gzamhrNHFXLUhDd2RlMm5YZ2N1ZmR4WW1OOXBTSU1rYzNGaTY0NDBvbVA?oc=5",
+     "date": "2026-12-01"
+    }
+   ],
+   "roster": [
+    {
+     "name": "PJ Haggerty",
+     "mpg": 28.8,
+     "value": 4.0
+    },
+    {
+     "name": "Jordan Pope",
+     "mpg": 25.0,
+     "value": 4.0
+    },
+    {
+     "name": "Mackenzie Mgbako",
+     "mpg": 24.7,
+     "value": 1.6
+    },
+    {
+     "name": "Rylan Griffen",
+     "mpg": 24.0,
+     "value": 1.8
+    },
+    {
+     "name": "Jalen Shelley",
+     "mpg": 23.1,
+     "value": 2.8
+    },
+    {
+     "name": "Zach Clemence",
+     "mpg": 18.8,
+     "value": 1.6
+    },
+    {
+     "name": "Cade Phillips",
+     "mpg": 18.5,
+     "value": 1.2
+    },
+    {
+     "name": "Josh Irving",
+     "mpg": 12.4,
+     "value": 0.8
+    },
+    {
+     "name": "Jalen Reece",
+     "mpg": 12.3,
+     "value": 0.4
+    }
+   ]
+  },
+  "Texas State": {
+   "name": "Texas State",
+   "items": [],
+   "headlines": [],
+   "roster": [
+    {
+     "name": "Paul Djobet",
+     "mpg": 27.5,
+     "value": 4.0
+    },
+    {
+     "name": "DJ Hall",
+     "mpg": 26.0,
+     "value": 4.6
+    },
+    {
+     "name": "Robert Fields",
+     "mpg": 23.1,
+     "value": 2.1
+    },
+    {
+     "name": "Dimp Pernell",
+     "mpg": 22.5,
+     "value": 2.7
+    },
+    {
+     "name": "Kaden Gumbs",
+     "mpg": 21.0,
+     "value": 1.7
+    },
+    {
+     "name": "Quel'Ron House",
+     "mpg": 17.0,
+     "value": 2.0
+    },
+    {
+     "name": "KJ Younger",
+     "mpg": 14.6,
+     "value": 2.5
+    },
+    {
+     "name": "Ronald Jessamy",
+     "mpg": 10.7,
+     "value": 2.2
+    },
+    {
+     "name": "Ky Pernell",
+     "mpg": 10.3,
+     "value": 1.0
+    }
+   ]
+  },
+  "UCF": {
+   "name": "UCF",
+   "items": [
+    {
+     "team": "UCF",
+     "tag": "NEWS",
+     "text": "UCF Men’s Basketball Lose Isaiah Malone To Season-Ending Injury",
+     "source": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNMVpJc2VKTEU2aHBMOGZMMjdYRHVySGxkM1dKSHd5Rnd3ejRCc2FmTlRoNmZRQlZ3SHZPUlJHcDlfZVdzT0ZxQ3dyZWJyTEc5NVZJU1pmY3ppZFRGQkltUnRVd1ZZQ1NzUVpzNllWM3I0cXFVek50NDBUYmxqSUdjYkpGdUtEdU9vMVlCaFZfNlFlVmZuRk9VbXh3a1U2UU9OVjJocE13?oc=5",
+     "date": "2026-12-02"
+    },
+    {
+     "team": "UCF",
+     "tag": "NEWS",
+     "text": "UCF basketball forward out for season with knee injury",
+     "source": "Daytona Beach News-Journal",
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQcE9nRk5ucUFEZHNoZFVFc3lyX2ZrSmRvTlFxbkVTeGhHUC1iQThZY1V3QWZ0QmVnYXNLTEFHUldsYnF3aEZIVkRXbllBUkF2am0xcGhqQ245ZHdIcHdDTjlOSHg5cm1LQ2xnOXMyQW9KN1NaVGRXdTdHWDNOVWp2RndIejYxcGdYTU11NHJYVF82alJKUkdQTmt3TFE2aUhTb0M5Z1ltcm5qV3VjZFExUU9YanV0UnBaclkxYTlwUi1hVWRVR0o0?oc=5",
+     "date": "2026-12-02"
+    }
+   ],
+   "headlines": [
+    {
+     "title": "UCF Men’s Basketball Lose Isaiah Malone To Season-Ending Injury",
+     "source": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNMVpJc2VKTEU2aHBMOGZMMjdYRHVySGxkM1dKSHd5Rnd3ejRCc2FmTlRoNmZRQlZ3SHZPUlJHcDlfZVdzT0ZxQ3dyZWJyTEc5NVZJU1pmY3ppZFRGQkltUnRVd1ZZQ1NzUVpzNllWM3I0cXFVek50NDBUYmxqSUdjYkpGdUtEdU9vMVlCaFZfNlFlVmZuRk9VbXh3a1U2UU9OVjJocE13?oc=5",
+     "date": "2026-12-02"
+    },
+    {
+     "title": "UCF basketball forward out for season with knee injury",
+     "source": "Daytona Beach News-Journal",
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQcE9nRk5ucUFEZHNoZFVFc3lyX2ZrSmRvTlFxbkVTeGhHUC1iQThZY1V3QWZ0QmVnYXNLTEFHUldsYnF3aEZIVkRXbllBUkF2am0xcGhqQ245ZHdIcHdDTjlOSHg5cm1LQ2xnOXMyQW9KN1NaVGRXdTdHWDNOVWp2RndIejYxcGdYTU11NHJYVF82alJKUkdQTmt3TFE2aUhTb0M5Z1ltcm5qV3VjZFExUU9YanV0UnBaclkxYTlwUi1hVWRVR0o0?oc=5",
+     "date": "2026-12-02"
+    }
+   ],
+   "roster": [
+    {
+     "name": "Dior Johnson",
+     "mpg": 33.7,
+     "value": 6.9
+    },
+    {
+     "name": "Arturo Dean",
+     "mpg": 25.6,
+     "value": 2.2
+    },
+    {
+     "name": "Riley Kugel",
+     "mpg": 22.3,
+     "value": 2.2
+    },
+    {
+     "name": "John Bol",
+     "mpg": 20.4,
+     "value": 1.1
+    },
+    {
+     "name": "Isaiah Malone",
+     "mpg": 19.8,
+     "value": 1.8
+    },
+    {
+     "name": "Carmelo Pacheco",
+     "mpg": 19.6,
+     "value": 1.5
+    },
+    {
+     "name": "Lewis Walker",
+     "mpg": 15.8,
+     "value": 2.8
+    },
+    {
+     "name": "Churchill Abass",
+     "mpg": 13.8,
+     "value": 1.3
+    },
+    {
+     "name": "Mister Dean",
+     "mpg": 11.3,
+     "value": 0.3
+    }
+   ]
+  },
+  "UCLA": {
+   "name": "UCLA",
+   "items": [],
+   "headlines": [],
+   "roster": [
+    {
+     "name": "Jaylen Petty",
+     "mpg": 30.1,
+     "value": 3.7
+    },
+    {
+     "name": "Eric Dailey Jr.",
+     "mpg": 28.0,
+     "value": 2.6
+    },
+    {
+     "name": "Nikola Kusturica",
+     "mpg": 27.7,
+     "value": 2.3
+    },
+    {
+     "name": "Trent Perry",
+     "mpg": 26.1,
+     "value": 4.2
+    },
+    {
+     "name": "Joe Philon III",
+     "mpg": 20.9,
+     "value": 1.5
+    },
+    {
+     "name": "Xavier Booker",
+     "mpg": 20.2,
+     "value": 2.4
+    },
+    {
+     "name": "Azavier Robinson",
+     "mpg": 19.3,
+     "value": 2.1
+    },
+    {
+     "name": "Brandon Williams",
+     "mpg": 18.0,
+     "value": 1.4
+    },
+    {
+     "name": "Filip Jovic",
+     "mpg": 15.7,
+     "value": 2.1
+    }
+   ]
+  },
+  "UMass Lowell": {
+   "name": "UMass Lowell",
+   "items": [],
+   "headlines": [],
+   "roster": [
+    {
+     "name": "Christian Jones",
+     "mpg": 32.7,
+     "value": 1.6
+    },
+    {
+     "name": "Victor Okojie",
+     "mpg": 32.3,
+     "value": 1.6
+    },
+    {
+     "name": "Jakai Newton",
+     "mpg": 30.3,
+     "value": 1.8
+    },
+    {
+     "name": "Jayden Harris",
+     "mpg": 26.0,
+     "value": 2.0
+    },
+    {
+     "name": "Isaiah Walter",
+     "mpg": 25.8,
+     "value": 1.6
+    },
+    {
+     "name": "Jasiah Cannady",
+     "mpg": 25.6,
+     "value": 1.1
+    },
+    {
+     "name": "Elhadji Diallo",
+     "mpg": 15.3,
+     "value": 0.4
+    },
+    {
+     "name": "Donovan Hand",
+     "mpg": 12.0,
+     "value": 1.2
+    },
+    {
+     "name": "Jaden Flemons",
+     "mpg": 9.5,
+     "value": 0.4
+    }
+   ]
+  },
+  "USC": {
+   "name": "USC",
+   "items": [],
+   "headlines": [],
+   "roster": [
+    {
+     "name": "Rodney Rice",
+     "mpg": 33.0,
+     "value": 4.9
+    },
+    {
+     "name": "Alijah Arenas",
+     "mpg": 31.9,
+     "value": 4.6
+    },
+    {
+     "name": "KJ Lewis",
+     "mpg": 22.9,
+     "value": 1.8
+    },
+    {
+     "name": "Jacob Cofie",
+     "mpg": 22.0,
+     "value": 1.4
+    },
+    {
+     "name": "Darius Ratliff",
+     "mpg": 21.7,
+     "value": 1.5
+    },
+    {
+     "name": "Adonis Ratliff",
+     "mpg": 18.3,
+     "value": 1.8
+    },
+    {
+     "name": "Christian Collins",
+     "mpg": 15.2,
+     "value": 0.9
+    },
+    {
+     "name": "Jadis Jones",
+     "mpg": 12.2,
+     "value": 2.2
+    },
+    {
+     "name": "Jalen Cox",
+     "mpg": 11.2,
+     "value": 2.5
+    }
+   ]
+  },
+  "UT Martin": {
+   "name": "UT Martin",
+   "items": [],
+   "headlines": [],
+   "roster": [
+    {
+     "name": "Davi Remagen",
+     "mpg": 26.9,
+     "value": 3.7
+    },
+    {
+     "name": "Filip Petkovski",
+     "mpg": 26.0,
+     "value": 1.3
+    },
+    {
+     "name": "Sasha Savkov",
+     "mpg": 25.9,
+     "value": 2.3
+    },
+    {
+     "name": "Arminas Vilkas",
+     "mpg": 23.2,
+     "value": 1.3
+    },
+    {
+     "name": "Kaan Onat",
+     "mpg": 20.5,
+     "value": 0.8
+    },
+    {
+     "name": "Nikola Janicic",
+     "mpg": 19.0,
+     "value": 2.3
+    },
+    {
+     "name": "Armandas Bancevicius",
+     "mpg": 18.8,
+     "value": 0.9
+    },
+    {
+     "name": "Nikas Stuknys",
+     "mpg": 18.0,
+     "value": 0.9
+    },
+    {
+     "name": "Ousseynou Sambe",
+     "mpg": 16.2,
+     "value": 1.1
+    }
+   ]
+  },
+  "Utah": {
+   "name": "Utah",
+   "items": [
+    {
+     "team": "Utah",
+     "tag": "NEWS",
+     "text": "Cal Men's Basketball Guts Out Close Win at Utah",
+     "source": "On3",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQcGJrTm1Dd2J1eWpfTXJLdktRZi13MVJqb3Q5elI5Zndxam9XaHR2dVd4UlVaY01wYjlVc1ltUE1xcjVFU3gtY3BfNjRLV0xoa2VzLU1yMHJwZzB4T2luRWdUTlNFbDBvVmNSLVpuVzdqTy1aMHY1UlRRdmNuNkgxQXZYX1ZXVFJmWG81UVpWZUxmaU9FN01DdlFWbHQxUQ?oc=5",
+     "date": "2026-12-03"
+    }
+   ],
+   "headlines": [
+    {
+     "title": "Cal Men's Basketball Guts Out Close Win at Utah",
+     "source": "On3",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQcGJrTm1Dd2J1eWpfTXJLdktRZi13MVJqb3Q5elI5Zndxam9XaHR2dVd4UlVaY01wYjlVc1ltUE1xcjVFU3gtY3BfNjRLV0xoa2VzLU1yMHJwZzB4T2luRWdUTlNFbDBvVmNSLVpuVzdqTy1aMHY1UlRRdmNuNkgxQXZYX1ZXVFJmWG81UVpWZUxmaU9FN01DdlFWbHQxUQ?oc=5",
+     "date": "2026-12-03"
+    }
+   ],
+   "roster": [
+    {
+     "name": "Trey Campbell",
+     "mpg": 35.3,
+     "value": 3.0
+    },
+    {
+     "name": "Alec Anigbata",
+     "mpg": 28.9,
+     "value": 1.5
+    },
+    {
+     "name": "Jackson Holcombe",
+     "mpg": 28.4,
+     "value": 2.2
+    },
+    {
+     "name": "TJ Burch",
+     "mpg": 23.3,
+     "value": 1.4
+    },
+    {
+     "name": "Taison Chatman",
+     "mpg": 20.7,
+     "value": 1.4
+    },
+    {
+     "name": "Malek Gomma",
+     "mpg": 18.6,
+     "value": 1.1
+    },
+    {
+     "name": "Jaxon Johnson",
+     "mpg": 16.3,
+     "value": 0.2
+    },
+    {
+     "name": "Fynn Schott",
+     "mpg": 15.3,
+     "value": 0.4
+    },
+    {
+     "name": "Babacar Faye",
+     "mpg": 12.0,
+     "value": 0.2
+    }
+   ]
+  },
+  "Vanderbilt": {
+   "name": "Vanderbilt",
+   "items": [],
+   "headlines": [],
+   "roster": [
+    {
+     "name": "Tyler Tanner",
+     "mpg": 31.6,
+     "value": 6.4
+    },
+    {
+     "name": "Chandler Bing",
+     "mpg": 26.0,
+     "value": 2.7
+    },
+    {
+     "name": "Berke Buyuktuncel",
+     "mpg": 24.8,
+     "value": 2.7
+    },
+    {
+     "name": "Sebastian Williams-Adams",
+     "mpg": 24.0,
+     "value": 2.2
+    },
+    {
+     "name": "Ace Glass",
+     "mpg": 23.8,
+     "value": 3.9
+    },
+    {
+     "name": "T.O. Barrett",
+     "mpg": 16.7,
+     "value": 1.3
+    },
+    {
+     "name": "Ant Brown Jr.",
+     "mpg": 16.1,
+     "value": 1.3
+    },
+    {
+     "name": "Bangot Dak",
+     "mpg": 15.1,
+     "value": 2.0
+    },
+    {
+     "name": "Jayden Leverett",
+     "mpg": 8.3,
+     "value": 0.7
+    }
+   ]
+  },
+  "Vermont": {
+   "name": "Vermont",
+   "items": [],
+   "headlines": [],
+   "roster": [
+    {
+     "name": "Will Davies",
+     "mpg": 32.2,
+     "value": 3.7
+    },
+    {
+     "name": "John Broom",
+     "mpg": 29.5,
+     "value": 1.8
+    },
+    {
+     "name": "Noah Barnett",
+     "mpg": 25.8,
+     "value": 2.7
+    },
+    {
+     "name": "Darrel Yepdo",
+     "mpg": 24.9,
+     "value": 1.9
+    },
+    {
+     "name": "Gus Yalden",
+     "mpg": 22.5,
+     "value": 4.2
+    },
+    {
+     "name": "Hayden Johns",
+     "mpg": 22.1,
+     "value": 1.8
+    },
+    {
+     "name": "Momo Nkugwa",
+     "mpg": 22.0,
+     "value": 1.6
+    },
+    {
+     "name": "Khalil Badru",
+     "mpg": 18.6,
+     "value": 0.7
+    },
+    {
+     "name": "Sublime Gbiegba",
+     "mpg": 16.4,
+     "value": 0.4
+    }
+   ]
+  },
+  "Villanova": {
+   "name": "Villanova",
+   "items": [],
+   "headlines": [],
+   "roster": [
+    {
+     "name": "Tyler Perkins",
+     "mpg": 32.4,
+     "value": 2.4
+    },
+    {
+     "name": "Jake Fiegen",
+     "mpg": 31.8,
+     "value": 4.4
+    },
+    {
+     "name": "Devin Royal",
+     "mpg": 30.7,
+     "value": 3.1
+    },
+    {
+     "name": "Elijah Crawford",
+     "mpg": 29.0,
+     "value": 2.2
+    },
+    {
+     "name": "Luigi Suigo",
+     "mpg": 25.6,
+     "value": 2.3
+    },
+    {
+     "name": "Kwame Evans Jr.",
+     "mpg": 22.1,
+     "value": 2.1
+    },
+    {
+     "name": "Adam Oumiddoch",
+     "mpg": 14.4,
+     "value": 0.4
+    },
+    {
+     "name": "Darryl Simmons II",
+     "mpg": 12.4,
+     "value": 2.4
+    },
+    {
+     "name": "Nico Onyekwere",
+     "mpg": 12.0,
+     "value": 0.7
+    }
+   ]
+  },
+  "Virginia Tech": {
+   "name": "Virginia Tech",
+   "items": [
+    {
+     "team": "Virginia Tech",
+     "tag": "NEWS",
+     "text": "Ole Miss vs Virginia Tech Prediction, Pick, College Basketball Odds for Tuesday, Dec. 1",
+     "source": "Action Network",
+     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNZjZiNE1MZFpDV3F5dDYxMGRpNEd0QV9scktETjc5YmJzTGxGTi1jZ2ZMNzNfOHNLWVpEdzk1a2RqeDJKOGhfcTN4VWRnQTh1bjMzYXhmWmN3QWVUekJUMHE1QVYyUkJoMTR2QTg2TGN5WEt5S19xeFgybEZCNnl6VHNhLV9KMUFMYi1sZTRaYWJza3oycTJucTdUSXNsbkQxTjZlMndjN1ExOG83NFdiZE9ZTDN0R3FfVnBHd290Q0xZZm90V3hvUDFlN0pMclk?oc=5",
+     "date": "2026-12-01"
+    },
+    {
+     "team": "Virginia Tech",
+     "tag": "NEWS",
+     "text": "Ole Miss vs Virginia Tech Prediction 12/1/2026 Today’s College Basketball Picks",
+     "source": "PickDawgz",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxONmJOUmNXbGo5R3l3Q2pRYkVJUUtTTHQ3OXdDRWNNcEFqcVY1NE9XZDd6Nm55cWZhejBVQXBBYnBlUFpSeGxuWTl5dllWblcyVzlLT2ZwaGlTVUEzZHg4SFl0Y3p4MFlzTmpXY3ZYM2FjU1YxRkRISm9DS25SOUpVZ2Y3Q00zTmVkTkFFZU1BSDJJd1dQY1cwMHQ4ajlSMFI0QVBZUHY3T1EwZTU0WnpfUEtZM1VGQWhWcElJSXlkaWNNNG1L0gHKAUFVX3lxTE5JQTdYTlQxYzNWOEJvcWZjR1E2MG05ZDgxbXJocXVaSHhxMjJjSXo5MDMwRzFDTWZzNUZuU1hpZk44N2JKYzJQT0M1SUs0QnpEQi1mckRkOUdSR3A3cEpNUnBUMmNXUERuLUJjNG5YanY0Y3U0bnprMlA2bXhrTnI2MVJkWGZyMTdXSE9qMzltZC1jZFJ0dTRiaHJjT2J5WHJ3QnNNUmpwejhKTHBmVmRHS3g2Yjl0eHA5YVRmbnRwRGVDTmVEX2FjeUE?oc=5",
+     "date": "2026-12-01"
+    }
+   ],
+   "headlines": [
+    {
+     "title": "Ole Miss vs Virginia Tech Prediction, Pick, College Basketball Odds for Tuesday, Dec. 1",
+     "source": "Action Network",
+     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNZjZiNE1MZFpDV3F5dDYxMGRpNEd0QV9scktETjc5YmJzTGxGTi1jZ2ZMNzNfOHNLWVpEdzk1a2RqeDJKOGhfcTN4VWRnQTh1bjMzYXhmWmN3QWVUekJUMHE1QVYyUkJoMTR2QTg2TGN5WEt5S19xeFgybEZCNnl6VHNhLV9KMUFMYi1sZTRaYWJza3oycTJucTdUSXNsbkQxTjZlMndjN1ExOG83NFdiZE9ZTDN0R3FfVnBHd290Q0xZZm90V3hvUDFlN0pMclk?oc=5",
+     "date": "2026-12-01"
+    },
+    {
+     "title": "Ole Miss vs Virginia Tech Prediction 12/1/2026 Today’s College Basketball Picks",
+     "source": "PickDawgz",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxONmJOUmNXbGo5R3l3Q2pRYkVJUUtTTHQ3OXdDRWNNcEFqcVY1NE9XZDd6Nm55cWZhejBVQXBBYnBlUFpSeGxuWTl5dllWblcyVzlLT2ZwaGlTVUEzZHg4SFl0Y3p4MFlzTmpXY3ZYM2FjU1YxRkRISm9DS25SOUpVZ2Y3Q00zTmVkTkFFZU1BSDJJd1dQY1cwMHQ4ajlSMFI0QVBZUHY3T1EwZTU0WnpfUEtZM1VGQWhWcElJSXlkaWNNNG1L0gHKAUFVX3lxTE5JQTdYTlQxYzNWOEJvcWZjR1E2MG05ZDgxbXJocXVaSHhxMjJjSXo5MDMwRzFDTWZzNUZuU1hpZk44N2JKYzJQT0M1SUs0QnpEQi1mckRkOUdSR3A3cEpNUnBUMmNXUERuLUJjNG5YanY0Y3U0bnprMlA2bXhrTnI2MVJkWGZyMTdXSE9qMzltZC1jZFJ0dTRiaHJjT2J5WHJ3QnNNUmpwejhKTHBmVmRHS3g2Yjl0eHA5YVRmbnRwRGVDTmVEX2FjeUE?oc=5",
+     "date": "2026-12-01"
+    },
+    {
+     "title": "Watch: Ole Miss vs. Virginia Tech Full Game Replay | 2026-27 ACC Men’s Basketball",
+     "source": "Yardbarker",
+     "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOVXhvUVZxazlfVmxNZHl5enVISXRlVkdtNkNTa01Nd3VYd0ZvN0RZVnZMc3JfYS1VSmE5NXoxb0xvV1ViRkdha1dTZGZkT21wSlBja0ZYclF4NVRXbVh3TF9yX1c1RmNUQ3hEOVdONmVJeUxKTTlYcG1mYmVnalNWbjlWQ2E2MXAwR1dyWjk1OTBCUWwtclFLdkVlSXp1R205SVRnVmJTQVBTWmtnd0ZnQ19XS0MwXzgyRExpdWM1NjBzZXZtcmVaQXFZYkktd2pTVVN2UmZCM2hqUG9mdmxUNzNabw?oc=5",
+     "date": "2026-12-03"
+    }
+   ],
+   "roster": [
+    {
+     "name": "Amani Hansberry",
+     "mpg": 31.2,
+     "value": 3.8
+    },
+    {
+     "name": "Ben Hammond",
+     "mpg": 30.9,
+     "value": 5.2
+    },
+    {
+     "name": "Jaylen Curry",
+     "mpg": 28.1,
+     "value": 2.2
+    },
+    {
+     "name": "Isaiah Elohim",
+     "mpg": 24.0,
+     "value": 2.1
+    },
+    {
+     "name": "Tyler Johnson",
+     "mpg": 23.9,
+     "value": 2.6
+    },
+    {
+     "name": "Miles Heide",
+     "mpg": 17.4,
+     "value": 1.3
+    },
+    {
+     "name": "Butta Johnson",
+     "mpg": 17.1,
+     "value": 1.7
+    },
+    {
+     "name": "Musa Sagnia",
+     "mpg": 10.3,
+     "value": 0.4
+    },
+    {
+     "name": "Sin'Cere Jones",
+     "mpg": 9.3,
+     "value": 0.4
+    }
+   ]
+  },
+  "Wake Forest": {
+   "name": "Wake Forest",
+   "items": [],
+   "headlines": [],
+   "roster": [
+    {
+     "name": "Kevair Kennedy",
+     "mpg": 33.0,
+     "value": 5.1
+    },
+    {
+     "name": "Gavin Placide",
+     "mpg": 29.7,
+     "value": 2.1
+    },
+    {
+     "name": "Justin Ray",
+     "mpg": 25.7,
+     "value": 3.6
+    },
+    {
+     "name": "Isaac Carr",
+     "mpg": 25.1,
+     "value": 1.8
+    },
+    {
+     "name": "Jamari McDowell",
+     "mpg": 22.7,
+     "value": 1.0
+    },
+    {
+     "name": "Gallagher Placide",
+     "mpg": 20.0,
+     "value": 1.5
+    },
+    {
+     "name": "Xander Pintelon",
+     "mpg": 15.8,
+     "value": 0.6
+    },
+    {
+     "name": "Antonio Dorn",
+     "mpg": 10.4,
+     "value": 0.6
+    },
+    {
+     "name": "Lukas Bojovic",
+     "mpg": 7.8,
+     "value": 0.3
+    }
+   ]
+  },
+  "Washington": {
+   "name": "Washington",
+   "items": [],
+   "headlines": [],
+   "roster": [
+    {
+     "name": "Ryan Beasley",
+     "mpg": 34.9,
+     "value": 3.5
+    },
+    {
+     "name": "Nikola Dzepina",
+     "mpg": 30.6,
+     "value": 2.1
+    },
+    {
+     "name": "LeJuan Watts",
+     "mpg": 28.3,
+     "value": 4.1
+    },
+    {
+     "name": "Tayshawn Comer",
+     "mpg": 28.1,
+     "value": 1.8
+    },
+    {
+     "name": "Steele Venters",
+     "mpg": 22.9,
+     "value": 2.2
+    },
+    {
+     "name": "Wesley Yates III",
+     "mpg": 22.0,
+     "value": 2.2
+    },
+    {
+     "name": "Lathan Sommerville",
+     "mpg": 20.9,
+     "value": 1.0
+    },
+    {
+     "name": "Parker Friedrichsen",
+     "mpg": 13.1,
+     "value": 1.7
+    },
+    {
+     "name": "Wini Braga",
+     "mpg": 8.0,
+     "value": 0.3
+    }
+   ]
+  },
+  "West Virginia": {
+   "name": "West Virginia",
+   "items": [],
+   "headlines": [],
+   "roster": [
+    {
+     "name": "Miles Sadler",
+     "mpg": 28.6,
+     "value": 2.2
+    },
+    {
+     "name": "Finley Bizjack",
+     "mpg": 27.4,
+     "value": 4.7
+    },
+    {
+     "name": "Brenen Lorient",
+     "mpg": 24.5,
+     "value": 2.3
+    },
+    {
+     "name": "Martin Somerville",
+     "mpg": 21.2,
+     "value": 2.0
+    },
+    {
+     "name": "Javan Buchanan",
+     "mpg": 20.5,
+     "value": 2.6
+    },
+    {
+     "name": "Joson Sanon",
+     "mpg": 19.4,
+     "value": 1.8
+    },
+    {
+     "name": "Seydou Traore",
+     "mpg": 18.9,
+     "value": 1.5
+    },
+    {
+     "name": "Mouhamed Sylla",
+     "mpg": 17.5,
+     "value": 1.8
+    },
+    {
+     "name": "Amadou Seini",
+     "mpg": 15.8,
+     "value": 1.1
+    }
+   ]
+  },
+  "Wisconsin": {
+   "name": "Wisconsin",
+   "items": [
+    {
+     "team": "Wisconsin",
+     "tag": "NEWS",
+     "text": "Why injury-plagued Wisconsin basketball used short bench vs Northwestern",
+     "source": "Milwaukee Journal Sentinel",
+     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPYXFSS1BfNVhaUU1rSkoxOFF6eS16TUNnWnRpMDVtUm1sMk51d3pSQ1UxdGVXNGxYSDYzeHp5YmJYZDBseEFtOGpGSUVJMkY1dS1nV0lQSXNkX3JZTGVfcUQ1NGtJcWpsOFNlcUZkV1hTOGRqQzNUczEwWUZFMDZRd0dDYzhCTkxPTXJCQnVNSDJ2YkhRS3VxS1JsOThYZDFrYnhNX0VZcFpmWWJkZmdVN3hyN3BxQUxQYzVVeW1ob0lJbXB0eFZ0akExNmJhdVJBY1RfMF9HRWQ0QmdLUVhPbA?oc=5",
+     "date": "2026-12-02"
+    },
+    {
+     "team": "Wisconsin",
+     "tag": "NEWS",
+     "text": "Wisconsin men's basketball guard to undergo season-ending knee surgery",
+     "source": "Dillon Graff",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQUExxc3pOaVlQUXJjWEFxa3hZR2FNVnM3U2lWVUtJUG5GUlItS0M5MjJfUGozdmpyc0J6RUE1RnE2djExVVJVVHZQZWVzLWhKMzJMOXh5eXpyMW03WXFZOGZlZy1FdkZyYnFmcFA2bFBXYkNmZzRkLVZTeXBNcjloNl9LbjN4UmItcVpRQlcxOUVsSGc?oc=5",
+     "date": "2026-12-01"
+    }
+   ],
+   "headlines": [
+    {
+     "title": "Why injury-plagued Wisconsin basketball used short bench vs Northwestern",
+     "source": "Milwaukee Journal Sentinel",
+     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPYXFSS1BfNVhaUU1rSkoxOFF6eS16TUNnWnRpMDVtUm1sMk51d3pSQ1UxdGVXNGxYSDYzeHp5YmJYZDBseEFtOGpGSUVJMkY1dS1nV0lQSXNkX3JZTGVfcUQ1NGtJcWpsOFNlcUZkV1hTOGRqQzNUczEwWUZFMDZRd0dDYzhCTkxPTXJCQnVNSDJ2YkhRS3VxS1JsOThYZDFrYnhNX0VZcFpmWWJkZmdVN3hyN3BxQUxQYzVVeW1ob0lJbXB0eFZ0akExNmJhdVJBY1RfMF9HRWQ0QmdLUVhPbA?oc=5",
+     "date": "2026-12-02"
+    },
+    {
+     "title": "Wisconsin men's basketball guard to undergo season-ending knee surgery",
+     "source": "Dillon Graff",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQUExxc3pOaVlQUXJjWEFxa3hZR2FNVnM3U2lWVUtJUG5GUlItS0M5MjJfUGozdmpyc0J6RUE1RnE2djExVVJVVHZQZWVzLWhKMzJMOXh5eXpyMW03WXFZOGZlZy1FdkZyYnFmcFA2bFBXYkNmZzRkLVZTeXBNcjloNl9LbjN4UmItcVpRQlcxOUVsSGc?oc=5",
+     "date": "2026-12-01"
+    },
+    {
+     "title": "Wisconsin guard Jackson Ball out for season with knee injury, Brown to enroll early",
+     "source": "WMTV 15 NEWS",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPMkNqcHljYVc4OXBTRWw1SDBCTkRIU0FIVGFJS2duNTVabkgtWTJjTHo2djR2c1FtdERHZDRIQkVVb2NtVWRCaTRrVUg2aUdYV01Kb2RWNHo4czZtc3JTTkN6b2V6dFgzS0Yxdmk2aXlHOV9xTm9MX19lUGgwS1NKMElKWDZnSjlZM2hnZERTbzhrWVpLRFpTbzNjUWlkcUdPejR0OFY2bHEzWVQxUDM1NEtRUUrSAcgBQVVfeXFMTmtGdXBROTZYWjA0SjVkWVpzZHlQc1dudndMejhXZF9zWTYzdUNDY3huaVZNR2hDOE1VR2s5OFRRT0VZd0M5SllfTjVRaFdtajNYYXB3UVczX2NGVVAzZ2lvazFtQ05jN0Q1TnIyMklYMGs3TTdRVi1QTEM1MllwR2VnMHZDT1pPZ254dHZFQ2ZNeVVaQzR5cTQzQXJsdFh0VW5nVjVpQ0J5ZUg1ck9Va1pIeTlqWm52Unp6aG15cEpkbkZmd2ZlbnQ?oc=5",
+     "date": "2026-12-01"
+    },
+    {
+     "title": "Wisconsin men’s basketball loses third guard to season ending injury",
+     "source": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNeVZnRmFXM1Y0LWhhaWVCREF1bTNsdm9TYlhwalNaYUxfd2NHRllOZWxSSTIzVk9qU082eDBrVWdjcnh0Y2JlOXdOVHA1cXhHOEVOaFBIU19KTzJRYWpSVXNiY25xRVhyQ2M1UDhLMHlkQm9taXlpNEk4ZkNFOHB1M01YUWp0V0RYa242OGdDWGsxdHpVblV4VUpHZnBjMWxjQ2ltSHlWRGJraGU3Qnc?oc=5",
+     "date": "2026-12-01"
+    },
+    {
+     "title": "Wisconsin basketball loses Jackson Ball to season-ending knee injury",
+     "source": "Milwaukee Journal Sentinel",
+     "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNeXRVSTdaWHE4Z05Bek10SVJ4OV9oeS10VTFSMnhyZm1DMjFCcGhOa3FqRDUyM3ZUNnRrNHNxTkNTakxMMDFzVzFqam9rZVVtZjlZODBna0QwbkF6WGh0QVdzSGZrbkNYOFdQYjZXWEZGckU1UktUZkZjZjlwOTV6WDVMbDFvcDBvZ19feV93bVpQSHpqQU9ETGFLUGxKd1owVTQ5ZUV1eHd2Z1JxNTNrRUw1OVpHa3JUb3hSaHR0ZmdteFoyUTJTSTZSY2RnaEJSeGNadGRXb0lGcVVSUmFrWXhB?oc=5",
+     "date": "2026-12-01"
+    },
+    {
+     "title": "Wisconsin to add blue chip 2027 guard to roster in January after injuries",
+     "source": "Bucky's 5th Quarter",
+     "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNTEFsQ1FYQVVMSWtuNGFyNUw2dFUxZDF0bWdncXlfdkdLZDF2alN0R0NveXgzOFNkSmxGNnpwSXE4ZzQyOG15c3ZPRWJiNVU1NnFGT2x5VGJNcHpLbTdnQ1cwRlBYVXZLSDZuWjFudERnVHduN0VpS2VxRFlRSFozTHFJTHF3TUJwRTBBSmJzMW1NQWR6bDA3b0lDTnBURFpNdmFEZ0NuU0NVWWplRFVneU5xaU9OZGI1RWx4Ym5Fb0Z5SE43S25ILUJqdGVzRTdHbzM4TTEzMENQczJ6MHhCSkk3cC1nYlpxWlBFNWZuMFdnaXJsdF8tMjhSWDI2QUJjUHdkYUtJd1NoOHNVS3FXOHVR?oc=5",
+     "date": "2026-12-01"
+    }
+   ],
+   "roster": [
+    {
+     "name": "Owen Foxwell",
+     "mpg": 29.9,
+     "value": 2.5
+    },
+    {
+     "name": "Braeden Carrington",
+     "mpg": 28.2,
+     "value": 3.4
+    },
+    {
+     "name": "Nolan Winter",
+     "mpg": 24.8,
+     "value": 2.9
+    },
+    {
+     "name": "Austin Rapp",
+     "mpg": 22.2,
+     "value": 2.0
+    },
+    {
+     "name": "Eian Elmer",
+     "mpg": 21.4,
+     "value": 2.3
+    },
+    {
+     "name": "Jack Janicki",
+     "mpg": 17.8,
+     "value": 0.6
+    },
+    {
+     "name": "Will Garlock",
+     "mpg": 17.1,
+     "value": 1.3
+    },
+    {
+     "name": "Zach Kinziger",
+     "mpg": 13.0,
+     "value": 0.6
+    },
+    {
+     "name": "Victory Onuetu",
+     "mpg": 12.1,
+     "value": 0.4
+    }
+   ]
+  },
+  "Xavier": {
+   "name": "Xavier",
+   "items": [],
+   "headlines": [],
+   "roster": [
+    {
+     "name": "Tru Washington",
+     "mpg": 27.4,
+     "value": 1.7
+    },
+    {
+     "name": "Filip Borovicanin",
+     "mpg": 24.8,
+     "value": 1.8
+    },
+    {
+     "name": "Jovan Milicevic",
+     "mpg": 23.7,
+     "value": 1.8
+    },
+    {
+     "name": "Mike Nwoko",
+     "mpg": 21.8,
+     "value": 3.3
+    },
+    {
+     "name": "Kalek House",
+     "mpg": 20.0,
+     "value": 1.5
+    },
+    {
+     "name": "Gabriel Pozzato",
+     "mpg": 15.9,
+     "value": 1.1
+    },
+    {
+     "name": "Chance Westry",
+     "mpg": 15.6,
+     "value": 3.0
+    },
+    {
+     "name": "Ruben Dominguez",
+     "mpg": 15.6,
+     "value": 1.9
+    },
+    {
+     "name": "Nikos Chitikoudis",
+     "mpg": 15.1,
+     "value": 1.8
+    }
+   ]
+  }
+ }
+}
