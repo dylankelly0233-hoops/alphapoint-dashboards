@@ -1,6 +1,6 @@
 {
  "sport": "cbb",
- "generated": "2026-12-05T10:20:14-05:00",
+ "generated": "2026-12-05T11:20:27-05:00",
  "teams": {
   "Dayton": {
    "checked": "2026-12-05T10:20:14-05:00",
@@ -102,7 +102,7 @@
   },
   "Creighton": {
    "watch": [],
-   "checked": "2026-11-24T15:50:00-05:00"
+   "checked": "2026-12-05T11:20:27-05:00"
   },
   "Temple": {
    "checked": "2026-12-01T16:50:00-05:00",
@@ -372,7 +372,7 @@
   },
   "Baylor": {
    "watch": [],
-   "checked": "2026-12-05T10:20:14-05:00"
+   "checked": "2026-12-05T11:20:27-05:00"
   },
   "Clemson": {
    "checked": "2026-12-01T17:19:58-05:00",
@@ -468,7 +468,7 @@
    "checked": "2026-11-24T16:50:54-05:00"
   },
   "Memphis": {
-   "checked": "2026-12-05T10:20:14-05:00",
+   "checked": "2026-12-05T11:20:27-05:00",
    "watch": [
     {
      "direction": "too_low",
@@ -477,6 +477,14 @@
      "source": "Substack preview",
      "url": "https://roaclear.substack.com/p/what-to-expect-when-no-24-memphis-5f4",
      "date": "2026-11-28"
+    },
+    {
+     "direction": "too_low",
+     "since": "2026-11-29",
+     "text": "Guard Luke Almodovar (15 points a game) left the Nov. 29 Dayton loss early and sat out Dec. 2; Dec. 4 previews expect him back at Baylor, but no official report was found. Our rating fell after the Dayton loss that he missed most of.",
+     "source": "Sports Radio Harrisburg (AP preview)",
+     "url": "https://www.sportsradioharrisburg.com/2026/12/04/memphis-visits-baylor-in-clash-of-tourney-tested-teams/",
+     "date": "2026-12-04"
     }
    ]
   },
@@ -631,7 +639,7 @@
   },
   "App State": {
    "watch": [],
-   "checked": "2026-11-25T11:45:40-05:00"
+   "checked": "2026-12-05T11:20:27-05:00"
   },
   "Ole Miss": {
    "watch": [],
@@ -962,17 +970,8 @@
    "checked": "2026-12-02T16:48:00-05:00"
   },
   "Kentucky": {
-   "watch": [
-    {
-     "direction": "too_low",
-     "since": "2026-11-27",
-     "text": "Center Malachi Moreno (28 minutes a game) missed the 73-71 loss to Wichita State in concussion protocol; he is back at practice and previews on Dec. 2 expect him to play at Virginia, though no official report was found. That loss understates Kentucky if he plays.",
-     "source": "A Sea Of Blue",
-     "url": "https://www.aseaofblue.com/kentucky-wildcats-basketball/189056/malachi-moreno-injury-update-mark-pope",
-     "date": "2026-11-30"
-    }
-   ],
-   "checked": "2026-12-02T17:20:34-05:00"
+   "watch": [],
+   "checked": "2026-12-05T11:20:27-05:00"
   },
   "Minnesota": {
    "watch": [],
@@ -983,13 +982,13 @@
     {
      "direction": "too_high",
      "since": "2026-11-25",
-     "text": "Guard Jacob Lanier (14 minutes a game) sprained his MCL in the Southern win and is out 6 to 8 weeks, the school said Nov. 28; a small loss for the rotation.",
+     "text": "Guard Jacob Lanier (14 minutes a game) sprained his MCL in the Nov. 25 Southern win and is out 6 to 8 weeks, the school said Nov. 28; he is out Saturday, a small loss for the rotation.",
      "source": "Yahoo Sports",
      "url": "https://sports.yahoo.com/mens-college-basketball/articles/nebraska-basketball-guard-jacob-lanier-124525117.html",
      "date": "2026-12-01"
     }
    ],
-   "checked": "2026-12-02T18:41:38-05:00"
+   "checked": "2026-12-05T11:20:27-05:00"
   },
   "Notre Dame": {
    "watch": [
@@ -2537,7 +2536,7 @@
    "swings": {
     "Creighton": "Our Creighton rating fell 1.4 pts after the 69-96 loss at Louisville on Nov. 28; the market is Creighton −1.5, so the market did not follow us down."
    },
-   "checked": "2026-12-04T20:20:44-05:00"
+   "checked": "2026-12-05T11:20:27-05:00"
   },
   "401919035": {
    "swings": {
@@ -2573,7 +2572,13 @@
    "checked": "2026-12-05T10:20:14-05:00"
   },
   "401909754": {
-   "checked": "2026-12-05T10:20:14-05:00"
+   "checked": "2026-12-05T11:20:27-05:00",
+   "swings": {
+    "Memphis": "Our Memphis rating fell 3.5 pts after the 70-78 home loss to Dayton on Nov. 29, when guard Luke Almodovar (15 points a game) was hurt early; he sat out the Dec. 2 win over Jackson State and is expected to play at Baylor, per Dec. 4 previews, though no official report was found."
+   }
+  },
+  "401921805": {
+   "checked": "2026-12-05T11:20:27-05:00"
   }
  }
 }
