@@ -1,6 +1,94 @@
 {
- "generated": "2026-12-05T08:27:10+00:00",
+ "generated": "2026-12-05T22:51:37+00:00",
  "items": [
+  {
+   "sport": "nfl",
+   "where": "teams/CHI/watch[0]",
+   "text": "TE Colston Loveland (knee) and CB Kyler Gordon (shoulder, missed two games) were the only DNPs on Wednesday's report.",
+   "issues": [
+    "games-missed count (\"missed two games\") last verified 3 days ago: re-count it from the game log"
+   ]
+  },
+  {
+   "sport": "nfl",
+   "where": "teams/DAL/watch[0]",
+   "text": "G TJ Bass needs knee surgery and is likely out for the regular season; G Tyler Booker (high ankle) has missed two games, so rookie Drew Shelton could start.",
+   "issues": [
+    "games-missed count (\"missed two games\") last verified 3 days ago: re-count it from the game log"
+   ]
+  },
+  {
+   "sport": "nfl",
+   "where": "games/2026_13_JAX_CHI/reasons[2]",
+   "text": "Bears CB Kyler Gordon (shoulder, missed two games) and TE Colston Loveland (knee) were Wednesday's only DNPs, which cuts the other way; Caleb Williams (finger) was estimated full.",
+   "issues": [
+    "games-missed count (\"missed two games\") last verified 3 days ago: re-count it from the game log"
+   ]
+  },
+  {
+   "sport": "nfl",
+   "where": "games/2026_13_DAL_SEA/reasons[2]",
+   "text": "Dallas G TJ Bass needs knee surgery and is likely out for the regular season, and G Tyler Booker has missed two games, so rookie Drew Shelton could start (about 0.6 pts).",
+   "issues": [
+    "games-missed count (\"missed two games\") last verified 3 days ago: re-count it from the game log"
+   ]
+  },
+  {
+   "sport": "cfb",
+   "where": "teams/South Alabama/watch[0]",
+   "text": "QB Bishop Davenport missed 6 games (Sept. 19-Oct. 31) and started the last 4 after returning Nov. 7 (3-1); the games without him still weigh on our rating.",
+   "issues": [
+    "games-missed count (\"missed 6 games\") last verified 3 days ago: re-count it from the game log"
+   ]
+  },
+  {
+   "sport": "cfb",
+   "where": "teams/Central Michigan/watch[0]",
+   "text": "Starting QB Angel Flores (concussion, then ankle surgery) is out for the rest of 2026 and missed the last 5 games (Oct. 24-Nov. 28); Jadyn Glasser starts. Our rating still carries Flores' starts.",
+   "issues": [
+    "games-missed count (\"missed 5 games\") last verified 3 days ago: re-count it from the game log"
+   ]
+  },
+  {
+   "sport": "cfb",
+   "where": "games/401869939/reasons[1]",
+   "text": "Troy QB Goose Crowder missed two games (Oct. 29, Nov. 7) and started the last three since returning, though Troy lost 45-7 to Georgia Southern on Nov. 21.",
+   "issues": [
+    "games-missed count (\"missed two games\") last verified 3 days ago: re-count it from the game log"
+   ]
+  },
+  {
+   "sport": "cfb",
+   "where": "games/401869939/returning[0]",
+   "text": "Starting QB back since Nov. 15 after missing two games (Oct. 29, Nov. 7).",
+   "issues": [
+    "games-missed count (\"missed two games\") last verified 3 days ago: re-count it from the game log"
+   ]
+  },
+  {
+   "sport": "cbb",
+   "where": "games/401920537/summary",
+   "text": "Miami gets forward Malik Reneau back (he played 29 minutes vs TCU after missing two games), which covers some of the gap; Michigan has lost its last two, to Villanova and Creighton.",
+   "issues": [
+    "games-missed count (\"missed two games\") last verified 3 days ago: re-count it from the game log"
+   ]
+  },
+  {
+   "sport": "cbb",
+   "where": "games/401920537/swings/Miami",
+   "text": "Malik Reneau returned Nov. 24 vs TCU after missing two games; the market prices him in, while our ratings carry the games without him.",
+   "issues": [
+    "games-missed count (\"missed two games\") last verified 3 days ago: re-count it from the game log"
+   ]
+  },
+  {
+   "sport": "cbb",
+   "where": "games/401920529/returning[0]",
+   "text": "Missed two games (Coastal Carolina, Maryland) with a knee injury; returned for 18 minutes at Iowa State on Nov. 26.",
+   "issues": [
+    "games-missed count (\"missed two games\") last verified 3 days ago: re-count it from the game log"
+   ]
+  },
   {
    "sport": "nba",
    "where": "teams/ATL/watch[0]",

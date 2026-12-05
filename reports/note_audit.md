@@ -1,6 +1,28 @@
-Date: 2026-12-05 03:27
-Flagged: 21 note sentences could not be confirmed against the results feeds
+Date: 2026-12-05 17:51
+Flagged: 32 note sentences could not be confirmed against the results feeds
 
+NFL teams/CHI/watch[0]: games-missed count ("missed two games") last verified 3 days ago: re-count it from the game log
+    "TE Colston Loveland (knee) and CB Kyler Gordon (shoulder, missed two games) were the only DNPs on Wednesday's report."
+NFL teams/DAL/watch[0]: games-missed count ("missed two games") last verified 3 days ago: re-count it from the game log
+    "G TJ Bass needs knee surgery and is likely out for the regular season; G Tyler Booker (high ankle) has missed two games, so rookie Drew Shelton could start."
+NFL games/2026_13_JAX_CHI/reasons[2]: games-missed count ("missed two games") last verified 3 days ago: re-count it from the game log
+    "Bears CB Kyler Gordon (shoulder, missed two games) and TE Colston Loveland (knee) were Wednesday's only DNPs, which cuts the other way; Caleb Williams (finger) was estimated full."
+NFL games/2026_13_DAL_SEA/reasons[2]: games-missed count ("missed two games") last verified 3 days ago: re-count it from the game log
+    "Dallas G TJ Bass needs knee surgery and is likely out for the regular season, and G Tyler Booker has missed two games, so rookie Drew Shelton could start (about 0.6 pts)."
+CFB teams/South Alabama/watch[0]: games-missed count ("missed 6 games") last verified 3 days ago: re-count it from the game log
+    "QB Bishop Davenport missed 6 games (Sept. 19-Oct. 31) and started the last 4 after returning Nov. 7 (3-1); the games without him still weigh on our rating."
+CFB teams/Central Michigan/watch[0]: games-missed count ("missed 5 games") last verified 3 days ago: re-count it from the game log
+    "Starting QB Angel Flores (concussion, then ankle surgery) is out for the rest of 2026 and missed the last 5 games (Oct. 24-Nov. 28); Jadyn Glasser starts. Our rating still carries Flores' starts."
+CFB games/401869939/reasons[1]: games-missed count ("missed two games") last verified 3 days ago: re-count it from the game log
+    "Troy QB Goose Crowder missed two games (Oct. 29, Nov. 7) and started the last three since returning, though Troy lost 45-7 to Georgia Southern on Nov. 21."
+CFB games/401869939/returning[0]: games-missed count ("missed two games") last verified 3 days ago: re-count it from the game log
+    "Starting QB back since Nov. 15 after missing two games (Oct. 29, Nov. 7)."
+CBB games/401920537/summary: games-missed count ("missed two games") last verified 3 days ago: re-count it from the game log
+    "Miami gets forward Malik Reneau back (he played 29 minutes vs TCU after missing two games), which covers some of the gap; Michigan has lost its last two, to Villanova and Creighton."
+CBB games/401920537/swings/Miami: games-missed count ("missed two games") last verified 3 days ago: re-count it from the game log
+    "Malik Reneau returned Nov. 24 vs TCU after missing two games; the market prices him in, while our ratings carry the games without him."
+CBB games/401920529/returning[0]: games-missed count ("missed two games") last verified 3 days ago: re-count it from the game log
+    "Missed two games (Coastal Carolina, Maryland) with a knee injury; returned for 18 minutes at Iowa State on Nov. 26."
 NBA teams/ATL/watch[0]: 18-11: not found as a score or record in ESPN results
     "CJ McCollum (calf, at least four weeks) has missed four straight, all Atlanta wins (11/18-11/27); he, Jock Landale (toe), Mouhamed Gueye and Asa Newell are out at NY, NBA 11:30 AM ET report."
 NBA teams/CLE/watch[0]: 3-4: not found as a score or record in ESPN results
