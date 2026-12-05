@@ -1,6 +1,5 @@
-Date: 2026-12-04 16:55
+Date: 2026-12-05 11:41
 Status: pushed
-Week 20261204; inputs built 2026-12-04 16:25 ET; Injury Wire late check: 11 items on 8 teams (unchanged from 11:55 run); movers: Oregon (Johnson, Bol Bowen out), Florida State (Abaev out, Rancik questionable), Gonzaga (Harwell day-to-day).
-Late searches (Kentucky, Notre Dame, Michigan State, Gonzaga, Kansas) found no newer news than the wire already had.
-Research Assistant: not re-run, gap_candidates_cbb.json is still missing from the data branch; gap_notes_cbb.json (11:25 ET) kept unchanged.
-! Warning: no CBB gap candidates in build inputs.
+Week 20261205; inputs built 2026-12-05 11:22 ET; Injury Wire: 11 items on 8 teams; movers: Oregon (Johnson, Bol Bowen out), Florida State (Abaev out), Gonzaga (Harwell day-to-day). Full run; web searches thin, many sites blocked (403), so no newer news than the wire already had.
+Research Assistant: re-check of the 11:20 run; 6 watch teams stamped with no items found; 4 gap games keep their verdicts (all unexplained).
+Dropped stale Mississippi State (Grace) item: headlines say he returned Dec. 2.
