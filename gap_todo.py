@@ -24,11 +24,11 @@ from zoneinfo import ZoneInfo
 SPORTS = ('nfl', 'cfb', 'cbb', 'nba', 'nhl')   # EPL is 'coming soon' and gets no Research Assistant work until it returns
 # NBA / NHL (Dylan, 2026-12-06: research back on, mindful of usage): only the big gaps, once, on game day when the
 # injury reports and goalies are known (from 2 PM ET for that day's slate, or 5 hours before a matinee). No swings and
-# no team-by-team Rating watch. Their pre-game re-check happens when a run is started for something else; it never
-# starts one by itself (ra_trigger.py).
+# no team-by-team Rating watch. Their pre-game re-checks can start a run, but wait for
+# the normal spacing between runs so a night's games batch (ra_trigger.py).
 LEAN = ('nba', 'nhl')
 LEAN_HOUR, LEAN_H = 14, 5
-LEAN_FINAL_FIRES = False     # True: an NBA / NHL pre-game re-check may start a run (at the normal spacing). Needs Dylan's OK (usage)
+LEAN_FINAL_FIRES = True      # an NBA / NHL pre-game re-check may start a run, at the normal spacing (Dylan OK'd 2026-12-06)
 WINDOW_H = {'nfl': 24 * 7, 'cfb': 24 * 7, 'nba': 36, 'cbb': 36, 'nhl': 36, 'epl': 72}
 STALE_H, STALE_SOON = 12, 12
 FINAL_H = 2          # every game showing research is re-verified within its last 2 hours before kickoff
