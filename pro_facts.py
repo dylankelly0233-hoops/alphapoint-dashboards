@@ -79,6 +79,38 @@ def lineup_changes(players, v, roster, status, k, now, usual):
     return res
 
 
+WHO = {}               # NBA: {team: whos_out() rows} for this build's cards (kept out of the research file: usage)
+ROTATION_MPG = 20      # rotation player, as on the Injury Wire
+
+
+def whos_out(feed, abbr, players, v, k, usual, changes):
+    """
+    {team: [{'player', 'status', 'missed', 'team_games', 'never', 'pts'}]}: every listed player who plays 20+ minutes or
+    whose value is MIN_PTS+ points (so a star who hasn't played yet this season counts), biggest first. missed = straight
+    team games missed. pts = the part of the absence our line doesn't include yet (lineup_changes), else None.
+    """
+    out = {}
+    dates = {t: sorted(x['date'].astype(str).str[:10].unique()) for t, x in players.groupby('team')}
+    last = players.assign(d=players['date'].astype(str).str[:10]).groupby('player')['d'].max()
+    for tm in feed:
+        t = abbr.get(tm.get('displayName'))
+        if t not in dates:
+            continue
+        new = {x['player']: x['pts'] for a in ('out', 'maybe') for x in (changes.get(t) or {}).get(a, [])}
+        rows = []
+        for i in tm['injuries']:
+            p, st = i['athlete']['displayName'], str(i.get('status') or '').strip().lower()
+            worth, mpg = k * v.get(p, 0.0), float(usual.get(p, 0) or 0)
+            if not st or 'available' in st or st == 'active' or (mpg < ROTATION_MPG and worth < MIN_PTS):
+                continue
+            rows.append({'player': p, 'status': st, 'never': p not in last.index, 'team_games': len(dates[t]),
+                         'missed': sum(1 for d in dates[t] if p not in last.index or d > last[p]), 'pts': new.get(p),
+                         'sort': (not any(g in st for g in GONE), -worth, -mpg)})
+        if rows:
+            out[t] = sorted(rows, key=lambda r: r['sort'])
+    return out
+
+
 def _recent(team, done, names, n=3):
     """done: date, home, away, home_s, away_s, end."""
     g = done[(done['home'] == team) | (done['away'] == team)].sort_values('date').tail(n)
@@ -111,6 +143,8 @@ def nba(line, players, done, full, short):
         now = pd.Timestamp.now(tz=mr.ET).normalize().tz_localize(None)
         usual = players.sort_values('date').groupby('player').tail(10).groupby('player')['minutes'].mean()
         ch = lineup_changes(players, v, roster, status, ns.K, now, usual)
+        WHO.clear()
+        WHO.update(whos_out(feed, {n: t for t, n in full.items()}, players, v, ns.K, usual, ch))
         for t, c in ch.items():
             facts[t].update(c)
             x = players[players['team'] == t]

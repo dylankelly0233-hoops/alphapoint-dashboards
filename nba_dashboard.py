@@ -101,6 +101,33 @@ def _signal(c, games):
     return '' if c is None or c != c else 'BUY' if c < -spot else 'SELL' if c > spot else ''
 
 
+def _feed_time():
+    """When the injury list was last read (the cards used to show an old curated file's time)."""
+    try:
+        return datetime.fromtimestamp(os.path.getmtime('news_cache_nba_injuries.json')).astimezone().isoformat()
+    except OSError:
+        return None
+
+
+def whos_out_row(away, home, short):
+    """Card front (Dylan, 2026-12-06: every sport's card at the NFL level): who is out or questionable on each team."""
+    lines = []
+    for t in (away, home):
+        bits = []
+        for r in pro_facts.WHO.get(t) or []:
+            n = r['missed']
+            how = ('not played this season' if r['never'] else f"{n} straight game{'' if n == 1 else 's'} missed" if n else 'played last game')
+            pts = f", ≈{r['pts']:g} pts{'' if any(x in r['status'] for x in pro_facts.GONE) else ' if he sits'}" if r['pts'] else ''
+            bits.append(f"{r['player']} ({r['status']}, {how}{pts})")
+        if bits:
+            lines.append(f'<span class="inj"><b>{theme.esc(short.get(t, t))}:</b> {theme.esc(", ".join(bits))}</span>')
+    if not lines:
+        return ''
+    when = _feed_time()
+    return (f'<div class="lmove injrow">{theme.k("Who\'s out")}<span class="injlist">{"".join(lines)}</span>'
+            + (f'<span class="hint injasof">Injury list read {theme.esc(gr.when_text(when))}</span>' if when else '') + '</div>')
+
+
 def generate_html(power, metrics, days, info):
     top8 = set(power.loc[power['rank'] <= 8, 'abbr'])         # featured games: both teams in our top quarter
     _c = lambda v: v if isinstance(v, str) else ''
@@ -209,9 +236,10 @@ def generate_html(power, metrics, days, info):
             when = mr.when(g)
             line_html = ex.line_move(info['opened'].get(g['game_id']), g['market'], pm, short[g['home']], short[g['away']],
                                      'First seen').replace('before trusting the edge', 'first')
-            move = ''
-            if not g['score']:
-                move += ex.injury_card_row(info.get('inj_cards'), g['away'], g['home'], lambda t: short.get(t, t), sport='nba')
+            who_html = '' if g['score'] else whos_out_row(g['away'], g['home'], short)
+            move = who_html
+            if not g['score'] and not pro_facts.WHO:          # no lineup facts this build: the plain injury row
+                move += ex.injury_card_row(info.get('inj_cards'), g['away'], g['home'], lambda t: short.get(t, t), sport='nba', gen=_feed_time())
             move += ex.why_row([('Ratings', margin - g['hfa']), ('Home court', 0.0 if g['neutral'] else HFA_POINTS)]
                                + [(f'{short.get(t, t)} back-to-back', -p if t == g['home'] else p) for t, p in g['rest_parts']],
                                margin, g['market'], g['home'], g['away'], lambda t: short.get(t, t))
@@ -234,7 +262,7 @@ def generate_html(power, metrics, days, info):
             card = theme.game_card(when, venue, side(g['away'], a_r), side(g['home'], h_r),
                                    proj, mkt, g['score'],
                                    mr.gap_html('nba', pm - g['market']), move=move, edge_label='Gap',
-                                   gid=g['game_id'], popup=True, blurb=blurb, facts=line_html)
+                                   gid=g['game_id'], popup=True, blurb=blurb, facts=who_html + line_html)
             cards += card
             reasons = info['featured'].get(g['game_id'])
             if reasons:
