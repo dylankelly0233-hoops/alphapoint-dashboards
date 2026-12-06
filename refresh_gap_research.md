@@ -124,11 +124,23 @@ Rough sizes (point spread) for judging what is meaningful: NFL starting QB 4-7 p
 
 **NHL and EPL are in goals** (`unit` = `goals`; `ours` / `market` / `gap` are expected goal margins, positive = home; `ours_text` / `market_text` are win probabilities, and EPL's include the draw). Rough sizes: NHL starting goalie vs backup 0.2-0.4 goals (our line assumes each team's usual mix of goalies); an NHL top-line forward or No. 1 defenseman 0.1-0.2; EPL first-choice striker or keeper 0.15-0.3; another single starter 0.05-0.15; a new manager 0-0.2. NHL sources: the team's own injury and lineup announcements, the coach's morning-skate quotes, Daily Faceoff starting goalies. EPL sources: the manager's pre-match press conference (usually two days before), the club's official team news, the Premier League's injury page; the confirmed XI comes an hour before kickoff. EPL schedule spots to check: a European midweek game, an international break, a cup game, three games in a week.
 
-## NBA and NHL (2026-12-06): a short, game-day check
+## NBA and NHL (2026-12-06): every team on game day, then the big gaps
 Our NBA and NHL lines come from the market itself: the closing lines of each team's recent games plus final scores,
 newer games counting more. So `ours` is where the line would be **if nothing had changed**, and a gap asks one
 question: **what changed since these teams' last few games?** Keep usage low:
-- Research only the games `gap_todo.py` lists. No Rating watch, no swings, no other games.
+- **Team news, every team `gap_todo.py` lists as `stale`** (Dylan, 2026-12-06: news on all games, like NFL). Work
+  league by league, not team by team: one or two pages cover a whole slate. NHL: NHL.com's projected lineups / status
+  report for the day, then Daily Faceoff's starting goalies. NBA: the official injury report, plus `what_changed` and
+  `injury_wire` in the candidates. Search for a single team only when those pages raise a question (about 6-10 page
+  reads for both leagues together). Write in `teams[<key>]`:
+  `"checked": "<now>", "tonight": {"gid": "<gid>", "text": "...", "source": "...", "url": "...", "date": "..."}, "watch": [...]`
+  - `tonight` is **required for every team**, one or two short sentences: key players out or questionable, who is back,
+    and for NHL the expected goalie and whether he is confirmed. Nothing to report: "No new absences on the injury report."
+    Replace the previous game's `tonight`.
+  - `watch`: only a real reason our rating is off now (a new absence, a return, a trade, a coaching change), at most 2
+    per team. Most teams have none. Drop items that the team's last few games already reflect (about 2 weeks).
+- **Then the gaps it lists** (verdict, `why`, numbers, sources). No swings.
+- Pre-game check (`final`): update `tonight`, `watch` and the verdict for what changed since; one look per league.
 - **Start from `what_changed`** (per team, from our data feeds, so don't search for what it already says):
   - NBA `out` / `back`: players missing tonight who were in the recent games, or the reverse, with `pts` = how far that
     should move the line and `missed` = straight games missed. A player out for weeks is already in the recent lines,
@@ -139,7 +151,7 @@ question: **what changed since these teams' last few games?** Keep usage low:
   - `market_lately`: how far the lines of the team's last 3 games sat from our rating of it (+ = the market was higher).
     When it points the same way as tonight's gap, the market has changed its mind about the team: say so.
   - `recent_games`: the last 3 results (NBA: regulars `missing`). `opened` and `pinnacle` (NBA): how the line moved.
-- **Then search only for what is missing**, about 1-3 searches or page reads a game, and stop once the gap is covered.
+- **For a gap, search only for what is missing**, about 1-3 searches or page reads a game, and stop once the gap is covered.
   NBA: confirm tonight's official injury report; a star back after missing the whole season (our feeds can't size him);
   a trade. NHL: confirmed or expected starting goalies first, then new injuries and returns (we have no NHL injury
   feed). If `what_changed` covers the gap, one look at the official report or goalie news is enough.

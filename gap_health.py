@@ -45,6 +45,10 @@ def check(sport):
     watch = sum(1 for t in (n.get('teams') or {}).values() if t.get('watch'))
     line = (f'{sport.upper()}: notes {age:.0f}h old · gaps researched {len(done)}/{len(flagged)} · '
             f'rating-watch teams {watch} · swings explained {len(sw_done)}/{len(sw)}')
+    if sport in ('nba', 'nhl'):
+        gids = {str(g['gid']): g for g in games}
+        have = sum(1 for t in (n.get('teams') or {}).values() if str((t.get('tonight') or {}).get('gid')) in gids)
+        line += f' · team news for {have} teams in upcoming games'
     import gap_todo                       # same windows the catch-up uses (football 7 days, basketball 36 h, NBA / NHL game day)
     if age > STALE_H and sport not in gap_todo.LEAN:
         warn.append(f'{sport.upper()} Research Assistant notes are {age:.0f} hours old')

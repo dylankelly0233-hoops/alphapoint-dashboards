@@ -23,8 +23,8 @@ from zoneinfo import ZoneInfo
 
 SPORTS = ('nfl', 'cfb', 'cbb', 'nba', 'nhl')   # EPL is 'coming soon' and gets no Research Assistant work until it returns
 # NBA / NHL (Dylan, 2026-12-06: research back on, mindful of usage): only the big gaps, once, on game day when the
-# injury reports and goalies are known (from 2 PM ET for that day's slate, or 5 hours before a matinee). No swings and
-# no team-by-team Rating watch. Their pre-game re-checks can start a run, but wait for
+# injury reports and goalies are known (from 2 PM ET for that day's slate, or 5 hours before a matinee). No swings.
+# Every team playing that day also gets one check (Dylan, 2026-12-06: news on all games, like NFL): the 'stale' list. Their pre-game re-checks can start a run, but wait for
 # the normal spacing between runs so a night's games batch (ra_trigger.py).
 LEAN = ('nba', 'nhl')
 LEAN_HOUR, LEAN_H = 14, 5
@@ -110,6 +110,13 @@ def todo(sport, cand_dir='.', now=None):
         for g in games.values():
             if upcoming(g, STALE_SOON):
                 stale += [g.get('away'), g.get('home')]
+    if sport in LEAN:                                 # each team once per game day, in the same window as the gaps
+        for g in games.values():
+            for t in (g.get('away'), g.get('home')) if upcoming(g, win) else ():
+                e = teams.get(t) or {}
+                chk = _latest([e.get('checked')])
+                if chk is None or chk < _kick(g) - timedelta(hours=12) or str((e.get('tonight') or {}).get('gid')) != str(g['gid']):
+                    stale.append(t)
     # fact-check flags (note_audit.py, run by GitHub Actions twice a day): sentences still in the notes exactly as flagged
     audit = []
     au = _load(os.path.join('reports', 'note_audit.json')) or {}

@@ -28,7 +28,8 @@ sport's current `injury_wire_{sport}.json`, then use `/tmp/in/gap_candidates_{sp
   answer. Write the `why` from the existing `reasons` (plain-language rules in the runbook; re-check the news only if
   the reasons look out of date), add `numbers` and `sources` if missing, and stamp `checked`.
 - **swing**: write the one sentence in `games[<gid>].swings[<team>]`.
-- **stale**: re-check those teams' Rating watch for news since the notes were written (scratches, returns, status
+- **stale**, NBA / NHL: those teams play today and need their game-day team news ("NBA and NHL" in the runbook).
+- **stale**, other sports: re-check those teams' Rating watch for news since the notes were written (scratches, returns, status
   changes); update, add or remove their items.
 - **audit** (fact-check flags from `note_audit.py`, which GitHub Actions runs twice a day against the nflverse / CFBD / CBBD results): the
   sentence at `where` in `gap_notes_{sport}.json` has a score, record, named result or games-missed count that

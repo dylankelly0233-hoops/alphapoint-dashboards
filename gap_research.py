@@ -635,8 +635,11 @@ def write_candidates(sport, games, wire_path=None, wire=None, sharp=None):
     out = []
     for g in games:
         o, m = g.get('ours'), g.get('market')
-        if o is None or m is None or o != o or m != m:
+        no_line = m is None or m != m
+        if o is None or o != o or (no_line and sport not in LEAN):
             continue
+        if no_line:                 # NBA / NHL: every game is researched, line or not
+            m = o
         gap = o - m
         flag = abs(gap) >= GAP_MIN[sport]
         if not flag and sport not in WATCH_ALL:
@@ -654,6 +657,8 @@ def write_candidates(sport, games, wire_path=None, wire=None, sharp=None):
         if recent:      # who played in the last games vs who is healthy now (research only)
             rec['recent_games'] = {nm: _compact_recent(recent.get(t) or [])
                                    for t, nm in ((g['home'], g['home_name']), (g['away'], g['away_name']))}
+        if no_line:
+            rec.update(market=None, gap=None, market_text=None)
         if sport in LEAN:
             rec.pop('we_like')      # a gap here is something to explain, never a side
             rec['what_changed'] = {nm: {k: v for k, v in _pf(sport, t).items() if (flag or k != 'recent_games') and (k != 'played_yesterday' or _today_game(g['gid']))}
@@ -893,6 +898,18 @@ def watch_bits(sport, team, name):
     return out
 
 
+def tonight_bits(sport, gid, teams):
+    """NBA / NHL: each team's lineup news for this game (notes teams[key]['tonight'], one per game day), tied to its gid."""
+    out = []
+    for key, name in teams:
+        x = ((notes(sport).get('teams') or {}).get(key) or {}).get('tonight') or {}
+        if x.get('text') and str(x.get('gid')) == str(gid):
+            src = (f' <a href="{theme.esc(x["url"])}" target="_blank" rel="noopener">{theme.esc(x.get("source") or "source")}</a>'
+                   if x.get('url') else '')
+            out.append(f'· <b>{theme.esc(name)}</b>: {theme.esc(x["text"])}{src}')
+    return out
+
+
 def last_verified(sport, gid, *teams):
     """
     When this game's research was last checked (Dylan, 2026-11-22: a 'last verified' time on every note is 'an absolute
@@ -1024,6 +1041,8 @@ def card_row(sport, gid, ours, market, home, away, home_name, away_name, complet
     Pinnacle's move from our side, gap left) · sources · last verified, with the reason sentences folded under Details.
     sharp: this game's odds_api.sharp_lines entry (for the Pinnacle move), or None.
     """
+    if sport in LEAN and ours is not None and (market is None or market != market):
+        market = ours                # no line posted yet: the team news still shows
     if completed or ours is None or market is None or ours != ours or market != market:
         return ''
     gap = ours - market
@@ -1031,7 +1050,8 @@ def card_row(sport, gid, ours, market, home, away, home_name, away_name, complet
     n_any = (notes(sport).get('games') or {}).get(str(gid))
     n = n_any if big else None
     watch = watch_bits(sport, away, away_name) + watch_bits(sport, home, home_name)
-    bits = []
+    news = tonight_bits(sport, gid, ((away, away_name), (home, home_name))) if sport in LEAN else []
+    bits = ['<span class="gsub">Team news</span>'] + news if news else []
     if watch:
         bits.append('<span class="gsub">Rating watch</span>')
         bits += watch
@@ -1079,7 +1099,7 @@ def card_row(sport, gid, ours, market, home, away, home_name, away_name, complet
                            'Not researched yet; usually a player returning or going out that our ratings do not see yet.'))
     if not bits:
         return ''
-    if sport in LEAN and not (n_any or {}).get('verdict'):      # only scripted facts: nobody has researched this game
+    if sport in LEAN and not (n_any or {}).get('verdict') and not news and not watch:      # only scripted facts: nobody has researched this game
         return (f'<div class="lmove gapwhy">{theme.k("Research Assistant")}' + ''.join(f'<div>{b}</div>' for b in bits) + '</div>')
     gen = last_verified(sport, gid, (home, home_name), (away, away_name))
     bits.append(f'<span class="hint">{"Last verified " + theme.esc(when_text(gen)) if gen else "Not researched yet"}. '
