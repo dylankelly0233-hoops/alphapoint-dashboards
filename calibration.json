@@ -1,38 +1,38 @@
 {
   "nfl": {
-    "scale": 1.012,
-    "hfa": 1.5,
-    "market_updated": "2026-11-22T18:38+00:00",
+    "scale": 1.001,
+    "hfa": 1.3,
+    "market_updated": "2026-12-06T21:12+00:00",
     "value_share": 0.05,
     "value_share_since": "2026-11-24"
   },
   "cfb": {
-    "scale": 0.859,
-    "hfa": 2.4,
-    "market_updated": "2026-11-29T21:12+00:00",
-    "crowd_slope": 1.14,
-    "value_share": 0.385,
+    "scale": 0.856,
+    "hfa": 2.3,
+    "market_updated": "2026-12-06T21:12+00:00",
+    "crowd_slope": 1.15,
+    "value_share": 0.387,
     "weights": {
       "sagarin": 0.5,
       "sp": 0.5
     },
-    "updated": "2026-11-29T21:12+00:00",
-    "games": 162,
+    "updated": "2026-12-06T21:12+00:00",
+    "games": 171,
     "value_share_since": "2026-11-24"
   },
   "cbb": {
-    "scale": 0.994,
+    "scale": 0.993,
     "hfa": 2.8,
-    "market_updated": "2026-11-29T21:12+00:00",
-    "crowd_slope": 0.53,
+    "market_updated": "2026-12-06T21:12+00:00",
+    "crowd_slope": 0.33,
     "value_share": 0.0,
     "weights": {
       "TeamRankings": 1.0,
       "AlphaPoint model": 1.0,
       "Haslametrics": 1.0
     },
-    "updated": "2026-11-29T21:12+00:00",
-    "games": 521,
+    "updated": "2026-12-06T21:12+00:00",
+    "games": 786,
     "value_share_since": "2026-11-24"
   },
   "nba": {
@@ -49,10 +49,10 @@
     "tie_boost": 1.385
   },
   "epl": {
-    "dc_rho_updated": "2026-11-29T21:12+00:00",
-    "dc_rho": -0.098,
-    "scale": 1.15,
+    "dc_rho_updated": "2026-12-06T21:12+00:00",
+    "dc_rho": -0.117,
+    "scale": 1.232,
     "hfa": 0.29,
-    "market_updated": "2026-11-29T21:12+00:00"
+    "market_updated": "2026-12-06T21:12+00:00"
   }
 }

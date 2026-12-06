@@ -43,3 +43,12 @@ date,sport,setting,old,new,games,why
 2026-11-29,cbb,value_share,-0.109,0.0,270,our logged games show -0.07 ± 0.31 over 270 games; backtest -0.11
 2026-11-29,nhl,tie_boost,1.425,1.385,,21.1% of 427 games reached overtime
 2026-11-29,epl,dc_rho,-0.078,-0.098,,27.5% of 120 matches drawn
+2026-12-06,nfl,scale,1.012,1.001,31,market lines imply spread 1.00x and home edge 0.78 over 31 games
+2026-12-06,nfl,hfa,1.5,1.3,31,market lines imply spread 1.00x and home edge 0.78 over 31 games
+2026-12-06,cfb,scale,0.859,0.856,80,market lines imply spread 0.77x and home edge 2.25 over 80 games
+2026-12-06,cfb,hfa,2.4,2.3,80,market lines imply spread 0.77x and home edge 2.25 over 80 games
+2026-12-06,cfb,crowd_slope,1.14,1.15,74,market lines imply 0.74 points per doubling of crowd over 74 home games
+2026-12-06,cbb,scale,0.994,0.993,644,market lines imply spread 0.99x and home edge 2.79 over 644 games
+2026-12-06,cbb,crowd_slope,0.53,0.33,489,market lines imply 0.01 points per doubling of crowd over 489 home games
+2026-12-06,epl,scale,1.15,1.232,50,market lines imply spread 1.46x and home edge 0.29 over 50 games
+2026-12-06,epl,dc_rho,-0.098,-0.117,,30.0% of 140 matches drawn
