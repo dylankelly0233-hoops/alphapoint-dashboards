@@ -360,6 +360,62 @@ def slate(back=6):
     return out
 
 
+WHO_MPG = 20.0      # a regular, as in the Research Assistant's recent lineups
+
+
+def whos_out(pvals, pg):
+    """
+    {team: {'date': last game in the box scores, 'rows': [{'name', 'key', 'missed', 'all'}]}}: regulars (20+ minutes a game
+    this season) with no minutes in the team's last game, most valuable first. Every D1 team, from stat lines: college
+    basketball has no injury list. missed = straight team games; all = absent from every game we hold (about 2 weeks).
+    """
+    if pg is None or pg.empty or pvals.empty:
+        return {}
+    x = pg[pg['minutes'] > 0]
+    x = x[x.groupby(['game_id', 'team'])['minutes'].transform('sum') >= 180]        # skip half-filled box scores
+    x = x.assign(key=x['player'].map(cp._norm))
+    regs = pvals[(pvals['mpg'] >= WHO_MPG) & (pvals['games'] > 0)].sort_values('value', ascending=False)
+    out, by = {}, {t: r for t, r in regs.groupby('team', sort=False)}
+    for t, g in x.groupby('team'):
+        games = g.drop_duplicates('game_id').sort_values('date', kind='stable')
+        ids = list(games['game_id'])[::-1]
+        played = {i: set(k) for i, k in g.groupby('game_id')['key']}
+        rows = []
+        for r in by[t].itertuples() if t in by else ():
+            n = next((i for i, gid in enumerate(ids) if r.key in played[gid]), len(ids))
+            if n:
+                rows.append({'name': r.name, 'key': r.key, 'missed': n, 'all': n == len(ids)})
+        out[t] = {'date': games['date'].iloc[-1], 'rows': rows}
+    return out
+
+
+def whos_out_row(g, who, wire_data):
+    """Card front (Dylan, 2026-12-06: every sport's card at the NFL level): players the Injury Wire has news on, then
+    regulars who didn't play last game. Points only where the Injury Wire has him out or doubtful (Injury adj.)."""
+    lines = []
+    for t in (g['away'], g['home']):
+        w, bits, seen = who.get(t) or {'rows': [], 'date': ''}, [], set()
+        sat = {r['key']: r for r in w['rows']}
+        gone = lambda r: ('missed every game in the last 2 weeks' if r['all'] and r['missed'] > 1 else
+                          f"{r['missed']} straight games missed" if r['missed'] > 1 else 'missed the last game')
+        for it in (wire_data['items'].get(t) or []) if wire_data.get('mode') == 'curated' else []:
+            if not it.get('player') or not it.get('status'):
+                continue
+            key, imp = cp._norm(it['player']), it.get('impact') or {}
+            if key in seen:
+                continue
+            seen.add(key)
+            more = [str(it['status']).lower()] + ([gone(sat[key])] if key in sat else [])
+            if imp.get('adj'):
+                more.append(f"≈{imp['adj']:g} pts")
+            bits.append(f"{it['player']} ({', '.join(more)})")
+        bits += [f"{r['name']} ({gone(r)}, no news found)" for r in w['rows'] if r['key'] not in seen]
+        if bits:
+            day = pd.Timestamp(w['date']).strftime(' (through the %b %d game)').replace(' 0', ' ') if w['rows'] else ''
+            lines.append(f'<span class="inj"><b>{theme.esc(t)}{day}:</b> {theme.esc(", ".join(bits))}</span>')
+    return f'<div class="lmove whorow">{theme.k("Who might be out")}<span class="injlist">{"".join(lines)}</span></div>' if lines else ''
+
+
 def injury_row(wire_data, g, margin):
     """Game-card line: our projection adjusted for players reported out or doubtful (cbb_players)."""
     ha, hn = cp.team_adjustment(wire_data['items'], g['home'])
@@ -808,7 +864,7 @@ def generate_html(power, metrics, days, info):
             move = ra_html + odds_html + line_html + move
             sched_html = schedule_facts(g, info['results'][0])
             move += sched_html
-            facts = line_html + odds_html + sched_html
+            facts = ('' if g['score'] else whos_out_row(g, info['who'], info['wire'])) + line_html + odds_html + sched_html
             mprof = info['mu_prof']
             if g['home'] in mprof and g['away'] in mprof:
                 move += mu.card_row(g['game_id'], mu.headline(mprof, mu.BASKETBALL_CATS, g['away'], g['home'], str))
@@ -1070,6 +1126,12 @@ def main():
     wire.write_candidates('cbb', cands)
     wire_data = wire.load_wire('cbb', day_key, cands)
     cp.annotate(wire_data['items'], pvals)
+    try:                            # the same player file the Research Assistant keeps: no extra calls
+        who = whos_out(pvals, gr._cbb_player_games(vm.SEASON))
+    except Exception as e:
+        print(f"  ! who's out row unavailable: {type(e).__name__} {e}")
+        who = {}
+    print(f"  Who's out: {sum(1 for w in who.values() if w['rows'])} of {len(who)} teams had a regular miss their last game.")
     for m in wire_data['movers']:
         cp.annotate({m.get('team'): [m]}, pvals)
     print(f"  Player values: {len(pvals)} players; {sum(1 for its in wire_data['items'].values() for i in its if i.get('impact'))} wire items with an impact estimate.")
@@ -1106,7 +1168,7 @@ def main():
     except Exception as e:
         print(f'  ! totals model failed: {e}')
         total_fn = None
-    generate_html(power, metrics, days, {'sharp': sharp, 'odds_fetched': odds.get('fetched'), 'total_fn': total_fn, 'val_live': val.live_records('cbb'), 'scale': scale, 'history': hist, 'freshness': freshness, 'wire': wire_data,
+    generate_html(power, metrics, days, {'sharp': sharp, 'odds_fetched': odds.get('fetched'), 'total_fn': total_fn, 'val_live': val.live_records('cbb'), 'scale': scale, 'history': hist, 'freshness': freshness, 'who': who, 'wire': wire_data,
                                          'market_rows': market_rows, 'results': (box, spreads),
                                          'mu_units': units, 'mu_games': mu.cover_log_box(box, sp), 'ranks': ranks,
                                          'featured': {g['game_id']: fx.college_reasons(g['away'], g['home'], ranks, g['market'])
