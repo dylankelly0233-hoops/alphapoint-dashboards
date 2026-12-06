@@ -1,6 +1,6 @@
 {
  "sport": "nfl",
- "generated": "2026-12-06T10:55:00-05:00",
+ "generated": "2026-12-06T12:30:00-05:00",
  "teams": {
   "ARI": {
    "checked": "2026-12-06T09:30:00-05:00",
@@ -24,7 +24,7 @@
    ]
   },
   "ATL": {
-   "checked": "2026-12-06T10:55:00-05:00",
+   "checked": "2026-12-06T12:30:00-05:00",
    "watch": [
     {
      "direction": "too_low",
@@ -79,7 +79,7 @@
    ]
   },
   "CHI": {
-   "checked": "2026-12-06T06:40:00-05:00",
+   "checked": "2026-12-06T12:30:00-05:00",
    "watch": [
     {
      "direction": "too_high",
@@ -105,7 +105,7 @@
      "date": "2026-12-04"
     }
    ],
-   "checked": "2026-12-06T10:55:00-05:00"
+   "checked": "2026-12-06T12:30:00-05:00"
   },
   "CLE": {
    "watch": [
@@ -118,7 +118,7 @@
      "date": "2026-11-30"
     }
    ],
-   "checked": "2026-12-06T10:55:00-05:00"
+   "checked": "2026-12-06T12:30:00-05:00"
   },
   "DAL": {
    "checked": "2026-12-06T04:21:46-05:00",
@@ -147,7 +147,7 @@
    ]
   },
   "DET": {
-   "checked": "2026-12-06T10:55:00-05:00",
+   "checked": "2026-12-06T12:30:00-05:00",
    "watch": [
     {
      "direction": "too_high",
@@ -168,7 +168,7 @@
    ]
   },
   "GB": {
-   "checked": "2026-12-03T10:36:48-05:00",
+   "checked": "2026-12-06T12:30:00-05:00",
    "watch": [
     {
      "direction": "too_low",
@@ -218,7 +218,7 @@
    ]
   },
   "JAX": {
-   "checked": "2026-12-06T06:40:00-05:00",
+   "checked": "2026-12-06T12:30:00-05:00",
    "watch": [
     {
      "direction": "too_high",
@@ -289,7 +289,7 @@
    ]
   },
   "LAC": {
-   "checked": "2026-12-06T10:55:00-05:00",
+   "checked": "2026-12-06T12:30:00-05:00",
    "watch": [
     {
      "direction": "unclear",
@@ -373,7 +373,7 @@
    ]
   },
   "NO": {
-   "checked": "2026-12-03T10:36:48-05:00",
+   "checked": "2026-12-06T12:30:00-05:00",
    "watch": [
     {
      "direction": "too_high",
@@ -394,7 +394,7 @@
    ]
   },
   "NYG": {
-   "checked": "2026-12-06T10:55:00-05:00",
+   "checked": "2026-12-06T12:30:00-05:00",
    "watch": [
     {
      "direction": "too_high",
@@ -504,10 +504,10 @@
      "date": "2026-11-30"
     }
    ],
-   "checked": "2026-12-06T10:55:00-05:00"
+   "checked": "2026-12-06T12:30:00-05:00"
   },
   "TB": {
-   "checked": "2026-12-06T10:55:00-05:00",
+   "checked": "2026-12-06T12:30:00-05:00",
    "watch": [
     {
      "direction": "too_high",
@@ -528,7 +528,7 @@
    ]
   },
   "TEN": {
-   "checked": "2026-12-06T00:45:00-05:00",
+   "checked": "2026-12-06T12:30:00-05:00",
    "watch": [
     {
      "direction": "too_high",
@@ -541,7 +541,7 @@
    ]
   },
   "WAS": {
-   "checked": "2026-12-06T00:45:00-05:00",
+   "checked": "2026-12-06T12:30:00-05:00",
    "watch": [
     {
      "direction": "too_high",
@@ -662,7 +662,7 @@
    ]
   },
   "2026_13_DET_ATL": {
-   "checked": "2026-12-06T10:55:00-05:00",
+   "checked": "2026-12-06T12:30:00-05:00",
    "verdict": "partly",
    "reasons": [
     {
@@ -692,25 +692,20 @@
     "39-35",
     "28-14"
    ],
-   "why": "Detroit's defense lost Hutchinson, Campbell and Gill-Howard, and Penix (back) is questionable for Atlanta; little is unaccounted for.",
+   "why": "Penix is active for Atlanta; Detroit's defense lost Hutchinson and Campbell and has CB Rakestraw and edge Moore inactive; little is unaccounted for.",
    "numbers": {
     "gap_left": 0.5
    },
    "sources": [
     {
-     "source": "NFL.com",
-     "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-wednesday-nov-25",
-     "date": "2026-11-25"
-    },
-    {
-     "source": "NFL injury report",
-     "url": "https://www.nfl.com/injuries/",
-     "date": "2026-11-30"
+     "source": "Yahoo Sports Week 13 inactives",
+     "url": "https://sports.yahoo.com/nfl/live/nfl-scores-news-live-updates-week-13-schedule-inactives-highlights-stats-where-to-watch-140614037.html",
+     "date": "2026-12-06"
     }
    ]
   },
   "2026_13_JAX_CHI": {
-   "checked": "2026-12-06T06:40:00-05:00",
+   "checked": "2026-12-06T12:30:00-05:00",
    "verdict": "partly",
    "reasons": [
     {
@@ -732,7 +727,7 @@
      "date": "2026-12-05"
     }
    ],
-   "why": "Jacksonville lost LT Little and CB Jones for the season; about 2 pts unaccounted for.",
+   "why": "Jacksonville lost LT Little for the season and has WR Washington, RB Tuten and TE Strange inactive; Chicago has CB Gordon and TE Loveland inactive; ~2 pts unaccounted for.",
    "numbers": {
     "injury_pts": {
      "Jacksonville Jaguars": 1.2,
@@ -742,14 +737,9 @@
    },
    "sources": [
     {
-     "source": "ESPN",
-     "url": "https://www.espn.com/nfl/story/_/id/50644007/sources-walker-little-feared-season-ending-injury",
-     "date": "2026-11-30"
-    },
-    {
-     "source": "Chicago Bears",
-     "url": "https://chicagobears.com/news/colston-loveland-week-to-week-with-knee-injury",
-     "date": "2026-11-27"
+     "source": "Yahoo Sports Week 13 inactives",
+     "url": "https://sports.yahoo.com/nfl/live/nfl-scores-news-live-updates-week-13-schedule-inactives-highlights-stats-where-to-watch-140614037.html",
+     "date": "2026-12-06"
     }
    ],
    "verified_numbers": [
@@ -757,9 +747,9 @@
    ]
   },
   "2026_13_GB_NO": {
-   "checked": "2026-12-04T17:55:00-05:00",
+   "checked": "2026-12-06T12:30:00-05:00",
    "verdict": "explained",
-   "why": "Saints QB Shough is out and Spencer Rattler starts; that and a banged-up secondary cover most of the gap, while Green Bay lists 10 questionable.",
+   "why": "Saints QB Shough is inactive and Rattler starts, with two corners and a tackle also out; Packers guard Zeitler and tackle Becton are inactive; most of the gap is explained.",
    "numbers": {
     "injury_pts": {
      "New Orleans Saints": 3.1
@@ -768,14 +758,9 @@
    },
    "sources": [
     {
-     "source": "NBC Sports",
-     "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-01/pelissero-shough-shoulder-out-indefinitely",
-     "date": "2026-12-01"
-    },
-    {
-     "source": "CBS Sports",
-     "url": "https://www.cbssports.com/nfl/news/tyler-shough-injury-update-saints-qb-spencer-rattler/",
-     "date": "2026-12-01"
+     "source": "Yahoo Sports Week 13 inactives",
+     "url": "https://sports.yahoo.com/nfl/live/nfl-scores-news-live-updates-week-13-schedule-inactives-highlights-stats-where-to-watch-140614037.html",
+     "date": "2026-12-06"
     }
    ],
    "reasons": [
@@ -814,7 +799,7 @@
    ]
   },
   "2026_13_LAC_TB": {
-   "checked": "2026-12-06T10:55:00-05:00",
+   "checked": "2026-12-06T12:30:00-05:00",
    "verdict": "explained",
    "reasons": [
     {
@@ -841,20 +826,15 @@
     "35-10",
     "38-20"
    ],
-   "why": "Our Chargers rating fell 2.3 pts after the 35-10 loss in Uiagalelei's start; Herbert is reported cleared Saturday and Winfield is out for Tampa Bay.",
+   "why": "Our Chargers rating fell 2.3 pts after the loss in Uiagalelei's start; Herbert is expected to start and Buccaneers safety Winfield is inactive.",
    "numbers": {
     "gap_left": 0.5
    },
    "sources": [
     {
-     "source": "RotoWire",
-     "url": "https://www.rotowire.com/football/headlines/justin-herbert-injury-remains-in-concussion-protocol-650710",
-     "date": "2026-11-30"
-    },
-    {
-     "source": "Yahoo Sports",
-     "url": "https://sports.yahoo.com/nfl/articles/baker-mayfield-buccaneers-continue-slide-062603814.html",
-     "date": "2026-12-01"
+     "source": "Yahoo Sports Week 13 inactives",
+     "url": "https://sports.yahoo.com/nfl/live/nfl-scores-news-live-updates-week-13-schedule-inactives-highlights-stats-where-to-watch-140614037.html",
+     "date": "2026-12-06"
     }
    ]
   },
@@ -1092,7 +1072,7 @@
    ]
   },
   "2026_13_SF_NYG": {
-   "checked": "2026-12-06T10:55:00-05:00",
+   "checked": "2026-12-06T12:30:00-05:00",
    "swings": {
     "SF": "Last week the market priced Brock Purdy out (Mac Jones started the 20-17 win over Seattle); at 49ers −6 it now looks to expect his return, which is not yet confirmed.",
     "NYG": "The Giants' 34-30 win at Indianapolis (Nov 29) lifted our rating 2 pts; the market's 49ers −6 likely prices a Purdy return. RB Cam Skattebo (calf) is uncertain."
@@ -1102,20 +1082,15 @@
     "20-17"
    ],
    "verdict": "explained",
-   "why": "Purdy is good to go per Shanahan; Giants RB Skattebo is out and Nabers is questionable.",
+   "why": "Purdy starts for San Francisco, but WR Samuel and G Puni are inactive; Giants edge Carter and RB Skattebo are inactive.",
    "numbers": {
     "gap_left": 0
    },
    "sources": [
     {
-     "source": "49ers Webzone",
-     "url": "https://www.49erswebzone.com/articles/205758-49ers-brock-limited-wednesday-practice/",
-     "date": "2026-12-02"
-    },
-    {
-     "source": "Sports Illustrated",
-     "url": "https://www.si.com/nfl/giants/onsi/giants-injury-report-week-13-carter-nabers-skattebo-49ers-01m8wa5qc9g7",
-     "date": "2026-12-02"
+     "source": "Yahoo Sports Week 13 inactives",
+     "url": "https://sports.yahoo.com/nfl/live/nfl-scores-news-live-updates-week-13-schedule-inactives-highlights-stats-where-to-watch-140614037.html",
+     "date": "2026-12-06"
     }
    ],
    "reasons": [
@@ -1195,22 +1170,17 @@
    ]
   },
   "2026_13_CIN_CLE": {
-   "checked": "2026-12-06T10:55:00-05:00",
+   "checked": "2026-12-06T12:30:00-05:00",
    "verdict": "explained",
-   "why": "Browns QB Watson is out for the season and Shedeur Sanders starts; Burrow and Higgins are expected to play.",
+   "why": "Browns QB Watson is out for the season and Shedeur Sanders starts; Burrow is active but WR Higgins is a surprise inactive for Cincinnati.",
    "numbers": {
     "gap_left": 0
    },
    "sources": [
     {
-     "source": "Cleveland Browns",
-     "url": "https://www.clevelandbrowns.com/news/deshaun-watson-to-undergo-season-ending-surgery-to-repair-fracture-and-lateral-ligaments",
-     "date": "2026-11-30"
-    },
-    {
-     "source": "Yahoo Sports",
-     "url": "https://sports.yahoo.com/nfl/articles/bengals-could-back-two-key-215313017.html",
-     "date": "2026-11-30"
+     "source": "Yahoo Sports Week 13 inactives",
+     "url": "https://sports.yahoo.com/nfl/live/nfl-scores-news-live-updates-week-13-schedule-inactives-highlights-stats-where-to-watch-140614037.html",
+     "date": "2026-12-06"
     }
    ],
    "reasons": [

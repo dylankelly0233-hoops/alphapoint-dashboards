@@ -1,6 +1,5 @@
-Date: 2026-12-06 10:55
+Date: 2026-12-06 12:32
 Status: pushed
-Week 13 (Sunday games + Monday DAL-SEA); inputs built 2026-12-06 10:33 ET; Injury Wire 36 items, full run (prior wire 24h old); wire QB items re-verified for ATL, LAC, CIN, SF.
-Movers: ATL Penix expected to start (MRI clean, NFL Network), LAC Herbert reported to start, CIN Burrow expected to play, ARI Slovis starts, NE DeVito starts, NO Rattler starts.
-Research Assistant: 32 teams with rating-watch items (ATL, DET, LAC, TB, CIN, CLE, SF, NYG re-stamped); 21 game entries, DET-ATL updated; re-check of the laptop's 09:39 run, all swings already explained.
-! Sources: Daniels (WAS) status not confirmed; Herbert clearance is Yahoo headline only; no official inactives yet (about 11:30 AM ET).
+Week 13; inputs built 11:44 ET; Injury Wire 36 items, updated with 1 PM inactives (Higgins surprise inactive, Burrow/Penix/Purdy/Lawrence active, Shough out, Carter/Skattebo/Winfield out).
+Research Assistant: 6 early games re-stamped with inactive news; 4 PM games (PHI-ARI, MIA-DEN, CAR-MIN, BUF-NE) and Week 14 not re-checked (inactives not out yet).
+Re-check of the 10:55 run (laptop/earlier), Herbert's status still unconfirmed officially.

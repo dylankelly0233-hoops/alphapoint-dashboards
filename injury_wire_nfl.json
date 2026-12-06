@@ -1,7 +1,7 @@
 {
  "sport": "nfl",
  "week": 13,
- "generated": "2026-12-06T10:55:00-05:00",
+ "generated": "2026-12-06T12:30:00-05:00",
  "movers": [
   {
    "team": "ARI",
@@ -24,9 +24,9 @@
   {
    "team": "LAC",
    "tag": "QB",
-   "text": "QB Justin Herbert (concussion) is reported to start vs. Tampa Bay after clearing the concussion protocol; he was a full participant Friday and is still listed questionable.",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/",
+   "text": "QB Justin Herbert (concussion, cleared protocol) is expected to start at Tampa Bay; backup Jake Browning is the emergency third QB. LB Daiyan Henley is inactive.",
+   "source": "Yahoo Sports Week 13 inactives",
+   "url": "https://sports.yahoo.com/nfl/live/nfl-scores-news-live-updates-week-13-schedule-inactives-highlights-stats-where-to-watch-140614037.html",
    "date": "2026-12-06",
    "qb_status": "uncertain"
   },
@@ -42,10 +42,10 @@
   {
    "team": "NO",
    "tag": "QB",
-   "text": "QB Tyler Shough (shoulder) is out on the Friday report; Spencer Rattler starts vs. Green Bay. CBs Martin Emerson and Quincy Riley are questionable; both tackles have no game status.",
-   "source": "Packers.com Week 13 injury report",
-   "url": "https://packers.com/news/packers-list-10-players-questionable-vs-saints-week-13-injury-report",
-   "date": "2026-12-04",
+   "text": "QB Tyler Shough (shoulder) is inactive; Spencer Rattler starts vs. Green Bay. CB Martin Emerson, CB Quincy Riley and OL Asim Richards are also inactive.",
+   "source": "Yahoo Sports Week 13 inactives",
+   "url": "https://sports.yahoo.com/nfl/live/nfl-scores-news-live-updates-week-13-schedule-inactives-highlights-stats-where-to-watch-140614037.html",
+   "date": "2026-12-06",
    "qb_status": "new_starter"
   }
  ],
@@ -83,49 +83,48 @@
   "SF": [
    {
     "team": "SF",
-    "tag": "QB",
-    "text": "QB Brock Purdy (ankle) is good to go per Kyle Shanahan; Mac Jones (ankle) is questionable. WR Mike Evans (Achilles), G Dominick Puni (knee), DT Buckner (stinger) questionable.",
-    "source": "Yahoo Sports injury tracker",
-    "url": "https://ca.sports.yahoo.com/news/nfl-injury-tracker-week-13-latest-news-fantasy-implications-as-cam-skattebo-ruled-out-tee-higgins-hamstring-questionable-brock-purdy-ankle-to-start-vs-giants-211246911.html",
-    "date": "2026-12-04",
-    "qb_status": "returning"
+    "tag": "KEY",
+    "text": "QB Brock Purdy (ankle) is starting vs. the Giants; WR Mike Evans and DT DeForest Buckner are playing. WR Deebo Samuel Sr. and G Dominick Puni are inactive.",
+    "source": "Yahoo Sports Week 13 inactives",
+    "url": "https://sports.yahoo.com/nfl/live/nfl-scores-news-live-updates-week-13-schedule-inactives-highlights-stats-where-to-watch-140614037.html",
+    "date": "2026-12-06"
    },
    {
     "team": "SF",
     "tag": "CLUSTER",
-    "text": "OL: RG Dominick Puni (knee, hurt vs. Seattle) is week-to-week per ESPN's Jeremy Fowler, and RT Colton McKivitz (ankle) is on IR.",
-    "source": "49ers Webzone",
-    "url": "https://www.49erswebzone.com/articles/205684-report-dominick-considered-week-to-week-injury/",
-    "date": "2026-11-30"
+    "text": "OL: RG Dominick Puni (knee) is inactive vs. the Giants and RT Colton McKivitz (ankle) is on IR.",
+    "source": "Yahoo Sports Week 13 inactives",
+    "url": "https://sports.yahoo.com/nfl/live/nfl-scores-news-live-updates-week-13-schedule-inactives-highlights-stats-where-to-watch-140614037.html",
+    "date": "2026-12-06"
    }
   ],
   "LAC": [
    {
     "team": "LAC",
     "tag": "QB",
-    "text": "QB Justin Herbert (concussion) is reported to start vs. Tampa Bay after clearing the concussion protocol; he was a full participant Friday and is still listed questionable.",
-    "source": "Yahoo Sports",
-    "url": "https://sports.yahoo.com/nfl/",
+    "text": "QB Justin Herbert (concussion, cleared protocol) is expected to start at Tampa Bay; backup Jake Browning is the emergency third QB. LB Daiyan Henley is inactive.",
+    "source": "Yahoo Sports Week 13 inactives",
+    "url": "https://sports.yahoo.com/nfl/live/nfl-scores-news-live-updates-week-13-schedule-inactives-highlights-stats-where-to-watch-140614037.html",
     "date": "2026-12-06",
     "qb_status": "uncertain"
    },
    {
     "team": "LAC",
     "tag": "CLUSTER",
-    "text": "LB Daiyan Henley (knee) was out and CB Tarheeb Still and DE Tuli Tuipulotu (ankles) were questionable in Week 12; OTs Rashawn Slater and Trevor Penning and S Derwin James are on IR.",
-    "source": "NFL injury report",
-    "url": "https://www.nfl.com/injuries/",
-    "date": "2026-11-30"
+    "text": "Chargers inactives: LB Daiyan Henley, WR Derius Davis, RBs Kimani Vidal and Jaleel McLaughlin, OLB Bud Dupree, G Logan Taylor; OTs Slater and Penning and S Derwin James are on IR.",
+    "source": "Yahoo Sports Week 13 inactives",
+    "url": "https://sports.yahoo.com/nfl/live/nfl-scores-news-live-updates-week-13-schedule-inactives-highlights-stats-where-to-watch-140614037.html",
+    "date": "2026-12-06"
    }
   ],
   "NO": [
    {
     "team": "NO",
     "tag": "QB",
-    "text": "QB Tyler Shough (shoulder) is out on the Friday report; Spencer Rattler starts vs. Green Bay. CBs Martin Emerson and Quincy Riley are questionable; both tackles have no game status.",
-    "source": "Packers.com Week 13 injury report",
-    "url": "https://packers.com/news/packers-list-10-players-questionable-vs-saints-week-13-injury-report",
-    "date": "2026-12-04",
+    "text": "QB Tyler Shough (shoulder) is inactive; Spencer Rattler starts vs. Green Bay. CB Martin Emerson, CB Quincy Riley and OL Asim Richards are also inactive.",
+    "source": "Yahoo Sports Week 13 inactives",
+    "url": "https://sports.yahoo.com/nfl/live/nfl-scores-news-live-updates-week-13-schedule-inactives-highlights-stats-where-to-watch-140614037.html",
+    "date": "2026-12-06",
     "qb_status": "new_starter"
    },
    {
@@ -179,10 +178,10 @@
    {
     "team": "CIN",
     "tag": "KEY",
-    "text": "QB Joe Burrow (ankle) is questionable after a limited Friday (full Thursday); WR Tee Higgins (hamstring) also questionable. Zac Taylor expects both to play.",
-    "source": "Yahoo Sports injury tracker",
-    "url": "https://ca.sports.yahoo.com/news/nfl-injury-tracker-week-13-latest-news-fantasy-implications-as-cam-skattebo-ruled-out-tee-higgins-hamstring-questionable-brock-purdy-ankle-to-start-vs-giants-211246911.html",
-    "date": "2026-12-04"
+    "text": "WR Tee Higgins (hamstring) is a surprise inactive vs. Cleveland; QB Joe Burrow (ankle) is active after being questionable.",
+    "source": "Yahoo Sports Week 13 inactives",
+    "url": "https://sports.yahoo.com/nfl/live/nfl-scores-news-live-updates-week-13-schedule-inactives-highlights-stats-where-to-watch-140614037.html",
+    "date": "2026-12-06"
    }
   ],
   "HOU": [
@@ -215,10 +214,10 @@
    {
     "team": "JAX",
     "tag": "KEY",
-    "text": "WR Parker Washington (shoulder) and RB Bhayshul Tuten were inactive in Week 12; RT Anton Harrison is on IR.",
-    "source": "ESPN game-day inactives",
-    "url": "https://www.espn.com/nfl/game/_/gameId/401873090",
-    "date": "2026-11-29"
+    "text": "WR Parker Washington, RB Bhayshul Tuten and TE Brenton Strange are inactive at Chicago; OL Wyatt Milum is inactive too. QB Trevor Lawrence is active.",
+    "source": "Yahoo Sports Week 13 inactives",
+    "url": "https://sports.yahoo.com/nfl/live/nfl-scores-news-live-updates-week-13-schedule-inactives-highlights-stats-where-to-watch-140614037.html",
+    "date": "2026-12-06"
    }
   ],
   "WAS": [
@@ -233,20 +232,20 @@
    {
     "team": "WAS",
     "tag": "KEY",
-    "text": "Rookie WR Antonio Williams (right knee) is expected to have meniscus surgery this week and miss at least a few weeks (ACL intact); WR Terry McLaurin is on IR.",
-    "source": "CBS Sports",
-    "url": "https://www.cbssports.com/nfl/news/commanders-antonio-williams-expected-to-have-surgery-miss-few-weeks/",
-    "date": "2026-11-30"
+    "text": "WRs Luke McCaffrey (neck) and Antonio Williams (knee) and CB Amik Robertson are inactive vs. Tennessee; WR Terry McLaurin is on IR.",
+    "source": "Yahoo Sports Week 13 inactives",
+    "url": "https://sports.yahoo.com/nfl/live/nfl-scores-news-live-updates-week-13-schedule-inactives-highlights-stats-where-to-watch-140614037.html",
+    "date": "2026-12-06"
    }
   ],
   "GB": [
    {
     "team": "GB",
-    "tag": "RETURNING",
-    "text": "RB Josh Jacobs (finger) is questionable and may return; WR Christian Watson (concussion), G Kevin Zeitler and 8 others questionable. Micah Parsons has no game status, expected to play.",
-    "source": "Packers.com Week 13 injury report",
-    "url": "https://packers.com/news/packers-list-10-players-questionable-vs-saints-week-13-injury-report",
-    "date": "2026-12-04"
+    "tag": "KEY",
+    "text": "G Kevin Zeitler, T Mekhi Becton, CB Benjamin St-Juste and RB MarShawn Lloyd are inactive at New Orleans; WR Christian Watson is active.",
+    "source": "CBS Sports Week 13 inactives",
+    "url": "https://www.cbssports.com/nfl/news/nfl-week-13-inactives-injury-tracker-latest-news-updates/live/",
+    "date": "2026-12-06"
    }
   ],
   "KC": [
@@ -281,10 +280,10 @@
    {
     "team": "CHI",
     "tag": "KEY",
-    "text": "CB Kyler Gordon (shoulder, missed two games) and TE Colston Loveland (knee) were the only DNPs on Wednesday's estimated report; QB Caleb Williams (finger) was estimated full.",
-    "source": "Shaw Local",
-    "url": "https://www.shawlocal.com/bears/2026/12/02/chicago-bears-injury-report-kyler-gordon-continues-to-miss-practice-in-estimated-report/",
-    "date": "2026-12-02"
+    "text": "CB Kyler Gordon (shoulder) and TE Colston Loveland (knee) are inactive vs. Jacksonville; QB Caleb Williams (finger) is active.",
+    "source": "Yahoo Sports Week 13 inactives",
+    "url": "https://sports.yahoo.com/nfl/live/nfl-scores-news-live-updates-week-13-schedule-inactives-highlights-stats-where-to-watch-140614037.html",
+    "date": "2026-12-06"
    }
   ],
   "PHI": [
@@ -309,10 +308,10 @@
    {
     "team": "NYG",
     "tag": "KEY",
-    "text": "RB Cam Skattebo (calf) is out and RB Tyrone Tracy doubtful; WR Malik Nabers (heel) and OLB Abdul Carter (neck) are questionable after missing Friday practice.",
-    "source": "Yahoo Sports injury tracker",
-    "url": "https://ca.sports.yahoo.com/news/nfl-injury-tracker-week-13-latest-news-fantasy-implications-as-cam-skattebo-ruled-out-tee-higgins-hamstring-questionable-brock-purdy-ankle-to-start-vs-giants-211246911.html",
-    "date": "2026-12-04"
+    "text": "OLB Abdul Carter (neck) and RB Cam Skattebo (calf) are inactive vs. the 49ers; WR Malik Nabers (heel) is active.",
+    "source": "CBS Sports Week 13 inactives",
+    "url": "https://www.cbssports.com/nfl/news/nfl-week-13-inactives-injury-tracker-latest-news-updates/live/",
+    "date": "2026-12-06"
    },
    {
     "team": "NYG",
@@ -348,10 +347,10 @@
    {
     "team": "TB",
     "tag": "KEY",
-    "text": "S Antoine Winfield Jr. (ankle) is out again Sunday vs. the Chargers on the Friday report (third straight game).",
-    "source": "Yahoo Sports injury tracker",
-    "url": "https://ca.sports.yahoo.com/news/nfl-injury-tracker-week-13-latest-news-fantasy-implications-as-cam-skattebo-ruled-out-tee-higgins-hamstring-questionable-brock-purdy-ankle-to-start-vs-giants-211246911.html",
-    "date": "2026-12-04"
+    "text": "S Antoine Winfield Jr. (ankle) is inactive vs. the Chargers (third straight game missed).",
+    "source": "Yahoo Sports Week 13 inactives",
+    "url": "https://sports.yahoo.com/nfl/live/nfl-scores-news-live-updates-week-13-schedule-inactives-highlights-stats-where-to-watch-140614037.html",
+    "date": "2026-12-06"
    }
   ],
   "CAR": [
@@ -386,20 +385,20 @@
    {
     "team": "DET",
     "tag": "KEY",
-    "text": "CB Ennis Rakestraw Jr. and LB Malcolm Rodriguez are out; S Brian Branch, G Tate Ratledge and DE Derrick Moore are questionable on Friday's report.",
-    "source": "Falcons Wire (Yahoo) final Week 13 report",
-    "url": "https://sports.yahoo.com/nfl/articles/falcons-vs-lions-final-week-204829075.html",
-    "date": "2026-12-04"
+    "text": "CB Ennis Rakestraw Jr. and EDGE Derrick Moore are inactive vs. Atlanta; S Brian Branch and G Tate Ratledge are not on the inactive list.",
+    "source": "Yahoo Sports Week 13 inactives",
+    "url": "https://sports.yahoo.com/nfl/live/nfl-scores-news-live-updates-week-13-schedule-inactives-highlights-stats-where-to-watch-140614037.html",
+    "date": "2026-12-06"
    }
   ],
   "TEN": [
    {
     "team": "TEN",
     "tag": "CLUSTER",
-    "text": "OL: Peter Skoronski, Jackson Slater and Fernando Carmona are on IR; LT Dan Moore Jr. (knee) played at Jacksonville. CB Cordale Flott (neck) was inactive.",
-    "source": "NFL injury report",
-    "url": "https://www.nfl.com/injuries/",
-    "date": "2026-11-30"
+    "text": "LT Dan Moore Jr., CB Alontae Taylor, S Terrell Burgess and DL John Franklin-Myers are inactive at Washington; OL Skoronski, Slater and Carmona are on IR.",
+    "source": "Yahoo Sports Week 13 inactives",
+    "url": "https://sports.yahoo.com/nfl/live/nfl-scores-news-live-updates-week-13-schedule-inactives-highlights-stats-where-to-watch-140614037.html",
+    "date": "2026-12-06"
    }
   ],
   "DAL": [
@@ -415,12 +414,11 @@
   "ATL": [
    {
     "team": "ATL",
-    "tag": "QB",
-    "text": "QB Michael Penix Jr. (back) is questionable but expected to start per NFL Network; his MRI reportedly showed no concerning damage. Andy Dalton is next if he can't go.",
-    "source": "NFL Network",
-    "url": "https://www.nfl.com/news/falcons-qb-michael-penix-jr-back-lions-expected-to-start",
-    "date": "2026-12-06",
-    "qb_status": "uncertain"
+    "tag": "KEY",
+    "text": "QB Michael Penix Jr. (back) is active and not on the inactive list vs. Detroit; Jahan Dotson and DB Billy Bowman Jr. are inactive.",
+    "source": "CBS Sports Week 13 inactives",
+    "url": "https://www.cbssports.com/nfl/news/nfl-week-13-inactives-injury-tracker-latest-news-updates/live/",
+    "date": "2026-12-06"
    }
   ],
   "BUF": [
