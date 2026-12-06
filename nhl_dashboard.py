@@ -311,7 +311,7 @@ def _edge_html(g, short):
         return '—', None, None
     e = 100 * (g['p'] - g['p_mkt'])
     if abs(e) < EDGE_MIN_PCT:
-        return '<span class="edge none">None</span>', None, 0.0
+        return '<span class="edge none">Even</span>', None, 0.0
     team = g['home'] if e > 0 else g['away']
     cls = 'edge strong' if abs(e) >= EDGE_STRONG_PCT else 'edge'
     return f'<span class="{cls}">{theme.esc(short(team))} +{abs(e):.1f}%</span>', team, abs(e)
@@ -462,11 +462,14 @@ def generate_html(power, metrics, days, info):
     for day, games in days:
         cards = ''
         for g in games:
+            pre = ex.pregame_line('nhl', g['game_id'], g['home'], g['away']) if g['score'] else None
+            if pre is not None:     # finished game: our line as logged before the puck drop, not rebuilt from post-game ratings
+                g['margin'], g['p'] = pre, m.prob_from_margin(pre, g['total_ours'])
             p = g['p']
             proj = _side_text(short(g['home']) if p >= 0.5 else short(g['away']), p if p >= 0.5 else 1 - p) if p == p else '—'
             pm = g['p_mkt']
             mkt = (_side_text(short(g['home']) if pm >= 0.5 else short(g['away']), pm if pm >= 0.5 else 1 - pm)
-                   if pm else '—')
+                   if pm else 'Not posted yet' if not g['score'] else '—')     # same wording as NFL / CFB / CBB
             # total line in 'Our pricing' (totals.py goals model, fair total, only when notable)
             tot = '' if g['score'] or not info.get('total_fn') else tt.card_row(
                 'nhl', info['total_fn'](g['home'], g['away'], g['neutral']), g['total'] or np.nan)
@@ -476,16 +479,20 @@ def generate_html(power, metrics, days, info):
                               ('Home ice', hfa_g)], g['margin'], np.nan, g['home'], g['away'], short, unit=' goals', digits=2,
                              lead=('' if g['score'] else val.ml_line('nhl', g['p'], g['p_mkt'], g.get('home_ml'), g.get('away_ml'),
                                                                       g['home'], g['away'], short)) + tot)
-            move = (_move_row(g, short) + _goalie_row(g, short) + why
+            line_html, goalie_html = _move_row(g, short), _goalie_row(g, short)
+            # Pop-up card (same as NFL / CFB / CBB): Research Assistant, line and goalies first, the rest under Full details
+            move = (gr.card_row('nhl', g['game_id'], g['margin'], g['mkt_margin'], g['home'], g['away'],
+                                short(g['home']), short(g['away']), bool(g['score']))
+                    + line_html + goalie_html + why
                     + ex.rating_confidence(by_src.get(g['home'], {}), by_src.get(g['away'], {}), hfa_g, scale=CONF_SCALE)
-                    + (ex.injury_card_row(info.get('inj_cards'), g['away'], g['home'], short, sport='nhl') if not g['score'] else '')
-                    + gr.card_row('nhl', g['game_id'], g['margin'], g['mkt_margin'], g['home'], g['away'],
-                                  short(g['home']), short(g['away']), bool(g['score'])))
+                    + (ex.injury_card_row(info.get('inj_cards'), g['away'], g['home'], short, sport='nhl') if not g['score'] else ''))
+            blurb = gr.blurb('nhl', g['game_id'], g['margin'], g['mkt_margin'], bool(g['score']))
             texts[g['game_id']] = (proj, mkt)
             side = lambda t: {'name': full.get(t, t), 'logo': logo(t), 'rating': info['rating'].get(t, np.nan), 'sd': sd,
                               'key': t, 'signal': pill(t), 'color': color.get(t, ''), 'fmt': G2}
             card = theme.game_card(g['kick'].strftime('%I:%M %p').lstrip('0') + ' ET', 'Neutral site' if g['neutral'] else '',
-                                   side(g['away']), side(g['home']), proj, mkt, g['score'], edge, move=move)
+                                   side(g['away']), side(g['home']), proj, mkt, g['score'], edge, move=move,
+                                   gid=g['game_id'], popup=True, blurb=blurb, facts=line_html + goalie_html)
             cards += card
             reasons = info['featured'].get(g['game_id'])
             if reasons:
