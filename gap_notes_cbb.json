@@ -1,6 +1,6 @@
 {
  "sport": "cbb",
- "generated": "2026-12-06T14:19:57-05:00",
+ "generated": "2026-12-06T15:04:25-05:00",
  "teams": {
   "Dayton": {
    "checked": "2026-12-05T10:20:14-05:00",
@@ -410,7 +410,7 @@
   },
   "Georgia Tech": {
    "watch": [],
-   "checked": "2026-12-06T14:19:57-05:00"
+   "checked": "2026-12-06T15:04:25-05:00"
   },
   "Gonzaga": {
    "checked": "2026-12-05T22:19:59-05:00",
@@ -776,7 +776,7 @@
   },
   "Murray State": {
    "watch": [],
-   "checked": "2026-12-06T14:19:57-05:00"
+   "checked": "2026-12-06T15:04:25-05:00"
   },
   "Washington State": {
    "watch": [],
@@ -839,11 +839,20 @@
   },
   "Indiana": {
    "watch": [],
-   "checked": "2026-12-01T18:30:00-05:00"
+   "checked": "2026-12-06T15:04:25-05:00"
   },
   "Iowa": {
-   "watch": [],
-   "checked": "2026-12-01T17:19:58-05:00"
+   "watch": [
+    {
+     "direction": "too_high",
+     "since": "2026-12-01",
+     "text": "Centers Trevin Jirak (20.4 minutes a game, ankle) and Drew McKeever (back) are both uncertain for Monday; Jirak left the Dec. 1 win at Purdue and wore a boot afterward.",
+     "source": "Yahoo Sports",
+     "url": "https://sports.yahoo.com/mens-college-basketball/articles/ben-mccollum-previews-iowa-basketballs-165932355.html",
+     "date": "2026-12-05"
+    }
+   ],
+   "checked": "2026-12-06T15:04:25-05:00"
   },
   "Jacksonville": {
    "watch": [],
@@ -851,7 +860,7 @@
   },
   "Missouri": {
    "watch": [],
-   "checked": "2026-12-05T16:50:00-05:00"
+   "checked": "2026-12-06T15:04:25-05:00"
   },
   "NC State": {
    "watch": [],
@@ -1067,14 +1076,22 @@
    "watch": [
     {
      "direction": "too_low",
-     "since": "2026-12-02",
-     "text": "Forward Tyran Stokes (bone bruise, knee) sat out the Northern Iowa game as a precaution; Bill Self says he anticipates Stokes will be available against Missouri. Not fully healthy.",
-     "source": "On3",
-     "url": "https://www.on3.com/sites/jayhawk-slant/news/bill-self-expects-tyran-stokes-to-return-for-missouri-game/",
-     "date": "2026-12-04"
+     "since": "2026-11-23",
+     "text": "Kansas has played the last three games without Melvin Council Jr. (21.5 minutes a game, broken foot, expected back in early January); our rating reflects those games, so it likely understates a full-strength team once he returns, but he is still out Sunday.",
+     "source": "Yahoo Sports",
+     "url": "https://sports.yahoo.com/mens-college-basketball/articles/kansas-basketball-star-tyran-stokes-145936466.html",
+     "date": "2026-12-05"
+    },
+    {
+     "direction": "too_high",
+     "since": "2026-12-01",
+     "text": "Tyran Stokes (25 minutes a game) sat out the Dec. 1 Northern Iowa game with a knee bone bruise; Kansas expects him back Sunday, but one preview says he still has pain, so confirm before tip.",
+     "source": "Yahoo Sports",
+     "url": "https://sports.yahoo.com/mens-college-basketball/articles/kansas-basketball-star-tyran-stokes-145936466.html",
+     "date": "2026-12-05"
     }
    ],
-   "checked": "2026-12-05T16:50:00-05:00"
+   "checked": "2026-12-06T15:04:25-05:00"
   },
   "Saint Joseph's": {
    "watch": [],
@@ -2656,7 +2673,9 @@
   "401926138": {
    "checked": "2026-12-05T22:19:59-05:00"
   },
-  "401909791": {},
+  "401909791": {
+   "checked": "2026-12-06T15:04:25-05:00"
+  },
   "401906855": {
    "swings": {
     "Tennessee": "Tennessee's gap to the market moved because center Jalen Washington (23 minutes a game) made his debut Dec. 1 after an Indiana court cleared him (11 points, 8 rebounds in 22 minutes vs Florida State); the market prices him now, our rating built from games without him (ESPN, Dec. 1)."
@@ -2670,7 +2689,7 @@
    "checked": "2026-12-06T11:25:00-05:00"
   },
   "401920311": {
-   "checked": "2026-12-06T14:19:57-05:00",
+   "checked": "2026-12-06T15:04:25-05:00",
    "verdict": "partly",
    "why": "Murray State is 8-1 with wins over Wisconsin and Washington State, while Georgia Tech has lost three of four; ~2.5 pts unaccounted for.",
    "numbers": {
@@ -2695,6 +2714,40 @@
      "source": "Rotowire",
      "url": "https://www.rotowire.com/cbasketball/player/colby-garland-22800",
      "date": "2026-12-03"
+    }
+   ],
+   "swings": {
+    "Georgia Tech": "Georgia Tech's difference from the market grew about 5 pts since its last game: the Yellow Jackets lost at Mississippi State 80-90, their third loss in four, while the market stays high on Murray State (8-1); no injuries are listed for either team (921 The Ticket, Dec. 6)."
+   }
+  },
+  "401921882": {
+   "checked": "2026-12-06T15:04:25-05:00",
+   "verdict": "partly",
+   "why": "Iowa's two centers, Trevin Jirak (ankle) and Drew McKeever (back), are both in doubt, which likely explains part of the difference; ~2.6 pts unaccounted for.",
+   "numbers": {
+    "injury_pts": {
+     "Iowa": 2.6
+    },
+    "gap_left": 2.6
+   },
+   "sources": [
+    {
+     "source": "Yahoo Sports (Ben McCollum previews Indiana)",
+     "url": "https://sports.yahoo.com/mens-college-basketball/articles/ben-mccollum-previews-iowa-basketballs-165932355.html",
+     "date": "2026-12-05"
+    },
+    {
+     "source": "The Gazette",
+     "url": "https://www.thegazette.com/sports/college/iowa-basketball/iowa-vs-indiana-men-s-basketball-glance-time-tv-game-info-december-7-2026/article_6b255e70-527f-40a1-ab4e-298db36cd8ef.html",
+     "date": "2026-12-06"
+    }
+   ],
+   "reasons": [
+    {
+     "text": "Jirak (20.4 minutes a game) left the 67-66 win at Purdue on Dec. 1 with a badly swollen ankle and wore a boot afterward; coach Ben McCollum said he does not know his or McKeever's status for Indiana. The Gazette lists Jirak as questionable. Our line has not been lowered for him, so if he sits our line likely falls by about 2.6 points.",
+     "source": "Yahoo Sports",
+     "url": "https://sports.yahoo.com/mens-college-basketball/articles/trevin-jirak-injury-iowa-basketballs-031652531.html",
+     "date": "2026-12-02"
     }
    ]
   }
