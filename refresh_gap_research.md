@@ -41,6 +41,11 @@ the numbers · sources · last verified, with `reasons` folded under "Details". 
 - `why`: one plain line a bettor reads in five seconds. **Required on every game entry with a verdict** (it is the
   sentence on the card's front; without it the card falls back to a detail sentence). Replaces `summary`.
   When part of the gap is unexplained, say "~X pts unaccounted for", never "pts left" (Dylan, 2026-11-30).
+  **Never restate a line or the gap's size** (Dylan, 2026-12-06): no "The market has the Bills −8.5; our line has
+  −4", no "covers the 2.7-pt gap", no line moves ("rose from −4.5 to −6.5"). The card shows our line, the market and
+  the edge right above the `why`, live, while the note's numbers go stale and then contradict them. Say what explains
+  the gap: "DeVito starts for the injured Maye and two starters are out; ~1.7 pts unaccounted for." The only number
+  the `why` may carry is the "~X pts unaccounted for" from `gap_left`. The build strips line-quoting clauses anyway.
   **Our line never includes the backup-QB adjustment** (since 2026-11-30 it is shown only as a proposed adjustment).
   A backup QB reaches our line only through the games he played, which are in our ratings. So never write "our line
   counts [backup]" or "the adjustment drops out if the starter plays"; say "our rating fell after [result] in

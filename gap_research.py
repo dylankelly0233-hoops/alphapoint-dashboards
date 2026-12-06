@@ -699,10 +699,36 @@ def verdict(sport, gid):
 _LEFT = re.compile(r'(\d+(?:\.\d+)?\s*(?:pts?|points?))\s+left\b(?!\s+over)')
 
 
+# A clause that restates a line (Dylan, 2026-12-06: 'drop the line from notes'; the card shows our line, the market and
+# the edge live right above, and a note's copy goes stale): 'The market has the Bills −8.5', 'our line has about −4',
+# 'Our line matches the market's 49ers −6.5', 'the market by 5.5', 'line rose from −4.5 to −6.5'.
+_LINE_NUM = re.compile(r"(?:(?<![\w-])[−-]\s?\d|\bby \d|pick'?em|\b\d+\.5\b|\bfrom \d)", re.I)
+_LINE_WHO = re.compile(r"\b(?:the market|market's|our (?:line|model|number)|line (?:rose|fell|moved))\b", re.I)
+_GAP_SIZE = [(re.compile(r"(\d) of (?:the|our) \d+(?:\.\d+)? pts\b", re.I), r'\1 pts'),      # 'covers 2.5 of the 3.4 pts'
+             (re.compile(r"\s+of (?:the|our) \d+(?:\.\d+)?[- ]pts?(?: gap)?", re.I), ''),        # '~5 pts of the 6.9-pt gap'
+             (re.compile(r"\s+(?:of )?the \d+(?:\.\d+)?[- ]pts? gap(?= (?:are|is|unaccounted)\b)", re.I), ''),
+             (re.compile(r"\bthe \d+(?:\.\d+)?[- ]pts? gap", re.I), 'the gap')]                  # 'covers the 2.7-pt gap'
+
+
+def strip_lines(why):
+    """The `why` without clauses that restate our line, the market's or the gap's size ('' if nothing else is left).
+    Clauses end at '.', ';' or ':' followed by a space, so decimals like 2.5 never split one."""
+    parts = re.split(r'(?<=[.;:])\s+', (why or '').strip())
+    keep = [c for c in parts if not (_LINE_WHO.search(c) and _LINE_NUM.search(c))]
+    out = ' '.join(keep)
+    for rx, rep in _GAP_SIZE:
+        out = rx.sub(rep, out)
+    out = re.sub(r'\s{2,}', ' ', out).strip(' ;,:')
+    out = re.sub(r'([;:]) ([A-Z])(?=[a-z])', lambda m: f'{m.group(1)} {m.group(2).lower()}', out)   # '; About' -> '; about'
+    if out and out[-1] not in '.!?':
+        out += '.'
+    return (out[:1].upper() + out[1:]) if out else ''
+
+
 def reword(why):
     """'~1.5 pts left' -> '~1.5 pts unaccounted for' (Dylan, 2026-11-30), so notes written before the wording change read
-    the same as new ones."""
-    return _LEFT.sub(r'\1 unaccounted for', why or '')
+    the same as new ones; and no restated lines (2026-12-06)."""
+    return strip_lines(_LEFT.sub(r'\1 unaccounted for', why or ''))
 
 
 VERDICT_LABEL = {'explained': 'Explained', 'partly': 'Partly', 'unexplained': 'Unexplained'}
@@ -718,7 +744,11 @@ def blurb(sport, gid, ours, market, completed=False):
         return ''
     n = (notes(sport).get('games') or {}).get(str(gid)) or {}
     v = n.get('verdict')
-    why = n.get('why') or n.get('summary') or ((n.get('reasons') or [{}])[0].get('text') or '')
+    why = ''
+    for cand in (n.get('why'), n.get('summary'), *[r.get('text') for r in (n.get('reasons') or [])]):
+        why = reword(cand) if cand else ''   # first sentence still standing once restated lines are stripped
+        if why:
+            break
     big = market is not None and market == market and abs(ours - market) >= GAP_MIN[sport]
     # no verdict badge on the card front (Dylan, 2026-11-30: 'Partly' means little to a new reader; the sentence says
     # it). The verdict stays in Full details, spelled out ('Partly explained').
@@ -726,7 +756,6 @@ def blurb(sport, gid, ours, market, completed=False):
         if not big:
             return ''
         why = 'Not researched yet: our line is well off the market; the Research Assistant checks it on its next run.'
-    why = reword(why)
     return (f'<div class="gra"><div class="grh">{theme.k("Research Assistant")}</div>{theme.esc(why)}</div>')
 
 
