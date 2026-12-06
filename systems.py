@@ -12,6 +12,12 @@ import numpy as np
 _R = None
 
 
+def _poss(name):
+    """"Falcons'" / "Detroit's" (no "Falcons's")."""
+    name = str(name)
+    return name + ("'" if name.endswith('s') else "'s")
+
+
 def results():
     global _R
     if _R is None:
@@ -198,7 +204,7 @@ def cbb_3p(p3, market, home, away, completed):
     gap = abs(h[0] - a[0]) * 100
     return [{'key': 'cbb_3p_fade', 'label': res['label'], 'pick': f'{_side(team, own)} (3P% edge {gap:.0f} pts to the other side)',
              'record': record_text(res), 'side': side, 'line': float(market), 'kind': 'spread',
-             'why': f"{away if side == 'home' else home}'s net 3-point % is {gap:.0f} pts better; hot shooting tends to cool off",
+             'why': f"{_poss(away if side == 'home' else home)} net 3-point % is {gap:.0f} pts better; hot shooting tends to cool off",
              'tentative': bool(res.get('tentative')), 'tracking': not strict(res, 'cbb_3p_fade')}]
 
 
@@ -359,7 +365,7 @@ def hold_row(held, esc, k=None, name=str):
     """
     if not held:
         return ''
-    what = '; '.join(f"{name(t)}'s {', '.join(str(x) for x in d)} game" for t, d in held.items())
+    what = '; '.join(f"{_poss(name(t))} {', '.join(str(x) for x in d)} game" for t, d in held.items())
     label = k('Strategies') if k else '<span class="k">Strategies</span>'
     return (f'<div class="lmove strats">{label}<span class="hint">On hold: {esc(what)} is not in our stats yet, so '
             f'no strategy is shown for this game until it is. This clears on the next hourly update after it posts.</span></div>')

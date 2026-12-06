@@ -732,7 +732,7 @@ def lean_hold(sport, gid, home, away, home_name, away_name, wire_items):
             q = [i for i in (wire_items or {}).get(team) or [] if str(i.get('tag', '')).upper() == 'QB'
                  and str(i.get('qb_status', '')).lower() != 'settled']
             if q:
-                return (f"{name}'s quarterback situation has changed and our ratings were built on the old one: "
+                return (f"{theme.possessive(name)} quarterback situation has changed and our ratings were built on the old one: "
                         f"{str(q[0].get('text', '')).strip().rstrip('.')}.")
     n = ((notes(sport).get('games') or {}).get(str(gid)) or {})
     if n.get('verdict') == 'explained':

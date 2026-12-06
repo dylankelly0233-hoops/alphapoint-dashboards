@@ -83,6 +83,12 @@ BADGE_FS = {1: 44, 2: 42, 3: 33, 4: 26}     # letter size, % of the badge width,
 # ==========================================
 # COMPONENTS
 # ==========================================
+def possessive(name):
+    """"Falcons'" / "Detroit's": a team name in the possessive (no "Falcons's")."""
+    name = str(name)
+    return name + ("'" if name.endswith('s') else "'s")
+
+
 def esc(s):
     return html.escape(str(s))
 
