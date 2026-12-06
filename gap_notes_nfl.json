@@ -50,7 +50,7 @@
    "checked": "2026-12-04T10:36:35-05:00"
   },
   "CAR": {
-   "checked": "2026-12-02T17:40:22-05:00",
+   "checked": "2026-12-06T00:45:00-05:00",
    "watch": [
     {
      "direction": "too_high",
@@ -71,16 +71,19 @@
    ]
   },
   "CHI": {
-   "checked": "2026-12-02T17:40:22-05:00",
+   "checked": "2026-12-06T00:45:00-05:00",
    "watch": [
     {
      "direction": "too_high",
      "since": "2026-11-26",
-     "text": "TE Colston Loveland (knee) and CB Kyler Gordon (shoulder, missed two games) were the only DNPs on Wednesday's report.",
-     "source": "Shaw Local",
-     "url": "https://www.shawlocal.com/bears/2026/12/02/chicago-bears-injury-report-kyler-gordon-continues-to-miss-practice-in-estimated-report/",
-     "date": "2026-12-02"
+     "text": "CB Kyler Gordon (shoulder, missed the last two games) and RT Darnell Wright (calf) are questionable for Jacksonville; TE Colston Loveland (knee) is out.",
+     "source": "Chicago Bears",
+     "url": "https://www.chicagobears.com/news/injury-update-colston-loveland-out-darnell-wright-questionable-for-jaguars-game",
+     "date": "2026-12-04"
     }
+   ],
+   "verified_numbers": [
+    "two"
    ]
   },
   "CIN": {
@@ -123,8 +126,17 @@
    ]
   },
   "DEN": {
-   "checked": "2026-12-02T17:40:22-05:00",
-   "watch": []
+   "checked": "2026-12-06T00:45:00-05:00",
+   "watch": [
+    {
+     "direction": "unclear",
+     "since": "2026-12-04",
+     "text": "RB RJ Harvey (knee) is questionable and could be activated from IR; TE Caleb Lohner (foot) is the only Bronco ruled out.",
+     "source": "Denver Broncos",
+     "url": "https://www.denverbroncos.com/news/injuryreport/injury-report-rb-rj-harvey-listed-as-questionable-for-broncos-week-13-game-vs-dolphins",
+     "date": "2026-12-04"
+    }
+   ]
   },
   "DET": {
    "checked": "2026-12-05T10:36:07-05:00",
@@ -198,7 +210,7 @@
    ]
   },
   "JAX": {
-   "checked": "2026-12-02T17:40:22-05:00",
+   "checked": "2026-12-06T00:45:00-05:00",
    "watch": [
     {
      "direction": "too_high",
@@ -211,10 +223,10 @@
     {
      "direction": "too_high",
      "since": "2026-11-22",
-     "text": "WR Parker Washington (shoulder) and RB Bhayshul Tuten were inactive in Week 12; RT Anton Harrison is on IR.",
-     "source": "ESPN game-day inactives",
-     "url": "https://www.espn.com/nfl/game/_/gameId/401873090",
-     "date": "2026-11-29"
+     "text": "WR Parker Washington (shoulder), RB Bhayshul Tuten and TE Brenton Strange (concussion) are all ruled out for Chicago; RT Anton Harrison is on IR.",
+     "source": "Yahoo Sports",
+     "url": "https://sports.yahoo.com/nfl/articles/bears-final-injury-report-game-192934140.html",
+     "date": "2026-12-04"
     }
    ]
   },
@@ -290,15 +302,15 @@
    ]
   },
   "MIA": {
-   "checked": "2026-12-02T17:40:22-05:00",
+   "checked": "2026-12-06T00:45:00-05:00",
    "watch": [
     {
      "direction": "too_high",
      "since": "2026-11-09",
-     "text": "QB Malik Willis (groin/core) is on IR and Kyle McCord has started three straight; RT Austin Jackson left the Jets game with a knee injury.",
-     "source": "Sports Illustrated",
-     "url": "https://www.si.com/nfl/dolphins/onsi/what-to-make-of-the-mid-game-austin-jackson-move-01m8mcnnjkzh",
-     "date": "2026-11-30"
+     "text": "QB Malik Willis (groin/core) is on IR and Kyle McCord has started three straight; RT Austin Jackson (elbow/knee) is ruled out for Denver.",
+     "source": "Miami Dolphins",
+     "url": "https://www.miamidolphins.com/news/injury-report-week-13-dolphins-at-broncos",
+     "date": "2026-12-04"
     },
     {
      "direction": "too_high",
@@ -311,7 +323,7 @@
    ]
   },
   "MIN": {
-   "checked": "2026-12-02T17:40:22-05:00",
+   "checked": "2026-12-06T00:45:00-05:00",
    "watch": [
     {
      "direction": "unclear",
@@ -324,10 +336,10 @@
     {
      "direction": "too_low",
      "since": "2026-11-22",
-     "text": "WR Jordan Addison (thumb, out three games) and LT Christian Darrisaw (shoulder) were limited Wednesday; CB Isaiah Rodgers and LB Blake Cashman did not practice.",
-     "source": "Vikings injury report",
-     "url": "https://www.vikings.com/news/panthers-injury-report-week-13-2026-nfl-season",
-     "date": "2026-12-02"
+     "text": "WR Jordan Addison (thumb) and LT Christian Darrisaw (shoulder) are questionable for Carolina; LB Blake Cashman and CB Isaiah Rodgers are out.",
+     "source": "Vikings final injury report",
+     "url": "https://www.howiehanson.com/vikings-rule-out-cashman-rodgers-addison-darrisaw-questionable-for-panthers-game/",
+     "date": "2026-12-04"
     }
    ]
   },
@@ -508,7 +520,7 @@
    ]
   },
   "TEN": {
-   "checked": "2026-12-02T10:38:07-05:00",
+   "checked": "2026-12-06T00:45:00-05:00",
    "watch": [
     {
      "direction": "too_high",
@@ -521,7 +533,7 @@
    ]
   },
   "WAS": {
-   "checked": "2026-12-02T17:40:22-05:00",
+   "checked": "2026-12-06T00:45:00-05:00",
    "watch": [
     {
      "direction": "too_high",
@@ -534,10 +546,10 @@
     {
      "direction": "too_high",
      "since": "2026-11-20",
-     "text": "G Sam Cosmi, C Lucas Patrick, T/G Andrew Wylie, OLB Odafe Oweh and CB Amik Robertson did not practice Wednesday; DLs Payne and Kinlaw are on IR.",
-     "source": "Commanders injury report",
+     "text": "G Sam Cosmi and OLB Odafe Oweh went full Thursday and Friday with no game designation; G Lucas Patrick is questionable; WR Antonio Williams, WR Luke McCaffrey and CB Amik Robertson are out.",
+     "source": "Commanders",
      "url": "https://www.commanders.com/news/commanders-vs-titans-week-13-injury-report-2026",
-     "date": "2026-12-02"
+     "date": "2026-12-04"
     }
    ]
   },
@@ -690,7 +702,7 @@
    ]
   },
   "2026_13_JAX_CHI": {
-   "checked": "2026-12-02T17:40:22-05:00",
+   "checked": "2026-12-06T00:45:00-05:00",
    "verdict": "partly",
    "reasons": [
     {
@@ -731,6 +743,9 @@
      "url": "https://chicagobears.com/news/colston-loveland-week-to-week-with-knee-injury",
      "date": "2026-11-27"
     }
+   ],
+   "verified_numbers": [
+    "two"
    ]
   },
   "2026_13_GB_NO": {
@@ -884,7 +899,7 @@
    ]
   },
   "2026_13_MIA_DEN": {
-   "checked": "2026-12-02T17:40:22-05:00",
+   "checked": "2026-12-06T00:45:00-05:00",
    "verdict": "partly",
    "why": "The market has the Broncos −16.5; our line has −10. Denver's one bad loss dropped our rating, and Miami is on McCord; ~4 pts unaccounted for.",
    "numbers": {
@@ -1117,7 +1132,7 @@
    ]
   },
   "2026_13_CAR_MIN": {
-   "checked": "2026-12-02T17:40:22-05:00",
+   "checked": "2026-12-06T00:45:00-05:00",
    "verdict": "explained",
    "reasons": [
     {
