@@ -827,3 +827,7 @@ checked,page,status,cards,upcoming,no_market,no_pinnacle,unresearched,issues
 2026-12-05T18:38,cfb,PASS,11,4,0,1,0,
 2026-12-05T18:38,cbb,PASS,182,108,29,37,0,
 2026-12-05T18:38,home,PASS,,,,,,
+2026-12-05T19:20,nfl,PASS,29,28,0,15,0,
+2026-12-05T19:20,cfb,PASS,11,4,0,1,0,
+2026-12-05T19:20,cbb,WARN,182,100,28,34,1,1 big gaps not researched yet (e.g. 401920311)
+2026-12-05T19:20,home,PASS,,,,,,
