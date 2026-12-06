@@ -636,6 +636,9 @@ def generate_html(power, vals, sched, week, info):
     for wi, (wk, wsched) in enumerate(info['weeks']):
         # Games still to play first (on a Monday, the Monday night game leads), finished games after
         order = wsched.assign(done=wsched['score'] != '').sort_values(['done', 'kick'], kind='stable') if not wsched.empty else wsched
+        if not order.empty:   # started / final games: our line as logged before kickoff, not one rebuilt from post-game ratings
+            pre = [ex.pregame_line('nfl', g, h, a) if d else None for g, h, a, d in zip(order['game_id'], order['home'], order['away'], order['done'])]
+            order = order.assign(margin=[m if v is None else v for m, v in zip(order['margin'], pre)])
         cards = ''.join(game_html(r) for r in order.itertuples())
         note = ('' if wi == 0 else
                 '<p class="hint wknote">Next week: lines are early and ratings will move after this week\'s games. '

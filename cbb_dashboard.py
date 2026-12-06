@@ -738,6 +738,9 @@ def generate_html(power, metrics, days, info):
                 ra_scope.add(g['game_id'])
             h_r, a_r = rating.get(g['home'], np.nan), rating.get(g['away'], np.nan)
             margin = g.get('proj', SCALE * (h_r - a_r) + (g.get('hfa', 0.0 if g['neutral'] else HFA_POINTS)))   # blended per-source line
+            pre = ex.pregame_line('cbb', g['game_id'], g['home'], g['away']) if g['score'] else None
+            if pre is not None:     # finished game: our line as logged before tip-off, not one rebuilt from post-game ratings
+                margin = pre
             pm = theme.round_half(margin)
             proj = '—' if pd.isna(pm) else _line_text(g['home'] if pm >= 0 else g['away'], abs(pm))
             mkt = (('Not posted yet' if not g.get('score') else '—') if pd.isna(g['market'])   # same wording as NFL / CFB

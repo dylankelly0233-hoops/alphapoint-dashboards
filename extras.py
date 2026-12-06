@@ -203,6 +203,32 @@ def source_lines(home_vals, away_vals, hfa):
             if s in away_vals and not _nan(home_vals[s]) and not _nan(away_vals[s])}
 
 
+_PREGAME = {}
+
+
+def pregame_line(sport, game_id, home, away):
+    """
+    Our last logged pre-kickoff line (home margin, from projections_{sport}.csv) for a game that has started, oriented
+    to this card's home team, or None. Final cards show this instead of a line rebuilt from today's ratings, which
+    already include the game's own result (Dylan, 2026-12-06 audit: Liberty showed −17.5 after the game, −21.7 before).
+    """
+    if sport not in _PREGAME:
+        path = f'projections_{sport}.csv'
+        try:
+            df = pd.read_csv(path, dtype={'game_id': str}, usecols=['game_id', 'home', 'away', 'ours_last'])
+            _PREGAME[sport] = {g: (h, a, v) for g, h, a, v in df.itertuples(index=False) if not _nan(v)}
+        except (OSError, ValueError):
+            _PREGAME[sport] = {}
+    h, a, v = _PREGAME[sport].get(str(game_id), (None, None, None))
+    if v is None:
+        return None
+    if (h, a) == (home, away):
+        return float(v)
+    if (h, a) == (away, home):
+        return -float(v)
+    return None
+
+
 def log_projections(sport, rows):
     """
     Calibration log (internal, never shown as a picks record): our pregame line for every upcoming game in
