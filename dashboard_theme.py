@@ -249,7 +249,7 @@ def spread_num(pts):
     return f'{pts:.1f}'.rstrip('0').rstrip('.')
 
 
-EDGE_MIN    = 0.5   # gaps smaller than this show as "None"
+EDGE_MIN    = 0.5   # gaps smaller than this show as "Even"
 EDGE_STRONG = 3.0   # gaps at least this big are highlighted
 # weak_points review (2026-11-24): our gaps with the current / closing line have been about a coin flip in all three
 # sports; the tested edges are against the opener. Said wherever Edge is explained.
@@ -267,7 +267,7 @@ def edge_text(proj_margin, market_margin, home, away):
         return '—'
     e = proj_margin - market_margin
     if abs(e) < EDGE_MIN:
-        return '<span class="edge none">None</span>'
+        return '<span class="edge none">Even</span>'
     cls = 'edge strong' if abs(e) >= EDGE_STRONG else 'edge'
     return f'<span class="{cls}">{esc(home if e > 0 else away)} {spread_num(abs(e))}</span>'
 
