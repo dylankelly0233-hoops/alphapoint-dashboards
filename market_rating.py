@@ -12,8 +12,7 @@ Its gaps with the market did NOT predict results (about 1,000 games per league),
 
 NBA lines have back-to-backs taken out before the fit and added back for the game (holdout RMSE 3.28 -> 3.07).
 
-The NBA and NHL cards use this line since 2026-12-06 (pages still private). It is also logged as 'Market rating (shadow)'
-next to Sagarin, TeamRankings and our old models, which are logged only, so the Sunday review can compare them.
+The NBA and NHL cards use this line since 2026-12-06; Sagarin, TeamRankings, MoneyPuck and ESPN are no longer used.
 Final scores: pro_feeds.py (free plans).
 Lines: our own Pinnacle fetches (odds_api.py), kept in odds_api_lines_{sport}.json (Actions cache + data branch).
 Until SEED_UNTIL the lines already logged in projections_{sport}.csv fill in, so it works from day one.
@@ -103,6 +102,67 @@ def collect(sport, kicks):
     return saved
 
 
+def slate(sport, n_days, scores):
+    """
+    [(date, [game, ...])] for the next n_days dates (Eastern) with games, today included. NBA: balldontlie's schedule;
+    NHL: the games The Odds API lists. scores: the finished games (pro_feeds), for today's finals.
+    """
+    import pro_feeds as pf
+    now = pd.Timestamp.now(tz=ET)
+    if sport == 'nba':
+        df = pf.nba_schedule()
+        raw = [] if df is None else [(r.kick, r.home, r.away, bool(r.neutral)) for r in
+                                     df[(df['date'].astype(str) >= now.strftime('%Y-%m-%d')) & df['kick'].notna()].itertuples()]
+    else:
+        raw = [(v['kick'], _abbr(sport, v['home']), _abbr(sport, v['away']), False) for v in oa.slate(sport).values()]
+    final = {} if scores is None or scores.empty else {
+        (str(r.date), r.home, r.away): f'{int(r.away_pts)}-{int(r.home_pts)}' for r in
+        scores.rename(columns={'home_goals': 'home_pts', 'away_goals': 'away_pts'}).itertuples()}
+    days = {}
+    for kick, h, a, neutral in raw:
+        k = pd.Timestamp(kick)
+        if not h or not a or k != k:
+            continue
+        k = (k.tz_localize('UTC') if k.tzinfo is None else k).tz_convert(ET)
+        if k.date() < now.date():
+            continue
+        key = (k.strftime('%Y-%m-%d'), h, a)
+        days.setdefault(k.date(), {})[key] = {'game_id': pf.game_id(key[0], a, h), 'kick': k, 'home': h, 'away': a, 'neutral': neutral,
+                                              'market': np.nan, 'score': final.get(key, ''), 'started': k <= now}
+    return [(d, sorted(days[d].values(), key=lambda g: g['kick'])) for d in sorted(days)[:n_days]]
+
+
+def when(g):
+    """'7:30 PM ET', with '· started' once it is under way (no live scores)."""
+    return g['kick'].strftime('%I:%M %p').lstrip('0') + ' ET' + (' · started' if g['started'] and not g['score'] else '')
+
+
+def add_markets(sport, days):
+    """Each game's g['market']: Pinnacle's latest line before the start, as a home margin."""
+    data = oa.load(sport)                              # what build() just fetched or kept (no kickoffs given: never fetches)
+    fetched = pd.Timestamp(data['fetched']) if data.get('fetched') else None
+    k_ = lambda t, h, a: (pd.Timestamp(t).tz_convert(ET).strftime('%Y-%m-%d'), h, a)
+    lines = {k_(v['kick'], v['home'], v['away']): v['line'] for v in _read(sport).values()}
+    for ev in (data.get('events') or []) if fetched is not None else []:
+        v = event_line(sport, ev)
+        if v is not None and pd.Timestamp(ev['commence_time']) > fetched:
+            lines[k_(ev['commence_time'], _abbr(sport, ev['home_team']), _abbr(sport, ev['away_team']))] = v
+    for d, gs in days:
+        for g in gs:
+            v = lines.get((d.strftime('%Y-%m-%d'), g['home'], g['away']))
+            if v is None and (d.strftime('%Y-%m-%d'), g['away'], g['home']) in lines:      # neutral site, listed the other way
+                v = -lines[(d.strftime('%Y-%m-%d'), g['away'], g['home'])]
+            g['market'] = np.nan if v is None else v
+    return ('Lines', 'Pinnacle, not fetched yet' if fetched is None else
+            'Pinnacle, ' + fetched.tz_convert(ET).strftime('%b %d, %I:%M %p').replace(' 0', ' '),
+            fetched is not None and pd.Timestamp.now(tz='UTC') - fetched < pd.Timedelta(hours=26))
+
+
+def teams(sport):
+    """The league's teams (pro_teams.json): abbr, name, short, location, color, alt."""
+    return pd.DataFrame(json.load(open('pro_teams.json', encoding='utf-8'))[sport])
+
+
 def scores(sport):
     """{(date, home, away): home margin} from the score feeds."""
     import pro_feeds as pf
@@ -186,13 +246,13 @@ def build(sport, kicks):
               + (f', home edge {hfa:.2f}' if hfa is not None else ''))
     except Exception as e:
         print(f'  ! Market rating failed: {e}')
-        rating, hfa = {}, None
+        rating, hfa, d = {}, None, pd.DataFrame()
 
     def line(home, away, neutral=False):
         if home not in rating or away not in rating:
             return None
         return round(rating[home] - rating[away] + (0.0 if neutral else hfa), 3)
-    line.rating, line.hfa = rating, hfa
+    line.rating, line.hfa, line.games = rating, hfa, d
     return line
 
 

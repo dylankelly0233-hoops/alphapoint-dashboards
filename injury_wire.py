@@ -382,8 +382,7 @@ def cbb_candidates(day_key, games, mascots, focus):
     return news_candidates('cbb', day_key, games, mascots, 'basketball', focus)
 
 
-ESPN_NBA_INJURIES = 'https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries'
-ESPN_NBA_PAGE     = 'https://www.espn.com/nba/injuries'
+NBA_INJ_PAGE      = 'https://www.nba.com/players/injury-report'
 NBA_STAR_MPG      = 28     # minutes per game that make a player a KEY item on his own
 NBA_ROTATION_MPG  = 20     # rotation players: two or more out at once is a CLUSTER
 NBA_OUT           = {'Out', 'Doubtful', 'Suspension'}
@@ -401,17 +400,17 @@ def nba_candidates(day_key, games, team_names, players):
     if players is not None and not players.empty:
         p = players.assign(key=[(t, _norm(n)) for t, n in zip(players['team'], players['player'])])
         mpg = p.groupby('key')['minutes'].mean().to_dict()
-        last = p.assign(gid=p['game_id'].astype(int)).groupby('team')['gid'].transform('max')
-        in_last = set(p.loc[p['game_id'].astype(int) == last, 'key'])
-        p['gid'] = p['game_id'].astype(int)
+        p['gid'] = p['game_id'].str[:8].astype(int)          # ids start with the date; one game a day per team
+        in_last = set(p.loc[p['gid'] == p.groupby('team')['gid'].transform('max'), 'key'])
         team_games = {t: sorted(g['gid'].unique()) for t, g in p.groupby('team')}
         team_n = {t: len(v) for t, v in team_games.items()}
         played = p[p['minutes'] > 0].groupby('key')['gid'].max()
         missed = {k: sum(1 for x in team_games.get(k[0], []) if x > g) for k, g in played.items()}   # straight games missed
     try:
-        feed = requests.get(ESPN_NBA_INJURIES, timeout=30).json().get('injuries', [])
+        import pro_feeds
+        feed = pro_feeds.nba_injuries(team_names)
     except Exception as e:
-        print(f'  ! ESPN NBA injury feed unavailable: {e}')
+        print(f'  ! NBA injury feed unavailable: {e}')
         feed = []
 
     now = _now()
@@ -440,20 +439,20 @@ def nba_candidates(day_key, games, team_names, players):
         for r in sorted((r for r in rows if r['mpg'] >= NBA_STAR_MPG and r['status'] != 'Active'), key=lambda r: -r['mpg'])[:3]:
             used.add(r['name'])
             items.append(_item(abbr, 'KEY', f"{r['name']} ({r['pos']}, {r['mpg']:.0f} min/game) {r['status'].lower()} — "
-                               f"{r['note']}", r, url=ESPN_NBA_PAGE))
+                               f"{r['note']}", r, source='balldontlie', url=NBA_INJ_PAGE))
         # CLUSTER: two or more other rotation players out
         hits = [r for r in rows if r['name'] not in used and r['status'] in NBA_OUT and r['mpg'] >= NBA_ROTATION_MPG]
         if len(hits) >= 2:
             used.update(r['name'] for r in hits)
             who = ', '.join(f"{r['name']} ({r['mpg']:.0f} min)" for r in sorted(hits, key=lambda r: -r['mpg']))
             items.append(_item(abbr, 'CLUSTER', f'{len(hits)} rotation players out: {who}',
-                               min(hits, key=lambda r: r['days_old']), url=ESPN_NBA_PAGE))
+                               min(hits, key=lambda r: r['days_old']), source='balldontlie', url=NBA_INJ_PAGE))
         # RETURNING: a rotation player who missed the last game and is now day-to-day or probable
         for r in rows:
             if (r['name'] not in used and r['missed_last'] and r['mpg'] >= NBA_ROTATION_MPG and r['days_old'] <= RETURN_DAYS
                     and r['status'] in ('Day-To-Day', 'Questionable', 'Probable')):
                 items.append(_item(abbr, 'RETURNING', f"{r['name']} ({r['mpg']:.0f} min/game) trending back — {r['note']}",
-                                   r, url=ESPN_NBA_PAGE))
+                                   r, source='balldontlie', url=NBA_INJ_PAGE))
         # Raw notes for the curation step: rotation players, and anyone out who hasn't played yet this season
         raw = [r for r in rows if r['mpg'] >= 15 or (r['mpg'] == 0 and r['status'] in NBA_OUT)]
         card = card_entries(rows, lambda r: r['mpg'] >= NBA_STAR_MPG, lambda r: r['mpg'] >= NBA_ROTATION_MPG,

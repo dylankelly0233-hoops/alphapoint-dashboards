@@ -129,22 +129,13 @@ def cbb_log():
 NBA_B2B = {'home': 1.7, 'away': 1.9}
 
 
-def nba_rest(days, espn_get):
+def nba_rest(days, finished):
     """
     Sets g['rest_adj'] (points to the home margin) and g['rest_parts'] [(team, points against it)] for each game in
     `days` (the dashboard's [(date, [game, ...])]). A team is on a back-to-back if it played the calendar day before
-    (Eastern time), using yesterday's scoreboard plus the games already on the board.
+    (Eastern time): finished = this season's finished games (date, home, away), plus the games already on the board.
     """
-    played = set()
-    first = min((d for d, _ in days), default=None)
-    if first is not None:
-        y = first - timedelta(days=1)
-        try:
-            for ev in espn_get('scoreboard', {'dates': y.strftime('%Y%m%d')}).get('events') or []:
-                for c in ev['competitions'][0]['competitors']:
-                    played.add((c['team']['abbreviation'], y))
-        except Exception as e:
-            print(f'  ! scoreboard for {y}: {e} (back-to-backs on {first} not checked)')
+    played = {(t, datetime.strptime(str(r.date), '%Y-%m-%d').date()) for r in finished.tail(60).itertuples() for t in (r.home, r.away)}
     for d, gs in days:
         for g in gs:
             played.add((g['home'], d)); played.add((g['away'], d))

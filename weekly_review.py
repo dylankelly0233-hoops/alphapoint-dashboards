@@ -108,6 +108,11 @@ def _nfl_scores():
 def results(sport, log):
     """{game_id: home − away final margin} for logged games that have kicked off. The cache also keeps each game's
     total points (for grading totals on Best spots); games cached before totals were kept are fetched again."""
+    if sport in ('nba', 'nhl'):           # the licensed score feeds (pro_feeds.py), matched on date and teams; never saved to results_*.csv
+        import market_rating
+        done = market_rating.scores(sport)
+        keys = zip(log['game_id'], log['kickoff'], log['home'].replace({'UTA': 'UTAH'}), log['away'].replace({'UTA': 'UTAH'}))
+        return {g: done[k] for g, t, h, a in keys if (k := (t.tz_convert(ET).strftime('%Y-%m-%d'), h, a)) in done}
     path = f'results_{sport}.csv'
     cache = pd.read_csv(path, dtype={'game_id': str}) if os.path.exists(path) else pd.DataFrame(columns=['game_id', 'result', 'total'])
     if 'total' not in cache:
@@ -175,8 +180,7 @@ SWAP_CHECKS = {'nfl': [('AlphaPoint (shadow)', 'nfelo', 100)],
                'cbb': [('AlphaPoint model', 'TeamRankings', 300), ('AlphaPoint v2 (shadow)', 'TeamRankings', 300),
                        ('AlphaPoint model', 'Haslametrics (shadow)', 300),          # 2026-11-29: out of the blend, compared only
                        ('AlphaPoint v2 (shadow)', 'Haslametrics (shadow)', 300)],
-               'nba': [('Net rating', 'TeamRankings', 200), ('Market rating (shadow)', 'TeamRankings', 150)],
-               'nhl': [('Market rating (shadow)', 'Sagarin', 150)]}
+               }
 
 
 def summarize(d, sport):

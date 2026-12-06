@@ -32,7 +32,7 @@ import weekly_review as wr
 
 # Sources taken out of a blend on purpose: no 'hasn't updated' warning (Haslametrics left the CBB blend 2026-11-29 and is
 # logged only as a shadow line in projections_cbb.csv).
-RETIRED_SOURCES = {'cbb': {'Haslametrics'}}
+RETIRED_SOURCES = {'cbb': {'Haslametrics'}, 'nba': {'Sagarin', 'TeamRankings', 'Net rating'}, 'nhl': {'Sagarin', 'xG model'}}
 
 SPORTS = ['nfl', 'cfb', 'cbb', 'nba', 'nhl', 'epl']
 NAMES = {'nfl': 'NFL', 'cfb': 'College football', 'cbb': 'College basketball', 'nba': 'NBA', 'nhl': 'NHL', 'epl': 'Premier League'}

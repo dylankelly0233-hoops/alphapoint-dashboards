@@ -252,28 +252,10 @@ def _tab_ours(sport, sim, name, records):
                 + 'Research only: it is only as good as the ratings.'))
 
 
-def nba_schedule(vm, hours=12):
-    """Every regular-season game this season (home, away, result or NaN, neutral) from ESPN's team schedules, cached."""
-    path = f'nbav_fullsched_{vm.SEASON}.csv'
-    if os.path.exists(path) and time.time() - os.path.getmtime(path) < hours * 3600:
-        return pd.read_csv(path)
-    rows = {}
-    tm = vm.teams()
-    for r in tm.itertuples():
-        d = vm.espn_get(f'teams/{r.espn_id}/schedule', {'season': vm.SEASON, 'seasontype': 2})
-        for e in d.get('events', []):
-            c = e['competitions'][0]
-            side = {x['homeAway']: x for x in c['competitors']}
-            if 'home' not in side or 'away' not in side:
-                continue
-            done = (c.get('status') or e.get('status') or {}).get('type', {}).get('completed')
-            sc = lambda x: float((x.get('score') or {}).get('value')) if isinstance(x.get('score'), dict) else (
-                float(x['score']) if x.get('score') not in (None, '') else np.nan)
-            res = sc(side['home']) - sc(side['away']) if done else np.nan
-            rows[e['id']] = {'game_id': e['id'], 'date': e['date'][:10], 'home': side['home']['team']['abbreviation'],
-                             'away': side['away']['team']['abbreviation'], 'neutral': bool(c.get('neutralSite')), 'result': res}
-        time.sleep(0.1)
-    df = pd.DataFrame(rows.values())
-    if len(df) > 1000:
-        df.to_csv(path, index=False)
+def nba_schedule():
+    """Every regular-season game this season (home, away, result or NaN, neutral), from balldontlie."""
+    import pro_feeds as pf
+    df = pf.nba_schedule()
+    if df is None or len(df) < 1000:
+        raise ValueError('no full NBA schedule yet')
     return df

@@ -1,0 +1,502 @@
+{
+"nba": [
+{
+"abbr": "ATL",
+"name": "Atlanta Hawks",
+"short": "Hawks",
+"location": "Atlanta",
+"color": "c8102e",
+"alt": "fdb927"
+},
+{
+"abbr": "BOS",
+"name": "Boston Celtics",
+"short": "Celtics",
+"location": "Boston",
+"color": "008348",
+"alt": "ffffff"
+},
+{
+"abbr": "BKN",
+"name": "Brooklyn Nets",
+"short": "Nets",
+"location": "Brooklyn",
+"color": "000000",
+"alt": "ffffff"
+},
+{
+"abbr": "CHA",
+"name": "Charlotte Hornets",
+"short": "Hornets",
+"location": "Charlotte",
+"color": "008ca8",
+"alt": "1d1060"
+},
+{
+"abbr": "CHI",
+"name": "Chicago Bulls",
+"short": "Bulls",
+"location": "Chicago",
+"color": "ce1141",
+"alt": "000000"
+},
+{
+"abbr": "CLE",
+"name": "Cleveland Cavaliers",
+"short": "Cavaliers",
+"location": "Cleveland",
+"color": "860038",
+"alt": "bc945c"
+},
+{
+"abbr": "DAL",
+"name": "Dallas Mavericks",
+"short": "Mavericks",
+"location": "Dallas",
+"color": "0064b1",
+"alt": "bbc4ca"
+},
+{
+"abbr": "DEN",
+"name": "Denver Nuggets",
+"short": "Nuggets",
+"location": "Denver",
+"color": "0e2240",
+"alt": "fec524"
+},
+{
+"abbr": "DET",
+"name": "Detroit Pistons",
+"short": "Pistons",
+"location": "Detroit",
+"color": "1d428a",
+"alt": "c8102e"
+},
+{
+"abbr": "GS",
+"name": "Golden State Warriors",
+"short": "Warriors",
+"location": "Golden State",
+"color": "fdb927",
+"alt": "1d428a"
+},
+{
+"abbr": "HOU",
+"name": "Houston Rockets",
+"short": "Rockets",
+"location": "Houston",
+"color": "ce0e2d",
+"alt": "000000"
+},
+{
+"abbr": "IND",
+"name": "Indiana Pacers",
+"short": "Pacers",
+"location": "Indiana",
+"color": "0c2340",
+"alt": "ffd520"
+},
+{
+"abbr": "LAC",
+"name": "LA Clippers",
+"short": "Clippers",
+"location": "LA",
+"color": "12173f",
+"alt": "c8102e"
+},
+{
+"abbr": "LAL",
+"name": "Los Angeles Lakers",
+"short": "Lakers",
+"location": "Los Angeles",
+"color": "552583",
+"alt": "fdb927"
+},
+{
+"abbr": "MEM",
+"name": "Memphis Grizzlies",
+"short": "Grizzlies",
+"location": "Memphis",
+"color": "5d76a9",
+"alt": "12173f"
+},
+{
+"abbr": "MIA",
+"name": "Miami Heat",
+"short": "Heat",
+"location": "Miami",
+"color": "98002e",
+"alt": "000000"
+},
+{
+"abbr": "MIL",
+"name": "Milwaukee Bucks",
+"short": "Bucks",
+"location": "Milwaukee",
+"color": "00471b",
+"alt": "eee1c6"
+},
+{
+"abbr": "MIN",
+"name": "Minnesota Timberwolves",
+"short": "Timberwolves",
+"location": "Minnesota",
+"color": "266092",
+"alt": "79bc43"
+},
+{
+"abbr": "NO",
+"name": "New Orleans Pelicans",
+"short": "Pelicans",
+"location": "New Orleans",
+"color": "0a2240",
+"alt": "b4975a"
+},
+{
+"abbr": "NY",
+"name": "New York Knicks",
+"short": "Knicks",
+"location": "New York",
+"color": "1d428a",
+"alt": "f58426"
+},
+{
+"abbr": "OKC",
+"name": "Oklahoma City Thunder",
+"short": "Thunder",
+"location": "Oklahoma City",
+"color": "007ac1",
+"alt": "ef3b24"
+},
+{
+"abbr": "ORL",
+"name": "Orlando Magic",
+"short": "Magic",
+"location": "Orlando",
+"color": "0150b5",
+"alt": "9ca0a3"
+},
+{
+"abbr": "PHI",
+"name": "Philadelphia 76ers",
+"short": "76ers",
+"location": "Philadelphia",
+"color": "1d428a",
+"alt": "e01234"
+},
+{
+"abbr": "PHX",
+"name": "Phoenix Suns",
+"short": "Suns",
+"location": "Phoenix",
+"color": "29127a",
+"alt": "e56020"
+},
+{
+"abbr": "POR",
+"name": "Portland Trail Blazers",
+"short": "Trail Blazers",
+"location": "Portland",
+"color": "e03a3e",
+"alt": "000000"
+},
+{
+"abbr": "SAC",
+"name": "Sacramento Kings",
+"short": "Kings",
+"location": "Sacramento",
+"color": "5a2d81",
+"alt": "6a7a82"
+},
+{
+"abbr": "SA",
+"name": "San Antonio Spurs",
+"short": "Spurs",
+"location": "San Antonio",
+"color": "000000",
+"alt": "c4ced4"
+},
+{
+"abbr": "TOR",
+"name": "Toronto Raptors",
+"short": "Raptors",
+"location": "Toronto",
+"color": "d91244",
+"alt": "000000"
+},
+{
+"abbr": "UTAH",
+"name": "Utah Jazz",
+"short": "Jazz",
+"location": "Utah",
+"color": "4e008e",
+"alt": "79a3dc"
+},
+{
+"abbr": "WSH",
+"name": "Washington Wizards",
+"short": "Wizards",
+"location": "Washington",
+"color": "e31837",
+"alt": "002b5c"
+}
+],
+"nhl": [
+{
+"abbr": "ANA",
+"name": "Anaheim Ducks",
+"short": "Ducks",
+"location": "Anaheim",
+"color": "fc4c02",
+"alt": "000000"
+},
+{
+"abbr": "BOS",
+"name": "Boston Bruins",
+"short": "Bruins",
+"location": "Boston",
+"color": "231f20",
+"alt": "fdb71a"
+},
+{
+"abbr": "BUF",
+"name": "Buffalo Sabres",
+"short": "Sabres",
+"location": "Buffalo",
+"color": "00468b",
+"alt": "fdb71a"
+},
+{
+"abbr": "CGY",
+"name": "Calgary Flames",
+"short": "Flames",
+"location": "Calgary",
+"color": "dd1a32",
+"alt": "000000"
+},
+{
+"abbr": "CAR",
+"name": "Carolina Hurricanes",
+"short": "Hurricanes",
+"location": "Carolina",
+"color": "e30426",
+"alt": "000000"
+},
+{
+"abbr": "CHI",
+"name": "Chicago Blackhawks",
+"short": "Blackhawks",
+"location": "Chicago",
+"color": "e31937",
+"alt": "000000"
+},
+{
+"abbr": "COL",
+"name": "Colorado Avalanche",
+"short": "Avalanche",
+"location": "Colorado",
+"color": "860038",
+"alt": "005ea3"
+},
+{
+"abbr": "CBJ",
+"name": "Columbus Blue Jackets",
+"short": "Blue Jackets",
+"location": "Columbus",
+"color": "002d62",
+"alt": "e31937"
+},
+{
+"abbr": "DAL",
+"name": "Dallas Stars",
+"short": "Stars",
+"location": "Dallas",
+"color": "20864c",
+"alt": "000000"
+},
+{
+"abbr": "DET",
+"name": "Detroit Red Wings",
+"short": "Red Wings",
+"location": "Detroit",
+"color": "e30526",
+"alt": "ffffff"
+},
+{
+"abbr": "EDM",
+"name": "Edmonton Oilers",
+"short": "Oilers",
+"location": "Edmonton",
+"color": "00205b",
+"alt": "ff4c00"
+},
+{
+"abbr": "FLA",
+"name": "Florida Panthers",
+"short": "Panthers",
+"location": "Florida",
+"color": "e51937",
+"alt": "002d62"
+},
+{
+"abbr": "LA",
+"name": "Los Angeles Kings",
+"short": "Kings",
+"location": "Los Angeles",
+"color": "121212",
+"alt": "a2aaad"
+},
+{
+"abbr": "MIN",
+"name": "Minnesota Wild",
+"short": "Wild",
+"location": "Minnesota",
+"color": "124734",
+"alt": "ae122a"
+},
+{
+"abbr": "MTL",
+"name": "Montreal Canadiens",
+"short": "Canadiens",
+"location": "Montreal",
+"color": "c41230",
+"alt": "013a81"
+},
+{
+"abbr": "NSH",
+"name": "Nashville Predators",
+"short": "Predators",
+"location": "Nashville",
+"color": "fdba31",
+"alt": "002d62"
+},
+{
+"abbr": "NJ",
+"name": "New Jersey Devils",
+"short": "Devils",
+"location": "New Jersey",
+"color": "e30b2b",
+"alt": "000000"
+},
+{
+"abbr": "NYI",
+"name": "New York Islanders",
+"short": "Islanders",
+"location": "New York",
+"color": "00529b",
+"alt": "f47d31"
+},
+{
+"abbr": "NYR",
+"name": "New York Rangers",
+"short": "Rangers",
+"location": "New York",
+"color": "0056ae",
+"alt": "e51937"
+},
+{
+"abbr": "OTT",
+"name": "Ottawa Senators",
+"short": "Senators",
+"location": "Ottawa",
+"color": "dd1a32",
+"alt": "b79257"
+},
+{
+"abbr": "PHI",
+"name": "Philadelphia Flyers",
+"short": "Flyers",
+"location": "Philadelphia",
+"color": "fe5823",
+"alt": "000000"
+},
+{
+"abbr": "PIT",
+"name": "Pittsburgh Penguins",
+"short": "Penguins",
+"location": "Pittsburgh",
+"color": "000000",
+"alt": "fdb71a"
+},
+{
+"abbr": "SJ",
+"name": "San Jose Sharks",
+"short": "Sharks",
+"location": "San Jose",
+"color": "00788a",
+"alt": "070707"
+},
+{
+"abbr": "SEA",
+"name": "Seattle Kraken",
+"short": "Kraken",
+"location": "Seattle",
+"color": "000d33",
+"alt": "a3dce4"
+},
+{
+"abbr": "STL",
+"name": "St. Louis Blues",
+"short": "Blues",
+"location": "St. Louis",
+"color": "0070b9",
+"alt": "fdb71a"
+},
+{
+"abbr": "TB",
+"name": "Tampa Bay Lightning",
+"short": "Lightning",
+"location": "Tampa Bay",
+"color": "003e7e",
+"alt": "ffffff"
+},
+{
+"abbr": "TOR",
+"name": "Toronto Maple Leafs",
+"short": "Maple Leafs",
+"location": "Toronto",
+"color": "003e7e",
+"alt": "ffffff"
+},
+{
+"abbr": "UTAH",
+"name": "Utah Mammoth",
+"short": "Mammoth",
+"location": "Utah",
+"color": "000000",
+"alt": "7ab2e1"
+},
+{
+"abbr": "VAN",
+"name": "Vancouver Canucks",
+"short": "Canucks",
+"location": "Vancouver",
+"color": "003e7e",
+"alt": "008752"
+},
+{
+"abbr": "VGK",
+"name": "Vegas Golden Knights",
+"short": "Golden Knights",
+"location": "Vegas",
+"color": "344043",
+"alt": "b4975a"
+},
+{
+"abbr": "WSH",
+"name": "Washington Capitals",
+"short": "Capitals",
+"location": "Washington",
+"color": "d71830",
+"alt": "0b1f41"
+},
+{
+"abbr": "WPG",
+"name": "Winnipeg Jets",
+"short": "Jets",
+"location": "Winnipeg",
+"color": "002d62",
+"alt": "c41230"
+}
+]
+}

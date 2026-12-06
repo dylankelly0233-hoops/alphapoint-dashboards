@@ -324,7 +324,7 @@ def tune_crowd(sport, cal, now):
 
 def run_market(cal, now, out, log, force=False):
     """The weekly market calibration for every sport (guarded to once every 6 days unless forced)."""
-    for sport in ('nfl', 'cfb', 'cbb', 'nba', 'nhl', 'epl'):
+    for sport in ('nfl', 'cfb', 'cbb', 'epl'):      # NBA / NHL lines are fitted to the market on every build (market_rating.py)
         last = cal.get(sport, {}).get('market_updated')
         if last and not force and now - datetime.fromisoformat(last) < timedelta(days=6):
             continue
@@ -435,15 +435,14 @@ def run(scored, now=None):
         else:
             out.append(f'{name}: source weights stay ({w_why}).')
     run_market(cal, now, out, log)
-    for sport in ('nfl', 'cfb', 'cbb', 'nba'):
+    for sport in ('nfl', 'cfb', 'cbb'):
         if sport in scored:
             try:
                 tune_value_share(sport, scored[sport], cal, now, out, log)
             except Exception as e:
                 out.append(f'{sport.upper()}: value share not tuned ({e}).')
     # League-level knobs that don't need the logs: NHL overtime rate, EPL draw rate (weekly, same safeguards)
-    for sport, key, default, fn, label in (('nhl', 'tie_boost', 1.35, tune_nhl_ties, 'overtime adjustment'),
-                                           ('epl', 'dc_rho', -0.08, tune_epl_draws, 'draw adjustment')):
+    for sport, key, default, fn, label in (('epl', 'dc_rho', -0.08, tune_epl_draws, 'draw adjustment'),):
         last = cal.get(sport, {}).get(f'{key}_updated')
         if last and now - datetime.fromisoformat(last) < timedelta(days=6):
             continue

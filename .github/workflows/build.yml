@@ -93,8 +93,8 @@ jobs:
         continue-on-error: true
         run: |
           git fetch -q origin data 2>/dev/null || exit 0
-          for f in nfl cfb cbb nba nhl lines_nba lines_nhl; do
-            [ -f odds_api_$f.json ] || (git show origin/data:odds_api_$f.json > odds_api_$f.json 2>/dev/null && echo "restored odds_api_$f.json from data branch") || rm -f odds_api_$f.json
+          for f in nfl cfb cbb nba nhl lines_nba lines_nhl slate_nhl; do
+            [ -f odds_api_$f.json ] || (git show origin/data:odds_api_$f.json.enc 2>/dev/null | openssl enc -d -aes-256-cbc -pbkdf2 -pass env:ODDS_API_KEY > odds_api_$f.json 2>/dev/null && echo "restored odds_api_$f.json from data branch") || rm -f odds_api_$f.json
           done
 
       - name: Build dashboards
@@ -134,7 +134,9 @@ jobs:
         continue-on-error: true
         run: |
           mkdir -p /tmp/data && cp injury_candidates_*.json gap_candidates_*.json results_*.csv /tmp/data/ 2>/dev/null || true
-          cp odds_api_*.json /tmp/data/ 2>/dev/null || true   # Pinnacle files survive a cache reset
+          rm -f /tmp/data/results_nhl.csv /tmp/data/results_nba.csv
+          # Pinnacle files survive a cache reset; encrypted, because this branch is public (licensed data, 2026-12-06)
+          for f in odds_api_*.json; do openssl enc -aes-256-cbc -pbkdf2 -salt -pass env:ODDS_API_KEY -in "$f" -out "/tmp/data/$f.enc" || rm -f "/tmp/data/$f.enc"; done
           # health reports for the cloud daily digest (refresh_digest_cloud.md); final scores for the cloud weekly email
           python -c "import model_performance as m; l, w = m.health_lines(); print('MODEL HEALTH'); [print('  ' + x) for x in l]; print('Warnings:' if w else 'Warnings: none'); [print('  ! ' + x) for x in w]" > /tmp/data/model_health.txt 2>&1 || true
           python gap_health.py > /tmp/data/gap_health.txt 2>&1 || true

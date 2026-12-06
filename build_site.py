@@ -1391,7 +1391,7 @@ DESCRIPTIONS = {   # <meta name="description"> and the link-preview text (Dylan,
                 'injuries and why our number differs from the market.',
     'nba.html': 'NBA power ratings, fair lines and research for every game: rest, injuries, line moves and why our '
                 'number differs from the market.',
-    'nhl.html': 'NHL win probabilities, probable goalies, fair moneylines and research for every game.',
+    'nhl.html': 'NHL win probabilities with each goalie, fair moneylines and research for every game.',
     'epl.html': 'Premier League win, draw and loss probabilities, fair prices and team news research for every match.',
     'mlb.html': 'MLB power ratings, probable starters, fair lines and research for every game.',
     'golf.html': 'Golf win, top-10 and placement probabilities for PGA Tour events and the majors.',

@@ -1,15 +1,17 @@
 """
 pro_feeds.py
-AlphaPoint Sports: free, commercially licensed feeds for the pro leagues (Dylan, 2026-12-06: no paid NHL plan yet).
-  NBA scores                       balldontlie free plan (BALLDONTLIE_API_KEY, 5 requests a minute)
+AlphaPoint Sports: commercially licensed feeds for the pro leagues (Dylan, 2026-12-06: no paid NHL plan yet).
+  NBA schedule, scores             balldontlie (BALLDONTLIE_API_KEY)
+  NBA player stats, injuries       balldontlie NBA ALL-STAR plan, $9.99 a month (Dylan, 2026-12-06), same key
   NHL scores, 5v5 xG, goalie GSAx  PuckAPI free plan (PUCKAPI_API_KEY, 500 credits a month)
 PuckAPI budget: scores 5 + standings 2 once a day, goalies 10 every other day = about 370 a month.
 Their terms don't allow passing the data on as files, and this repo and its 'data' branch are public: the saved copies
 (nbav_feed_*.csv, nhl_feed_*.csv) are git-ignored and live only in the Actions cache. Never commit or print them.
 
-Run: python pro_feeds.py   checks both keys (counts and field names only). Uses 17 PuckAPI credits.
+Run: python pro_feeds.py [--nba]   checks the keys (counts and field names only). Uses 17 PuckAPI credits; --nba uses none.
 """
 import os
+import sys
 import time
 
 import pandas as pd
@@ -55,27 +57,37 @@ def puck(tool, **args):
         return None
 
 
-def bdl_games(start, end):
-    """balldontlie NBA games between two dates -> list, or None."""
+def _bdl(path, pages=200, **params):
+    """Every page of a balldontlie NBA endpoint -> list, or None. Waits when the plan's per-minute limit is hit."""
     key = os.environ.get('BALLDONTLIE_API_KEY')
     if not key:
         return None
     out, cursor = [], None
-    for page in range(20):
-        try:
-            r = requests.get('https://api.balldontlie.io/v1/games', headers={'Authorization': key}, timeout=40, params={
-                'start_date': start, 'end_date': end, 'per_page': 100, **({'cursor': cursor} if cursor else {})})
-            r.raise_for_status()
-            d = r.json()
-        except Exception as e:
-            print(f'  ! balldontlie games: {type(e).__name__} {getattr(getattr(e, "response", None), "status_code", "")}')
-            return None
+    for _ in range(pages):
+        for attempt in range(6):
+            try:
+                r = requests.get(f'https://api.balldontlie.io/v1/{path}', headers={'Authorization': key}, timeout=40,
+                                 params={**params, 'per_page': 100, **({'cursor': cursor} if cursor else {})})
+                if r.status_code == 429 and attempt < 5:
+                    time.sleep(15)
+                    continue
+                r.raise_for_status()
+                d = r.json()
+                break
+            except Exception as e:
+                code = getattr(getattr(e, 'response', None), 'status_code', '')
+                print(f'  ! balldontlie {path}: {type(e).__name__} {code}' + (' (needs the NBA ALL-STAR plan)' if code in (401, 403) else ''))
+                return None
         out += d.get('data') or []
         cursor = (d.get('meta') or {}).get('next_cursor')
         if not cursor:
             break
-        time.sleep(13)                       # 5 requests a minute
+        time.sleep(0.5)
     return out
+
+
+def _code(t):
+    return TO_OURS.get(t['abbreviation'], t['abbreviation'])
 
 
 def _merge(path, old, new, key):
@@ -84,22 +96,118 @@ def _merge(path, old, new, key):
     return df
 
 
-def nba_scores():
-    """Finished NBA games this season: game_id, date, home, away, result (home margin). None without data."""
-    path = 'nbav_feed_scores.csv'
-    old, fresh = _saved(path, 3)
+def game_id(date, away, home):
+    return f'{str(date)[:10].replace("-", "")}_{away}_{home}'
+
+
+def nba_schedule():
+    """
+    Every regular-season NBA game this season: game_id, bdl (its id there), date, kick, home, away, home_pts, away_pts,
+    final (0/1), neutral, result. The whole season is read twice a day, the days around today at most hourly.
+    """
+    path, full_path = 'nbav_feed_schedule.csv', 'nbav_feed_schedule_full.txt'
+    old, fresh = _saved(path, 0.9)
     if old is not None and str(old['date'].min()) < season_start():
         old, fresh = None, False                       # last season's file
-    if fresh or not os.environ.get('BALLDONTLIE_API_KEY'):
+    if not fresh and os.environ.get('BALLDONTLIE_API_KEY'):
+        full = old is None or not os.path.exists(full_path) or time.time() - os.path.getmtime(full_path) > 12 * 3600
+        near = {'start_date': (_today() - pd.Timedelta(days=3)).strftime('%Y-%m-%d'),
+                'end_date': (_today() + pd.Timedelta(days=4)).strftime('%Y-%m-%d')}
+        got = _bdl('games', **({'seasons[]': int(season_start()[:4]), 'postseason': 'false'} if full else near))
+        rows = [{'game_id': game_id(g['date'], _code(g['visitor_team']), _code(g['home_team'])), 'bdl': g['id'], 'date': g['date'][:10],
+                 'kick': g.get('datetime') or '', 'home': _code(g['home_team']), 'away': _code(g['visitor_team']),
+                 'home_pts': g['home_team_score'], 'away_pts': g['visitor_team_score'],
+                 'final': int(g.get('status_state') == 'final'), 'neutral': g.get('ist_stage') == 'Championship'}
+                for g in got or [] if not (g.get('postponed') and g.get('status_state') != 'final')]
+        if rows:
+            old = _merge(path, None if full else old, pd.DataFrame(rows), 'bdl')
+            if full:
+                open(full_path, 'w').write(_today().isoformat())
+    if old is None:
+        return None
+    df = old.copy()
+    df['result'] = (df['home_pts'] - df['away_pts']).where(df['final'] == 1).astype(float)
+    return df
+
+
+def nba_scores():
+    """Finished NBA games this season (nba_schedule rows). None without data."""
+    df = nba_schedule()
+    return None if df is None else df[df['final'] == 1]
+
+
+def nba_players(scores):
+    """One row per player per finished game (balldontlie NBA ALL-STAR plan), topped up as games finish; may be None."""
+    path = 'nbav_feed_pstats.csv'
+    old, _ = _saved(path, 1)
+    if old is not None and len(old) and str(old['date'].min()) < season_start():
+        old = None
+    if scores is None or scores.empty:
         return old
-    start = season_start() if old is None else (pd.Timestamp(old['date'].max()) - pd.Timedelta(days=4)).strftime('%Y-%m-%d')
-    got = bdl_games(max(start, season_start()), _today().strftime('%Y-%m-%d'))
-    if got is None:
-        return old
-    code = lambda t: TO_OURS.get(t['abbreviation'], t['abbreviation'])
-    rows = [{'game_id': g['id'], 'date': g['date'][:10], 'home': code(g['home_team']), 'away': code(g['visitor_team']),
-             'result': g['home_team_score'] - g['visitor_team_score']} for g in got if g.get('status_state') == 'final']
-    return _merge(path, old, pd.DataFrame(rows), 'game_id') if rows or old is not None else None
+    need = scores if old is None else scores[~scores['game_id'].isin(old['game_id'])]
+    if len(need) and os.environ.get('BALLDONTLIE_API_KEY'):
+        got = _bdl('stats', start_date=str(need['date'].min()), end_date=str(need['date'].max()))
+        ids = dict(zip(need['bdl'], zip(need['game_id'], need['date'])))
+        mins = lambda v: float(str(v or 0).split(':')[0] or 0)
+        rows = [{'game_id': ids[s['game']['id']][0], 'date': ids[s['game']['id']][1], 'team': _code(s['team']),
+                 'player': f"{s['player']['first_name']} {s['player']['last_name']}".strip(), 'pos': s['player'].get('position') or '',
+                 'minutes': mins(s.get('min')), 'pts': s.get('pts') or 0, 'fga': s.get('fga') or 0, 'fg3m': s.get('fg3m') or 0,
+                 'fg3a': s.get('fg3a') or 0, 'ftm': s.get('ftm') or 0, 'fta': s.get('fta') or 0, 'oreb': s.get('oreb') or 0,
+                 'tov': s.get('turnover') or 0} for s in got or [] if s['game']['id'] in ids and mins(s.get('min')) > 0]
+        new = pd.DataFrame(rows)
+        if len(new):                                   # a game counts once both teams' minutes are in (240 a side)
+            ok = new.groupby(['game_id', 'team'])['minutes'].sum().ge(215).groupby('game_id').sum()
+            new = new[new['game_id'].isin(ok[ok == 2].index)]
+        if len(new):
+            old = _merge(path, old, new, ['game_id', 'team', 'player'])
+    return old
+
+
+def nba_box(scores, players):
+    """Team box scores in nba_value_metrics' layout (one row per team per game) from the player rows."""
+    if players is None or players.empty or scores is None:
+        return pd.DataFrame()
+    cols = ['fga', 'fg3m', 'fg3a', 'ftm', 'fta', 'oreb', 'tov']
+    t = players.groupby(['game_id', 'team'])[cols + ['minutes']].sum()
+    rows = []
+    for g in scores[scores['game_id'].isin(players['game_id'])].itertuples():
+        for team, opp, pts, opp_pts, side in ((g.home, g.away, g.home_pts, g.away_pts, 1), (g.away, g.home, g.away_pts, g.home_pts, -1)):
+            if (g.game_id, team) not in t.index or (g.game_id, opp) not in t.index:
+                continue
+            a, b = t.loc[(g.game_id, team)], t.loc[(g.game_id, opp)]
+            rows.append({'game_id': g.game_id, 'date': g.date, 'team': team, 'opponent': opp, 'home': 0 if g.neutral else side,
+                         'pts': float(pts), 'opp_pts': float(opp_pts), 'ot': int(max(a['minutes'], b['minutes']) > 250),
+                         **{c: float(a[c]) for c in cols}, **{f'o_{c}': float(b[c]) for c in cols}})
+    return pd.DataFrame(rows)
+
+
+def nba_injuries(names):
+    """
+    The current injury list (ALL-STAR plan), in the layout injury_wire.nba_candidates reads. names: {team: full name}.
+    The notes start with their date ('Nov 16: ...'), which dates the item. Saved, so an outage shows the last list.
+    """
+    import json
+    path = 'news_cache_nba_injuries.json'              # an existing cache pattern; git-ignored
+    if os.path.exists(path) and time.time() - os.path.getmtime(path) < 0.9 * 3600:
+        return json.load(open(path, encoding='utf-8'))
+    got, teams = _bdl('player_injuries'), _bdl('teams', pages=1)
+    if got is None or not teams:
+        return json.load(open(path, encoding='utf-8')) if os.path.exists(path) else []
+    team = {t['id']: _code(t) for t in teams}
+    out = {}
+    for i in got:
+        p, text = i['player'], i.get('description') or ''
+        day = pd.to_datetime(f"{text.split(':')[0]} {_today().year}", format='%b %d %Y', errors='coerce')
+        if day == day and day > _today().tz_localize(None) + pd.Timedelta(days=2):
+            day -= pd.DateOffset(years=1)
+        note = text.split(':', 1)[1].strip() if day == day else text
+        out.setdefault(names.get(team.get(p.get('team_id'))), []).append({
+            'athlete': {'displayName': f"{p['first_name']} {p['last_name']}".strip(), 'position': {'abbreviation': p.get('position') or ''}},
+            'status': i.get('status') or '', 'shortComment': note,
+            'date': day.strftime('%Y-%m-%dT12:00:00+00:00') if day == day else ''})
+    feed = [{'displayName': k, 'injuries': v} for k, v in out.items() if k]
+    json.dump(feed, open(path, 'w', encoding='utf-8'))
+    return feed
 
 
 def _ended(v):
@@ -188,11 +296,14 @@ def nhl_goalies():
 
 
 if __name__ == '__main__':
-    g = bdl_games((_today() - pd.Timedelta(days=3)).strftime('%Y-%m-%d'), _today().strftime('%Y-%m-%d'))
+    g = _bdl('games', start_date=(_today() - pd.Timedelta(days=3)).strftime('%Y-%m-%d'), end_date=_today().strftime('%Y-%m-%d'))
     print('balldontlie games, last 3 days:', None if g is None else len(g), sorted(g[0]) if g else '')
     if g:
         print('  states', sorted({str(x.get('status_state')) for x in g}), 'codes', sorted({x['home_team']['abbreviation'] for x in g}))
-    for tool, args in (('get_games', {'game_state': 'FINAL', 'date_from': season_start(), 'limit': 500}), ('get_standings', {}),
+    st, inj = _bdl('stats', pages=1, start_date=(_today() - pd.Timedelta(days=2)).strftime('%Y-%m-%d')), _bdl('player_injuries', pages=1)
+    print('balldontlie ALL-STAR: stats', None if st is None else len(st), '| injuries', None if inj is None else len(inj),
+          sorted({str(x.get('status')) for x in inj or []}), sorted({str(x.get('min'))[:3] for x in st or []})[:5])
+    for tool, args in () if '--nba' in sys.argv else (('get_games', {'game_state': 'FINAL', 'date_from': season_start(), 'limit': 500}), ('get_standings', {}),
                        ('get_goalie_stats', {'sort_by': 'wins', 'min_games': 1, 'limit': 50}),
                        ('get_goalie_stats', {'sort_by': 'gaa', 'min_games': 1, 'limit': 50})):
         d = puck(tool, **args) or {}

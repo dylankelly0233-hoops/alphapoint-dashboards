@@ -27,15 +27,16 @@ import requests
 BASE = 'https://api.the-odds-api.com/v4/sports'
 SPORT_KEYS = {'nfl': 'americanfootball_nfl', 'cbb': 'basketball_ncaab', 'cfb': 'americanfootball_ncaaf',
               'nba': 'basketball_nba', 'nhl': 'icehockey_nhl'}
-# NBA / NHL (2026-12-06, market_rating.py, private test): pre-game fetches only, and only from credits the live sports'
-# pre-game fetches don't need. 'early pre' = before a matinee; the evening slate gets the usual 'pre'.
+# NBA / NHL (2026-12-06, market_rating.py): Pinnacle is the market line on their cards. One market each (1 credit), a
+# midday fetch (12:00-1:59 PM ET, before the 2 PM research) and a pre-game one ('early pre' = before a matinee), only
+# from credits the football and college pre-game fetches don't need. About 130 credits a month for both.
 PRE_ONLY = ('nba', 'nhl')
-MARKETS = {'nhl': 'h2h,totals'}       # everything else: spreads,totals
+MARKETS = {'nba': 'spreads', 'nhl': 'h2h'}       # everything else: spreads,totals
 # Sport calendar (Dylan, 2026-11-30: keep calls low): months each sport is fetched in, how far ahead its lines matter,
 # and the hour (ET) the 'pre' fetch aims at: NFL the day's first kickoff; CBB the evening slate (first tip 6 PM+).
 SEASON_MONTHS = {'nfl': (9, 10, 11, 12, 1, 2), 'cbb': (11, 12, 1, 2, 3, 4), 'cfb': (8, 9, 10, 11, 12, 1),
                  'nba': (10, 11, 12, 1, 2, 3, 4, 5, 6), 'nhl': (10, 11, 12, 1, 2, 3, 4, 5, 6)}
-AHEAD_H = {'nfl': 24 * 7, 'cbb': 36, 'cfb': 24 * 7}
+AHEAD_H = {'nfl': 24 * 7, 'cbb': 36, 'cfb': 24 * 7, 'nba': 36, 'nhl': 36}
 PRE_FROM_HOUR = {'nfl': 0, 'cbb': 18, 'cfb': 0, 'nba': 18, 'nhl': 18}
 CREDIT_FLOOR = 40
 SLOTS = True              # the am + pre windows (see above); None = every build (paid plan)
@@ -99,7 +100,9 @@ def _slot(now, kicks, sport='nfl'):
     if sport in PRE_ONLY:
         early = [k for k in kicks if now < k <= now + timedelta(minutes=90) and k.tz_convert(ET).hour < PRE_FROM_HOUR[sport]]
         started = any(k <= now and k.tz_convert(ET).strftime('%Y-%m-%d') == day for k in kicks)
-        return day + ' early pre' if early and not started else None
+        if early and not started:
+            return day + ' early pre'
+        return day + ' mid' if 12 <= now.hour < 14 else None
     if 10 <= now.hour < 12:
         return day + ' am'
     if SHOW_BEST and 17 <= now.hour < 19:
@@ -130,7 +133,7 @@ def load(sport, kicks=()):
     if left is not None and (sport in PRE_ONLY or not slot.endswith('pre')):
         days_left = (now + pd.offsets.MonthEnd(0)).day - now.day + 1
         in_season = sum(1 for s in SPORT_KEYS if s not in PRE_ONLY and now.month in SEASON_MONTHS.get(s, ()))
-        if left - FETCH_COST < CREDIT_FLOOR + days_left * FETCH_COST * in_season:   # keep every pre-game fetch
+        if left - (1 if sport in PRE_ONLY else FETCH_COST) < CREDIT_FLOOR + days_left * FETCH_COST * in_season:   # keep every pre-game fetch
             print(f'  Odds API: skipping the {sport.upper()} {slot} fetch to save credits for pre-kickoff ({left} left)')
             return saved
     try:
@@ -149,6 +152,30 @@ def load(sport, kicks=()):
     json.dump(out, open(path, 'w', encoding='utf-8'))
     print(f'  Odds API: {len(events)} {sport.upper()} games ({slot}), {out["remaining"]} credits left this month')
     return out
+
+
+def slate(sport):
+    """
+    Games The Odds API lists, kept until a day after they start: {event id: {'kick', 'home', 'away'}} (its team names).
+    The events list costs no credits, so it is read every build.
+    """
+    path = f'odds_api_slate_{sport}.json'
+    try:
+        saved = json.load(open(path, encoding='utf-8'))
+    except (OSError, ValueError):
+        saved = {}
+    now, key = pd.Timestamp.now(tz='UTC'), _key()
+    if key:
+        try:
+            r = requests.get(f'{BASE}/{SPORT_KEYS[sport]}/events', timeout=30, params={'apiKey': key})
+            r.raise_for_status()
+            saved = {k: v for k, v in saved.items() if pd.Timestamp(v['kick']) <= now}      # postponed games drop out
+            saved.update({e['id']: {'kick': e['commence_time'], 'home': e['home_team'], 'away': e['away_team']} for e in r.json()})
+        except Exception as e:
+            print(f'  ! Odds API events: {str(e).replace(key, "***")}')
+    saved = {k: v for k, v in saved.items() if pd.Timestamp(v['kick']) > now - pd.Timedelta(days=2)}
+    json.dump(saved, open(path, 'w', encoding='utf-8'))
+    return saved
 
 
 def _credits_left(now):

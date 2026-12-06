@@ -194,7 +194,7 @@ def notes(d):
         inj = (d.get('injuries') or {}).get(team) or []
         inj_txt = '; '.join(inj[:2]) if inj else 'No impactful injury news'
         rows += (f'<div class="fx-note"><b>{theme.esc(team)}</b><span>Value: {theme.esc(sig_txt)}</span>'
-                 f'<span>Injuries: {theme.esc(inj_txt)}</span></div>')
+                 + (f'<span>Injuries: {theme.esc(inj_txt)}</span>' if 'injuries' in d else '') + '</div>')
     return f'<div class="fx-notes">{rows}</div>'
 
 
