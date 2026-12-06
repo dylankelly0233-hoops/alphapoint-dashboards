@@ -137,12 +137,20 @@ question: **what changed since these teams' last few games?** Keep usage low:
   - `tonight` is **required for every team**, one or two short sentences: key players out or questionable, who is back,
     and for NHL the expected goalie and whether he is confirmed. Nothing to report: "No new absences on the injury report."
     Replace the previous game's `tonight`.
-  - `new` (Dylan, 2026-12-06) is what is changing in this game that our line could be missing, whether or not we agree
-    with the market. It goes on the front of the card, so under ~110 characters: "Pastrnak newly out; McAvoy back after
-    missing 5 games". Check **newly back as carefully as newly out**. Include: a key player out who played most of the
-    last 3-5 games; a key player back who missed most of them; an NHL backup goalie starting; a new coach or trade.
-    Leave it out when nothing is new (a player out for weeks is not). Facts only: no side, no advice, and don't say
-    whether the market has it.
+  - **Keys are the team codes** in the candidates' `home` / `away` (`CLE`, `WPG`), never the team names. Run `date` for
+    every `checked` stamp; never guess a time.
+  - NHL: also `"goalie": "Jordan Binnington", "goalie_status": "confirmed"` (or `expected`). The build works out whether
+    he is the usual starter, so don't call a goalie a backup yourself.
+  - NHL injuries need their own page: the goalie page doesn't list them. Every game gets them, late games included.
+  - The reader sees `text`: write about the team, never about your search ("not confirmed", "the page I read"). If one
+    page has nothing on a team, open another, or use `injury_wire`. A team playing yesterday doesn't tell you which
+    goalie played: don't say so.
+  - `new` (optional, under ~110 characters, on the front of the card): what is changing in this game that our line could
+    be missing. The build already adds NBA absences, returns and questionable players, NHL goalie changes and games
+    on back-to-back nights, so leave those out. Use it for: **NHL** key skaters newly out or **newly back** (check both
+    equally), only when a source shows he missed 3 games or fewer (newly out) or is back within the last 3 games;
+    **NBA** a first game back after missing the whole season; either league: a trade or a new coach. No date or game
+    count in the source = not `new`. Facts only: no side, no advice.
   - `watch`: only a real reason our rating is off now (a new absence, a return, a trade, a coaching change), at most 2
     per team. Most teams have none. Drop items that the team's last few games already reflect (about 2 weeks).
 - **Then the gaps it lists** (verdict, `why`, numbers, sources). No swings.
@@ -164,6 +172,7 @@ question: **what changed since these teams' last few games?** Keep usage low:
 - NBA back-to-backs are already in our line. NHL ones are not.
 - Scores: quote only results listed in `recent_games`. No records or streaks. A games-missed count only from `missed`.
   The hourly build fact-checks these notes against the score feeds and flags what doesn't match.
+- `gap_left` must fit the verdict: `unexplained` means nearly all of the gap is left; if rest or news covers part, it is `partly`.
 - NHL sizes are in goals: `gap_left` in goals, "~0.2 goals unaccounted for", and `explained` needs 0.1 or less left.
 - Every note still needs a source link. Cite the page you opened, never our data feeds.
 - Never call the gap an edge or suggest a side. If you find nothing, the verdict is `unexplained` and `why` says the

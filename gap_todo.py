@@ -112,8 +112,8 @@ def todo(sport, cand_dir='.', now=None):
                 stale += [g.get('away'), g.get('home')]
     if sport in LEAN:                                 # each team once per game day, in the same window as the gaps
         for g in games.values():
-            for t in (g.get('away'), g.get('home')) if upcoming(g, win) else ():
-                e = teams.get(t) or {}
+            for t, nm in ((g.get('away'), g.get('away_name')), (g.get('home'), g.get('home_name'))) if upcoming(g, win) else ():
+                e = teams.get(t) or teams.get(nm) or {}
                 chk = _latest([e.get('checked')])
                 if chk is None or chk < _kick(g) - timedelta(hours=12) or str((e.get('tonight') or {}).get('gid')) != str(g['gid']):
                     stale.append(t)

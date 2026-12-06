@@ -796,28 +796,48 @@ def reword(why):
 VERDICT_LABEL = {'explained': 'Explained', 'partly': 'Partly', 'unexplained': 'Unexplained'}
 
 
-NEW_PTS = 1.0             # a player this big goes on the front of the card
+NEW_PTS = 0.7             # a lineup change this big goes on the front of the card
+_FEED_KNOWS = re.compile(r'\b(out|questionable|doubtful|game-time|missing no)\b', re.I)      # NBA: our injury feed decides these
+
+
+def _tonight(sport, gid, key, name):
+    """The team's researched news for this game (notes keyed by team code; the first run used names), or {}."""
+    t = notes(sport).get('teams') or {}
+    x = (t.get(key) or t.get(name) or {}).get('tonight') or {}
+    return x if str(x.get('gid')) == str(gid) else {}
+
+
+def _goalie_change(team, x):
+    """'Binnington in goal (confirmed); Hofer has played most' when tonight's goalie isn't the team's most-used one."""
+    g, who = (_pf('nhl', team).get('goalies') or [{}])[0].get('name'), str(x.get('goalie') or '').strip()
+    last = lambda n: n.lower().split()[-1]
+    if not g or not who or last(g) == last(who):
+        return ''
+    return f"{who} in goal ({x.get('goalie_status') or 'expected'}); {g} has played most"
 
 
 def not_in_line(sport, gid, names):
     """
     NBA / NHL card front, gap or no gap (Dylan, 2026-12-06: tell the reader what is changing in this game that our
-    projection could be missing): 'Our line may not include: ...'. The researcher's 'new' wording for the team when it
-    has one, else the sized lineup changes. Information only: it never says which way to go. '' when nothing is new.
+    projection could be missing): 'Our line may not include: ...'. Whether something is new is decided from our data where
+    we have it (the first run called a player out for 10 games 'new' and missed a goalie change): NBA absences, returns
+    and questionable players from pro_facts; the NHL goalie against the most-used one, and a game yesterday. The
+    researcher's 'new' adds what our feeds can't see. Information only: never a side. '' when nothing is new.
     """
     ids, out = str(gid).split('_'), []
     for t in ids[1:3] if sport in LEAN and len(ids) == 3 else []:
         name = names.get(t, t)
-        x = ((notes(sport).get('teams') or {}).get(t) or {}).get('tonight') or {}
-        if str(x.get('gid')) == str(gid):              # researched: its 'new' wins, and no 'new' means nothing new
-            txt = str(x.get('new') or '').strip().rstrip('.')
-        else:
-            f = _pf(sport, t)
-            txt = ', '.join(f"{p['player']} {w} (≈{p['pts']:g} pts)" for k, w in (('out', 'out'), ('back', 'back'))
-                            for p in f.get(k) or [] if p['pts'] >= NEW_PTS)
-        if txt:
-            out.append(f'{name}: {txt}')
-    return f'Our line may not include: {"; ".join(out)}.' if out else ''
+        x, f, bits = _tonight(sport, gid, t, name), _pf(sport, t), []
+        for k, w in (('out', 'out, ≈{:g} pts'), ('back', 'back, ≈{:g} pts'), ('maybe', 'questionable, ≈{:g} pts if he sits')):
+            bits += [f"{p['player']} ({w.format(p['pts'])})" for p in f.get(k) or [] if p['pts'] >= NEW_PTS]
+        if sport == 'nhl':
+            bits += [b for b in (_goalie_change(t, x), 'second game in two nights' if f.get('played_yesterday') and _today_game(gid) else '') if b]
+        new = str(x.get('new') or '').strip().rstrip('.')
+        if new and not (sport == 'nba' and _FEED_KNOWS.search(new)):
+            bits.append(new)
+        if bits:
+            out.append(f'{name}: {", ".join(bits)}')
+    return f'Our line may not include: {". ".join(out)}.' if out else ''
 
 
 def blurb(sport, gid, ours, market, completed=False, names={}):
@@ -925,8 +945,8 @@ def tonight_bits(sport, gid, teams):
     """NBA / NHL: each team's lineup news for this game (notes teams[key]['tonight'], one per game day), tied to its gid."""
     out = []
     for key, name in teams:
-        x = ((notes(sport).get('teams') or {}).get(key) or {}).get('tonight') or {}
-        if x.get('text') and str(x.get('gid')) == str(gid):
+        x = _tonight(sport, gid, key, name)
+        if x.get('text'):
             src = (f' <a href="{theme.esc(x["url"])}" target="_blank" rel="noopener">{theme.esc(x.get("source") or "source")}</a>'
                    if x.get('url') else '')
             out.append(f'· <b>{theme.esc(name)}</b>: {theme.esc(x["text"])}{src}')
@@ -957,6 +977,7 @@ def last_verified(sport, gid, *teams):
             best = ts if best is None or ts > best else best
         except (ValueError, TypeError):
             continue
+    best = min(best, pd.Timestamp.now(tz='UTC')) if best is not None else None      # a run once stamped a time ahead of now
     return best.isoformat() if best is not None else n.get('generated')
 
 
