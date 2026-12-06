@@ -1,5 +1,6 @@
-Date: 2026-12-05 18:46
+Date: 2026-12-06 09:50
 Status: pushed
-Week 14; inputs built 2026-12-05 18:22 ET. Re-check of the morning/laptop run: Injury Wire trimmed to 5 teams (finished games dropped: NDSU, Miami, Wake Forest, Utah, Texas Tech, Liberty); movers North Texas QB Jackson (unconfirmed), Georgia, Texas, UCLA, Indiana.
-Research Assistant: 2 gap games (0 re-verdicted, both unchanged: explained / partly), 4 watch teams re-stamped; no new status news found for Jackson or Dieffenbach before the 8 PM games.
-Warnings: official game-day Big Ten / AAC reports not found yet; Army-Navy (Dec 12) not re-checked.
+Week 14 (conference championship weekend); inputs built 2026-12-06 09:24 ET. Full run (laptop notes were older than 90 min).
+Injury Wire: 0 items. All week-14 games with news are final (Georgia 34-17 Texas, Utah 34-33 Texas Tech, Wake Forest 34-31 Miami, Indiana 31-21 UCLA, UTSA 39-38 North Texas per reports/scores_cfb.csv), so the old items were cleared; no search turned up news for the Dec 12 Army-Navy game.
+Research Assistant: 1 team with rating-watch items (Army, offensive line, carried over); 0 gap games (only Army-Navy upcoming, not flagged, no swings).
+Warning: searches returned little current Army/Navy availability news.
