@@ -352,6 +352,78 @@ def current_week():
     return 1, 'regular'
 
 
+def bowl_season():
+    """The last regular week's number once bowl season is on (from 6 PM ET on the Sunday after the conference title games, once
+    the bowls are announced and only Army-Navy is left, through the title game), else None. The page then shows that week AND every bowl as one list:
+    CFBD's calendar moves to 'postseason' on the morning of Army-Navy, which would drop the game on game day."""
+    cal = vm.cfbd_get('/calendar', params={'year': YEAR}) or []
+    reg = [w for w in cal if w.get('seasonType', 'regular') == 'regular']
+    if not reg or len(reg) == len(cal):
+        return None
+    last = reg[-1]
+    start = last.get('startDate') or last.get('firstGameStart')
+    # CFBD's week starts Monday 3 AM ET; 9 hours earlier is Sunday 6 PM ET
+    return int(last['week']) if start and pd.Timestamp(start) - pd.Timedelta(hours=9) <= pd.Timestamp.now(tz='UTC') else None
+
+
+def is_cfp(note):
+    return bool(re.search(r'College Football Playoff|\bCFP\b', note or '', re.I))
+
+
+def bowl_name(note):
+    """CFBD's notes field as a card label: 'College Football Playoff First Round Game' -> 'Playoff First Round'."""
+    s = re.sub(r'^College Football Playoff\b', 'Playoff', (note or '').strip())
+    return re.sub(r'(First Round|Quarterfinal|Semifinal) Game\b', r'\1', s) or 'Bowl game'
+
+
+BOWL_WINDOW = pd.Timedelta(days=7)      # news scan and Research Assistant work: bowls kicking off within a week
+
+
+def soon(kick):
+    """Upcoming and within BOWL_WINDOW (all bowls are one CFBD 'week', so this keeps research to a normal week's load)."""
+    return kick is not None and not pd.isna(kick) and kick <= pd.Timestamp.now(tz='UTC') + BOWL_WINDOW
+
+
+def bowl_news_row(r, wire_data):
+    """Opt-out, transfer portal and coaching news for both teams (Injury Wire, then Rating watch), or when it is due."""
+    seen, out, checked = set(), [], []
+    teams = gr.notes('cfb').get('teams') or {}
+    for t in (r.away, r.home):
+        note = teams.get(t) or {}
+        items = ((wire_data.get('items') or {}).get(t) or []) if wire_data.get('mode') == 'curated' else []
+        for it in list(items) + list(note.get('watch') or []):
+            txt = ' '.join(str(it.get('text') or '').split())
+            if not wire.BOWL_NEWS.search(txt) or (it.get('url') or txt) in seen:
+                continue
+            seen.add(it.get('url') or txt)
+            src = (f' <a href="{theme.esc(it["url"])}" target="_blank" rel="noopener">{theme.esc(it.get("source") or "source")}</a>'
+                   if str(it.get('url') or '').startswith('http') else '')
+            day = f' <span class="hint">{theme.esc(str(it["date"]))}</span>' if it.get('date') else ''
+            out.append(f'<div><b>{theme.esc(t)}:</b> {theme.esc(txt)}{src}{day}</div>')
+        try:
+            c = pd.Timestamp(note.get('checked'))
+            checked.append(not pd.isna(c) and (c if c.tzinfo else c.tz_localize('America/New_York')) >= r.kick - BOWL_WINDOW)
+        except (TypeError, ValueError):
+            checked.append(False)
+    if not out:
+        out = ['No opt-out, transfer portal or coaching news found.' if all(checked) else
+               'Opt-outs, transfers and coaching changes are checked in the week before the game.']
+    elif not all(checked):
+        out.append('<span class="hint">Checked again in the week before the game.</span>')
+    return f'<div class="lmove bowlnews">{theme.k("Bowl news")}{"".join(out)}</div>'
+
+
+def conf_adj_row(r, conf_of):
+    """What the conference adjustment adds to this game's line (already in our number)."""
+    h, a = conf_of.get(r.home), conf_of.get(r.away)
+    if pd.isna(r.margin):
+        return ''
+    d = CONF_ADJ.get(h, 0.0) - CONF_ADJ.get(a, 0.0)
+    txt = (f'{theme.esc(r.home if d > 0 else r.away)} gets {abs(d):.1f} points ({theme.esc(h if d > 0 else a)} vs '
+           f'{theme.esc(a if d > 0 else h)})' if abs(d) >= 0.05 else 'none between these two conferences')
+    return f'<div class="lmove">{theme.k("Conference adjustment")}{txt}. Already in our line.</div>'
+
+
 def _flipped(x, ref):
     """True when a home-perspective spread fits `ref` far better with its sign reversed (team order swapped)."""
     return abs(x - ref) - abs(x + ref) > 6
@@ -485,6 +557,8 @@ def build_schedule(week, season_type, p4_names, power, fcs, metrics, model=None)
         home, away = g.get('homeTeam'), g.get('awayTeam')
         if home not in p4_names and away not in p4_names:
             continue
+        if season_type == 'postseason' and not (home in p4_names and away in p4_names):
+            continue           # a playoff spot not filled yet (TBD), or an FCS game such as the Celebration Bowl
         h_r, _ = rating_for(home, power, fcs)
         a_r, _ = rating_for(away, power, fcs)
         hfa, crowd_info = home_edge().for_game(home, HFA_POINTS, bool(g.get('neutralSite')))
@@ -503,7 +577,7 @@ def build_schedule(week, season_type, p4_names, power, fcs, metrics, model=None)
             # saved fetch): our last logged line breaks the tie instead of showing 'not posted'. Pinnacle re-checks later.
             mkt = pick_line(alts, hist_last[str(g.get('id'))])
         rows.append({
-            'game_id': g.get('id'), 'kick': kick, 'tbd': bool(g.get('startTimeTBD')), 'home': home, 'away': away, 'neutral': bool(g.get('neutralSite')),
+            'game_id': g.get('id'), 'week': week, 'season_type': season_type, 'note': g.get('notes') or '', 'kick': kick, 'tbd': bool(g.get('startTimeTBD')), 'home': home, 'away': away, 'neutral': bool(g.get('neutralSite')),
             'venue_id': g.get('venueId'), 'hfa': hfa, 'crowd': crowd_info, 'conf': bool(g.get('conferenceGame')),
             'tv': tv.get(g.get('id')),
             'home_rating': h_r, 'away_rating': a_r, 'margin': margin,
@@ -653,12 +727,12 @@ def load_results():
         columns=['game_id', 'week', 'season_type', 'home_team', 'away_team', 'home_pts', 'away_pts', 'neutral'])
     games['order'] = games['season_type'].map({'regular': 0, 'postseason': 1}).fillna(0) * 100 + games['week']
     lines = pd.read_csv(vm.LINES_CACHE) if os.path.exists(vm.LINES_CACHE) else pd.DataFrame(columns=['game_id', 'spread'])
-    return games.sort_values('order'), dict(zip(lines['game_id'], lines['spread']))
+    return games.sort_values('order', kind='stable'), dict(zip(lines['game_id'], lines['spread']))
 
 
 def last_results(games, week, season_type):
     """{team: (margin, opponent)} for each team's most recent game before this week."""
-    cur = (0 if season_type == 'regular' else 100) + week
+    cur = week if season_type == 'regular' else np.inf     # every bowl is 'week 1': a playoff team's last game can be a bowl too
     out = {}
     for g in games[games['order'] < cur].itertuples():
         out[g.home_team] = (g.home_pts - g.away_pts, g.away_team)
@@ -695,7 +769,8 @@ def generate_html(p4, vals, sched, week, season_type, info):
     meta = fetch_team_meta()
     sd = info['rating_sd']
     s = info['scale']
-    wk_label = f'Week {week}' + ('' if season_type == 'regular' else f' ({season_type})')
+    bowls = info.get('bowls')
+    wk_label = 'Bowl season' if bowls else f'Week {week}'
     spot, strong, mild = vm.SPOTLIGHT_DIFF, vm.STRONG_DIFF, vm.MILD_DIFF
     p4n = info.get('p4_names', set())
     group = lambda t, c: f'{"P4" if t in p4n else "G5"} {c or "Independent"}'
@@ -795,9 +870,11 @@ def generate_html(p4, vals, sched, week, season_type, info):
         # CFBD spreads are home-perspective with negative = home favored, so the market's home margin is −spread
         mkt_margin = -r.market if r.market == r.market else np.nan
         edge = theme.edge_text(pm, mkt_margin, r.home, r.away)
-        _, labels = blowout_tags(r, last)
+        bowl = getattr(r, 'season_type', season_type) == 'postseason'
+        # Bounce-back is an AWAY-team pattern: at a neutral bowl 'away' is only how the game is listed
+        labels = [] if bowl and r.neutral else blowout_tags(r, last)[1]
         v2 = cfbm.line(info.get('shadow'), r.home, r.away, r.neutral)
-        sysl = sy.cfb(int(getattr(r, 'week', week) or week), season_type, v2, info['opened'].get(str(r.game_id)), mkt_margin, r.home, r.away, r.completed)
+        sysl = sy.cfb(int(getattr(r, 'week', week) or week), getattr(r, 'season_type', season_type), v2, info['opened'].get(str(r.game_id)), mkt_margin, r.home, r.away, r.completed)
         los = sy.cfb_los(info.get('los') or {}, r.home, r.away, r.completed)     # tracking only, not on Best spots
         extra = sy.los_item(los, mkt_margin)
         held = {t: d for t, d in (info.get('held') or {}).items() if t in (r.home, r.away)} if not r.completed else {}
@@ -830,7 +907,7 @@ def generate_html(p4, vals, sched, week, season_type, info):
                              open_src='cfbd' if str(r.game_id) in info.get('open_cfbd', ()) else None, hold=nh)
         if not held:
             extra += sy.flv_items('cfb', (sp or {}).get('priced'), (sp or {}).get('flags'))
-        tag_html = ''
+        tag_html = ex.tag(bowl_name(r.note), 'watch', r.note) if bowl else ''
         # Pop-up card (Dylan, 2026-11-30, same as NFL): Full details = Research Assistant, sharp market, line, then the rest
         line_html = ex.line_move(info['opened'].get(str(r.game_id)), mkt_margin, pm, r.home, r.away)
         strat_html = sy.hold_row(held, theme.esc, theme.k) if held else sy.tag_html(sysl, theme.esc, extra, k=theme.k, ctx={
@@ -862,6 +939,12 @@ def generate_html(p4, vals, sched, week, season_type, info):
         move = ra_html + odds_html + line_html + strat_html + conf_html + wx_html + inj_html + why_html + mu_html
         facts = line_html + odds_html
         blurb = gr.blurb('cfb', r.game_id, r.margin, mkt_margin, bool(r.completed))
+        if bowl:
+            move += conf_adj_row(r, info['conf_raw'])
+            if not r.completed:
+                facts = bowl_news_row(r, info['wire']) + facts
+                if not soon(r.kick):
+                    move, blurb = (x.replace('on its next run', 'in the week before kickoff') for x in (move, blurb))
         if r.home in prof and r.away in prof:
             panels[r.game_id] = mu.panel(r.away, r.home, str, prof, MU_CATS, MU_STYLES, info['mu_games'], when,
                                          ex.line_text(r.home, r.away, pm) if not pd.isna(pm) else '')
@@ -904,6 +987,21 @@ def generate_html(p4, vals, sched, week, season_type, info):
             features.append(fx.card(d, card, grid, fx.notes(d)))
         return card
 
+    def bowl_hub(order, last):
+        """Playoff on top, then the regular season's last game (Army-Navy), every other bowl by date, finished games last."""
+        groups = {k: [] for k in ('cfp', 'reg', 'bowl', 'done')}
+        for r in order.itertuples():
+            key = ('cfp' if r.season_type == 'postseason' and is_cfp(r.note) else 'done' if r.completed else
+                   'reg' if r.season_type != 'postseason' else 'bowl')
+            groups[key].append(game_html(r, last))
+        heads = {'cfp': ('College Football Playoff', 'First-round games are on campus, so home field counts. Later rounds are added when both teams are set'),
+                 'reg': ('Regular season finale', ''), 'bowl': ('Bowl games', 'By date, all at neutral sites'),
+                 'done': ('Finished games', '')}
+        return ('<p class="hint wknote">Bowl lines are our regular ratings plus a conference adjustment. They do not know who has '
+                'opted out, transferred or changed coaches, so read the bowl news on each card first.</p>'
+                + ''.join(f'<div class="sechead"><h2>{heads[k][0]}</h2><span class="hint">{heads[k][1]}</span></div>'
+                          f'<div class="games">{"".join(cards)}</div>' for k, cards in groups.items() if cards))
+
     panes = []
     for wi, (wk, wsched, last) in enumerate(info['weeks']):
         # Games still to play first, finished games after
@@ -911,6 +1009,9 @@ def generate_html(p4, vals, sched, week, season_type, info):
         if not order.empty:   # finished games: our line as logged before kickoff, not one rebuilt from post-game ratings
             pre = [ex.pregame_line('cfb', g, h, a) if c else None for g, h, a, c in zip(order['game_id'], order['home'], order['away'], order['completed'])]
             order = order.assign(margin=[m if v is None else v for m, v in zip(order['margin'], pre)])
+        if bowls and not order.empty:
+            panes.append(('Bowl season', '', bowl_hub(order, last)))
+            continue
         cards = ''.join(game_html(r, last) for r in order.itertuples())
         note = ('' if wi == 0 else
                 '<p class="hint wknote">Next week: lines are early and ratings will move after this week\'s games. '
@@ -921,24 +1022,29 @@ def generate_html(p4, vals, sched, week, season_type, info):
     ex.log_projections('cfb', plog)
     future = [p for p in plog if p['kickoff'] is not None and not pd.isna(p['kickoff'])
               and pd.Timestamp(p['kickoff']) > pd.Timestamp.now(tz=pd.Timestamp(p['kickoff']).tz)]
+    if bowls:                  # every bowl is on the page at once: the Research Assistant gets a normal week's worth
+        future = [p for p in future if soon(pd.Timestamp(p['kickoff']))]
     gr.CFB_RECENT = gr.cfb_recent(sorted({t for p in future for t in (p['home'], p['away'])}), info['wire'].get('items'))
     gr.write_candidates('cfb', [{'gid': str(p['game_id']), 'kick': p['kickoff'], 'home': p['home'], 'away': p['away'],
                                  'home_name': p['home'], 'away_name': p['away'], 'ours': p['ours'], 'market': p['market'],
                                  'opened': p.get('opened'), 'sources': p.get('sources'),
                                  'weather': info['weather'].get(str(p['game_id']))}
-                                for p in plog if p['kickoff'] is not None and not pd.isna(p['kickoff'])
-                                and pd.Timestamp(p['kickoff']) > pd.Timestamp.now(tz=pd.Timestamp(p['kickoff']).tz)],
+                                for p in future],
                       sharp=info.get('sharp'))
-    featured_html = fx.tab(''.join(features), ('Featured games', 'Top 25 clashes and upset watch this week'),
-                           'No ranked-vs-ranked or upset-watch games left this week.')
+    featured_html = fx.tab(''.join(features), ('Featured games', 'Top 25 clashes and upset watch ' + ('in bowl season' if bowls else 'this week')),
+                           'No ranked-vs-ranked or upset-watch games left' + ('.' if bowls else ' this week.'))
     sched_html = (
-        f'<div class="sechead"><h2>Games</h2><span class="hint">Projected lines include home field, scaled by crowd size '
-        f'(none at neutral sites)</span></div>'
-        + theme.filter_bar('games-conf', 'cfb-games', 'Conference', conf_opts, 'Either team in it', default='P4')
+        f'<div class="sechead"><h2>{"Bowl season" if bowls else "Games"}</h2><span class="hint">Projected lines include home field, scaled by crowd size. '
+        f'At neutral sites the team listed as home still gets about 1 point</span></div>'
+        + theme.filter_bar('games-conf', 'cfb-games', 'Conference', conf_opts, 'Either team in it', default='' if bowls else 'P4')
         + '<div id="cfb-games">' + (theme.week_switch('cfb-weeks', panes) if len(panes) > 1 else panes[0][2]) + '</div>'
         + theme.method_note(
-            f'Every game with an FBS team, this week and next (use the switch; filter by conference above). <b>Projected</b> is the composite rating gap plus '
-            f'the home team\'s home-field edge (none at neutral sites). Home field is worth {HFA_POINTS:g} points with a typical '
+            ('Every announced bowl between FBS teams, plus the last regular-season game. Bowl and round names come from '
+             'collegefootballdata.com. <b>Conference adjustment</b>: bowls mostly match teams from different conferences, so '
+             'our line adds how strong each conference has played against the others (points are in Full details). '
+             if bowls else 'Every game with an FBS team, this week and next (use the switch; filter by conference above). ')
+            + f'<b>Projected</b> is the composite rating gap plus '
+            f'the home team\'s home-field edge (at neutral sites our model still gives the team listed as home about 1 point). Home field is worth {HFA_POINTS:g} points with a typical '
             f'crowd for these games and grows with the crowd: about {CROWD_SLOPE:.1f} points more (or less) every time the '
             f'expected crowd doubles (or halves), capped at {crowd.CAP:g} either way. The expected crowd is the median of the '
             f'home team\'s last {crowd.LAST_N} home crowds (reaching back to last season early on) and is shown at the top of '
@@ -953,7 +1059,8 @@ def generate_html(p4, vals, sched, week, season_type, info):
     # --- Injury Wire tab ---
     games = [{'away': r.away, 'home': r.home,
               'when': theme.kick_text(r.kick if r.kick is not None and not pd.isna(r.kick) else None, getattr(r, 'tbd', False))}
-             for r in sched.itertuples() if r.home in p4n or r.away in p4n]     # news is scanned for Power 4 games only
+             for r in sched.itertuples() if (r.home in p4n or r.away in p4n)
+             and (not bowls or soon(r.kick) and not r.completed)]     # news is scanned for Power 4 games only
     injury_html = theme.injury_tab(
         games, info['wire'], lambda t: (t, _logo(t, meta)),
         'College programs rarely publish structured injury reports, so CFB items come from recent news coverage '
@@ -978,7 +1085,7 @@ def generate_html(p4, vals, sched, week, season_type, info):
 
     page = theme.render_page(
         title='AlphaPoint CFB Dashboard', league='CFB', headline='CFB Power & Value',
-        meta_items=[('Season', YEAR), ('Week', week), ('Updated', datetime.now().strftime('%b %d, %I:%M %p'))],
+        meta_items=[('Season', YEAR), ('Week', 'Bowls' if bowls else week), ('Updated', datetime.now().strftime('%b %d, %I:%M %p'))],
         tabs=[('power', 'Power Ratings', power_html), ('featured', 'Featured', featured_html), ('value', 'Value Metrics', value_html),
               ('sched', 'Games', sched_html),
               ('injuries', 'Injury Wire', injury_html)],
@@ -1058,13 +1165,26 @@ def main():
     metrics = run_value_metrics()
 
     print('[4/5] Week schedule...')
-    week, season_type = (WEEK, 'regular') if WEEK else current_week()
+    bowls = None if WEEK else bowl_season()
+    week, season_type = (WEEK, 'regular') if WEEK else (bowls, 'regular') if bowls else current_week()
     sched = build_schedule(week, season_type, fbs_names, power, fcs, metrics, model)
     if sched.empty:              # CFBD sometimes answers with nothing (2026-11-24 build): try once more before failing
         import time
         time.sleep(10)
         sched = build_schedule(week, season_type, fbs_names, power, fcs, metrics, model)
-    next_sched = build_schedule(week + 1, season_type, fbs_names, power, fcs, metrics, model)
+    if bowls:                    # one list: the last regular week (Army-Navy, kept through its final) + every bowl
+        post = build_schedule(1, 'postseason', fbs_names, power, fcs, metrics, model)
+        if post.empty:           # CFBD sometimes answers with nothing: one more try, like above
+            import time
+            time.sleep(10)
+            post = build_schedule(1, 'postseason', fbs_names, power, fcs, metrics, model)
+        print(f'  Bowl season: {len(post)} bowls with both teams set, {len(sched)} Week {week} games.')
+        sched = pd.concat([d for d in (sched, post) if not d.empty] or [sched], ignore_index=True)
+        if not sched.empty:
+            sched = sched.sort_values('kick_order', na_position='last').reset_index(drop=True)
+        next_sched = pd.DataFrame()
+    else:
+        next_sched = build_schedule(week + 1, season_type, fbs_names, power, fcs, metrics, model)
     print(f'  Next week (Week {week + 1}): {len(next_sched)} games.')
     print(f'  Week {week}: {len(sched)} games involving an FBS team.')
 
@@ -1097,7 +1217,10 @@ def main():
     print('  Injury Wire (news scan, ~1 min on first run)...')
     mascots = {t: m[2] for t, m in fetch_team_meta().items()}
     p4_games = [(a, h) for a, h in zip(sched['away'], sched['home']) if a in p4_names or h in p4_names]
-    cands = wire.cfb_candidates(week, p4_games, mascots)     # news scan stays on Power 4 games (time and API budget)
+    if bowls:                    # bowls kicking off within a week; the wire keeps this 'week' number all bowl season
+        p4_games = [(r.away, r.home) for r in sched.itertuples() if not r.completed and soon(r.kick)
+                    and (r.away in p4_names or r.home in p4_names)]
+    cands = wire.cfb_candidates(week, p4_games, mascots, bowls=bool(bowls))     # news scan stays on Power 4 games (time and API budget)
     wire.write_candidates('cfb', cands)
     wire_data = wire.load_wire('cfb', week, cands)
     print(f"  Injury Wire: {sum(len(v) for v in wire_data['items'].values())} items ({wire_data['mode']}).")
@@ -1137,6 +1260,7 @@ def main():
     print(f'  Weather: forecasts for {len(weather)} of {len(outdoor)} outdoor games.')
     # Next week's bounce-back tags can only use a team's last game if it doesn't still have a game to play this week
     pending = set(sched.loc[~sched['completed'], 'home']) | set(sched.loc[~sched['completed'], 'away'])
+    last_now = last_results(results[0], week, 'postseason' if bowls else season_type)
     next_last = {t: v for t, v in last_results(results[0], week + 1, season_type).items() if t not in pending}
     try:
         gg = vm.fetch_games()
@@ -1150,7 +1274,7 @@ def main():
         total_fn = None
     info = {'shadow': model, 'los': cfbm.los_net(YEAR), 'held': cfbm.missing(YEAR, vm.fetch_games()), 'p4_names': p4_names, 'total_fn': total_fn, 'val_live': val.live_records('cfb'), 'scale': scale_info, 'sag_asof': sag_asof, 'rating_sd': float(power['composite'].std()),   # FBS-wide spread, sets the rating chip colors
             'wire': wire_data, 'market_rows': market_rows, 'history': hist, 'freshness': freshness, 'results': results,
-            'weeks': [(week, sched, last_results(results[0], week, season_type))]
+            'bowls': bowls, 'conf_raw': dict(zip(power['team'], power['conference'])), 'weeks': [(week, sched, last_now)]
                      + ([(week + 1, next_sched, next_last)] if not next_sched.empty else []),
             'weather': weather, 'roofs': roofs, 'ranks': ranks, 'sharp': sharp, 'odds_fetched': odds.get('fetched'),
             'featured': {r.game_id: fx.college_reasons(r.away, r.home, ranks, -r.market if r.market == r.market else np.nan)

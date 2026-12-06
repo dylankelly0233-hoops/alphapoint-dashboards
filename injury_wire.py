@@ -65,6 +65,12 @@ INJURY_WORDS = re.compile(
     r'quarterback|\bqb\b|starter', re.I)
 
 
+# Bowl news: who won't play or coach. The Injury Wire and Rating watch items that say so are repeated on the card front.
+BOWL_NEWS = re.compile(r"\bopt(?:s|ed|ing)?[ -]?outs?\b|\bopting out\b|\bportal\b|\bfired\b|\bparted ways\b|\bhired\b|\bhires\b|\binterim\b|"
+                       r"\bcoaching (?:change|search|move)|\bnew (?:head )?coach\b|\bresign(?:s|ed)\b|\b(?:won't|will not|not) coach\b|"
+                       r"\bleft for\b|\bleaving for\b|\bskip(?:s|ping)? the (?:bowl|game)|\bsit(?:s|ting)? out the bowl", re.I)
+
+
 def _now():
     return datetime.now(timezone.utc)
 
@@ -87,8 +93,8 @@ def _cache_fresh(path, hours):
 # ==========================================
 # NEWS HEADLINES (Google News RSS)
 # ==========================================
-def google_news(query, days=5, limit=4, cache_file='news_cache.json'):
-    """Recent injury-related headlines for a query: [{title, source, url, date}]. Cached NEWS_CACHE_H hours."""
+def google_news(query, days=5, limit=4, cache_file='news_cache.json', also=None):
+    """Recent injury-related headlines for a query: [{title, source, url, date}]. Cached NEWS_CACHE_H hours. also: a second pattern to keep."""
     cache = {}
     if os.path.exists(cache_file):
         try:
@@ -119,7 +125,7 @@ def google_news(query, days=5, limit=4, cache_file='news_cache.json'):
             src = html.unescape((re.search(r'<source[^>]*>(.*?)</source>', block, re.S) or [None, ''])[1])
             if src and title.endswith(' - ' + src):
                 title = title[: -len(src) - 3]
-            if not INJURY_WORDS.search(title):
+            if not (INJURY_WORDS.search(title) or also and also.search(title)):
                 continue
             try:
                 date = datetime.strptime(pub[:25], '%a, %d %b %Y %H:%M:%S').strftime('%Y-%m-%d')
@@ -368,9 +374,10 @@ def _item(team, tag, text, row, source='ESPN', url=ESPN_NFL_PAGE):
 # ==========================================
 # CFB RULES (headlines only)
 # ==========================================
-def cfb_candidates(week, games, mascots):
+def cfb_candidates(week, games, mascots, bowls=False):
     """games: list of (away, home) CFBD names. mascots: school → mascot (for better news searches)."""
-    return news_candidates('cfb', week, games, mascots, 'football')
+    # bowls: opt-outs, the transfer portal and coaching changes too (still one search per team)
+    return news_candidates('cfb', week, games, mascots, 'football', bowls=bowls)
 
 
 def cbb_candidates(day_key, games, mascots, focus):
@@ -614,13 +621,15 @@ def hoops_filter(cands, rosters):
     return cands
 
 
-def news_candidates(sport, week, games, mascots, sport_word, only=None):
+def news_candidates(sport, week, games, mascots, sport_word, only=None, bowls=False):
     """Injury headlines per team for the games shown. only = restrict the searches to these teams."""
     playing = sorted({t for g in games for t in g if only is None or t in only})
     out = {'sport': sport, 'week': week, 'collected': _now().isoformat(timespec='minutes'), 'games': games, 'teams': {}}
     for team in playing:
-        query = f'"{team}" {mascots.get(team, "")} {sport_word} injury'.replace('  ', ' ')
-        news = [n for n in google_news(query, limit=8, cache_file=f'news_cache_{sport}.json')
+        topic = '(injury OR "opt out" OR "transfer portal" OR "interim coach")' if bowls else 'injury'
+        query = f'"{team}" {mascots.get(team, "")} {sport_word} {topic}'.replace('  ', ' ')
+        news = [n for n in google_news(query, limit=8, cache_file=f'news_cache_{sport}.json',
+                                        also=BOWL_NEWS if bowls else None)
                 if _about(n['title'], team, mascots.get(team, ''), sport_word)]
         items = [{'team': team, 'tag': 'NEWS', 'text': n['title'], 'source': n['source'], 'url': n['url'], 'date': n['date']}
                  for n in news[:2]]
