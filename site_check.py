@@ -21,7 +21,10 @@ import sys
 from datetime import datetime, timedelta
 
 PAGES = {'nfl': 'nfl.html', 'cfb': 'cfb.html', 'cbb': 'cbb.html'}
-GAP_MIN = {'nfl': 2.0, 'cfb': 3.0, 'cbb': 4.0}       # same as gap_research.GAP_MIN
+# Not published yet (build_site.ACTIVE): the site holds a coming-soon page, so check the private build the CI writes to
+# the repo root. Logged as 'nba-preview' etc. and left out of RESULT; move a sport to PAGES when it goes live.
+PREVIEW = {'nba': 'nba_dashboard.html', 'nhl': 'nhl_dashboard.html'}
+GAP_MIN = {'nfl': 2.0, 'cfb': 3.0, 'cbb': 4.0, 'nba': 3.0, 'nhl': 0.3}       # same as gap_research.GAP_MIN
 UPDATED_MAX_H = 30
 LOG_FILE = os.path.join('reports', 'site_check_log.csv')
 BROKEN = re.compile(r'\bnan\b|\bNaN\b|\bundefined\b|\bnull\b|Traceback|\{[a-z_]+\}|\binf\b|−nan')
@@ -210,11 +213,13 @@ def main():
     stamp = datetime.now().isoformat(timespec='minutes')
     rows, any_fail = [], False
     print(f'SITE CHECK {stamp}')
-    for sport, fn in PAGES.items():
-        fails, warns, st = check_page(sport, os.path.join(d, fn))
+    pages = [(s, os.path.join(d, fn), False) for s, fn in PAGES.items()]
+    pages += [(s, fn, True) for s, fn in PREVIEW.items() if os.path.exists(fn)]
+    for sport, path, preview in pages:
+        fails, warns, st = check_page(sport, path)
         status = 'FAIL' if fails else 'WARN' if warns else 'PASS'
-        any_fail |= bool(fails)
-        print(f"  {sport.upper():4} {status}  {st.get('cards', 0)} cards ({st.get('upcoming', 0)} upcoming), "
+        any_fail |= bool(fails) and not preview
+        print(f"  {sport.upper():4} {status}{' (preview, not in RESULT)' if preview else ''}  {st.get('cards', 0)} cards ({st.get('upcoming', 0)} upcoming), "
               f"updated {st.get('updated_h', '?')} h ago")
         for f in fails:
             print(f'       FAIL  {f}')
@@ -222,7 +227,7 @@ def main():
             print(f'       warn  {w}')
         for x in st.get('info') or []:
             print(f'       info  {x}')
-        rows.append([stamp, sport, status, st.get('cards', 0), st.get('upcoming', 0), st.get('no_market', ''),
+        rows.append([stamp, sport + ('-preview' if preview else ''), status, st.get('cards', 0), st.get('upcoming', 0), st.get('no_market', ''),
                      st.get('no_pinnacle', ''), st.get('unresearched', ''), ' | '.join(fails + warns)])
     hf, hw = check_home(os.path.join(d, 'index.html'))
     hs = 'FAIL' if hf else 'WARN' if hw else 'PASS'
