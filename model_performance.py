@@ -30,6 +30,10 @@ import pandas as pd
 
 import weekly_review as wr
 
+# Sources taken out of a blend on purpose: no 'hasn't updated' warning (Haslametrics left the CBB blend 2026-11-29 and is
+# logged only as a shadow line in projections_cbb.csv).
+RETIRED_SOURCES = {'cbb': {'Haslametrics'}}
+
 SPORTS = ['nfl', 'cfb', 'cbb', 'nba', 'nhl', 'epl']
 NAMES = {'nfl': 'NFL', 'cfb': 'College football', 'cbb': 'College basketball', 'nba': 'NBA', 'nhl': 'NHL', 'epl': 'Premier League'}
 UNIT = {'nhl': ('goals', 0.1), 'epl': ('goals', 0.1)}          # (unit, scale vs. points)
@@ -266,6 +270,8 @@ def health_lines(now=None):
         if (now.date() - last.max().date()).days > 3:
             continue                                            # whole sport idle (offseason)
         for src, dt in last.items():
+            if src in RETIRED_SOURCES.get(sport, ()):
+                continue
             if 2 < (now.date() - dt.date()).days <= 10:          # older than 10 days = retired source (e.g. NFL/CFB
                                                                     # blends replaced by our own models 2026-11-24)
                 warns.append(f'{NAMES[sport]}: rating source "{src}" hasn\'t updated since {dt.date()}.')
