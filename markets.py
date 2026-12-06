@@ -166,10 +166,13 @@ def kalshi_spread(winner_event, spread_series, name_to_key, fav, fav_points):
 # ==========================================
 # LINE HISTORY (our own snapshots)
 # ==========================================
-def record_history(sport, rows):
+def record_history(sport, rows, flip_guard=False):
     """
     rows: [{game_id, market, kalshi}] for games not yet started. Appends one snapshot per game per refresh
     (skips if the last snapshot for that game is under 2 hours old). Returns {game_id: first posted line}.
+    flip_guard (NFL): skip a first posted line that a snapshot within 24 hours shows with the opposite sign, e.g.
+    Bucs −1.5 then Ravens −1.5 two hours later. nflverse's first posting of a look-ahead line has come in with the
+    sign flipped (Week 14, 2026: TB @ BAL, KC @ CIN, ATL @ CLE), which drew a false 3-pt move and a 'news' flag.
     """
     path = f'line_history_{sport}.csv'
     hist = pd.read_csv(path) if os.path.exists(path) else pd.DataFrame(columns=['ts', 'game_id', 'market', 'kalshi'])
@@ -183,8 +186,17 @@ def record_history(sport, rows):
     if new:
         hist = pd.concat([hist, pd.DataFrame(new)], ignore_index=True)
         hist.to_csv(path, index=False)
-    firsts = hist.dropna(subset=['market']).sort_values('ts').groupby('game_id')['market'].first()
-    return firsts.to_dict()
+    posted = hist.dropna(subset=['market']).sort_values('ts')
+    if not flip_guard:
+        return posted.groupby('game_id')['market'].first().to_dict()
+    firsts = {}
+    for gid, g in posted.groupby('game_id'):
+        ts, mk = pd.to_datetime(g['ts'], utc=True, format='ISO8601').tolist(), g['market'].astype(float).tolist()
+        first = mk[0]
+        if first != 0 and any(m == -first and t - ts[0] <= pd.Timedelta(hours=24) for t, m in zip(ts[1:], mk[1:])):
+            first = next(m for m in mk[1:] if m != mk[0])           # the corrected line is the real opener
+        firsts[gid] = first
+    return firsts
 
 
 # ==========================================

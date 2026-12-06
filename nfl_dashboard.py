@@ -659,7 +659,7 @@ def generate_html(power, vals, sched, week, info):
             f'team (no home field at neutral sites such as international games). <b>Market</b> is the posted spread, for '
             f'comparison. <b>Edge</b> is how many points our projected line differs from the market, shown as the side our '
             f'number favors at the market number; gaps of {theme.EDGE_STRONG:g}+ points are highlighted and gaps under '
-            f'{theme.EDGE_MIN:g} show as None. {theme.EDGE_NOTE} Trade signals come from the value metrics. <b>Line</b> shows the spread when '
+            f'{theme.EDGE_MIN:g} show as Even. {theme.EDGE_NOTE} Trade signals come from the value metrics. <b>Line</b> shows the spread when '
             f'we first saw the game and where it is now, and whether the market has moved toward our number (a good sign '
             f'for the edge) or away from it. <b>Teaser tags</b> come from our study of 2-team, 6-point NFL teasers: '
             f'underdogs of +1.5 to +3 in games with a total of {TEASER_TOTAL_MAX} or lower or a division matchup won about '
@@ -729,7 +729,7 @@ def build_markets(sched):
                      'kalshi': k, 'spread': spread})
         if not r.score:
             hist.append({'game_id': r.game_id, 'market': posted, 'kalshi': k and k['p_home']})
-    firsts = mk.record_history('nfl', hist)
+    firsts = mk.record_history('nfl', hist, flip_guard=True)
     for row in rows:
         row['opened'] = firsts.get(str(row['game_id']))
     return rows, sorted(n for n in unmatched if n)
@@ -808,7 +808,7 @@ def main():
     print(f"  Sharp market (Pinnacle): {len(sharp)} games, fetched {odds.get('fetched') or 'never'}")
     # Next week's lines are tracked too, so the switch can show movement since we first saw them
     next_opened = mk.record_history('nfl', [{'game_id': r.game_id, 'market': r.market if r.market == r.market else None,
-                                             'kalshi': None} for r in next_sched.itertuples()]) if not next_sched.empty else {}
+                                             'kalshi': None} for r in next_sched.itertuples()], flip_guard=True) if not next_sched.empty else {}
     units = vm.load_unit_stats()
     done = full[full['result'].notna() & full['spread_line'].notna()]
     cover = {}
