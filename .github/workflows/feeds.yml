@@ -1,0 +1,19 @@
+# Manual check that the NBA / NHL data keys work (pro_feeds.py). Prints counts and field names only: logs are public.
+name: Check data feeds
+on: workflow_dispatch
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -q pandas requests
+      - run: python pro_feeds.py
+        env:
+          PUCKAPI_API_KEY: ${{ secrets.PUCKAPI_API_KEY }}
+          BALLDONTLIE_API_KEY: ${{ secrets.BALLDONTLIE_API_KEY }}
