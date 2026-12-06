@@ -1,6 +1,6 @@
 {
  "sport": "nfl",
- "generated": "2026-12-06T09:39:42-05:00",
+ "generated": "2026-12-06T10:55:00-05:00",
  "teams": {
   "ARI": {
    "checked": "2026-12-06T09:30:00-05:00",
@@ -24,7 +24,7 @@
    ]
   },
   "ATL": {
-   "checked": "2026-12-05T10:36:07-05:00",
+   "checked": "2026-12-06T10:55:00-05:00",
    "watch": [
     {
      "direction": "too_low",
@@ -105,7 +105,7 @@
      "date": "2026-12-04"
     }
    ],
-   "checked": "2026-12-05T10:36:07-05:00"
+   "checked": "2026-12-06T10:55:00-05:00"
   },
   "CLE": {
    "watch": [
@@ -118,7 +118,7 @@
      "date": "2026-11-30"
     }
    ],
-   "checked": "2026-12-05T10:36:07-05:00"
+   "checked": "2026-12-06T10:55:00-05:00"
   },
   "DAL": {
    "checked": "2026-12-06T04:21:46-05:00",
@@ -147,7 +147,7 @@
    ]
   },
   "DET": {
-   "checked": "2026-12-05T10:36:07-05:00",
+   "checked": "2026-12-06T10:55:00-05:00",
    "watch": [
     {
      "direction": "too_high",
@@ -289,7 +289,7 @@
    ]
   },
   "LAC": {
-   "checked": "2026-12-05T10:36:07-05:00",
+   "checked": "2026-12-06T10:55:00-05:00",
    "watch": [
     {
      "direction": "unclear",
@@ -394,7 +394,7 @@
    ]
   },
   "NYG": {
-   "checked": "2026-12-04T10:36:35-05:00",
+   "checked": "2026-12-06T10:55:00-05:00",
    "watch": [
     {
      "direction": "too_high",
@@ -504,10 +504,10 @@
      "date": "2026-11-30"
     }
    ],
-   "checked": "2026-12-04T10:36:35-05:00"
+   "checked": "2026-12-06T10:55:00-05:00"
   },
   "TB": {
-   "checked": "2026-12-05T10:36:07-05:00",
+   "checked": "2026-12-06T10:55:00-05:00",
    "watch": [
     {
      "direction": "too_high",
@@ -637,7 +637,7 @@
    "swings": {
     "KC": "Our Chiefs rating fell 1.3 pts this week after the 13-10 loss at Buffalo, while the market moved toward Kansas City on the Rams' receiver injuries (Nacua, Adams) and Walker's return."
    },
-   "why": "The market has the Chiefs \u22122.5; our line has the Rams \u22120.5. The Rams play without Nacua, Adams and C Shelton, and Walker is back for Kansas City; ~1.5 pts unaccounted for.",
+   "why": "The market has the Chiefs −2.5; our line has the Rams −0.5. The Rams play without Nacua, Adams and C Shelton, and Walker is back for Kansas City; ~1.5 pts unaccounted for.",
    "numbers": {
     "injury_pts": {
      "Los Angeles Rams": 1.1,
@@ -662,9 +662,15 @@
    ]
   },
   "2026_13_DET_ATL": {
-   "checked": "2026-12-05T10:36:07-05:00",
+   "checked": "2026-12-06T10:55:00-05:00",
    "verdict": "partly",
    "reasons": [
+    {
+     "text": "Penix (back) is questionable but NFL Network reports he is expected to start after an MRI showed no concerning damage; Dalton is the fallback.",
+     "source": "NFL Network",
+     "url": "https://www.nfl.com/news/falcons-qb-michael-penix-jr-back-lions-expected-to-start",
+     "date": "2026-12-06"
+    },
     {
      "text": "Falcons QB Penix (back) is questionable and did not practice; Andy Dalton starts if he can't go. Lions CB Rakestraw and LB Rodriguez are out.",
      "source": "Falcons Wire (Yahoo)",
@@ -676,17 +682,11 @@
      "source": "NFL.com",
      "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-wednesday-nov-25",
      "date": "2026-11-25"
-    },
-    {
-     "text": "Detroit lost 39-35 to Chicago on Thanksgiving; Atlanta lost 28-14 at Minnesota. Pinnacle moved from Lions \u22124.5 to \u22125.5 (toward our line) since Monday morning.",
-     "source": "NFL injury report",
-     "url": "https://www.nfl.com/injuries/",
-     "date": "2026-11-30"
     }
    ],
    "swings": {
     "ATL": "Nothing found on Atlanta beyond the 28-14 loss at Minnesota (Nov 29); the swing comes from our higher Detroit rating, not a Falcons lineup change.",
-    "DET": "The market has moved toward Detroit since the opener (Lions \u22123.5 to about \u22125.5 at Pinnacle) while our Lions rating slipped 0.6 pts after the 39-35 loss to Chicago, so our edge on Detroit shrank; the Lions' Thursday report showed G Tate Ratledge back at practice (Pride of Detroit, Dec 3), and no new Detroit absence explains our line falling."
+    "DET": "The market has moved toward Detroit since the opener (Lions −3.5 to about −5.5 at Pinnacle) while our Lions rating slipped 0.6 pts after the 39-35 loss to Chicago, so our edge on Detroit shrank; the Lions' Thursday report showed G Tate Ratledge back at practice (Pride of Detroit, Dec 3), and no new Detroit absence explains our line falling."
    },
    "verified_numbers": [
     "39-35",
@@ -799,7 +799,7 @@
     }
    ],
    "swings": {
-    "NO": "The market moved toward Green Bay (\u22125.5 to \u22127.5) after Tyler Shough's throwing-shoulder injury at Cincinnati; on Dec. 1 he was reported out indefinitely, with Spencer Rattler starting."
+    "NO": "The market moved toward Green Bay (−5.5 to −7.5) after Tyler Shough's throwing-shoulder injury at Cincinnati; on Dec. 1 he was reported out indefinitely, with Spencer Rattler starting."
    },
    "returning": [
     {
@@ -814,7 +814,7 @@
    ]
   },
   "2026_13_LAC_TB": {
-   "checked": "2026-12-05T10:36:07-05:00",
+   "checked": "2026-12-06T10:55:00-05:00",
    "verdict": "explained",
    "reasons": [
     {
@@ -922,7 +922,7 @@
    ],
    "reasons": [
     {
-     "text": "Our Broncos rating fell 2.5 pts this week after the 27-5 loss at Pittsburgh; the market barely moved (Pinnacle Broncos \u221215 since Monday).",
+     "text": "Our Broncos rating fell 2.5 pts this week after the 27-5 loss at Pittsburgh; the market barely moved (Pinnacle Broncos −15 since Monday).",
      "source": "CBS Sports",
      "url": "https://www.cbssports.com/nfl/news/steelers-vs-broncos-live-updates-score-highlights/live/",
      "date": "2026-11-27"
@@ -941,7 +941,7 @@
     }
    ],
    "swings": {
-    "DEN": "Denver's 27-5 loss at Pittsburgh (Nov 27) cut our rating 2.5 pts this week, while the market stayed near \u221215 because Miami is on backup QB McCord."
+    "DEN": "Denver's 27-5 loss at Pittsburgh (Nov 27) cut our rating 2.5 pts this week, while the market stayed near −15 because Miami is on backup QB McCord."
    }
   },
   "2026_13_BUF_NE": {
@@ -1043,7 +1043,7 @@
   "2026_13_HOU_PIT": {
    "checked": "2026-12-02T17:40:22-05:00",
    "swings": {
-    "HOU": "Our Texans rating fell 1.4 pts after a 26-23 home win over Baltimore without DE Danielle Hunter, while Pittsburgh's rose after Rudolph's 27-5 win; the market stays Texans \u22123.",
+    "HOU": "Our Texans rating fell 1.4 pts after a 26-23 home win over Baltimore without DE Danielle Hunter, while Pittsburgh's rose after Rudolph's 27-5 win; the market stays Texans −3.",
     "PIT": "Pittsburgh's rating jumped after the 27-5 win over Denver on Nov 27 with Rudolph replacing the released Rodgers; the market is still Houston -3."
    },
    "verdict": "partly",
@@ -1074,7 +1074,7 @@
      "date": "2026-11-27"
     },
     {
-     "text": "Texans DE Will Anderson Jr. (eye) returned to practice Wednesday; DE Danielle Hunter (hamstring, out three games) did not. Pinnacle moved from Texans \u22123 to \u22122.5 (toward us) by Wed 10 AM.",
+     "text": "Texans DE Will Anderson Jr. (eye) returned to practice Wednesday; DE Danielle Hunter (hamstring, out three games) did not. Pinnacle moved from Texans −3 to −2.5 (toward us) by Wed 10 AM.",
      "source": "Heavy (KPRC report)",
      "url": "https://heavy.com/sports/nfl/houston-texans/anderson-practice-injury-update-roster-steelers/",
      "date": "2026-12-02"
@@ -1092,10 +1092,10 @@
    ]
   },
   "2026_13_SF_NYG": {
-   "checked": "2026-12-04T17:55:00-05:00",
+   "checked": "2026-12-06T10:55:00-05:00",
    "swings": {
-    "SF": "Last week the market priced Brock Purdy out (Mac Jones started the 20-17 win over Seattle); at 49ers \u22126 it now looks to expect his return, which is not yet confirmed.",
-    "NYG": "The Giants' 34-30 win at Indianapolis (Nov 29) lifted our rating 2 pts; the market's 49ers \u22126 likely prices a Purdy return. RB Cam Skattebo (calf) is uncertain."
+    "SF": "Last week the market priced Brock Purdy out (Mac Jones started the 20-17 win over Seattle); at 49ers −6 it now looks to expect his return, which is not yet confirmed.",
+    "NYG": "The Giants' 34-30 win at Indianapolis (Nov 29) lifted our rating 2 pts; the market's 49ers −6 likely prices a Purdy return. RB Cam Skattebo (calf) is uncertain."
    },
    "verified_numbers": [
     "34-30",
@@ -1195,7 +1195,7 @@
    ]
   },
   "2026_13_CIN_CLE": {
-   "checked": "2026-12-05T10:36:07-05:00",
+   "checked": "2026-12-06T10:55:00-05:00",
    "verdict": "explained",
    "why": "Browns QB Watson is out for the season and Shedeur Sanders starts; Burrow and Higgins are expected to play.",
    "numbers": {
@@ -1412,7 +1412,7 @@
   "2026_14_HOU_WAS": {
    "checked": "2026-12-04T17:55:00-05:00",
    "swings": {
-    "HOU": "Our Texans rating fell 1.5 pts after a 26-23 home win over Baltimore without DE Danielle Hunter (hamstring, week-to-week); the market stayed near Texans \u22122.5."
+    "HOU": "Our Texans rating fell 1.5 pts after a 26-23 home win over Baltimore without DE Danielle Hunter (hamstring, week-to-week); the market stayed near Texans −2.5."
    },
    "reasons": []
   },
