@@ -1,6 +1,6 @@
 {
  "sport": "cfb",
- "generated": "2026-12-05T18:45:00-05:00",
+ "generated": "2026-12-06T04:21:46-05:00",
  "teams": {
   "San José State": {
    "checked": "2026-11-26T09:42:42-05:00",
@@ -107,21 +107,18 @@
    ]
   },
   "South Alabama": {
-   "checked": "2026-12-02T10:20:00-05:00",
+   "checked": "2026-12-06T04:21:46-05:00",
    "watch": [
     {
      "direction": "too_low",
      "since": "2026-11-07",
-     "text": "QB Bishop Davenport missed 6 games (Sept. 19-Oct. 31) and started the last 4 after returning Nov. 7 (3-1); the games without him still weigh on our rating.",
+     "text": "QB Bishop Davenport missed a stretch of games earlier this season and returned Nov. 7; the games without him still weigh on our rating. A report says Jared Hollins may now start, so his status is unconfirmed.",
      "source": "BVM Sports",
      "url": "https://bvmsports.com/2026/11/07/south-alabama-falls-28-26-after-rally-at-louisiana/",
      "date": "2026-11-07"
     }
    ],
-   "verified_numbers": [
-    "3-1",
-    "6"
-   ]
+   "verified_numbers": []
   },
   "App State": {
    "checked": "2026-11-25T09:48:54-05:00",
@@ -132,20 +129,18 @@
    "watch": []
   },
   "Central Michigan": {
-   "checked": "2026-12-02T10:20:00-05:00",
+   "checked": "2026-12-06T04:21:46-05:00",
    "watch": [
     {
      "direction": "too_high",
      "since": "2026-10-24",
-     "text": "Starting QB Angel Flores (concussion, then ankle surgery) is out for the rest of 2026 and missed the last 5 games (Oct. 24-Nov. 28); Jadyn Glasser starts. Our rating still carries Flores' starts.",
+     "text": "Starting QB Angel Flores (concussion, then ankle surgery) is out for the rest of 2026 and missed several games from Oct. 24; Jadyn Glasser starts. Our rating still carries Flores' starts.",
      "source": "Rotowire",
      "url": "https://web9.rotowire.com/cfootball/player/angel-flores-44530",
      "date": "2026-10-27"
     }
    ],
-   "verified_numbers": [
-    "5"
-   ]
+   "verified_numbers": []
   },
   "Old Dominion": {
    "checked": "2026-11-25T09:48:54-05:00",
@@ -2382,7 +2377,7 @@
    ]
   },
   "401869939": {
-   "checked": "2026-12-02T10:20:00-05:00",
+   "checked": "2026-12-06T04:21:46-05:00",
    "verdict": "partly",
    "summary": "Arkansas State fired Butch Jones and lost 48-3 in its first game under interim Jalen Ortiz, which explains part of the market's smaller number; Troy has its starting QB back.",
    "reasons": [
@@ -2393,7 +2388,7 @@
      "date": "2026-11-18"
     },
     {
-     "text": "Troy QB Goose Crowder missed two games (Oct. 29, Nov. 7) and started the last three since returning, though Troy lost 45-7 to Georgia Southern on Nov. 21.",
+     "text": "Troy QB Goose Crowder missed games earlier this season and has started since returning, though Troy lost 45-7 to Georgia Southern on Nov. 21.",
      "source": "ESPN box score",
      "url": "https://www.espn.com/college-football/boxscore/_/gameId/401871100",
      "date": "2026-11-15"
@@ -2403,7 +2398,7 @@
     {
      "team": "Troy",
      "player": "Goose Crowder",
-     "text": "Starting QB back since Nov. 15 after missing two games (Oct. 29, Nov. 7).",
+     "text": "Starting QB back since Nov. 15 after missing earlier games.",
      "url": "https://www.espn.com/college-football/boxscore/_/gameId/401871100"
     }
    ],
