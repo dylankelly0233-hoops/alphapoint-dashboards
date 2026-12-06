@@ -413,6 +413,41 @@ def bowl_news_row(r, wire_data):
     return f'<div class="lmove bowlnews">{theme.k("Bowl news")}{"".join(out)}</div>'
 
 
+QB_SPLIT = 0.6      # a main quarterback who led fewer than this share of the games is shown with the other one
+
+
+def qb_row(r, qbs, wire_data):
+    """(row html, worth showing on the card front). Like the NFL card: who plays quarterback, flagged when last game's
+    passer isn't the usual one, when two have shared the job, or when there is quarterback news since the last game."""
+    parts, flag = [], False
+    notes = gr.notes('cfb').get('teams') or {}
+    for t in (r.away, r.home):
+        q = qbs.get(t)
+        if not q:
+            parts.append(f'<div>{theme.esc(t)}: not known</div>')
+            continue
+        led, n = q['led'], q['games']
+        if q['last'] != q['main']:
+            txt, flag = f"{q['last']} threw the most passes last game; {q['main']} did in {led[q['main']]} of {n} games", True
+        elif n and led[q['main']] / n < QB_SPLIT:
+            other = next((k for k in led if k != q['main']), None)
+            txt = f"{q['main']} (led in passes in {led[q['main']]} of {n} games" + (f', {other} in {led[other]})' if other else ')')
+            flag = True
+        else:
+            txt = q['main']
+        items = [(i, str(i.get('tag', '')).upper() == 'QB') for i in
+                 (((wire_data.get('items') or {}).get(t) or []) if wire_data.get('mode') == 'curated' else [])]
+        items += [(i, False) for i in (notes.get(t) or {}).get('watch') or []]
+        news = next((i for i, qb in items if str(i.get('date') or '') >= q['date']
+                     and (qb or any(k in str(i.get('text') or '') for k in (q['last'], q['main'])))), None)
+        extra = ''
+        if news:
+            flag = True
+            extra = f' <b>News:</b> {theme.esc(" ".join(str(news["text"]).split()))}'
+        parts.append(f'<div>{theme.esc(t)}: {theme.esc(txt.rstrip('.'))}.{extra}</div>')
+    return f'<div class="lmove qbrow">{theme.k("QB")}{"".join(parts)}</div>', flag
+
+
 def conf_adj_row(r, conf_of):
     """What the conference adjustment adds to this game's line (already in our number)."""
     h, a = conf_of.get(r.home), conf_of.get(r.away)
@@ -937,7 +972,9 @@ def generate_html(p4, vals, sched, week, season_type, info):
         if r.home in prof and r.away in prof:
             mu_html = mu.card_row(r.game_id, mu.headline(prof, MU_CATS, r.away, r.home, str))
         move = ra_html + odds_html + line_html + strat_html + conf_html + wx_html + inj_html + why_html + mu_html
-        facts = line_html + odds_html
+        qb_html, qb_flag = ('', False) if r.completed else qb_row(r, qbs, info['wire'])
+        move += qb_html
+        facts = (qb_html if qb_flag else '') + line_html + odds_html
         blurb = gr.blurb('cfb', r.game_id, r.margin, mkt_margin, bool(r.completed))
         if bowl:
             move += conf_adj_row(r, info['conf_raw'])
@@ -1002,6 +1039,13 @@ def generate_html(p4, vals, sched, week, season_type, info):
                 + ''.join(f'<div class="sechead"><h2>{heads[k][0]}</h2><span class="hint">{heads[k][1]}</span></div>'
                           f'<div class="games">{"".join(cards)}</div>' for k, cards in groups.items() if cards))
 
+    # Player stats first (a light call once the file is cached): the QB row reads the file this keeps current
+    up = [(r.home, r.away, r.kick) for _, w, _ in info['weeks'] if not w.empty for r in w.itertuples()
+          if not r.completed and r.kick is not None and not pd.isna(r.kick) and r.kick > pd.Timestamp.now(tz='UTC')]
+    gr.CFB_RECENT = gr.cfb_recent(sorted({t for h, a, k in up if not bowls or soon(k) for t in (h, a)}), info['wire'].get('items'))
+    qbs = gr.cfb_qbs({t for h, a, _ in up for t in (h, a)})
+    print(f'  Quarterbacks: {len(qbs)} of {len({t for h, a, _ in up for t in (h, a)})} teams.')
+
     panes = []
     for wi, (wk, wsched, last) in enumerate(info['weeks']):
         # Games still to play first, finished games after
@@ -1024,7 +1068,6 @@ def generate_html(p4, vals, sched, week, season_type, info):
               and pd.Timestamp(p['kickoff']) > pd.Timestamp.now(tz=pd.Timestamp(p['kickoff']).tz)]
     if bowls:                  # every bowl is on the page at once: the Research Assistant gets a normal week's worth
         future = [p for p in future if soon(pd.Timestamp(p['kickoff']))]
-    gr.CFB_RECENT = gr.cfb_recent(sorted({t for p in future for t in (p['home'], p['away'])}), info['wire'].get('items'))
     gr.write_candidates('cfb', [{'gid': str(p['game_id']), 'kick': p['kickoff'], 'home': p['home'], 'away': p['away'],
                                  'home_name': p['home'], 'away_name': p['away'], 'ours': p['ours'], 'market': p['market'],
                                  'opened': p.get('opened'), 'sources': p.get('sources'),

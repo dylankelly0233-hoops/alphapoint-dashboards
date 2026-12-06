@@ -309,7 +309,9 @@ def qb_row(qb, away, home):
             pass
         elif q.get('backup'):
             reg = q.get('regular')
-            txt += f' (backup; {adj}' + (f'; {reg} started most of the last 8 games)' if reg and reg != name else ')')
+            n = q.get('streak') or 1           # not 'backup': the notes call a settled fill-in the starter (Dylan's card, 2026-12-06)
+            txt += (f" ({'started last game' if n == 1 else f'{n} straight starts'}"
+                    + (f'; {reg} started more of the last 8 games' if reg and reg != name else '') + f'; {adj})')
         elif q.get('wire') == 'uncertain':
             txt += ' (starter uncertain per the Injury Wire)'
         elif q.get('wire') == 'returning':
@@ -582,7 +584,7 @@ def generate_html(power, vals, sched, week, info):
             short = lambda ab: nick(vm.full_name(ab))
             mu_html = mu.card_row(r.game_id, mu.headline(prof, MU_CATS, r.away, r.home, short))
         move = ra_html + qb_html + odds_html + line_html + strat_html + conf_html + wx_html + inj_html + why_html + mu_html
-        facts = (qb_html if 'backup' in qb_html or 'new starter' in qb_html else '') + line_html + odds_html
+        facts = (qb_html if 'proposed adjustment' in qb_html or 'new starter' in qb_html else '') + line_html + odds_html
         blurb = gr.blurb('nfl', r.game_id, r.margin, r.market, bool(r.score))
         if r.home in prof and r.away in prof:
             panels[r.game_id] = mu.panel(r.away, r.home, short, prof, MU_CATS, MU_STYLES, info['mu_games'],

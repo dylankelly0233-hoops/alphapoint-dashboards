@@ -470,12 +470,16 @@ CFB_RECENT = {}     # team -> cfb_recent() list, set by cfb_p4_dashboard for thi
 _CFB_STAT = {('passing', 'C/ATT'): 'att', ('rushing', 'CAR'): 'car', ('receiving', 'REC'): 'rec', ('defensive', 'TOT'): 'tkl'}
 
 
-def _cfb_player_games(season, through_week, max_age_h=12):
+CFB_POST = 100      # bowls are CFBD postseason 'week' 1, kept as week 101 in the player cache
+
+
+def _cfb_player_games(season, through_week, max_age_h=12, post=False):
     """
     Per-game player usage for every game this season (CFBD /games/players, one call per week; Dylan: mind the call
     limit), cached in cfbv_playergames_{season}.csv: week, game_id, team, athlete, name, att, car, rec, tkl.
     Past weeks never change, so only missing weeks are fetched, plus the latest week again once the cache is
-    max_age_h old (late stat corrections).
+    max_age_h old (late stat corrections). post: bowls have been played, so fetch them too (one 'week' that keeps growing,
+    so it is the one refetched; the last regular week goes with it, or Army-Navy could be missed).
     """
     import cfb_value_metrics as vm
     path = f'cfbv_playergames_{season}.csv'
@@ -483,9 +487,12 @@ def _cfb_player_games(season, through_week, max_age_h=12):
     have = set(old['week'].astype(int)) if len(old) else set()
     stale = os.path.exists(path) and (datetime.now().timestamp() - os.path.getmtime(path)) / 3600 >= max_age_h
     want = [w for w in range(1, int(through_week) + 1) if w not in have] + ([max(have)] if have and stale else [])
+    if post:
+        want += ([CFB_POST + 1] if CFB_POST + 1 not in have else []) + ([max(w for w in have if w < CFB_POST)] if stale and any(w < CFB_POST for w in have) else [])
     fetched = []
     for w in sorted(set(want)):
-        got = vm.cfbd_get('/games/players', {'year': season, 'week': w, 'seasonType': 'regular'}) or []
+        got = vm.cfbd_get('/games/players', {'year': season, 'week': w % CFB_POST,
+                                             'seasonType': 'postseason' if w > CFB_POST else 'regular'}) or []
         stats = {}
         for g in got:
             for t in g.get('teams') or []:
@@ -529,8 +536,9 @@ def cfb_recent(teams, wire_items=None, n=3):
     try:
         import cfb_value_metrics as vm
         g = pd.read_csv(f'cfbv_v2games_{vm.YEAR}.csv')
-        g = g[g['homePoints'].notna() & (g['season_type'] == 'regular')]
-        pg = _cfb_player_games(vm.YEAR, int(g['week'].max()))
+        g = g[g['homePoints'].notna()]
+        reg = g[g['season_type'] == 'regular']
+        pg = _cfb_player_games(vm.YEAR, int(reg['week'].max()), post=len(reg) < len(g))
     except Exception as ex:
         print(f'  ! recent lineups unavailable: {ex}')
         return {}
@@ -563,11 +571,39 @@ def cfb_recent(teams, wire_items=None, n=3):
                      'status_now': next((i.get('text') for i in items if nm in (i.get('text') or '')), 'not on the Injury Wire')}
                     for a, (nm, role) in regs.items() if a not in played]
             date = str(pd.Timestamp(gm.startDate).tz_convert('America/New_York').date())
-            rows.append({'week': int(gm.week), 'date': date, 'opponent': gm.awayTeam if home else gm.homeTeam,
+            rows.append({'week': int(gm.week) if gm.season_type == 'regular' else 'bowl', 'date': date, 'opponent': gm.awayTeam if home else gm.homeTeam,
                          'home': bool(home), 'result': f"{'W' if us > them else 'L' if us < them else 'T'} {int(us)}-{int(them)}",
                          'qb': qb.iloc[0]['name'] if len(qb) and qb.iloc[0]['att'] > 0 else None,
                          'missing_regulars': miss, 'rating_change': _game_rating_change('cfb', team, date)})
         out[team] = rows[::-1]
+    return out
+
+
+def cfb_qbs(teams):
+    """
+    Who throws for each college team, from stat lines (colleges don't publish starters): {team: {'last': QB with the most
+    passes last game, 'date': that game's date, 'main': QB who led the most games, 'games', 'led': {name: games led}}}.
+    Uses the player file cfb_recent() keeps, so it adds no CFBD calls.
+    """
+    try:
+        import cfb_value_metrics as vm
+        p = pd.read_csv(f'cfbv_playergames_{vm.YEAR}.csv', dtype={'athlete': str})
+        g = pd.read_csv(f'cfbv_v2games_{vm.YEAR}.csv').drop_duplicates('id').set_index('id')['startDate']
+    except (OSError, ValueError, KeyError) as e:
+        print(f'  ! CFB quarterback row unavailable: {type(e).__name__}')
+        return {}
+    p = p[p['team'].isin(list(teams)) & (p['att'] > 0)].copy()
+    p['when'] = pd.to_datetime(p['game_id'].map(g), utc=True)
+    p = p.dropna(subset=['when']).sort_values(['when', 'att'], ascending=[True, False]).drop_duplicates(['team', 'game_id'])
+    out = {}
+    for t, x in p.groupby('team'):
+        led = x['athlete'].value_counts()
+        names = dict(zip(x['athlete'], x['name']))                  # latest spelling
+        last = x.iloc[-1]
+        tied = set(led[led == led.max()].index)                      # a tie goes to the more recent one
+        main = next(a for a in x['athlete'].iloc[::-1] if a in tied)
+        out[t] = {'last': names[last['athlete']], 'date': str(last['when'].tz_convert('America/New_York').date()),
+                  'main': names[main], 'games': len(x), 'led': {names[a]: int(n) for a, n in led.items()}}
     return out
 
 
@@ -1117,7 +1153,7 @@ def card_row(sport, gid, ours, market, home, away, home_name, away_name, complet
         bits.append('<span class="gsub">What changed lately</span>')
         bits += [f'· {theme.esc(x)}.' for x in changed]
         bits.append('<span class="hint">From our data feeds. Our line is built from past games, so it may not include these. '
-                    + ('Points are our estimate of the change from each team\'s recent games. ' if sport == 'nba' else '')
+                    + ('Points are our estimate of the change from each team\'s recent games. An absence with no number is already in those games\' lines, or worth under 0.4 points. ' if sport == 'nba' else '')
                     + 'A gap is something to explain, not an edge.</span>')
     io = if_out_game(sport, gid, home, away, ours, wire_items)
     if io:          # what would move this line (Dylan, 2026-11-30): questionable key players, sized
