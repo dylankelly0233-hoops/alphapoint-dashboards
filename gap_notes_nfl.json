@@ -1,6 +1,6 @@
 {
  "sport": "nfl",
- "generated": "2026-12-06T13:30:00-05:00",
+ "generated": "2026-12-06T18:07:38-05:00",
  "teams": {
   "ARI": {
    "checked": "2026-12-06T09:30:00-05:00",
@@ -243,10 +243,14 @@
     {
      "direction": "too_low",
      "since": "2026-11-09",
-     "text": "RB Kenneth Walker III (groin) missed three straight games and is expected to play Thursday at the Rams, per Andy Reid.",
-     "source": "Yahoo Sports",
-     "url": "https://sports.yahoo.com/nfl/articles/andy-reid-just-handed-la-023000268.html",
-     "date": "2026-12-02"
+     "text": "RB Kenneth Walker III (groin) missed three straight games and returned for Thursday's game at the Rams, active with no injury designation.",
+     "source": "AP via KSL",
+     "url": "https://www.ksl.com/article/51649739/chiefs-rb-kenneth-walker-back-from-3-game-injury-absence-to-face-rams",
+     "date": "2026-12-04",
+     "checked": "2026-12-06T18:07:38-05:00",
+     "verified_numbers": [
+      "three"
+     ]
     },
     {
      "direction": "too_high",
@@ -257,7 +261,10 @@
      "date": "2026-12-02"
     }
    ],
-   "checked": "2026-12-03T13:25:00-05:00"
+   "checked": "2026-12-06T18:07:38-05:00",
+   "verified_numbers": [
+    "three"
+   ]
   },
   "LA": {
    "checked": "2026-12-03T13:25:00-05:00",
@@ -1391,6 +1398,29 @@
    "swings": {
     "NYG": "The Giants' 34-30 win at Indianapolis (Nov 29) lifted our rating 1.9 pts and Seattle's 20-17 loss at San Francisco cut ours 1.1; the market moved less."
    }
+  },
+  "2026_14_TEN_DET": {
+   "checked": "2026-12-06T18:07:38-05:00",
+   "verdict": "unexplained",
+   "why": "Lions injuries (Hutchinson out for the season, two linemen on IR) are real but already in their recent games; no news explains the market. ~3.5 pts unaccounted for.",
+   "numbers": {
+    "gap_left": 3.5
+   },
+   "sources": [
+    {
+     "source": "Pride of Detroit",
+     "url": "https://www.prideofdetroit.com/detroit-lions-injuries/183216/lions-falcons-week-13-injury-report-several-starters-trending-right-way",
+     "date": "2026-12-02"
+    }
+   ],
+   "reasons": [
+    {
+     "text": "Detroit has played without DE Aidan Hutchinson (torn ACL) since Week 10 and beat Atlanta 20-12 on Dec. 6, so our rating already reflects that. Week 14 injury reports are not out yet.",
+     "source": "Pride of Detroit",
+     "url": "https://www.prideofdetroit.com/detroit-lions-injuries/183216/lions-falcons-week-13-injury-report-several-starters-trending-right-way",
+     "date": "2026-12-02"
+    }
+   ]
   }
  }
 }

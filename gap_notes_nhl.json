@@ -1,6 +1,6 @@
 {
  "sport": "nhl",
- "generated": "2026-12-06T16:58:00-05:00",
+ "generated": "2026-12-06T18:07:38-05:00",
  "teams": {
   "NSH": {
    "checked": "2026-12-06T16:58:00-05:00",
@@ -78,6 +78,66 @@
     "goalie": "Jakub Dobes",
     "goalie_status": "confirmed"
    },
+   "watch": []
+  },
+  "WPG": {
+   "checked": "2026-12-06T18:07:38-05:00",
+   "tonight": {
+    "gid": "20261206_WPG_ANA",
+    "text": "Stuart Skinner is the expected starter in goal; not yet confirmed.",
+    "source": "Daily Faceoff",
+    "url": "https://www.dailyfaceoff.com/starting-goalies/2026-12-06",
+    "date": "2026-12-06",
+    "goalie": "Stuart Skinner",
+    "goalie_status": "expected"
+   },
+   "goalie": "Stuart Skinner",
+   "goalie_status": "expected",
+   "watch": []
+  },
+  "ANA": {
+   "checked": "2026-12-06T18:07:38-05:00",
+   "tonight": {
+    "gid": "20261206_WPG_ANA",
+    "text": "Lukas Dostal is the expected starter in goal; not yet confirmed.",
+    "source": "Daily Faceoff",
+    "url": "https://www.dailyfaceoff.com/starting-goalies/2026-12-06",
+    "date": "2026-12-06",
+    "goalie": "Lukas Dostal",
+    "goalie_status": "expected"
+   },
+   "goalie": "Lukas Dostal",
+   "goalie_status": "expected",
+   "watch": []
+  },
+  "BUF": {
+   "checked": "2026-12-06T18:07:38-05:00",
+   "tonight": {
+    "gid": "20261206_BUF_SEA",
+    "text": "Ukko-Pekka Luukkonen is the expected starter in goal; not yet confirmed.",
+    "source": "Daily Faceoff",
+    "url": "https://www.dailyfaceoff.com/starting-goalies/2026-12-06",
+    "date": "2026-12-06",
+    "goalie": "Ukko-Pekka Luukkonen",
+    "goalie_status": "expected"
+   },
+   "goalie": "Ukko-Pekka Luukkonen",
+   "goalie_status": "expected",
+   "watch": []
+  },
+  "SEA": {
+   "checked": "2026-12-06T18:07:38-05:00",
+   "tonight": {
+    "gid": "20261206_BUF_SEA",
+    "text": "Joey Daccord is the expected starter in goal; not yet confirmed.",
+    "source": "Daily Faceoff",
+    "url": "https://www.dailyfaceoff.com/starting-goalies/2026-12-06",
+    "date": "2026-12-06",
+    "goalie": "Joey Daccord",
+    "goalie_status": "expected"
+   },
+   "goalie": "Joey Daccord",
+   "goalie_status": "expected",
    "watch": []
   }
  },
