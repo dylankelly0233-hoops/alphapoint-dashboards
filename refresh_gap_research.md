@@ -138,7 +138,9 @@ The card shows these. In the pre-game check, confirm who played and say which wa
 2.2-point risk is gone"); if a questionable player is ruled out, count him like any absence.
 
 Then pick a verdict:
-- **explained**: what you found plausibly covers most of the gap (about two thirds or more), and it pushes the market's way.
+- **explained**: what you found plausibly covers most of the gap (about two thirds or more), and it pushes the market's way,
+  **and** `gap_left` is 1 pt or less (NFL, CFB, CBB, NBA). More than 1 pt left is **partly**: the build shows any
+  'explained' note with `gap_left` over 1 as 'Partly explained' anyway (Dylan, 2026-12-06 audit).
 - **partly**: it covers some of the gap, or it's real but small.
 - **unexplained**: nothing found that justifies the market's number. A valid, useful answer; don't stretch.
 

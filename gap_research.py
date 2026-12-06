@@ -665,12 +665,30 @@ def _line(g, margin):
 _NOTES = {}
 
 
+# 'Explained' means little is left (Dylan, 2026-12-06 audit: North Texas @ UTSA was 'explained' with ~2 of 5.7 pts
+# unaccounted for). A note marked explained whose gap_left is above this shows as 'partly' everywhere: card, Full
+# details, and the strategy hold. Point sports only; NHL / EPL gaps are in goals.
+EXPLAINED_MAX = {'nfl': 1.0, 'cfb': 1.0, 'cbb': 1.0, 'nba': 1.0}
+
+
+def _left(n):
+    num = n.get('numbers')
+    try:
+        return float(num.get('gap_left')) if isinstance(num, dict) and num.get('gap_left') is not None else None
+    except (TypeError, ValueError):
+        return None
+
+
 def notes(sport):
     if sport not in _NOTES:
         try:
             _NOTES[sport] = json.load(open(f'gap_notes_{sport}.json', encoding='utf-8'))
         except (OSError, ValueError):
             _NOTES[sport] = {}
+        cap = EXPLAINED_MAX.get(sport)
+        for n in (_NOTES[sport].get('games') or {}).values():
+            if cap is not None and isinstance(n, dict) and n.get('verdict') == 'explained' and (_left(n) or 0) > cap:
+                n['verdict'] = 'partly'
     return _NOTES[sport]
 
 
@@ -886,7 +904,7 @@ def standard_block(sport, n, ours, sharp, home_name, away_name, auto=None):
     v = n.get('verdict')
     why = reword(n.get('why') or n.get('summary') or '')
     out = [f'<span class="gverdict {esc(v or "")}">{esc(VERDICT_TEXT.get(v, v or ""))}</span> {esc(why)}']
-    num = n.get('numbers') or {}
+    num = n.get('numbers') if isinstance(n.get('numbers'), dict) else {}   # one old note had a sentence here
     out += numbers_line(sport, num, auto, ours, sharp, home_name, away_name)
     srcs, seen = [], set()
     for r in list(n.get('sources') or []) + list(n.get('reasons') or []):
