@@ -133,6 +133,7 @@ def games(sport, own, now):
     log['result'] = log['game_id'].map(res)
     log[['home', 'away']] = log[['home', 'away']].replace({'UTA': 'UTAH'})      # early NHL rows used the scoreboard's code
     feed = scores(sport)
+    print(f'  Score feed: {len(feed)} finished {sport.upper()} games')
     log['kickoff'] = pd.to_datetime(log['kickoff'], utc=True)
     log = log[(log['kickoff'] < now) & (log['kickoff'] > now - pd.Timedelta(days=SEASON_DAYS))]
     rows = {key(r.kickoff, r.home, r.away): {'kick': r.kickoff, 'home': r.home, 'away': r.away, 'neutral': bool(r.neutral),

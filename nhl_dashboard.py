@@ -455,7 +455,7 @@ def generate_html(power, metrics, days, info):
     gr.write_candidates('nhl', [{'gid': str(p['game_id']), 'kick': p['kickoff'], 'home': p['home'], 'away': p['away'],
                                  'home_name': short(p['home']), 'away_name': short(p['away']),
                                  'ours': p['ours'], 'market': p['market'], 'opened': p.get('opened'),
-                                 'sources': {k: v for k, v in (p.get('sources') or {}).items() if '(shadow)' not in k},
+                                 'sources': {},
                                  'ours_text': texts.get(p['game_id'], ('', ''))[0], 'market_text': texts.get(p['game_id'], ('', ''))[1]}
                                 for p in plog if pd.Timestamp(p['kickoff']) > now])   # Research Assistant (refresh_gap_research.md)
     featured_html = fx.tab(''.join(features), ('Game of the Day', 'The best matchup on the board by our power ratings'),
