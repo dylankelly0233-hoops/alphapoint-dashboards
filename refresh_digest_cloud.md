@@ -48,7 +48,8 @@ Body:
 2. One short section per published sport (CFB, NFL, CBB). NBA and NHL are live but have no daily report: their research shows in the
    `gap_health.txt` lines of section 4. EPL is "coming soon": leave it out:
    a heading line like `CFB — Week 13 — refreshed 9:36 AM`; if the report's Date isn't today write
-   `<sport> — did not run today`; if its Status is failed write `<sport> — FAILED: <reason>`. Then up to 4 lines: the
+   `<sport> — did not run today` (CFB has no run scheduled on the 7th, 9th, 11th and 13th of a month: on those days write
+   `CFB — no run scheduled today`, and leave out a CFB "notes are N hours old" warning under 60 hours); if its Status is failed write `<sport> — FAILED: <reason>`. Then up to 4 lines: the
    top Injury Wire movers, BUY/SELL teams, the Research Assistant line, and any warnings. Then the page link:
    `https://dylankelly0233-hoops.github.io/alphapoint-dashboards/<cfb|nfl|cbb>.html`.
 3. **Model health**: the lines of `model_health.txt` as printed (one per sport: yesterday, 7 and 30 days, our average

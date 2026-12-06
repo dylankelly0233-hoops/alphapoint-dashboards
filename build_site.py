@@ -1246,7 +1246,9 @@ LEGAL_SECTIONS = [   # legal.html (Dylan, 2026-11-22: disclaimers before the sit
         'creates. The public source code is visible on GitHub so the site can be hosted there, but it is not licensed '
         'for reuse.']),
     ('Privacy', [
-        'The site has no accounts, no ads, no cookies and no tracking, and stores nothing in your browser. It is hosted '
+        'The site has no accounts, no ads, no cookies and no tracking. A few conveniences are saved in your own browser '
+        'only: your favorite teams, the lines you saw on your last visit, and whether you have seen the card '
+        'walkthrough. They are never sent to us, and clearing your browser’s site data removes them. The site is hosted '
         'on GitHub Pages and loads fonts from Google Fonts; those services may keep standard technical logs of visits.']),
 ]
 
