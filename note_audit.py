@@ -30,6 +30,7 @@ PATH = {'nfl': 'football/nfl', 'cfb': 'football/college-football', 'cbb': 'baske
 SEASONS = {'nfl': [2026, 2025], 'cfb': [2026, 2025], 'cbb': [2027, 2026], 'nba': [2027, 2026], 'nhl': [2027, 2026],
            'epl': [2026, 2025]}
 STALE_COUNT_DAYS = 3
+IDLE_DAYS = 7          # a team with no upcoming game and none in this many days is not checked
 SRC = {'nfl': 'nflverse', 'cfb': 'CFBD', 'cbb': 'CollegeBasketballData'}
 NUM = re.compile(r'(?<![\d.$#])(\d{1,3})-(\d{1,3})(?![\d%])')
 NOT_A_RESULT = re.compile(r'^\s*(\+|weeks?|days?|months?|pts|points|point|mpg|minutes|min|yards|yds|goals?|games? (?:out|away)|'
@@ -236,17 +237,50 @@ def items(n):
             yield f'games/{g}/returning[{i}]', v, r.get('text', ''), [], g
 
 
+def _live_scope(sp, now):
+    """
+    (game ids that have kicked off, team keys with nothing left to check) from projections_{sp}.csv (Dylan, 2026-12-06
+    audit: the check kept flagging notes on finished games and on CFB teams whose season was over, which spent Research
+    Assistant runs). A team counts as done when it has no upcoming game logged and its last one is over IDLE_DAYS old;
+    a game or team the log doesn't know is still checked.
+    """
+    import csv
+    started, last, upcoming = set(), {}, set()
+    try:
+        rows = list(csv.DictReader(open(f'projections_{sp}.csv', encoding='utf-8')))
+    except OSError:
+        return set(), set()
+    for r in rows:
+        try:
+            k = datetime.fromisoformat(r['kickoff'])
+        except (TypeError, ValueError, KeyError):
+            continue
+        k = k if k.tzinfo else k.replace(tzinfo=timezone.utc)
+        for t in (r.get('home'), r.get('away')):
+            if k > now:
+                upcoming.add(t)
+            else:
+                last[t] = max(last.get(t, k), k)
+        if k <= now:
+            started.add(str(r['game_id']))
+    done = {t for t, k in last.items() if t not in upcoming and (now - k).days > IDLE_DAYS}
+    return started, done
+
+
 def audit(sp, now):
     try:
         n = json.load(open(f'gap_notes_{sp}.json', encoding='utf-8'))
     except (OSError, ValueError):
         return []
+    started, idle = _live_scope(sp, now)
     idx = team_index(sp)
     if not idx:
         return [{'sport': sp, 'where': '-', 'text': '', 'issues': ['team list or results unavailable: audit skipped']}]
     names = sorted((k for k in idx if len(k) > 3), key=len, reverse=True)
     out = []
     for where, entry, text, keys, gid in items(n):
+        if (gid is not None and str(gid) in started) or (gid is None and keys and all(k in idle for k in keys)):
+            continue                     # a finished game, or a team with no game left to research
         nums = [m for m in NUM.finditer(text)
                 if not NOT_A_RESULT.match(text[m.end():]) and not BEFORE_NOT_RESULT.search(text[:m.start()])]
         named = [m for m in VERB.finditer(text)]
