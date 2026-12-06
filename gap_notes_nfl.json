@@ -1,9 +1,9 @@
 {
  "sport": "nfl",
- "generated": "2026-12-06T06:40:00-05:00",
+ "generated": "2026-12-06T09:30:00-05:00",
  "teams": {
   "ARI": {
-   "checked": "2026-12-04T10:36:35-05:00",
+   "checked": "2026-12-06T09:30:00-05:00",
    "watch": [
     {
      "direction": "unclear",
@@ -126,12 +126,12 @@
    ]
   },
   "DEN": {
-   "checked": "2026-12-06T00:45:00-05:00",
+   "checked": "2026-12-06T09:30:00-05:00",
    "watch": [
     {
      "direction": "unclear",
      "since": "2026-12-04",
-     "text": "RB RJ Harvey (knee) is questionable and could be activated from IR; TE Caleb Lohner (foot) is the only Bronco ruled out.",
+     "text": "RB RJ Harvey (knee) is questionable after practicing fully all week; TE Caleb Lohner (foot) is the only Bronco ruled out.",
      "source": "Denver Broncos",
      "url": "https://www.denverbroncos.com/news/injuryreport/injury-report-rb-rj-harvey-listed-as-questionable-for-broncos-week-13-game-vs-dolphins",
      "date": "2026-12-04"
@@ -302,15 +302,15 @@
    ]
   },
   "MIA": {
-   "checked": "2026-12-06T00:45:00-05:00",
+   "checked": "2026-12-06T09:30:00-05:00",
    "watch": [
     {
      "direction": "too_high",
      "since": "2026-11-09",
-     "text": "QB Malik Willis (groin/core) is on IR and Kyle McCord has started three straight; RT Austin Jackson (elbow/knee) is ruled out for Denver.",
+     "text": "QB Malik Willis (groin/core) is on IR and Kyle McCord has started three straight; RT Austin Jackson (elbow/knee), WR Jared Wayne and punter Bradley Pinion are out, C Aaron Brewer is questionable.",
      "source": "Miami Dolphins",
      "url": "https://www.miamidolphins.com/news/injury-report-week-13-dolphins-at-broncos",
-     "date": "2026-12-04"
+     "date": "2026-12-05"
     },
     {
      "direction": "too_high",
@@ -415,7 +415,7 @@
    ]
   },
   "PHI": {
-   "checked": "2026-12-04T10:36:35-05:00",
+   "checked": "2026-12-06T09:30:00-05:00",
    "watch": [
     {
      "direction": "too_high",
@@ -428,10 +428,10 @@
     {
      "direction": "too_high",
      "since": "2026-11-26",
-     "text": "TE Dallas Goedert (shoulder) is out for Arizona and week-to-week; RB Saquon Barkley (stinger) returned to practice Wednesday.",
-     "source": "NBC Sports Philadelphia",
-     "url": "https://nbcsportsphiladelphia.com/nfl/philadelphia-eagles/eagles-injury-update-dallas-goedert-out-week-13-cardinals/771352",
-     "date": "2026-12-02"
+     "text": "TE Dallas Goedert (shoulder) is out for Arizona; WR DeVonta Smith (glute, elbow) is questionable on the final report, and RB Saquon Barkley (stinger) returned to practice.",
+     "source": "Yahoo Sports",
+     "url": "https://sports.yahoo.com/nfl/articles/devonta-smith-injury-reveals-eagles-125131611.html",
+     "date": "2026-12-05"
     }
    ]
   },
@@ -851,14 +851,14 @@
    ]
   },
   "2026_13_PHI_ARI": {
-   "checked": "2026-12-04T17:55:00-05:00",
+   "checked": "2026-12-06T09:30:00-05:00",
    "verdict": "partly",
    "reasons": [
     {
-     "text": "Cardinals QB Carson Beck is out on Friday's report, so Kedon Slovis makes his first NFL start.",
-     "source": "Yahoo Sports injury tracker",
-     "url": "https://ca.sports.yahoo.com/news/nfl-injury-tracker-week-13-latest-news-fantasy-implications-as-cam-skattebo-ruled-out-tee-higgins-hamstring-questionable-brock-purdy-ankle-to-start-vs-giants-211246911.html",
-     "date": "2026-12-04"
+     "text": "Cardinals QB Carson Beck is out on Friday's final report (third straight game missed), so Kedon Slovis makes his first NFL start; RBs Jeremiyah Love and Bam Knight are also out.",
+     "source": "Yahoo Sports (Cardinals final injury report)",
+     "url": "https://sports.yahoo.com/nfl/articles/cardinals-final-injury-report-jeremiyah-000026128.html",
+     "date": "2026-12-05"
     },
     {
      "text": "LaFleur said Wednesday Arizona is proceeding as if QB Carson Beck (back spasms, missed Weeks 11-12) won't play; Kedon Slovis, claimed off waivers Tuesday, would make his first start.",
@@ -899,7 +899,7 @@
    ]
   },
   "2026_13_MIA_DEN": {
-   "checked": "2026-12-06T00:45:00-05:00",
+   "checked": "2026-12-06T09:30:00-05:00",
    "verdict": "partly",
    "why": "The market has the Broncos −16.5; our line has −10. Denver's one bad loss dropped our rating, and Miami is on McCord; ~4 pts unaccounted for.",
    "numbers": {
