@@ -9,7 +9,7 @@ facts[team] (all optional):
                 reverse. pts = points the lineup change is worth, counting only the share of recent games (weighted like
                 the rating) that had him the other way: a player out for a month is ~0, one hurt last night is his full value.
   maybe         NBA: questionable / day-to-day players who played the last game, pts = what it costs if they sit
-  goalies       NHL: the two most-used, with goals_vs_usual (+ = better than the team's usual mix) and days since he played
+  goalies       NHL: the two most-used, with goals_vs_usual (+ = better than the team's usual mix)
   played_yesterday   NHL only: not in that line (the NBA line already counts back-to-backs)
   market_lately how far the closing lines of the team's last 3 games sat from our rating of it (+ = market higher on it)
   recent_games  last 3 results; NBA also who was missing. Written to the research file for flagged games only.
@@ -45,8 +45,9 @@ def market_lately(sport, line, n=3, days=10):
     return out
 
 
-def lineup_changes(players, v, roster, status, k, now):
-    """{team: {'out', 'back', 'maybe'}}. players: one row per player per game; v: {player: value}; k: points per unit."""
+def lineup_changes(players, v, roster, status, k, now, usual):
+    """{team: {'out', 'back', 'maybe'}}. players: one row per player per game; v: {player: value}; k: points per unit;
+    usual: minutes a game. A bench player who sat the last game and isn't listed is probably out of the rotation, not back."""
     res = {}
     for t, x in players.groupby('team'):
         if not roster.get(t):
@@ -70,8 +71,8 @@ def lineup_changes(players, v, roster, status, k, now):
             elif unsure and missed:                    # questionable and sat last game: nothing counted until he is cleared
                 continue
             else:
-                if worth * (1 - share) >= MIN_PTS:
-                    r['back'].append(row(worth * (1 - share), low or ('not on the injury list' if days else 'new to the team')))
+                if worth * (1 - share) >= MIN_PTS and (not missed or 'probable' in low or 'available' in low or usual.get(p, 0) >= 24):
+                    r['back'].append(row(worth * (1 - share), low or ('new to the team' if not days else 'off the injury list' if missed else 'played the last game')))
                 if unsure and worth * share >= MIN_PTS:
                     r['maybe'].append(row(worth * share, low))
         res[t] = {a: sorted(b, key=lambda i: -i['pts'])[:5] for a, b in r.items() if b}
@@ -108,8 +109,8 @@ def nba(line, players, done, full, short):
         v = ns.values(players, prior)
         status = {i['athlete']['displayName']: i['status'] for t in feed for i in t['injuries']}
         now = pd.Timestamp.now(tz=mr.ET).normalize().tz_localize(None)
-        ch = lineup_changes(players, v, roster, status, ns.K, now)
         usual = players.sort_values('date').groupby('player').tail(10).groupby('player')['minutes'].mean()
+        ch = lineup_changes(players, v, roster, status, ns.K, now, usual)
         for t, c in ch.items():
             facts[t].update(c)
             x = players[players['team'] == t]
@@ -143,8 +144,7 @@ def nhl(line, res, goalies, baseline, short, day):
             if t in late:
                 facts[t]['played_yesterday'] = True
             g = goalies[goalies['abbr'] == t].sort_values('starts', ascending=False).head(2)
-            facts[t]['goalies'] = [{'name': x.name_, 'games': int(x.starts), 'goals_vs_usual': round(float(x.value - baseline.get(t, 0.0)), 2),
-                                    'days_since_played': None if x.rest != x.rest else int(x.rest)}
+            facts[t]['goalies'] = [{'name': x.name_, 'games': int(x.starts), 'goals_vs_usual': round(float(x.value - baseline.get(t, 0.0)), 2)}
                                    for x in g.rename(columns={'name': 'name_'}).itertuples()]
         print(f"  NHL facts: {len(late)} teams played yesterday, {sum('market_lately' in f for f in facts.values())} the market has moved on lately")
     except Exception as e:

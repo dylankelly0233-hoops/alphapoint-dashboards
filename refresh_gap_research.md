@@ -134,7 +134,7 @@ question: **what changed since these teams' last few games?** Keep usage low:
     should move the line and `missed` = straight games missed. A player out for weeks is already in the recent lines,
     so he has no `pts`. `maybe` = questionable players and what it costs if they sit. `gap_after_injuries` already
     counts `out` and `back`.
-  - NHL `goalies`: the two most-used, `goals_vs_usual` (+ = better than the team's usual mix) and days since he played.
+  - NHL `goalies`: the two most-used, `goals_vs_usual` (+ = better than the team's usual mix).
     `played_yesterday`: the No. 2 goalie is more likely, and a tired team is not in our line.
   - `market_lately`: how far the lines of the team's last 3 games sat from our rating of it (+ = the market was higher).
     When it points the same way as tonight's gap, the market has changed its mind about the team: say so.
