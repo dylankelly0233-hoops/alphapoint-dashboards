@@ -12,7 +12,7 @@ import json
 from datetime import datetime, timezone
 
 STALE_H = 30
-SPORTS = ('nfl', 'cfb', 'cbb')   # published sports only (2026-11-29), same as gap_todo.py
+SPORTS = ('nfl', 'cfb', 'cbb', 'nba', 'nhl')   # same as gap_todo.py
 
 
 def _load(path):
@@ -45,9 +45,9 @@ def check(sport):
     watch = sum(1 for t in (n.get('teams') or {}).values() if t.get('watch'))
     line = (f'{sport.upper()}: notes {age:.0f}h old · gaps researched {len(done)}/{len(flagged)} · '
             f'rating-watch teams {watch} · swings explained {len(sw_done)}/{len(sw)}')
-    if age > STALE_H:
+    import gap_todo                       # same windows the catch-up uses (football 7 days, basketball 36 h, NBA / NHL game day)
+    if age > STALE_H and sport not in gap_todo.LEAN:
         warn.append(f'{sport.upper()} Research Assistant notes are {age:.0f} hours old')
-    import gap_todo                       # same windows the hourly catch-up uses (football 7 days, basketball 36 h)
     td = gap_todo.todo(sport)
     if td['gaps']:
         warn.append(f"{sport.upper()}: {len(td['gaps'])} flagged gap games still not researched (the hourly catch-up should clear them)")

@@ -19,9 +19,15 @@ import json
 import os
 import sys
 from datetime import datetime, timedelta, timezone
+from zoneinfo import ZoneInfo
 
-SPORTS = ('nfl', 'cfb', 'cbb')   # the published sports only (Dylan, 2026-11-29: cut cloud usage; NBA/NHL/EPL pages are
-                                 # 'coming soon' since 2026-11-24 and get no Research Assistant work until they return)
+SPORTS = ('nfl', 'cfb', 'cbb', 'nba', 'nhl')   # EPL is 'coming soon' and gets no Research Assistant work until it returns
+# NBA / NHL (Dylan, 2026-12-06: research back on, mindful of usage): only the big gaps, once, on game day when the
+# injury reports and goalies are known (from 2 PM ET for that day's slate, or 5 hours before a matinee). No swings and
+# no team-by-team Rating watch. Their pre-game re-check happens when a run is started for something else; it never
+# starts one by itself (ra_trigger.py).
+LEAN = ('nba', 'nhl')
+LEAN_HOUR, LEAN_H = 14, 5
 WINDOW_H = {'nfl': 24 * 7, 'cfb': 24 * 7, 'nba': 36, 'cbb': 36, 'nhl': 36, 'epl': 72}
 STALE_H, STALE_SOON = 12, 12
 FINAL_H = 2          # every game showing research is re-verified within its last 2 hours before kickoff
@@ -64,13 +70,17 @@ def todo(sport, cand_dir='.', now=None):
     games = {str(g['gid']): g for g in c.get('games') or [] if g.get('gid') is not None}
     upcoming = lambda g, h: (lambda k: k is not None and now <= k <= now + timedelta(hours=h))(_kick(g))
     win = WINDOW_H.get(sport, 36)
+    if sport in LEAN:
+        et = now.astimezone(ZoneInfo('America/New_York'))
+        mid = (et + timedelta(days=1)).replace(hour=3, minute=0)          # tonight's slate, late West Coast starts included
+        win = max(LEAN_H, (mid - et).total_seconds() / 3600 if et.hour >= LEAN_HOUR else 0)
     gaps = [g for g in games.values() if g.get('gap_flag') and upcoming(g, win)
             and not (notes.get(str(g['gid'])) or {}).get('verdict')]
     # researched but no one-line 'why' for the card (Dylan, 2026-11-30: a card showed a news line instead of an answer)
     nowhy = [g for g in games.values() if upcoming(g, win) and (notes.get(str(g['gid'])) or {}).get('verdict')
              and not (notes.get(str(g['gid'])) or {}).get('why')]
     swings = []
-    for s in c.get('swings_to_explain') or []:
+    for s in ([] if sport in LEAN else c.get('swings_to_explain') or []):
         g = games.get(str(s['gid']))
         if g and upcoming(g, win) and not ((notes.get(str(s['gid'])) or {}).get('swings') or {}).get(s['team']):
             swings.append({**s, 'game': f"{g.get('away')} @ {g.get('home')}", 'kick': g.get('kick')})
@@ -95,7 +105,7 @@ def todo(sport, cand_dir='.', now=None):
             final.append({'gid': gid, 'game': f"{g.get('away')} @ {g.get('home')}", 'kick': g.get('kick'),
                           'last_verified': last.isoformat() if last else None})
     stale = []
-    if age is None or age > STALE_H:
+    if sport not in LEAN and (age is None or age > STALE_H):
         for g in games.values():
             if upcoming(g, STALE_SOON):
                 stale += [g.get('away'), g.get('home')]

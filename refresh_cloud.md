@@ -30,8 +30,8 @@ careful reporter would:
   the search result's summary states.
 - Cover every flagged game, every swing and every watch team, as the runbooks require.
 
-**Published sports only (Dylan, 2026-11-29, to cut Claude usage):** NFL, CFB and CBB. NBA, NHL and EPL show "coming
-soon" on the site, so don't research them, even if an older prompt says `cbb+nba`: treat that as `cbb`.
+**Published sports only (Dylan, 2026-11-29, to cut Claude usage):** NFL, CFB and CBB. NBA and NHL gaps are handled by the catch-up run only
+(refresh_catchup.md) and EPL shows "coming soon", so don't research them in a scheduled run, even if an older prompt says `cbb+nba`: treat that as `cbb`.
 
 Your prompt names the **sport** (`nfl`, `cfb` or `cbb`) and the **mode**:
 - `daily`: the morning run.

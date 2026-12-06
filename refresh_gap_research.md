@@ -122,7 +122,22 @@ Each item: `direction` = `too_low` (our rating likely understates the team now),
 
 Rough sizes (point spread) for judging what is meaningful: NFL starting QB 4-7 pts for a top QB, 2-4 for an average one; CFB starting QB 3-7; an NBA star 3-6; a CBB leading scorer 2-4; other single starters 0.5-1.5 (NFL: use the measured values below); several starters in one unit 2-3; interim coach 0-2.
 
-**NHL and EPL are in goals** (`unit` = `goals`; `ours` / `market` / `gap` are expected goal margins, positive = home; `ours_text` / `market_text` are win probabilities, and EPL's include the draw). Rough sizes: NHL starting goalie vs backup 0.2-0.4 goals (the card already uses the probable goalie, so only flag a goalie when the starter is unconfirmed, injured or changed late); an NHL top-line forward or No. 1 defenseman 0.1-0.2; EPL first-choice striker or keeper 0.15-0.3; another single starter 0.05-0.15; a new manager 0-0.2. NHL sources: the team's own injury and lineup announcements, the coach's morning-skate quotes, Daily Faceoff starting goalies. EPL sources: the manager's pre-match press conference (usually two days before), the club's official team news, the Premier League's injury page; the confirmed XI comes an hour before kickoff. EPL schedule spots to check: a European midweek game, an international break, a cup game, three games in a week.
+**NHL and EPL are in goals** (`unit` = `goals`; `ours` / `market` / `gap` are expected goal margins, positive = home; `ours_text` / `market_text` are win probabilities, and EPL's include the draw). Rough sizes: NHL starting goalie vs backup 0.2-0.4 goals (our line assumes each team's usual mix of goalies); an NHL top-line forward or No. 1 defenseman 0.1-0.2; EPL first-choice striker or keeper 0.15-0.3; another single starter 0.05-0.15; a new manager 0-0.2. NHL sources: the team's own injury and lineup announcements, the coach's morning-skate quotes, Daily Faceoff starting goalies. EPL sources: the manager's pre-match press conference (usually two days before), the club's official team news, the Premier League's injury page; the confirmed XI comes an hour before kickoff. EPL schedule spots to check: a European midweek game, an international break, a cup game, three games in a week.
+
+## NBA and NHL (2026-12-06): a short, game-day check
+Our NBA and NHL lines come from the market itself: the closing lines of each team's recent games plus final scores,
+newer games counting more. So `ours` is where the line would be **if nothing had changed**, and a gap asks one
+question: **what changed since these teams' last few games?** Keep usage low:
+- Research only the games `gap_todo.py` lists. No Rating watch, no swings, no other games.
+- Look in this order and stop once the gap is accounted for: tonight's NBA injury report / the NHL team's goalie and
+  lineup news; a player **returning** whose absence is baked into the recent lines; a trade or coaching change. About
+  2-4 searches or page reads a game.
+- A player out for weeks is already in the recent lines: he doesn't explain a gap. One who got hurt in the last game
+  or two does. Ignore `gap_after_injuries` when the absence is not new. NBA back-to-backs are already in our line.
+- NHL: our number assumes each team's usual mix of goalies, so a confirmed backup or a hot No. 1 is a real reason.
+- Don't write scores, records, streaks or "missed N games" counts for these sports: there is no results file to check them against.
+- Never call the gap an edge or suggest a side. If you find nothing, the verdict is `unexplained` and `why` says the
+  news doesn't show a reason.
 
 ## 2. Why the market differs (every game with `gap_flag` true)
 Check for both teams: who is out; **who is coming back** (especially when a team's `swing` is 4+ or its `history` shows we've been lower on it lately; list returns in `returning`); coaching changes; schedule spots (short week, long travel, a bye, three road games in a row, back-to-backs); weather (`weather`: wind 15+ mph, heavy rain or snow, outdoors); motivation (rivalry, playoff or bowl spot, eliminated team, lookahead); line movement from the opener and what likely moved it.

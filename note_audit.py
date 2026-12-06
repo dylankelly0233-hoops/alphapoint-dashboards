@@ -23,7 +23,7 @@ from datetime import datetime, timedelta, timezone
 
 import requests
 
-SPORTS = ('nfl', 'cfb', 'cbb', 'nba', 'nhl', 'epl')
+SPORTS = ('nfl', 'cfb', 'cbb')      # feeds we may use; NBA / NHL notes may not quote scores or records (refresh_gap_research.md)
 H = 'https://site.api.espn.com/apis/site/v2/sports/'
 PATH = {'nfl': 'football/nfl', 'cfb': 'football/college-football', 'cbb': 'basketball/mens-college-basketball',
         'nba': 'basketball/nba', 'nhl': 'hockey/nhl', 'epl': 'soccer/eng.1'}

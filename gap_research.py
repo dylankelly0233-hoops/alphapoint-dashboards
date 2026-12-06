@@ -34,6 +34,9 @@ DIGITS = {'nhl': 2, 'epl': 2}
 ONE = {'nhl': 0.15, 'epl': 0.15}   # 'higher / lower on a team' = a gap this big (1 point elsewhere)
 
 
+LEAN = ('nba', 'nhl')     # market-based line, researched only for big gaps on game day (gap_todo.LEAN)
+
+
 def _r(sport, x):
     return round(x, DIGITS.get(sport, 1))
 
@@ -51,6 +54,9 @@ def _team_gaps(sport):
     p = p.dropna(subset=['ours_last', 'market_last'])
     p['k'] = pd.to_datetime(p['kickoff'], utc=True, errors='coerce')
     p = p[p['k'] < pd.Timestamp.now(tz='UTC')].sort_values('k')
+    if sport in LEAN:           # gaps logged by the old NBA / NHL blend say nothing about the market-based line
+        import extras
+        p = p[p['k'] >= pd.Timestamp(extras.RATING_RESET[sport], tz='America/New_York') + pd.Timedelta(days=1)]
     out = {}
     for r in p.itertuples():
         g = float(r.ours_last) - float(r.market_last)
@@ -75,7 +81,7 @@ def history(sport, team, gap_now=None):
     one = ONE.get(sport, 1.0)
     out = {'n': len(g), 'higher': sum(x >= one for x in g), 'lower': sum(x <= -one for x in g),
            'avg': _r(sport, sum(g) / len(g)), 'last': _r(sport, g[-1])}
-    if gap_now is not None:
+    if gap_now is not None and sport not in LEAN:
         out['swing'] = _r(sport, gap_now - g[-1])
     return out
 
@@ -754,7 +760,8 @@ def blurb(sport, gid, ours, market, completed=False):
     if not (v in VERDICT_LABEL and why):
         if not big:
             return ''
-        why = 'Not researched yet: our line is well off the market; the Research Assistant checks it on its next run.'
+        why = ('Not researched yet: the Research Assistant looks into gaps like this on game day.' if sport in LEAN else
+               'Not researched yet: our line is well off the market; the Research Assistant checks it on its next run.')
     return (f'<div class="gra"><div class="grh">{theme.k("Research Assistant")}</div>{theme.esc(why)}</div>')
 
 
@@ -982,7 +989,8 @@ def card_row(sport, gid, ours, market, home, away, home_name, away_name, complet
         bits += standard_block(sport, n, ours, sharp, home_name, away_name, auto)
     elif big:
         bits += numbers_line(sport, {}, auto, ours, sharp, home_name, away_name)
-        bits.append('<span class="hint">Not researched yet: the Research Assistant checks gaps like this on its next run.</span>')
+        bits.append('<span class="hint">Not researched yet: the Research Assistant checks gaps like this '
+                    + ('on game day' if sport in LEAN else 'on its next run') + '.</span>')
     io = if_out_game(sport, gid, home, away, ours, wire_items)
     if io:          # what would move this line (Dylan, 2026-11-30): questionable key players, sized
         names = {home: home_name, away: away_name}

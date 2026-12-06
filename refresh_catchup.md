@@ -4,8 +4,8 @@ Dylan, 2026-11-22: "for a real website we need to not have a day lag at any give
 everything at fixed times; between them, new lines get posted and lines move, so new gap games and swings appear with
 no note. Since 2026-12-01 this run has no fixed schedule: after each hourly build, `ra_trigger.py` runs gap_todo and fires
 this routine through its API trigger only when there is new work (pre-game checks right away, other items at least
-110 minutes apart; it replaced the 2-hourly schedule, which mostly started up with nothing to do). It researches **only what is missing**, for the published sports (NFL, CFB,
-CBB). The pre-game check still reaches every game: it lists games starting within 2 hours. When there is nothing to do, stop right away, without committing.
+110 minutes apart; it replaced the 2-hourly schedule, which mostly started up with nothing to do). It researches **only what is missing**, for NFL, CFB,
+CBB, NBA and NHL (NBA and NHL: only the items gap_todo lists, see "NBA and NHL" in refresh_gap_research.md). The pre-game check still reaches every game: it lists games starting within 2 hours. When there is nothing to do, stop right away, without committing.
 **Don't edit code, don't run the dashboard scripts, and send no email.**
 
 All times are Eastern: `TZ=America/New_York date '+%Y-%m-%dT%H:%M:%S%:z'`.
@@ -14,7 +14,7 @@ All times are Eastern: `TZ=America/New_York date '+%Y-%m-%dT%H:%M:%S%:z'`.
 ```
 git checkout main && git pull --rebase
 git fetch origin data
-mkdir -p /tmp/in && for s in nfl cfb cbb; do git show origin/data:gap_candidates_$s.json > /tmp/in/gap_candidates_$s.json; git show origin/data:injury_candidates_$s.json > /tmp/in/injury_candidates_$s.json; done
+mkdir -p /tmp/in && for s in nfl cfb cbb nba nhl; do git show origin/data:gap_candidates_$s.json > /tmp/in/gap_candidates_$s.json; git show origin/data:injury_candidates_$s.json > /tmp/in/injury_candidates_$s.json; done
 python3 gap_todo.py --dir /tmp/in
 ```
 If it prints `NOTHING TO DO`, finish with the single line `Catch-up: nothing new` and stop.
