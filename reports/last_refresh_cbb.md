@@ -1,5 +1,5 @@
-Date: 2026-12-05 16:50
+Date: 2026-12-06 11:56
 Status: pushed
-Late check (4 PM). Week 20261205; inputs built 2026-12-05 16:20 ET; Injury Wire: 11 items on 8 teams, unchanged since the 11:41 run (searches found no newer news: Harwell still day-to-day for UCLA, Stokes expected back for Missouri, McCulloch ~99% out vs Drake, FSU's Rancik/Robinson unconfirmed for Dayton).
-Research Assistant: 37 teams stamped, 1 new watch item (Kansas, Stokes); 2 flagged gap games (UNLV @ San Diego State, Xavier @ Cincinnati), both still unexplained.
-Re-check of the earlier run; no warnings.
+Daily run. Week 20261206; inputs built 2026-12-06 11:23 ET; Injury Wire: 11 items on 9 teams (kept 9 earlier items, added Iowa's Jirak ankle and Illinois' Z. Ivisic shoulder as questionable; Houston McCarty and UCF Malone left out, unconfirmed).
+Research Assistant: gap notes left as the laptop's 11:25 run (re-check found no changes); not re-stamped.
+Full wire run, re-check of notes; ! search results were thin and often stale, so no new watch items.
