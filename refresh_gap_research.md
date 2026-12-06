@@ -129,13 +129,25 @@ Our NBA and NHL lines come from the market itself: the closing lines of each tea
 newer games counting more. So `ours` is where the line would be **if nothing had changed**, and a gap asks one
 question: **what changed since these teams' last few games?** Keep usage low:
 - Research only the games `gap_todo.py` lists. No Rating watch, no swings, no other games.
-- Look in this order and stop once the gap is accounted for: tonight's NBA injury report / the NHL team's goalie and
-  lineup news; a player **returning** whose absence is baked into the recent lines; a trade or coaching change. About
-  2-4 searches or page reads a game.
-- A player out for weeks is already in the recent lines: he doesn't explain a gap. One who got hurt in the last game
-  or two does. Ignore `gap_after_injuries` when the absence is not new. NBA back-to-backs are already in our line.
-- NHL: our number assumes each team's usual mix of goalies, so a confirmed backup or a hot No. 1 is a real reason.
-- Don't write scores, records, streaks or "missed N games" counts for these sports: there is no results file to check them against.
+- **Start from `what_changed`** (per team, from our data feeds, so don't search for what it already says):
+  - NBA `out` / `back`: players missing tonight who were in the recent games, or the reverse, with `pts` = how far that
+    should move the line and `missed` = straight games missed. A player out for weeks is already in the recent lines,
+    so he has no `pts`. `maybe` = questionable players and what it costs if they sit. `gap_after_injuries` already
+    counts `out` and `back`.
+  - NHL `goalies`: the two most-used, `goals_vs_usual` (+ = better than the team's usual mix) and days since he played.
+    `played_yesterday`: the No. 2 goalie is more likely, and a tired team is not in our line.
+  - `market_lately`: how far the lines of the team's last 3 games sat from our rating of it (+ = the market was higher).
+    When it points the same way as tonight's gap, the market has changed its mind about the team: say so.
+  - `recent_games`: the last 3 results (NBA: regulars `missing`). `opened` and `pinnacle` (NBA): how the line moved.
+- **Then search only for what is missing**, about 1-3 searches or page reads a game, and stop once the gap is covered.
+  NBA: confirm tonight's official injury report; a star back after missing the whole season (our feeds can't size him);
+  a trade. NHL: confirmed or expected starting goalies first, then new injuries and returns (we have no NHL injury
+  feed). If `what_changed` covers the gap, one look at the official report or goalie news is enough.
+- NBA back-to-backs are already in our line. NHL ones are not.
+- Scores: quote only results listed in `recent_games`. No records or streaks. A games-missed count only from `missed`.
+  The hourly build fact-checks these notes against the score feeds and flags what doesn't match.
+- NHL sizes are in goals: `gap_left` in goals, "~0.2 goals unaccounted for", and `explained` needs 0.1 or less left.
+- Every note still needs a source link. Cite the page you opened, never our data feeds.
 - Never call the gap an edge or suggest a side. If you find nothing, the verdict is `unexplained` and `why` says the
   news doesn't show a reason.
 

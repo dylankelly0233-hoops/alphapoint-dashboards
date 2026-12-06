@@ -192,6 +192,12 @@ def nba_prior(value):
     return None if todo or old is None else old[old['month'].isin([m for _, m in months])]
 
 
+def nba_prior_saved():
+    """Whatever past-season totals nba_prior has loaded so far (possibly none); no API call."""
+    old, _ = _saved('nbav_feed_prior.csv', 1)
+    return pd.DataFrame({'player': [], 'minutes': [], 'val': []}) if old is None else old
+
+
 def nba_rosters():
     """{team: players on it now} from balldontlie's active list, read twice a day; {} without data."""
     path = 'nbav_feed_rosters.csv'

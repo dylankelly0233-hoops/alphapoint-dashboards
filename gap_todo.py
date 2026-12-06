@@ -28,6 +28,7 @@ SPORTS = ('nfl', 'cfb', 'cbb', 'nba', 'nhl')   # EPL is 'coming soon' and gets n
 # starts one by itself (ra_trigger.py).
 LEAN = ('nba', 'nhl')
 LEAN_HOUR, LEAN_H = 14, 5
+LEAN_FINAL_FIRES = False     # True: an NBA / NHL pre-game re-check may start a run (at the normal spacing). Needs Dylan's OK (usage)
 WINDOW_H = {'nfl': 24 * 7, 'cfb': 24 * 7, 'nba': 36, 'cbb': 36, 'nhl': 36, 'epl': 72}
 STALE_H, STALE_SOON = 12, 12
 FINAL_H = 2          # every game showing research is re-verified within its last 2 hours before kickoff
@@ -114,7 +115,8 @@ def todo(sport, cand_dir='.', now=None):
     au = _load(os.path.join('reports', 'note_audit.json')) or {}
     texts = {json.dumps(n, ensure_ascii=False)}
     audited = _latest([au.get('generated')])
-    for f in au.get('items') or []:
+    stamped = [(f, audited) for f in au.get('items') or []] + [(f, _latest([c.get('generated')])) for f in c.get('audit') or []]
+    for f, audited in stamped:                        # c['audit']: NBA / NHL, checked in the hourly build
         if f.get('sport') == sport and f.get('text') and json.dumps(f['text'], ensure_ascii=False)[1:-1] in next(iter(texts)):
             # already re-checked since this audit ran: don't redo it every hour until the next audit (2026-11-29)
             parts = (f.get('where') or '').split('/')

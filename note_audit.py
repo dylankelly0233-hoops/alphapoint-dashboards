@@ -23,7 +23,7 @@ from datetime import datetime, timedelta, timezone
 
 import requests
 
-SPORTS = ('nfl', 'cfb', 'cbb')      # feeds we may use; NBA / NHL notes may not quote scores or records (refresh_gap_research.md)
+SPORTS = ('nfl', 'cfb', 'cbb')      # NBA / NHL: see PRO
 H = 'https://site.api.espn.com/apis/site/v2/sports/'
 PATH = {'nfl': 'football/nfl', 'cfb': 'football/college-football', 'cbb': 'basketball/mens-college-basketball',
         'nba': 'basketball/nba', 'nhl': 'hockey/nhl', 'epl': 'soccer/eng.1'}
@@ -31,7 +31,7 @@ SEASONS = {'nfl': [2026, 2025], 'cfb': [2026, 2025], 'cbb': [2027, 2026], 'nba':
            'epl': [2026, 2025]}
 STALE_COUNT_DAYS = 3
 IDLE_DAYS = 7          # a team with no upcoming game and none in this many days is not checked
-SRC = {'nfl': 'nflverse', 'cfb': 'CFBD', 'cbb': 'CollegeBasketballData'}
+SRC = {'nfl': 'nflverse', 'cfb': 'CFBD', 'cbb': 'CollegeBasketballData', 'nba': 'balldontlie', 'nhl': 'PuckAPI'}
 NUM = re.compile(r'(?<![\d.$#])(\d{1,3})-(\d{1,3})(?![\d%])')
 NOT_A_RESULT = re.compile(r'^\s*(\+|weeks?|days?|months?|pts|points|point|mpg|minutes|min|yards|yds|goals?|games? (?:out|away)|'
                           r'percent|%|ft|feet|inches|lbs|mph|seasons?)\b', re.I)
@@ -59,7 +59,11 @@ def get(url, **params):
 
 
 # ---- NFL / CFB / CBB: nflverse, CFBD and CollegeBasketballData (2026-11-23, off ESPN). Team ids are our team keys.
-OWN = ('nfl', 'cfb', 'cbb')
+PRO = ('nba', 'nhl')        # checked inside the hourly build from the saved licensed feeds (gap_research.write_candidates);
+                            # what they flag travels in gap_candidates_{sport}.json, and no scores file is published
+PRO_GID = re.compile(r'^\d{8}_([A-Z]{2,4})_([A-Z]{2,4})$')
+PICKY = re.compile(r'\b(betting edge|an edge|value on|good bet|best bet|strong bet|fade|we lean|lean(?:s)? (?:to|toward) (?:the )?[A-Z]\w+ [+−-]\d)')
+OWN = ('nfl', 'cfb', 'cbb') + PRO
 _OWN = {}
 _TEAMS_OF = {}      # sport -> {game id: (home, away)} for every game, played or not
 
@@ -67,7 +71,16 @@ _TEAMS_OF = {}      # sport -> {game id: (home, away)} for every game, played or
 def _own_games(sp):
     """[(game id, date, home, away, home pts, away pts, season order)] for this season (0) and last (1)."""
     out, both = [], _TEAMS_OF.setdefault(sp, {})
-    if sp == 'nfl':
+    if sp in PRO:
+        import pandas as pd
+        g = pd.read_csv('nbav_feed_games.csv' if sp == 'nba' else 'nhl_feed_scores.csv')
+        if sp == 'nba':
+            g = g[g['final'] == 1].rename(columns={'home_pts': 'hs', 'away_pts': 'as_'})
+        else:
+            g = g.rename(columns={'home_goals': 'hs', 'away_goals': 'as_'})
+        out = [(f"{str(r.date)[:10].replace('-', '')}_{r.away}_{r.home}", str(r.date)[:10], r.home, r.away, int(r.hs), int(r.as_), 0)
+               for r in g.itertuples()]
+    elif sp == 'nfl':
         import pandas as pd
         g = pd.read_csv('https://github.com/nflverse/nfldata/raw/master/data/games.csv', low_memory=False)
         g['home_team'] = g['home_team'].replace({'STL': 'LA', 'SD': 'LAC', 'OAK': 'LV'})
@@ -101,7 +114,14 @@ def _own_games(sp):
 
 def _own_index(sp):
     idx = {}
-    if sp == 'nfl':
+    if sp in PRO:
+        tm = json.load(open('pro_teams.json', encoding='utf-8'))[sp]
+        loc = [t['location'] for t in tm]
+        for t in tm:
+            for k in (t['abbr'], t['name'], t['short'], t['location'] if loc.count(t['location']) == 1 else None):
+                if k:
+                    idx.setdefault(k.lower(), t['abbr'])
+    elif sp == 'nfl':
         import nfl_value_metrics as nv
         for ab, full in nv.NFL_TEAMS.items():
             for k in (ab, full, full.rsplit(' ', 1)[0], full.rsplit(' ', 1)[-1]):
@@ -199,7 +219,7 @@ def schedule(sp, tid):
 
 
 def game_teams(sp, gid, idx):
-    m = NFL_GID.match(str(gid))
+    m = NFL_GID.match(str(gid)) or (PRO_GID.match(str(gid)) if sp in PRO else None)
     if m:
         return [idx.get(a.lower()) for a in m.groups() if idx.get(a.lower())]
     if sp in OWN:
@@ -285,13 +305,14 @@ def audit(sp, now):
                 if not NOT_A_RESULT.match(text[m.end():]) and not BEFORE_NOT_RESULT.search(text[:m.start()])]
         named = [m for m in VERB.finditer(text)]
         missed = MISSED.findall(text)
-        if not (nums or named or missed):
+        picky = PICKY.search(text) if sp in PRO else None
+        if not (nums or named or missed or picky):
             continue
         tids = game_teams(sp, gid, idx) if gid else []
         tids += [idx[k.lower()] for k in keys if k.lower() in idx]
         subjects = list(dict.fromkeys(tids))
         mentioned = [idx[nm] for nm in names if re.search(r'\b' + re.escape(nm) + r'\b', text.lower())]
-        issues = []
+        issues = [f'"{picky.group(0)}": NBA / NHL notes explain a gap and never suggest a side'] if picky else []
         ok_nums = set(entry.get('verified_numbers') or [])
         if nums:
             pairs, recs = set(), set()
@@ -347,7 +368,7 @@ def write_scores():
     """reports/scores_{nfl,cfb,cbb}.csv: this season's finals from nflverse / CFBD / CollegeBasketballData, so the cloud
     Research Assistant runs can verify results from feeds we may use instead of ESPN's API (2026-11-29)."""
     import csv
-    for sp in OWN:
+    for sp in SPORTS:
         try:
             games = [g for g in _own(sp)['games'] if g[6] == 0]
         except Exception as e:

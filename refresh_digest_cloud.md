@@ -45,8 +45,8 @@ Body:
    - Preseason files: from `rollover.txt` (the new-season starting files the build makes itself, `rollover.py`); flag
      each line starting with `!` as written (a model has no ratings without its file). `all OK` = nothing to flag.
    If nothing is wrong, write the single line `Health: all OK`.
-2. One short section per published sport (CFB, NFL, CBB; NBA, NHL and EPL are "coming soon" and no longer researched
-   since 2026-11-29, so leave them out):
+2. One short section per published sport (CFB, NFL, CBB). NBA and NHL are live but have no daily report: their research shows in the
+   `gap_health.txt` lines of section 4. EPL is "coming soon": leave it out:
    a heading line like `CFB — Week 13 — refreshed 9:36 AM`; if the report's Date isn't today write
    `<sport> — did not run today`; if its Status is failed write `<sport> — FAILED: <reason>`. Then up to 4 lines: the
    top Injury Wire movers, BUY/SELL teams, the Research Assistant line, and any warnings. Then the page link:

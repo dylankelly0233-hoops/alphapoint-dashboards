@@ -26,6 +26,7 @@ import featured as fx
 import gap_research as gr
 import markets as mk
 import market_rating as mr
+import pro_facts
 import pro_feeds as pf
 import nhl_model as m
 import nhl_value_metrics as vm
@@ -271,7 +272,7 @@ def generate_html(power, metrics, days, info):
             move = (gr.card_row('nhl', g['game_id'], g['margin'], g['mkt_margin'], g['home'], g['away'],
                                 short(g['home']), short(g['away']), bool(g['score']))
                     + line_html + goalie_html + why)
-            blurb = gr.blurb('nhl', g['game_id'], g['margin'], g['mkt_margin'], bool(g['score']))
+            blurb = gr.blurb('nhl', g['game_id'], g['margin'], g['mkt_margin'], bool(g['score']), names=short_map)
             texts[g['game_id']] = (proj, mkt)
             side = lambda t: {'name': full.get(t, t), 'logo': logo(t), 'rating': info['rating'].get(t, np.nan), 'sd': sd,
                               'key': t, 'signal': pill(t), 'color': color.get(t, ''), 'fmt': G2}
@@ -309,7 +310,7 @@ def generate_html(power, metrics, days, info):
                                  'ours': p['ours'], 'market': p['market'], 'opened': p.get('opened'),
                                  'sources': {},
                                  'ours_text': texts.get(p['game_id'], ('', ''))[0], 'market_text': texts.get(p['game_id'], ('', ''))[1]}
-                                for p in plog if pd.Timestamp(p['kickoff']) > now])   # Research Assistant (refresh_gap_research.md)
+                                for p in plog if pd.Timestamp(p['kickoff']) > now], wire={})   # Research Assistant (refresh_gap_research.md)
     featured_html = fx.tab(''.join(features), ('Game of the Day', 'The best matchup on the board by our power ratings'),
                            'No games left to play in the next two days.', gaps=True)
     games_html = (
@@ -389,6 +390,8 @@ def main():
     print(f'  {sum(len(g) for _, g in days)} games over {len(days)} days, {sum(g["market"] == g["market"] for _, gs in days for g in gs)} with a line; '
           f'{sum(len(g["swing"]) for _, gs in days for g in gs)} teams with two goalies to compare')
     json.dump({'sport': 'nhl', 'games': [], 'teams': {}}, open('injury_candidates_nhl.json', 'w'))      # the research run expects the file
+
+    gr.PRO_FACTS['nhl'] = pro_facts.nhl(mkt_line, res, goalies, baseline, dict(zip(tm['abbr'], tm['short'])), pd.Timestamp.now(tz=mr.ET).date())
 
     featured = {}
     for day, gs in days:          # Game of the Day: the best matchup still to play

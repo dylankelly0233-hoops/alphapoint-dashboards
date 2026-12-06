@@ -58,8 +58,9 @@ def items(cand_dir='.'):
             out[f"stale:{sp}:{team}"] = 'stale'
         for a in t['audit']:
             out[f"audit:{sp}:{a['where']}"] = 'audit'
-        for g in t['final'] if sp not in gap_todo.LEAN else []:      # NBA / NHL re-checks ride along, never start a run
-            out[f"final:{sp}:{g['gid']}"] = 'final'
+        lean = sp in gap_todo.LEAN
+        for g in t['final'] if not lean or gap_todo.LEAN_FINAL_FIRES else []:
+            out[f"final:{sp}:{g['gid']}"] = 'recheck' if lean else 'final'      # 'recheck' waits for MIN_GAP_MIN, so a night's games batch
         for g in t.get('nowhy') or []:
             out[f"nowhy:{sp}:{g['gid']}"] = 'nowhy'
     return out

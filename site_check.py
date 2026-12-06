@@ -15,6 +15,7 @@ Run: python site_check.py [--dir site] [--log /tmp/build.log] [--no-log-file]
 """
 import csv
 import html
+import json
 import os
 import re
 import sys
@@ -148,7 +149,9 @@ def check_page(sport, path):
         if mkt in ('', '—') or 'Not posted' in mkt:
             no_mkt += 1
             continue
-        if 'Sharp market' not in c:
+        if sport in ('nba', 'nhl'):
+            pass                  # their market line is Pinnacle
+        elif 'Sharp market' not in c:
             no_pin += 1
         else:
             dv = _disagree(mkt, _pin_line(c))
@@ -174,6 +177,20 @@ def check_page(sport, path):
     if unresearched:
         warns.append(f'{len(unresearched)} big gaps not researched yet (e.g. {unresearched[0]})')
     stats.update(no_market=no_mkt, no_pinnacle=no_pin, unresearched=len(unresearched))
+    if sport in ('nba', 'nhl'):        # Research Assistant inputs: today's facts in the research file, notes on the current ids
+        try:
+            c = json.load(open(os.path.join(_arg('--cand', '.'), f'gap_candidates_{sport}.json'), encoding='utf-8'))
+            g = c.get('games') or []
+            if g and not any(f.get('recent_games') or f.get('goalies') or f.get('out') or f.get('back') or f.get('market_lately')
+                             for x in g for f in (x.get('what_changed') or {}).values()):
+                warns.append('Research Assistant has no "what changed" facts for any game')
+            if c.get('audit'):
+                warns.append(f"{len(c['audit'])} research sentences failed the fact-check (catch-up will fix them)")
+            old = [k for k in json.load(open(f'gap_notes_{sport}.json', encoding='utf-8')).get('games') or {} if not re.match(r'\d{8}_[A-Z]+_[A-Z]+$', k)]
+            if old:
+                warns.append(f'{len(old)} research notes use an old game id and cannot show (e.g. {old[0]})')
+        except (OSError, ValueError) as e:
+            warns.append(f'Research Assistant files unreadable: {type(e).__name__}')
     try:
         import gap_todo
         nw = gap_todo.todo(sport, _arg('--cand', '.')).get('nowhy') or []

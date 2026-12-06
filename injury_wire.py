@@ -632,6 +632,8 @@ def news_candidates(sport, week, games, mascots, sport_word, only=None):
 # CANDIDATES / CURATED FILES
 # ==========================================
 def write_candidates(sport, cands):
+    if sport == 'nba':          # this file goes on the public data branch: our items only, not the feed's rows (licensed)
+        cands = {**cands, 'teams': {t: {'name': d['name'], 'items': d['items']} for t, d in cands['teams'].items()}}
     with open(f'injury_candidates_{sport}.json', 'w', encoding='utf-8') as f:
         json.dump(cands, f, indent=1, ensure_ascii=False)
 

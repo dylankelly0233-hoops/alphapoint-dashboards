@@ -35,6 +35,38 @@ ONE = {'nhl': 0.15, 'epl': 0.15}   # 'higher / lower on a team' = a gap this big
 
 
 LEAN = ('nba', 'nhl')     # market-based line, researched only for big gaps on game day (gap_todo.LEAN)
+PRO_FACTS = {}            # NBA / NHL: {sport: {team: pro_facts.py facts}}, set by the dashboards for this build
+
+
+def _pf(sport, team):
+    return (PRO_FACTS.get(sport) or {}).get(team) or {}
+
+
+def lineup_net(sport, gid, team, wire_items=None):
+    """Points a team is weaker by tonight: injury_points, less players who are back (NBA)."""
+    return round(injury_points(sport, gid, team, wire_items)[0] - sum(x['pts'] for x in _pf(sport, team).get('back') or []), 1)
+
+
+def _today_game(gid):
+    return str(gid)[:8] == pd.Timestamp.now(tz='America/New_York').strftime('%Y%m%d')
+
+
+def changed_bits(sport, teams, gid):
+    """What our feeds say changed lately, one plain line per fact (pro_facts.py). teams: (key, display name) pairs."""
+    out, u = [], _u(sport)
+    who = lambda rows: ', '.join(f"{x['player']} ({x['status']}, ≈{x['pts']:g} {u})" for x in rows[:3])
+    for t, name in teams:
+        f = _pf(sport, t)
+        if f.get('out'):
+            out.append(f'{name} without {who(f["out"])}')
+        if f.get('back'):
+            out.append(f'{name} have back {who(f["back"])}')
+        if f.get('played_yesterday') and _today_game(gid):
+            out.append(f'{name} played yesterday, so the No. 2 goalie is more likely')
+        if f.get('market_lately'):
+            x = f['market_lately']
+            out.append(f'The lines for the {name} in their last 3 games were ≈{abs(x):g} {u} {"higher" if x > 0 else "lower"} than our rating of them')
+    return out
 
 
 def _r(sport, x):
@@ -190,6 +222,9 @@ def injury_points(sport, gid, team, wire_items=None):
             who.insert(0, f"QB {q.get('name') or 'backup'} for {q.get('regular') or 'the regular'}"
                        if q.get('why') != 'wire' else f"QB: new starter per the Injury Wire ({q.get('name') or 'the regular'} started last game)")
         return round(pts, 1), who
+    if sport in LEAN:              # NBA: absences that are new compared with the recent lines (pro_facts.py)
+        rows = _pf(sport, team).get('out') or []
+        return round(sum(x['pts'] for x in rows), 1), [x['player'] for x in rows]
     hits = [i for i in (wire_items or {}).get(team) or [] if (i.get('impact') or {}).get('adj')]
     return round(sum(i['impact']['adj'] for i in hits), 1), [i.get('player') for i in hits]
 
@@ -222,6 +257,9 @@ def if_out(sport, gid, team, wire_items=None):
                             'pts': qpts or float(vals[grp]),
                             'basis': 'our proposed backup-QB adjustment' if qpts else
                                      'typical market move for a missing starter at this position (a floor)'})
+    elif sport in LEAN:
+        out = [{'player': x['player'], 'pos': None, 'status': x['status'], 'pts': x['pts'], 'basis': 'our player value'}
+               for x in _pf(sport, team).get('maybe') or []]
     elif sport == 'cbb':
         for it in (wire_items or {}).get(team) or []:
             imp = it.get('impact') or {}
@@ -616,6 +654,10 @@ def write_candidates(sport, games, wire_path=None, wire=None, sharp=None):
         if recent:      # who played in the last games vs who is healthy now (research only)
             rec['recent_games'] = {nm: _compact_recent(recent.get(t) or [])
                                    for t, nm in ((g['home'], g['home_name']), (g['away'], g['away_name']))}
+        if sport in LEAN:
+            rec.pop('we_like')      # a gap here is something to explain, never a side
+            rec['what_changed'] = {nm: {k: v for k, v in _pf(sport, t).items() if (flag or k != 'recent_games') and (k != 'played_yesterday' or _today_game(g['gid']))}
+                                   for t, nm in ((g['home'], g['home_name']), (g['away'], g['away_name']))}
         rc = {nm: rating_change(sport, t) for t, nm in ((g['home'], g['home_name']), (g['away'], g['away_name']))}
         rc = {nm: v for nm, v in rc.items() if v}
         if rc:      # so a note can say 'our Chargers rating fell 2.2 pts after the 35-10 loss' (Dylan, 2026-11-30)
@@ -628,6 +670,8 @@ def write_candidates(sport, games, wire_path=None, wire=None, sharp=None):
             rec['injury_pts'] = {g['home_name']: pts[g['home']], g['away_name']: pts[g['away']]}
             rec['injured_counted'] = {g['home_name']: ip[g['home']][1], g['away_name']: ip[g['away']][1]}
             rec['gap_after_injuries'] = _r(sport, gap - pts[g['home']] + pts[g['away']])
+        if sport in LEAN and any(lineup_net(sport, g['gid'], t) for t in (g['home'], g['away'])):      # absences and returns
+            rec['gap_after_injuries'] = _r(sport, gap - lineup_net(sport, g['gid'], g['home']) + lineup_net(sport, g['gid'], g['away']))
         if g.get('qb'):      # NFL: who our line assumes at QB (2026-11-30: a note missed that our SF -4 had Mac Jones in it)
             q = {}
             for t, nm in ((g['home'], g['home_name']), (g['away'], g['away_name'])):
@@ -655,6 +699,13 @@ def write_candidates(sport, games, wire_path=None, wire=None, sharp=None):
                 extra['player_values'] = json.load(open('nfl_player_values.json', encoding='utf-8'))
             except (OSError, ValueError):
                 pass
+        if sport in LEAN:         # fact-check here: the licensed score feeds exist only in the build (note_audit.py)
+            try:
+                import note_audit
+                extra['audit'] = note_audit.audit(sport, datetime.now(timezone.utc))
+                print(f"  Research notes fact-check: {len(extra['audit'])} flagged")
+            except Exception as e:
+                print(f'  ! {sport.upper()} note fact-check failed: {type(e).__name__} {e}')
         json.dump({'sport': sport, 'generated': datetime.now(timezone.utc).isoformat(timespec='seconds'), **extra,
                    'gap_min': GAP_MIN[sport], 'swing_min': SWING[sport], 'watch_teams': teams,
                    'swings_to_explain': [{'gid': g, 'team': next(r[side] for r in out if r['gid'] == g)} for g, side in swings],
@@ -673,8 +724,8 @@ _NOTES = {}
 
 # 'Explained' means little is left (Dylan, 2026-12-06 audit: North Texas @ UTSA was 'explained' with ~2 of 5.7 pts
 # unaccounted for). A note marked explained whose gap_left is above this shows as 'partly' everywhere: card, Full
-# details, and the strategy hold. Point sports only; NHL / EPL gaps are in goals.
-EXPLAINED_MAX = {'nfl': 1.0, 'cfb': 1.0, 'cbb': 1.0, 'nba': 1.0}
+# details, and the strategy hold. Point sports and NHL (in goals).
+EXPLAINED_MAX = {'nfl': 1.0, 'cfb': 1.0, 'cbb': 1.0, 'nba': 1.0, 'nhl': 0.1}
 
 
 def _left(n):
@@ -708,9 +759,10 @@ _LEFT = re.compile(r'(\d+(?:\.\d+)?\s*(?:pts?|points?))\s+left\b(?!\s+over)')
 # A clause that restates a line (Dylan, 2026-12-06: 'drop the line from notes'; the card shows our line, the market and
 # the edge live right above, and a note's copy goes stale): 'The market has the Bills −8.5', 'our line has about −4',
 # 'Our line matches the market's 49ers −6.5', 'the market by 5.5', 'line rose from −4.5 to −6.5'.
-_LINE_NUM = re.compile(r"(?:(?<![\w-])[−-]\s?\d|\bby \d|pick'?em|\b\d+\.5\b|\bfrom \d)", re.I)
+_LINE_NUM = re.compile(r"(?:(?<![\w-])[−-]\s?\d|\bby \d|pick'?em|\b\d+\.5\b|\bfrom \d|\d%)", re.I)
 _LINE_WHO = re.compile(r"\b(?:the market|market's|our (?:line|model|number)|line (?:rose|fell|moved))\b", re.I)
-_GAP_SIZE = [(re.compile(r"(\d) of (?:the|our) \d+(?:\.\d+)? pts\b", re.I), r'\1 pts'),      # 'covers 2.5 of the 3.4 pts'
+_GAP_SIZE = [(re.compile(r"\bthe \d*\.?\d+[- ]goals? gap", re.I), 'the gap'),
+             (re.compile(r"(\d) of (?:the|our) \d+(?:\.\d+)? pts\b", re.I), r'\1 pts'),      # 'covers 2.5 of the 3.4 pts'
              (re.compile(r"\s+of (?:the|our) \d+(?:\.\d+)?[- ]pts?(?: gap)?", re.I), ''),        # '~5 pts of the 6.9-pt gap'
              (re.compile(r"\s+(?:of )?the \d+(?:\.\d+)?[- ]pts? gap(?= (?:are|is|unaccounted)\b)", re.I), ''),
              (re.compile(r"\bthe \d+(?:\.\d+)?[- ]pts? gap", re.I), 'the gap')]                  # 'covers the 2.7-pt gap'
@@ -739,7 +791,7 @@ def reword(why):
 VERDICT_LABEL = {'explained': 'Explained', 'partly': 'Partly', 'unexplained': 'Unexplained'}
 
 
-def blurb(sport, gid, ours, market, completed=False):
+def blurb(sport, gid, ours, market, completed=False, names={}):
     """
     The Research Assistant's one-line answer for the front of a pop-up game card (Dylan, 2026-11-30): verdict and why.
     Shown when the game has a researched note, or 'Not researched yet' when the gap is GAP_MIN+ and nothing is in yet.
@@ -760,7 +812,10 @@ def blurb(sport, gid, ours, market, completed=False):
     if not (v in VERDICT_LABEL and why):
         if not big:
             return ''
-        why = ('Not researched yet: the Research Assistant looks into gaps like this on game day.' if sport in LEAN else
+        ha = str(gid).split('_')        # NBA / NHL ids: YYYYMMDD_AWAY_HOME
+        known = changed_bits(sport, [(t, names.get(t, t)) for t in ha[1:3]], gid) if sport in LEAN and len(ha) == 3 else []
+        why = ('Not researched yet: the Research Assistant looks into gaps like this on game day.'
+               + (f' What we can see so far: {"; ".join(known[:2])}.' if known else '') if sport in LEAN else
                'Not researched yet: our line is well off the market; the Research Assistant checks it on its next run.')
     return (f'<div class="gra"><div class="grh">{theme.k("Research Assistant")}</div>{theme.esc(why)}</div>')
 
@@ -876,7 +931,7 @@ def pinnacle_text(sport, pf, home_name=None, away_name=None):
     mv = pf['spread_move']
     if not mv:
         return 'Pinnacle: no move since first seen' if pf['first'].get('seen') != pf['now'].get('as_of') else ''
-    side = 'toward us' if pf.get('toward_us') else 'away from us' if 'toward_us' in pf else (
+    side = (('toward' if pf['toward_us'] else 'away from') + ' our number') if sport in LEAN and 'toward_us' in pf else 'toward us' if pf.get('toward_us') else 'away from us' if 'toward_us' in pf else (
         f'toward {home_name if mv > 0 else away_name}' if home_name else '')
     when = ''
     ch = [c for c in pf.get('changes') or [] if 'spread_home' in c]
@@ -921,8 +976,9 @@ def numbers_line(sport, num, auto, ours, sharp, home_name, away_name):
         parts.append(f'≈{_num_text(sport, num["gap_left"])} {_u(sport)} unaccounted for')
     elif auto.get('gap_after') is not None:
         ga, g0 = auto['gap_after'], auto.get('gap') or 0
-        parts.append('injuries more than cover the gap' if ga * g0 < 0 else
-                     f'gap after injuries ≈{_num_text(sport, ga)} {_u(sport)}')
+        what = 'lineup changes' if sport in LEAN else 'injuries'
+        parts.append(f'{what} more than cover the gap' if ga * g0 < 0 else
+                     f'gap after {what} ≈{_num_text(sport, ga)} {_u(sport)}')
     return ['<b>Numbers:</b> ' + ' · '.join(parts)] if parts else []
 
 
@@ -983,14 +1039,22 @@ def card_row(sport, gid, ours, market, home, away, home_name, away_name, complet
     if big:
         bits.append('<span class="gsub">Why the market differs</span>')
         hp, ap = injury_points(sport, gid, home, wire_items)[0], injury_points(sport, gid, away, wire_items)[0]
+        hn, an = (lineup_net(sport, gid, t, wire_items) for t in (home, away)) if sport in LEAN else (hp, ap)
         auto = {'injury_pts': {home_name: hp, away_name: ap},
-                'gap_after': (gap - hp + ap) if (hp or ap) else None, 'gap': gap}
+                'gap_after': (gap - hn + an) if (hn or an) else None, 'gap': gap}
     if big and n:
         bits += standard_block(sport, n, ours, sharp, home_name, away_name, auto)
     elif big:
         bits += numbers_line(sport, {}, auto, ours, sharp, home_name, away_name)
         bits.append('<span class="hint">Not researched yet: the Research Assistant checks gaps like this '
                     + ('on game day' if sport in LEAN else 'on its next run') + '.</span>')
+    changed = changed_bits(sport, ((away, away_name), (home, home_name)), gid) if sport in LEAN else []
+    if changed:     # scripted facts on every NBA / NHL card, gap or not
+        bits.append('<span class="gsub">What changed lately</span>')
+        bits += [f'· {theme.esc(x)}.' for x in changed]
+        bits.append('<span class="hint">From our data feeds. '
+                    + ('Points are our estimate of the change from each team\'s recent games. ' if sport == 'nba' else '')
+                    + 'A gap is something to explain, not an edge.</span>')
     io = if_out_game(sport, gid, home, away, ours, wire_items)
     if io:          # what would move this line (Dylan, 2026-11-30): questionable key players, sized
         names = {home: home_name, away: away_name}
@@ -1015,6 +1079,8 @@ def card_row(sport, gid, ours, market, home, away, home_name, away_name, complet
                            'Not researched yet; usually a player returning or going out that our ratings do not see yet.'))
     if not bits:
         return ''
+    if sport in LEAN and not (n_any or {}).get('verdict'):      # only scripted facts: nobody has researched this game
+        return (f'<div class="lmove gapwhy">{theme.k("Research Assistant")}' + ''.join(f'<div>{b}</div>' for b in bits) + '</div>')
     gen = last_verified(sport, gid, (home, home_name), (away, away_name))
     bits.append(f'<span class="hint">{"Last verified " + theme.esc(when_text(gen)) if gen else "Not researched yet"}. '
                 f'AI-assisted research from the linked sources: check them before relying on it. '

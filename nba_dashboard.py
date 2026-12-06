@@ -26,6 +26,8 @@ import injury_wire as wire
 import markets as mk
 import market_rating as mr
 import nba_shadow
+import odds_api as oa
+import pro_facts
 import pro_feeds as pf
 import matchups as mu
 import nba_value_metrics as vm
@@ -215,9 +217,10 @@ def generate_html(power, metrics, days, info):
                                margin, g['market'], g['home'], g['away'], lambda t: short.get(t, t))
             # Pop-up card (same as NFL / CFB / CBB): Research Assistant and line first, the rest under Full details
             move = (gr.card_row('nba', g['game_id'], margin, g['market'], g['home'], g['away'],
-                                short.get(g['home'], g['home']), short.get(g['away'], g['away']), bool(g['score']))
+                                short.get(g['home'], g['home']), short.get(g['away'], g['away']), bool(g['score']),
+                                sharp=info['sharp'].get(frozenset((g['home'], g['away']))) if g['market'] == g['market'] else None)
                     + line_html + move)
-            blurb = gr.blurb('nba', g['game_id'], margin, g['market'], bool(g['score']))
+            blurb = gr.blurb('nba', g['game_id'], margin, g['market'], bool(g['score']), names=short)
             mprof = info['mu_prof']
             if g['home'] in mprof and g['away'] in mprof:
                 nm = lambda t: short.get(t, t)
@@ -273,7 +276,7 @@ def generate_html(power, metrics, days, info):
                                  'home_name': short.get(p['home'], p['home']), 'away_name': short.get(p['away'], p['away']),
                                  'ours': p['ours'], 'market': p['market'], 'opened': p.get('opened'),
                                  'sources': {}}
-                                for p in plog if pd.Timestamp(p['kickoff']) > now])   # Research Assistant (refresh_gap_research.md)
+                                for p in plog if pd.Timestamp(p['kickoff']) > now], wire=info['wire']['items'], sharp=info['sharp'])   # Research Assistant (refresh_gap_research.md)
     featured_html = fx.tab(''.join(features), ('Game of the Day', 'The best matchup on the board by our power ratings'),
                            'No games left to play in the next two days.', gaps=True)
     games_html = (
@@ -372,6 +375,7 @@ def main():
     wire.write_candidates('nba', cands)
     wire_data = wire.load_wire('nba', day_key, cands)
     print(f"  Injury Wire: {sum(len(v) for v in wire_data['items'].values())} items ({wire_data['mode']}).")
+    gr.PRO_FACTS['nba'] = pro_facts.nba(mkt_line, players, done, dict(zip(tm['abbr'], tm['name'])), dict(zip(tm['abbr'], tm['short'])))
     units = mu.basketball_units(box) if not box.empty else pd.DataFrame()
     w = pd.concat([pd.DataFrame({'t': done['home'], 'w': done['result'] > 0}), pd.DataFrame({'t': done['away'], 'w': done['result'] < 0})])
     recs = {t: f'{int(x.sum())}-{int((~x).sum())}' for t, x in w.groupby('t')['w']}
@@ -385,6 +389,7 @@ def main():
         print(f'  ! futures failed: {e}')
         futures_html = '<p class="hint">Futures are unavailable right now.</p>'
     generate_html(power, metrics, days, {
+        'sharp': oa.sharp_lines(oa.load('nba'), lambda n: mr._abbr('nba', n)),
         'futures': futures_html, 'history': ex.snapshot_ratings('nba', rating), 'freshness': freshness, 'wire': wire_data,
         'inj_cards': {t: d.get('card', []) for t, d in cands.get('teams', {}).items()}, 'records': recs, 'results': (box, spreads),
         'mu_units': units, 'mu_games': mu.cover_log_box(box, spreads) if not box.empty else {},
