@@ -266,7 +266,8 @@ def health_lines(now=None):
         if (now.date() - last.max().date()).days > 3:
             continue                                            # whole sport idle (offseason)
         for src, dt in last.items():
-            if (now.date() - dt.date()).days > 2:
+            if 2 < (now.date() - dt.date()).days <= 10:          # older than 10 days = retired source (e.g. NFL/CFB
+                                                                    # blends replaced by our own models 2026-11-24)
                 warns.append(f'{NAMES[sport]}: rating source "{src}" hasn\'t updated since {dt.date()}.')
     return lines, warns
 
