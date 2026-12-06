@@ -345,15 +345,19 @@ def generate_html(power, metrics, days, info):
         for g in games:
             h_r, a_r = rating.get(g['home'], np.nan), rating.get(g['away'], np.nan)
             margin = SCALE * (h_r - a_r) + (g['hfa'])
+            pre = ex.pregame_line('nba', g['game_id'], g['home'], g['away']) if g['score'] else None
+            if pre is not None:     # finished game: our line as logged before tip-off, not one rebuilt from post-game ratings
+                margin = pre
             pm = theme.round_half(margin)
             proj = '—' if pd.isna(pm) else _line_text(short[g['home']] if pm >= 0 else short[g['away']], abs(pm))
-            mkt = '—' if pd.isna(g['market']) else _line_text(short[g['home']] if g['market'] >= 0 else short[g['away']],
-                                                                abs(g['market']))
+            mkt = (('Not posted yet' if not g['score'] else '—') if pd.isna(g['market'])   # same wording as NFL / CFB / CBB
+                   else _line_text(short[g['home']] if g['market'] >= 0 else short[g['away']], abs(g['market'])))
             side = lambda t, rt: {'name': full.get(t, t), 'logo': logo(t), 'rating': rt, 'sd': sd, 'key': t,
                                   'signal': _pill(comp.get(t), gp.get(t, 0)), 'color': color.get(t, '')}
             when = g['kick'].strftime('%I:%M %p').lstrip('0') + ' ET'
-            move = ex.line_move(info['opened'].get(g['game_id']), g['market'], pm, short[g['home']], short[g['away']],
-                                'First seen')
+            line_html = ex.line_move(info['opened'].get(g['game_id']), g['market'], pm, short[g['home']], short[g['away']],
+                                     'First seen')
+            move = ''
             nh = None if g['score'] else gr.lean_hold('nba', g['game_id'], g['home'], g['away'], short[g['home']],
                                                       short[g['away']], {})
             # the Best spots entry first, so the card can show its Fair Line Value line in a Strategies row
@@ -384,8 +388,11 @@ def generate_html(power, metrics, days, info):
                                    + tot.card_row('nba', info['total_fn'](g['home'], g['away'], g['neutral'])
                                                   if info.get('total_fn') else np.nan, g.get('total'))),
                                note='' if g['score'] else ex.NO_EDGE)
-            move += gr.card_row('nba', g['game_id'], margin, g['market'], g['home'], g['away'],
+            # Pop-up card (same as NFL / CFB / CBB): Research Assistant and line first, the rest under Full details
+            move = (gr.card_row('nba', g['game_id'], margin, g['market'], g['home'], g['away'],
                                 short.get(g['home'], g['home']), short.get(g['away'], g['away']), bool(g['score']))
+                    + line_html + move)
+            blurb = gr.blurb('nba', g['game_id'], margin, g['market'], bool(g['score']))
             mprof = info['mu_prof']
             if g['home'] in mprof and g['away'] in mprof:
                 nm = lambda t: short.get(t, t)
@@ -399,7 +406,7 @@ def generate_html(power, metrics, days, info):
             card = theme.game_card(when, venue, side(g['away'], a_r), side(g['home'], h_r),
                                    proj, mkt, g['score'],
                                    theme.edge_text(pm, g['market'], short[g['home']], short[g['away']]), move=move,
-                                   gid=g['game_id'])
+                                   gid=g['game_id'], popup=True, blurb=blurb, facts=line_html)
             cards += card
             reasons = info['featured'].get(g['game_id'])
             if reasons:
