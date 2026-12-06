@@ -1,6 +1,145 @@
 {
  "sport": "nhl",
- "generated": "2026-12-06T16:00:00-05:00",
- "teams": {},
- "games": {}
+ "generated": "2026-12-06T17:08:00-05:00",
+ "teams": {
+  "Predators": {
+   "checked": "2026-12-06T17:08:00-05:00",
+   "tonight": {
+    "gid": "20261206_NSH_STL",
+    "text": "Justus Annunen is the confirmed starter in goal; Juuse Saros played yesterday. Only Niederreiter (day-to-day) is listed.",
+    "source": "Daily Faceoff / CBS Sports",
+    "url": "https://www.dailyfaceoff.com/starting-goalies",
+    "date": "2026-12-06",
+    "new": "Backup Annunen starts (Saros played yesterday)"
+   },
+   "watch": []
+  },
+  "Blues": {
+   "checked": "2026-12-06T17:08:00-05:00",
+   "tonight": {
+    "gid": "20261206_NSH_STL",
+    "text": "Jordan Binnington is the confirmed starter. Buchnevich, Dube, Tucker and Krug are out.",
+    "source": "Daily Faceoff / CBS Sports",
+    "url": "https://www.dailyfaceoff.com/starting-goalies",
+    "date": "2026-12-06"
+   },
+   "watch": []
+  },
+  "Oilers": {
+   "checked": "2026-12-06T17:08:00-05:00",
+   "tonight": {
+    "gid": "20261206_EDM_CHI",
+    "text": "Devon Levi is the confirmed starter. Hyman, Regula, Hallander, Janmark and goalie Andersen are on the injury list.",
+    "source": "Daily Faceoff / CBS Sports",
+    "url": "https://www.dailyfaceoff.com/starting-goalies",
+    "date": "2026-12-06"
+   },
+   "watch": []
+  },
+  "Blackhawks": {
+   "checked": "2026-12-06T17:08:00-05:00",
+   "tonight": {
+    "gid": "20261206_EDM_CHI",
+    "text": "Spencer Knight is the likely starter. Kane, Byram, Korchinski, Greene and Bedard are out.",
+    "source": "Daily Faceoff / CBS Sports",
+    "url": "https://www.dailyfaceoff.com/starting-goalies",
+    "date": "2026-12-06"
+   },
+   "watch": []
+  },
+  "Senators": {
+   "checked": "2026-12-06T17:08:00-05:00",
+   "tonight": {
+    "gid": "20261206_OTT_MTL",
+    "text": "Samuel Ersson is the likely starter (not Ullmark, who has started most games); Foegele and Eklund are out.",
+    "source": "Daily Faceoff / CBS Sports",
+    "url": "https://www.dailyfaceoff.com/starting-goalies",
+    "date": "2026-12-06",
+    "new": "Backup Ersson likely in goal"
+   },
+   "watch": []
+  },
+  "Canadiens": {
+   "checked": "2026-12-06T17:08:00-05:00",
+   "tonight": {
+    "gid": "20261206_OTT_MTL",
+    "text": "Jakub Dobes is the confirmed starter; Guhle, Matheson and Kreider are out.",
+    "source": "Daily Faceoff / CBS Sports",
+    "url": "https://www.dailyfaceoff.com/starting-goalies",
+    "date": "2026-12-06",
+    "new": "Dobes starts over regular Fowler"
+   },
+   "watch": []
+  },
+  "Jets": {
+   "checked": "2026-12-06T17:08:00-05:00",
+   "tonight": {
+    "gid": "20261206_WPG_ANA",
+    "text": "Stuart Skinner is the expected but unconfirmed starter, on the second night of a back-to-back. Injury list not confirmed.",
+    "source": "Daily Faceoff / CBS Sports",
+    "url": "https://www.dailyfaceoff.com/starting-goalies",
+    "date": "2026-12-06",
+    "new": "Second game in two nights"
+   },
+   "watch": []
+  },
+  "Ducks": {
+   "checked": "2026-12-06T17:08:00-05:00",
+   "tonight": {
+    "gid": "20261206_WPG_ANA",
+    "text": "Lukas Dostal is the expected but unconfirmed starter. Injury list not confirmed.",
+    "source": "Daily Faceoff / CBS Sports",
+    "url": "https://www.dailyfaceoff.com/starting-goalies",
+    "date": "2026-12-06"
+   },
+   "watch": []
+  },
+  "Sabres": {
+   "checked": "2026-12-06T17:08:00-05:00",
+   "tonight": {
+    "gid": "20261206_BUF_SEA",
+    "text": "Ukko-Pekka Luukkonen is the expected but unconfirmed starter. Injury list not confirmed.",
+    "source": "Daily Faceoff / CBS Sports",
+    "url": "https://www.dailyfaceoff.com/starting-goalies",
+    "date": "2026-12-06"
+   },
+   "watch": []
+  },
+  "Kraken": {
+   "checked": "2026-12-06T17:08:00-05:00",
+   "tonight": {
+    "gid": "20261206_BUF_SEA",
+    "text": "Joey Daccord is the expected but unconfirmed starter; Grubauer is out, McCann and Catton are out.",
+    "source": "Daily Faceoff / CBS Sports",
+    "url": "https://www.dailyfaceoff.com/starting-goalies",
+    "date": "2026-12-06"
+   },
+   "watch": []
+  }
+ },
+ "games": {
+  "20261206_WPG_ANA": {
+   "checked": "2026-12-06T17:08:00-05:00",
+   "verdict": "unexplained",
+   "why": "No lineup or goalie news found that explains the gap; both starters are expected and unconfirmed.",
+   "numbers": {
+    "gap_left": 0.2
+   },
+   "sources": [
+    {
+     "source": "Daily Faceoff starting goalies",
+     "url": "https://www.dailyfaceoff.com/starting-goalies",
+     "date": "2026-12-06"
+    }
+   ],
+   "reasons": [
+    {
+     "text": "Both teams' usual goalies (Skinner, Dostal) are expected; Winnipeg is on the second night of a back-to-back, which our line does not include.",
+     "source": "Daily Faceoff",
+     "url": "https://www.dailyfaceoff.com/starting-goalies",
+     "date": "2026-12-06"
+    }
+   ]
+  }
+ }
 }
