@@ -34,6 +34,8 @@ jobs:
       TZ: America/New_York            # "today", kickoff weeks and "Updated" times are Eastern
       CFBD_API_KEY: ${{ secrets.CFBD_API_KEY }}
       ODDS_API_KEY: ${{ secrets.ODDS_API_KEY }}
+      PUCKAPI_API_KEY: ${{ secrets.PUCKAPI_API_KEY }}            # NHL / NBA free feeds (pro_feeds.py)
+      BALLDONTLIE_API_KEY: ${{ secrets.BALLDONTLIE_API_KEY }}
     steps:
       # Always build from the latest main (not the commit that triggered the run), so overlapping runs
       # don't start from an older copy of the history files.

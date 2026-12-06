@@ -5,7 +5,7 @@ Dylan Kelly
 
   1. Power Ratings  — Sagarin + our expected-goals model, in goals per game vs. an average team
   2. Game of the Day
-  3. Value Metrics  — standings points vs. what expected goals and goal differential support; PDO;
+  3. Value Metrics  — standings points vs. what expected goals and goal differential support;
                       one-goal and OT/SO records; every goalie's goals saved above expected
   4. Games          — our win probability and fair moneyline (probable starting goalies included), the
                       market moneyline (no-vig) and total, the edge in win-probability points, and how
@@ -39,6 +39,7 @@ import gap_research as gr
 import injury_wire as wire
 import markets as mk
 import market_rating as mr
+import pro_feeds as pf
 import nhl_model as m
 import nhl_value_metrics as vm
 
@@ -58,8 +59,7 @@ SCALE = ex.calibrated_value('nhl', 'scale', 1.0)      # weekly-tuned rating stre
 m.TIE_BOOST = ex.calibrated_value('nhl', 'tie_boost', m.TIE_BOOST)   # weekly-tuned overtime adjustment
 CONF_SCALE      = 0.1      # confidence thresholds: sources within 0.2 goals = High, 0.4+ apart = Low
 NEWS_PCT        = 6.0      # a moneyline move of 6+ win-probability points usually means news (often the goalie)
-EDGE_MIN_PCT    = 1.5
-EDGE_STRONG_PCT = 5.0
+GOALIE_AWAY_DAYS = 21      # a goalie who hasn't played in this long is left out of the Goalies row
 GAME_DAYS       = 3
 LOOKAHEAD_DAYS  = 8
 
@@ -172,41 +172,27 @@ def upcoming_games():
     return days
 
 
-def project(g, rating, rates, lg, goalies, baseline):
+def project(g, rating, lg, goalies, baseline):
     """
-    Our projection for one game: home margin and total in goals, home win probability, and the goalie
-    pieces behind it. Adds keys to g.
+    Our projection for one game: home margin in goals, home win probability, and the win probability with each
+    of a team's two usual goalies (swing). Adds keys to g.
     """
-    k = lg['goals'] / lg['xg'] if lg.get('xg') else 1.0
-    r = rates.set_index('abbr') if not rates.empty else pd.DataFrame()
     hfa = 0.0 if g['neutral'] else HFA_GOALS
-    gl = {}
-    for ha in ('home', 'away'):
-        team = g[ha]
-        name, status = g[f'{ha}_goalie']
-        row = m.goalie_for(goalies, team, name) if name else None
-        base = baseline.get(team, 0.0)
-        val = float(row['value']) if row is not None else base
-        backup = m.backup_for(goalies, team, row['key']) if row is not None else None
-        gl[ha] = {'name': name, 'status': status, 'value': val, 'adj': val - base,
-                  'backup': (backup['name'], float(backup['value'])) if backup is not None else None}
-    adj = gl['home']['adj'] - gl['away']['adj']
-    margin = SCALE * (rating.get(g['home'], np.nan) - rating.get(g['away'], np.nan) + adj) + hfa
-    if g['home'] in r.index and g['away'] in r.index:
-        lh = (r.at[g['home'], 'xgf'] + r.at[g['away'], 'xga'] - lg['xg']) * k - gl['away']['value']
-        la = (r.at[g['away'], 'xgf'] + r.at[g['home'], 'xga'] - lg['xg']) * k - gl['home']['value']
-        total = float(lh + la)
-    else:
-        total = 2 * lg.get('goals', 3.1)
+    margin = SCALE * (rating.get(g['home'], np.nan) - rating.get(g['away'], np.nan)) + hfa      # usual goaltending on both sides
+    total = float(g['total'] or 2 * lg.get('goals', 3.1))
     p = m.prob_from_margin(margin, total) if margin == margin else np.nan
     swing = {}
     for ha, sign in (('home', 1), ('away', -1)):
-        b = gl[ha]['backup']
-        if b and gl[ha]['name']:
-            alt = margin + sign * (b[1] - gl[ha]['value'])
-            swing[ha] = (b[0], m.prob_from_margin(alt, total))
+        t = goalies[(goalies['abbr'] == g[ha]) & (goalies['starts'] >= m.MIN_GOALIE_GP)]
+        if 'rest' in t:
+            t = t[~(t['rest'] > GOALIE_AWAY_DAYS)]             # hurt, sent down or traded
+        t = t.sort_values('starts', ascending=False).head(2)
+        if margin == margin and len(t) == 2:
+            probs = [(n, m.prob_from_margin(margin + sign * (v - baseline.get(g[ha], 0.0)), total))
+                     for n, v in zip(t['name'], t['value'])]
+            swing[ha] = [(n, x if ha == 'home' else 1 - x) for n, x in probs]
     mkt_total = g['total'] or total
-    g.update(margin=margin, total_ours=total, p=p, goalies=gl, goalie_adj=adj, swing=swing,
+    g.update(margin=margin, total_ours=total, p=p, swing=swing,
              mkt_margin=m.margin_from_prob(g['p_mkt'], mkt_total) if g['p_mkt'] else np.nan,
              open_margin=m.margin_from_prob(g['p_open'], mkt_total) if g['p_open'] else np.nan)
     return g
@@ -268,27 +254,13 @@ def _side_text(team, p):
 
 
 def _goalie_row(g, short):
-    gl = g['goalies']
+    """Win probability with each of the team's goalies: starters are often not known ahead of time, so show both."""
     bits = []
     for ha in ('away', 'home'):
-        x = gl[ha]
-        if not x['name']:
-            bits.append(f'{theme.esc(short(g[ha]))}: not announced')
-            continue
-        st = f' <span class="muted">({theme.esc(x["status"].lower())})</span>' if x['status'] else ''
-        bits.append(f'{theme.esc(x["name"])}{st} <span class="num {"pos" if x["adj"] > 0.02 else "neg" if x["adj"] < -0.02 else "muted"}">'
-                    f'{x["adj"]:+.2f}</span>')
-    row = f'<div class="lmove">{theme.k("Goalies")}{" · ".join(bits)}</div>'
-    sw = []
-    for ha in ('away', 'home'):
-        if ha in g['swing'] and g['p'] == g['p']:
-            name, p_alt = g['swing'][ha]
-            p_team = g['p'] if ha == 'home' else 1 - g['p']
-            p_alt_team = p_alt if ha == 'home' else 1 - p_alt
-            sw.append(f'if {theme.esc(name)} starts for {theme.esc(short(g[ha]))}: {_pct(p_team)} → <b>{_pct(p_alt_team)}</b>')
-    if sw:
-        row += f'<div class="lmove">{theme.k("Backup swing")}{" · ".join(sw)}</div>'
-    return row
+        opts = g['swing'].get(ha) or []
+        if opts:
+            bits.append(f'{theme.esc(short(g[ha]))} ' + ', '.join(f'<b>{_pct(p)}</b> with {theme.esc(n)}' for n, p in opts))
+    return f'<div class="lmove">{theme.k("Goalies")}{" · ".join(bits)}</div>' if bits else ''
 
 
 def _move_row(g, short):
@@ -307,45 +279,9 @@ def _move_row(g, short):
     return f'<div class="lmove">{theme.k("Line")}{txt}{news}</div>'
 
 
-def _edge_html(g, short):
-    if g['p'] != g['p'] or not g['p_mkt']:
-        return '—', None, None
-    e = 100 * (g['p'] - g['p_mkt'])
-    if abs(e) < EDGE_MIN_PCT:
-        return '<span class="edge none">Even</span>', None, 0.0
-    team = g['home'] if e > 0 else g['away']
-    cls = 'edge strong' if abs(e) >= EDGE_STRONG_PCT else 'edge'
-    return f'<span class="{cls}">{theme.esc(short(team))} +{abs(e):.1f}%</span>', team, abs(e)
-
-
-def _preview(g, short, full, rank, sig):
-    """Analyst-style write-up for a featured game: where our number leans, the case against, what to check."""
-    a, h = short(g['away']), short(g['home'])
-    out = []
-    if g['p'] == g['p']:
-        fav, p = (h, g['p']) if g['p'] >= 0.5 else (a, 1 - g['p'])
-        out.append(f'Our numbers make the {fav} a {_pct(p)} favorite (fair price {m.fair_odds(p)}), '
-                   f'with {g["total_ours"]:.1f} goals expected.')
-    if g['p_mkt'] and g['p'] == g['p']:
-        e = 100 * (g['p'] - g['p_mkt'])
-        lean = h if e > 0 else a
-        if abs(e) >= EDGE_MIN_PCT:
-            out.append(f'The market is at {_pct(g["p_mkt"])} for the {h}, so our lean is the {lean} by {abs(e):.1f} '
-                       f'win-probability points. A lean, not a pick.')
-        else:
-            out.append(f'The market ({_pct(g["p_mkt"])} for the {h}) is right where we are: no real edge.')
-    gl = g['goalies']
-    gtxt = [f'{x["name"]} ({x["status"].lower() or "probable"}, {x["adj"]:+.2f} goals vs. the {short(g[ha])}\' usual)'
-            for ha, x in (('away', gl['away']), ('home', gl['home'])) if x['name']]
-    if gtxt:
-        out.append('In net: ' + ' vs. '.join(gtxt) + '. If either goalie changes, the number moves (see Backup swing).')
-    for t in (g['away'], g['home']):
-        s, v = sig.get(t, ('', None))
-        if s:
-            out.append(f'The {short(t)} are a {s} on our value metrics ({v:+.1f} points vs. what their play supports), '
-                       f'which {"argues for" if s == "BUY" else "cuts against"} them.')
-    out.append('Check before the game: the confirmed starting goalies and the morning injury news.')
-    return ''.join(f'<p>{theme.esc(x)}</p>' for x in out)
+def _gap(g):
+    """Our home win probability minus the market's, in points (NaN when either is missing)."""
+    return 100 * (g['p'] - g['p_mkt']) if g['p_mkt'] and g['p'] == g['p'] else np.nan
 
 
 def generate_html(power, metrics, days, info):
@@ -403,14 +339,9 @@ def generate_html(power, metrics, days, info):
         + theme.table('power-table', [('#', ''), ('Team', 'l'), ('Record', ''), ('Rating', ''), ('Goaltending', 'opt'),
                                       ('Trade Signal', '')], rows)
         + theme.method_note(
-            f'<b>Rating</b> is goals per game better (+) or worse (−) than an average NHL team with its usual goalies; '
-            f'the gap between two teams plus {HFA_GOALS:g} goals of home ice is the projected margin. Sources: Sagarin\'s '
-            f'NHL rating and our <b>expected-goals model</b>: score-and-venue-adjusted expected goals for minus against per '
-            f'game (MoneyPuck), pulled toward average early in the season ({m.TEAM_PRIOR_GP} games\' worth of prior), '
-            f'scaled to actual scoring, plus the team\'s goaltending. <b>Goaltending</b> is the team\'s usual goalies\' '
-            f'goals saved above expected per game (shrunk heavily: goalie numbers are noisy). Each source is centered and '
-            f'rescaled to a common SD of {s["target_sd"]:.2f} goals, then blended. Raw scales: {stats_txt}. Unmatched '
-            f'names: {theme.esc(unmatched)}. Records are W-L-OTL.'))
+            mr.METHOD + f'<b>Rating</b> is goals per game better (+) or worse (−) than an average NHL team; the gap between two '
+            f'teams plus {HFA_GOALS:g} goals of home ice is the projected margin. <b>Goaltending</b> is the team\'s usual '
+            f'goalies\' goals saved above expected per game (shrunk heavily: goalie numbers are noisy). Records are W-L-OTL.'))
 
     # --- Value tab ---
     if metrics.empty:
@@ -425,7 +356,6 @@ def generate_html(power, metrics, days, info):
                      f'{theme.num_td(r.xG_Pts, "{:.1f}", "muted")}{theme.diff_td(r.xG_Diff, 1.0)}'
                      f'{theme.num_td(r.GD_Pts, "{:.1f}", "muted")}{theme.diff_td(r.GD_Diff, 1.0)}'
                      f'<td class="num" data-v="{r.GD}">{r.GD:+d}</td>{theme.num_td(r.xGD, "{:+.1f}", "num muted")}'
-                     f'<td class="num {"neg" if r.PDO >= 102 else "pos" if r.PDO <= 98 else ""}" data-v="{r.PDO}">{r.PDO:.1f}</td>'
                      f'<td data-v="{r.One_W - r.One_L}">{one}</td><td data-v="{r.OT_W - r.OT_L}">{ot}</td>'
                      f'{theme.diff_td(r.Composite, 1.0)}<td>{pill(r.Team)}</td></tr>')
         g_rows = ''
@@ -440,13 +370,13 @@ def generate_html(power, metrics, days, info):
             f'{theme.filter_bar("value-div", "value-table", "Conference", group_opts, "Negative = unlucky (buy side)")}</div>'
             + theme.table('value-table', [('Team', 'l'), ('G', 'opt'), ('W-L-OTL', ''), ('Pts', 'opt'), ('xG Pts', 'opt'),
                                           ('Pts − xG Pts', ''), ('Goal Pts', 'opt'), ('Pts − Goal Pts', 'opt'), ('GD', 'opt'),
-                                          ('xGD', 'opt'), ('PDO', 'opt'), ('1-goal', 'opt'), ('OT/SO', 'opt'), ('Composite', ''),
+                                          ('xGD', 'opt'), ('1-goal', 'opt'), ('OT/SO', 'opt'), ('Composite', ''),
                                           ('Trade Signal', '')], rows)
             + theme.method_note(
                 f'All in standings points. <b>xG Pts</b>: the points a team\'s expected-goal differential supports '
                 f'(about {vm.PTS_PER_GOAL:g} points per goal of differential). <b>Goal Pts</b>: the same from actual goal '
-                f'differential, so running ahead of it means close-game, overtime and shootout luck. <b>PDO</b>: shooting % '
-                f'plus save % (×100); it drifts back toward 100, so 102+ is running hot (red) and 98− cold (green). '
+                f'differential, so running ahead of it means close-game, overtime and shootout luck. '
+                f'Expected goals are at 5-on-5 only, so a great or poor power play can look like luck here. '
                 f'<b>1-goal</b> is regulation one-goal games; <b>OT/SO</b> overtime and shootout games: both close to coin '
                 f'flips. Composite = average of the two points gaps. One caution: a great goalie also shows up as "luck" '
                 f'against expected goals, so check the goalie table below before calling a team lucky. BUY/SELL '
@@ -471,41 +401,35 @@ def generate_html(power, metrics, days, info):
             pm = g['p_mkt']
             mkt = (_side_text(short(g['home']) if pm >= 0.5 else short(g['away']), pm if pm >= 0.5 else 1 - pm)
                    if pm else 'Not posted yet' if not g['score'] else '—')     # same wording as NFL / CFB / CBB
-            # total line in 'Our pricing' (totals.py goals model, fair total, only when notable)
-            tot = '' if g['score'] or not info.get('total_fn') else tt.card_row(
-                'nhl', info['total_fn'](g['home'], g['away'], g['neutral']), g['total'] or np.nan)
-            edge, edge_team, edge_pct = _edge_html(g, short)
             hfa_g = 0.0 if g['neutral'] else HFA_GOALS
-            why = ex.why_row([('Ratings', g['margin'] - hfa_g - SCALE * g['goalie_adj']), ('Goalies', SCALE * g['goalie_adj']),
-                              ('Home ice', hfa_g)], g['margin'], np.nan, g['home'], g['away'], short, unit=' goals', digits=2,
-                             lead=('' if g['score'] else val.ml_line('nhl', g['p'], g['p_mkt'], g.get('home_ml'), g.get('away_ml'),
-                                                                      g['home'], g['away'], short)) + tot)
+            why = ex.why_row([('Ratings', g['margin'] - hfa_g), ('Home ice', hfa_g)], g['margin'], np.nan, g['home'], g['away'],
+                             short, unit=' goals', digits=2)
             line_html, goalie_html = _move_row(g, short), _goalie_row(g, short)
             # Pop-up card (same as NFL / CFB / CBB): Research Assistant, line and goalies first, the rest under Full details
             move = (gr.card_row('nhl', g['game_id'], g['margin'], g['mkt_margin'], g['home'], g['away'],
                                 short(g['home']), short(g['away']), bool(g['score']))
                     + line_html + goalie_html + why
-                    + ex.rating_confidence(by_src.get(g['home'], {}), by_src.get(g['away'], {}), hfa_g, scale=CONF_SCALE)
                     + (ex.injury_card_row(info.get('inj_cards'), g['away'], g['home'], short, sport='nhl') if not g['score'] else ''))
             blurb = gr.blurb('nhl', g['game_id'], g['margin'], g['mkt_margin'], bool(g['score']))
             texts[g['game_id']] = (proj, mkt)
             side = lambda t: {'name': full.get(t, t), 'logo': logo(t), 'rating': info['rating'].get(t, np.nan), 'sd': sd,
                               'key': t, 'signal': pill(t), 'color': color.get(t, ''), 'fmt': G2}
             card = theme.game_card(g['kick'].strftime('%I:%M %p').lstrip('0') + ' ET', 'Neutral site' if g['neutral'] else '',
-                                   side(g['away']), side(g['home']), proj, mkt, g['score'], edge, move=move,
+                                   side(g['away']), side(g['home']), proj, mkt, g['score'], mr.gap_html('nhl', _gap(g)), move=move, edge_label='Gap',
                                    gid=g['game_id'], popup=True, blurb=blurb, facts=line_html + goalie_html)
             cards += card
             reasons = info['featured'].get(g['game_id'])
             if reasons:
                 d = {'game_id': g['game_id'], 'away': short(g['away']), 'home': short(g['home']), 'when': _when(g),
                      'reasons': reasons, 'value_unit': 'points',
-                     'preview_html': _preview(g, short, full, info['rank'], sigs),
+                     'preview_html': mr.preview('nhl', short(g['away']), short(g['home']), proj, mkt, _gap(g), [
+                         'Check before the game: the starting goalies and the morning injury news.']),
                      'signals': {short(t): sigs[t] for t in (g['away'], g['home']) if t in sigs},
                      'injuries': {short(t): fx.injuries(info['wire'], t) for t in (g['away'], g['home'])}}
                 features.append(fx.card(d, card, '', fx.notes(d)))
             if not g['score'] and g['state'] == 'pre':
                 news = bool(g['p_open'] and g['p_mkt'] and abs(100 * (g['p_mkt'] - g['p_open'])) >= NEWS_PCT)
-                src_lines = {sname: round(h - a_ + hfa_g + g['goalie_adj'], 3)
+                src_lines = {sname: round(h - a_ + hfa_g, 3)
                              for sname, h in by_src.get(g['home'], {}).items()
                              for a_ in [by_src.get(g['away'], {}).get(sname)] if a_ == a_ and a_ is not None and h == h}
                 ml = info['mkt_line'](g['home'], g['away'], g['neutral'])
@@ -522,20 +446,10 @@ def generate_html(power, metrics, days, info):
                                          'total': round(g['total_ours'], 2), 'mkt_total': g['total'],
                                          'probs': [round(p, 4), round(1 - p, 4)],
                                          'mkt_probs': [round(g['p_mkt'], 4), round(1 - g['p_mkt'], 4)] if g['p_mkt'] else None}})
-                if g['p_mkt'] and p == p:
-                    sig_pairs = [(short(t), signal(t)) for t in (g['away'], g['home']) if signal(t)]
-                    lean = 100 * (p - g['p_mkt'])
-                    spots.append({'sport': 'NHL', 'page': 'nhl.html#games', 'kick': g['kick'].isoformat(), 'tbd': False,
-                                  'away': short(g['away']), 'home': short(g['home']), 'unit': 'pct',
-                                  'ours': proj, 'market': mkt,
-                                  'edge': round(abs(lean), 1),
-                                  'edge_side': None if abs(lean) < EDGE_MIN_PCT else short(g['home'] if lean > 0 else g['away']),
-                                  'tags': [], 'signals': [list(x) for x in sig_pairs],
-                                  'flags': ['news'] if news else []})
         sections += (f'<div class="sechead"><h2>{day.strftime("%A, %b %d").replace(" 0", " ")}</h2>'
                      f'<span class="hint">{len(games)} game{"" if len(games) == 1 else "s"} · win probabilities include '
-                     f'{HFA_GOALS:g} goals of home ice and the probable goalies</span></div><div class="games">{cards}</div>')
-    ex.write_spots('nhl', spots)
+                     f'{HFA_GOALS:g} goals of home ice</span></div><div class="games">{cards}</div>')
+    ex.write_spots('nhl', [])          # market-based line: no priced edges, nothing for Best spots
     ex.log_projections('nhl', plog)
     now = pd.Timestamp.now(tz='America/New_York')
     gr.write_candidates('nhl', [{'gid': str(p['game_id']), 'kick': p['kickoff'], 'home': p['home'], 'away': p['away'],
@@ -545,19 +459,16 @@ def generate_html(power, metrics, days, info):
                                  'ours_text': texts.get(p['game_id'], ('', ''))[0], 'market_text': texts.get(p['game_id'], ('', ''))[1]}
                                 for p in plog if pd.Timestamp(p['kickoff']) > now])   # Research Assistant (refresh_gap_research.md)
     featured_html = fx.tab(''.join(features), ('Game of the Day', 'The best matchup on the board by our power ratings'),
-                           'No games left to play in the next two days.')
+                           'No games left to play in the next two days.', gaps=True)
     games_html = (
         (sections or '<p class="hint">No NHL games in the next week.</p>')
         + theme.method_note(
-            f'The next {GAME_DAYS} game days. <b>Projected</b> is our win probability for the side we favor, with its fair '
-            f'moneyline: the rating gap, {HFA_GOALS:g} goals of home ice, and the probable starting goalies, run through a '
-            f'goal-scoring model (overtime and shootouts included). <b>Market</b> is the sportsbook moneyline from ESPN with the '
-            f'bookmaker\'s margin removed. <b>Edge</b> is the difference in win-probability points, shown for the side we '
-            f'like; {EDGE_STRONG_PCT:g}+ points is highlighted. <b>Goalies</b> shows each probable starter (ESPN: expected or '
-            f'confirmed) and how much better (+) or worse (−) he is than his team\'s usual goaltending, in goals per game. '
-            f'<b>Backup swing</b> is our win probability if the other goalie starts instead. <b>Total</b> is our expected '
-            f'goals vs. the posted total. A moneyline move of {NEWS_PCT:g}+ points is flagged: it usually means a goalie '
-            f'change or injury news.'))
+            mr.METHOD + f'Our number is shown as the favorite\'s chance to win (overtime and shootouts included) and its fair '
+            f'moneyline. <b>Market</b> is the sportsbook moneyline with the bookmaker\'s margin removed. Gaps of '
+            f'{mr.GAP_STRONG["nhl"]:g}% or more are highlighted. <b>Goalies</b> shows our number with each of a team\'s two '
+            f'most-used goalies, because starters are often not known until game day. A goalie who has not played in '
+            f'{GOALIE_AWAY_DAYS} days is left out. A market move of {NEWS_PCT:g}% or more is flagged: it usually means a '
+            f'goalie change or injury news.'))
 
     # --- Markets tab ---
     mrows = ''
@@ -588,7 +499,7 @@ def generate_html(power, metrics, days, info):
     injury_html = theme.injury_tab(
         wire_games, info['wire'], lambda t: (full.get(t, t), logo(t)),
         f'Source: ESPN injury reports. Who matters is judged by ice time this season: {wire.NHL_KEY_TOI:g}+ minutes a '
-        f'night is a key skater; a goalie with 40%+ of his team\'s starts is key. Starting goalies are on each game card.')
+        f'night is a key skater; a goalie with 40%+ of his team\'s starts is key. ')
 
     # --- Team pages ---
     trend = ex.series(hist)
@@ -596,7 +507,7 @@ def generate_html(power, metrics, days, info):
     teams = {}
     for i, r in enumerate(ranked.itertuples(), 1):
         v = vrow.get(r.abbr)
-        mets = ([('Pts − xG Pts', v.xG_Diff), ('Pts − Goal Pts', v.GD_Diff), ('PDO', v.PDO), ('Composite', v.Composite)]
+        mets = ([('Pts − xG Pts', v.xG_Diff), ('Pts − Goal Pts', v.GD_Diff), ('Composite', v.Composite)]
                 if v else [])
         teams[r.abbr] = ex.team_entry(r.name, TEAM_GROUP.get(r.abbr, ''), logo(r.abbr), r.composite, sd, i,
                                       record.get(r.abbr, '0-0-0'), pill(r.abbr), mets, trend.get(r.abbr),
@@ -607,8 +518,8 @@ def generate_html(power, metrics, days, info):
         meta_items=[('Season', f'{SEASON - 1}-{str(SEASON)[2:]}'), ('Updated', datetime.now().strftime('%b %d, %I:%M %p'))],
         tabs=[('power', 'Power Ratings', power_html), ('featured', 'Game of the Day', featured_html),
               ('value', 'Value Metrics', value_html), ('games', 'Games', games_html),
-              ('markets', 'Markets', markets_html), ('injuries', 'Injury Wire', injury_html)],
-        footer='AlphaPoint Sports · Data: Sagarin, MoneyPuck (moneypuck.com), NHL, ESPN, Kalshi · '
+              ('injuries', 'Injury Wire', injury_html)],
+        footer='AlphaPoint Sports · Data: The Odds API, PuckAPI, ESPN · '
                'Not financial or gambling advice',
         extra=ex.team_modal(teams))
     theme.write_outputs(page, HTML_OUTPUT, SHARE_OUTPUT, 'NHL_NO_BROWSER')
@@ -646,17 +557,36 @@ def main():
     rating = dict(zip(power['abbr'], power['composite']))
 
     print('[3/4] Value metrics...')
-    metrics = vm.compute_metrics(res, rates)
+    feed_res, feed_teams, feed_goalies = pf.nhl_scores(), pf.nhl_teams(), pf.nhl_goalies()      # PuckAPI free plan
+    print(f'  PuckAPI: {0 if feed_res is None else len(feed_res)} games '
+          f'({0 if feed_res is None else int((feed_res["end"] != "REG").sum())} past regulation), '
+          f'{0 if feed_teams is None else len(feed_teams)} teams, {0 if feed_goalies is None else len(feed_goalies)} goalies')
+    if feed_res is not None and len(feed_res) >= len(res) - 20:
+        res = feed_res
+    goalies_mp = goalies
+    if feed_teams is not None and feed_goalies is not None:
+        goalies, baseline = feed_goalies, m.team_goalie_baseline(feed_goalies)
+    else:
+        print('  ! PuckAPI stats unavailable: value metrics and goalies use MoneyPuck')
+    metrics = vm.compute_metrics(res, rates if feed_teams is None else feed_teams)
     print(f'  {len(metrics)} teams.')
 
     print('[4/4] Games, goalies, markets, Injury Wire & dashboard...')
     days = upcoming_games()
+    mkt_line = mr.build('nhl', [g['kick'] for _, gs in days for g in gs])
+    global HFA_GOALS, SCALE
+    if len(mkt_line.rating) >= 32:          # the card line (Dylan, 2026-12-06); Sagarin and the xG model are only logged
+        power['composite'] = power['abbr'].map(mkt_line.rating)
+        power['rank'] = power['composite'].rank(ascending=False, method='min')
+        power = power.sort_values('composite', ascending=False).reset_index(drop=True)
+        rating = dict(zip(power['abbr'], power['composite']))
+        HFA_GOALS, SCALE = round(mkt_line.hfa, 2), 1.0
+    else:
+        print('  ! Market rating unavailable: cards use the old blend')
     for _, gs in days:
         for g in gs:
-            project(g, rating, rates, lg, goalies, baseline)
-    named = sum(1 for _, gs in days for g in gs for ha in ('home', 'away') if g[f'{ha}_goalie'][0])
-    print(f'  {sum(len(g) for _, g in days)} games over {len(days)} days; {named} probable goalies named')
-    mkt_line = mr.build('nhl', [g['kick'] for _, gs in days for g in gs])       # private test, logged only
+            project(g, rating, lg, goalies, baseline)
+    print(f'  {sum(len(g) for _, g in days)} games over {len(days)} days; {sum(len(g["swing"]) for _, gs in days for g in gs)} teams with two goalies to compare')
     by_location = dict(zip(tm['location'], tm['abbr']))
     kalshi_key = lambda label: KALSHI_ALIASES.get(label) or by_location.get(label)
     unmatched_k = build_markets(days, kalshi_key)
@@ -665,11 +595,11 @@ def main():
 
     sk = m.moneypuck('skaters')
     toi = {(r.abbr, wire._norm(r.name)): r.icetime / 60 / max(r.games_played, 1) for r in sk.itertuples()} if not sk.empty else {}
-    team_starts = goalies.groupby('abbr')['starts'].sum().to_dict()
-    starts = {(r.abbr, wire._norm(r.name)): r.starts / max(team_starts.get(r.abbr, 1), 1) for r in goalies.itertuples()}
+    team_starts = goalies_mp.groupby('abbr')['starts'].sum().to_dict()
+    starts = {(r.abbr, wire._norm(r.name)): r.starts / max(team_starts.get(r.abbr, 1), 1) for r in goalies_mp.itertuples()}
     day_key = int(datetime.now().strftime('%Y%m%d'))
     gp = {(r.abbr, wire._norm(r.name)): int(r.games_played) for r in sk.itertuples()} if not sk.empty else {}
-    gp.update({(r.abbr, wire._norm(r.name)): int(r.starts) for r in goalies.itertuples()})
+    gp.update({(r.abbr, wire._norm(r.name)): int(r.starts) for r in goalies_mp.itertuples()})
     team_gp = {r.abbr: int(r.gp) for r in rates.itertuples()} if not rates.empty else {}
     cands = wire.nhl_candidates(day_key, [(g['away'], g['home']) for _, gs in days for g in gs],
                                 dict(zip(tm['abbr'], tm['name'])), toi, starts, gp, team_gp)
@@ -691,8 +621,8 @@ def main():
                                      f'#{int(rk[best["away"]])} vs #{int(rk[best["home"]])} in our power ratings']
         if len(featured) == 2:
             break
-    freshness = [('Sagarin', *ex.fetched(SAGARIN_CACHE)), ('MoneyPuck', *ex.fetched(f'nhl_mp_teams_{m.MP_SEASON}.csv')),
-                 ('Results', *ex.fetched(f'nhl_results_{SEASON}.csv')), ('Lines & goalies', 'ESPN, live each refresh', True),
+    freshness = [('Expected goals', ex.fetched('nhl_feed_teams.csv')[0], os.path.exists('nhl_feed_teams.csv')),
+                 ('Results', ex.fetched('nhl_feed_scores.csv')[0], os.path.exists('nhl_feed_scores.csv')), ('Lines', 'ESPN, live each refresh', True),
                  ex.wire_freshness(wire_data)]
     try:
         rr = res.dropna(subset=['home_goals', 'away_goals'])

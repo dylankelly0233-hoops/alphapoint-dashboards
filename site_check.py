@@ -133,7 +133,7 @@ def check_page(sport, path):
     for c in cards:
         gid = (re.search(r'data-gid="([^"]+)"', c) or [None, '?'])[1]
         ours = _foot(c, 'AlphaPoint') or _foot(c, 'Projected')
-        mkt, edge = _foot(c, 'Market'), _foot(c, 'Edge')
+        mkt, edge = _foot(c, 'Market'), _foot(c, 'Edge') or _foot(c, 'Gap')      # NBA / NHL say Gap
         if not ours or mkt is None or edge is None:
             no_line.append(gid)
         pops, dlg = c.count('class="gpop"'), re.search(r'<dialog class="tmodal gmodal".*?</dialog>', c, re.S)

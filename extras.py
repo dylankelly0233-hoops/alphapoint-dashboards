@@ -66,7 +66,7 @@ def snapshot_ratings(sport, ratings):
 
 # The rating method changed on these dates (2026-11-24: our own models replaced the restricted blends), so older
 # snapshots measure something else; they stay in ratings_history_{sport}.csv but aren't shown.
-RATING_RESET = {'nfl': '2026-11-24', 'cfb': '2026-11-24', 'cbb': '2026-11-24'}
+RATING_RESET = {'nfl': '2026-11-24', 'cfb': '2026-11-24', 'cbb': '2026-11-24', 'nba': '2026-12-06', 'nhl': '2026-12-06'}
 
 
 def snapshot_sources(sport, df, key, cols):

@@ -6,7 +6,6 @@ Dylan Kelly
 All in standings points (2 for a win, 1 for an overtime or shootout loss):
   xG points     points a team "should" have from its expected-goal differential (MoneyPuck)
   Goal points   points it "should" have from its actual goal differential (close-game and OT luck)
-  PDO           shooting % + save % (× 100); it drifts back toward 100, so far above = running hot
   One-goal and OT/SO records are close to coin flips over a season.
 Composite = average of (points − xG points) and (points − goal points). Positive = more points than the
 play supports (SELL side), negative = fewer (BUY side). Thresholds grow with games played.
@@ -50,18 +49,16 @@ def compute_metrics(res, rates):
         if r.empty:
             continue
         r = r.iloc[0]
-        xgd = float(r['xgf_raw'] - r['xga_raw']) * gp / max(float(r['gp']), 1)   # MoneyPuck may be a game behind
+        xgd = float(r['xgf_raw'] - r['xga_raw']) * gp / max(float(r['gp']), 1)   # the xG feed may be a game behind
         x_pts = gp * avg_pts + PTS_PER_GOAL * xgd
         g_pts = gp * avg_pts + PTS_PER_GOAL * (gf - ga)
         one = margins.abs() == 1
         reg_one = one & (ends == 'REG')
         ot = ends != 'REG'
-        pdo = (float(r['gf']) / max(float(r['sf']), 1) + 1 - float(r['ga']) / max(float(r['sa']), 1)) * 100
         rows.append({'Team': t, 'G': gp, 'W': w, 'L': l, 'OTL': otl_t, 'Pts': pts,
                      'GD': int(gf - ga), 'xGD': round(xgd, 1),
                      'xG_Pts': round(x_pts, 1), 'xG_Diff': round(pts - x_pts, 1),
                      'GD_Pts': round(g_pts, 1), 'GD_Diff': round(pts - g_pts, 1),
-                     'PDO': round(pdo, 1),
                      'One_W': int((reg_one & (margins > 0)).sum()), 'One_L': int((reg_one & (margins < 0)).sum()),
                      'OT_W': int((ot & (margins > 0)).sum()), 'OT_L': int((ot & (margins < 0)).sum())})
     df = pd.DataFrame(rows)

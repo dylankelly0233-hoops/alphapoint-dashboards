@@ -105,6 +105,7 @@ TIPS = {
     'Total': 'NHL: our expected total goals for the game vs. the posted total.',
     'Impact': 'Our estimate of how many points per game the team is worse without this player: his points over a replacement-level player (PORPAG), blended with last season early on. An estimate, not an exact number.',
     'Injury adj.': 'Our projected line after taking out the players reported out or doubtful, each at his estimated impact, scaled down for games he has already missed once the season is a few weeks old (by then the ratings reflect those games). Questionable players are not counted.',
+    'Gap': 'How far the market line is from ours. Our NBA and NHL lines come from how the market rated these teams lately, so a gap usually means something changed. It is something to explain, not an edge.',
     'Edge': 'How far our line is from the market, shown as the side our number likes. It is a reason to look closer, not a bet.',
     'Research Assistant': 'Claude researches the news for every game: anything this week or in recent weeks that could make our rating of a team too high or too low right now (a player who missed games while the rating was built and is back, a new absence, a QB or coaching change), and, when our line is far from the market, why the market is where it is. Each item cites its source. It never changes our line.',
     'Strategies': 'Every strategy that applies to this game, grouped by what it says to bet. Each line names the strategy and why it applies. Green = proven (it can appear on Best spots); grey "tracking" = being watched, not proven, never a Best spots pick. See the Strategies tab for how each one works.',
@@ -273,7 +274,7 @@ def edge_text(proj_margin, market_margin, home, away):
 
 
 def game_card(when, venue, away, home, projected, market, final='', edge='', tags='', move='', labels=('A', 'H'), gid=None,
-              group=None, popup=False, blurb='', facts=''):
+              group=None, popup=False, blurb='', facts='', edge_label='Edge'):
     """
     away / home: dict(name, logo, rating, sd, signal, color, key). key makes the name open the team page.
     projected / market / edge: already-formatted strings. tags: situational tag pills (extras.tag);
@@ -320,7 +321,7 @@ def game_card(when, venue, away, home, projected, market, final='', edge='', tag
             f'{tags_html}{side(away, labels[0])}{side(home, labels[1])}'
             f'<footer><div>{k("AlphaPoint" if popup else "Projected")}<b>{projected}</b></div>'
             f'<div>{k("Market")}<span>{market}</span></div>'
-            f'<div>{k("Edge")}{edge or "—"}</div>{final_html}</footer>{toggle}{move}</article>')
+            f'<div>{k(edge_label)}{edge or "—"}</div>{final_html}</footer>{toggle}{move}</article>')
 
 
 WIRE_TAGS  = {'QB': ('qb', 'QB'), 'CLUSTER': ('cluster', 'Cluster'), 'RETURNING': ('ret', 'Returning'),
@@ -1302,7 +1303,7 @@ document.querySelectorAll('table.sortable').forEach(t => {
       x.fillText(t.name, 168, cy + 17);
       x.fillStyle = '#93a0b2'; x.font = '600 22px ' + DISPLAY; x.fillText(i === 0 ? 'AWAY' : 'HOME', 168, cy - 30);
     });
-    const edge = foot(c, 'Edge'), em = edge.match(/^(.*) ([0-9.]+)$/);
+    const edge = foot(c, 'Edge') || foot(c, 'Gap'), em = edge.match(/^(.*) ([0-9.]+)$/);
     const lm = Array.from(c.querySelectorAll('.lmove')).find(d => { const k = d.querySelector('.k'); return k && clean(k.textContent).indexOf('Line') === 0; });
     if (lm) {
       const t = clean(lm.textContent).replace(/^Line[?]? */, '');
@@ -1498,6 +1499,11 @@ document.querySelectorAll('table.sortable').forEach(t => {
       { t: 'The market', b: 'Market is the posted line from the sportsbooks. Same format as ours, so you can compare them at a glance.', el: () => f[1] },
       { t: 'The gap', b: 'Edge is how far apart the two numbers are, and which side our number likes. 3+ points is highlighted. It is a reason to look closer, not a bet.', el: () => f[2] }
     ];
+    if (f[2] && f[2].textContent.indexOf('Gap') === 0) {      // NBA / NHL: market-based ratings, a gap is not an edge
+      const pct = f[0].textContent.indexOf('%') >= 0;
+      steps[0].b = 'AlphaPoint is where the line would be going by how the market has rated these teams lately' + (pct ? ': the favorite, its chance to win and the fair price.' : ': the favorite and by how many points.');
+      steps[2].b = 'Gap is how far apart the two numbers are. ' + (pct ? '5%' : '3 points') + ' or more is highlighted. It usually means something changed, like an injury' + (pct ? ' or the goalie' : '') + '. It is something to explain, not a bet.';
+    }
     const ra = card.querySelector('.gra');
     if (ra) steps.push({ t: 'Research Assistant', b: 'A one-line read on why the gap exists: news, injuries, matchup or a stale number. Researched only when a gap is big enough to matter.', el: () => ra });
     if (sharp) steps.push({ t: 'Pinnacle move', modal: true, b: 'Pinnacle is a sharp sportsbook. This row shows its line when we first saw the game and now. If it has moved toward our number, informed money may agree; if away, ask what it knows.', el: () => sharp });

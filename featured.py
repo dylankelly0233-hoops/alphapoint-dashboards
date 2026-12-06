@@ -198,12 +198,13 @@ def notes(d):
     return f'<div class="fx-notes">{rows}</div>'
 
 
-def tab(cards, intro, empty):
+def tab(cards, intro, empty, gaps=False):
     return (f'<div class="sechead"><h2>{theme.esc(intro[0])}</h2><span class="hint">{theme.esc(intro[1])}</span></div>'
             + (cards or f'<p class="hint">{theme.esc(empty)}</p>')
             + theme.method_note('Previews are written automatically from the numbers on this page and refresh with every '
-                                'update. They state where our ratings lean and why, the case against, and what to check; '
-                                'a lean is research, not a pick. The matchup grid is the same one behind each game\'s '
+                                'update. ' + ('They compare our line with the market and say what to check. ' if gaps else
+                                              'They state where our ratings lean and why, the case against, and what to check; '
+                                              'a lean is research, not a pick. ') + 'The matchup grid is the same one behind each game\'s '
                                 'Matchup button.'))
 
 

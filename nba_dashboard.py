@@ -293,15 +293,9 @@ def generate_html(power, metrics, days, info):
         f'{theme.filter_bar("power-div", "power-table", "Conference", group_opts, "Click a column to sort")}</div>'
         + theme.table('power-table', [('#', ''), ('Team', 'l'), ('Record', ''), ('Rating', ''), ('Trade Signal', '')], rows)
         + theme.method_note(
-            f'<b>Rating</b> is points above or below an average NBA team (0.0); the gap between two teams is the projected '
-            f'margin on a neutral court. Sources: Sagarin\'s overall rating (through {theme.esc(info["sag_asof"] or "unknown")}), '
-            f'TeamRankings\' predictive rating, and our <b>adjusted net rating</b>: points per 100 possessions, adjusted for '
-            f'opponent strength and home court, with recent games weighted more, converted to points per game at league '
-            f'pace. Each source is centered on the league average and rescaled to a common SD of {s["target_sd"]:.2f} points, '
-            f'then blended. Sagarin and TeamRankings count equally; the net rating\'s weight grows with games played and is '
-            f'{net_w:.0%} of theirs right now (full weight at {NET_FULL_GAMES} games). Raw scales: {stats_txt}. '
-            f'Unmatched names: {theme.esc(unmatched)}. <b>Biggest movers</b> compares today\'s rating with the one saved '
-            f'about a week earlier. Click any team for its page.'))
+            mr.METHOD + f'<b>Rating</b> is points above or below an average NBA team (0.0); the gap between two teams is the '
+            f'projected margin on a neutral court. <b>Biggest movers</b> compares today\'s rating with the one saved about a '
+            f'week earlier. Click any team for its page.'))
 
     # --- Value tab ---
     if metrics.empty:
@@ -357,38 +351,13 @@ def generate_html(power, metrics, days, info):
                                   'signal': _pill(comp.get(t), gp.get(t, 0)), 'color': color.get(t, '')}
             when = g['kick'].strftime('%I:%M %p').lstrip('0') + ' ET'
             line_html = ex.line_move(info['opened'].get(g['game_id']), g['market'], pm, short[g['home']], short[g['away']],
-                                     'First seen')
+                                     'First seen').replace('before trusting the edge', 'first')
             move = ''
-            nh = None if g['score'] else gr.lean_hold('nba', g['game_id'], g['home'], g['away'], short[g['home']],
-                                                      short[g['away']], {})
-            # the Best spots entry first, so the card can show its Fair Line Value line in a Strategies row
-            sp = ex.spot('NBA', 'nba.html#games', g['kick'], short[g['away']], short[g['home']], margin, g['market'],
-                         [], [(short[t], _signal(comp.get(t), gp.get(t, 0))) for t in (g['away'], g['home'])],
-                         info['opened'].get(g['game_id']), key='nba', gid=g['game_id'],
-                         total=(info['total_fn'](g['home'], g['away'], g['neutral']) if info.get('total_fn') else None,
-                                g.get('total')),
-                         feat={'key': 'nba', 'home_key': g['home'], 'away_key': g['away'], 'held': False,
-                               'marquee': 'Top-8 matchup' if g['home'] in top8 and g['away'] in top8 else None,
-                               'tv': g.get('tv') or None}, hold=nh)
-            move += sy.tag_html([], theme.esc, sy.flv_items('nba', (sp or {}).get('priced'), (sp or {}).get('flags')),
-                                k=theme.k, ctx={'opened': info['opened'].get(g['game_id']), 'market': g['market'],
-                                                'open_total': ex.first_total('nba', g['game_id'], g.get('total')),
-                                                'total': g.get('total')}, hold=nh)
-            move += ex.rating_confidence(by_src.get(g['home'], {}), by_src.get(g['away'], {}),
-                                         g['hfa'])
             if not g['score']:
                 move += ex.injury_card_row(info.get('inj_cards'), g['away'], g['home'], lambda t: short.get(t, t), sport='nba')
-                move += ex.liquidity_row(next((x.get('spread') for x in info['market_rows'] if str(x.get('game_id')) == str(g['game_id'])), None), lambda t: short.get(t, t))
             move += ex.why_row([('Ratings', margin - g['hfa']), ('Home court', 0.0 if g['neutral'] else HFA_POINTS)]
-                               + [(f'{short.get(t, t)} back-to-back', -p if t == g['home'] else p) for t, p in g['rest_parts']]
-                               + list(g.get('inj_parts') or []),
-                               margin, g['market'], g['home'], g['away'], lambda t: short.get(t, t),
-                               lead='' if g['score'] else (
-                                   val.card_row('nba', margin, g['market'], g['home'], g['away'], info['val_live'],
-                                                lambda t: short.get(t, t))
-                                   + tot.card_row('nba', info['total_fn'](g['home'], g['away'], g['neutral'])
-                                                  if info.get('total_fn') else np.nan, g.get('total'))),
-                               note='' if g['score'] else ex.NO_EDGE)
+                               + [(f'{short.get(t, t)} back-to-back', -p if t == g['home'] else p) for t, p in g['rest_parts']],
+                               margin, g['market'], g['home'], g['away'], lambda t: short.get(t, t))
             # Pop-up card (same as NFL / CFB / CBB): Research Assistant and line first, the rest under Full details
             move = (gr.card_row('nba', g['game_id'], margin, g['market'], g['home'], g['away'],
                                 short.get(g['home'], g['home']), short.get(g['away'], g['away']), bool(g['score']))
@@ -406,7 +375,7 @@ def generate_html(power, metrics, days, info):
                                            sit.describe_rest(g['rest_parts'], lambda t: short.get(t, t))) if x)
             card = theme.game_card(when, venue, side(g['away'], a_r), side(g['home'], h_r),
                                    proj, mkt, g['score'],
-                                   theme.edge_text(pm, g['market'], short[g['home']], short[g['away']]), move=move,
+                                   mr.gap_html('nba', pm - g['market']), move=move, edge_label='Gap',
                                    gid=g['game_id'], popup=True, blurb=blurb, facts=line_html)
             cards += card
             reasons = info['featured'].get(g['game_id'])
@@ -426,7 +395,7 @@ def generate_html(power, metrics, days, info):
                      'signals': {nm(t): (_signal(comp.get(t), gp.get(t, 0)), comp[t]) for t in (g['away'], g['home'])
                                  if comp.get(t) is not None},
                      'injuries': {nm(t): fx.injuries(info['wire'], t) for t in (g['away'], g['home'])},
-                     'hold': nh, 'proven_sides': sy.proven_sides('nba', sp), 'partly': gr.partly('nba', g['game_id'])}
+                     'preview_html': mr.preview('nba', nm(g['away']), nm(g['home']), proj, mkt, pm - g['market'])}
                 grid = (mu.panel(g['away'], g['home'], nm, mprof, mu.BASKETBALL_CATS, mu.BASKETBALL_STYLES, info['mu_games'],
                                  extra=mu.pace_line(info['mu_units'], g['away'], g['home'], nm), head=False) if has_mu else '')
                 features.append(fx.card(d, card, grid, fx.notes(d)))
@@ -437,40 +406,33 @@ def generate_html(power, metrics, days, info):
                          'confidence': ex.confidence_level(by_src.get(g['home'], {}), by_src.get(g['away'], {}), hfa_g),
                          'flags': ['news'] if ex.news_move(info['opened'].get(g['game_id']), g['market']) else [],
                          'sources': {**ex.source_lines(by_src.get(g['home'], {}), by_src.get(g['away'], {}), hfa_g),
-                                     **({mr.LABEL: ml} if (ml := info['mkt_line'](g['home'], g['away'], g['neutral'])) is not None
+                                     **({mr.LABEL: round(ml + g['rest_adj'], 2)} if (ml := info['mkt_line'](g['home'], g['away'], g['neutral'])) is not None
                                         else {})},       # logged, never blended
-                         'hfa': hfa_g - g['rest_adj'] - g.get('inj_adj', 0.0),   # logged home edge = home court only (calibrate.py)
+                         'hfa': hfa_g - g['rest_adj'],   # logged home edge = home court only (calibrate.py)
                          'context': {'scale': SCALE, 'gap_verdict': gr.verdict('nba', g['game_id']), 'rest': g['rest_parts'] or None, 'inj': g.get('inj_parts') or None, 'signals': {t: s for t in (g['away'], g['home']) if (s := _signal(comp.get(t), gp.get(t, 0)))},
                                      'mu_side': mu.headline_side(mprof, mu.BASKETBALL_CATS, g['away'], g['home'])
                                      if g['home'] in mprof and g['away'] in mprof else None}})
-            spots.append(sp)
         sections += (f'<div class="sechead"><h2>{day.strftime("%A, %b %d").replace(" 0", " ")}</h2>'
                      f'<span class="hint">{len(games)} game{"" if len(games) == 1 else "s"} · projected lines include '
-                     f'{HFA_POINTS:g} points of home court</span></div><div class="games">{cards}</div>')
-    ex.write_spots('nba', spots)
+                     f'{HFA_POINTS:.1f} points of home court</span></div><div class="games">{cards}</div>')
+    ex.write_spots('nba', [])          # market-based line: no priced edges, nothing for Best spots
     ex.log_projections('nba', plog)
     now = pd.Timestamp.now(tz='America/New_York')
     gr.write_candidates('nba', [{'gid': str(p['game_id']), 'kick': p['kickoff'], 'home': p['home'], 'away': p['away'],
                                  'home_name': short.get(p['home'], p['home']), 'away_name': short.get(p['away'], p['away']),
                                  'ours': p['ours'], 'market': p['market'], 'opened': p.get('opened'),
-                                 'sources': {k: v for k, v in (p.get('sources') or {}).items() if '(shadow)' not in k}}
+                                 'sources': {}}
                                 for p in plog if pd.Timestamp(p['kickoff']) > now])   # Research Assistant (refresh_gap_research.md)
     featured_html = fx.tab(''.join(features), ('Game of the Day', 'The best matchup on the board by our power ratings'),
-                           'No games left to play in the next two days.')
+                           'No games left to play in the next two days.', gaps=True)
     games_html = (
         (sections or '<p class="hint">No NBA games in the next ten days.</p>')
         + theme.method_note(
-            f'The next {GAME_DAYS} game days. <b>Projected</b> is the composite rating gap plus {HFA_POINTS:g} points for the '
-            f'home team, rounded to a half point. <b>Market</b> is the posted spread from ESPN. <b>Edge</b> is how far our '
-            f'line is from the market, shown as the side we like; gaps of {theme.EDGE_STRONG:g}+ points are highlighted. '
-            f'<b>Line</b> shows the spread when we first saw the game and where it is now, and whether the market has moved '
-            f'toward our number or away from it. <b>Back-to-backs</b>: a team that played the day before gets '
-            f'{sit.NBA_B2B["home"]:g} points taken off at home and {sit.NBA_B2B["away"]:g} on the road, what the closing line has priced '
-            f'over the last five seasons (tired teams did slightly worse than that in results). Shown at the top of the card. '
-            f'Other rest, travel distance, time zones and altitude tested as no effect. <b>Late absences</b>: a rotation '
-            f'player (15+ minutes) listed out or doubtful who played the team’s last game moves our line by half his '
-            f'box-score value; in past seasons that made our line more accurate and closer to the close. Players out '
-            f'longer are already in the team rating.'))
+            mr.METHOD + f'Home court is worth {HFA_POINTS:.1f} points right now, also read from the lines. Gaps of '
+            f'{mr.GAP_STRONG["nba"]:g}+ points are highlighted. <b>Line</b> shows the spread when we first saw the game and '
+            f'where it is now. <b>Back-to-backs</b>: a team that played the day before gets {abs(sit.NBA_B2B["home"]):g} points '
+            f'taken off at home and {abs(sit.NBA_B2B["away"]):g} on the road, what the closing line has priced over the last five '
+            f'seasons. Injuries are not in our line: they are one of the things a gap can be.'))
 
     # --- Markets tab ---
     market_rows = [r for r in info['market_rows'] if r['kalshi']]
@@ -507,9 +469,9 @@ def generate_html(power, metrics, days, info):
         meta_items=[('Season', f'{SEASON - 1}-{str(SEASON)[2:]}'), ('Updated', datetime.now().strftime('%b %d, %I:%M %p'))],
         tabs=[('power', 'Power Ratings', power_html), ('featured', 'Game of the Day', featured_html),
               ('value', 'Value Metrics', value_html), ('games', 'Games', games_html),
-              ('markets', 'Markets', markets_html), ('futures', 'Futures', info['futures']),
+              ('futures', 'Futures', info['futures']),
               ('injuries', 'Injury Wire', injury_html)],
-        footer='AlphaPoint Sports · Data: Sagarin, TeamRankings, ESPN, Kalshi · Not financial or gambling advice',
+        footer='AlphaPoint Sports · Data: The Odds API, balldontlie, ESPN · Not financial or gambling advice',
         extra=ex.team_modal(teams) + mu.templates(panels))
     theme.write_outputs(page, HTML_OUTPUT, SHARE_OUTPUT, 'NBA_NO_BROWSER')
 
@@ -562,12 +524,19 @@ def main():
     print(f'  {sum(len(g) for _, g in days)} games over {len(days)} days')
     n_b2b = sit.nba_rest(days, vm.espn_get)
     n_inj = nbp.adjust(days, vm, box, dict(zip(power['abbr'], power['name'])))     # late absences (nba_players.py)
-    for _, gs in days:
-        for g in gs:
-            # home court + back-to-backs + fresh absences
-            g['hfa'] = (0.0 if g['neutral'] else HFA_POINTS) + g['rest_adj'] + g['inj_adj']
-    mkt_line = mr.build('nba', [g['kick'] for _, gs in days for g in gs])       # private test, logged only
+    mkt_line = mr.build('nba', [g['kick'] for _, gs in days for g in gs])
     print(f'  Back-to-backs: {n_b2b} games with a team on the second night. Late absences priced: {n_inj}.')
+    global HFA_POINTS, SCALE
+    if len(mkt_line.rating) >= 30:          # the card line (Dylan, 2026-12-06); Sagarin / TeamRankings / net rating are only logged
+        power['composite'] = power['abbr'].map(mkt_line.rating)
+        power['rank'] = power['composite'].rank(ascending=False, method='min')
+        power = power.sort_values('composite', ascending=False).reset_index(drop=True)
+        HFA_POINTS, SCALE = round(mkt_line.hfa, 2), 1.0
+    else:
+        print('  ! Market rating unavailable: cards use the old blend')
+    for _, gs in days:
+        for g in gs:                        # home court + back-to-backs; absences are left for the gap to show
+            g['inj_parts'], g['hfa'] = [], (0.0 if g['neutral'] else HFA_POINTS) + g['rest_adj']
     rating = dict(zip(power['abbr'], power['composite']))
     kalshi_key = lambda label: KALSHI_ALIASES.get(label) or by_location.get(label) or by_name.get(label)
     market_rows, unmatched_k = build_markets(days, rating, kalshi_key)
@@ -586,8 +555,7 @@ def main():
     ex.snapshot_sources('nba', power, 'abbr', list(scale['stats']))
     units = mu.basketball_units(box) if not box.empty else pd.DataFrame()
     print(f'  Matchups: unit stats for {len(units)} teams.')
-    freshness = [('Sagarin', f'through {sag_asof}' if sag_asof else 'not available', ex.fetched(SAGARIN_CACHE)[1]),
-                 ('TeamRankings', *ex.fetched(TR_CACHE)), ('Box scores', *ex.fetched(vm._cache('box'))),
+    freshness = [('Scores', *ex.fetched('nbav_feed_scores.csv')), ('Box scores', *ex.fetched(vm._cache('box'))),
                  ('Lines', 'ESPN, live each refresh', True), ex.wire_freshness(wire_data)]
     print('  Futures (season simulations)...')
     try:

@@ -10,7 +10,11 @@ to 2022-23 and then scored once on 2025-26 and 2026-27. RMSE vs the close on the
 Its gaps with the market did NOT predict results (about 1,000 games per league), so a gap is something to explain
 (injury, goalie, rest, a changed opinion), never an edge.
 
-PRIVATE TEST: logged as 'Market rating (shadow)' in projections_{nba,nhl}.csv; on no card and in no blend.
+NBA lines have back-to-backs taken out before the fit and added back for the game (holdout RMSE 3.28 -> 3.07).
+
+The NBA and NHL cards use this line since 2026-12-06 (pages still private). It is also logged as 'Market rating (shadow)'
+next to Sagarin, TeamRankings and our old models, which are logged only, so the Sunday review can compare them.
+Final scores: pro_feeds.py (free plans).
 Lines: our own Pinnacle fetches (odds_api.py), kept in odds_api_lines_{sport}.json (Actions cache + data branch).
 Until SEED_UNTIL the lines already logged in projections_{sport}.csv fill in, so it works from day one.
 """
@@ -29,6 +33,7 @@ MIN_GAMES = 60
 SEASON_DAYS = 200                # lines older than this belong to last season
 SEED_UNTIL = '2027-01-15'        # by then our own lines carry ~90% of the weight
 ET = 'America/New_York'
+GAP_STRONG = {'nba': 3.0, 'nhl': 5.0}    # highlighted from here: points / win-probability points
 NICK = {
     'nba': {'Hawks': 'ATL', 'Celtics': 'BOS', 'Nets': 'BKN', 'Hornets': 'CHA', 'Bulls': 'CHI', 'Cavaliers': 'CLE',
             'Mavericks': 'DAL', 'Nuggets': 'DEN', 'Pistons': 'DET', 'Warriors': 'GS', 'Rockets': 'HOU', 'Pacers': 'IND',
@@ -98,6 +103,25 @@ def collect(sport, kicks):
     return saved
 
 
+def scores(sport):
+    """{(date, home, away): home margin} from the score feeds."""
+    import pro_feeds as pf
+    df = pf.nba_scores() if sport == 'nba' else pf.nhl_scores()
+    if df is None or df.empty:
+        return {}
+    res = df['result'] if sport == 'nba' else df['home_goals'] - df['away_goals']
+    return dict(zip(zip(df['date'].astype(str), df['home'], df['away']), res.astype(float)))
+
+
+def b2b_adj(d):
+    """Points toward the home side from back-to-backs, per played NBA game."""
+    import situational as sit
+    day = pd.to_datetime(d['kick'], utc=True).dt.tz_convert(ET).dt.normalize().dt.tz_localize(None)
+    played, y = set(zip(d['home'], day)) | set(zip(d['away'], day)), pd.Timedelta(days=1)
+    return np.array([abs(sit.NBA_B2B['away']) * ((a, t - y) in played) - abs(sit.NBA_B2B['home']) * ((h, t - y) in played)
+                     for h, a, t in zip(d['home'], d['away'], day)])
+
+
 def games(sport, own, now):
     """Games already played: date, home, away, neutral, line (home margin), result (NaN when not in yet)."""
     key = lambda kick, h, a: (pd.Timestamp(kick).tz_convert(ET).strftime('%Y-%m-%d'), h, a)
@@ -108,6 +132,7 @@ def games(sport, own, now):
         res = pd.Series(dtype=float)
     log['result'] = log['game_id'].map(res)
     log[['home', 'away']] = log[['home', 'away']].replace({'UTA': 'UTAH'})      # early NHL rows used the scoreboard's code
+    feed = scores(sport)
     log['kickoff'] = pd.to_datetime(log['kickoff'], utc=True)
     log = log[(log['kickoff'] < now) & (log['kickoff'] > now - pd.Timedelta(days=SEASON_DAYS))]
     rows = {key(r.kickoff, r.home, r.away): {'kick': r.kickoff, 'home': r.home, 'away': r.away, 'neutral': bool(r.neutral),
@@ -117,6 +142,9 @@ def games(sport, own, now):
         if pd.Timestamp(v['kick']) < now:
             row = rows.setdefault(key(v['kick'], v['home'], v['away']), {'neutral': False, 'result': np.nan})
             row.update(kick=pd.Timestamp(v['kick']), home=v['home'], away=v['away'], line=v['line'], own=True)
+    for k, row in rows.items():
+        if k in feed:
+            row['result'] = feed[k]
     d = pd.DataFrame(list(rows.values()))
     if d.empty:
         return d
@@ -136,6 +164,8 @@ def fit(sport, d, now):
     X[:, n] = (~d['neutral'].astype(bool)).astype(float)
     line = d['line'].to_numpy(float)
     y = line + SCORE_W[sport] * np.nan_to_num(d['result'].to_numpy(float) - line)      # no score yet: the line alone
+    if sport == 'nba':
+        y = y - b2b_adj(d)
     age = (now - pd.to_datetime(d['kick'], utc=True)).dt.total_seconds().to_numpy() / 86400
     w = 0.5 ** (age / HALF_LIFE)
     P = np.eye(n + 1) * RIDGE
@@ -151,7 +181,7 @@ def build(sport, kicks):
         d = games(sport, collect(sport, kicks), now)
         rating, hfa = fit(sport, d, now)
         own = int(d['own'].sum()) if len(d) else 0
-        print(f'  Market rating (private test): {len(rating)} teams from {len(d)} games ({own} with our own Pinnacle line)'
+        print(f'  Market rating: {len(rating)} teams from {len(d)} games ({own} with our own Pinnacle line)'
               + (f', home edge {hfa:.2f}' if hfa is not None else ''))
     except Exception as e:
         print(f'  ! Market rating failed: {e}')
@@ -161,5 +191,36 @@ def build(sport, kicks):
         if home not in rating or away not in rating:
             return None
         return round(rating[home] - rating[away] + (0.0 if neutral else hfa), 3)
-    line.rating = rating
+    line.rating, line.hfa = rating, hfa
     return line
+
+
+def gap_html(sport, gap):
+    """The card's Gap: its size only, no side (gaps with this line have not predicted results)."""
+    if gap is None or gap != gap:
+        return '—'
+    nhl, gap = sport == 'nhl', round(abs(gap), 1)
+    if gap < (1.5 if nhl else 0.5):
+        return '<span class="edge none">Even</span>'
+    txt = f'{gap:.1f}%' if nhl else f'{gap:g} pt{"" if gap == 1 else "s"}'
+    return f'<span class="edge{" strong" if gap >= GAP_STRONG[sport] else ""}">{txt}</span>'
+
+
+def preview(sport, away, home, ours, market, gap, extra=()):
+    """Short write-up for a featured game: the two numbers, what the gap means, what to check. Never a lean."""
+    import dashboard_theme as theme
+    out = [f'The {away} visit the {home}. How the market has rated these teams lately makes it {"a pick'em" if ours == "PICK" else ours}.']
+    if gap is None or gap != gap:
+        out.append('No line is posted yet.')
+    elif abs(gap) < GAP_STRONG[sport]:
+        out.append(f'The current line is {market}, in step with that.')
+    else:
+        out.append(f'The current line is {market}. A gap that size usually means something changed: an injury, rest'
+                   + (', the starting goalie' if sport == 'nhl' else '') + ' or a new opinion of one of the teams.')
+    return ''.join(f'<p>{theme.esc(x)}</p>' for x in out + list(extra))
+
+
+METHOD = ('This page rates teams from the market itself: the closing lines of each team\'s recent games, nudged toward the '
+          'final scores, with newer games counting more (a game loses half its weight every 10 days). So <b>AlphaPoint</b> '
+          'is where the line would be if nothing had changed. <b>Gap</b> is how far the current line is from that. It is '
+          'something to explain, not an edge: over two past seasons, these gaps did not predict results. ')
