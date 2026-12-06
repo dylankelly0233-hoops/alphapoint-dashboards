@@ -176,7 +176,7 @@ def sport_report(sport, d, since=None):
         except ValueError:
             lines = {}
         for name, line in lines.items():
-            if name.startswith(('Haslametrics', 'Market rating')):      # no longer used (2026-11-29); its shadow line stays private
+            if name.startswith(('Haslametrics', 'Market rating', 'Market + players')):      # no longer used (2026-11-29); its shadow line stays private
                 continue
             if line is not None and line == line:
                 src_rows.setdefault(name, []).append((abs(r.result - line), abs(r.e_mkt), abs(r.e_ours)))

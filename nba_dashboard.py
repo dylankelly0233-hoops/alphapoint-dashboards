@@ -25,6 +25,7 @@ import featured as fx
 import injury_wire as wire
 import markets as mk
 import market_rating as mr
+import nba_shadow
 import pro_feeds as pf
 import matchups as mu
 import nba_value_metrics as vm
@@ -257,7 +258,7 @@ def generate_html(power, metrics, days, info):
                          'opened': info['opened'].get(g['game_id']),
                          'confidence': None,
                          'flags': ['news'] if ex.news_move(info['opened'].get(g['game_id']), g['market']) else [],
-                         'sources': {},
+                         'sources': g['shadow'],
                          'hfa': hfa_g - g['rest_adj'],   # logged home edge = home court only (calibrate.py)
                          'context': {'scale': SCALE, 'gap_verdict': gr.verdict('nba', g['game_id']), 'rest': g['rest_parts'] or None, 'inj': g.get('inj_parts') or None, 'signals': {t: s for t in (g['away'], g['home']) if (s := _signal(comp.get(t), gp.get(t, 0)))},
                                      'mu_side': mu.headline_side(mprof, mu.BASKETBALL_CATS, g['away'], g['home'])
@@ -356,6 +357,11 @@ def main():
     for _, gs in days:
         for g in gs:                        # home court + back-to-backs; absences are left for the gap to show
             g['hfa'] = (0.0 if g['neutral'] else HFA_POINTS) + g['rest_adj']
+    shadow = nba_shadow.live(past, players, dict(zip(tm['abbr'], tm['name'])))      # logged only, never shown
+    for _, gs in days:
+        for g in gs:
+            v, base = shadow and shadow(g['home'], g['away'], g['neutral']), mkt_line(g['home'], g['away'], g['neutral'])
+            g['shadow'] = {} if v is None or base is None else {nba_shadow.LABEL: round(v + g['rest_adj'], 2), mr.LABEL: round(base + g['rest_adj'], 2)}
     print(f'  {sum(len(g) for _, g in days)} games over {len(days)} days, {sum(g["market"] == g["market"] for _, gs in days for g in gs)} with a line, '
           f'{n_b2b} with a back-to-back; value metrics for {len(metrics)} teams')
 

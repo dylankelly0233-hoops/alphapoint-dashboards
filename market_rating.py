@@ -214,8 +214,8 @@ def games(sport, own, now):
     return d[d['line'].notna()].reset_index(drop=True)
 
 
-def fit(sport, d, now):
-    """({team: rating}, home edge) from played games; ({}, None) when there are too few."""
+def fit(sport, d, now, less=0.0):
+    """({team: rating}, home edge) from played games; ({}, None) when too few. less: points taken out of each game first."""
     if len(d) < MIN_GAMES:
         return {}, None
     teams = sorted(set(d['home']) | set(d['away']))
@@ -226,7 +226,7 @@ def fit(sport, d, now):
     line = d['line'].to_numpy(float)
     y = line + SCORE_W[sport] * np.nan_to_num(d['result'].to_numpy(float) - line)      # no score yet: the line alone
     if sport == 'nba':
-        y = y - b2b_adj(d)
+        y = y - b2b_adj(d) - less
     age = (now - pd.to_datetime(d['kick'], utc=True)).dt.total_seconds().to_numpy() / 86400
     w = 0.5 ** (age / HALF_LIFE)
     P = np.eye(n + 1) * RIDGE

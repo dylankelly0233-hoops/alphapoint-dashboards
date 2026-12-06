@@ -20,6 +20,7 @@ import requests
 ET = 'America/New_York'
 PUCK_FLOOR = 25
 TO_OURS = {'TBL': 'TB', 'LAK': 'LA', 'NJD': 'NJ', 'SJS': 'SJ', 'UTA': 'UTAH', 'WAS': 'WSH', 'GSW': 'GS', 'NOP': 'NO', 'NYK': 'NY', 'SAS': 'SA', 'UTH': 'UTAH'}
+MORE = ['fgm', 'dreb', 'ast', 'stl', 'blk', 'pf']      # nba_shadow.py's player values
 _left = [None]
 
 
@@ -144,7 +145,8 @@ def nba_players(scores):
         old = None
     if scores is None or scores.empty:
         return old
-    need = scores if old is None else scores[~scores['game_id'].isin(old['game_id'])]
+    have = [] if old is None or 'dreb' not in old else old.loc[old['dreb'].notna(), 'game_id']   # dreb: added 2026-12-06
+    need = scores[~scores['game_id'].isin(have)]
     if len(need) and os.environ.get('BALLDONTLIE_API_KEY'):
         got = _bdl('stats', start_date=str(need['date'].min()), end_date=str(need['date'].max()))
         ids = dict(zip(need['bdl'], zip(need['game_id'], need['date'])))
@@ -153,7 +155,7 @@ def nba_players(scores):
                  'player': f"{s['player']['first_name']} {s['player']['last_name']}".strip(), 'pos': s['player'].get('position') or '',
                  'minutes': mins(s.get('min')), 'pts': s.get('pts') or 0, 'fga': s.get('fga') or 0, 'fg3m': s.get('fg3m') or 0,
                  'fg3a': s.get('fg3a') or 0, 'ftm': s.get('ftm') or 0, 'fta': s.get('fta') or 0, 'oreb': s.get('oreb') or 0,
-                 'tov': s.get('turnover') or 0} for s in got or [] if s['game']['id'] in ids and mins(s.get('min')) > 0]
+                 'tov': s.get('turnover') or 0, **{c: s.get(c) or 0 for c in MORE}} for s in got or [] if s['game']['id'] in ids and mins(s.get('min')) > 0]
         new = pd.DataFrame(rows)
         if len(new):                                   # a game counts once both teams' minutes are in (240 a side)
             ok = new.groupby(['game_id', 'team'])['minutes'].sum().ge(215).groupby('game_id').sum()
@@ -161,6 +163,46 @@ def nba_players(scores):
         if len(new):
             old = _merge(path, old, new, ['game_id', 'team', 'player'])
     return old
+
+
+def nba_prior(value):
+    """
+    The two seasons before this one as totals per player (player, minutes, val), for nba_shadow.py. value: rows -> box value.
+    Read one month per build until all 14 are in; None until then.
+    """
+    path, y0 = 'nbav_feed_prior.csv', int(season_start()[:4])
+    old, _ = _saved(path, 1)
+    months = [(y, str(m)) for y in (y0 - 2, y0 - 1) for m in pd.period_range(f'{y}-10', f'{y + 1}-04', freq='M')]
+    have = set() if old is None else set(old['month'])
+    todo = [(y, m) for y, m in months if m not in have]
+    if todo and os.environ.get('BALLDONTLIE_API_KEY'):
+        y, m = todo[0]
+        got = _bdl('stats', **{'seasons[]': y, 'postseason': 'false', 'start_date': f'{m}-01', 'end_date': str(pd.Period(m).end_time.date())})
+        rows = [{'player': f"{s['player']['first_name']} {s['player']['last_name']}".strip(), 'minutes': float(str(s.get('min') or 0).split(':')[0] or 0),
+                 'tov': s.get('turnover') or 0, **{c: s.get(c) or 0 for c in ['pts', 'fga', 'fg3m', 'fg3a', 'ftm', 'fta', 'oreb'] + MORE}}
+                for s in got or [] if s.get('player')]
+        new = pd.DataFrame(rows)
+        if len(new):
+            new = new[new['minutes'] > 0]
+            new = new.assign(val=value(new)).groupby('player', as_index=False)[['minutes', 'val']].sum().assign(month=m)
+            old = new if old is None else pd.concat([old, new])
+            old.to_csv(path, index=False)
+            todo = todo[1:]
+        print(f'  NBA past seasons: {14 - len(todo)} of 14 months saved')
+    return None if todo or old is None else old[old['month'].isin([m for _, m in months])]
+
+
+def nba_rosters():
+    """{team: players on it now} from balldontlie's active list, read twice a day; {} without data."""
+    path = 'nbav_feed_rosters.csv'
+    old, fresh = _saved(path, 12)
+    if not fresh:
+        rows = [{'team': _code(p['team']), 'player': f"{p['first_name']} {p['last_name']}".strip()}
+                for p in _bdl('players/active') or [] if p.get('team')]
+        if len(rows) > 300:
+            old = pd.DataFrame(rows)
+            old.to_csv(path, index=False)
+    return {} if old is None else {t: set(x) for t, x in old.groupby('team')['player']}
 
 
 def nba_box(scores, players):
