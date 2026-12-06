@@ -4,27 +4,16 @@ AlphaPoint Sports — NBA Power & Value Dashboard
 Dylan Kelly
 
 Same design as the other dashboards:
-  1. Power Ratings  — composite of Sagarin + TeamRankings + our adjusted net rating, 0 = average team
+  1. Power Ratings  — market_rating.py: past Pinnacle lines + final scores, in points vs. an average team
   2. Value Metrics  — wins over expectation from nba_value_metrics.py
-  3. Games          — the next three game days: projected line (with home court), market spread,
-                      edge, line movement, trade signals
-  4. Markets        — Kalshi win probability and spread liquidity (markets.py)
+  3. Games          — the next three game days: our line (with home court and back-to-backs), Pinnacle's spread, the gap
+  4. Futures        — season simulations (futures.py)
   5. Injury Wire    — balldontlie's injury list filtered to players who matter by minutes
-
-Rating math
-  All three sources are in points (a rating gap = projected neutral-court margin):
-    Sagarin       overall rating, http://sagarin.com/sports/nbasend.htm
-    TeamRankings  predictive rating, https://www.teamrankings.com/nba/ranking/predictive-by-other
-    Net rating    nba_value_metrics.net_ratings(): opponent-adjusted points per 100 possessions,
-                  recency-weighted, converted to points per game. Its weight ramps up with games
-                  played (full weight at NET_FULL_GAMES), since early-season box scores are noisy.
-  Each source is centered on the league average, rescaled to the sources' average SD, then blended.
-  HFA_POINTS is added for the home team.
+Data: The Odds API (Pinnacle) and balldontlie (NBA ALL-STAR plan). No ESPN, Sagarin or TeamRankings since 2026-12-06.
 """
 
 import os
-import re
-from datetime import datetime, timedelta
+from datetime import datetime
 
 import numpy as np
 import pandas as pd
@@ -380,7 +369,7 @@ def main():
     units = mu.basketball_units(box) if not box.empty else pd.DataFrame()
     w = pd.concat([pd.DataFrame({'t': done['home'], 'w': done['result'] > 0}), pd.DataFrame({'t': done['away'], 'w': done['result'] < 0})])
     recs = {t: f'{int(x.sum())}-{int((~x).sum())}' for t, x in w.groupby('t')['w']}
-    freshness = [('Scores', *ex.fetched('nbav_feed_schedule.csv')), lines_fresh, ('Injury Wire', f"auto scan {wire_data['as_of']}", True)]
+    freshness = [('Scores', *ex.fetched('nbav_feed_games.csv')), lines_fresh, ('Injury Wire', f"auto scan {wire_data['as_of']}", True)]
     try:
         fs = fut.nba_schedule()
         groups = {t: (CONFERENCE[d], d) for d, ts in DIVISIONS.items() for t in ts}

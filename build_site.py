@@ -44,7 +44,8 @@ DASHBOARDS = [
 ]
 # Launch lineup (Dylan, 2026-11-24): only sports built entirely on data we may republish are published. The others
 # still build privately (their logs keep feeding research) but the site shows a "coming soon" page in their place.
-ACTIVE = {'nfl.html', 'cfb.html', 'cbb.html'}     # CFB on our own model since 2026-11-24 (Dylan)
+ACTIVE = {'nfl.html', 'cfb.html', 'cbb.html', 'nhl.html'}     # NHL back 2026-12-06 (Dylan); NBA once its data plan is on
+#    # CFB on our own model since 2026-11-24 (Dylan)
 
 LANDING_CSS = """
 .feat { padding: 16px 18px; margin: 0 0 16px; }
@@ -887,9 +888,9 @@ INFO = [
         ('CBB', 'Expected wins from scoring margin (Pythagorean), shooting luck (3-point and free-throw percentages set to '
                 'expected), and the Vegas spread; close-game record and opponent 3-point shooting are shown as luck flags.'),
         ('NBA', 'Same three measures as CBB (Pythagorean exponent 14, close games = 5 points or fewer or overtime), from '
-                'ESPN box scores.'),
-        ('NHL', 'In standings points: points vs. what expected-goal differential (MoneyPuck) and actual goal differential '
-                'support, PDO (shooting % + save %), one-goal and overtime/shootout records, and every goalie\'s goals '
+                'box scores.'),
+        ('NHL', 'In standings points: points vs. what 5-on-5 expected goals and actual goal differential '
+                'support, one-goal and overtime/shootout records, and every goalie\'s goals '
                 'saved above expected.'),
         ('EPL', 'In league points: points vs. expected points from every match\'s expected goals (xPts), expected-goal '
                 'difference, finishing (goals − xG) and goalkeeping (xG against − goals conceded).'),
@@ -1193,8 +1194,8 @@ def landing(results):
         + ''.join(f'<dt>{theme.esc(k)}</dt><dd>{theme.esc(v)}</dd>' for k, v in rows) + '</dl></section>'
         for title, rows in INFO) + '</div>'
     page = theme.render_page(title='AlphaPoint Sports', league='Home', headline='Sharper research, every game',
-                             subtitle='Power ratings, value metrics and market data for the NFL, college football and '
-                                      'college basketball, with more sports coming soon. Research, not picks.',
+                             subtitle='Power ratings, value metrics and market data for the NFL, NHL, college football '
+                                      'and college basketball, with more sports coming soon. Research, not picks.',
                              meta_items=[('Updated', updated)],
                              tabs=[('home', 'Dashboards', home), ('spotsguide', 'Strategies', spots_guide()),
                                    # Model performance is private since 2026-11-23 (Dylan: 'track it here, not publicly'):

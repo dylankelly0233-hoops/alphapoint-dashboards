@@ -20,10 +20,10 @@ import re
 import sys
 from datetime import datetime, timedelta
 
-PAGES = {'nfl': 'nfl.html', 'cfb': 'cfb.html', 'cbb': 'cbb.html'}
+PAGES = {'nfl': 'nfl.html', 'cfb': 'cfb.html', 'cbb': 'cbb.html', 'nhl': 'nhl.html'}
 # Not published yet (build_site.ACTIVE): the site holds a coming-soon page, so check the private build the CI writes to
 # the repo root. Logged as 'nba-preview' etc. and left out of RESULT; move a sport to PAGES when it goes live.
-PREVIEW = {'nba': 'nba_dashboard.html', 'nhl': 'nhl_dashboard.html'}
+PREVIEW = {'nba': 'nba_dashboard.html'}
 GAP_MIN = {'nfl': 2.0, 'cfb': 3.0, 'cbb': 4.0, 'nba': 3.0, 'nhl': 0.3}       # same as gap_research.GAP_MIN
 UPDATED_MAX_H = 30
 LOG_FILE = os.path.join('reports', 'site_check_log.csv')

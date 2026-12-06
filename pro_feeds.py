@@ -19,7 +19,7 @@ import requests
 
 ET = 'America/New_York'
 PUCK_FLOOR = 25
-TO_OURS = {'TBL': 'TB', 'LAK': 'LA', 'NJD': 'NJ', 'SJS': 'SJ', 'UTA': 'UTAH', 'GSW': 'GS', 'NOP': 'NO', 'NYK': 'NY', 'SAS': 'SA', 'UTH': 'UTAH'}
+TO_OURS = {'TBL': 'TB', 'LAK': 'LA', 'NJD': 'NJ', 'SJS': 'SJ', 'UTA': 'UTAH', 'WAS': 'WSH', 'GSW': 'GS', 'NOP': 'NO', 'NYK': 'NY', 'SAS': 'SA', 'UTH': 'UTAH'}
 _left = [None]
 
 
@@ -105,7 +105,7 @@ def nba_schedule():
     Every regular-season NBA game this season: game_id, bdl (its id there), date, kick, home, away, home_pts, away_pts,
     final (0/1), neutral, result. The whole season is read twice a day, the days around today at most hourly.
     """
-    path, full_path = 'nbav_feed_schedule.csv', 'nbav_feed_schedule_full.txt'
+    path, full_path = 'nbav_feed_games.csv', 'nbav_feed_games_full.txt'
     old, fresh = _saved(path, 0.9)
     if old is not None and str(old['date'].min()) < season_start():
         old, fresh = None, False                       # last season's file
