@@ -740,8 +740,9 @@ def generate_html(power, metrics, days, info):
             margin = g.get('proj', SCALE * (h_r - a_r) + (g.get('hfa', 0.0 if g['neutral'] else HFA_POINTS)))   # blended per-source line
             pm = theme.round_half(margin)
             proj = '—' if pd.isna(pm) else _line_text(g['home'] if pm >= 0 else g['away'], abs(pm))
-            mkt = '—' if pd.isna(g['market']) else _line_text(g['home'] if g['market'] >= 0 else g['away'], abs(g['market']))
-            if g.get('market_src') and mkt != '—':
+            mkt = (('Not posted yet' if not g.get('score') else '—') if pd.isna(g['market'])   # same wording as NFL / CFB
+                   else _line_text(g['home'] if g['market'] >= 0 else g['away'], abs(g['market'])))
+            if g.get('market_src') and not pd.isna(g['market']):
                 mkt += f' ({g["market_src"]})'          # CBBD has no line for this game: Pinnacle's, labeled
             mk_t = np.nan if g.get('market_src') else g['market']        # tested strategies / Best spots / priced value: CBBD lines only
             side = lambda t, rt, eid: {'name': t, 'logo': logo(t), 'rating': rt, 'sd': sd,
