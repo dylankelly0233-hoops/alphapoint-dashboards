@@ -44,8 +44,7 @@ DASHBOARDS = [
 ]
 # Launch lineup (Dylan, 2026-11-24): only sports built entirely on data we may republish are published. The others
 # still build privately (their logs keep feeding research) but the site shows a "coming soon" page in their place.
-ACTIVE = {'nfl.html', 'cfb.html', 'cbb.html', 'nhl.html'}     # NHL back 2026-12-06 (Dylan); NBA once its data plan is on
-#    # CFB on our own model since 2026-11-24 (Dylan)
+ACTIVE = {'nfl.html', 'cfb.html', 'cbb.html', 'nba.html', 'nhl.html'}     # NBA + NHL back 2026-12-06 (Dylan), on licensed feeds
 
 LANDING_CSS = """
 .feat { padding: 16px 18px; margin: 0 0 16px; }
@@ -1194,7 +1193,7 @@ def landing(results):
         + ''.join(f'<dt>{theme.esc(k)}</dt><dd>{theme.esc(v)}</dd>' for k, v in rows) + '</dl></section>'
         for title, rows in INFO) + '</div>'
     page = theme.render_page(title='AlphaPoint Sports', league='Home', headline='Sharper research, every game',
-                             subtitle='Power ratings, value metrics and market data for the NFL, NHL, college football '
+                             subtitle='Power ratings, value metrics and market data for the NFL, NBA, NHL, college football '
                                       'and college basketball, with more sports coming soon. Research, not picks.',
                              meta_items=[('Updated', updated)],
                              tabs=[('home', 'Dashboards', home), ('spotsguide', 'Strategies', spots_guide()),
