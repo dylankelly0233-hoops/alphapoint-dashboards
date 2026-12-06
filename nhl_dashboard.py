@@ -38,6 +38,7 @@ import featured as fx
 import gap_research as gr
 import injury_wire as wire
 import markets as mk
+import market_rating as mr
 import nhl_model as m
 import nhl_value_metrics as vm
 
@@ -507,6 +508,9 @@ def generate_html(power, metrics, days, info):
                 src_lines = {sname: round(h - a_ + hfa_g + g['goalie_adj'], 3)
                              for sname, h in by_src.get(g['home'], {}).items()
                              for a_ in [by_src.get(g['away'], {}).get(sname)] if a_ == a_ and a_ is not None and h == h}
+                ml = info['mkt_line'](g['home'], g['away'], g['neutral'])
+                if ml is not None:
+                    src_lines[mr.LABEL] = ml           # logged, never blended
                 plog.append({'game_id': g['game_id'], 'kickoff': g['kick'], 'home': g['home'], 'away': g['away'],
                              'neutral': g['neutral'], 'ours': g['margin'], 'market': g['mkt_margin'],
                              'opened': g['open_margin'],
@@ -536,7 +540,8 @@ def generate_html(power, metrics, days, info):
     now = pd.Timestamp.now(tz='America/New_York')
     gr.write_candidates('nhl', [{'gid': str(p['game_id']), 'kick': p['kickoff'], 'home': p['home'], 'away': p['away'],
                                  'home_name': short(p['home']), 'away_name': short(p['away']),
-                                 'ours': p['ours'], 'market': p['market'], 'opened': p.get('opened'), 'sources': p.get('sources'),
+                                 'ours': p['ours'], 'market': p['market'], 'opened': p.get('opened'),
+                                 'sources': {k: v for k, v in (p.get('sources') or {}).items() if '(shadow)' not in k},
                                  'ours_text': texts.get(p['game_id'], ('', ''))[0], 'market_text': texts.get(p['game_id'], ('', ''))[1]}
                                 for p in plog if pd.Timestamp(p['kickoff']) > now])   # Research Assistant (refresh_gap_research.md)
     featured_html = fx.tab(''.join(features), ('Game of the Day', 'The best matchup on the board by our power ratings'),
@@ -651,6 +656,7 @@ def main():
             project(g, rating, rates, lg, goalies, baseline)
     named = sum(1 for _, gs in days for g in gs for ha in ('home', 'away') if g[f'{ha}_goalie'][0])
     print(f'  {sum(len(g) for _, g in days)} games over {len(days)} days; {named} probable goalies named')
+    mkt_line = mr.build('nhl', [g['kick'] for _, gs in days for g in gs])       # private test, logged only
     by_location = dict(zip(tm['location'], tm['abbr']))
     kalshi_key = lambda label: KALSHI_ALIASES.get(label) or by_location.get(label)
     unmatched_k = build_markets(days, kalshi_key)
@@ -695,7 +701,7 @@ def main():
     except Exception as e:
         print(f'  ! totals model failed: {e}')
         total_fn = None
-    generate_html(power, metrics, days, {'total_fn': total_fn,
+    generate_html(power, metrics, days, {'total_fn': total_fn, 'mkt_line': mkt_line,
         'scale': scale, 'unmatched': sag_un, 'history': hist, 'freshness': freshness, 'wire': wire_data,
         'inj_cards': {t: d.get('card', []) for t, d in cands.get('teams', {}).items()},
         'records': m.records(res), 'results': res, 'rating': rating, 'rank': dict(zip(power['abbr'], power['rank'])),

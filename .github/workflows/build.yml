@@ -91,7 +91,7 @@ jobs:
         continue-on-error: true
         run: |
           git fetch -q origin data 2>/dev/null || exit 0
-          for f in nfl cfb cbb; do
+          for f in nfl cfb cbb nba nhl lines_nba lines_nhl; do
             [ -f odds_api_$f.json ] || (git show origin/data:odds_api_$f.json > odds_api_$f.json 2>/dev/null && echo "restored odds_api_$f.json from data branch") || rm -f odds_api_$f.json
           done
 

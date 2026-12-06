@@ -37,6 +37,7 @@ import gap_research as gr
 import featured as fx
 import injury_wire as wire
 import markets as mk
+import market_rating as mr
 import matchups as mu
 import nba_value_metrics as vm
 import situational as sit
@@ -435,7 +436,9 @@ def generate_html(power, metrics, days, info):
                          'opened': info['opened'].get(g['game_id']),
                          'confidence': ex.confidence_level(by_src.get(g['home'], {}), by_src.get(g['away'], {}), hfa_g),
                          'flags': ['news'] if ex.news_move(info['opened'].get(g['game_id']), g['market']) else [],
-                         'sources': ex.source_lines(by_src.get(g['home'], {}), by_src.get(g['away'], {}), hfa_g),
+                         'sources': {**ex.source_lines(by_src.get(g['home'], {}), by_src.get(g['away'], {}), hfa_g),
+                                     **({mr.LABEL: ml} if (ml := info['mkt_line'](g['home'], g['away'], g['neutral'])) is not None
+                                        else {})},       # logged, never blended
                          'hfa': hfa_g - g['rest_adj'] - g.get('inj_adj', 0.0),   # logged home edge = home court only (calibrate.py)
                          'context': {'scale': SCALE, 'gap_verdict': gr.verdict('nba', g['game_id']), 'rest': g['rest_parts'] or None, 'inj': g.get('inj_parts') or None, 'signals': {t: s for t in (g['away'], g['home']) if (s := _signal(comp.get(t), gp.get(t, 0)))},
                                      'mu_side': mu.headline_side(mprof, mu.BASKETBALL_CATS, g['away'], g['home'])
@@ -449,7 +452,8 @@ def generate_html(power, metrics, days, info):
     now = pd.Timestamp.now(tz='America/New_York')
     gr.write_candidates('nba', [{'gid': str(p['game_id']), 'kick': p['kickoff'], 'home': p['home'], 'away': p['away'],
                                  'home_name': short.get(p['home'], p['home']), 'away_name': short.get(p['away'], p['away']),
-                                 'ours': p['ours'], 'market': p['market'], 'opened': p.get('opened'), 'sources': p.get('sources')}
+                                 'ours': p['ours'], 'market': p['market'], 'opened': p.get('opened'),
+                                 'sources': {k: v for k, v in (p.get('sources') or {}).items() if '(shadow)' not in k}}
                                 for p in plog if pd.Timestamp(p['kickoff']) > now])   # Research Assistant (refresh_gap_research.md)
     featured_html = fx.tab(''.join(features), ('Game of the Day', 'The best matchup on the board by our power ratings'),
                            'No games left to play in the next two days.')
@@ -562,6 +566,7 @@ def main():
         for g in gs:
             # home court + back-to-backs + fresh absences
             g['hfa'] = (0.0 if g['neutral'] else HFA_POINTS) + g['rest_adj'] + g['inj_adj']
+    mkt_line = mr.build('nba', [g['kick'] for _, gs in days for g in gs])       # private test, logged only
     print(f'  Back-to-backs: {n_b2b} games with a team on the second night. Late absences priced: {n_inj}.')
     rating = dict(zip(power['abbr'], power['composite']))
     kalshi_key = lambda label: KALSHI_ALIASES.get(label) or by_location.get(label) or by_name.get(label)
@@ -603,7 +608,7 @@ def main():
     except Exception as e:
         print(f'  ! totals model failed: {e}')
         total_fn = None
-    generate_html(power, metrics, days, {'total_fn': total_fn, 'futures': futures_html, 'val_live': val.live_records('nba'),
+    generate_html(power, metrics, days, {'total_fn': total_fn, 'mkt_line': mkt_line, 'futures': futures_html, 'val_live': val.live_records('nba'),
         'scale': scale, 'weights': weights, 'sag_asof': sag_asof, 'unmatched': {'Sagarin': sag_un, 'TeamRankings': tr_un},
         'history': hist, 'freshness': freshness, 'wire': wire_data, 'inj_cards': {t: d.get('card', []) for t, d in cands.get('teams', {}).items()}, 'market_rows': market_rows,
         'records': vm.records(box), 'results': (box, spreads),

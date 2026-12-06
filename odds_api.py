@@ -25,12 +25,18 @@ import pandas as pd
 import requests
 
 BASE = 'https://api.the-odds-api.com/v4/sports'
-SPORT_KEYS = {'nfl': 'americanfootball_nfl', 'cbb': 'basketball_ncaab', 'cfb': 'americanfootball_ncaaf'}
+SPORT_KEYS = {'nfl': 'americanfootball_nfl', 'cbb': 'basketball_ncaab', 'cfb': 'americanfootball_ncaaf',
+              'nba': 'basketball_nba', 'nhl': 'icehockey_nhl'}
+# NBA / NHL (2026-12-06, market_rating.py, private test): pre-game fetches only, and only from credits the live sports'
+# pre-game fetches don't need. 'early pre' = before a matinee; the evening slate gets the usual 'pre'.
+PRE_ONLY = ('nba', 'nhl')
+MARKETS = {'nhl': 'h2h,totals'}       # everything else: spreads,totals
 # Sport calendar (Dylan, 2026-11-30: keep calls low): months each sport is fetched in, how far ahead its lines matter,
 # and the hour (ET) the 'pre' fetch aims at: NFL the day's first kickoff; CBB the evening slate (first tip 6 PM+).
-SEASON_MONTHS = {'nfl': (9, 10, 11, 12, 1, 2), 'cbb': (11, 12, 1, 2, 3, 4), 'cfb': (8, 9, 10, 11, 12, 1)}
+SEASON_MONTHS = {'nfl': (9, 10, 11, 12, 1, 2), 'cbb': (11, 12, 1, 2, 3, 4), 'cfb': (8, 9, 10, 11, 12, 1),
+                 'nba': (10, 11, 12, 1, 2, 3, 4, 5, 6), 'nhl': (10, 11, 12, 1, 2, 3, 4, 5, 6)}
 AHEAD_H = {'nfl': 24 * 7, 'cbb': 36, 'cfb': 24 * 7}
-PRE_FROM_HOUR = {'nfl': 0, 'cbb': 18, 'cfb': 0}
+PRE_FROM_HOUR = {'nfl': 0, 'cbb': 18, 'cfb': 0, 'nba': 18, 'nhl': 18}
 CREDIT_FLOOR = 40
 SLOTS = True              # the am + pre windows (see above); None = every build (paid plan)
 SHOW_BEST = False         # best available line + book picker: off since 2026-11-30 (see above)
@@ -90,6 +96,10 @@ def _slot(now, kicks, sport='nfl'):
                  and k.tz_convert(ET).hour >= PRE_FROM_HOUR.get(sport, 0)), default=None)
     if first is not None and first - now <= timedelta(minutes=90):
         return day + ' pre'
+    if sport in PRE_ONLY:
+        early = [k for k in kicks if now < k <= now + timedelta(minutes=90) and k.tz_convert(ET).hour < PRE_FROM_HOUR[sport]]
+        started = any(k <= now and k.tz_convert(ET).strftime('%Y-%m-%d') == day for k in kicks)
+        return day + ' early pre' if early and not started else None
     if 10 <= now.hour < 12:
         return day + ' am'
     if SHOW_BEST and 17 <= now.hour < 19:
@@ -117,16 +127,16 @@ def load(sport, kicks=()):
     if left is not None and left < CREDIT_FLOOR:
         print(f'  ! Odds API: {left} credits left, below {CREDIT_FLOOR}; showing the last fetch')
         return saved
-    if left is not None and not slot.endswith('pre'):
+    if left is not None and (sport in PRE_ONLY or not slot.endswith('pre')):
         days_left = (now + pd.offsets.MonthEnd(0)).day - now.day + 1
-        in_season = sum(1 for s in SPORT_KEYS if now.month in SEASON_MONTHS.get(s, ()))
+        in_season = sum(1 for s in SPORT_KEYS if s not in PRE_ONLY and now.month in SEASON_MONTHS.get(s, ()))
         if left - FETCH_COST < CREDIT_FLOOR + days_left * FETCH_COST * in_season:   # keep every pre-game fetch
-            print(f'  Odds API: skipping the {slot} fetch to save credits for pre-kickoff ({left} left)')
+            print(f'  Odds API: skipping the {sport.upper()} {slot} fetch to save credits for pre-kickoff ({left} left)')
             return saved
     try:
         where = {'regions': 'us,us_ex,eu'} if SHOW_BEST else {'bookmakers': SHARP}
         r = requests.get(f'{BASE}/{SPORT_KEYS[sport]}/odds', timeout=30, params={
-            'apiKey': key, **where, 'markets': 'spreads,totals', 'oddsFormat': 'american'})
+            'apiKey': key, **where, 'markets': MARKETS.get(sport, 'spreads,totals'), 'oddsFormat': 'american'})
         r.raise_for_status()
         events = r.json()
     except Exception as e:

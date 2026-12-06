@@ -175,7 +175,8 @@ SWAP_CHECKS = {'nfl': [('AlphaPoint (shadow)', 'nfelo', 100)],
                'cbb': [('AlphaPoint model', 'TeamRankings', 300), ('AlphaPoint v2 (shadow)', 'TeamRankings', 300),
                        ('AlphaPoint model', 'Haslametrics (shadow)', 300),          # 2026-11-29: out of the blend, compared only
                        ('AlphaPoint v2 (shadow)', 'Haslametrics (shadow)', 300)],
-               'nba': [('Net rating', 'TeamRankings', 200)]}
+               'nba': [('Net rating', 'TeamRankings', 200), ('Market rating (shadow)', 'TeamRankings', 150)],
+               'nhl': [('Market rating (shadow)', 'Sagarin', 150)]}
 
 
 def summarize(d, sport):
