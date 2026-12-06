@@ -719,7 +719,6 @@ def strip_lines(why):
     for rx, rep in _GAP_SIZE:
         out = rx.sub(rep, out)
     out = re.sub(r'\s{2,}', ' ', out).strip(' ;,:')
-    out = re.sub(r'([;:]) ([A-Z])(?=[a-z])', lambda m: f'{m.group(1)} {m.group(2).lower()}', out)   # '; About' -> '; about'
     if out and out[-1] not in '.!?':
         out += '.'
     return (out[:1].upper() + out[1:]) if out else ''
