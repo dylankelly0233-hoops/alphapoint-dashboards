@@ -796,6 +796,30 @@ def reword(why):
 VERDICT_LABEL = {'explained': 'Explained', 'partly': 'Partly', 'unexplained': 'Unexplained'}
 
 
+NEW_PTS = 1.0             # a player this big goes on the front of the card
+
+
+def not_in_line(sport, gid, names):
+    """
+    NBA / NHL card front, gap or no gap (Dylan, 2026-12-06: tell the reader what is changing in this game that our
+    projection could be missing): 'Our line may not include: ...'. The researcher's 'new' wording for the team when it
+    has one, else the sized lineup changes. Information only: it never says which way to go. '' when nothing is new.
+    """
+    ids, out = str(gid).split('_'), []
+    for t in ids[1:3] if sport in LEAN and len(ids) == 3 else []:
+        name = names.get(t, t)
+        x = ((notes(sport).get('teams') or {}).get(t) or {}).get('tonight') or {}
+        if str(x.get('gid')) == str(gid):              # researched: its 'new' wins, and no 'new' means nothing new
+            txt = str(x.get('new') or '').strip().rstrip('.')
+        else:
+            f = _pf(sport, t)
+            txt = ', '.join(f"{p['player']} {w} (≈{p['pts']:g} pts)" for k, w in (('out', 'out'), ('back', 'back'))
+                            for p in f.get(k) or [] if p['pts'] >= NEW_PTS)
+        if txt:
+            out.append(f'{name}: {txt}')
+    return f'Our line may not include: {"; ".join(out)}.' if out else ''
+
+
 def blurb(sport, gid, ours, market, completed=False, names={}):
     """
     The Research Assistant's one-line answer for the front of a pop-up game card (Dylan, 2026-11-30): verdict and why.
@@ -815,12 +839,11 @@ def blurb(sport, gid, ours, market, completed=False, names={}):
     # no verdict badge on the card front (Dylan, 2026-11-30: 'Partly' means little to a new reader; the sentence says
     # it). The verdict stays in Full details, spelled out ('Partly explained').
     if not (v in VERDICT_LABEL and why):
+        known = not_in_line(sport, gid, names)
         if not big:
-            return ''
-        ha = str(gid).split('_')        # NBA / NHL ids: YYYYMMDD_AWAY_HOME
-        known = changed_bits(sport, [(t, names.get(t, t)) for t in ha[1:3]], gid) if sport in LEAN and len(ha) == 3 else []
+            return f'<div class="gra"><div class="grh">{theme.k("Research Assistant")}</div>{theme.esc(known)}</div>' if known else ''
         why = ('Not researched yet: the Research Assistant looks into gaps like this on game day.'
-               + (f' What we can see so far: {"; ".join(known[:2])}.' if known else '') if sport in LEAN else
+               + (f' {known}' if known else '') if sport in LEAN else
                'Not researched yet: our line is well off the market; the Research Assistant checks it on its next run.')
     return (f'<div class="gra"><div class="grh">{theme.k("Research Assistant")}</div>{theme.esc(why)}</div>')
 
@@ -1072,7 +1095,7 @@ def card_row(sport, gid, ours, market, home, away, home_name, away_name, complet
     if changed:     # scripted facts on every NBA / NHL card, gap or not
         bits.append('<span class="gsub">What changed lately</span>')
         bits += [f'· {theme.esc(x)}.' for x in changed]
-        bits.append('<span class="hint">From our data feeds. '
+        bits.append('<span class="hint">From our data feeds. Our line is built from past games, so it may not include these. '
                     + ('Points are our estimate of the change from each team\'s recent games. ' if sport == 'nba' else '')
                     + 'A gap is something to explain, not an edge.</span>')
     io = if_out_game(sport, gid, home, away, ours, wire_items)

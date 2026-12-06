@@ -133,10 +133,16 @@ question: **what changed since these teams' last few games?** Keep usage low:
   report for the day, then Daily Faceoff's starting goalies. NBA: the official injury report, plus `what_changed` and
   `injury_wire` in the candidates. Search for a single team only when those pages raise a question (about 6-10 page
   reads for both leagues together). Write in `teams[<key>]`:
-  `"checked": "<now>", "tonight": {"gid": "<gid>", "text": "...", "source": "...", "url": "...", "date": "..."}, "watch": [...]`
+  `"checked": "<now>", "tonight": {"gid": "<gid>", "text": "...", "new": "...", "source": "...", "url": "...", "date": "..."}, "watch": [...]`
   - `tonight` is **required for every team**, one or two short sentences: key players out or questionable, who is back,
     and for NHL the expected goalie and whether he is confirmed. Nothing to report: "No new absences on the injury report."
     Replace the previous game's `tonight`.
+  - `new` (Dylan, 2026-12-06) is what is changing in this game that our line could be missing, whether or not we agree
+    with the market. It goes on the front of the card, so under ~110 characters: "Pastrnak newly out; McAvoy back after
+    missing 5 games". Check **newly back as carefully as newly out**. Include: a key player out who played most of the
+    last 3-5 games; a key player back who missed most of them; an NHL backup goalie starting; a new coach or trade.
+    Leave it out when nothing is new (a player out for weeks is not). Facts only: no side, no advice, and don't say
+    whether the market has it.
   - `watch`: only a real reason our rating is off now (a new absence, a return, a trade, a coaching change), at most 2
     per team. Most teams have none. Drop items that the team's last few games already reflect (about 2 weeks).
 - **Then the gaps it lists** (verdict, `why`, numbers, sources). No swings.
