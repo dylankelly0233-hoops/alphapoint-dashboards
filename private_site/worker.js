@@ -96,14 +96,15 @@ const LEVEL = { paid: 'a paid member', free: 'a free member', none: 'signed in, 
 const trialBar = (mode, level) => BAR.replace('This is the free version.', () => `Trial${mode ? (mode === 'paid' ? ' (after you start charging)' : ' (free accounts)') : ''}: you are ${LEVEL[level] || 'a visitor'}.`);
 
 /** The account strip at the top of every page: sign in / join, or who you are and sign out. */
-function accountStrip(env, member, level) {
+function accountStrip(env, member, level, email) {
   const link = 'style="color:#fff;text-decoration:underline;text-underline-offset:3px;padding:6px 0"';
   const out = `<a ${link} href="${member ? '/logout' : '/whop/logout'}">Sign out</a>`;
   const who = { paid: 'Full member', free: 'Free member' }[level] || (member ? 'Invited guest' : '');
-  const items = who ? `<span>${who}</span>${out}`
-    : level === 'none' ? `<a ${link} href="/login">Finish joining</a>${out}`
+  const mail = email ? `<span style="min-width:0;overflow:hidden;text-overflow:ellipsis">${email.replace(/[&<>"]/g, (c) => `&#${c.charCodeAt(0)};`)}</span>` : '';
+  const items = who ? `${mail}<span>${who}</span>${out}`
+    : level === 'none' ? `${mail}<a ${link} href="/login">Finish joining</a>${out}`
       : `<a ${link} href="/whop/start">Sign in</a><a style="background:#1a5fd0;color:#fff;font-weight:700;text-decoration:none;padding:6px 14px;border-radius:6px" href="${env.WHOP_JOIN.replace(/&/g, '&amp;')}">Join free</a>`;
-  return `<div role="navigation" aria-label="Account" style="display:flex;justify-content:flex-end;align-items:center;gap:18px;background:#0b1a2e;color:#c5d0de;padding:6px 16px;font:14px/1.4 system-ui,sans-serif">${items}</div>`;
+  return `<div role="navigation" aria-label="Account" style="background:#0b1a2e"><nav style="display:flex;justify-content:flex-end;align-items:center;gap:18px;box-sizing:border-box;max-width:1280px;margin:0 auto;white-space:nowrap;color:#c5d0de;padding:6px 16px;font:14px/1.4 system-ui,sans-serif">${items}</nav></div>`;
 }
 
 // What anyone can open without an account: home (from the free copy), the legal page, icons
@@ -150,16 +151,16 @@ export default {
       return r;
     }
     const w = whop ? await whopMember(request, env) : null;
-    const r = await serve(request, env, url, { mode, member, whop, level: w ? w.level : '', trial, preview: seen === 'free' });
+    const r = await serve(request, env, url, { mode, member, whop, level: w ? w.level : '', email: w ? w.email : '', trial, preview: seen === 'free' });
     if (w && w.cookie) r.headers.append('Set-Cookie', w.cookie);
     return r;
   },
 };
 
-async function serve(request, env, url, { mode, member, whop, level, trial, preview }) {
+async function serve(request, env, url, { mode, member, whop, level, email, trial, preview }) {
   const ask = (next) => (whop ? joinPage(next, env, level, trial) : loginPage(next, false));
   const full = member || mode === 'open' || level === 'paid' || (mode === 'account' && level === 'free');
-  const top = whop ? accountStrip(env, member, level) : '';
+  const top = whop ? accountStrip(env, member, level, email) : '';
   if (url.pathname === '/login') return full ? go('/') : ask('/');
   if (!full && mode === 'test') return loginPage(safe(url.pathname), false);
   if (preview || !full) {

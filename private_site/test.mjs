@@ -70,7 +70,7 @@ globalThis.fetch = async (u, o = {}) => {
   asked.push(u.host);
   if (down) throw new Error('down');
   if (u.pathname === '/oauth/token') return JSON.parse(o.body).code === 'good' && JSON.parse(o.body).code_verifier ? Response.json({ access_token: 'tok' }) : new Response('', { status: 400 });
-  if (u.pathname === '/oauth/userinfo') return Response.json({ sub: 'user_abc' });
+  if (u.pathname === '/oauth/userinfo') return Response.json({ sub: 'user_abc', email: 'a~b<i>@x.example' });
   return Response.json({ has_access: !!owns[u.pathname.split('/').pop()] });
 };
 const wenv = (ACCESS, WHOP_LIVE) => ({ ...env(ACCESS), WHOP_LIVE, WHOP_APP: 'app_1', WHOP_FREE: 'prod_free', WHOP_PAID: 'prod_paid', WHOP_JOIN: 'https://whop.com/checkout/plan_1', WHOP_API_KEY: 'fake' });
@@ -123,6 +123,7 @@ check('a practice login is no good on the real site', (await call('/nfl.html', l
 const strip = async (p, e, c) => (/aria-label="Account".*?<\/div>/s.exec(await text(p, e, c)) || [''])[0];
 check('strip: visitor can sign in or join', /Sign in.*Join free/s.test(await strip('/', live)));
 check('strip: member sees who they are and can sign out', /Free member.*whop\/logout/s.test(await strip('/nfl.html', live, free)) && /Full member/.test(await strip('/nfl.html', wenv('paid', 'yes'), paid)));
+check('strip: shows the email, safely', (await strip('/nfl.html', live, free)).includes('a~b&#60;i&#62;@x.example'));
 check('strip: guest signs out of the invite', /Invited guest.*"\/logout"/s.test(await strip('/nfl.html', live, member)));
 check('strip: signing out works', (await call('/whop/logout', live, free)).headers.get('set-cookie').startsWith('__Host-whop=;'));
 check('strip: the rest of the page is unchanged', (await text('/nfl.html', live, free)).replace(await strip('/nfl.html', live, free), '').replace('<div role="navigation" ', '') === readFileSync(new URL('./public/nfl.html', import.meta.url), 'utf8'));

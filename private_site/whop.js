@@ -6,7 +6,8 @@
  *   WHOP_API_KEY  secret: account API key, used only here to ask what a person has access to
  *   WHOP_SECRET   secret: the app's client secret (a 'confidential' app needs it)
  *   WHOP_LIVE     'yes' = real Whop. Anything else = the practice site, whose accounts count only in a tester's preview.
- * The cookie holds the Whop user id and level, signed. No email or Whop token is kept. Access is checked again every hour.
+ * The member's own cookie holds their Whop user id, level and email (shown at the top of the page), signed. Nothing is
+ * stored on our side, and no Whop token is kept. Access is checked again every hour.
  */
 const COOKIE = '__Host-whop';
 const FLOW = '__Host-whopflow';
@@ -45,8 +46,8 @@ async function sign(env, body) {
   return b64(await crypto.subtle.sign('HMAC', key, enc.encode(`whop ${api(env)} ${body}`)));
 }
 
-async function makeCookie(env, user, level, exp) {
-  const body = `${user}~${level}~${Date.now()}~${exp}`;
+async function makeCookie(env, user, level, exp, email) {
+  const body = `${user}~${level}~${Date.now()}~${exp}~${encodeURIComponent(email).replace(/~/g, '%7E')}`;
   return `${COOKIE}=${body}~${await sign(env, body)}; Max-Age=${Math.max(0, Math.round((exp - Date.now()) / 1000))}; ${attrs}`;
 }
 
@@ -57,19 +58,20 @@ async function has(env, user, product) {
 
 const levelOf = async (env, user) => ((await has(env, user, env.WHOP_PAID)) ? 'paid' : (await has(env, user, env.WHOP_FREE)) ? 'free' : 'none');
 
-/** {level: 'paid' | 'free' | 'none', cookie?: refreshed Set-Cookie} or null when not signed in with Whop. */
+/** {level: 'paid' | 'free' | 'none', email, cookie?: refreshed Set-Cookie} or null when not signed in with Whop. */
 export async function whopMember(request, env) {
   const raw = readCookie(request, COOKIE);
-  const m = /^((user_\w+)~(paid|free|none)~(\d+)~(\d+))~([\w-]{43})$/.exec(raw);
-  if (!m || Number(m[5]) < Date.now() || (await sign(env, m[1])) !== m[6]) return null;
+  const m = /^((user_\w+)~(paid|free|none)~(\d+)~(\d+)~([^~]*))~([\w-]{43})$/.exec(raw);
+  if (!m || Number(m[5]) < Date.now() || (await sign(env, m[1])) !== m[7]) return null;
+  const email = decodeURIComponent(m[6]);
   const age = Date.now() - Number(m[4]);
-  if (m[3] !== 'none' && age < RECHECK) return { level: m[3] };      // 'none' is asked again each time: they may have just joined
+  if (m[3] !== 'none' && age < RECHECK) return { level: m[3], email };      // 'none' is asked again each time: they may have just joined
   try {
     const level = await levelOf(env, m[2]);
-    return { level, cookie: await makeCookie(env, m[2], level, Number(m[5])) };
+    return { level, email, cookie: await makeCookie(env, m[2], level, Number(m[5]), email) };
   } catch (e) {
     console.log(`Whop: ${e.message}`);
-    return age < DAY ? { level: m[3] } : null;                       // Whop down: the last answer holds for a day
+    return age < DAY ? { level: m[3], email } : null;                       // Whop down: the last answer holds for a day
   }
 }
 
@@ -77,7 +79,7 @@ export async function whopMember(request, env) {
 export async function whopStart(url, env, next, headers) {
   const state = random(), verifier = random();
   const q = new URLSearchParams({
-    response_type: 'code', client_id: env.WHOP_APP, redirect_uri: `${url.origin}/whop/callback`, scope: 'openid',
+    response_type: 'code', client_id: env.WHOP_APP, redirect_uri: `${url.origin}/whop/callback`, scope: 'openid email',
     state, nonce: random(), code_challenge: b64(await crypto.subtle.digest('SHA-256', enc.encode(verifier))), code_challenge_method: 'S256',
   });
   return new Response(null, { status: 303, headers: { ...headers, Location: `${api(env)}/oauth/authorize?${q}`, 'Set-Cookie': `${FLOW}=${state}~${verifier}~${next}; Max-Age=900; ${attrs}` } });
@@ -94,10 +96,10 @@ export async function whopCallback(request, url, env) {
       grant_type: 'authorization_code', code, redirect_uri: `${url.origin}/whop/callback`, client_id: env.WHOP_APP, code_verifier: verifier,
       ...(env.WHOP_SECRET && { client_secret: env.WHOP_SECRET.trim() }),
     }));
-    const user = (await call('userinfo', `${api(env)}/oauth/userinfo`, { Authorization: `Bearer ${t.access_token}` })).sub;
+    const { sub: user, email } = await call('userinfo', `${api(env)}/oauth/userinfo`, { Authorization: `Bearer ${t.access_token}` });
     if (!/^user_\w+$/.test(user || '')) throw new Error('no user id');
     const level = await levelOf(env, user);
-    return { level, next, cookies: [await makeCookie(env, user, level, Date.now() + DAYS * DAY), `${FLOW}=; Max-Age=0; ${attrs}`] };
+    return { level, next, cookies: [await makeCookie(env, user, level, Date.now() + DAYS * DAY, typeof email === 'string' ? email.slice(0, 254) : ''), `${FLOW}=; Max-Age=0; ${attrs}`] };
   } catch (e) {
     console.log(`Whop: ${e.message}`);
     return { why: e.message };
