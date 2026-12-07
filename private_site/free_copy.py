@@ -24,7 +24,7 @@ PAID = {
     'fmixed': '=No lean. Our signals are mixed on this one.',
     'fchip.proven': '',
     'gtag.bounce': '', 'gtag.teaser': '', 'gtag.system': '',
-    'allspots': 'Best spots',                        # home page list of games with a tested strategy
+    'allspots': 'Best spots',                        # the Best spots tab
     'stratgrid': 'The strategies and their records',  # Strategies page (how we test stays free)
 }
 # Featured games are the teaser (Dylan, 2026-12-06): write-up and full Research Assistant are free on the home page and

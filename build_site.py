@@ -70,8 +70,8 @@ LANDING_CSS = """
 .fchip.marquee { background: rgba(37, 99, 235, .14); } .fchip.proven { background: rgba(15, 118, 110, .16); }
 .fchip.story { background: rgba(180, 83, 9, .14); } .fchip.tv { background: rgba(124, 58, 237, .13); }
 .fgo { font-size: 12.5px; color: var(--accent); font-weight: 600; margin-top: auto; }
-details.allspots { margin: 0 0 16px; } details.allspots > summary { cursor: pointer; font-weight: 700; color: var(--accent);
-                   padding: 8px 2px; list-style: none; } details.allspots > summary::-webkit-details-marker { display: none; }
+.spotsbtn { display: flex; justify-content: space-between; gap: 12px; margin: 0 0 16px; padding: 13px 16px; border-radius: 10px; background: var(--accent);
+            color: #fff; font-weight: 700; text-decoration: none; } .spotsbtn:hover { filter: brightness(1.08); }
 @media (max-width: 760px) { .featgrid { grid-template-columns: 1fr; } }
 
 .tiles { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; margin: 0 0 18px; }
@@ -815,7 +815,7 @@ root.querySelectorAll('.schip').forEach(function(c){c.addEventListener('click',f
     if not allr:
         body = '<p class="hint spotnone">Nothing qualifies in the next 7 days.</p>'
     return ('<section class="card spots"><div class="spots-head"><h2>Best spots</h2>'
-            '<span class="hint">Only edges that held up in testing · next 7 days · tap a game for why · '
+            '<span class="hint"><b>Research, not picks.</b> Games where a strategy that passed our tests applies · next 7 days · tap a game for why · '
             '<a href="#spotsguide" onclick="showTab(\'spotsguide\'); window.scrollTo(0, 0)">How this works →</a>'
             '</span></div>' + filters + body
             + ('<p class="hint spotnone sfnone" hidden>Nothing matches these filters.</p>' + script if allr else '')
@@ -863,8 +863,8 @@ INFO = [
                         'starters, and players returning. Curated once a day.'),
     ]),
     ('Best spots', [
-        ('What is listed', 'Upcoming games where a strategy that passed all of our tests applies. It is on the home page under '
-                           '"All games with a tested strategy". The Strategies tab explains each one, its record, and what is '
+        ('What is listed', 'Upcoming games where a strategy that passed all of our tests applies. They are in the Best '
+                           'spots tab on the home page. The Strategies tab explains each one, its record, and what is '
                            'still being tracked.'),
         ('What is left out', 'Unlucky / Lucky tags (a coin flip against the line in past seasons), college games with a line of '
                              '20+ points, and games where news explains why we differ from the market. The NBA and NHL have '
@@ -1195,7 +1195,8 @@ def landing(results):
             '<a href="index.html#guide" onclick="var t=document.querySelector(&#39;[data-page=guide]&#39;);if(t){t.click();scrollTo(0,0);return false}">'
             'How it works →</a></p>'
             f'<div class="tiles">{tiles}</div>{featured_games()}'
-            f'<details class="allspots"><summary>All games with a tested strategy ({n_proven}) →</summary>{spots_html}</details>'
+            f'<a class="spotsbtn" href="#spots" onclick="showTab(&#39;spots&#39;); window.scrollTo(0, 0); return false"><span>Best spots: '
+            f'{"nothing right now" if not n_proven else "1 game" if n_proven == 1 else f"{n_proven} games"}</span><span>See why →</span></a>'
             f'<p class="hint updated">Updated {updated} ET · updates every hour, 7 AM to 1 AM</p>')
     info = '<div class="info">' + ''.join(
         f'<section class="card"><h3>{theme.esc(title)}</h3><dl>'
@@ -1205,7 +1206,10 @@ def landing(results):
                              subtitle='Power ratings, value metrics and market data for the NFL, NBA, NHL, college football '
                                       'and college basketball, with more sports coming soon. Research, not picks.',
                              meta_items=[('Updated', updated)],
-                             tabs=[('home', 'Dashboards', home), ('spotsguide', 'Strategies', spots_guide()),
+                             tabs=[('home', 'Dashboards', home),
+                                   # its own tab since 2026-12-07 (Dylan); .allspots is what free_copy.py locks
+                                   ('spots', 'Best spots', f'<div class="allspots">{spots_html}</div>'),
+                                   ('spotsguide', 'Strategies', spots_guide()),
                                    # Model performance is private since 2026-11-23 (Dylan: 'track it here, not publicly'):
                                    # performance.json still feeds the daily digest and weekly email; perf_tab() is kept
                                    ('guide', 'How to use', guide()), ('info', 'Info', info)],
