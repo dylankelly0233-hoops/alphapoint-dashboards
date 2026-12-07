@@ -32,6 +32,9 @@ SPORT_KEYS = {'nfl': 'americanfootball_nfl', 'cbb': 'basketball_ncaab', 'cfb': '
 # from credits the football and college pre-game fetches don't need. About 130 credits a month for both.
 PRE_ONLY = ('nba', 'nhl')
 MARKETS = {'nba': 'spreads', 'nhl': 'h2h'}       # everything else: spreads,totals
+# Sports whose fetch also asks for totals today (+1 credit): nba_dashboard adds 'nba' on days with a Cold Snap Over game
+# (Dylan, 2026-12-06), about 15 credits a month.
+ADD_TOTALS = set()
 # Sport calendar (Dylan, 2026-11-30: keep calls low): months each sport is fetched in, how far ahead its lines matter,
 # and the hour (ET) the 'pre' fetch aims at: NFL the day's first kickoff; CBB the evening slate (first tip 6 PM+).
 SEASON_MONTHS = {'nfl': (9, 10, 11, 12, 1, 2), 'cbb': (11, 12, 1, 2, 3, 4), 'cfb': (8, 9, 10, 11, 12, 1),
@@ -133,13 +136,13 @@ def load(sport, kicks=()):
     if left is not None and (sport in PRE_ONLY or not slot.endswith('pre')):
         days_left = (now + pd.offsets.MonthEnd(0)).day - now.day + 1
         in_season = sum(1 for s in SPORT_KEYS if s not in PRE_ONLY and now.month in SEASON_MONTHS.get(s, ()))
-        if left - (1 if sport in PRE_ONLY else FETCH_COST) < CREDIT_FLOOR + days_left * FETCH_COST * in_season:   # keep every pre-game fetch
+        if left - (1 + (sport in ADD_TOTALS) if sport in PRE_ONLY else FETCH_COST) < CREDIT_FLOOR + days_left * FETCH_COST * in_season:   # keep every pre-game fetch
             print(f'  Odds API: skipping the {sport.upper()} {slot} fetch to save credits for pre-kickoff ({left} left)')
             return saved
     try:
         where = {'regions': 'us,us_ex,eu'} if SHOW_BEST else {'bookmakers': SHARP}
         r = requests.get(f'{BASE}/{SPORT_KEYS[sport]}/odds', timeout=30, params={
-            'apiKey': key, **where, 'markets': MARKETS.get(sport, 'spreads,totals'), 'oddsFormat': 'american'})
+            'apiKey': key, **where, 'markets': MARKETS.get(sport, 'spreads,totals') + (',totals' if sport in ADD_TOTALS else ''), 'oddsFormat': 'american'})
         r.raise_for_status()
         events = r.json()
     except Exception as e:

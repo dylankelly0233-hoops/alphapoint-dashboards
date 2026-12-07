@@ -349,14 +349,14 @@ def nba_cold3(box, done):
     return out
 
 
-def nba_cold_over(cold, home, away, completed):
+def nba_cold_over(cold, home, away, completed, total=None):
     """TRACKING ONLY: Cold Snap Over (N15). Both teams 10+ games, regular season, both at or under 34.17% -> over.
-    Only call it for each team's NEXT game. We don't fetch NBA totals, so there is no number to show or grade yet."""
+    Only call it for each team's NEXT game. total: Pinnacle's, fetched only on days with a tagged game."""
     h, a = cold.get(home), cold.get(away)
     if completed or not h or not a or min(h[1], a[1]) < 10 or max(h[1], a[1]) >= 82 or max(h[0], a[0]) > NBA_COLD:
         return []
     label, record = NEW_TRACK['nba_cold_over']
-    return [{'key': 'nba_cold_over', 'label': label, 'pick': 'Over', 'record': record, 'side': 'over', 'line': None,
+    return [{'key': 'nba_cold_over', 'label': label, 'pick': f'Over {total:g}' if total else 'Over', 'record': record, 'side': 'over', 'line': total,
              'kind': 'total', 'tentative': True, 'tracking': True,
              'why': f"threes have fallen at {100 * a[0]:.0f}% and {100 * h[0]:.0f}% in the two teams' last 5 games (both sides' shots); cold shooting tends to warm up"}]
 
@@ -447,7 +447,7 @@ def bet_text(it, ctx):
     pts = lambda v: f'{v:g} pt{"" if v == 1 else "s"}'
     if b == 'teaser':
         return 'Tested at the closing line: applies while the underdog is +1.5 to +3'
-    if b == 'close' and what == 'Over':       # Cold Snap Over: no NBA total on the page
+    if b == 'close' and it.get('name') == NAMES['nba_cold_over']:
         return 'Tested vs the closing total, not proven yet'
     if b == 'close':
         return f'Tested vs the closing line: {what} (held up against the closing line in past seasons)'

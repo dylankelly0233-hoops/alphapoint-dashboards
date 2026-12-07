@@ -429,19 +429,29 @@ TRACKED = {   # key -> (name, backtest) for the weekly 'Tracking' section
     'nfl_bye_edge': ('NFL Fresh Legs', '54% of 556 vs the opener, near miss'),
     'nfl_div_under': ('NFL Family Feud Under', '53% of 1,195 vs the opener, near miss'),
     'nfl_off_sr': ('NFL Moving the Chains (better offensive success rate)', '53% of 4,030 vs the opener'),
+    'nba_cold_over': ('NBA Cold Snap Over (both teams cold from three)', '57% of 294 vs the closing total'),
     'cfb_lag': ('CFB Scoreboard Lag (margins trail success rates)', '56% of 577 vs the opener'),
     'mlb_aces_under': ('MLB Aces Under (two strong starters, total 8.5+)', '+20% per bet over 194 vs the close'),
 }
 
 
+def nba_points():
+    """{(date, home, away): total points} from the licensed score feed (never saved)."""
+    import pro_feeds as pf
+    d = pf.nba_scores()
+    return {} if d is None or d.empty else dict(zip(zip(d['date'].astype(str), d['home'], d['away']), (d['home_pts'] + d['away_pts']).astype(float)))
+
+
 def tracking_record(scored):
     """Leans we track but have NOT proven (never on Best spots): graded vs the first-seen line and the last line.
-    CFB logs context 'los' = [side, gap]; CBB and NFL log context 'track' = [[key, side], ...] (spreads only)."""
+    CFB logs context 'los' = [side, gap]; CBB and NFL log context 'track' = [[key, side], ...] (spreads only);
+    NBA logs Cold Snap Over with Pinnacle's last total in context 'total', graded on total points."""
     rows = []
-    for sport in ('cfb', 'cbb', 'nfl', 'mlb'):
+    for sport in ('cfb', 'cbb', 'nfl', 'mlb', 'nba'):
         d = scored.get(sport)
         if d is None or d.empty or 'context' not in d:
             continue
+        pts = nba_points() if sport == 'nba' else {}
         for g in d.itertuples():
             try:
                 ctx = json.loads(g.context) or {}
@@ -451,6 +461,12 @@ def tracking_record(scored):
             if not picks or g.result != g.result:
                 continue
             for key, side in picks:
+                if key == 'nba_cold_over':
+                    line = (ctx.get('total') or [None, None])[1]
+                    t = pts.get((g.kickoff.tz_convert(ET).strftime('%Y-%m-%d'), g.home, g.away))
+                    if line and t is not None and t != line:
+                        rows.append({'key': key, 'bench': 'last total', 'won': float(t > line)})
+                    continue
                 for bench, line in (('first seen', g.opened), ('last line', g.market_last)):
                     if line == line and line is not None and g.result != line:
                         rows.append({'key': key, 'bench': bench, 'won': float((g.result > line) == (side == 'home'))})
