@@ -1158,7 +1158,7 @@ def main():
     ranks = fetch_ap_ranks()
     print(f'  AP Top 25: {len(ranks)} teams.')
     print(f'  Matchups: unit stats for {len(units)} teams.')
-    freshness += [('Box scores', *ex.fetched(vm._cache('box2'))), ('Lines', 'ESPN, live each refresh', True),
+    freshness += [('Box scores', *ex.fetched(vm._cache('box2'))), ('Lines', 'CollegeBasketballData, live each refresh', True),
                   ex.wire_freshness(wire_data)]
 
     try:

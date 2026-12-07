@@ -193,7 +193,7 @@ def notes(d):
                    (f'No trade signal ({"+" if wins > 0 else "−"}{abs(wins):.1f} {unit} vs expected)' if wins is not None
                     else 'Value metrics start after a few games'))
         inj = (d.get('injuries') or {}).get(team) or []
-        inj_txt = '; '.join(inj[:2]) if inj else 'No impactful injury news'
+        inj_txt = '; '.join(x.rstrip('. ') for x in inj[:2]) if inj else 'No impactful injury news'
         rows += (f'<div class="fx-note"><b>{theme.esc(team)}</b><span>Value: {theme.esc(sig_txt)}</span>'
                  + (f'<span>Injuries: {theme.esc(inj_txt)}</span>' if 'injuries' in d else '') + '</div>')
     return f'<div class="fx-notes">{rows}</div>'

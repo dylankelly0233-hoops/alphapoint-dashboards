@@ -353,7 +353,7 @@ def impact_text(it):
             f'{imp["mpg"]:g} min/game{played}</span>')
 
 
-def injury_tab(games, wire, team_info, note):
+def injury_tab(games, wire, team_info, note, empty='No impactful injury news this week.'):
     """
     games: list of dict(away, home, when) with team keys; wire: injury_wire.load_wire() result;
     team_info(key) → (display name, logo class). note: one line on the sources for this sport.
@@ -383,11 +383,11 @@ def injury_tab(games, wire, team_info, note):
     if wire['mode'] == 'curated':
         status = f'Curated for betting impact · updated {esc(wire["as_of"])}'
     else:
-        status = (f'Automatic scan, rules only · updated {esc(wire["as_of"])}. The curated version is written '
-                  f'during scheduled refreshes.')
+        status = (f'Automatic scan, rules only · updated {esc(wire["as_of"])}. A reviewed version '
+                  f'replaces it after our daily research.')
     quiet_html = (f'<p class="hint wquiet"><b>No impactful injury news:</b> {"; ".join(quiet)}</p>' if quiet else '')
     return (f'<div class="sechead"><h2>Injury Wire</h2><span class="hint">{status}</span></div>'
-            f'{movers_html}<div class="wgrid">{blocks or "<p class=hint>No impactful injury news this week.</p>"}</div>'
+            f'{movers_html}<div class="wgrid">{blocks or f"<p class=hint>{esc(empty)}</p>"}</div>'
             f'{quiet_html}'
             + method_note(
                 'Only injury news that could move a line: <b>QB</b> status changes, <b>clusters</b> (2+ starters out in '

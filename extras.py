@@ -369,7 +369,7 @@ def freshness_bar(items):
 def wire_freshness(wire_data):
     """Freshness chip for the Injury Wire: amber until the daily curated version replaces the automatic scan."""
     curated = wire_data['mode'] == 'curated'
-    return ('Injury Wire', f"{'curated' if curated else 'auto scan'} {wire_data['as_of']}", curated, 'not curated yet')
+    return ('Injury Wire', f"{'curated' if curated else 'auto scan'} {wire_data['as_of']}", curated, 'not reviewed yet')
 
 
 # ==========================================

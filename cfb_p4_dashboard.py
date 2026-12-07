@@ -532,6 +532,26 @@ def recheck_lines(df, sharp):
     return df
 
 
+def pinnacle_fallback(df, sharp):
+    """
+    CFBD has no book line for many bowls while Pinnacle does: show Pinnacle's as the market, labeled on the card
+    (market_src), same as CBB. It is never logged as CFBD's opening / first-seen line, and the tested strategies,
+    Best spots and priced value keep to CFBD lines only.
+    """
+    if df.empty:
+        return df
+    df['market_src'] = ''
+    for i, r in df.iterrows():
+        s = (sharp or {}).get(frozenset((r['home'], r['away'])))
+        hp = (s or {}).get('now', (None,))[0]
+        if r['completed'] or not pd.isna(r['market']) or hp is None:
+            continue
+        df.at[i, 'market'] = float(hp) if s.get('home') == r['home'] else -float(hp)      # home spread, - = home favored
+        df.at[i, 'market_src'], df.at[i, 'market_open'] = 'Pinnacle', None
+    print(f"  Pinnacle's line shown for {(df['market_src'] != '').sum()} games CFBD has no line for.")
+    return df
+
+
 def _hfa(r):
     """This game's home edge (crowd-scaled); flat for rows without one, none at neutral sites."""
     v = getattr(r, 'hfa', None)
@@ -904,21 +924,24 @@ def generate_html(p4, vals, sched, week, season_type, info):
                                  'signal': theme.signal_pill(v, spot, strong), 'color': meta.get(t, (None, ''))[1]}
         # CFBD spreads are home-perspective with negative = home favored, so the market's home margin is −spread
         mkt_margin = -r.market if r.market == r.market else np.nan
+        mk_t = np.nan if r.market_src else mkt_margin      # tested strategies / Best spots / priced value: CFBD lines only
+        if r.market_src:
+            mkt += f' ({r.market_src})'
         edge = theme.edge_text(pm, mkt_margin, r.home, r.away)
         bowl = getattr(r, 'season_type', season_type) == 'postseason'
         # Bounce-back is an AWAY-team pattern: at a neutral bowl 'away' is only how the game is listed
         labels = [] if bowl and r.neutral else blowout_tags(r, last)[1]
         v2 = cfbm.line(info.get('shadow'), r.home, r.away, r.neutral)
-        sysl = sy.cfb(int(getattr(r, 'week', week) or week), getattr(r, 'season_type', season_type), v2, info['opened'].get(str(r.game_id)), mkt_margin, r.home, r.away, r.completed)
+        sysl = sy.cfb(int(getattr(r, 'week', week) or week), getattr(r, 'season_type', season_type), v2, info['opened'].get(str(r.game_id)), mk_t, r.home, r.away, r.completed)
         los = sy.cfb_los(info.get('los') or {}, r.home, r.away, r.completed)     # tracking only, not on Best spots
-        lag = sy.cfb_lag(info.get('lag') or {}, mkt_margin, r.home, r.away, r.completed, r.kick)    # tracking only too
-        extra = sy.los_item(los, mkt_margin) + sy.items(lag)
+        lag = sy.cfb_lag(info.get('lag') or {}, mk_t, r.home, r.away, r.completed, r.kick)    # tracking only too
+        extra = sy.los_item(los, mk_t) + sy.items(lag)
         held = {t: d for t, d in (info.get('held') or {}).items() if t in (r.home, r.away)} if not r.completed else {}
         if held:                                     # a team's latest game isn't in the stats yet: no strategies
             sysl, extra, labels, lag = [], [], [], []
         if labels:                                   # the old bounce-back label: not proven against the line
             bm, bopp = last.get(r.away, (0, ''))
-            extra.append({'action': 'Back', 'what': sy._side(r.away, -mkt_margin) if mkt_margin == mkt_margin else r.away,
+            extra.append({'action': 'Back', 'what': sy._side(r.away, -mk_t) if mk_t == mk_t else r.away,
                           'name': 'Bounce-Back', 'bench': 'close', 'side': 'away', 'why': f'{r.away} lost by {-bm} to {bopp} last time out', 'tracking': True,
                           'title': f'Away teams off a {BLOWOUT_MARGIN}+ point loss covered 55.4% (739 games, 2016-25), '
                                    f'not strong enough to count as proven'})
@@ -929,7 +952,7 @@ def generate_html(p4, vals, sched, week, season_type, info):
         nh = None if r.completed else gr.lean_hold('cfb', r.game_id, r.home, r.away, r.home, r.away,
                                                    (info['wire'] or {}).get('items'))
         # the Best spots entry first, so the card's Strategies row can carry its Fair Line Value line too
-        sp = ex.spot('CFB', 'cfb.html#sched', r.kick, r.away, r.home, r.margin, mkt_margin, labels,
+        sp = ex.spot('CFB', 'cfb.html#sched', r.kick, r.away, r.home, r.margin, mk_t, labels,
                              [(r.away, sig(r.away_value)), (r.home, sig(r.home_value))],
                              info['opened'].get(str(r.game_id)), big, tbd=bool(getattr(r, 'tbd', False)),
                              key='cfb', total=(t_ours, t_mkt), gid=r.game_id,
@@ -947,7 +970,7 @@ def generate_html(p4, vals, sched, week, season_type, info):
         # Pop-up card (Dylan, 2026-11-30, same as NFL): Full details = Research Assistant, sharp market, line, then the rest
         line_html = ex.line_move(info['opened'].get(str(r.game_id)), mkt_margin, pm, r.home, r.away)
         strat_html = sy.hold_row(held, theme.esc, theme.k) if held else sy.tag_html(sysl, theme.esc, extra, k=theme.k, ctx={
-            'opened': info['opened'].get(str(r.game_id)), 'market': mkt_margin,
+            'opened': info['opened'].get(str(r.game_id)), 'market': mk_t,
             'open_total': ex.first_total('cfb', r.game_id, getattr(r, 'total', None)), 'total': getattr(r, 'total', None)},
             hold=nh)
         conf_html = ex.rating_confidence(info['by_source'].get(r.home, {}), info['by_source'].get(r.away, {}),
@@ -961,7 +984,7 @@ def generate_html(p4, vals, sched, week, season_type, info):
         if not r.completed:
             odds_html = oa.sharp_row((info.get('sharp') or {}).get(frozenset((r.home, r.away))),
                                      str, info.get('odds_fetched'), theme.k, theme.esc)
-        pr = '' if big or r.completed else val.card_row('cfb', r.margin, mkt_margin, r.home, r.away, info['val_live'])
+        pr = '' if big or r.completed else val.card_row('cfb', r.margin, mk_t, r.home, r.away, info['val_live'])
         pr += '' if r.completed else tot.card_row('cfb', t_ours, t_mkt)
         # since 2026-11-24 the line is our model's: its own home-field part (no separate crowd term), rating gap the rest
         why_html = ex.why_row([('Ratings', r.margin - _hfa(r)), ('Home field', _hfa(r))], r.margin, mkt_margin, r.home, r.away, lead=pr,
@@ -992,7 +1015,7 @@ def generate_html(p4, vals, sched, week, season_type, info):
                      'ours': r.margin, 'market': mkt_margin, 'opened': info['opened'].get(str(r.game_id)),
                      'confidence': ex.confidence_level(h_src, a_src, hfa_g, big),
                      'flags': (['news'] if ex.news_move(info['opened'].get(str(r.game_id)), mkt_margin) else [])
-                              + (['lopsided'] if big else []),
+                              + (['lopsided'] if big else []) + (['pinnacle_market'] if r.market_src else []),
                      'sources': {MODEL_LABEL: v2} if v2 is not None else {},
                      'hfa': hfa_g,
                      'context': {'scale': SCALE, 'crowd': _crowd(r), 'total': [None if t_ours != t_ours else round(t_ours, 1),
@@ -1034,7 +1057,7 @@ def generate_html(p4, vals, sched, week, season_type, info):
                    'reg' if r.season_type != 'postseason' else 'bowl')
             groups[key].append(game_html(r, last))
         heads = {'cfp': ('College Football Playoff', 'First-round games are on campus, so home field counts. Later rounds are added when both teams are set'),
-                 'reg': ('Regular season finale', ''), 'bowl': ('Bowl games', 'By date, all at neutral sites'),
+                 'reg': ('Regular season finale', ''), 'bowl': ('Bowl games', 'By date, nearly all at neutral sites'),
                  'done': ('Finished games', '')}
         return ('<p class="hint wknote">Bowl lines are our regular ratings plus a conference adjustment. They do not know who has '
                 'opted out, transferred or changed coaches, so read the bowl news on each card first.</p>'
@@ -1087,6 +1110,7 @@ def generate_html(p4, vals, sched, week, season_type, info):
             ('Every announced bowl between FBS teams, plus the last regular-season game. Bowl and round names come from '
              'collegefootballdata.com. <b>Conference adjustment</b>: bowls mostly match teams from different conferences, so '
              'our line adds how strong each conference has played against the others (points are in Full details). '
+             'A market line marked <b>(Pinnacle)</b> is from that sportsbook, shown when our usual source has none yet. '
              if bowls else 'Every game with an FBS team, this week and next (use the switch; filter by conference above). ')
             + f'<b>Projected</b> is the composite rating gap plus '
             f'the home team\'s home-field edge (at neutral sites our model still gives the team listed as home about 1 point). Home field is worth {HFA_POINTS:g} points with a typical '
@@ -1109,7 +1133,9 @@ def generate_html(p4, vals, sched, week, season_type, info):
     injury_html = theme.injury_tab(
         games, info['wire'], lambda t: (t, _logo(t, meta)),
         'College programs rarely publish structured injury reports, so CFB items come from recent news coverage '
-        'of each team.')
+        'of each team.',
+        empty=('No bowl news yet. Injuries, opt-outs and coaching changes are checked in the week before each game.' if bowls
+               else 'No impactful injury news this week.'))
 
     # --- Markets tab ---
     for row in info['market_rows']:
@@ -1160,7 +1186,7 @@ def build_markets(sched, meta):
         k = mk.kalshi_view(g, r.home, r.away)
         if k is None:
             missing.append(r.game_id)
-        posted = -r.market if r.market == r.market else None      # CFBD spread is negative when home is favored
+        posted = -r.market if r.market == r.market and not r.market_src else None      # CFBD spread is negative when home is favored
         spread = None
         if g and posted is not None and abs(posted) >= 0.5:
             fav, dog = (r.home, r.away) if posted > 0 else (r.away, r.home)
@@ -1282,7 +1308,7 @@ def main():
     oa.report_unmatched(odds, cfb_match, 'CFB')          # '  !' lines reach the digest's Health section
     print(f"  Sharp market (Pinnacle): {len(sharp)} of {len(odds.get('events') or [])} games matched, "
           f"fetched {odds.get('fetched') or 'never'}")
-    sched, next_sched = recheck_lines(sched, sharp), recheck_lines(next_sched, sharp)
+    sched, next_sched = (pinnacle_fallback(recheck_lines(d, sharp), sharp) for d in (sched, next_sched))
     market_rows, no_kalshi = build_markets(sched, meta)
     print(f'  Kalshi prices for {len(market_rows) - len(no_kalshi)} of {len(market_rows)} games.')
 
