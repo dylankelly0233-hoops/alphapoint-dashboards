@@ -1251,7 +1251,7 @@ document.querySelectorAll('table.sortable').forEach(t => {
   const hash = s => { let h = 0; for (let i = 0; i < s.length; i++) h = (h * 31 + s.charCodeAt(i)) | 0; return s ? String(h) : ''; };
   const foot = (c, label) => { const d = Array.from(c.querySelectorAll('footer > div')).find(x => x.textContent.indexOf(label) === 0);
                                return d ? clean(d.textContent.slice(label.length)).replace(/^[?] */, '') : ''; };
-  const line = s => /^(Not posted|Updates )/.test(s || '') ? '' : (s || '').replace(' (Pinnacle)', '');
+  const line = s => /^(Not posted|Updates )/.test(s || '') ? '' : (s || '').replace(/ [(][A-Za-z]+[)]$/, '');
   const fp = c => {
     let r = '';
     const ra = c.querySelector('.gapwhy');

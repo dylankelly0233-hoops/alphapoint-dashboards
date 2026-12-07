@@ -999,7 +999,7 @@ def generate_html(power, metrics, days, info):
 # 6. MAIN
 # ==========================================
 def load_sharp(days, teams):
-    """Pinnacle (The Odds API) for the upcoming games: (odds file contents, {frozenset(teams): sharp line})."""
+    """Pinnacle (The Odds API) for the upcoming games: (odds file contents, {frozenset(teams): sharp line}, backup lines)."""
     # sharp market (Pinnacle first seen -> now), The Odds API, budget-scheduled (odds_api.py)
     mascots = dict(zip(teams['team'], teams['mascot'].fillna(''))) if 'mascot' in teams else {}
     kicks = [g['kick'] for d in days for g in d[1] if not g['score']] if days and isinstance(days[0], tuple) else []
@@ -1021,12 +1021,12 @@ def load_sharp(days, teams):
     oa.report_unmatched(odds, cbb_match, 'CBB')          # '  !' lines reach the digest's Health section
     print(f"  Sharp market (Pinnacle): {len(sharp)} of {len(odds.get('events') or [])} games matched, "
           f"fetched {odds.get('fetched') or 'never'}")
-    return odds, sharp
+    return odds, sharp, oa.fallback_lines(odds, cbb_match, 'cbb')
 
 
-def pinnacle_fallback(days, sharp):
+def pinnacle_fallback(days, books):
     """
-    CBBD has no book line for some upcoming games (small schools, early in the day) while Pinnacle does: show Pinnacle's
+    CBBD has no book line for some upcoming games (small schools, early in the day) while Pinnacle (or DraftKings / FanDuel) does: show theirs
     as the market, labeled on the card (g['market_src']). It is not CBBD's opener (opened stays empty) and the tested
     strategies, Best spots and priced value keep to CBBD lines only. Returns how many games got one.
     """
@@ -1035,12 +1035,12 @@ def pinnacle_fallback(days, sharp):
         for g in gs:
             if g['score'] or g['market'] == g['market'] and g['market'] is not None:
                 continue
-            s = (sharp or {}).get(frozenset((g['home'], g['away'])))
+            s = (books or {}).get(frozenset((g['home'], g['away'])))
             hp = (s or {}).get('now', (None,))[0]
             if hp is None:
                 continue
             g['market'] = -float(hp) if s.get('home') == g['home'] else float(hp)       # home margin, positive = home favored
-            g['market_src'], g['opened'] = 'Pinnacle', None
+            g['market_src'], g['opened'] = s['book'], None
             n += 1
     return n
 
@@ -1097,10 +1097,10 @@ def main():
     print(f'  Game situations: {n_sp} games with a senior night, road trip or altitude adjustment.')
 
     print('[4/4] Markets, Injury Wire & dashboard...')
-    odds, sharp = load_sharp(days, teams)
-    n_pin = pinnacle_fallback(days, sharp)
+    odds, sharp, books = load_sharp(days, teams)
+    n_pin = pinnacle_fallback(days, books)
     if n_pin:
-        print(f'  Pinnacle used as the market for {n_pin} games CollegeBasketballData has no line for.')
+        print(f'  Pinnacle, DraftKings or FanDuel used as the market for {n_pin} games CollegeBasketballData has no line for.')
     rating = dict(zip(power['team'], power['composite']))
     market_rows, unmatched_k = build_markets(days, rating, teams['team'])
     print(f"  Kalshi prices for {sum(1 for r in market_rows if r['kalshi'])} of {len(market_rows)} games.")

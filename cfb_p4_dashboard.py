@@ -532,9 +532,9 @@ def recheck_lines(df, sharp):
     return df
 
 
-def pinnacle_fallback(df, sharp):
+def pinnacle_fallback(df, books):
     """
-    CFBD has no book line for many bowls while Pinnacle does: show Pinnacle's as the market, labeled on the card
+    CFBD has no book line for many bowls: show Pinnacle's, else DraftKings' or FanDuel's (odds_api.fallback_lines), labeled
     (market_src), same as CBB. It is never logged as CFBD's opening / first-seen line, and the tested strategies,
     Best spots and priced value keep to CFBD lines only.
     """
@@ -542,13 +542,13 @@ def pinnacle_fallback(df, sharp):
         return df
     df['market_src'] = ''
     for i, r in df.iterrows():
-        s = (sharp or {}).get(frozenset((r['home'], r['away'])))
+        s = (books or {}).get(frozenset((r['home'], r['away'])))
         hp = (s or {}).get('now', (None,))[0]
         if r['completed'] or not pd.isna(r['market']) or hp is None:
             continue
         df.at[i, 'market'] = float(hp) if s.get('home') == r['home'] else -float(hp)      # home spread, - = home favored
-        df.at[i, 'market_src'], df.at[i, 'market_open'] = 'Pinnacle', None
-    print(f"  Pinnacle's line shown for {(df['market_src'] != '').sum()} games CFBD has no line for.")
+        df.at[i, 'market_src'], df.at[i, 'market_open'] = s['book'], None
+    print(f"  Backup lines for games CFBD has no line for: {df.loc[df['market_src'] != '', 'market_src'].value_counts().to_dict()}")
     return df
 
 
@@ -1110,7 +1110,7 @@ def generate_html(p4, vals, sched, week, season_type, info):
             ('Every announced bowl between FBS teams, plus the last regular-season game. Bowl and round names come from '
              'collegefootballdata.com. <b>Conference adjustment</b>: bowls mostly match teams from different conferences, so '
              'our line adds how strong each conference has played against the others (points are in Full details). '
-             'A market line marked <b>(Pinnacle)</b> is from that sportsbook, shown when our usual source has none yet. '
+             'A market line marked <b>(Pinnacle)</b>, <b>(DraftKings)</b> or <b>(FanDuel)</b> is from that sportsbook, shown when our usual source has none yet. '
              if bowls else 'Every game with an FBS team, this week and next (use the switch; filter by conference above). ')
             + f'<b>Projected</b> is the composite rating gap plus '
             f'the home team\'s home-field edge (at neutral sites our model still gives the team listed as home about 1 point). Home field is worth {HFA_POINTS:g} points with a typical '
@@ -1303,12 +1303,13 @@ def main():
     kicks = [k for d in (sched, next_sched) if not d.empty for k, done in zip(d['kick'], d['completed']) if not done]
     odds = oa.load('cfb', kicks=kicks)
     masc = {t: m[2] for t, m in meta.items() if m[2]}
-    cfb_match = oa.name_matcher({t: [t, f'{t} {masc.get(t, "")}'.strip()] for t in meta}, masc)
+    cfb_match = oa.name_matcher({t: [t, f'{t} {masc.get(t, "")}'.strip()] + (['Appalachian State Mountaineers'] if t == 'App State' else [])
+                                 for t in meta}, masc)
     sharp = oa.sharp_lines(odds, cfb_match)
     oa.report_unmatched(odds, cfb_match, 'CFB')          # '  !' lines reach the digest's Health section
     print(f"  Sharp market (Pinnacle): {len(sharp)} of {len(odds.get('events') or [])} games matched, "
           f"fetched {odds.get('fetched') or 'never'}")
-    sched, next_sched = (pinnacle_fallback(recheck_lines(d, sharp), sharp) for d in (sched, next_sched))
+    sched, next_sched = (pinnacle_fallback(recheck_lines(d, sharp), oa.fallback_lines(odds, cfb_match, 'cfb')) for d in (sched, next_sched))
     market_rows, no_kalshi = build_markets(sched, meta)
     print(f'  Kalshi prices for {len(market_rows) - len(no_kalshi)} of {len(market_rows)} games.')
 

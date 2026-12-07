@@ -5,7 +5,7 @@ Dylan Kelly
 
 Since 2026-11-30 (Dylan: "the idea of this site isn't to be an oddsboard"; this replaces the Kalshi row as a quick
 view of what the sharp market is doing, at low or no cost): each card shows Pinnacle's line when we first saw it and
-now, spread and total. Only Pinnacle is requested (bookmakers=pinnacle): spreads + totals = 2 credits a fetch.
+now, spread and total. Only Pinnacle is requested (college: plus BACKUP books at no extra cost): spreads + totals = 2 credits a fetch.
 Fetches (free plan, 500 credits a month):
   am    10:00-11:59 ET, once a day
   pre   within 90 minutes before a day's first kickoff (the nearest thing to a closing line)
@@ -47,6 +47,9 @@ SLOTS = True              # the am + pre windows (see above); None = every build
 SHOW_BEST = False         # best available line + book picker: off since 2026-11-30 (see above)
 FETCH_COST = 2            # credits per fetch: Pinnacle only, spreads + totals
 SHARP = 'pinnacle'
+# College fetches also ask for these (Dylan, 2026-12-07): the card's market when neither our usual source nor Pinnacle
+# has the game (36 bowls). Up to 10 named books cost the same as one, so no extra credits.
+BACKUP = {'cfb': ('draftkings', 'fanduel'), 'cbb': ('draftkings', 'fanduel')}
 PRICE_RANGE = (-200, 170)   # 'best' ignores prices outside this: misquotes or alternate numbers, not main lines
 US_BOOKS = {'betonlineag': 'BetOnline', 'betmgm': 'BetMGM', 'betrivers': 'BetRivers', 'betus': 'BetUS',
             'bovada': 'Bovada', 'williamhill_us': 'Caesars', 'draftkings': 'DraftKings', 'fanatics': 'Fanatics',
@@ -141,7 +144,7 @@ def load(sport, kicks=()):
             print(f'  Odds API: skipping the {sport.upper()} {slot} fetch to save credits for pre-kickoff ({left} left)')
             return saved
     try:
-        where = {'regions': 'us,us_ex,eu'} if SHOW_BEST else {'bookmakers': SHARP}
+        where = {'regions': 'us,us_ex,eu'} if SHOW_BEST else {'bookmakers': ','.join((SHARP, *BACKUP.get(sport, ())))}
         r = requests.get(f'{BASE}/{SPORT_KEYS[sport]}/odds', timeout=30, params={
             'apiKey': key, **where, 'markets': MARKETS.get(sport, 'spreads,totals') + (',totals' if sport in ADD_TOTALS else ''), 'oddsFormat': 'american'})
         r.raise_for_status()
@@ -289,9 +292,9 @@ def report_unmatched(odds, match, sport):
     return miss
 
 
-def _pinnacle(ev):
-    """(home point, total) from Pinnacle in one event, either may be None."""
-    bk = next((b for b in ev.get('bookmakers') or [] if b.get('key') == SHARP), None)
+def _pinnacle(ev, book=SHARP):
+    """(home point, total) from Pinnacle (or another book) in one event, either may be None."""
+    bk = next((b for b in ev.get('bookmakers') or [] if b.get('key') == book), None)
     if not bk:
         return None, None
     hp = next((o.get('point') for o in _market(bk, 'spreads') if o.get('name') == ev.get('home_team')), None)
@@ -344,6 +347,23 @@ def _moves(saved, events, now):
             h.append({'after': saved.get('fetched') if last else None, 't': now.isoformat(timespec='seconds'),
                       'spread': hp, 'total': tp})
     return {k: v for k, v in hist.items() if k in live}
+
+
+def fallback_lines(data, team_name, sport):
+    """{frozenset(team keys): {'home': key, 'now': (home spread, total), 'book': name}} for games not yet started:
+    Pinnacle's spread, else the first BACKUP book's. Only for cards whose usual source has no line."""
+    out = {}
+    fetched = pd.Timestamp(data['fetched']) if data.get('fetched') else None
+    for ev in data.get('events') or []:
+        h, a = team_name(ev.get('home_team')), team_name(ev.get('away_team'))
+        if not h or not a or fetched is not None and pd.Timestamp(ev.get('commence_time')) <= fetched:
+            continue
+        for book in (SHARP, *BACKUP.get(sport, ())):
+            now = _pinnacle(ev, book)
+            if now[0] is not None:
+                out[frozenset((h, a))] = {'home': h, 'now': now, 'book': US_BOOKS.get(book, 'Pinnacle')}
+                break
+    return out
 
 
 def sharp_lines(data, team_name):
