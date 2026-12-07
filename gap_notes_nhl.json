@@ -1,6 +1,6 @@
 {
  "sport": "nhl",
- "generated": "2026-12-07T15:23:05-05:00",
+ "generated": "2026-12-07T17:23:07-05:00",
  "teams": {
   "NSH": {
    "checked": "2026-12-06T16:58:00-05:00",
@@ -169,7 +169,7 @@
    "watch": []
   },
   "CBJ": {
-   "checked": "2026-12-07T15:23:05-05:00",
+   "checked": "2026-12-07T17:23:07-05:00",
    "tonight": {
     "gid": "20261207_CBJ_TB",
     "text": "Jet Greaves is the confirmed starter in goal.",
@@ -181,10 +181,16 @@
    },
    "watch": [],
    "goalie": "Jet Greaves",
-   "goalie_status": "confirmed"
+   "goalie_status": "confirmed",
+   "injuries": "Mathieu Olivier is out on injured reserve.",
+   "injuries_source": {
+    "source": "Daily Faceoff",
+    "url": "https://www.dailyfaceoff.com/teams/columbus-blue-jackets/line-combinations",
+    "date": "2026-12-07"
+   }
   },
   "TB": {
-   "checked": "2026-12-07T15:23:05-05:00",
+   "checked": "2026-12-07T17:23:07-05:00",
    "tonight": {
     "gid": "20261207_CBJ_TB",
     "text": "Andrei Vasilevskiy is the likely starter in goal; not yet confirmed.",
@@ -196,7 +202,13 @@
    },
    "watch": [],
    "goalie": "Andrei Vasilevskiy",
-   "goalie_status": "expected"
+   "goalie_status": "expected",
+   "injuries": "Brandon Hagel, Emil Lilleberg, Erik Cernak, Pontus Holmberg and Conor Geekie are out on injured reserve. Nikita Kucherov, Anthony Cirelli and Sam O'Reilly are day-to-day.",
+   "injuries_source": {
+    "source": "Daily Faceoff",
+    "url": "https://www.dailyfaceoff.com/teams/tampa-bay-lightning/line-combinations",
+    "date": "2026-12-07"
+   }
   },
   "NJ": {
    "checked": "2026-12-07T15:23:05-05:00",
@@ -215,7 +227,7 @@
    "injuries": "Jesper Bratt, Anthony Mantha and Johnathan Kovacevic are on injured reserve; Brett Pesce is out."
   },
   "NYR": {
-   "checked": "2026-12-07T15:23:05-05:00",
+   "checked": "2026-12-07T17:23:07-05:00",
    "tonight": {
     "gid": "20261207_NJ_NYR",
     "text": "Joonas Korpisalo is the confirmed starter in goal.",
@@ -227,10 +239,16 @@
    },
    "watch": [],
    "goalie": "Joonas Korpisalo",
-   "goalie_status": "confirmed"
+   "goalie_status": "confirmed",
+   "injuries": "Goalie Igor Shesterkin, Joe Veleno, Adam Sykora, Gabriel Perreault, Alberts Smits, Oliver Bjorkstrand and Pavel Dorofeyev are out on injured reserve.",
+   "injuries_source": {
+    "source": "Daily Faceoff",
+    "url": "https://www.dailyfaceoff.com/teams/new-york-rangers/line-combinations",
+    "date": "2026-12-07"
+   }
   },
   "WSH": {
-   "checked": "2026-12-07T15:23:05-05:00",
+   "checked": "2026-12-07T17:23:07-05:00",
    "tonight": {
     "gid": "20261207_WSH_VAN",
     "text": "Logan Thompson is the expected starter in goal; not yet confirmed.",
@@ -242,10 +260,16 @@
    },
    "watch": [],
    "goalie": "Logan Thompson",
-   "goalie_status": "expected"
+   "goalie_status": "expected",
+   "injuries": "Jakob Chychrun is out on injured reserve. Jordan Kyrou is out.",
+   "injuries_source": {
+    "source": "Daily Faceoff",
+    "url": "https://www.dailyfaceoff.com/teams/washington-capitals/line-combinations",
+    "date": "2026-12-07"
+   }
   },
   "VAN": {
-   "checked": "2026-12-07T15:23:05-05:00",
+   "checked": "2026-12-07T17:23:07-05:00",
    "tonight": {
     "gid": "20261207_WSH_VAN",
     "text": "Leevi Merilainen is the confirmed starter in goal.",
@@ -257,7 +281,13 @@
    },
    "watch": [],
    "goalie": "Leevi Merilainen",
-   "goalie_status": "confirmed"
+   "goalie_status": "confirmed",
+   "injuries": "Goalie Thatcher Demko, Elias Pettersson, Filip Chytil and Zeev Buium are out on injured reserve. Jake DeBrusk is day-to-day.",
+   "injuries_source": {
+    "source": "Daily Faceoff",
+    "url": "https://www.dailyfaceoff.com/teams/vancouver-canucks/line-combinations",
+    "date": "2026-12-07"
+   }
   }
  },
  "games": {

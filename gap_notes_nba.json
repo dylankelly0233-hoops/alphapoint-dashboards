@@ -1,6 +1,6 @@
 {
  "sport": "nba",
- "generated": "2026-12-07T15:23:05-05:00",
+ "generated": "2026-12-07T17:23:07-05:00",
  "teams": {
   "CLE": {
    "checked": "2026-12-06T16:58:00-05:00",
@@ -135,23 +135,23 @@
    "watch": []
   },
   "MIA": {
-   "checked": "2026-12-07T15:23:05-05:00",
+   "checked": "2026-12-07T17:23:07-05:00",
    "tonight": {
     "gid": "20261207_MIA_IND",
     "text": "Giannis Antetokounmpo (toe soreness) is questionable (may or may not play). Pelle Larsson (ankle) is probable.",
-    "source": "NBA official injury report (3:15 PM ET)",
-    "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-07_03_15PM.pdf",
+    "source": "NBA official injury report (5:00 PM ET)",
+    "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-07_05_00PM.pdf",
     "date": "2026-12-07"
    },
    "watch": []
   },
   "IND": {
-   "checked": "2026-12-07T15:23:05-05:00",
+   "checked": "2026-12-07T17:23:07-05:00",
    "tonight": {
     "gid": "20261207_MIA_IND",
-    "text": "Guard Quenton Jackson (foot fracture) and Ben Sheppard (knee surgery) are out. Nobody new is listed.",
-    "source": "NBA official injury report (3:15 PM ET)",
-    "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-07_03_15PM.pdf",
+    "text": "Guards Quenton Jackson (foot fracture) and Ben Sheppard (knee surgery) and Johnny Furphy (injury reconditioning) are out. Nobody else is listed.",
+    "source": "NBA official injury report (5:00 PM ET)",
+    "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-07_05_00PM.pdf",
     "date": "2026-12-07"
    },
    "watch": []
@@ -225,7 +225,7 @@
  },
  "games": {
   "20261207_MIA_IND": {
-   "checked": "2026-12-07T15:23:05-05:00",
+   "checked": "2026-12-07T17:23:07-05:00",
    "verdict": "partly",
    "why": "Heat star Giannis Antetokounmpo is questionable (may or may not play), which helps explain why the market is higher on Indiana. Most of the difference is still unexplained.",
    "numbers": {
@@ -233,16 +233,16 @@
    },
    "sources": [
     {
-     "source": "NBA official injury report",
-     "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-07_03_15PM.pdf",
+     "source": "NBA official injury report (5:00 PM ET)",
+     "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-07_05_00PM.pdf",
      "date": "2026-12-07"
     }
    ],
    "reasons": [
     {
-     "text": "Giannis Antetokounmpo is questionable with toe soreness on the 3:15 PM report; Indiana's Quenton Jackson and Ben Sheppard are out. Tyrese Haliburton has missed games recently but is not on the report.",
+     "text": "Giannis Antetokounmpo is still questionable (may or may not play) with toe soreness on the 5:00 PM report. Indiana's Quenton Jackson, Ben Sheppard and Johnny Furphy are out; Tyrese Haliburton is not listed.",
      "source": "NBA official injury report",
-     "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-07_03_15PM.pdf",
+     "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-07_05_00PM.pdf",
      "date": "2026-12-07"
     }
    ]
