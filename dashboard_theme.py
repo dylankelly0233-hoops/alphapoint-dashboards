@@ -698,6 +698,17 @@ dialog.tmodal::backdrop { background: rgba(5, 10, 18, .6); }
 .trend { width: 100%; height: 90px; display: block; }
 .trend .ln { fill: none; stroke: var(--accent); stroke-width: 2.5; }
 .trend .zero { stroke: var(--muted); stroke-opacity: .5; stroke-dasharray: 4 4; }
+.trend .gl { stroke: var(--muted); stroke-opacity: .2; }
+.trendbox { display: grid; grid-template-columns: 18px 42px 1fr; font-size: 12px; line-height: 1; color: var(--muted); }
+.trendbox .trend { height: 120px; grid-column: 3; }
+.trendbox .ty, .trendbox .tx { position: relative; font-variant-numeric: tabular-nums; }
+.trendbox .ty span { position: absolute; right: 6px; transform: translateY(-50%); }
+.trendbox .tx { grid-column: 3; height: 20px; }
+.trendbox .tx span { position: absolute; top: 6px; transform: translateX(-50%); white-space: nowrap; }
+.trendbox .tx span:last-child { transform: translateX(-85%); }
+.trendbox .tt { text-align: center; font-weight: 600; }
+.trendbox .tt.v { writing-mode: vertical-rl; transform: rotate(180deg); }
+.trendbox .tt.h { grid-column: 3; padding: 4px 0 8px; }
 .tmet { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 6px 14px; font-size: 14px; }
 .tmet > span { display: flex; justify-content: space-between; gap: 8px; border-bottom: 1px solid var(--line); padding: 4px 0; }
 .tmet .pos { color: var(--pos); font-weight: 600; } .tmet .neg { color: var(--neg); font-weight: 600; }
@@ -1057,18 +1068,31 @@ document.querySelectorAll('select.filter').forEach(sel => { if (sel.value) sel.o
   const md = d => /^[0-9]{4}-[0-9]{2}-[0-9]{2}/.test(d) ? d.slice(5).replace('-', '/') : d;   // dates → 10/31; "Wk 9" as is
   function trend(hist) {
     if (hist.length < 2) return null;
-    const W = 640, H = 90, P = 8, vals = hist.map(h => h[1]);
+    const W = 640, H = 120, P = 8, vals = hist.map(h => h[1]);
     let lo = Math.min(...vals), hi = Math.max(...vals); if (hi - lo < 2) { hi += 1; lo -= 1; }
+    const step = [0.5, 1, 2, 5, 10, 20, 50].find(k => (hi - lo) / k <= 4) || 100, ticks = [];      // round numbers on the rating axis
+    lo = Math.floor(lo / step) * step; hi = Math.ceil(hi / step) * step;
+    for (let v = lo; v <= hi + step / 2; v += step) ticks.push(v);
     const x = i => P + i * (W - 2 * P) / (hist.length - 1), y = v => P + (hi - v) * (H - 2 * P) / (hi - lo);
     const ns = 'http://www.w3.org/2000/svg', svg = document.createElementNS(ns, 'svg');
     svg.setAttribute('viewBox', `0 0 ${W} ${H}`); svg.setAttribute('class', 'trend'); svg.setAttribute('preserveAspectRatio', 'none');
     svg.setAttribute('role', 'img'); svg.setAttribute('aria-label', 'Rating trend');
+    ticks.forEach(v => { const g = document.createElementNS(ns, 'line'); g.setAttribute('class', 'gl');
+      g.setAttribute('x1', 0); g.setAttribute('x2', W); g.setAttribute('y1', y(v)); g.setAttribute('y2', y(v));
+      g.setAttribute('vector-effect', 'non-scaling-stroke'); svg.appendChild(g); });
     if (lo < 0 && hi > 0) { const z = document.createElementNS(ns, 'line'); z.setAttribute('class', 'zero');
       z.setAttribute('x1', 0); z.setAttribute('x2', W); z.setAttribute('y1', y(0)); z.setAttribute('y2', y(0));
       z.setAttribute('vector-effect', 'non-scaling-stroke'); svg.appendChild(z); }
     const p = document.createElementNS(ns, 'polyline'); p.setAttribute('class', 'ln'); p.setAttribute('vector-effect', 'non-scaling-stroke');
     p.setAttribute('points', hist.map((h, i) => x(i) + ',' + y(h[1])).join(' ')); svg.appendChild(p);
-    return svg;
+    // axis labels are HTML around the chart: the SVG stretches to fit, which would distort text inside it
+    const box = el('div', 'trendbox'), ty = el('div', 'ty'), tx = el('div', 'tx'), n = Math.min(5, hist.length), last = hist.length - 1;
+    ticks.forEach(v => { const t = el('span', null, (v > 0 ? '+' : v < 0 ? '−' : '') + Math.abs(v).toFixed(step < 1 ? 1 : 0));
+      t.style.top = y(v) / H * 100 + '%'; ty.append(t); });
+    for (let k = 0; k < n; k++) { const i = Math.round(k * last / (n - 1)), t = el('span', null, md(hist[i][0]));
+      t.style.left = x(i) / W * 100 + '%'; tx.append(t); }
+    box.append(el('div', 'tt v', 'Rating'), ty, svg, tx, el('div', 'tt h', /^[0-9]{4}-/.test(hist[last][0]) ? 'Date' : 'Week'));
+    return box;
   }
   function open(key) { load().then(() => show(key)).catch(() => {}); }
   function show(key) {
