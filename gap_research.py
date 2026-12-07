@@ -657,11 +657,12 @@ def rating_change(sport, team, days=7, min_change=0.5):
             'to': round(float(end['rating']), 1), 'change': round(d, 1)}
 
 
-def write_candidates(sport, games, wire_path=None, wire=None, sharp=None):
+def write_candidates(sport, games, wire_path=None, wire=None, sharp=None, lineless=False):
     """
     games: [{gid, kick, home, away, home_name, away_name, ours, market, opened, sources: {name: home margin}, weather}]
     (home/away = the keys used in projections and the Injury Wire; *_name = display names).
     sharp: odds_api.sharp_lines output ({frozenset((home, away)): ...}), for the Pinnacle line-move facts.
+    lineless: keep games with no market line too (CFB bowls: their opt-out news is due either way; Rating watch only).
     """
     if wire is None:          # wire: {team: [items]} already in memory (CBB passes it with player values attached)
         try:
@@ -672,7 +673,7 @@ def write_candidates(sport, games, wire_path=None, wire=None, sharp=None):
     for g in games:
         o, m = g.get('ours'), g.get('market')
         no_line = m is None or m != m
-        if o is None or o != o or (no_line and sport not in LEAN):
+        if o is None or o != o or (no_line and sport not in LEAN and not lineless):
             continue
         if no_line:                 # NBA / NHL: every game is researched, line or not
             m = o
@@ -695,6 +696,8 @@ def write_candidates(sport, games, wire_path=None, wire=None, sharp=None):
                                    for t, nm in ((g['home'], g['home_name']), (g['away'], g['away_name']))}
         if no_line:
             rec.update(market=None, gap=None, market_text=None)
+            if sport not in LEAN:   # no gap, so no side and no swing to explain
+                rec.update(we_like=None, history={})
         if sport in LEAN:
             rec.pop('we_like')      # a gap here is something to explain, never a side
             rec['what_changed'] = {nm: {k: v for k, v in _pf(sport, t).items() if (flag or k != 'recent_games') and (k != 'played_yesterday' or _today_game(g['gid']))}

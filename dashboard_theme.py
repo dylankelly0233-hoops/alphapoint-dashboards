@@ -308,7 +308,7 @@ def game_card(when, venue, away, home, projected, market, final='', edge='', tag
     if 'BIG EDGE' in (move or '').upper() and 'Matchup' in (move or ''):
         chips.append('<span class="gchip">Matchup edge</span>')
     if popup:
-        title = f'{esc(away["name"])} at {esc(home["name"])}'
+        title = f'{esc(away["name"])} {"vs" if (venue or "").startswith("Neutral") else "at"} {esc(home["name"])}'
         toggle = ''
         move = ((blurb or '') + (f'<div class="gfacts">{facts}</div>' if facts else '')
                 + ('<button type="button" class="gpop" onclick="this.nextElementSibling.showModal()">Full details</button>'
@@ -1396,7 +1396,7 @@ document.querySelectorAll('table.sortable').forEach(t => {
     const cv = draw(c);
     const url = link(c);
     const names = Array.from(c.querySelectorAll(':scope > .side')).map(s => badge(s).name);
-    const title = names.join(' at ') + ': our number vs the market';
+    const title = names.join(/Neutral/.test((c.querySelector('header') || c).textContent) ? ' vs ' : ' at ') + ': our number vs the market';
     const blob = await new Promise(r => cv.toBlob(r, 'image/png'));
     const file = new File([blob], 'alphapoint-' + c.dataset.gid + '.png', { type: 'image/png' });
     try {

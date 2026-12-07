@@ -1098,7 +1098,7 @@ def generate_html(p4, vals, sched, week, season_type, info):
                                  'opened': p.get('opened'), 'sources': p.get('sources'),
                                  'weather': info['weather'].get(str(p['game_id']))}
                                 for p in future],
-                      sharp=info.get('sharp'))
+                      sharp=info.get('sharp'), lineless=bool(bowls))
     featured_html = fx.tab(''.join(features), ('Featured games', 'Top 25 clashes and upset watch ' + ('in bowl season' if bowls else 'this week')),
                            'No ranked-vs-ranked or upset-watch games left' + ('.' if bowls else ' this week.'))
     sched_html = (
