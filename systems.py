@@ -309,6 +309,58 @@ def nfl_track(prof, market, home, away, completed, name=str, postseason=False):
     return out
 
 
+# new_strategies_research.py (2026-12-06): the two near misses Dylan put on tracking. Cutoffs are the tested ones.
+CFB_LAG_SLOPE, CFB_LAG_GAP = 118.386, 9.12      # points of margin per 1.00 of success-rate edge; top-quarter gap (2016-20)
+NBA_COLD = 0.3417                               # bottom quarter of last-5-game combined 3P%, before 2022-09
+NEW_TRACK = {
+    'cfb_lag': ('Margins trail what its success rates imply (back)', '56% of 577 vs the opener; 54% of 1,131 vs the close'),
+    'nba_cold_over': ("Over when both teams' last 5 games were cold from three", '57% of 294 vs the closing total'),
+}
+
+
+def cfb_lag(lag, market, home, away, completed, day):
+    """
+    TRACKING ONLY (never on Best spots): Scoreboard Lag (C1). lag = {team: (average margin minus what its success-rate
+    edge implies, FBS games)} (cfb_model.sr_lag). Both teams 4+ FBS games, before the bowls (Dec 14), gap of 9.12+ points
+    -> back the team further BELOW what its play implies.
+    """
+    h, a = lag.get(home), lag.get(away)
+    if completed or not h or not a or min(h[1], a[1]) < 4 or market is None or market != market:
+        return []
+    if day.month == 1 or (day.month == 12 and day.day >= 14) or abs(h[0] - a[0]) < CFB_LAG_GAP:
+        return []
+    side = 'home' if h[0] < a[0] else 'away'
+    team, other = (home, away) if side == 'home' else (away, home)
+    label, record = NEW_TRACK['cfb_lag']
+    return [{'key': 'cfb_lag', 'label': label, 'pick': _side(team, market if side == 'home' else -market), 'record': record,
+             'side': side, 'line': float(market), 'kind': 'spread', 'tentative': True, 'tracking': True,
+             'why': f"{_poss(team)} scores run {abs(h[0] - a[0]):.0f} pts a game further behind their play-by-play numbers than {_poss(other)}"}]
+
+
+def nba_cold3(box, done):
+    """{team: (average combined 3P% of its last 5 games, games)}; a team whose latest final has no box score is left out."""
+    if box is None or box.empty:
+        return {}
+    b = box.assign(g3=(box.fg3m + box.o_fg3m) / (box.fg3a + box.o_fg3a)).sort_values('date')
+    out = {}
+    for t, x in b.groupby('team'):
+        if ((done['home'] == t) | (done['away'] == t)).sum() == len(x):
+            out[t] = (float(x.g3.tail(5).mean()), len(x))
+    return out
+
+
+def nba_cold_over(cold, home, away, completed):
+    """TRACKING ONLY: Cold Snap Over (N15). Both teams 10+ games, regular season, both at or under 34.17% -> over.
+    Only call it for each team's NEXT game. We don't fetch NBA totals, so there is no number to show or grade yet."""
+    h, a = cold.get(home), cold.get(away)
+    if completed or not h or not a or min(h[1], a[1]) < 10 or max(h[1], a[1]) >= 82 or max(h[0], a[0]) > NBA_COLD:
+        return []
+    label, record = NEW_TRACK['nba_cold_over']
+    return [{'key': 'nba_cold_over', 'label': label, 'pick': 'Over', 'record': record, 'side': 'over', 'line': None,
+             'kind': 'total', 'tentative': True, 'tracking': True,
+             'why': f"threes have fallen at {100 * a[0]:.0f}% and {100 * h[0]:.0f}% in the two teams' last 5 games (both sides' shots); cold shooting tends to warm up"}]
+
+
 MLB_TRACK = {   # pro_systems_research.py M5 (2026-11-20): +19.9% per bet over 194 vs the close, short of 300 bets
     'mlb_aces_under': ('Under when both starters have a FIP of 3.50 or lower and the total is 8.5+',
                        '+20% per bet over 194 games vs the closing total (2019-26), short of the 300-game minimum'),
@@ -353,7 +405,7 @@ NAMES = {   # the name each strategy goes by everywhere on the site (Dylan, 2026
     'nfl_wind_under': 'Wind Tunnel Under', 'priced': 'Fair Line Value', 'teaser': 'Key Number Tease',
     'watch': 'Early Bird Watch', 'cfb_los': 'Trench Warfare', 'cbb_b2b_fade': 'Tired Legs Fade',
     'cbb_tov_carry': 'Takeaway Carryover', 'nfl_off_sr': 'Moving the Chains', 'nfl_def_fade': 'Defense Discount',
-    'mlb_aces_under': 'Aces Under',
+    'mlb_aces_under': 'Aces Under', 'cfb_lag': 'Scoreboard Lag', 'nba_cold_over': 'Cold Snap Over',
 }
 
 
@@ -371,7 +423,8 @@ def hold_row(held, esc, k=None, name=str):
             f'no strategy is shown for this game until it is. This clears on the next hourly update after it posts.</span></div>')
 
 
-BENCH_DEFAULT = {'cbb_3p_fade': 'close', 'nfl_wind_under': 'close', 'teaser': 'teaser', 'mlb_aces_under': 'close'}
+BENCH_DEFAULT = {'cbb_3p_fade': 'close', 'nfl_wind_under': 'close', 'teaser': 'teaser', 'mlb_aces_under': 'close',
+                 'nba_cold_over': 'close'}
 
 
 def bench(key):
@@ -394,6 +447,8 @@ def bet_text(it, ctx):
     pts = lambda v: f'{v:g} pt{"" if v == 1 else "s"}'
     if b == 'teaser':
         return 'Tested at the closing line: applies while the underdog is +1.5 to +3'
+    if b == 'close' and what == 'Over':       # Cold Snap Over: no NBA total on the page
+        return 'Tested vs the closing total, not proven yet'
     if b == 'close':
         return f'Tested vs the closing line: {what} (held up against the closing line in past seasons)'
     ctx = ctx or {}

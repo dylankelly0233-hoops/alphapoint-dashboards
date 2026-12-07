@@ -975,6 +975,19 @@ STRATEGY_GUIDE = [   # (key, sports, what it does, why it can work) -- plain Eng
      'A defense that forces lots of turnovers may be better than its box-score ratings show, and the market may be '
      'slow to give it credit, especially as an underdog. Steady every season (52% of 4,746 vs the close, 54% of 1,090 vs '
      'the opener), but the edge is small and it was one of 86 ideas tested.'),
+    ('cfb_lag', 'College football (tracking only)',
+     'Compares each team\'s average margin with what its play-by-play numbers say it should be (success rate: how often '
+     'its plays gain enough, against how often its opponents\' plays do). When one team is much further behind its numbers '
+     'than the other (9+ points a game), it backs that team. Both teams need 4+ games against FBS opponents; no bowls.',
+     'Turnovers, special teams and a few big plays can make a good team\'s scores look worse than its play, and that kind '
+     'of luck tends to even out. It won 56% of 577 against the opener (both halves) and 54% of 1,131 against the close, but it came '
+     'from a round of 106 ideas and fell just short of our luck check.'),
+    ('nba_cold_over', 'NBA (tracking only)',
+     'The over when threes have been missing in both teams\' last five games: 34.2% or lower, counting both sides\' '
+     'shots. Both teams need 10+ games; regular season only.',
+     'Three-point shooting swings a lot from week to week, and a cold stretch can pull the total down too far. It won 57% '
+     'of 294 against the closing total, in both halves, but that is short of 300 games and within luck for a round of '
+     '106 ideas.'),
     ('mlb_aces_under', 'MLB (tracking only, starts with the 2027 season)',
      'The under when both probable starters have a FIP of 3.50 or lower this season (5+ starts) but the total is still '
      '8.5 or more.',
@@ -1049,6 +1062,8 @@ def strategy_record(key, sysr):
             'cfb_los': '55% of 703 against the opener in past seasons (has not passed)',
             'cbb_b2b_fade': '55% of 559 against the opener, 52% of 1,710 against the close (has not passed)',
             'cbb_tov_carry': '54% of 1,090 against the opener, 52% of 4,746 against the close (has not passed)',
+            'cfb_lag': '56% of 577 against the opener, 54% of 1,131 against the close (has not passed)',
+            'nba_cold_over': '57% of 294 against the closing total (has not passed: under 300 games)',
             'nfl_off_sr': '53% of 4,030 against the opener, 52% of 4,227 against the close (has not passed)',
             'mlb_aces_under': '+20% per bet over 194 games against the closing total, 2019-26 (has not passed: under 300 games)',
             'nfl_def_fade': '54% of 1,061 against the close, 53% of 1,004 against the opener (retired)'}.get(key, '')
@@ -1062,7 +1077,8 @@ def spots_guide():
     except (OSError, ValueError):
         sysr = {}
     timing = {'priced': 'early', 'teaser': 'range', 'watch': 'timing', 'cfb_los': None, 'cbb_b2b_fade': None,
-              'cbb_tov_carry': None, 'nfl_off_sr': None, 'nfl_def_fade': None, 'mlb_aces_under': None}
+              'cbb_tov_carry': None, 'nfl_off_sr': None, 'nfl_def_fade': None, 'mlb_aces_under': None,
+              'cfb_lag': None, 'nba_cold_over': None}
     def status(key):
         """(on Best spots?, why not) under the strict bar."""
         if key == 'watch':
@@ -1077,7 +1093,7 @@ def spots_guide():
         if key == 'nfl_off_sr':
             return False, ('It beats the luck bar, but the 2006-15 half came in at 52.1%, just under the 52.4% needed. '
                            'It has been stronger lately (56% since 2021), which it now has to show on new games.')
-        if key in ('cfb_los', 'cbb_b2b_fade', 'cbb_tov_carry'):
+        if key in ('cfb_los', 'cbb_b2b_fade', 'cbb_tov_carry', 'cfb_lag', 'nba_cold_over'):
             return False, 'Its record is within luck for how many ideas we tested.'
         if key == 'priced':
             return proven_list() != 'none yet', ''
@@ -1103,6 +1119,7 @@ def spots_guide():
                   f'<span>{theme.esc(sports)}</span></p>'
                   + (f'<p class="hint"><b>Not on Best spots.</b> {theme.esc(why_not)}'
                      + ('' if key in ('nfl_def_fade', 'mlb_aces_under') else
+                        ' It shows on game cards (grey).' if key in ('cfb_lag', 'nba_cold_over') else
                         ' It still shows on game cards (grey), and is re-tested every month.')
                      + '</p>' if not on else '')
                   + f'<p><b>What it does.</b> {theme.esc(what)}</p>'

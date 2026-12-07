@@ -32,6 +32,7 @@ import pro_feeds as pf
 import matchups as mu
 import nba_value_metrics as vm
 import situational as sit
+import systems as sy
 import futures as fut
 
 # ==========================================
@@ -219,6 +220,7 @@ def generate_html(power, metrics, days, info):
 
     # --- Games tab ---
     sections, spots, panels, features, plog = '', [], {}, [], []
+    played_next = set()                    # teams whose next game has been reached (Cold Snap Over is for that game only)
     for day, games in days:
         cards = ''
         for g in games:
@@ -249,6 +251,10 @@ def generate_html(power, metrics, days, info):
                                 sharp=info['sharp'].get(frozenset((g['home'], g['away']))) if g['market'] == g['market'] else None)
                     + line_html + move)
             blurb = gr.blurb('nba', g['game_id'], margin, g['market'], bool(g['score']), names=short)
+            coldl = [] if played_next & {g['home'], g['away']} else sy.nba_cold_over(info['cold3'], g['home'], g['away'], bool(g['score']))
+            if not g['score']:
+                played_next |= {g['home'], g['away']}
+            move += sy.tag_html(coldl, theme.esc, k=theme.k)          # tracking only, not on Best spots
             mprof = info['mu_prof']
             if g['home'] in mprof and g['away'] in mprof:
                 nm = lambda t: short.get(t, t)
@@ -291,7 +297,7 @@ def generate_html(power, metrics, days, info):
                          'flags': ['news'] if ex.news_move(info['opened'].get(g['game_id']), g['market']) else [],
                          'sources': g['shadow'],
                          'hfa': hfa_g - g['rest_adj'],   # logged home edge = home court only (calibrate.py)
-                         'context': {'scale': SCALE, 'gap_verdict': gr.verdict('nba', g['game_id']), 'rest': g['rest_parts'] or None, 'inj': g.get('inj_parts') or None, 'signals': {t: s for t in (g['away'], g['home']) if (s := _signal(comp.get(t), gp.get(t, 0)))},
+                         'context': {'scale': SCALE, 'gap_verdict': gr.verdict('nba', g['game_id']), 'track': [[x['key'], x['side']] for x in coldl] or None, 'rest': g['rest_parts'] or None, 'inj': g.get('inj_parts') or None, 'signals': {t: s for t in (g['away'], g['home']) if (s := _signal(comp.get(t), gp.get(t, 0)))},
                                      'mu_side': mu.headline_side(mprof, mu.BASKETBALL_CATS, g['away'], g['home'])
                                      if g['home'] in mprof and g['away'] in mprof else None}})
         sections += (f'<div class="sechead"><h2>{day.strftime("%A, %b %d").replace(" 0", " ")}</h2>'
@@ -420,7 +426,7 @@ def main():
         'sharp': oa.sharp_lines(oa.load('nba'), lambda n: mr._abbr('nba', n)),
         'futures': futures_html, 'history': ex.snapshot_ratings('nba', rating), 'freshness': freshness, 'wire': wire_data,
         'inj_cards': {t: d.get('card', []) for t, d in cands.get('teams', {}).items()}, 'records': recs, 'results': (box, spreads),
-        'mu_units': units, 'mu_games': mu.cover_log_box(box, spreads) if not box.empty else {},
+        'cold3': sy.nba_cold3(box, done), 'mu_units': units, 'mu_games': mu.cover_log_box(box, spreads) if not box.empty else {},
         'featured': fx.game_of_the_day(days, rating, dict(zip(power['abbr'], power['rank'])), HFA_POINTS),
         'mu_prof': mu.profiles(units, mu.BASKETBALL_CATS, mu.BASKETBALL_STYLES) if not units.empty else {},
         'opened': first_lines(days)})

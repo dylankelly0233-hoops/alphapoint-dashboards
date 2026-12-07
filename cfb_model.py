@@ -303,6 +303,24 @@ def los_net(year):
         return {}
 
 
+def sr_lag(year):
+    """{team: (average of margin minus systems.CFB_LAG_SLOPE x success-rate edge, games)} over FBS-vs-FBS games, for
+    Scoreboard Lag (new_strategies_research.py C1). Reads the v2 caches, so it costs no API calls."""
+    from systems import CFB_LAG_SLOPE
+    try:
+        g = pd.read_csv(f'cfbv_v2games_{year}.csv')
+        g = g[(g.homeClassification == 'fbs') & (g.awayClassification == 'fbs')].drop_duplicates('id').set_index('id')
+        a = pd.read_csv(f'cfbv_v2adv_{year}.csv').drop_duplicates(['game_id', 'team'])
+        a = a[a.game_id.isin(g.index)]
+        a = a.merge(a[['game_id', 'team', 'sr']], left_on=['game_id', 'opponent'], right_on=['game_id', 'team'], suffixes=('', '_opp'))
+        m = a.game_id.map(g.homePoints - g.awayPoints)
+        a['lag'] = m.where(a.team == a.game_id.map(g.homeTeam), -m) - CFB_LAG_SLOPE * (a.sr - a.sr_opp)
+        return {t: (float(x.mean()), int(x.count())) for t, x in a.groupby('team')['lag'] if x.count()}
+    except Exception as e:
+        print(f'  ! Scoreboard Lag tracker: {e}')
+        return {}
+
+
 def model(get, year, asof=None):
     """Today's v2 ratings ({'M', stats..., 'params'}), or None if the season's params or data are missing."""
     if not os.path.exists(PARAMS.format(year=year)):

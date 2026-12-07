@@ -911,10 +911,11 @@ def generate_html(p4, vals, sched, week, season_type, info):
         v2 = cfbm.line(info.get('shadow'), r.home, r.away, r.neutral)
         sysl = sy.cfb(int(getattr(r, 'week', week) or week), getattr(r, 'season_type', season_type), v2, info['opened'].get(str(r.game_id)), mkt_margin, r.home, r.away, r.completed)
         los = sy.cfb_los(info.get('los') or {}, r.home, r.away, r.completed)     # tracking only, not on Best spots
-        extra = sy.los_item(los, mkt_margin)
+        lag = sy.cfb_lag(info.get('lag') or {}, mkt_margin, r.home, r.away, r.completed, r.kick)    # tracking only too
+        extra = sy.los_item(los, mkt_margin) + sy.items(lag)
         held = {t: d for t, d in (info.get('held') or {}).items() if t in (r.home, r.away)} if not r.completed else {}
         if held:                                     # a team's latest game isn't in the stats yet: no strategies
-            sysl, extra, labels = [], [], []
+            sysl, extra, labels, lag = [], [], [], []
         if labels:                                   # the old bounce-back label: not proven against the line
             bm, bopp = last.get(r.away, (0, ''))
             extra.append({'action': 'Back', 'what': sy._side(r.away, -mkt_margin) if mkt_margin == mkt_margin else r.away,
@@ -997,6 +998,7 @@ def generate_html(p4, vals, sched, week, season_type, info):
                      'context': {'scale': SCALE, 'crowd': _crowd(r), 'total': [None if t_ours != t_ours else round(t_ours, 1),
                                                                          None if t_mkt != t_mkt else t_mkt], 'signals': {t: s for t, s in ((r.away, sig(r.away_value)), (r.home, sig(r.home_value))) if s},
                                  'tags': [list(x) for x in labels], 'los': [los['side'], los['gap']] if los else None,
+                                 'track': [[x['key'], x['side']] for x in lag] or None,
                                  'gap_verdict': gr.verdict('cfb', r.game_id),
                                  'mu_side': mu.headline_side(prof, MU_CATS, r.away, r.home) if r.home in prof and r.away in prof else None}})
         spots.append(sp)
@@ -1315,7 +1317,7 @@ def main():
     except Exception as e:
         print(f'  ! totals model failed: {e}')
         total_fn = None
-    info = {'shadow': model, 'los': cfbm.los_net(YEAR), 'held': cfbm.missing(YEAR, vm.fetch_games()), 'p4_names': p4_names, 'total_fn': total_fn, 'val_live': val.live_records('cfb'), 'scale': scale_info, 'sag_asof': sag_asof, 'rating_sd': float(power['composite'].std()),   # FBS-wide spread, sets the rating chip colors
+    info = {'shadow': model, 'los': cfbm.los_net(YEAR), 'lag': cfbm.sr_lag(YEAR), 'held': cfbm.missing(YEAR, vm.fetch_games()), 'p4_names': p4_names, 'total_fn': total_fn, 'val_live': val.live_records('cfb'), 'scale': scale_info, 'sag_asof': sag_asof, 'rating_sd': float(power['composite'].std()),   # FBS-wide spread, sets the rating chip colors
             'wire': wire_data, 'market_rows': market_rows, 'history': hist, 'freshness': freshness, 'results': results,
             'bowls': bowls, 'conf_raw': dict(zip(power['team'], power['conference'])), 'weeks': [(week, sched, last_now)]
                      + ([(week + 1, next_sched, next_last)] if not next_sched.empty else []),

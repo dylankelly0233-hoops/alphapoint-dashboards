@@ -429,6 +429,7 @@ TRACKED = {   # key -> (name, backtest) for the weekly 'Tracking' section
     'nfl_bye_edge': ('NFL Fresh Legs', '54% of 556 vs the opener, near miss'),
     'nfl_div_under': ('NFL Family Feud Under', '53% of 1,195 vs the opener, near miss'),
     'nfl_off_sr': ('NFL Moving the Chains (better offensive success rate)', '53% of 4,030 vs the opener'),
+    'cfb_lag': ('CFB Scoreboard Lag (margins trail success rates)', '56% of 577 vs the opener'),
     'mlb_aces_under': ('MLB Aces Under (two strong starters, total 8.5+)', '+20% per bet over 194 vs the close'),
 }
 
