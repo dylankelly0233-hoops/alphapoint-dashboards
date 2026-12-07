@@ -1,6 +1,6 @@
 {
  "sport": "nfl",
- "generated": "2026-12-07T20:01:54-05:00",
+ "generated": "2026-12-06T22:07:35-05:00",
  "teams": {
   "ARI": {
    "checked": "2026-12-06T09:30:00-05:00",
@@ -595,8 +595,17 @@
    "checked": "2026-12-02T10:38:07-05:00"
   },
   "BAL": {
-   "watch": [],
-   "checked": "2026-12-02T10:38:07-05:00"
+   "checked": "2026-12-06T22:07:35-05:00",
+   "watch": [
+    {
+     "direction": "too_low",
+     "since": "2026-11-05",
+     "text": "QB Lamar Jackson (thumb surgery, injured reserve) has missed the Ravens' losing streak; if he returns, results with Brissett understate the team. No return date set.",
+     "source": "Rotoballer",
+     "url": "https://www.rotoballer.com/player-news/ravens-do-not-have-a-timeline-on-lamar-jacksons-return/2008679",
+     "date": "2026-12-02"
+    }
+   ]
   },
   "NYJ": {
    "watch": [],
@@ -1431,6 +1440,57 @@
     "BUF": "Our Bills rating fell 1.4 pts after the 26-24 loss at New England (Dec 6); no new Bills absence found beyond cornerback Christian Benford (groin) and lineman T.J. Sanders (shoulder) being questionable, so the swing looks like a results-driven rating drop."
    },
    "checked": "2026-12-07T20:01:54-05:00"
+  },
+  "2026_14_TB_BAL": {
+   "checked": "2026-12-06T22:07:35-05:00",
+   "verdict": "partly",
+   "why": "Baltimore has played without Lamar Jackson (thumb surgery, injured reserve) and lost seven straight; a Jackson return would make us too low on the Ravens. ~1.5 pts unaccounted for.",
+   "numbers": {
+    "injury_pts": {
+     "Baltimore Ravens": 2.5
+    },
+    "gap_left": 1.5
+   },
+   "sources": [
+    {
+     "source": "Rotoballer",
+     "url": "https://www.rotoballer.com/player-news/ravens-do-not-have-a-timeline-on-lamar-jacksons-return/2008679",
+     "date": "2026-12-02"
+    },
+    {
+     "source": "Yahoo Sports",
+     "url": "https://sports.yahoo.com/nfl/articles/4-things-ravens-learned-26-145318164.html",
+     "date": "2026-11-30"
+    }
+   ],
+   "reasons": [
+    {
+     "text": "Jackson broke and dislocated his right thumb in Week 8, had surgery and went on injured reserve Nov. 5; Baltimore has no return date, and this Dec. 13 game is the first he could play in after the Week 13 bye.",
+     "source": "Rotoballer",
+     "url": "https://www.rotoballer.com/player-news/ravens-do-not-have-a-timeline-on-lamar-jacksons-return/2008679",
+     "date": "2026-12-02"
+    },
+    {
+     "text": "Jacoby Brissett started the recent games, including the 26-23 overtime loss at Houston; those results lowered our Ravens rating, so a Jackson return would likely leave us too low on Baltimore.",
+     "source": "Yahoo Sports",
+     "url": "https://sports.yahoo.com/nfl/articles/4-things-ravens-learned-26-145318164.html",
+     "date": "2026-11-30"
+    },
+    {
+     "text": "Tampa Bay's S Antoine Winfield Jr. (ankle) has missed three straight games; our Buccaneers rating fell 2.1 pts after the 38-20 home loss to Carolina, then they beat the Chargers 20-12.",
+     "source": "Buccaneers.com",
+     "url": "https://buccaneers.com/news/buccaneers-chargers-injury-report-dec-3-week-13",
+     "date": "2026-12-04"
+    }
+   ],
+   "returning": [
+    {
+     "team": "BAL",
+     "player": "Lamar Jackson",
+     "text": "QB (thumb, injured reserve since Nov. 5) has no return timeline; Dec. 13 is the earliest he could play.",
+     "url": "https://www.rotoballer.com/player-news/ravens-do-not-have-a-timeline-on-lamar-jacksons-return/2008679"
+    }
+   ]
   }
  }
 }
