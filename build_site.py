@@ -93,7 +93,7 @@ LANDING_CSS = """
                             .tile .abbr { font-size: 20px; } .tile .name, .tile .go, .tile .cov { display: none; }
                             .tile.soon .cov { display: block; font-size: 0; line-height: 1; } .tile.soon .cov::after { content: 'Soon'; font-size: 12px; }
                             .tile:last-child:nth-child(odd) { grid-column: auto; }
-                            .spots-head .hint { display: none; } .mk-l { display: none; } .mk-s { display: inline; }
+                            .mk-l { display: none; } .mk-s { display: inline; }
                             .smatch { font-size: 14.5px; } .spotlist .sline { font-size: 12px; } }
 .updated { margin-top: 16px; }
 .info { display: grid; gap: 16px; }
