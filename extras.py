@@ -61,12 +61,25 @@ def snapshot_ratings(sport, ratings):
     hist = pd.concat([hist[hist['date'] != today], new], ignore_index=True).sort_values(['date', 'team'])
     hist.to_csv(path, index=False)
     since = RATING_RESET.get(sport)        # a new rating method: movers and charts compare it only with itself
-    return hist[hist['date'] >= since].reset_index(drop=True) if since else hist
+    if since:
+        hist = hist[hist['date'] >= since]
+        early = f'ratings_backfill_{sport}.csv'      # the same method re-run for the days before (rating_backfill.py)
+        if os.path.exists(early):
+            b = pd.read_csv(early, dtype={'team': str, 'date': str})
+            hist = pd.concat([b[b['date'] < since], hist])
+    start = SEASON_START.get(sport)                  # this season only (in the offseason, the one that just ended)
+    if start:
+        year = int(today[:4]) - (today[5:] < start)
+        hist = hist[hist['date'] >= f'{year}-{start}']
+    return hist.reset_index(drop=True)
 
 
-# The rating method changed on these dates (2026-11-24: our own models replaced the restricted blends), so older
-# snapshots measure something else; they stay in ratings_history_{sport}.csv but aren't shown.
-RATING_RESET = {'nfl': '2026-11-24', 'cfb': '2026-11-24', 'cbb': '2026-11-24', 'nba': '2026-12-06', 'nhl': '2026-12-06'}
+# Saved ratings use today's method from these dates (2026-11-24: our own models replaced the restricted blends; NFL
+# 2026-11-30: the backup-QB adjustment left the rating; CBB 2026-11-29: Haslametrics left it). Older snapshots measure
+# something else: they stay in ratings_history_{sport}.csv, and the chart shows ratings_backfill_{sport}.csv instead.
+RATING_RESET = {'nfl': '2026-11-30', 'cfb': '2026-11-24', 'cbb': '2026-11-29', 'nba': '2026-12-06', 'nhl': '2026-12-06'}
+SEASON_START = {'nfl': '09-01', 'cfb': '08-20', 'cbb': '10-25', 'nba': '10-15', 'nhl': '09-20'}      # month-day
+DAILY_DAYS = 14        # the team chart keeps every day this recent, then every third day (smaller page files)
 
 
 def snapshot_sources(sport, df, key, cols):
@@ -319,6 +332,10 @@ def series(hist):
     """{team: [[date, rating], ...]} for the team pages."""
     if hist.empty:
         return {}
+    dates = sorted(hist['date'].unique())
+    cut = (datetime.strptime(dates[-1], '%Y-%m-%d') - timedelta(days=DAILY_DAYS)).strftime('%Y-%m-%d')
+    older = [d for d in dates if d < cut]
+    hist = hist[hist['date'].isin(set(older[::3]) | {d for d in dates if d >= cut})]
     return {t: g.sort_values('date')[['date', 'rating']].values.tolist() for t, g in hist.groupby('team')}
 
 

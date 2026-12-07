@@ -1066,14 +1066,18 @@ document.querySelectorAll('select.filter').forEach(sel => { if (sel.value) sel.o
                                    if (text != null) e.textContent = text; return e; };
   const sign = v => (v > 0 ? '+' : v < 0 ? '−' : '') + Math.abs(v).toFixed(2);
   const md = d => /^[0-9]{4}-[0-9]{2}-[0-9]{2}/.test(d) ? d.slice(5).replace('-', '/') : d;   // dates → 10/31; "Wk 9" as is
+  // NHL ratings are in goals: no team in the league is anywhere near 4
+  const inGoals = () => Object.values(data).every(t => (t.hist || []).every(h => Math.abs(h[1]) < 4));
   function trend(hist) {
     if (hist.length < 2) return null;
     const W = 640, H = 120, P = 8, vals = hist.map(h => h[1]);
-    let lo = Math.min(...vals), hi = Math.max(...vals); if (hi - lo < 2) { hi += 1; lo -= 1; }
-    const step = [0.5, 1, 2, 5, 10, 20, 50].find(k => (hi - lo) / k <= 4) || 100, ticks = [];      // round numbers on the rating axis
+    let lo = Math.min(...vals), hi = Math.max(...vals); const pad = inGoals() ? 0.2 : 1; if (hi - lo < 2 * pad) { hi += pad; lo -= pad; }
+    const step = [0.1, 0.2, 0.5, 1, 2, 5, 10, 20, 50].find(k => (hi - lo) / k <= 4) || 100, ticks = [];      // round numbers on the rating axis
     lo = Math.floor(lo / step) * step; hi = Math.ceil(hi / step) * step;
     for (let v = lo; v <= hi + step / 2; v += step) ticks.push(v);
-    const x = i => P + i * (W - 2 * P) / (hist.length - 1), y = v => P + (hi - v) * (H - 2 * P) / (hi - lo);
+    // spaced by date when the points are dates (older ones are kept every third day), else evenly
+    const at = hist.map((h, i) => /^[0-9]{4}-/.test(h[0]) ? Date.parse(h[0]) : i), span = at[at.length - 1] - at[0] || 1;
+    const x = i => P + (at[i] - at[0]) / span * (W - 2 * P), y = v => P + (hi - v) * (H - 2 * P) / (hi - lo);
     const ns = 'http://www.w3.org/2000/svg', svg = document.createElementNS(ns, 'svg');
     svg.setAttribute('viewBox', `0 0 ${W} ${H}`); svg.setAttribute('class', 'trend'); svg.setAttribute('preserveAspectRatio', 'none');
     svg.setAttribute('role', 'img'); svg.setAttribute('aria-label', 'Rating trend');
@@ -1089,7 +1093,7 @@ document.querySelectorAll('select.filter').forEach(sel => { if (sel.value) sel.o
     const box = el('div', 'trendbox'), ty = el('div', 'ty'), tx = el('div', 'tx'), n = Math.min(5, hist.length), last = hist.length - 1;
     ticks.forEach(v => { const t = el('span', null, (v > 0 ? '+' : v < 0 ? '−' : '') + Math.abs(v).toFixed(step < 1 ? 1 : 0));
       t.style.top = y(v) / H * 100 + '%'; ty.append(t); });
-    for (let k = 0; k < n; k++) { const i = Math.round(k * last / (n - 1)), t = el('span', null, md(hist[i][0]));
+    for (let k = 0; k < n; k++) { const want = at[0] + k * span / (n - 1), i = at.reduce((b, v, j) => Math.abs(v - want) < Math.abs(at[b] - want) ? j : b, 0), t = el('span', null, md(hist[i][0]));
       t.style.left = x(i) / W * 100 + '%'; tx.append(t); }
     box.append(el('div', 'tt v', 'Rating'), ty, svg, tx, el('div', 'tt h', /^[0-9]{4}-/.test(hist[last][0]) ? 'Date' : 'Week'));
     return box;
@@ -1111,7 +1115,7 @@ document.querySelectorAll('select.filter').forEach(sel => { if (sel.value) sel.o
     const sec = title => { const s = el('section', 'tsec'); s.append(el('h3', null, title)); body.append(s); return s; };
     const tr = sec('Rating trend'), svg = trend(t.hist);
     if (svg) { const a = t.hist[0], b = t.hist[t.hist.length - 1];
-               tr.append(svg, el('p', 'tnote', `${md(a[0])} ${sign(a[1])} → ${md(b[0])} ${sign(b[1])} (${sign(b[1] - a[1])} points)`)); }
+               tr.append(svg, el('p', 'tnote', `${md(a[0])} ${sign(a[1])} → ${md(b[0])} ${sign(b[1])} (${sign(b[1] - a[1])} ${inGoals() ? 'goals' : 'points'})`)); }
     else tr.append(el('p', 'tnote', t.hist.length ? `Tracking since ${md(t.hist[0][0])}; the trend line appears once the ratings update.` : 'No history yet.'));
     if (t.metrics.length) {
       const m = sec('Value metrics (W − xW)'), g = el('div', 'tmet');
