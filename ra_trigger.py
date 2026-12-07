@@ -61,6 +61,8 @@ def items(cand_dir='.'):
         lean = sp in gap_todo.LEAN
         for g in t['final'] if not lean or gap_todo.LEAN_FINAL_FIRES else []:
             out[f"final:{sp}:{g['gid']}"] = 'recheck' if lean else 'final'      # 'recheck' waits for MIN_GAP_MIN, so a night's games batch
+        for x in t.get('no_injuries') or []:
+            out[f"injuries:{sp}:{x['gid']}:{x['team']}"] = 'injuries'
         for g in t.get('nowhy') or []:
             out[f"nowhy:{sp}:{g['gid']}"] = 'nowhy'
     return out

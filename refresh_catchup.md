@@ -29,6 +29,8 @@ sport's current `injury_wire_{sport}.json`, then use `/tmp/in/gap_candidates_{sp
   the reasons look out of date), add `numbers` and `sources` if missing, and stamp `checked`.
 - **swing**: write the one sentence in `games[<gid>].swings[<team>]`.
 - **stale**, NBA / NHL: those teams play today and need their game-day team news ("NBA and NHL" in the runbook).
+- **injuries**, NHL: the team has its goalie news but no `injuries` text. Open an injury page (Daily Faceoff's goalie page
+  doesn't list them) and write it, "None reported." when the page shows nobody out. An NHL `stale` team needs it too.
 - **stale**, other sports: re-check those teams' Rating watch for news since the notes were written (scratches, returns, status
   changes); update, add or remove their items. Stamp `checked` on every listed team, adding an entry for a team that has
   none, even when there is no news: the game card reads it.
@@ -54,6 +56,9 @@ publisher's page itself and cite its own URL, never a news.google.com link.
 
 **Edit, don't rewrite**: load the current `gap_notes_{sport}.json`, change only the entries above, keep every other
 game and team exactly as it is, and set `generated` to now.
+
+**Before you push, run `python3 gap_todo.py --dir /tmp/in` again.** Finish anything it still lists, once; what you can't
+settle after that goes in the report.
 
 ## 3. Push
 ```

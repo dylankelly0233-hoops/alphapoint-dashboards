@@ -127,7 +127,7 @@ def todo(sport, cand_dir='.', now=None):
         if last is None or last < k - timedelta(hours=FINAL_H):
             final.append({'gid': gid, 'game': f"{g.get('away')} @ {g.get('home')}", 'kick': g.get('kick'),
                           'last_verified': last.isoformat() if last else None})
-    stale = []
+    stale, no_inj = [], []
     if sport not in LEAN and (age is None or age > STALE_H):
         for g in games.values():
             if upcoming(g, STALE_SOON):
@@ -141,6 +141,8 @@ def todo(sport, cand_dir='.', now=None):
                 chk = _latest([e.get('checked')])
                 if chk is None or chk < _kick(g) - timedelta(hours=12) or str((e.get('tonight') or {}).get('gid')) != str(g['gid']):
                     stale.append(t)
+                elif sport == 'nhl' and not e.get('injuries'):      # goalie only: the injury page was skipped (2026-12-07)
+                    no_inj.append({'gid': g['gid'], 'team': t})
     # fact-check flags (note_audit.py, run by GitHub Actions twice a day): sentences still in the notes exactly as flagged
     audit = []
     au = _load(os.path.join('reports', 'note_audit.json')) or {}
@@ -159,7 +161,7 @@ def todo(sport, cand_dir='.', now=None):
     return {'audit': audit, 'gaps': [{'gid': g['gid'], 'game': f"{g.get('away')} @ {g.get('home')}", 'kick': g.get('kick'),
                       'gap': g.get('gap')} for g in sorted(gaps, key=lambda g: -abs(g.get('gap') or 0))],
             'nowhy': [{'gid': g['gid'], 'game': f"{g.get('away')} @ {g.get('home')}", 'kick': g.get('kick')} for g in nowhy],
-            'swings': swings, 'stale': sorted({t for t in stale if t}), 'final': final, 'notes_age_h': age}
+            'swings': swings, 'stale': sorted({t for t in stale if t}), 'final': final, 'no_injuries': no_inj, 'notes_age_h': age}
 
 
 if __name__ == '__main__':
@@ -170,7 +172,7 @@ if __name__ == '__main__':
     else:
         any_ = False
         for sp, t in out.items():
-            if t['gaps'] or t['swings'] or t['stale'] or t['final'] or t['audit'] or t['nowhy']:
+            if t['gaps'] or t['swings'] or t['stale'] or t['final'] or t['audit'] or t['nowhy'] or t['no_injuries']:
                 any_ = True
                 print(f"{sp.upper()}: {len(t['gaps'])} gap games to research, {len(t['swings'])} swings to explain, "
                       f"{len(t['stale'])} teams playing soon that need a fresh check, "
@@ -182,6 +184,8 @@ if __name__ == '__main__':
                     print(f"  swing  {s['gid']}  {s['team']}  ({s['game']}, {s['kick']})")
                 if t['stale']:
                     print('  stale  ' + ', '.join(t['stale']))
+                if t['no_injuries']:
+                    print('  injuries  ' + ', '.join(x['team'] for x in t['no_injuries']) + '  (no `injuries` text yet)')
                 for a in t['audit']:
                     print(f"  audit  {a['where']}  {'; '.join(a['issues'] or [])}")
                 for g in t['nowhy']:

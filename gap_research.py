@@ -18,6 +18,7 @@ so we can test later whether unexplained gaps beat the line and explained ones d
 import json
 import os
 import re
+import unicodedata
 from datetime import datetime, timezone
 
 import pandas as pd
@@ -976,7 +977,7 @@ def _tonight(sport, gid, key, name):
 def _goalie_change(team, x):
     """'Binnington in goal (confirmed); Hofer has played most' when tonight's goalie isn't the team's most-used one."""
     g, who = (_pf('nhl', team).get('goalies') or [{}])[0].get('name'), str(x.get('goalie') or '').strip()
-    last = lambda n: n.lower().split()[-1]
+    last = lambda n: unicodedata.normalize('NFKD', n).encode('ascii', 'ignore').decode().lower().split()[-1]      # Meriläinen = Merilainen
     if not g or not who or last(g) == last(who):
         return ''
     return f"{who} is in goal ({x.get('goalie_status') or 'expected'}) instead of {g}, who has played most"
