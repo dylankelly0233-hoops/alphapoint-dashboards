@@ -7,6 +7,8 @@ K (points per unit of value) the same way as nba_stronger_research.py: 2024-25 r
 Rule, fixed before the first run: adopted only if, on 2025-26 and 2026-27 (nba_stronger_research.py, 'C1 PRIOR'), the line
 still beats the live line in both seasons (closer to the close, average miss no higher) and its distance from the close
 is no more than 0.05 worse than with the old weights (2.767).
+Result 2026-12-07: passed, nearly the same model (2.768 vs 2.767, average miss 11.383 vs 11.384, lines 0.04 points apart on
+average). Adopted: nba_player_weights.json, read by nba_shadow.py. Games logged before the switch still count in the live test.
 Logs are public: prints weights and summary numbers only, never feed rows.
 """
 import json

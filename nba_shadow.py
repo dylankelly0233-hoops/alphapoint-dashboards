@@ -18,9 +18,10 @@ import market_rating as mr
 import pro_feeds as pf
 
 LABEL = 'Market + players (shadow)'
-K = 0.41                         # points per unit of value; tuned on 2024-25 results only
+FIT = json.load(open('nba_player_weights.json'))      # learned on balldontlie 2024-25 only (nba_weights_fit.py, 2026-12-07)
+K = FIT['K']                     # points per unit of value
 SHRINK, MIN_ROT = 300, 12
-W = {k: v for k, v in json.load(open('nba_box_value.json'))['weights'].items() if k != 'home'}
+W = {k: v for k, v in FIT['weights'].items() if k != 'home'}
 FEED = {'tpm': 'fg3m', 'tpa': 'fg3a'}
 
 

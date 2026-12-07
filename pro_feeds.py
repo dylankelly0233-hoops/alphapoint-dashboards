@@ -167,18 +167,24 @@ def nba_players(scores):
     return old
 
 
+PRIOR, PRIOR_OLD = 'nbav_feed_prior2.csv', 'nbav_feed_prior.csv'      # val with the 2026-12-07 weights / the ones before
+
+
+def _prior_months():
+    y0 = int(season_start()[:4])
+    return [(y, str(m)) for y in (y0 - 2, y0 - 1) for m in pd.period_range(f'{y}-10', f'{y + 1}-04', freq='M')]
+
+
 def nba_prior(value):
     """
     The two seasons before this one as totals per player (player, minutes, val), for nba_shadow.py. value: rows -> box value.
-    Read one month per build until all 14 are in; None until then.
+    Read two months per build until all 14 are in; until then the old file if it is complete, else None.
     """
-    path, y0 = 'nbav_feed_prior.csv', int(season_start()[:4])
-    old, _ = _saved(path, 1)
-    months = [(y, str(m)) for y in (y0 - 2, y0 - 1) for m in pd.period_range(f'{y}-10', f'{y + 1}-04', freq='M')]
+    old, _ = _saved(PRIOR, 1)
+    months = _prior_months()
     have = set() if old is None else set(old['month'])
     todo = [(y, m) for y, m in months if m not in have]
-    if todo and os.environ.get('BALLDONTLIE_API_KEY'):
-        y, m = todo[0]
+    for y, m in todo[:2] if os.environ.get('BALLDONTLIE_API_KEY') else []:
         got = _bdl('stats', **{'seasons[]': y, 'postseason': 'false', 'start_date': f'{m}-01', 'end_date': str(pd.Period(m).end_time.date())})
         rows = [{'player': f"{s['player']['first_name']} {s['player']['last_name']}".strip(), 'minutes': float(str(s.get('min') or 0).split(':')[0] or 0),
                  'tov': s.get('turnover') or 0, **{c: s.get(c) or 0 for c in ['pts', 'fga', 'fg3m', 'fg3a', 'ftm', 'fta', 'oreb'] + MORE}}
@@ -188,16 +194,18 @@ def nba_prior(value):
             new = new[new['minutes'] > 0]
             new = new.assign(val=value(new)).groupby('player', as_index=False)[['minutes', 'val']].sum().assign(month=m)
             old = new if old is None else pd.concat([old, new])
-            old.to_csv(path, index=False)
-            todo = todo[1:]
+            old.to_csv(PRIOR, index=False)
+            todo = [x for x in todo if x[1] != m]
         print(f'  NBA past seasons: {14 - len(todo)} of 14 months saved')
-    return None if todo or old is None else old[old['month'].isin([m for _, m in months])]
+    got = nba_prior_saved()
+    return got if set(got['month']) == {m for _, m in months} else None
 
 
 def nba_prior_saved():
     """Whatever past-season totals nba_prior has loaded so far (possibly none); no API call."""
-    old, _ = _saved('nbav_feed_prior.csv', 1)
-    return pd.DataFrame({'player': [], 'minutes': [], 'val': []}) if old is None else old
+    need = [m for _, m in _prior_months()]
+    files = [f[f['month'].isin(need)] for f in (_saved(PRIOR, 1)[0], _saved(PRIOR_OLD, 1)[0]) if f is not None]
+    return max(files, key=lambda f: f['month'].nunique(), default=pd.DataFrame({'player': [], 'minutes': [], 'val': [], 'month': []}))
 
 
 def nba_rosters():
