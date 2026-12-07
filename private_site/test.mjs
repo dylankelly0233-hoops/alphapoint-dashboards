@@ -2,6 +2,7 @@
 // Needs public/ (a build of the site) with public/_free (free_copy.py). Run: node test.mjs
 import { createHash } from 'node:crypto';
 import { existsSync, readFileSync, statSync } from 'node:fs';
+import { health } from './health.js';
 import worker from './worker.js';
 
 const CODE = 'fake-code-for-this-test';
@@ -61,5 +62,16 @@ const both = `${member}; ${pv.headers.get('set-cookie').split(';')[0]}`;
 const shown = await (await call('/nfl.html', env(), both)).text();
 check('preview shows the free copy with a way back', pv.status === 303 && !shown.includes(FULL) && shown.includes('/preview-full'));
 check('preview off', (await call('/preview-full', env(), both)).headers.get('set-cookie').includes('Max-Age=0'));
+const at = (t) => Date.parse(t);       // -05:00 = Eastern in December, -04:00 in July
+const hc = async (built, now, ok = true) => (await health({ ASSETS: { fetch: async () => (built ? Response.json({ built: at(built) / 1000, ok }) : new Response('', { status: 404 })) } }, 'https://test.example', at(now))).status;
+check('health: fresh', await hc('2026-12-07T10:20-05:00', '2026-12-07T11:30-05:00') === 200);
+check('health: one missed update', await hc('2026-12-07T10:20-05:00', '2026-12-07T12:05-05:00') === 503);
+check('health: quiet overnight', await hc('2026-12-07T00:20-05:00', '2026-12-07T07:30-05:00') === 200);
+check('health: first update of the day missed', await hc('2026-12-07T00:20-05:00', '2026-12-07T08:00-05:00') === 503);
+check('health: late evening counts', await hc('2026-12-06T22:20-05:00', '2026-12-07T00:30-05:00') === 503);
+check('health: summer time', await hc('2026-07-07T00:20-04:00', '2026-07-07T07:30-04:00') === 200 && await hc('2026-07-07T00:20-04:00', '2026-07-07T08:00-04:00') === 503);
+check('health: page check failed', await hc('2026-12-07T10:20-05:00', '2026-12-07T10:30-05:00', false) === 503);
+check('health: no file', await hc(null, '2026-12-07T10:30-05:00') === 503);
+check('health: no sign-in needed, shows nothing else', /^(OK|PROBLEM): [^<]*$/.test(await (await call('/health', env())).text()));
 console.log(bad ? `${bad} FAILED` : 'all passed');
 process.exitCode = bad ? 1 : 0;

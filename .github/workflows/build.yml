@@ -106,6 +106,14 @@ jobs:
         continue-on-error: true
         run: python site_check.py --log /tmp/build.log | tee /tmp/site_check.txt
 
+      # The alarm (Dylan, 2026-12-07): when this build ran and whether its page check passed. The Cloudflare copy answers
+      # /health from it (private_site/worker.js), and a cron-job.org job emails Dylan when that says something is wrong.
+      - name: Write the health file for the alarm
+        continue-on-error: true
+        run: |
+          ok=false; grep -q '^RESULT: OK' /tmp/site_check.txt && ok=true
+          echo "{\"built\": $(date +%s), \"ok\": $ok}" > site/health.json
+
       # If another build saved its history first, this save can conflict. Don't let that block publishing:
       # the snapshot is simply recorded again on the next run.
       - name: Save line history and rating history

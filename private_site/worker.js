@@ -7,8 +7,11 @@
  *   test  everyone needs to sign in; full site (also when ACCESS is missing or misspelled)
  *   open  no sign-in; everyone gets the full site
  *   paid  visitors get the free copy (_free/, made by free_copy.py); members sign in for the full site
+ * /health needs no sign-in: 200 when the site is updating, 503 when it is not (the alarm, see health()).
  * Signed in, /preview-free shows the free copy in any mode and /preview-full goes back.
  */
+import { health } from './health.js';
+
 const DAYS = 30;
 const COOKIE = '__Host-session';
 const PREVIEW = '__Host-preview';
@@ -70,6 +73,7 @@ export default {
       return new Response('Not set up yet.', { status: 503, headers: HEADERS });
     }
     const url = new URL(request.url);
+    if (url.pathname === '/health') return health(env, url.origin);
     if (url.pathname === '/logout') return go('/', setCookie('', 0));
     if (url.pathname === '/login' && request.method === 'POST') {
       const form = await request.formData().catch(() => new FormData());
