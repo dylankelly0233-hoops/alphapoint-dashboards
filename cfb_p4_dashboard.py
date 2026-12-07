@@ -1128,8 +1128,8 @@ def generate_html(p4, vals, sched, week, season_type, info):
     # --- Injury Wire tab ---
     games = [{'away': r.away, 'home': r.home,
               'when': theme.kick_text(r.kick if r.kick is not None and not pd.isna(r.kick) else None, getattr(r, 'tbd', False))}
-             for r in sched.itertuples() if (r.home in p4n or r.away in p4n)
-             and (not bowls or soon(r.kick) and not r.completed)]     # news is scanned for Power 4 games only
+             for r in sched.itertuples()
+             if (soon(r.kick) and not r.completed if bowls else r.home in p4n or r.away in p4n)]     # news scan: Power 4 games, every bowl
     injury_html = theme.injury_tab(
         games, info['wire'], lambda t: (t, _logo(t, meta)),
         'College programs rarely publish structured injury reports, so CFB items come from recent news coverage '
@@ -1289,9 +1289,8 @@ def main():
     mascots = {t: m[2] for t, m in fetch_team_meta().items()}
     p4_games = [(a, h) for a, h in zip(sched['away'], sched['home']) if a in p4_names or h in p4_names]
     if bowls:                    # bowls kicking off within a week; the wire keeps this 'week' number all bowl season
-        p4_games = [(r.away, r.home) for r in sched.itertuples() if not r.completed and soon(r.kick)
-                    and (r.away in p4_names or r.home in p4_names)]
-    cands = wire.cfb_candidates(week, p4_games, mascots, bowls=bool(bowls))     # news scan stays on Power 4 games (time and API budget)
+        p4_games = [(r.away, r.home) for r in sched.itertuples() if not r.completed and soon(r.kick)]     # every FBS team (Dylan, 2026-12-07)
+    cands = wire.cfb_candidates(week, p4_games, mascots, bowls=bool(bowls))     # news scan: Power 4 games only until the bowls (time and API budget)
     wire.write_candidates('cfb', cands)
     wire_data = wire.load_wire('cfb', week, cands)
     print(f"  Injury Wire: {sum(len(v) for v in wire_data['items'].values())} items ({wire_data['mode']}).")
