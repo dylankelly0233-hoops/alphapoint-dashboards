@@ -219,11 +219,6 @@ GUIDE_STEPS = [
      "It looks for the reason our number and the market disagree: injuries, a quarterback change, recent form. If the news "
      "explains the difference, our number is probably missing something. Each card says when the notes arrive, or that none are coming.",
      'Game card · Research Assistant'),
-    ('Check the confidence',
-     "The Confidence row says whether the ratings behind our line agree. High means they do, so the number is on firm "
-     "ground. Low means they disagree, so find out why before trusting the edge: one rating may be reacting to a single "
-     "result, an injury or a quarterback change. Confidence only reflects the ratings, not injuries, news or weather.",
-     'Full details · Confidence row'),
     ('Read the line movement',
      "If the market has moved toward our number since it opened, others see it too. If it moved away, the market likely "
      "knows something: injury news, weather, sharp money.",
@@ -253,13 +248,11 @@ def guide():
                     for t, body, w in GUIDE_STEPS)
     team = lambda name, rating, sig='': {'name': name, 'logo': None, 'rating': rating, 'sd': 4.0, 'signal': sig, 'color': ''}
     rows = (ex.line_move(3.5, 3.0, 4.5, 'Bills', 'Ravens', 'Opened')
-            + ex.rating_confidence({'nfelo': 2.6, 'Sagarin': 3.2}, {'nfelo': -0.3, 'Sagarin': 0.4}, 1.7)
             + wx.weather_row({'temp': 38, 'wind': 18, 'gust': 29, 'wet': 30}))
     card = theme.game_card('Sun 11/08 · 1:00 PM ET', '', team('Baltimore Ravens', 0.6),
                            team('Buffalo Bills', 2.9, theme.signal_pill(-1.2, 0.75, 1.5)), 'Bills −4.5', 'Bills −3',
                            edge=theme.edge_text(4.5, 3.0, 'Bills', 'Ravens'), move=rows, popup=True, facts=rows)
     read = ("<p><b>Gap:</b> we have Bills −4.5 against a market of −3, a 1.5-point edge toward Buffalo.</p>"
-            "<p><b>Confidence:</b> High. The ratings agree, so the number isn't resting on one source.</p>"
             "<p><b>Line:</b> the market has moved from −3.5 to −3, away from our number. Ask what it knows before "
             "trusting the edge.</p>"
             "<p><b>Outside the numbers:</b> 18 mph wind with gusts near 30 is a passing and scoring concern; check the "
@@ -823,78 +816,75 @@ root.querySelectorAll('.schip').forEach(function(c){c.addEventListener('click',f
 
 
 # Info tab: what each dashboard tab shows (dashboard → [(tab, description)])
-INFO = [
-    ('Every dashboard', [
-        ('Power Ratings', 'One rating per team: points above or below an average team (0.0). The gap between two '
-                          'teams is the projected margin on a neutral field. NFL and college football ratings are our own '
-                          'models, built from play-by-play and game stats and box scores.'),
-        ('Value Metrics', 'Wins over expectation (W − xW): how many more or fewer games a team has won than its underlying '
-                          'play supports. Below zero means the record is worse than the play (unlucky); above zero '
-                          'means it has been winning more than it should (lucky).'),
-        ('Luck', 'Unlucky / Lucky tags from the value metrics, shown wherever a team appears.'),
-        ('Games', 'This week\'s games with our projected spread (home field included, rounded to the half point), the '
-                  'posted market spread, and the Edge — how far our number is from the market and which side our number favors. ' + theme.EDGE_NOTE + ' '
-                  'NFL and college football have a This week / Next week switch, so you can look ahead once next '
-                  'week\'s lines post; games still to play are listed first.'),
-        ('Featured', 'The marquee games, each with a written preview: ranked-vs-ranked and upset-watch games in college '
-                     '(a top-10 team favored by 7 or less, or an underdog) and NFL primetime games. Previews are written automatically from the numbers on the page: '
-                     'where our ratings lean and why, the case against, and what to check. A lean is research, not a pick.'),
-        ('Line movement', 'Each game card shows where the spread opened and where it is now, and whether '
-                          'the market has moved toward our number or away from it.'),
-        ('Guards', 'Two checks from our accuracy audit. If a line moves 2.5+ points from where it opened, the card warns '
-                   'that it is likely news (an injury or lineup change) the ratings don\'t know yet. In college games '
-                   'priced at 20+ points, confidence is Low because the market has beaten power ratings in mismatches. '
-                   'Flagged games stay out of Best spots, and Featured previews hold off on a lean.'),
-        ('Confidence', 'Each game card rates how much to trust our projected line, based only on whether the rating '
-                       'sources behind it agree: High (within 2 points of each other), Medium (2 to 4), Low (more than 4). '
-                       'It does not account for injuries, news or weather.'),
-        ('Matchup', 'Each game shows its biggest style mismatch: an offense against the defense it faces, by league rank. '
-                    'Open it for a grid of every unit matchup (football: run, pass, protection, big plays; basketball: '
-                    "shooting, turnovers, the offensive glass, free throws and 3-point shooting, plus each team's pace) "
-                    'and how each team has done against the spread versus opponents shaped like this one. College '
-                    'basketball matchups start once teams have played three games. Research context only: it does not '
-                    'change the projected line.'),
-        ('Weather', 'Kickoff forecasts for outdoor football games (National Weather Service): temperature, wind and chance of rain or '
-                    'snow, highlighted at 15+ mph wind, 50%+ precipitation or freezing temperatures.'),
-        ('Team pages', 'Click any team name for its rating trend, value metrics, and game log with results against the spread.'),
-        ('Biggest movers', 'The teams whose composite rating changed most over about the last week.'),
-        ('Data strip', 'The top of each Power tab shows how current every data source is; anything out of date turns amber.'),
-        ('Injury Wire', 'Only injury news that can move a line: starting QB changes, clusters of starters out in one unit, key '
-                        'starters, and players returning. Curated once a day.'),
+INFO = [      # high level on purpose (Dylan, 2026-12-07): what goes in and how to read it, never weights, formulas or settings
+    ('How our ratings are built', [
+        ('What a rating is', "How many points better or worse a team is than an average team in its league (goals in the NHL). "
+                             "Take the gap between two teams, add home field, and you have our line for the game."),
+        ('The idea', "Final scores can mislead. A team can win ugly, or lose on one bad bounce. So our football and college "
+                     "basketball models look at how a team plays, adjust for who it has played, and count recent games more. "
+                     "Early in a season they lean on last year, and that fades as real games come in."),
+        ('NFL', "Our own model, built from every play of the season: how well each team moves the ball and how well it stops "
+                "the other team. A backup quarterback is not in the rating. The card shows separately what a change like that "
+                "is usually worth."),
+        ('College football', "Our own model, built from how efficient teams are, their big plays, the battle up front, turnovers "
+                             "and scoring. Each team starts from last season, adjusted for the players and talent it has now. "
+                             "A bigger home crowd means a bigger home edge."),
+        ('College basketball', "Our own model of each team's offense, defense and pace, built from every Division I box score. "
+                               "Each team starts from last season, adjusted for who left and who transferred in. Crowd size, "
+                               "long road trips, altitude and senior night make small changes to the home edge."),
+        ('NBA and NHL', "These work differently. We read each team's strength from the betting lines of its recent games, plus "
+                        "the final scores. So our number is roughly where the line would be if nothing had changed. When "
+                        "today's line is far from it, something probably has: an injury, a goalie, rest."),
+        ('How good are they?', "Good, but the final betting line is still a little more accurate than our models on average. "
+                               "That is why we treat a big difference as a question to research, not an answer."),
+        ('What we keep to ourselves', "We tell you what goes into our numbers and how to read them. The exact formulas, weights "
+                                      "and settings are ours."),
     ]),
-    ('Best spots', [
-        ('What is listed', 'Upcoming games where a strategy that passed all of our tests applies. They are in the Best '
-                           'spots tab on the home page. The Strategies tab explains each one, its record, and what is '
-                           'still being tracked.'),
-        ('What is left out', 'Unlucky / Lucky tags (a coin flip against the line in past seasons), college games with a line of '
-                             '20+ points, and games where news explains why we differ from the market. The NBA and NHL have '
-                             'nothing listed until a strategy there passes.'),
-        ('Teaser legs (NFL)', 'A teaser moves the line 6 points your way, but both teams have to cover. We list underdogs of +1.5 '
-                              'to +3 in games with a total of 46 or lower or between division rivals. About 77% of those won in '
-                              'the years the rule was not built on (2015–25). At −110 you need 72.4%, so the price matters.'),
+    ('How to think about the numbers', [
+        ('Edge and Gap', "How far our line is from the market. " + theme.EDGE_NOTE + " In the NBA and NHL we call it a Gap, "
+                         "because there it has not predicted results. Use it to find games worth a closer look."),
+        ('Research Assistant', "Looks for the reason we and the market disagree: injuries, lineup changes, recent news. If the "
+                               "news explains the difference, the market is probably right and our number is behind. If "
+                               "nothing explains it, the game is more interesting. It is written with AI and links its sources."),
+        ('Line movement', "Where the line started and where it is now. A move toward our number means others see it the same "
+                          "way. A move away usually means news, and a big move gets a warning on the card."),
+        ('Sharp market', "The line at Pinnacle, a sportsbook known for taking bets from professionals. It is a good "
+                         "check on whether the line you see is in step with the sharpest one."),
+        ('Lucky and Unlucky', "Compares a team's record with how it has actually played. Unlucky teams have fewer wins than they "
+                              "earned, and Lucky teams have more. It tells you the record may be fooling people. It is not a "
+                              "bet on its own: in past seasons these tags were a coin flip against the spread."),
+        ('Matchup', "Where one team's strength meets the other team's weakness. Good context, but it does not change our line."),
+        ('Injuries', "The Injury Wire lists only news that can move a line. Where a card shows points next to a player, that is our "
+                     "estimate of what his team loses without him."),
+        ('Weather', "Forecasts for outdoor football games. Wind matters most: 15 mph or more hurts passing and kicking."),
+        ('Blowouts', "In college games with a line of 20 or more points, the market has been clearly better than ratings. We "
+                     "still show our number, but we mark it low confidence and keep the game off Best spots."),
     ]),
-    ('Value metrics by sport', [
-        ('CFB', 'Expected wins from EPA per play, success rate, and the Vegas moneyline.'),
-        ('NFL', 'Expected wins from net EPA per play, success rate, and the Vegas spread; turnover margin is shown separately '
-                'as a luck flag.'),
-        ('CBB', 'Expected wins from scoring margin (Pythagorean), shooting luck (3-point and free-throw percentages set to '
-                'expected), and the Vegas spread; close-game record and opponent 3-point shooting are shown as luck flags.'),
-        ('NBA', 'Same three measures as CBB (Pythagorean exponent 14, close games = 5 points or fewer or overtime), from '
-                'box scores.'),
-        ('NHL', 'In standings points: points vs. what 5-on-5 expected goals and actual goal differential '
-                'support, one-goal and overtime/shootout records, and every goalie\'s goals '
-                'saved above expected.'),
+    ('Where Lucky and Unlucky come from', [
+        ('NFL and college football', "How well a team has played on each down, and what the betting market expected, against its "
+                                     "actual wins. NFL turnover margin is shown next to it, since turnovers are partly luck."),
+        ('College basketball and NBA', "Scoring margin, hot or cold shooting that tends to even out, and what the market expected, "
+                                       "against actual wins. Close-game records are shown too."),
+        ('NHL', "The quality of chances a team creates and allows, and its goal difference, against its points in the "
+                "standings. A great goalie can look like luck here, so check the goalie table."),
+    ]),
+    ('Best spots and how we test', [
+        ('What is listed', "Upcoming games where a strategy that passed all of our tests applies. The Strategies tab explains "
+                           "each one, its record, and what we are still tracking."),
+        ('How a strategy gets in', "It has to beat the line in both the earlier and later years we tested, over at least 300 "
+                                   "games, by more than luck would explain, and still be working in recent seasons. Most ideas "
+                                   "we test fail."),
+        ('How it gets out', "We keep scoring every strategy on new games. If it stops working, it is paused."),
+        ('What is left out', "Games where news explains why we differ from the market, and blowouts. The NBA and NHL have nothing "
+                             "listed until a strategy there passes."),
     ]),
     ('How the site updates', [
-        ('Every hour', 'From 7 AM to 1 AM ET the site rebuilds automatically every hour, refreshing lines, '
-                       'scores, ratings and value metrics. Check the Updated time at the top of each page, and the '
-                       'data strip on each Power tab, for how current every number is.'),
-        ('Once a day', 'The Injury Wire is curated once a day, and college basketball gets a second, later check before '
-                       'tip-off.'),
-        ('Research, not picks', 'Everything here is a starting point for your own handicapping, not a list of bets to tail. '
-                                "Ratings, edges, signals and tags can't see everything that moves a game (late injury "
-                                'news, matchups, motivation, weather), so use them to decide where to dig deeper.'),
-        ('Disclaimer', 'For information and entertainment. Not financial or gambling advice.'),
+        ('Every hour', "Lines, scores and ratings refresh every hour from 7 AM to 1 AM ET. The time is at the top of each page."),
+        ('Research notes', "The Research Assistant runs several times a day. Each card says when its notes arrive, or that none "
+                           "are coming."),
+        ('Research, not picks', "Everything here is a starting point for your own decisions, not a list of bets to copy. No model "
+                                "sees everything that moves a game."),
+        ('Disclaimer', "For information and entertainment. Not financial or gambling advice."),
     ]),
 ]
 

@@ -726,16 +726,10 @@ def generate_html(power, metrics, days, info):
                                       ('Luck', '')], rows)
         + theme.method_note(
             f'<b>Rating</b> is points above or below an average Division I team (0.0); the gap between two teams is the '
-            f'projected margin at a neutral site. This build blends <b>{theme.esc(blend_w)}</b>. The sources: '
-            f'the <b>AlphaPoint model</b>, our own '
-            f'opponent-adjusted offense, defense and tempo from every D1 box score, starting from last season’s final '
-            f'ratings adjusted for roster turnover (returning minutes and transfers) so it counts from opening night. Each source is centered '
-            f'on its D1 average and rescaled to the spread of the full-weight points sources (SD {s["target_sd"]:.2f} '
-            f'points), so a source that is still ramping up can\'t squeeze the scale. <b>Projected lines</b> average each source\'s own line, and our model\'s line uses the possessions '
-            f'expected in that specific game (both teams\' tempos), not one league-wide average: an efficiency edge is '
-            f'worth fewer points between two slow teams than between two fast ones. In a walk-forward backtest of the '
-            f'2025-26 season our model\'s lines came within about half a point of the closing line\'s accuracy '
-            f'(average miss 11.8 vs 11.4 points). Raw scales: {stats_txt}. Unmatched names: {theme.esc(unmatched)}. '
+            f'projected margin at a neutral site. It is AlphaPoint\'s own model of each team\'s offense, defense and pace, '
+            f'built from every Division I box score and adjusted for opponent. Each team starts from last season, adjusted '
+            f'for who left and who transferred in. In a test on the 2025-26 season our lines came within about half a point '
+            f'of the closing line\'s accuracy (average miss 11.8 vs 11.4 points). '
             f'<b>Biggest movers</b> compares today\'s rating with the one saved about a week earlier. Click any team for '
             f'its page.'))
 
@@ -947,14 +941,9 @@ def generate_html(power, metrics, days, info):
         + theme.method_note(
             f'The next {GAME_DAYS} game days, every Division I game (filter by conference above). <b>Projected</b> is the composite rating gap '
             f'plus the home team\'s home-court edge, rounded to a half point. Home court is worth {HFA_POINTS:g} points '
-            f'with a typical crowd for these games and grows with the crowd: about {CROWD_SLOPE:.1f} points more (or less) '
-            f'every time the expected crowd doubles (or halves), capped at {crowd.CAP:g} either way. The expected crowd is the '
-            f'median of the home team\'s last {crowd.LAST_N} home crowds; it\'s shown at the top of each card. Neutral sites '
-            f'get none. Three game situations add to the home side, at what the closing line has priced them over the last '
-            f'four seasons (our results agreed): <b>senior night</b> +{sit.SENIOR_NIGHT:g}; a visitor whose last game was also '
-            f'on the road +{sit.ROAD_TRIP[1]:g}, or +{sit.ROAD_TRIP[2]:g} two or more road games in; and <b>altitude</b>, '
-            f'+{sit.ALT_PER_1000FT:g} per 1,000 feet the home gym sits above the visitor' + "'" + f's campus, for climbs of 3,000+ feet. '
-            f'Students being away over the winter break, rest days and travel distance tested as no effect. <b>Market</b> '
+            f'with a typical crowd for these games and grows with the crowd the home team usually draws, shown at the top of '
+            f'each card. Neutral sites get none. Senior night, a visitor on a long road trip and a big climb in altitude add a '
+            f'little to the home side. <b>Market</b> '
             f'is the posted sportsbook spread (via collegebasketballdata.com) when one exists. <b>Edge</b> is how far our line is from the market, shown as the '
             f'side our number favors; gaps of {theme.EDGE_STRONG:g}+ points are highlighted. {theme.EDGE_NOTE} Opponents outside Division I have no rating. '
             f'<b>Line</b> shows the opening spread and where it is now, and whether the market has moved '

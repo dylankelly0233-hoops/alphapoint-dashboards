@@ -317,9 +317,8 @@ def generate_html(power, metrics, days, info):
         + theme.method_note(
             mr.METHOD + f'Home court is worth {HFA_POINTS:.1f} points right now, also read from the lines. Gaps of '
             f'{mr.GAP_STRONG["nba"]:g}+ points are highlighted. <b>Line</b> shows the spread when we first saw the game and '
-            f'where it is now. <b>Back-to-backs</b>: a team that played the day before gets {abs(sit.NBA_B2B["home"]):g} points '
-            f'taken off at home and {abs(sit.NBA_B2B["away"]):g} on the road, what the closing line has priced over the last five '
-            f'seasons. Injuries are not in our line: they are one of the things a gap can be.'))
+            f'where it is now. <b>Back-to-backs</b>: a team that played the day before '
+            f'gets a little taken off, as the closing line does. Injuries are not in our line: they are one of the things a gap can be.'))
 
     # --- Injury Wire tab ---
     wire_games = [{'away': g['away'], 'home': g['home'], 'when': _when(g)} for _, gs in days for g in gs]

@@ -881,8 +881,8 @@ def generate_html(p4, vals, sched, week, season_type, info):
         + theme.method_note(
             f'<b>Rating</b> is points above or below an average FBS team (0.0); the gap between two teams is the projected '
             f'margin at a neutral site. It is AlphaPoint\'s own model, built from every FBS game\'s stats '
-            f'(collegefootballdata.com): EPA per play, success rate, explosiveness, havoc, line play, turnovers and '
-            f'scoring margin, each adjusted for opponent and weighted toward recent games, starting from last season '
+            f'(collegefootballdata.com): how efficient teams are, big plays, the battle up front, turnovers and '
+            f'scoring, each adjusted for opponent and weighted toward recent games, starting from last season '
             f'adjusted for returning production and talent. It is newer than the public computer ratings and, on average, '
             f'a little less accurate than the market, so treat a big gap with the market as a question, not an answer. '
             f'FCS opponents are not rated. Records include all games. <b>Biggest movers</b> compares today\'s '
@@ -1121,9 +1121,7 @@ def generate_html(p4, vals, sched, week, season_type, info):
              if bowls else 'Every game with an FBS team, this week and next (use the switch; filter by conference above). ')
             + f'<b>Projected</b> is the composite rating gap plus '
             f'the home team\'s home-field edge (at neutral sites our model still gives the team listed as home about 1 point). Home field is worth {HFA_POINTS:g} points with a typical '
-            f'crowd for these games and grows with the crowd: about {CROWD_SLOPE:.1f} points more (or less) every time the '
-            f'expected crowd doubles (or halves), capped at {crowd.CAP:g} either way. The expected crowd is the median of the '
-            f'home team\'s last {crowd.LAST_N} home crowds (reaching back to last season early on) and is shown at the top of '
+            f'crowd for these games and grows with the crowd the home team usually draws, shown at the top of '
             f'each card. <b>Market</b> is the posted '
             f'spread, for comparison. <b>Edge</b> is how many points our projected line differs from the market, shown as '
             f'the side our number favors at the market number; gaps of {theme.EDGE_STRONG:g}+ points are highlighted and gaps under '
