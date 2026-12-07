@@ -18,7 +18,17 @@ const b64 = (b) => btoa(String.fromCharCode(...new Uint8Array(b))).replace(/[+/=
 const random = () => b64(crypto.getRandomValues(new Uint8Array(32)));
 const api = (env) => (env.WHOP_LIVE === 'yes' ? 'https://api.whop.com' : 'https://sandbox-api.whop.com');
 const attrs = 'Path=/; HttpOnly; Secure; SameSite=Lax';
-const quick = () => ({ signal: AbortSignal.timeout(8000) });
+
+/** A call to Whop -> its JSON. Throws '<step> <status> <Whop's error words>', never anything secret. */
+async function call(step, url, headers, body) {
+  const r = await fetch(url, { method: body ? 'POST' : 'GET', headers: { 'User-Agent': 'site-login/1.0', Accept: 'application/json', ...headers }, body, signal: AbortSignal.timeout(8000) });
+  const text = await r.text();
+  let j = null;
+  try { j = JSON.parse(text); } catch { /* not JSON */ }
+  if (r.ok && j) return j;
+  const e = j && (j.error_description || (j.error && j.error.message) || j.error || j.message);
+  throw new Error(`${step} ${r.status} ${typeof e === 'string' ? e.replace(/[^\w .,:'-]|\w{20,}/g, ' ').slice(0, 160) : ''}`.trim());
+}
 
 export const whopReady = (env) => /^app_\w+$/.test(env.WHOP_APP || '') && /^prod_\w+$/.test(env.WHOP_FREE || '')
   && /^prod_\w+$/.test(env.WHOP_PAID || '') && /^https:\/\/(sandbox\.)?whop\.com\/[\w\-\/?=&%.]*$/.test(env.WHOP_JOIN || '') && !!env.WHOP_API_KEY;
@@ -41,9 +51,8 @@ async function makeCookie(env, user, level, exp) {
 }
 
 async function has(env, user, product) {
-  const r = await fetch(`${api(env)}/api/v1/users/${user}/access/${product}`, { headers: { Authorization: `Bearer ${env.WHOP_API_KEY}` }, ...quick() });
-  if (!r.ok) throw new Error(`access check ${r.status}`);
-  return (await r.json()).has_access === true;
+  const r = await call('access check', `${api(env)}/api/v1/users/${user}/access/${product}`, { Authorization: `Bearer ${env.WHOP_API_KEY.trim()}` });
+  return r.has_access === true;
 }
 
 const levelOf = async (env, user) => ((await has(env, user, env.WHOP_PAID)) ? 'paid' : (await has(env, user, env.WHOP_FREE)) ? 'free' : 'none');
@@ -68,31 +77,29 @@ export async function whopMember(request, env) {
 export async function whopStart(url, env, next, headers) {
   const state = random(), verifier = random();
   const q = new URLSearchParams({
-    response_type: 'code', client_id: env.WHOP_APP, redirect_uri: `${url.origin}/whop/callback`, scope: 'openid profile email',
+    response_type: 'code', client_id: env.WHOP_APP, redirect_uri: `${url.origin}/whop/callback`, scope: 'openid',
     state, nonce: random(), code_challenge: b64(await crypto.subtle.digest('SHA-256', enc.encode(verifier))), code_challenge_method: 'S256',
   });
   return new Response(null, { status: 303, headers: { ...headers, Location: `${api(env)}/oauth/authorize?${q}`, 'Set-Cookie': `${FLOW}=${state}~${verifier}~${next}; Max-Age=900; ${attrs}` } });
 }
 
-/** Back from Whop: {cookies, level, next}, or null if the sign-in did not check out. */
+/** Back from Whop: {cookies, level, next}, or {why} if the sign-in did not check out. */
 export async function whopCallback(request, url, env) {
   const [state, verifier, next] = readCookie(request, FLOW).split('~');
   const code = url.searchParams.get('code');
-  if (!state || !verifier || !code || url.searchParams.get('state') !== state) return null;
+  if (!code) return { why: 'Whop sent no code' };
+  if (!state || !verifier || url.searchParams.get('state') !== state) return { why: 'not the sign-in this browser started last' };
   try {
-    const t = await fetch(`${api(env)}/oauth/token`, {
-      method: 'POST', headers: { 'Content-Type': 'application/json' }, ...quick(),
-      body: JSON.stringify({ grant_type: 'authorization_code', code, redirect_uri: `${url.origin}/whop/callback`, client_id: env.WHOP_APP, code_verifier: verifier, ...(env.WHOP_SECRET && { client_secret: env.WHOP_SECRET }) }),
-    });
-    if (!t.ok) throw new Error(`token ${t.status}`);
-    const u = await fetch(`${api(env)}/oauth/userinfo`, { headers: { Authorization: `Bearer ${(await t.json()).access_token}` }, ...quick() });
-    if (!u.ok) throw new Error(`userinfo ${u.status}`);
-    const user = (await u.json()).sub;
+    const t = await call('token', `${api(env)}/oauth/token`, { 'Content-Type': 'application/json' }, JSON.stringify({
+      grant_type: 'authorization_code', code, redirect_uri: `${url.origin}/whop/callback`, client_id: env.WHOP_APP, code_verifier: verifier,
+      ...(env.WHOP_SECRET && { client_secret: env.WHOP_SECRET.trim() }),
+    }));
+    const user = (await call('userinfo', `${api(env)}/oauth/userinfo`, { Authorization: `Bearer ${t.access_token}` })).sub;
     if (!/^user_\w+$/.test(user || '')) throw new Error('no user id');
     const level = await levelOf(env, user);
     return { level, next, cookies: [await makeCookie(env, user, level, Date.now() + DAYS * DAY), `${FLOW}=; Max-Age=0; ${attrs}`] };
   } catch (e) {
     console.log(`Whop: ${e.message}`);
-    return null;
+    return { why: e.message };
   }
 }

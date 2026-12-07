@@ -64,11 +64,11 @@ const WHY = {
 };
 
 /** Sign in or sign up with Whop. level: '', 'none', 'free' or 'failed'. */
-function joinPage(next, env, level, trial) {
+function joinPage(next, env, level, trial, why = '') {
   const [title, text] = WHY[level] || ['Sign in to keep reading', 'A free account opens more of the site. All you need is an email.'];
   const button = 'style="display:block;box-sizing:border-box;text-align:center;text-decoration:none;font-weight:600;padding:10px 12px;border-radius:8px;margin-top:10px;';
   return new Response(`<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>${title}</title><style>${CSS}</style></head><body><form method="post" action="/login"><h1>${title}</h1><p>${text}</p>
+<title>${title}</title><style>${CSS}</style></head><body><form method="post" action="/login"><h1>${title}</h1><p>${text}</p>${trial && why ? `<p>Trial note: ${why.replace(/[<>&]/g, ' ')}</p>` : ''}
 ${level === 'free' ? '' : `<a ${button}background:#0f766e;color:#fff" href="${env.WHOP_JOIN.replace(/&/g, '&amp;')}">Create a free account</a>
 <a ${button}border:1px solid #0f766e;color:#0f766e" href="/whop/start?next=${next}">Sign in with Whop</a>`}
 <a ${button}color:#475569" href="/">Back to the home page</a>
@@ -132,8 +132,8 @@ export default {
       if (!whop) return new Response('Not found', { status: 404, headers: HEADERS });
       if (url.pathname === '/whop/start') return whopStart(url, env, safe(url.searchParams.get('next')), HEADERS);
       if (url.pathname === '/whop/logout') return go('/', whopOut);
-      const done = url.pathname === '/whop/callback' ? await whopCallback(request, url, env) : null;
-      if (!done) return joinPage('/', env, 'failed', trial);
+      const done = url.pathname === '/whop/callback' ? await whopCallback(request, url, env) : { why: 'no such page' };
+      if (!done.level) return joinPage('/', env, 'failed', trial, done.why);
       const r = done.level === 'none' ? joinPage(safe(done.next), env, 'none', trial) : new Response(null, { status: 303, headers: { ...HEADERS, Location: safe(done.next) } });
       for (const c of done.cookies) r.headers.append('Set-Cookie', c);
       return r;
