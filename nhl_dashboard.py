@@ -160,8 +160,9 @@ plain       = lambda s: unicodedata.normalize('NFKD', str(s)).encode('ascii', 'i
 
 def skater_effects(team, txt):
     """
-    [(name, win-chance points, 'new' / 'maybe' / 'unsure' (how long he's been out) / 'back' / 'old')] for the notable skaters a team's injury text names.
-    Games missed: since the '(since Nov 12)' the note gives, else the team's games less his own this season.
+    [(name, win-chance points, 'new' / 'maybe' / 'unsure' (how long he's been out) / 'back' / 'old', games missed or None)]
+    for the notable skaters a team's injury text names. No lookup is spent when the answer is already certain: the note's
+    '(since Nov 12)' is 5+ games ago, or he can't have missed 5 all season. Otherwise his game log says when he last played.
     """
     out = []
     for part in re.split(r'(?<=[.;])\s+', plain(txt)):
@@ -173,16 +174,25 @@ def skater_effects(team, txt):
             if not hit or (given and given[0] != first[0]) or (not given and len(namesakes) > 1):
                 continue
             dates = TEAM_DATES.get(team) or []
-            missed = sum(d <= s['asof'] for d in dates) - s['gp'] if isinstance(s['asof'], str) else None     # None: not known
+            back, maybe, exact = bool(BACK.search(part)), bool(MAYBE.search(part)), None
+            missed = len(dates) - s['gp'] if isinstance(s['asof'], str) else None     # the most it can be; None: not known
+            top = missed
             if hit[2]:
                 now = pd.Timestamp.now(tz=mr.ET).tz_localize(None)
                 day = pd.to_datetime(f'{hit[2]} {hit[3]} {now.year}', format='%b %d %Y', errors='coerce')
                 day = day - pd.DateOffset(years=1) if day == day and day > now else day
                 missed = sum(d >= str(day.date()) for d in dates) if day == day else missed
+            sure = (hit[2] and missed is not None and missed >= OLD_ABSENCE) or (top is not None and top < OLD_ABSENCE)
+            if not sure:
+                last_on = pf.last_game(s['id'], maybe, fetch=not back)
+                if last_on is not None:
+                    missed = exact = sum(d > last_on for d in dates)
+                elif not hit[2] and not back:
+                    missed = None
             old = missed is not None and missed >= OLD_ABSENCE
-            kind = ('back' if old else '') if BACK.search(part) else 'old' if old else 'maybe' if MAYBE.search(part) else 'unsure' if missed is None else 'new'
+            kind = ('back' if old else '') if back else 'old' if old else 'maybe' if maybe else 'unsure' if missed is None else 'new'
             if kind:
-                out.append((s['name'], s['pct'], kind))
+                out.append((s['name'], s['pct'], kind, exact))
     return sorted(out, key=lambda x: -x[1])
 
 
@@ -190,19 +200,19 @@ def _effect_html(team, txt):
     """'Rough effect: −4% (Connor Bedard 2.5%, Patrick Kane 1.5%).' Dylan, 2026-12-06: a mental note, not in our number."""
     fx_ = skater_effects(team, txt)
     n = lambda v: f'{round(2 * v) / 2:g}%'
-    by = lambda k: [f'{a} {n(v)}' for a, v, kind in fx_ if kind == k]
+    by = lambda k: [f'{a} {n(v)}' for a, v, kind, _ in fx_ if kind == k]
     bits = []
     if by('new'):
-        bits.append(f"<b>−{n(sum(v for _, v, k in fx_ if k == 'new'))}</b> out ({theme.esc(', '.join(by('new')))})")
+        bits.append(f"<b>−{n(sum(round(2 * v) / 2 for _, v, k, _m in fx_ if k == 'new'))}</b> out ({theme.esc(', '.join(by('new')))})")
     if by('maybe'):
         bits.append(f"if out: {theme.esc(', '.join('−'.join(x.rsplit(' ', 1)).replace('−', ' −') for x in by('maybe')))}")
     if by('unsure'):
         bits.append(f"{theme.esc(', '.join(by('unsure')))}, only if newly out")
     if by('back'):
-        bits.append(f"<b>+{n(sum(v for _, v, k in fx_ if k == 'back'))}</b> back ({theme.esc(', '.join(by('back')))})")
-    old = [a for a, _, k in fx_ if k == 'old']
+        bits.append(f"<b>+{n(sum(round(2 * v) / 2 for _, v, k, _m in fx_ if k == 'back'))}</b> back ({theme.esc(', '.join(by('back')))})")
+    old = [f"{a} (out {miss or f'{OLD_ABSENCE}+'} games)" for a, _, k, miss in fx_ if k == 'old']
     if old:
-        bits.append(f"out {OLD_ABSENCE}+ games, so likely already in the line: {theme.esc(', '.join(old))}")
+        bits.append(f"likely already in the line: {theme.esc(', '.join(old))}")
     named = any(s['abbr'] == team and plain(s['name']).partition(' ')[2] in plain(txt) for s in SKATERS)    # e.g. which Hughes?
     if not bits and SKATERS and HURT.search(txt) and not named and not re.match(r'no(ne)?\b', txt, re.I):
         bits = ['likely under 1%']

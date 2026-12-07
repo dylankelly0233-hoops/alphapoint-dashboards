@@ -4,7 +4,8 @@ AlphaPoint Sports: commercially licensed feeds for the pro leagues (Dylan, 2026-
   NBA schedule, scores             balldontlie (BALLDONTLIE_API_KEY)
   NBA player stats, injuries       balldontlie NBA ALL-STAR plan, $9.99 a month (Dylan, 2026-12-06), same key
   NHL scores, 5v5 xG, goalie GSAx  PuckAPI free plan (PUCKAPI_API_KEY, 500 credits a month)
-PuckAPI budget: scores 5 + standings 2 once a day, goalies 10 every other day, skaters 20 every 2 weeks = about 415 a month.
+PuckAPI budget: scores 5 + standings 2 once a day, goalies 10 every other day, skaters 20 every 2 weeks = about 415 a month,
+plus 5 for each hurt skater whose last game has to be looked up (last_game; stops below LOOKUP_FLOOR credits).
 Their terms don't allow passing the data on as files, and this repo and its 'data' branch are public: the saved copies
 (nbav_feed_*.csv, nhl_feed_*.csv) are git-ignored and live only in the Actions cache. Never commit or print them.
 
@@ -19,6 +20,7 @@ import requests
 
 ET = 'America/New_York'
 PUCK_FLOOR = 25
+LOOKUP_FLOOR = 110       # about 8 days of scores and goalies
 TO_OURS = {'TBL': 'TB', 'LAK': 'LA', 'NJD': 'NJ', 'SJS': 'SJ', 'UTA': 'UTAH', 'WAS': 'WSH', 'GSW': 'GS', 'NOP': 'NO', 'NYK': 'NY', 'SAS': 'SA', 'UTH': 'UTAH'}
 MORE = ['fgm', 'dreb', 'ast', 'stl', 'blk', 'pf']      # nba_shadow.py's player values
 _left = [None]
@@ -397,7 +399,37 @@ def nhl_skaters():
     toi = (both['toi'] * both['gp'] + both['toi0'].fillna(both['toi']) * PRIOR) / (both['gp'] + PRIOR)
     fwd, dman = 0.22 * (rate - 0.45) + 0.006 * (toi - 17), 0.10 * (rate - 0.25) + 0.015 * (toi - 19)
     both['value'] = fwd.where(~d, dman).clip(lower=0).round(3)
-    return both[['abbr', 'name', 'gp', 'value', 'asof']]
+    return both[['id', 'abbr', 'name', 'gp', 'value', 'asof']]
+
+
+def last_game(pid, maybe=False, fetch=True):
+    """
+    The date of a skater's last game this season ('' = hasn't played), or None when not known. Looked up once and kept
+    while he stays on the injury notes (seen in the last week); 4 days for a questionable player, who may have played since.
+    """
+    path = 'nhl_feed_lastgame.csv'
+    today = _today().strftime('%Y-%m-%d')
+    ago = lambda d: (pd.Timestamp(today) - pd.Timestamp(d)).days
+    try:
+        df = pd.read_csv(path, dtype=str, keep_default_na=False).set_index('id')
+    except (OSError, ValueError):
+        df = pd.DataFrame(columns=['last', 'fetched', 'seen'], index=pd.Index([], name='id'))
+    key = str(int(pid))
+    row = df.loc[key] if key in df.index and df.at[key, 'fetched'] >= season_start() else None
+    if row is not None and (not fetch or (ago(row['fetched']) < 4 if maybe else ago(row['seen']) <= 7)):
+        last, fetched = row['last'], row['fetched']
+    elif not fetch or (_left[0] is not None and _left[0] < LOOKUP_FLOOR):
+        return None
+    else:
+        y = int(season_start()[:4])
+        d = puck('get_player_game_log', player_id=int(pid), season=f'{y}{y + 1}')
+        if d is None:
+            return None
+        last, fetched = max((str(g['gameDate'])[:10] for g in d.get('games') or [] if g.get('gameDate')), default=''), today
+        print(f'  Looked up a skater\'s last game; PuckAPI credits left {_left[0]}')
+    df.loc[key] = [last, fetched, today]
+    df.to_csv(path)
+    return last
 
 
 if __name__ == '__main__':
