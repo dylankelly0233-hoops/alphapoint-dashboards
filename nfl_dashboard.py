@@ -457,12 +457,12 @@ def generate_html(power, vals, sched, week, info):
     power_html = (
         ex.freshness_bar(info['freshness'])
         + f'<div class="grid3">{theme.summary_card("Top 5 power ratings", top5)}{movers_html}'
-        f'{theme.summary_card("Buy candidates", buys, "Record · wins under expectation (W − xW).")}'
-        f'{theme.summary_card("Sell candidates", sells, "Record · wins over expectation (W − xW).")}</div>'
+        f'{theme.summary_card("Unluckiest teams", buys, "Record · wins under expectation (W − xW).")}'
+        f'{theme.summary_card("Luckiest teams", sells, "Record · wins over expectation (W − xW).")}</div>'
         f'<div class="sechead"><h2>Power ratings</h2>'
         f'{theme.filter_bar("power-div", "power-table", "Division", div_opts, "Click a column to sort")}</div>'
         + theme.table('power-table', [('#', ''), ('Team', 'l'), ('Record', ''), ('Rating', ''),
-                                      ('Trade Signal', '')], rows)
+                                      ('Luck', '')], rows)
         + theme.method_note(
             f'<b>Rating</b> is points above or below an average NFL team (0.0); the gap between two teams is the projected '
             f'margin at a neutral site, before home field. It is AlphaPoint\'s own model, built from this season\'s '
@@ -489,17 +489,17 @@ def generate_html(power, vals, sched, week, info):
                      f'<td>{theme.signal_pill(r.Composite, spot, strong)}</td></tr>')
     value_html = (
         f'<div class="sechead"><h2>Wins over expectation</h2>'
-        f'{theme.filter_bar("value-div", "value-table", "Division", div_opts, "Negative = unlucky (buy side)")}</div>'
+        f'{theme.filter_bar("value-div", "value-table", "Division", div_opts, "Negative = unlucky")}</div>'
         + theme.table('value-table', [('Team', 'l'), ('G', 'opt'), ('Record', ''), ('EPA xW', 'opt'), ('EPA W−xW', ''),
                                       ('SR xW', 'opt'), ('SR W−xW', 'opt'), ('Vegas xW', 'opt'), ('Vegas W−xW', 'opt'),
-                                      ('TO Margin', 'opt'), ('Composite', ''), ('Trade Signal', '')], rows)
+                                      ('TO Margin', 'opt'), ('Composite', ''), ('Luck', '')], rows)
         + theme.method_note(
             f'<b>W − xW</b> = actual wins minus expected wins. Expected wins come from each game\'s net EPA per play gap '
             f'and success-rate gap (calibrated win-probability curves with a home-field term, dropped at neutral sites) '
             f'and from the closing spread. Ties count as half a win. <b>TO Margin</b> = takeaways − giveaways; turnovers '
             f'are about half luck, so a large margin is its own regression flag (red = likely to fall back, green = likely '
-            f'to improve). It is not part of the composite. <b>BUY</b> when the composite is below −{spot:.1f} (solid below '
-            f'−{strong:.1f}); <b>SELL</b> above +{spot:.1f} (solid above +{strong:.1f}).'))
+            f'to improve). It is not part of the composite. <b>Unlucky</b> when the composite is below −{spot:.1f} (solid below '
+            f'−{strong:.1f}); <b>Lucky</b> above +{spot:.1f} (solid above +{strong:.1f}).'))
 
     # --- Games tab: this week and next week, behind a switch ---
     rating = dict(zip(power['abbr'], power['composite']))
@@ -661,7 +661,7 @@ def generate_html(power, vals, sched, week, info):
             f'team (no home field at neutral sites such as international games). <b>Market</b> is the posted spread, for '
             f'comparison. <b>Edge</b> is how many points our projected line differs from the market, shown as the side our '
             f'number favors at the market number; gaps of {theme.EDGE_STRONG:g}+ points are highlighted and gaps under '
-            f'{theme.EDGE_MIN:g} show as Even. {theme.EDGE_NOTE} Trade signals come from the value metrics. <b>Line</b> shows the spread when '
+            f'{theme.EDGE_MIN:g} show as Even. {theme.EDGE_NOTE} Unlucky / Lucky tags come from the value metrics. <b>Line</b> shows the spread when '
             f'we first saw the game and where it is now, and whether the market has moved toward our number (a good sign '
             f'for the edge) or away from it. <b>Teaser tags</b> come from our study of 2-team, 6-point NFL teasers: '
             f'underdogs of +1.5 to +3 in games with a total of {TEASER_TOTAL_MAX} or lower or a division matchup won about '

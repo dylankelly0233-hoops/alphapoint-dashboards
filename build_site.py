@@ -233,10 +233,10 @@ GUIDE_STEPS = [
      "the weather on outdoor football games (wind of 15+ mph hurts passing and scoring), and any situational tags.",
      'Matchup panel · Injury Wire · Weather row · tags'),
     ('Check for luck',
-     "Value Metrics compare each team's record with what its play supports. A BUY team has won fewer games than it "
-     "should, so the market may still be pricing its record; a SELL team has been winning more than it should. Click a "
+     "Value Metrics compare each team's record with what its play supports. An Unlucky team has won fewer games than it "
+     "should, so the market may still be pricing its record; a Lucky team has been winning more than it should. Click a "
      "team name for its rating trend and results against the spread.",
-     'Value Metrics · Trade Signal · team pages'),
+     'Value Metrics · Luck · team pages'),
     ("Decide what you still don't know",
      "If the edge holds up after these checks, it is worth your own deeper read and shopping for the best number. If "
      "news or weather explains it, move on. Nothing here is a pick: it is research for your own handicapping.",
@@ -263,7 +263,7 @@ def guide():
             "trusting the edge.</p>"
             "<p><b>Outside the numbers:</b> 18 mph wind with gusts near 30 is a passing and scoring concern; check the "
             "Injury Wire too.</p>"
-            "<p><b>Luck:</b> Buffalo is a BUY, with fewer wins than its play supports.</p>"
+            "<p><b>Luck:</b> Buffalo is tagged Unlucky, with fewer wins than its play supports.</p>"
             "<p><b>Verdict:</b> mixed. A real lean, but the line move and the wind are open questions to run down first.</p>")
     return ('<div class="guide"><section class="card guide-intro"><h2>How to use AlphaPoint</h2>'
             '<p>A research routine for any game, about five minutes. Tap any <b>?</b> on the dashboards for a quick '
@@ -826,9 +826,9 @@ INFO = [
                           'teams is the projected margin on a neutral field. NFL and college football ratings are our own '
                           'models, built from play-by-play and game stats and box scores.'),
         ('Value Metrics', 'Wins over expectation (W − xW): how many more or fewer games a team has won than its underlying '
-                          'play supports. Below zero means the record is worse than the play (a buy candidate); above zero '
-                          'means it has been winning more than it should (a sell candidate).'),
-        ('Trade Signal', 'BUY / SELL tags from the value metrics, shown wherever a team appears.'),
+                          'play supports. Below zero means the record is worse than the play (unlucky); above zero '
+                          'means it has been winning more than it should (lucky).'),
+        ('Luck', 'Unlucky / Lucky tags from the value metrics, shown wherever a team appears.'),
         ('Games', 'This week\'s games with our projected spread (home field included, rounded to the half point), the '
                   'posted market spread, and the Edge — how far our number is from the market and which side our number favors. ' + theme.EDGE_NOTE + ' '
                   'NFL and college football have a This week / Next week switch, so you can look ahead once next '
@@ -877,7 +877,7 @@ INFO = [
                        'won more than −110 needs when replayed on past seasons; re-tested monthly), NFL teaser legs, and '
                        'a Line-move watch (games in a gap size whose line has moved toward our number most of the time). '
                        'Tested systems (simple situational rules that beat the opener in both halves of past seasons, from '
-                       'the monthly system test). BUY/SELL signals are not shown here (replayed over past seasons they were a coin flip against the '
+                       'the monthly system test). Unlucky / Lucky tags are not shown here (replayed over past seasons they were a coin flip against the '
                        'line); the bounce-back tag shows as a label only. The NHL and Premier League '
                        'return once something there shows a real edge.'),
         ('Bounce-back (CFB)', 'An away team coming off a loss by 28+ points. In a 2016–25 backtest these teams covered 55.4% '
@@ -1174,7 +1174,7 @@ def spots_guide():
          'side wins at the posted line, next to what it takes to break even at −110 (52.4%, a bit less when a push is '
          'possible). Solid green = clears it by 3+ points, green text = 1.5–3, faded = less.</dd></dl>'),
         ('What is not here, and why',
-         '<p><b>BUY / SELL tags</b> (teams winning more or less than their play) are on the team pages but not here: replayed '
+         '<p><b>Unlucky / Lucky tags</b> (teams winning more or less than their play) are on the team pages but not here: replayed '
          'on past seasons they won about 50% against the line. <b>The NHL and Premier League</b> are off until something '
          'there passes the same tests. <b>Games we flag</b> (a big line move that usually means news) stay off ' + sy.NAMES['priced'] + '. '
          '<b>Lopsided college games</b> (a line of 20+ points) stay off Best spots entirely. <b>Games on news hold</b> are off Best spots entirely: a '

@@ -173,11 +173,11 @@ def generate_html(power, metrics, days, info):
     power_html = (
         ex.freshness_bar(info['freshness'])
         + f'<div class="grid3">{theme.summary_card("Top 5 power ratings", top5)}{movers_html}'
-        f'{theme.summary_card("Buy candidates", flagged(-1), early or "Record · wins under expectation (W − xW).")}'
-        f'{theme.summary_card("Sell candidates", flagged(1), early or "Record · wins over expectation (W − xW).")}</div>'
+        f'{theme.summary_card("Unluckiest teams", flagged(-1), early or "Record · wins under expectation (W − xW).")}'
+        f'{theme.summary_card("Luckiest teams", flagged(1), early or "Record · wins over expectation (W − xW).")}</div>'
         f'<div class="sechead"><h2>Power ratings</h2>'
         f'{theme.filter_bar("power-div", "power-table", "Conference", group_opts, "Click a column to sort")}</div>'
-        + theme.table('power-table', [('#', ''), ('Team', 'l'), ('Record', ''), ('Rating', ''), ('Trade Signal', '')], rows)
+        + theme.table('power-table', [('#', ''), ('Team', 'l'), ('Record', ''), ('Rating', ''), ('Luck', '')], rows)
         + theme.method_note(
             mr.METHOD + f'<b>Rating</b> is points above or below an average NBA team (0.0); the gap between two teams is the '
             f'projected margin on a neutral court. <b>Biggest movers</b> compares today\'s rating with the one saved about a '
@@ -204,10 +204,10 @@ def generate_html(power, metrics, days, info):
                      f'{theme.diff_td(r.Composite, mild)}<td>{_pill(r.Composite, r.G)}</td></tr>')
         value_html = (
             f'<div class="sechead"><h2>Wins over expectation</h2>'
-            f'{theme.filter_bar("value-div", "value-table", "Conference", group_opts, "Negative = unlucky (buy side)")}</div>'
+            f'{theme.filter_bar("value-div", "value-table", "Conference", group_opts, "Negative = unlucky")}</div>'
             + theme.table('value-table', [('Team', 'l'), ('G', 'opt'), ('W-L', ''), ('Margin xW', 'opt'), ('Margin W−xW', ''),
                                           ('Shooting xW', 'opt'), ('Shooting W−xW', 'opt'), ('Vegas xW', 'opt'), ('Vegas W−xW', 'opt'),
-                                          ('Close W-L', 'opt'), ('Opp 3P% vs avg', 'opt'), ('Composite', ''), ('Trade Signal', '')], rows)
+                                          ('Close W-L', 'opt'), ('Opp 3P% vs avg', 'opt'), ('Composite', ''), ('Luck', '')], rows)
             + theme.method_note(
                 f'<b>Margin</b>: Pythagorean expected wins from points scored and allowed (exponent {vm.PYTHAG_EXP:g}); '
                 f'winning more than the margin supports usually means close-game luck. <b>Shooting</b>: each game replayed '
@@ -215,7 +215,7 @@ def generate_html(power, metrics, days, info):
                 f'control it; own 3P% and FT% set to the team\'s season rates). <b>Vegas</b>: wins vs. what the closing spreads '
                 f'implied, over the games we have lines for. <b>Close W-L</b>: games decided by {vm.CLOSE_MARGIN} or fewer points or in overtime. <b>Opp 3P% vs '
                 f'avg</b>: how far opponents\' 3-point shooting has run above (+) or below (−) the league average. Composite = '
-                f'average of Margin, Shooting and Vegas. BUY/SELL thresholds grow with games played (at least '
+                f'average of Margin, Shooting and Vegas. Unlucky / Lucky thresholds grow with games played (at least '
                 f'{vm.SPOT_MIN:g} / {vm.STRONG_MIN:g} wins, or {vm.SPOT_RATE:.0%} / {vm.STRONG_RATE:.0%} of games).'))
 
     # --- Games tab ---

@@ -276,7 +276,7 @@ def generate_html(power, metrics, days, info):
     gp = dict(zip(metrics['Team'], metrics['G'])) if not metrics.empty else {}
     record = info['records']
     group_opts = [('East', 'East'), ('West', 'West')] + [(f'{CONFERENCE[d]} {d}', d) for d in DIVISIONS]
-    pill = lambda t: theme.signal_pill(comp.get(t), *vm.thresholds(gp.get(t, 0)))
+    pill = lambda t: theme.signal_pill(comp.get(t), *vm.thresholds(gp.get(t, 0)), unit='points')
     signal = lambda t: ('' if comp.get(t) is None else 'BUY' if comp[t] < -vm.thresholds(gp.get(t, 0))[0]
                         else 'SELL' if comp[t] > vm.thresholds(gp.get(t, 0))[0] else '')
     G2 = '{:+.2f}'
@@ -307,12 +307,12 @@ def generate_html(power, metrics, days, info):
     power_html = (
         ex.freshness_bar(info['freshness'])
         + f'<div class="grid3">{theme.summary_card("Top 5 power ratings", top5)}{movers_html}'
-        f'{theme.summary_card("Buy candidates", flagged(-1), "Record · points under what their play supports.")}'
-        f'{theme.summary_card("Sell candidates", flagged(1), "Record · points over what their play supports.")}</div>'
+        f'{theme.summary_card("Unluckiest teams", flagged(-1), "Record · points under what their play supports.")}'
+        f'{theme.summary_card("Luckiest teams", flagged(1), "Record · points over what their play supports.")}</div>'
         f'<div class="sechead"><h2>Power ratings</h2>'
         f'{theme.filter_bar("power-div", "power-table", "Conference", group_opts, "Click a column to sort")}</div>'
         + theme.table('power-table', [('#', ''), ('Team', 'l'), ('Record', ''), ('Rating', ''), ('Goaltending', 'opt'),
-                                      ('Trade Signal', '')], rows)
+                                      ('Luck', '')], rows)
         + theme.method_note(
             mr.METHOD + f'<b>Rating</b> is goals per game better (+) or worse (−) than an average NHL team; the gap between two '
             f'teams plus {HFA_GOALS:g} goals of home ice is the projected margin. <b>Goaltending</b> is the team\'s usual '
@@ -342,11 +342,11 @@ def generate_html(power, metrics, days, info):
                        f'<td class="muted">{r.starts}</td>{_gk_td(r.value)}</tr>')
         value_html = (
             f'<div class="sechead"><h2>Points over expectation</h2>'
-            f'{theme.filter_bar("value-div", "value-table", "Conference", group_opts, "Negative = unlucky (buy side)")}</div>'
+            f'{theme.filter_bar("value-div", "value-table", "Conference", group_opts, "Negative = unlucky")}</div>'
             + theme.table('value-table', [('Team', 'l'), ('G', 'opt'), ('W-L-OTL', ''), ('Pts', 'opt'), ('xG Pts', 'opt'),
                                           ('Pts − xG Pts', ''), ('Goal Pts', 'opt'), ('Pts − Goal Pts', 'opt'), ('GD', 'opt'),
                                           ('xGD', 'opt'), ('1-goal', 'opt'), ('OT/SO', 'opt'), ('Composite', ''),
-                                          ('Trade Signal', '')], rows)
+                                          ('Luck', '')], rows)
             + theme.method_note(
                 f'All in standings points. <b>xG Pts</b>: the points a team\'s expected-goal differential supports '
                 f'(about {vm.PTS_PER_GOAL:g} points per goal of differential). <b>Goal Pts</b>: the same from actual goal '
@@ -354,7 +354,7 @@ def generate_html(power, metrics, days, info):
                 f'Expected goals are at 5-on-5 only, so a great or poor power play can look like luck here. '
                 f'<b>1-goal</b> is regulation one-goal games; <b>OT/SO</b> overtime and shootout games: both close to coin '
                 f'flips. Composite = average of the two points gaps. One caution: a great goalie also shows up as "luck" '
-                f'against expected goals, so check the goalie table below before calling a team lucky. BUY/SELL '
+                f'against expected goals, so check the goalie table below before calling a team lucky. Unlucky / Lucky '
                 f'thresholds grow with games played (at least {vm.SPOT_MIN:g} / {vm.STRONG_MIN:g} points, or '
                 f'{vm.SPOT_RATE:.0%} / {vm.STRONG_RATE:.0%} of games).')
             + f'<div class="sechead"><h2>Goalies</h2><span class="hint">Goals saved above expected per game, shrunk toward '

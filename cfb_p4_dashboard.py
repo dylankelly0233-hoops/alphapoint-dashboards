@@ -865,12 +865,12 @@ def generate_html(p4, vals, sched, week, season_type, info):
     power_html = (
         ex.freshness_bar(info['freshness'])
         + f'<div class="grid3">{theme.summary_card("Top 5 power ratings", top5)}{movers_html}'
-        f'{theme.summary_card("Buy candidates", buys, "FBS record · wins under expectation (W − xW).")}'
-        f'{theme.summary_card("Sell candidates", sells, "FBS record · wins over expectation (W − xW).")}</div>'
+        f'{theme.summary_card("Unluckiest teams", buys, "FBS record · wins under expectation (W − xW).")}'
+        f'{theme.summary_card("Luckiest teams", sells, "FBS record · wins over expectation (W − xW).")}</div>'
         f'<div class="sechead"><h2>Power ratings</h2>'
         f'{theme.filter_bar("power-conf", "power-table", "Conference", conf_opts, "Click a column to sort")}</div>'
         + theme.table('power-table', [('#', ''), ('Team', 'l'), ('Conf', 'opt'), ('Record', ''), ('Rating', ''),
-                                      ('FBS Rk', 'opt'), ('Trade Signal', '')], rows)
+                                      ('FBS Rk', 'opt'), ('Luck', '')], rows)
         + theme.method_note(
             f'<b>Rating</b> is points above or below an average FBS team (0.0); the gap between two teams is the projected '
             f'margin at a neutral site. It is AlphaPoint\'s own model, built from every FBS game\'s stats '
@@ -895,16 +895,16 @@ def generate_html(p4, vals, sched, week, season_type, info):
                  f'<td>{theme.signal_pill(r.Composite, spot, strong)}</td></tr>')
     value_html = (
         f'<div class="sechead"><h2>Wins over expectation</h2>'
-        f'{theme.filter_bar("value-conf", "value-table", "Conference", conf_opts, "Negative = unlucky (buy side)")}</div>'
+        f'{theme.filter_bar("value-conf", "value-table", "Conference", conf_opts, "Negative = unlucky")}</div>'
         + theme.table('value-table', [('Team', 'l'), ('Conf', 'opt'), ('G', 'opt'), ('W-L', ''), ('EPA xW', 'opt'), ('EPA W−xW', ''),
                                       ('SR xW', 'opt'), ('SR W−xW', 'opt'), ('Vegas xW', 'opt'), ('Vegas W−xW', 'opt'),
-                                      ('Composite', ''), ('Trade Signal', '')], rows)
+                                      ('Composite', ''), ('Luck', '')], rows)
         + theme.method_note(
             f'<b>W − xW</b> = actual wins minus expected wins, FBS-vs-FBS games only. Expected wins come from each game\'s '
             f'EPA per play gap and success-rate gap (calibrated win-probability curves with a home-field term) and from the '
             f'closing moneyline (spread when no moneyline was posted). Below 0 means fewer wins than the play supports, a '
-            f'positive regression candidate. <b>BUY</b> when the composite is below −{spot:.1f} (solid below −{strong:.1f}); '
-            f'<b>SELL</b> above +{spot:.1f} (solid above +{strong:.1f}).'))
+            f'positive regression candidate. <b>Unlucky</b> when the composite is below −{spot:.1f} (solid below −{strong:.1f}); '
+            f'<b>Lucky</b> above +{spot:.1f} (solid above +{strong:.1f}).'))
 
     # --- Games tab: this week and next week, behind a switch ---
     spots, panels, features, plog, gaps = [], {}, [], [], []
@@ -1120,7 +1120,7 @@ def generate_html(p4, vals, sched, week, season_type, info):
             f'each card. <b>Market</b> is the posted '
             f'spread, for comparison. <b>Edge</b> is how many points our projected line differs from the market, shown as '
             f'the side our number favors at the market number; gaps of {theme.EDGE_STRONG:g}+ points are highlighted and gaps under '
-            f'{theme.EDGE_MIN:g} show as Even. {theme.EDGE_NOTE} Games against FCS opponents have no projection. Trade signals come from the value metrics. '
+            f'{theme.EDGE_MIN:g} show as Even. {theme.EDGE_NOTE} Games against FCS opponents have no projection. Unlucky / Lucky tags come from the value metrics. '
             f'<b>Line</b> shows where the spread opened and where it is now, and whether the market has moved toward our '
             f'number (a good sign for the edge) or away from it. <b>Bounce-back</b> tags an away team coming off a '
             f'{BLOWOUT_MARGIN}+ point loss: in our 2016–25 backtest those teams covered 55.4% of 739 games (+5.6% ROI).'))

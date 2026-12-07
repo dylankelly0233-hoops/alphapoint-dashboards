@@ -112,10 +112,10 @@ def preview(d):
                       'market knows something we don\'t.')
     for team, (sig, wins) in (d.get('signals') or {}).items():
         if sig == 'BUY':
-            checks.append(f'{the(team)} {v("grades", "grade")} as a BUY: {v("its", "their")} record trails '
+            checks.append(f'{the(team)} {v("has", "have")} been unlucky: {v("its", "their")} record trails '
                           f'{v("its", "their")} underlying play by about {abs(wins):.1f} wins.')
         elif sig == 'SELL':
-            checks.append(f'{the(team)} {v("grades", "grade")} as a SELL: {v("it has", "they have")} won about '
+            checks.append(f'{the(team)} {v("has", "have")} been lucky: {v("it has", "they have")} won about '
                           f'{abs(wins):.1f} more games than {v("its", "their")} play supports.')
     for team, items in (d.get('injuries') or {}).items():
         if items:
@@ -189,8 +189,8 @@ def notes(d):
     for team in (d['away'], d['home']):
         sig, wins = (d.get('signals') or {}).get(team, ('', None))
         unit = d.get('value_unit', 'wins')        # NHL: standings points
-        sig_txt = (f'{sig} ({"+" if wins > 0 else "−"}{abs(wins):.1f} {unit} vs expected)' if sig and wins is not None else
-                   (f'No trade signal ({"+" if wins > 0 else "−"}{abs(wins):.1f} {unit} vs expected)' if wins is not None
+        sig_txt = (f'{LUCK[sig]} ({"+" if wins > 0 else "−"}{abs(wins):.1f} {unit} vs expected)' if sig and wins is not None else
+                   (f'In line with their play ({"+" if wins > 0 else "−"}{abs(wins):.1f} {unit} vs expected)' if wins is not None
                     else 'Value metrics start after a few games'))
         inj = (d.get('injuries') or {}).get(team) or []
         inj_txt = '; '.join(x.rstrip('. ') for x in inj[:2]) if inj else 'No impactful injury news'
@@ -223,6 +223,9 @@ def injuries(wire, team, n=2):
             t = t[:cut + 1] if cut > 120 else t[:319].rsplit(' ', 1)[0] + '…'
         out.append(t)
     return out
+
+
+LUCK = {'BUY': 'Unlucky', 'SELL': 'Lucky'}        # what visitors see (logs keep BUY / SELL)
 
 
 def college_reasons(away, home, ranks, home_margin):

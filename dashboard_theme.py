@@ -121,9 +121,9 @@ TIPS = {
     'Schedule': "Plain schedule facts, not part of our line: days since each team's last game, where that game was and roughly how far that is (state to state, to the nearest 50 miles, so only a ballpark), and a tag when it is a team's 3rd game in 5 days. Shown for college basketball.",
     'Sharp market': "Pinnacle's spread and total when we first saw the game and now. Pinnacle is a market-making sportsbook known for taking the largest bets, so its number moving is the clearest sign of where informed money is going. From The Odds API; Pinnacle's lines come from its public site and may lag slightly. Updated each morning and about 90 minutes before the day's first kickoff (college basketball: before the evening slate). Shown for NFL, college football and college basketball.",
     'Weather': 'Kickoff forecast for outdoor stadiums. Wind of 15+ mph and heavy rain cut into passing and scoring more than anything else the ratings miss.',
-    'Trade Signal': 'From the value metrics: BUY = the team has won fewer games than its play supports (a luck-driven discount); SELL = more than it supports. Context about a team, not a side: replayed week by week over past seasons, tagged sides beat the closing line about 50% of the time (NFL 50% of 1,257 games, college basketball 50% of 5,474, college football 50% of 1,150). The market already prices it.',
-    'Buy candidates': 'Teams whose record trails their underlying play the most (wins below expectation).',
-    'Sell candidates': 'Teams whose record runs ahead of their underlying play the most (wins above expectation).',
+    'Luck': 'From the value metrics: Unlucky = the team has won fewer games than its play supports; Lucky = more than it supports. Context about a team, not a side: replayed week by week over past seasons, tagged sides beat the closing line about 50% of the time (NFL 50% of 1,257 games, college basketball 50% of 5,474, college football 50% of 1,150). The market already prices it.',
+    'Unluckiest teams': 'Teams whose record trails their underlying play the most (wins below expectation).',
+    'Luckiest teams': 'Teams whose record runs ahead of their underlying play the most (wins above expectation).',
     'Biggest movers': 'Largest changes in our composite rating over about the last week.',
     'Matchup': 'The biggest style mismatch in the game: an offense against the defense it faces, by league percentile. Open it for every unit matchup and how each team has done against opponents like this one. Research context only; it does not change our line.',
     'Composite': 'Average of the value measures, in wins. Below 0 = fewer wins than the play supports.',
@@ -194,15 +194,17 @@ def rating_chip(v, sd, fmt='{:+.1f}'):
     return f'<span class="chip {tier}">{fmt.format(v)}</span>'
 
 
-def signal_pill(c, spot, strong):
-    """BUY / SELL pill from a value composite (negative W − xW = buy)."""
-    if _isnan(c):
+def signal_pill(c, spot, strong, unit='games'):
+    """Unlucky / Lucky pill from a value composite (negative W − xW = unlucky); tap or hover explains it. Dylan, 2026-12-07:
+    was BUY / SELL, which read like picks. Logs and code still say BUY (unlucky) and SELL (lucky)."""
+    if _isnan(c) or abs(c) <= spot:
         return ''
-    if c < -strong:  return '<span class="pill buy strong">BUY</span>'
-    if c < -spot:    return '<span class="pill buy">BUY</span>'
-    if c > strong:   return '<span class="pill sell strong">SELL</span>'
-    if c > spot:     return '<span class="pill sell">SELL</span>'
-    return ''
+    word, cls, amount = ('Unlucky', 'buy', 'fewer') if c < 0 else ('Lucky', 'sell', 'more')
+    did = f'won about {abs(c):.1f} {amount} games' if unit == 'games' else f'earned about {abs(c):.1f} {amount} standings points'
+    tip = (f'{word}: this team has {did} than its play supports. It describes the season so far and is not a pick: in our '
+           f'football and college basketball tests, betting on these tags won about half the time.')
+    return (f'<span class="pill {cls}{" strong" if abs(c) > strong else ""}" role="button" tabindex="0" aria-expanded="false" '
+            f'data-tip="{esc(tip)}">{word}</span>')
 
 
 def diff_td(v, mild, spec='{:+.2f}'):
@@ -422,7 +424,7 @@ CSS = """
   --bg: #eef1f5; --surface: #ffffff; --surface-2: #f6f8fb; --ink: #0f1724; --muted: #5b6676; --line: #dde3ea;
   --mast: #0b1a2e; --mast-2: #13263f; --mast-ink: #ffffff; --mast-muted: #a9b7c9;
   --accent: #1a5fd0; --accent-ink: #ffffff;   /* darker blues/greens/oranges: WCAG AA contrast (2026-11-23) */
-  --pos: #0f7d45; --pos-bg: #e1f3e8; --neg: #c0352b; --neg-bg: #fbe5e2;
+  --pos: #0f7d45; --pos-bg: #e1f3e8; --neg: #c0352b; --neg-bg: #fbe5e2; --unl-bg: #e3ecfb; --luck: #8a4b0f; --luck-bg: #fbeedd;
   --t5: #0b7a3e; --t4: #2e7d3f; --t3: #66727f; --t2: #b35f1c; --t1: #c0352b; --chip-ink: #ffffff;
   --display: 'Barlow Condensed', 'Arial Narrow', 'Roboto Condensed', sans-serif;
   --body: 'Barlow', 'Segoe UI', system-ui, -apple-system, sans-serif;
@@ -432,7 +434,7 @@ CSS = """
   --bg: #0a0f17; --surface: #121a26; --surface-2: #172131; --ink: #e6ebf2; --muted: #93a0b2; --line: #223044;
   --mast: #050a12; --mast-2: #0d1828; --mast-ink: #ffffff; --mast-muted: #8fa0b6;
   --accent: #4b8dff; --accent-ink: #050a12;
-  --pos: #49c47e; --pos-bg: #10291b; --neg: #f07065; --neg-bg: #33150f;
+  --pos: #49c47e; --pos-bg: #10291b; --neg: #f07065; --neg-bg: #33150f; --unl-bg: #12233f; --luck: #f0a860; --luck-bg: #33220f;
   --t5: #187a43; --t4: #2b7f40; --t3: #5d6a7c; --t2: #a85a1f; --t1: #c4443a; --chip-ink: #ffffff;
   color-scheme: dark;
 } }
@@ -440,7 +442,7 @@ CSS = """
   --bg: #0a0f17; --surface: #121a26; --surface-2: #172131; --ink: #e6ebf2; --muted: #93a0b2; --line: #223044;
   --mast: #050a12; --mast-2: #0d1828; --mast-ink: #ffffff; --mast-muted: #8fa0b6;
   --accent: #4b8dff; --accent-ink: #050a12;
-  --pos: #49c47e; --pos-bg: #10291b; --neg: #f07065; --neg-bg: #33150f;
+  --pos: #49c47e; --pos-bg: #10291b; --neg: #f07065; --neg-bg: #33150f; --unl-bg: #12233f; --luck: #f0a860; --luck-bg: #33220f;
   --t5: #187a43; --t4: #2b7f40; --t3: #5d6a7c; --t2: #a85a1f; --t1: #c4443a; --chip-ink: #ffffff;
   color-scheme: dark;
 }
@@ -529,9 +531,10 @@ td.pos { color: var(--pos); font-weight: 600; } td.neg { color: var(--neg); font
 .chip.t2 { background: var(--t2); } .chip.t1 { background: var(--t1); }
 .pill { display: inline-block; font: 700 11px/1 var(--display); letter-spacing: 1px; padding: 4px 7px; border-radius: 999px;
         margin-left: 6px; vertical-align: 2px; border: 1px solid currentColor; }
-.pill.buy { color: var(--pos); background: var(--pos-bg); } .pill.sell { color: var(--neg); background: var(--neg-bg); }
-.pill.buy.strong { background: var(--pos); color: var(--surface); border-color: var(--pos); }
-.pill.sell.strong { background: var(--neg); color: var(--surface); border-color: var(--neg); }
+.pill[data-tip] { cursor: help; text-transform: uppercase; white-space: nowrap; }
+.pill.buy { color: var(--accent); background: var(--unl-bg); } .pill.sell { color: var(--luck); background: var(--luck-bg); }
+.pill.buy.strong { background: var(--accent); color: var(--surface); border-color: var(--accent); }
+.pill.sell.strong { background: var(--luck); color: var(--surface); border-color: var(--luck); }
 
 /* Game cards */
 .games { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 330px), 1fr)); gap: 14px; }
@@ -1115,7 +1118,7 @@ document.querySelectorAll('select.filter').forEach(sel => { if (sel.value) sel.o
     const stat = (k, html, text) => { const d = el('div'), b = el('b'); d.append(el('span', 'k', k));
       if (html) b.innerHTML = html; else b.textContent = text || '—'; d.append(b); stats.append(d); };
     stat('Rating', t.chip); stat('Rank', null, t.rank ? '#' + t.rank : ''); stat('Record', null, t.record);
-    stat('ATS', null, t.ats); stat('Trade signal', t.signal || null, 'None');
+    stat('ATS', null, t.ats); stat('Luck', t.signal || null, 'None');
     body.append(stats);
     const sec = title => { const s = el('section', 'tsec'); s.append(el('h3', null, title)); body.append(s); return s; };
     const tr = sec('Rating trend'), svg = trend(t.hist);
@@ -1127,7 +1130,7 @@ document.querySelectorAll('select.filter').forEach(sel => { if (sel.value) sel.o
       t.metrics.forEach(([k, v]) => { const s = el('span');
         s.append(el('span', null, k), el('b', v == null ? '' : v < -0.5 ? 'pos' : v > 0.5 ? 'neg' : '', v == null ? '—' : sign(v)));
         g.append(s); });
-      m.append(g, el('p', 'tnote', 'Below 0 = fewer wins than the play supports (buy side).'));
+      m.append(g, el('p', 'tnote', 'Below 0 = fewer wins than the play supports (unlucky).'));
     }
     const lg = sec('Game log');
     if (t.log.length) {
@@ -1152,11 +1155,22 @@ document.querySelectorAll('select.filter').forEach(sel => { if (sel.value) sel.o
 (function () {
   let box = null, owner = null;
   const close = () => { if (box) box.remove(); if (owner) owner.setAttribute('aria-expanded', 'false'); box = owner = null; };
+  let hov = false;                                        // opened by the mouse resting on it: a click keeps it open
+  const TIP = '.tip, .pill[data-tip]';
   document.addEventListener('click', e => {
-    const b = e.target.closest('.tip');
+    const b = e.target.closest(TIP);
     if (!b) { if (box && !e.target.closest('.tipbox')) close(); return; }
     e.stopPropagation(); e.preventDefault();
-    const same = b === owner; close(); if (same) return;
+    if (b === owner && hov) { hov = false; return; }
+    const same = b === owner; close(); if (!same) { hov = false; show(b); }
+  }, true);
+  document.addEventListener('pointerover', e => {
+    const b = e.pointerType === 'mouse' && e.target.closest('.pill[data-tip]');
+    if (b && b !== owner) { close(); hov = true; show(b); }
+  });
+  document.addEventListener('pointerout', e => { if (hov && owner && e.target.closest('.pill[data-tip]') === owner) close(); });
+  document.addEventListener('keydown', e => { if ((e.key === 'Enter' || e.key === ' ') && e.target.matches('.pill[data-tip]')) { e.preventDefault(); e.target.click(); } });
+  function show(b) {
     box = document.createElement('div'); box.className = 'tipbox'; box.setAttribute('role', 'tooltip');
     box.textContent = b.dataset.tip;
     const dlg = b.closest('dialog'), r = b.getBoundingClientRect();      // a pop-up covers the page, so its tips open inside it
@@ -1172,7 +1186,7 @@ document.querySelectorAll('select.filter').forEach(sel => { if (sel.value) sel.o
     box.style.left = Math.max(12, Math.min(window.scrollX + r.left - w / 2 + r.width / 2, window.scrollX + innerWidth - w - 12)) + 'px';
     box.style.top = (window.scrollY + r.bottom + 6) + 'px';
     owner = b; b.setAttribute('aria-expanded', 'true');
-  }, true);
+  }
   document.addEventListener('keydown', e => { if (e.key === 'Escape') close(); });
   window.addEventListener('scroll', close, {passive: true, capture: true});
 })();
