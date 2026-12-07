@@ -120,6 +120,13 @@ asked.length = 0;
 const practice = jar(await whopIn(wenv(), trial));
 check('trial: practice sign-in works, on the practice site only', (await text('/nfl.html', wenv(), `${trial}; ${practice}`)).includes('you are a free member') && asked.every((h) => h === 'sandbox-api.whop.com'));
 check('a practice login is no good on the real site', (await call('/nfl.html', live, practice)).status === 401);
+const strip = async (p, e, c) => (/aria-label="Account".*?<\/div>/s.exec(await text(p, e, c)) || [''])[0];
+check('strip: visitor can sign in or join', /Sign in.*Join free/s.test(await strip('/', live)));
+check('strip: member sees who they are and can sign out', /Free member.*whop\/logout/s.test(await strip('/nfl.html', live, free)) && /Full member/.test(await strip('/nfl.html', wenv('paid', 'yes'), paid)));
+check('strip: guest signs out of the invite', /Invited guest.*"\/logout"/s.test(await strip('/nfl.html', live, member)));
+check('strip: signing out works', (await call('/whop/logout', live, free)).headers.get('set-cookie').startsWith('__Host-whop=;'));
+check('strip: the rest of the page is unchanged', (await text('/nfl.html', live, free)).replace(await strip('/nfl.html', live, free), '').replace('<div role="navigation" ', '') === readFileSync(new URL('./public/nfl.html', import.meta.url), 'utf8'));
+check('strip: not on the private test site or inside a matchup', !(await strip('/nfl.html', wenv(), member)) && !(await strip('/nfl_mu.html', live, free)));
 check('trial: way back', (await text('/nfl.html', wenv(), member)).includes(FULL));
 const at = (t) => Date.parse(t);       // -05:00 = Eastern in December, -04:00 in July
 const hc = async (built, now, ok = true) => (await health({ ASSETS: { fetch: async () => (built ? Response.json({ built: at(built) / 1000, ok }) : new Response('', { status: 404 })) } }, 'https://test.example', at(now))).status;

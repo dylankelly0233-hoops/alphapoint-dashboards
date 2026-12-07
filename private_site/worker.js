@@ -93,7 +93,18 @@ const BAR = '<div style="position:fixed;left:0;right:0;bottom:0;z-index:99999;ba
   + 'This is the free version. <a style="color:#fff;font-weight:700" href="/preview-full">Back to the full site</a></div>';
 
 const LEVEL = { paid: 'a paid member', free: 'a free member', none: 'signed in, not joined' };
-const trialBar = (mode, level) => BAR.replace('This is the free version.', () => `Trial${mode ? (mode === 'paid' ? ' (after you start charging)' : ' (free accounts)') : ''}: you are ${LEVEL[level] || 'a visitor'}.${LEVEL[level] ? ' <a style="color:#fff" href="/whop/logout">Sign out of Whop</a>.' : ''}`);
+const trialBar = (mode, level) => BAR.replace('This is the free version.', () => `Trial${mode ? (mode === 'paid' ? ' (after you start charging)' : ' (free accounts)') : ''}: you are ${LEVEL[level] || 'a visitor'}.`);
+
+/** The account strip at the top of every page: sign in / join, or who you are and sign out. */
+function accountStrip(env, member, level) {
+  const link = 'style="color:#fff;text-decoration:underline;text-underline-offset:3px;padding:6px 0"';
+  const out = `<a ${link} href="${member ? '/logout' : '/whop/logout'}">Sign out</a>`;
+  const who = { paid: 'Full member', free: 'Free member' }[level] || (member ? 'Invited guest' : '');
+  const items = who ? `<span>${who}</span>${out}`
+    : level === 'none' ? `<a ${link} href="/login">Finish joining</a>${out}`
+      : `<a ${link} href="/whop/start">Sign in</a><a style="background:#1a5fd0;color:#fff;font-weight:700;text-decoration:none;padding:6px 14px;border-radius:6px" href="${env.WHOP_JOIN.replace(/&/g, '&amp;')}">Join free</a>`;
+  return `<div role="navigation" aria-label="Account" style="display:flex;justify-content:flex-end;align-items:center;gap:18px;background:#0b1a2e;color:#c5d0de;padding:6px 16px;font:14px/1.4 system-ui,sans-serif">${items}</div>`;
+}
 
 // What anyone can open without an account: home (from the free copy), the legal page, icons
 const HOME = /^\/(index\.html|legal\.html|robots\.txt|sitemap\.xml|brand\/[\w\-.]+)?$/;
@@ -148,6 +159,7 @@ export default {
 async function serve(request, env, url, { mode, member, whop, level, trial, preview }) {
   const ask = (next) => (whop ? joinPage(next, env, level, trial) : loginPage(next, false));
   const full = member || mode === 'open' || level === 'paid' || (mode === 'account' && level === 'free');
+  const top = whop ? accountStrip(env, member, level) : '';
   if (url.pathname === '/login') return full ? go('/') : ask('/');
   if (!full && mode === 'test') return loginPage(safe(url.pathname), false);
   if (preview || !full) {
@@ -156,17 +168,39 @@ async function serve(request, env, url, { mode, member, whop, level, trial, prev
     const page = await freePage(url, request, env);
     if (!page && preview) return new Response('Not in the free version. Go to /preview-full for the full site.', { status: 404, headers: HEADERS });
     if (!page) return ask(safe(url.pathname));      // no free copy of this: never fall back to the full one
-    return finish(page, url, preview ? BAR : trial ? trialBar(mode, level) : '', preview || trial);
+    return finish(page, url, top + (preview ? BAR : trial ? trialBar(mode, level) : ''), preview || trial);
   }
   if (url.pathname === '/') url.pathname = '/index.html';
-  return finish(await env.ASSETS.fetch(new Request(url, request)), url, trial ? trialBar(mode, level) : '', member || level || trial);
+  return finish(await env.ASSETS.fetch(new Request(url, request)), url, top + (trial ? trialBar(mode, level) : ''), member || level || trial);
 }
 
-/** The page with our headers, and a tester's bar at the bottom. hidden: keep it out of search engines. */
-async function finish(page, url, bar, hidden) {
+/** Puts html right after <body>. Only the start of the page is searched; the rest streams through untouched. */
+function afterBody(html) {
+  let held = new Uint8Array(0), done = false;
+  return new TransformStream({
+    transform(chunk, out) {
+      if (done) return out.enqueue(chunk);
+      const b = new Uint8Array(held.length + chunk.length);
+      b.set(held);
+      b.set(chunk, held.length);
+      const m = /<body[^>]*>/.exec(new TextDecoder('latin1').decode(b));      // one character per byte
+      if (!m) { held = b; return undefined; }
+      done = true;
+      const i = m.index + m[0].length;
+      out.enqueue(b.slice(0, i));
+      out.enqueue(enc.encode(html));
+      out.enqueue(b.slice(i));
+      return undefined;
+    },
+    flush(out) { if (!done) out.enqueue(held); },
+  });
+}
+
+/** The page with our headers. extra: the account strip and a tester's bar. hidden: keep it out of search engines. */
+async function finish(page, url, extra, hidden) {
   const html = page.status === 200 && (page.headers.get('Content-Type') || '').includes('text/html');
-  const r = bar && html && url.pathname.indexOf('_mu.html') < 0
-    ? new Response((await page.text()).replace('</body>', () => bar + '</body>'), { headers: { 'Content-Type': 'text/html; charset=utf-8' } })
+  const r = extra && html && page.body && url.pathname.indexOf('_mu.html') < 0
+    ? new Response(page.body.pipeThrough(afterBody(extra)), { headers: { 'Content-Type': 'text/html; charset=utf-8' } })
     : new Response(page.body, page);
   for (const [k, v] of Object.entries(HEADERS)) if (hidden || k !== 'X-Robots-Tag') r.headers.set(k, v);
   return r;
