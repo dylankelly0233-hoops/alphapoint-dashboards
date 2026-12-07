@@ -62,6 +62,65 @@ const both = `${member}; ${pv.headers.get('set-cookie').split(';')[0]}`;
 const shown = await (await call('/nfl.html', env(), both)).text();
 check('preview shows the free copy with a way back', pv.status === 303 && !shown.includes(FULL) && shown.includes('/preview-full'));
 check('preview off', (await call('/preview-full', env(), both)).headers.get('set-cookie').includes('Max-Age=0'));
+// Whop, with a fake Whop answering
+let down = false, owns = {};
+const asked = [];
+globalThis.fetch = async (u, o = {}) => {
+  u = new URL(u);
+  asked.push(u.host);
+  if (down) throw new Error('down');
+  if (u.pathname === '/oauth/token') return JSON.parse(o.body).code === 'good' && JSON.parse(o.body).code_verifier ? Response.json({ access_token: 'tok' }) : new Response('', { status: 400 });
+  if (u.pathname === '/oauth/userinfo') return Response.json({ sub: 'user_abc' });
+  return Response.json({ has_access: !!owns[u.pathname.split('/').pop()] });
+};
+const wenv = (ACCESS, WHOP_LIVE) => ({ ...env(ACCESS), WHOP_LIVE, WHOP_APP: 'app_1', WHOP_FREE: 'prod_free', WHOP_PAID: 'prod_paid', WHOP_JOIN: 'https://whop.com/checkout/plan_1', WHOP_API_KEY: 'fake' });
+const jar = (r) => r.headers.getSetCookie().filter((c) => !c.includes('Max-Age=0')).map((c) => c.split(';')[0]).join('; ');
+async function whopIn(e, extra = '', code = 'good', state) {
+  const s = await call('/whop/start?next=/nfl.html', e, extra);
+  const flow = jar(s);
+  return call(`/whop/callback?code=${code}&state=${state || new URL(s.headers.get('location')).searchParams.get('state')}`, e, `${flow}; ${extra}`);
+}
+const text = async (p, e, c) => (await call(p, e, c)).text();
+const live = wenv('account', 'yes');
+for (const e of [live, wenv('paid', 'yes')]) {
+  check(`${e.ACCESS}: visitor gets the home page, free copy`, (await call('/', e)).status === 200 && !(await text('/', e)).includes('class="card strat"'));
+  for (const p of ['/nfl.html', '/nfl_teams.json', '/nfl_mu.html', '/_free/nfl.html', '/brand/../nfl.html', '/brand/..%2fnfl.html', '/index.html/', '/preview-account', '/nope']) if ((await call(p, e)).status !== 401) check(`${e.ACCESS}: visitor locked out of ${p}`, false);
+}
+check('account mode without Whop: still locked', (await call('/nfl.html', env('account'))).status === 401);
+check('practice accounts cannot open the real site', (await call('/whop/start', wenv('account'))).status === 404);
+check('no Whop routes in test mode', (await call('/whop/start', wenv('test', 'yes'))).status === 404);
+owns = { prod_free: 1 };
+const inFree = await whopIn(live);
+const free = jar(inFree);
+check('Whop sign-in returns to the page', inFree.status === 303 && inFree.headers.get('location') === '/nfl.html' && asked.every((h) => h === 'api.whop.com'));
+check('account: free member gets the full site', (await text('/nfl.html', live, free)).includes(FULL));
+const freeView = await call('/nfl.html', wenv('paid', 'yes'), free);
+check('paid: free member gets the free copy', freeView.status === 200 && !(await freeView.text()).includes(FULL));
+check('a changed cookie is refused', (await call('/nfl.html', live, free.replace('~free~', '~paid~'))).status === 401);
+check('a Whop cookie does nothing in test mode', (await call('/nfl.html', wenv('test', 'yes'), free)).status === 401);
+check('wrong state or code gets no session', !jar(await whopIn(live, '', 'good', 'x')) && !jar(await whopIn(live, '', 'bad')));
+owns = { prod_paid: 1 };
+const paid = jar(await whopIn(wenv('paid', 'yes')));
+check('paid: paid member gets the full site', (await text('/nfl.html', wenv('paid', 'yes'), paid)).includes(FULL));
+const clock = Date.now;
+const later = async (h, f) => { Date.now = () => clock() + h * 36e5; try { return await f(); } finally { Date.now = clock; } };
+owns = {};
+check('canceled member loses access within the hour', await later(1.1, async () => (await call('/nfl.html', wenv('paid', 'yes'), paid)).status === 401));
+down = true;
+check('Whop down: members stay in for a day, not longer', await later(5, async () => (await text('/nfl.html', wenv('paid', 'yes'), paid)).includes(FULL))
+  && await later(25, async () => (await call('/nfl.html', wenv('paid', 'yes'), paid)).status === 401));
+down = false;
+const none = await whopIn(live);
+check('signed in but not joined: asked to join', none.status === 401 && (await none.clone().text()).includes('One last step'));
+owns = { prod_free: 1 };
+check('joining opens the site right away', (await text('/nfl.html', live, jar(none))).includes(FULL));
+const trial = `${member}; ${jar(await call('/preview-account', wenv(), member))}`;
+check('trial: a tester is treated as a visitor', (await call('/nfl.html', wenv(), trial)).status === 401 && (await text('/', wenv(), trial)).includes('you are a visitor'));
+asked.length = 0;
+const practice = jar(await whopIn(wenv(), trial));
+check('trial: practice sign-in works, on the practice site only', (await text('/nfl.html', wenv(), `${trial}; ${practice}`)).includes('you are a free member') && asked.every((h) => h === 'sandbox-api.whop.com'));
+check('a practice login is no good on the real site', (await call('/nfl.html', live, practice)).status === 401);
+check('trial: way back', (await text('/nfl.html', wenv(), member)).includes(FULL));
 const at = (t) => Date.parse(t);       // -05:00 = Eastern in December, -04:00 in July
 const hc = async (built, now, ok = true) => (await health({ ASSETS: { fetch: async () => (built ? Response.json({ built: at(built) / 1000, ok }) : new Response('', { status: 404 })) } }, 'https://test.example', at(now))).status;
 check('health: fresh', await hc('2026-12-07T10:20-05:00', '2026-12-07T11:30-05:00') === 200);

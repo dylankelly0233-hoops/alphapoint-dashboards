@@ -1,16 +1,20 @@
 /**
  * Login gate for the private test site. Nothing from public/ is served without a valid session.
- * Testers sign in with a personal invite code. This is the piece Whop sign-in replaces later (see session()).
+ * Testers sign in with a personal invite code. Everyone else signs in with Whop, once it is set up (see whop.js).
  * Secrets: SESSION_KEY  random string that signs the login cookie
  *          INVITES      {"sha256 of code": "tester name"}; remove a tester and their login stops working
  * The switch: variable ACCESS in the Cloudflare dashboard (kept across deploys by keep_vars)
  *   test  everyone needs to sign in; full site (also when ACCESS is missing or misspelled)
  *   open  no sign-in; everyone gets the full site
- *   paid  visitors get the free copy (_free/, made by free_copy.py); members sign in for the full site
+ *   account  visitors get the free copy's home page; any account, free or paid, opens the full site
+ *   paid  free accounts get the free copy (_free/, made by free_copy.py), paid members the full site. Visitors get its home
+ *         page, or all of the free copy while Whop is not set up
  * /health needs no sign-in: 200 when the site is updating, 503 when it is not (the alarm, see health()).
- * Signed in, /preview-free shows the free copy in any mode and /preview-full goes back.
+ * Testers: /preview-free shows the free copy in any mode; /preview-account and /preview-paid act out those two modes,
+ * Whop sign-in included (practice accounts count only here); /preview-full goes back.
  */
 import { health } from './health.js';
+import { readCookie, whopCallback, whopMember, whopOut, whopReady, whopStart } from './whop.js';
 
 const DAYS = 30;
 const COOKIE = '__Host-session';
@@ -34,15 +38,17 @@ const safe = (p) => (/^\/(?![\/\\])[\w\-.\/]*$/.test(p || '') && !/^\/(login|log
 
 const HEADERS = { 'Cache-Control': 'private, no-store', 'X-Robots-Tag': 'noindex, nofollow', 'X-Frame-Options': 'DENY', 'Referrer-Policy': 'same-origin' };
 
-function loginPage(next, wrong) {
-  return new Response(`<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Sign in</title><style>
+const CSS = `
 body{margin:0;min-height:100vh;display:grid;place-items:center;background:#0f172a;font:16px/1.5 system-ui,sans-serif;color:#0f172a}
 form{background:#fff;padding:28px;border-radius:12px;width:min(340px,calc(100vw - 72px))}
 h1{font-size:20px;margin:0 0 4px}p{margin:0 0 16px;color:#475569;font-size:14px}.err{color:#b91c1c}
 label{font-weight:600;font-size:14px}input,button{box-sizing:border-box;width:100%;font:inherit;padding:10px 12px;border-radius:8px;margin-top:6px}
 input{border:1px solid #64748b}button{border:0;background:#0f766e;color:#fff;font-weight:600;margin-top:14px;cursor:pointer}
-small{display:block;margin-top:16px;color:#475569}</style></head><body>
+small{display:block;margin-top:16px;color:#475569}`;
+
+function loginPage(next, wrong) {
+  return new Response(`<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sign in</title><style>${CSS}</style></head><body>
 <form method="post" action="/login"><h1>Private test</h1>
 <p${wrong ? ' class="err" role="alert"' : ''}>${wrong ? 'That code did not work. Check it and try again.' : 'Enter the invite code you were sent.'}</p>
 <label for="c">Invite code</label><input id="c" name="code" autocomplete="off" autocapitalize="none" spellcheck="false" required autofocus>
@@ -51,7 +57,28 @@ small{display:block;margin-top:16px;color:#475569}</style></head><body>
   { status: wrong ? 403 : 401, headers: { ...HEADERS, 'Content-Type': 'text/html; charset=utf-8' } });
 }
 
-const go = (to, cookie) => new Response(null, { status: 303, headers: { ...HEADERS, Location: to, 'Set-Cookie': cookie } });
+const WHY = {
+  none: ['One last step', 'You are signed in with Whop, but you have not joined yet. It is free.'],
+  free: ['Members only', 'This part is for paid members.'],
+  failed: ['That did not work', 'The sign-in did not go through. Please try again.'],
+};
+
+/** Sign in or sign up with Whop. level: '', 'none', 'free' or 'failed'. */
+function joinPage(next, env, level, trial) {
+  const [title, text] = WHY[level] || ['Sign in to keep reading', 'A free account opens more of the site. All you need is an email.'];
+  const button = 'style="display:block;box-sizing:border-box;text-align:center;text-decoration:none;font-weight:600;padding:10px 12px;border-radius:8px;margin-top:10px;';
+  return new Response(`<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>${title}</title><style>${CSS}</style></head><body><form method="post" action="/login"><h1>${title}</h1><p>${text}</p>
+${level === 'free' ? '' : `<a ${button}background:#0f766e;color:#fff" href="${env.WHOP_JOIN.replace(/&/g, '&amp;')}">Create a free account</a>
+<a ${button}border:1px solid #0f766e;color:#0f766e" href="/whop/start?next=${next}">Sign in with Whop</a>`}
+<a ${button}color:#475569" href="/">Back to the home page</a>
+${trial ? '' : `<details style="margin-top:12px;font-size:14px"><summary>Have an invite code?</summary>
+<input name="code" aria-label="Invite code" autocomplete="off" autocapitalize="none" spellcheck="false" required><input type="hidden" name="next" value="${next}"><button>Use code</button></details>`}
+<small>Research and entertainment only. 21+. Gambling problem? Call or text 1-800-GAMBLER.</small></form>${trial ? trialBar('', level) : ''}</body></html>`,
+  { status: level === 'failed' ? 400 : 401, headers: { ...HEADERS, 'Content-Type': 'text/html; charset=utf-8' } });
+}
+
+const go = (to, cookie) => new Response(null, { status: 303, headers: { ...HEADERS, Location: to, ...(cookie && { 'Set-Cookie': cookie }) } });
 const setCookie = (v, age) => `${COOKIE}=${v}; Path=/; Max-Age=${age}; HttpOnly; Secure; SameSite=Lax`;
 
 /** A page from the free copy, or null if there is none. Plain paths only, so nothing can climb out of _free/. */
@@ -64,6 +91,12 @@ async function freePage(url, request, env) {
 
 const BAR = '<div style="position:fixed;left:0;right:0;bottom:0;z-index:99999;background:#0f766e;color:#fff;padding:10px;text-align:center;font:14px system-ui">'
   + 'This is the free version. <a style="color:#fff;font-weight:700" href="/preview-full">Back to the full site</a></div>';
+
+const LEVEL = { paid: 'a paid member', free: 'a free member', none: 'signed in, not joined' };
+const trialBar = (mode, level) => BAR.replace('This is the free version.', () => `Trial${mode ? (mode === 'paid' ? ' (after you start charging)' : ' (free accounts)') : ''}: you are ${LEVEL[level] || 'a visitor'}.${LEVEL[level] ? ' <a style="color:#fff" href="/whop/logout">Sign out of Whop</a>.' : ''}`);
+
+// What anyone can open without an account: home (from the free copy), the legal page, icons
+const HOME = /^\/(index\.html|legal\.html|robots\.txt|sitemap\.xml|brand\/[\w\-.]+)?$/;
 
 export default {
   async fetch(request, env) {
@@ -83,28 +116,58 @@ export default {
       const body = `${id}.${Date.now() + DAYS * 864e5}`;
       return go(next, setCookie(`${body}.${hex(await crypto.subtle.sign('HMAC', await key(env), enc.encode(body)))}`, DAYS * 86400));
     }
-    const mode = ['open', 'paid'].includes(env.ACCESS) ? env.ACCESS : 'test';
-    const member = await session(request, env, invites);
-    if (url.pathname === '/login') return member ? Response.redirect(url.origin + '/', 303) : loginPage('/', false);
-    if (member && url.pathname === '/preview-free') return go('/', `${PREVIEW}=free; Path=/; HttpOnly; Secure; SameSite=Lax`);
-    if (member && url.pathname === '/preview-full') return go('/', `${PREVIEW}=; Path=/; Max-Age=0; HttpOnly; Secure; SameSite=Lax`);
-    if (!member && mode === 'test') return loginPage(safe(url.pathname), false);
-    const preview = member && (request.headers.get('Cookie') || '').split(/;\s*/).includes(PREVIEW + '=free');
-    if (preview || (!member && mode === 'paid')) {
-      const page = await freePage(url, request, env);
-      if (!page && preview) return new Response('Not in the free version. Go to /preview-full for the full site.', { status: 404, headers: HEADERS });
-      if (!page) return loginPage(safe(url.pathname), false);      // no free copy of this: never fall back to the full one
-      const html = (page.headers.get('Content-Type') || '').includes('text/html');
-      const r = preview && html && url.pathname.indexOf('_mu.html') < 0
-        ? new Response((await page.text()).replace('</body>', () => BAR + '</body>'), { headers: { 'Content-Type': 'text/html; charset=utf-8' } })
-        : new Response(page.body, page);
-      for (const [k, v] of Object.entries(HEADERS)) if (preview || k !== 'X-Robots-Tag') r.headers.set(k, v);
+    const tester = await session(request, env, invites);
+    const clear = `${PREVIEW}=; Path=/; Max-Age=0; HttpOnly; Secure; SameSite=Lax`;
+    const to = /^\/preview-(free|account|paid)$/.exec(url.pathname);
+    if (tester && to) return go('/', `${PREVIEW}=${to[1]}; Path=/; HttpOnly; Secure; SameSite=Lax`);
+    if (tester && url.pathname === '/preview-full') return go('/', clear);
+
+    // A tester previewing 'account' or 'paid' is treated exactly like a visitor in that mode
+    const seen = tester ? readCookie(request, PREVIEW) : '';
+    const trial = seen === 'account' || seen === 'paid';
+    const mode = trial ? seen : ['open', 'account', 'paid'].includes(env.ACCESS) ? env.ACCESS : 'test';
+    const member = trial ? null : tester;
+    const whop = whopReady(env) && (trial || (env.WHOP_LIVE === 'yes' && (mode === 'account' || mode === 'paid')));
+    if (url.pathname.startsWith('/whop/')) {
+      if (!whop) return new Response('Not found', { status: 404, headers: HEADERS });
+      if (url.pathname === '/whop/start') return whopStart(url, env, safe(url.searchParams.get('next')), HEADERS);
+      if (url.pathname === '/whop/logout') return go('/', whopOut);
+      const done = url.pathname === '/whop/callback' ? await whopCallback(request, url, env) : null;
+      if (!done) return joinPage('/', env, 'failed', trial);
+      const r = done.level === 'none' ? joinPage(safe(done.next), env, 'none', trial) : new Response(null, { status: 303, headers: { ...HEADERS, Location: safe(done.next) } });
+      for (const c of done.cookies) r.headers.append('Set-Cookie', c);
       return r;
     }
-    if (url.pathname === '/') url.pathname = '/index.html';
-    const page = await env.ASSETS.fetch(new Request(url, request));
-    const r = new Response(page.body, page);
-    for (const [k, v] of Object.entries(HEADERS)) if (member || k !== 'X-Robots-Tag') r.headers.set(k, v);
+    const w = whop ? await whopMember(request, env) : null;
+    const r = await serve(request, env, url, { mode, member, whop, level: w ? w.level : '', trial, preview: seen === 'free' });
+    if (w && w.cookie) r.headers.append('Set-Cookie', w.cookie);
     return r;
   },
 };
+
+async function serve(request, env, url, { mode, member, whop, level, trial, preview }) {
+  const ask = (next) => (whop ? joinPage(next, env, level, trial) : loginPage(next, false));
+  const full = member || mode === 'open' || level === 'paid' || (mode === 'account' && level === 'free');
+  if (url.pathname === '/login') return full ? go('/') : ask('/');
+  if (!full && mode === 'test') return loginPage(safe(url.pathname), false);
+  if (preview || !full) {
+    // without an account: the home page only, once there are accounts to sign up for
+    if (!full && level !== 'free' && (whop || mode === 'account') && !HOME.test(url.pathname)) return ask(safe(url.pathname));
+    const page = await freePage(url, request, env);
+    if (!page && preview) return new Response('Not in the free version. Go to /preview-full for the full site.', { status: 404, headers: HEADERS });
+    if (!page) return ask(safe(url.pathname));      // no free copy of this: never fall back to the full one
+    return finish(page, url, preview ? BAR : trial ? trialBar(mode, level) : '', preview || trial);
+  }
+  if (url.pathname === '/') url.pathname = '/index.html';
+  return finish(await env.ASSETS.fetch(new Request(url, request)), url, trial ? trialBar(mode, level) : '', member || level || trial);
+}
+
+/** The page with our headers, and a tester's bar at the bottom. hidden: keep it out of search engines. */
+async function finish(page, url, bar, hidden) {
+  const html = page.status === 200 && (page.headers.get('Content-Type') || '').includes('text/html');
+  const r = bar && html && url.pathname.indexOf('_mu.html') < 0
+    ? new Response((await page.text()).replace('</body>', () => bar + '</body>'), { headers: { 'Content-Type': 'text/html; charset=utf-8' } })
+    : new Response(page.body, page);
+  for (const [k, v] of Object.entries(HEADERS)) if (hidden || k !== 'X-Robots-Tag') r.headers.set(k, v);
+  return r;
+}
