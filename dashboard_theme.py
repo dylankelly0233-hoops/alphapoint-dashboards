@@ -753,6 +753,8 @@ dialog.tmodal > .tbody { overflow: auto; min-height: 0; overscroll-behavior: con
 /* Pop-up game cards (popup=True): Research Assistant blurb, a few short facts, and 'Full details' in a dialog */
 .card.game .gra { margin: 10px 14px 0; padding: 7px 10px; font-size: 13.5px; line-height: 1.45; border-left: 3px solid var(--accent);
                   border-radius: 0 6px 6px 0; background: var(--surface-2, #f8fafc); }
+.card.game .gsoon { margin: 10px 14px 0; padding: 7px 10px; font-size: 13.5px; line-height: 1.45; border-left: 3px solid var(--accent);
+                    border-radius: 0 6px 6px 0; background: var(--surface-2, #f8fafc); }
 .card.game .gwhen { margin: 8px 14px 0; font-size: 12.5px; line-height: 1.4; color: var(--muted); }
 .card.game .gra .grh { display: flex; align-items: center; gap: 8px; margin-bottom: 3px; }
 .card.game .gfacts { margin: 8px 14px 0; padding-top: 4px; border-top: 1px dashed var(--line); }

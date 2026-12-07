@@ -880,12 +880,14 @@ ET = 'America/New_York'
 
 
 def _clock(t, now):
-    day = t.strftime('%a') if (t.normalize() - now.normalize()).days < 6 else t.strftime('%a %b %d').replace(' 0', ' ')
+    n = (t.normalize() - now.normalize()).days
+    day = ('today' if n == 0 else 'tomorrow' if n == 1 else 'yesterday' if n == -1 else t.strftime('%A') if -6 < n < 6
+           else t.strftime('%a %b %d').replace(' 0', ' '))
     return day, t.strftime('%I:%M %p').lstrip('0').replace(':00 ', ' ')
 
 
 def next_run(sport, kick, now, start=None):
-    """'Mon about 5:45 PM ET': the first check on the page before kickoff and after `start`, or ''."""
+    """'today about 5:45 PM ET': the first check on the page before kickoff and after `start`, or ''."""
     if sport in LEAN:       # game day: from 2 PM, or 5 hours before an earlier game; runs are up to 2 hours apart
         lo = min(kick.normalize() + pd.Timedelta(hours=14.5), kick - pd.Timedelta(hours=4.75)).ceil('30min')
         lo = max(lo, kick.normalize() + pd.Timedelta(hours=7.5))
@@ -893,7 +895,7 @@ def next_run(sport, kick, now, start=None):
         if hi <= now:
             return 'any time now, before the game starts'
         (day, a), (_, b) = _clock(lo, now), _clock(hi, now)
-        return f'{day} between {a} and {b} ET'
+        return f'{day} between {a[:-3] if a[-2:] == b[-2:] else a} and {b} ET'
     start = max(now, start) if start is not None else now
     for i in range(0, 45):
         d = start.normalize() + pd.DateOffset(days=i)
@@ -910,16 +912,16 @@ def next_run(sport, kick, now, start=None):
 
 def check_text(sport, gid, kick, teams, start=None, has_line=True):
     """
-    'First check: Mon between 2:30 PM and 4:30 PM ET' or 'Checked Mon 10:36 AM ET: no big news. Next check: ...' for an
-    upcoming game. teams: (key, name) pairs. start: research doesn't begin before this (a bowl: 7 days out).
+    (waiting?, text) for an upcoming game: (True, 'Research Assistant notes arrive today between 2:30 and 4:30 PM ET.') or
+    (False, 'Updated today 10:36 AM ET: no big news. Next update today about 5:45 PM ET.'); text is '' with nothing to say. teams: (key, name) pairs. start: research doesn't begin before this (a bowl: 7 days out).
     """
     now = pd.Timestamp.now(tz=ET)
     kick = pd.Timestamp(kick) if kick is not None else pd.NaT
     if sport not in RUNS and sport not in LEAN or pd.isna(kick):
-        return ''
+        return False, ''
     kick = kick.tz_localize(ET) if kick.tzinfo is None else kick.tz_convert(ET)
     if kick <= now:
-        return ''
+        return False, ''
     n, t = (notes(sport).get('games') or {}).get(str(gid)) or {}, notes(sport).get('teams') or {}
     rows = [t.get(k) or t.get(nm) or {} for k, nm in teams]
     fresh = kick - pd.Timedelta(hours=40 if sport == 'cbb' else 24 * 7)      # an older check was for the team's last game
@@ -938,13 +940,14 @@ def check_text(sport, gid, kick, teams, start=None, has_line=True):
         start = kick.normalize()
     if not stamps:
         nxt = next_run(sport, kick, now, start)
-        return f'First check: {nxt}.' if nxt else '' if has_line else 'First check: once a betting line is posted.'
+        nxt = nxt or ('' if has_line else 'once a betting line is posted')
+        return True, f'Research Assistant notes {"should " if nxt.startswith("any") else ""}arrive {nxt}.' if nxt else ''
     watch = any(x.get('watch') for x in rows)
     more = watch or bool(n.get('verdict') or n.get('swings'))
     nxt = '' if sport in LEAN else next_run(sport, kick, now, start)
     nxt = nxt or ('in the last 2 hours before the game' if more and kick - now > pd.Timedelta(hours=2) else '')
     news = ('' if n.get('verdict') else ': team news is in Full details' if watch or sport in LEAN else ': no big news')
-    return f"Checked {'{} {} ET'.format(*_clock(max(stamps), now))}{news}." + (f' Next check: {nxt}.' if nxt else '')
+    return False, f"Updated {'{} {} ET'.format(*_clock(max(stamps), now))}{news}." + (f' Next update {nxt}.' if nxt else '')
 
 
 VERDICT_LABEL = {'explained': 'Explained', 'partly': 'Partly', 'unexplained': 'Unexplained'}
@@ -994,18 +997,20 @@ def not_in_line(sport, gid, names):
     return plain(f'Our line may not include this news. {". ".join(out)}.') if out else ''
 
 
-def blurb(sport, gid, ours, market, completed=False, names={}, kick=None, teams=()):
+def blurb(sport, gid, ours, market, completed=False, names={}, kick=None, teams=(), start=None, covers=''):
     """
     The Research Assistant's one-line answer for the front of a pop-up game card (Dylan, 2026-11-30): verdict and why.
     Shown when the game has a researched note, or 'Not researched yet' when the gap is GAP_MIN+ and nothing is in yet.
     The full block (numbers, sources, last checked) stays in the card's Full details.
-    kick + teams ((key, name) pairs): adds when the game was or will be checked, in its own line (.gwhen).
+    kick + teams ((key, name) pairs): adds when the notes arrive (Dylan, 2026-12-07: say it explicitly), in the note's own box, or
+    when they were updated, as a small line (.gwhen). start: see check_text. covers: a sentence on what the notes will cover.
     """
     if completed or ours is None or ours != ours:
         return ''
     n = (notes(sport).get('games') or {}).get(str(gid)) or {}
-    when = check_text(sport, gid, kick, teams, has_line=market is not None and market == market) if teams else ''
-    when = f'<div class="gwhen"><b>Research:</b> {theme.esc(when)}</div>' if when else ''
+    waiting, when = check_text(sport, gid, kick, teams, start, market is not None and market == market) if teams else (False, '')
+    soon = f'<b>{theme.esc(when)}</b> ' if when and waiting else ''
+    when = f'<div class="gwhen"><b>Research Assistant:</b> {theme.esc(when)}</div>' if when and not waiting else ''
     v = n.get('verdict')
     why = ''
     for cand in (n.get('why'), n.get('summary'), *[r.get('text') for r in (n.get('reasons') or [])]):
@@ -1018,10 +1023,11 @@ def blurb(sport, gid, ours, market, completed=False, names={}, kick=None, teams=
     if not (v in VERDICT_LABEL and why):
         known = not_in_line(sport, gid, names)
         if not big:
-            return (f'<div class="gra"><div class="grh">{theme.k("Research Assistant")}</div>{theme.esc(known)}</div>' if known else '') + when
-        why = ('Not researched yet. Our line and the market are far apart here, and the Research Assistant will look into why.'
-               + (f' {known}' if known else ''))
-    return (f'<div class="gra"><div class="grh">{theme.k("Research Assistant")}</div>{theme.esc(why)}</div>' + when)
+            return (f'<div class="gra"><div class="grh">{theme.k("Research Assistant")}</div>{soon}{theme.esc(known)}</div>' if known else
+                    f'<div class="gsoon">{soon}{theme.esc(covers)}</div>' if soon else '') + when
+        why = ('Our line and the market are far apart here, and the notes will look into why.' if soon else
+               'Not researched yet. Our line and the market are far apart here.') + (f' {known}' if known else '')
+    return (f'<div class="gra"><div class="grh">{theme.k("Research Assistant")}</div>{soon}{theme.esc(why)}</div>' + when)
 
 
 QB_SPORTS = {'nfl', 'cfb'}
@@ -1267,7 +1273,7 @@ def card_row(sport, gid, ours, market, home, away, home_name, away_name, complet
         bits += standard_block(sport, n, ours, sharp, home_name, away_name, auto)
     elif big:
         bits += numbers_line(sport, {}, auto, ours, sharp, home_name, away_name)
-        bits.append('<span class="hint">Not researched yet. The front of the card says when the next check is due.</span>')
+        bits.append('<span class="hint">Not researched yet. The front of the card says when the notes arrive.</span>')
     changed = changed_bits(sport, ((away, away_name), (home, home_name)), gid) if sport in LEAN else []
     if changed:     # scripted facts on every NBA / NHL card, gap or not
         bits.append('<span class="gsub">What changed lately</span>')

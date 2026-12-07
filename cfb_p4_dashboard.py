@@ -392,7 +392,7 @@ def soon(kick):
 
 
 def bowl_news_row(r, wire_data):
-    """Opt-out, transfer portal and coaching news for both teams (Injury Wire, then Rating watch), or when it is due."""
+    """Opt-out, transfer portal and coaching news for both teams (Injury Wire, then Rating watch); '' until both are checked."""
     seen, out, checked = set(), [], []
     teams = gr.notes('cfb').get('teams') or {}
     for t in (r.away, r.home):
@@ -414,10 +414,9 @@ def bowl_news_row(r, wire_data):
         except (TypeError, ValueError):
             checked.append(False)
     if not out:
-        out = ['No opt-out, transfer portal or coaching news found.' if all(checked) else
-               'Opt-outs, transfers and coaching changes are not checked yet.']
-    if r.kick is not None and not pd.isna(r.kick):
-        out.append(f'<div class="hint">{theme.esc(gr.check_text("cfb", r.game_id, r.kick, ((r.away, r.away), (r.home, r.home)), start=r.kick - BOWL_WINDOW))}</div>')
+        if not all(checked):
+            return ''                # the card's Research Assistant box says when the check is due
+        out = ['No opt-out, transfer portal or coaching news found.']
     return f'<div class="lmove bowlnews">{theme.k("Bowl news")}{"".join(out)}</div>'
 
 
@@ -1008,7 +1007,8 @@ def generate_html(p4, vals, sched, week, season_type, info):
         move += qb_html
         facts = (qb_html if qb_flag else '') + line_html + odds_html
         blurb = gr.blurb('cfb', r.game_id, r.margin, mkt_margin, bool(r.completed), kick=r.kick,
-                         teams=() if bowl else ((r.away, r.away), (r.home, r.home)))     # a bowl's check times are in its Bowl news
+                         teams=((r.away, r.away), (r.home, r.home)), start=r.kick - BOWL_WINDOW if bowl and r.kick is not None else None,
+                         covers='They cover opt-outs, transfers and coaching changes.' if bowl else '')
         if bowl:
             move += conf_adj_row(r, info['conf_raw'])
             if not r.completed:
