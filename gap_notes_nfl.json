@@ -1,6 +1,6 @@
 {
  "sport": "nfl",
- "generated": "2026-12-07T10:36:21-05:00",
+ "generated": "2026-12-07T12:55:00-05:00",
  "teams": {
   "ARI": {
    "checked": "2026-12-07T10:36:21-05:00",
@@ -1497,6 +1497,44 @@
     "JAX": "Our Jaguars rating fell 1.0 pt after the 27-9 loss at Chicago (Dec 6), played without LT Walker Little, CB Jarrian Jones, TE Brenton Strange and WR Parker Washington; the market line has not moved since Dec 3, so no market reason found."
    },
    "checked": "2026-12-07T10:36:21-05:00"
+  },
+  "2026_14_LA_SF": {
+   "checked": "2026-12-07T12:55:00-05:00",
+   "verdict": "partly",
+   "why": "The 49ers have quarterback Brock Purdy back, and the Rams are missing receivers Puka Nacua and Davante Adams, which favors San Francisco. About 1.5 points are still unexplained.",
+   "numbers": {
+    "gap_left": 1.5
+   },
+   "sources": [
+    {
+     "source": "Niners Nation",
+     "url": "https://www.ninersnation.com/san-francisco-49ers-injuries/166684/mike-evans-and-deebo-samuel-miss-practice-brock-purdy-is-trending-in-the-right-direction",
+     "date": "2026-12-04"
+    },
+    {
+     "source": "Rams",
+     "url": "https://www.therams.com/news/rams-injury-updates-steve-avila-bill-murray-davis-allen-tyler-higbee-davante-adams-week-13-2026-chiefs",
+     "date": "2026-11-28"
+    }
+   ],
+   "reasons": [
+    {
+     "text": "Purdy returned from his ankle injury and started the 33-23 win at the Giants; receiver Deebo Samuel and guard Dominick Puni were inactive.",
+     "source": "Yahoo Sports",
+     "url": "https://sports.yahoo.com/nfl/live/nfl-scores-news-live-updates-week-13-schedule-inactives-highlights-stats-where-to-watch-140614037.html",
+     "date": "2026-12-06"
+    },
+    {
+     "text": "The Rams lost 17-10 to Kansas City without Nacua and Adams, and left guard Bill Murray is out for the season; our Rams rating fell 0.5 points. No Week 14 injury report is out yet, so this lineup picture may change.",
+     "source": "Rams",
+     "url": "https://www.therams.com/news/rams-injury-updates-steve-avila-bill-murray-davis-allen-tyler-higbee-davante-adams-week-13-2026-chiefs",
+     "date": "2026-11-28"
+    }
+   ],
+   "verified_numbers": [
+    "33-23",
+    "17-10"
+   ]
   }
  }
 }
