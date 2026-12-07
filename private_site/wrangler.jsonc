@@ -7,6 +7,13 @@
   "preview_urls": false,
   // Keep ACCESS (the free / paid switch, see worker.js) as set in the Cloudflare dashboard
   "keep_vars": true,
+  // Whop sign-in (whop.js), practice site: these ids are not secret. The two secrets are set in the Cloudflare dashboard.
+  "vars": {
+    "WHOP_APP": "app_zJr3tJXRU855mt",
+    "WHOP_FREE": "prod_YTBZrnC4Sz0Bg",
+    "WHOP_PAID": "prod_eRQrfO67NwznC",
+    "WHOP_JOIN": "https://sandbox.whop.com/checkout/plan_zsPKGlOUXkgDS"
+  },
   "assets": {
     "directory": "./public",
     "binding": "ASSETS",

@@ -1,10 +1,10 @@
 /**
- * Sign in with Whop (worker.js decides what each level sees). Off until these are set in the Cloudflare dashboard:
+ * Sign in with Whop (worker.js decides what each level sees). Off until these are set (ids in wrangler.jsonc, secrets in Cloudflare):
  *   WHOP_APP      the Whop app's client id (app_...); its redirect address must be <site>/whop/callback
  *   WHOP_FREE     product id (prod_...) of the free membership     WHOP_PAID  product id of the paid one
  *   WHOP_JOIN     the free membership's checkout link, set on Whop to send people to <site>/whop/start afterwards
  *   WHOP_API_KEY  secret: account API key, used only here to ask what a person has access to
- *   WHOP_SECRET   secret, optional: the app's client secret
+ *   WHOP_SECRET   secret: the app's client secret (a 'confidential' app needs it)
  *   WHOP_LIVE     'yes' = real Whop. Anything else = the practice site, whose accounts count only in a tester's preview.
  * The cookie holds the Whop user id and level, signed. No email or Whop token is kept. Access is checked again every hour.
  */
