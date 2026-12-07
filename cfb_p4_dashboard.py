@@ -1163,7 +1163,7 @@ def generate_html(p4, vals, sched, week, season_type, info):
 
     page = theme.render_page(
         title='AlphaPoint CFB Dashboard', league='CFB', headline='CFB Power & Value',
-        meta_items=[('Season', YEAR), ('Week', 'Bowls' if bowls else week), ('Updated', datetime.now().strftime('%b %d, %I:%M %p'))],
+        meta_items=[('Season', YEAR), ('Week', week) if not bowls else ('Now', 'Bowl season'), ('Updated', datetime.now().strftime('%b %d, %I:%M %p'))],
         tabs=[('power', 'Power Ratings', power_html), ('featured', 'Featured', featured_html), ('value', 'Value Metrics', value_html),
               ('sched', 'Games', sched_html),
               ('injuries', 'Injury Wire', injury_html)],

@@ -13,12 +13,19 @@ It says where our numbers lean and why, the case against, and what to check — 
 """
 
 import hashlib
+import re
 
 import dashboard_theme as theme
+import gap_research as gr
 from extras import news_move
 
 LEAN_MIN = 1.5        # points of edge before the preview states a lean
 WIND_NOTE = 15        # mph
+
+
+def _plain(text):
+    """Plain-English clean-up the Research Assistant notes get: 'OL: G TJ Bass' -> 'Guard TJ Bass'."""
+    return gr.plain(re.sub(r'^[A-Z]{1,3}(?:/[A-Z]{1,3})*: ', '', str(text or '')))
 
 
 def _nan(v):
@@ -73,7 +80,7 @@ def preview(d):
         fav, dog = (h, a) if fav_home else (a, h)
         pts = theme.spread_num(theme.round_half(abs(mkt)))
         market_txt = (f'The market has it a pick\'em' if abs(mkt) < 0.25 else
-                      _pick(d['game_id'], [f'The market has {fav} laying {pts}.',
+                      _pick(d['game_id'], [f'The market has {fav} favored by {pts}.',
                                            f'{the(fav)} {v("is", "are")} a {pts}-point favorite, with {of(dog)} getting the points.']))
         if not _nan(d.get('opened')) and abs(mkt - d['opened']) >= 0.5:
             market_txt += (f' The line opened at {side_line(fav, d["opened"], fav_home)} and has moved '
@@ -119,7 +126,7 @@ def preview(d):
                           f'{abs(wins):.1f} more games than {v("its", "their")} play supports.')
     for team, items in (d.get('injuries') or {}).items():
         if items:
-            checks.append(f'Injury note on {of(team)}: {items[0].rstrip(".")}.')
+            checks.append(f'Injury note on {of(team)}: {_plain(items[0]).rstrip(".")}.')
     if d.get('wind') and d['wind'] >= WIND_NOTE:
         checks.append(f'Kickoff wind is forecast around {round(d["wind"])} mph, enough to cap the passing game.')
     for t in d.get('tags') or []:
@@ -131,7 +138,7 @@ def preview(d):
     # don't know yet, and in lopsided college games the market has been more accurate than ratings.
     news = news_move(d.get('opened'), mkt) if has_mkt else False
     if d.get('hold'):      # gap_research.lean_hold (Dylan, 2026-11-23): QB change, or news that explains the gap
-        bottom = (f'<b>No lean.</b> {theme.esc(d["hold"][0].upper() + d["hold"][1:])} Our number is context here, '
+        bottom = (f'<b>No lean.</b> {theme.esc(_plain(d["hold"][0].upper() + d["hold"][1:]))} Our number is context here, '
                   f'not a reason to bet, until that news is in our ratings.')
     elif news:
         moved = theme.spread_num(theme.round_half(abs(mkt - d['opened'])))

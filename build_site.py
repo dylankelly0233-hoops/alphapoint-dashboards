@@ -126,6 +126,7 @@ details.allspots { margin: 0 0 16px; } details.allspots > summary { cursor: poin
       border-radius: 4px; color: #fff; margin-right: 6px; vertical-align: 1px; }
 .tm.early { background: #b45309; } .tm.kick { background: #15803d; } .tm.late { background: #1d4ed8; }
 .tm.range { background: #6d4bd8; } .tm.timing { background: #64748b; }
+.newhere { margin: 0 0 14px; font-size: 15px; line-height: 1.45; } .newhere a { font-weight: 700; white-space: nowrap; }
 .syslist li { margin-bottom: 6px; }
 .stratsh { margin: 8px 0 0; font: 700 20px/1.1 var(--display); text-transform: uppercase; letter-spacing: .6px; }
 .stratgrid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 16px; }
@@ -513,6 +514,8 @@ CLOSE_LINE = {'nfl': 3.0, 'cfb': 3.0, 'nba': 4.0, 'cbb': 4.0}
 def _proven_names(s):
     """Names of the proven strategies on this game (the same strict filter Best spots uses)."""
     names = []
+    if s.get('hold'):      # same as Best spots: the card says 'On hold', so the home page must not show it as live
+        return names
     if any(label.startswith('Teaser') for label, _ in s.get('tags') or []) and sy.criteria_ok('teaser'):
         names.append(sy.NAMES['teaser'])
     names += [sy.NAMES.get(x.get('key'), 'System') for x in s.get('systems') or [] if not x.get('tracking')]
@@ -626,7 +629,7 @@ def featured_games():
             if (gn.get('why') or gn.get('summary')) and len(know) < 2:
                 know.append(f'<b>Why our line and the market disagree:</b> {theme.esc(gr.reword(gn.get("why") or gn["summary"]))}')
             for x in s.get('systems') or []:
-                if not x.get('tracking'):
+                if not x.get('tracking') and not s.get('hold'):
                     know.append(f'<li class="fstrat"><b>{theme.esc(sy.NAMES.get(x.get("key"), "Strategy"))}:</b> {theme.esc(x.get("pick", ""))}</li>')
             know_html = ('<ul class="fknow">' + ''.join(k if k.startswith('<li') else f'<li>{k}</li>' for k in know) + '</ul>') if know else ''
             html += (f'<article class="card featcard">'
@@ -859,32 +862,16 @@ INFO = [
         ('Injury Wire', 'Only injury news that can move a line: starting QB changes, clusters of starters out in one unit, key '
                         'starters, and players returning. Curated once a day.'),
     ]),
-    ('Golf', [
-        ('This Week', 'The current or next PGA Tour event: every player\'s chance to win, finish top 5 / 10 / 20 and make '
-                      'the cut from 20,000 simulated tournaments with the real field and cut rule (live once play '
-                      'starts), with fair odds and Kalshi\'s price for the same outcomes. Green = our number is well '
-                      'above Kalshi\'s.'),
-        ('Skill', 'Strokes per round better than an average PGA Tour player, from every round on the PGA Tour, DP World '
-                  'Tour and LIV, adjusted for field strength, with recent rounds counting more. Scores only: no '
-                  'driving / approach / putting split.'),
-        ('Value metrics', 'Finishes vs. skill (top 10s against what our pre-tournament numbers expected), form spikes '
-                          '(last eight weeks vs. long-run skill; they mostly fade), and volatility (boom-or-bust '
-                          'players suit outright and top-5 bets more than top-20s and cuts).'),
-    ]),
-    ('Research spots', [
-        ('Best spots', 'The home page lists only what has held up in testing, for the NFL, college football, NBA and college '
-                       'basketball: Priced value (lines that clear −110 at our fair number, only in markets where that rule '
-                       'won more than −110 needs when replayed on past seasons; re-tested monthly), NFL teaser legs, and '
-                       'a Line-move watch (games in a gap size whose line has moved toward our number most of the time). '
-                       'Tested systems (simple situational rules that beat the opener in both halves of past seasons, from '
-                       'the monthly system test). Unlucky / Lucky tags are not shown here (replayed over past seasons they were a coin flip against the '
-                       'line); the bounce-back tag shows as a label only. The NHL and Premier League '
-                       'return once something there shows a real edge.'),
-        ('Bounce-back (CFB)', 'An away team coming off a loss by 28+ points. In a 2016–25 backtest these teams covered 55.4% '
-                              'of 739 games.'),
-        ('Teaser legs (NFL)', 'Underdogs of +1.5 to +3 in games with a total of 46 or lower or a division matchup, teased 6 '
-                              'points through 3 and 7: about 77% of legs won out of sample (2015–25); +1.5 / +2.5 dogs with a '
-                              'low total (★) about 78.5%. Break-even is 72.4% per leg at −110, so pricing matters.'),
+    ('Best spots', [
+        ('What is listed', 'Upcoming games where a strategy that passed all of our tests applies. It is on the home page under '
+                           '"All games with a tested strategy". The Strategies tab explains each one, its record, and what is '
+                           'still being tracked.'),
+        ('What is left out', 'Unlucky / Lucky tags (a coin flip against the line in past seasons), college games with a line of '
+                             '20+ points, and games where news explains why we differ from the market. The NBA and NHL have '
+                             'nothing listed until a strategy there passes.'),
+        ('Teaser legs (NFL)', 'A teaser moves the line 6 points your way, but both teams have to cover. We list underdogs of +1.5 '
+                              'to +3 in games with a total of 46 or lower or between division rivals. About 77% of those won in '
+                              'the years the rule was not built on (2015–25). At −110 you need 72.4%, so the price matters.'),
     ]),
     ('Value metrics by sport', [
         ('CFB', 'Expected wins from EPA per play, success rate, and the Vegas moneyline.'),
@@ -897,12 +884,6 @@ INFO = [
         ('NHL', 'In standings points: points vs. what 5-on-5 expected goals and actual goal differential '
                 'support, one-goal and overtime/shootout records, and every goalie\'s goals '
                 'saved above expected.'),
-        ('EPL', 'In league points: points vs. expected points from every match\'s expected goals (xPts), expected-goal '
-                'difference, finishing (goals − xG) and goalkeeping (xG against − goals conceded).'),
-        ('MLB', 'Wins vs. what run differential (Pythagorean) and BaseRuns support, one-run and extra-inning records, '
-                'hitting luck (Statcast wOBA vs. expected wOBA, in runs) and bullpen luck (ERA vs. FIP). The Pitchers '
-                "tab compares every starter's ERA with FIP, xFIP and Statcast expected ERA. Offseason: last season's "
-                'final numbers; game projections start before Opening Day.'),
     ]),
     ('How the site updates', [
         ('Every hour', 'From 7 AM to 1 AM ET the site rebuilds automatically every hour, refreshing lines, '
@@ -1024,12 +1005,12 @@ STRATEGY_GUIDE = [   # (key, sports, what it does, why it can work) -- plain Eng
 
 
 def criteria_text(key):
-    """'Luck check: z 4.5 vs 1.5 needed, passed. Last 5 seasons (2022-2026): 56% of 1,237, passed.' (criteria.json)"""
+    """'better than luck alone would explain; last 5 seasons (2022-2026) 56.0% of 1,237 (above ...)' (criteria.json)"""
     c = sy.criteria(key)
     if not c:
         return ''
     k = sy.killed(key)
-    return (f'luck check z {c["z"]:.2f} vs {c["bar"]:.2f} needed ({"passed" if c["luck_ok"] else "missed"}); '
+    return (f'{"better than luck alone would explain" if c["luck_ok"] else "could still be luck"}; '
             f'last 5 seasons ({c["recent_seasons"]}) {100 * c["recent"]:.1f}% of {c["recent_n"]:,} '
             f'({"above" if c["recent_ok"] else "below"} the {100 * c["break_even"]:.1f}% break-even)'
             + (f'; live: {k.get("wins", round(k["rate"] * k["n"]))} of {k["n"]} bets ({100 * k["rate"]:.0f}%), '
@@ -1209,9 +1190,13 @@ def landing(results):
     updated = datetime.now().strftime('%b %d, %I:%M %p').replace(' 0', ' ')
     spots_html = best_spots()
     n_proven = spots_html.count('<li data-sport')
-    home = (f'<div class="tiles">{tiles}</div>{featured_games()}'
+    home = ('<p class="newhere"><b>New here?</b> We rate every team, set our own line for each game and compare it with the '
+            'betting market. The Research Assistant then looks for why they differ. '
+            '<a href="index.html#guide" onclick="var t=document.querySelector(&#39;[data-page=guide]&#39;);if(t){t.click();scrollTo(0,0);return false}">'
+            'How it works →</a></p>'
+            f'<div class="tiles">{tiles}</div>{featured_games()}'
             f'<details class="allspots"><summary>All games with a tested strategy ({n_proven}) →</summary>{spots_html}</details>'
-            f'<p class="hint updated">Updated {updated} ET · rebuilds every hour, 7 AM to 1 AM</p>')
+            f'<p class="hint updated">Updated {updated} ET · updates every hour, 7 AM to 1 AM</p>')
     info = '<div class="info">' + ''.join(
         f'<section class="card"><h3>{theme.esc(title)}</h3><dl>'
         + ''.join(f'<dt>{theme.esc(k)}</dt><dd>{theme.esc(v)}</dd>' for k, v in rows) + '</dl></section>'

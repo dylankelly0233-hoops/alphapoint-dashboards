@@ -274,7 +274,7 @@ def edge_text(proj_margin, market_margin, home, away):
     e = proj_margin - market_margin
     if abs(e) < EDGE_MIN:
         return '<span class="edge none">Even</span>'
-    cls = 'edge strong' if abs(e) >= EDGE_STRONG else 'edge'
+    cls = 'edge strong' if abs(e) >= EDGE_STRONG and abs(market_margin) < 20 else 'edge'      # no highlight in a blowout: the market has been better there
     return f'<span class="{cls}">{esc(home if e > 0 else away)} {spread_num(abs(e))}</span>'
 
 
@@ -915,7 +915,7 @@ details.method b { color: var(--ink); }
 .foot { color: var(--muted); font-size: 12px; text-align: center; padding-block: 18px 26px; }
 .foot .legal { max-width: 760px; margin: 10px auto 0; font-size: 11.5px; line-height: 1.5; }
 .foot .legal a { color: inherit; text-decoration: underline; }
-@media (max-width: 560px) { table.data td, table.data th { padding: 7px 8px; } .logo.md { width: 26px; height: 26px; } }
+@media (max-width: 560px) { table.data td, table.data th { padding: 7px 4px; } table.data .pill { font-size: 10px; letter-spacing: .4px; padding: 4px 5px; } .logo.md { width: 26px; height: 26px; } }
 @media (prefers-reduced-motion: reduce) { * { scroll-behavior: auto !important; } }
 /* What changed since your last visit (this browser only) */
 .sincebar { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; margin: 0 0 14px; padding: 10px 14px;
