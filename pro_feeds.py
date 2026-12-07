@@ -387,7 +387,7 @@ def nhl_skaters():
             last.to_csv(last_path, index=False)
     both = df
     if last is not None and len(last):
-        both = pd.concat([df, last[~last['id'].isin(df['id'])].assign(gp=0, pts=0)])      # e.g. a star hurt since opening night
+        both = pd.concat([df, last[~last['id'].isin(df['id'])].assign(gp=0, pts=0)])      # off this season's lists (hurt, or a slow start): no asof
         both = both.merge(last[['id', 'gp', 'pts', 'toi']].rename(columns={'gp': 'gp0', 'pts': 'pts0', 'toi': 'toi0'}), on='id', how='left')
     else:
         both = both.assign(gp0=0, pts0=0, toi0=float('nan'))
