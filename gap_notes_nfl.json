@@ -1,6 +1,6 @@
 {
  "sport": "nfl",
- "generated": "2026-12-07T13:25:00-05:00",
+ "generated": "2026-12-07T15:23:05-05:00",
  "teams": {
   "ARI": {
    "checked": "2026-12-07T10:36:21-05:00",
@@ -147,7 +147,7 @@
    ]
   },
   "DET": {
-   "checked": "2026-12-07T10:36:21-05:00",
+   "checked": "2026-12-07T15:23:05-05:00",
    "watch": [
     {
      "direction": "too_high",
@@ -159,11 +159,11 @@
     },
     {
      "direction": "too_high",
-     "since": "2026-12-02",
-     "text": "G Tate Ratledge (knee) and DE Derrick Moore (ankle) missed Wednesday's practice; Campbell hopes Moore returns Thursday.",
-     "source": "Pride of Detroit",
-     "url": "https://www.prideofdetroit.com/detroit-lions-injuries/183216/lions-falcons-week-13-injury-report-several-starters-trending-right-way",
-     "date": "2026-12-02"
+     "since": "2026-12-06",
+     "text": "Star tackle Penei Sewell left the Dec. 6 win over Atlanta with a believed knee (MCL) sprain, and running back Jahmyr Gibbs (ankle) is day to day. Our rating comes from games with both playing, which hurts the Lions if they miss Sunday.",
+     "source": "NFL.com",
+     "url": "https://nfl.com/news/notable-injuries-news-sunday-week-13-games-2026",
+     "date": "2026-12-07"
     }
    ]
   },
@@ -535,7 +535,7 @@
    ]
   },
   "TEN": {
-   "checked": "2026-12-07T10:36:21-05:00",
+   "checked": "2026-12-07T15:23:05-05:00",
    "watch": [
     {
      "direction": "too_high",
@@ -1418,7 +1418,7 @@
    }
   },
   "2026_14_TEN_DET": {
-   "checked": "2026-12-07T10:36:21-05:00",
+   "checked": "2026-12-07T15:23:05-05:00",
    "verdict": "unexplained",
    "why": "Lions injuries (Hutchinson out for the season, two linemen on IR) are real but already in their recent games; no news explains the market. ~3.5 pts unaccounted for.",
    "numbers": {
@@ -1438,7 +1438,10 @@
      "url": "https://www.prideofdetroit.com/detroit-lions-injuries/183216/lions-falcons-week-13-injury-report-several-starters-trending-right-way",
      "date": "2026-12-02"
     }
-   ]
+   ],
+   "swings": {
+    "DET": "Detroit lost two key players in the Falcons win on Dec. 6: tackle Penei Sewell (believed to be a knee sprain) and running back Jahmyr Gibbs (ankle) left the game. The market likely moved on that news."
+   }
   },
   "2026_14_BUF_GB": {
    "swings": {

@@ -1,6 +1,6 @@
 {
  "sport": "nhl",
- "generated": "2026-12-07T11:53:11-05:00",
+ "generated": "2026-12-07T15:23:05-05:00",
  "teams": {
   "NSH": {
    "checked": "2026-12-06T16:58:00-05:00",
@@ -167,6 +167,97 @@
    },
    "injuries": "Ryan Pulock and Anthony Duclair are out; Alexander Romanov and Kyle Palmieri are on injured reserve.",
    "watch": []
+  },
+  "CBJ": {
+   "checked": "2026-12-07T15:23:05-05:00",
+   "tonight": {
+    "gid": "20261207_CBJ_TB",
+    "text": "Jet Greaves is the confirmed starter in goal.",
+    "source": "Daily Faceoff",
+    "url": "https://www.dailyfaceoff.com/starting-goalies/2026-12-07",
+    "date": "2026-12-07",
+    "goalie": "Jet Greaves",
+    "goalie_status": "confirmed"
+   },
+   "watch": [],
+   "goalie": "Jet Greaves",
+   "goalie_status": "confirmed"
+  },
+  "TB": {
+   "checked": "2026-12-07T15:23:05-05:00",
+   "tonight": {
+    "gid": "20261207_CBJ_TB",
+    "text": "Andrei Vasilevskiy is the likely starter in goal; not yet confirmed.",
+    "source": "Daily Faceoff",
+    "url": "https://www.dailyfaceoff.com/starting-goalies/2026-12-07",
+    "date": "2026-12-07",
+    "goalie": "Andrei Vasilevskiy",
+    "goalie_status": "expected"
+   },
+   "watch": [],
+   "goalie": "Andrei Vasilevskiy",
+   "goalie_status": "expected"
+  },
+  "NJ": {
+   "checked": "2026-12-07T15:23:05-05:00",
+   "tonight": {
+    "gid": "20261207_NJ_NYR",
+    "text": "Connor Hellebuyck is the confirmed starter in goal. Jesper Bratt is on injured reserve.",
+    "source": "Daily Faceoff",
+    "url": "https://www.dailyfaceoff.com/starting-goalies/2026-12-07",
+    "date": "2026-12-07",
+    "goalie": "Connor Hellebuyck",
+    "goalie_status": "confirmed"
+   },
+   "watch": [],
+   "goalie": "Connor Hellebuyck",
+   "goalie_status": "confirmed",
+   "injuries": "Jesper Bratt, Anthony Mantha and Johnathan Kovacevic are on injured reserve; Brett Pesce is out."
+  },
+  "NYR": {
+   "checked": "2026-12-07T15:23:05-05:00",
+   "tonight": {
+    "gid": "20261207_NJ_NYR",
+    "text": "Joonas Korpisalo is the confirmed starter in goal.",
+    "source": "Daily Faceoff",
+    "url": "https://www.dailyfaceoff.com/starting-goalies/2026-12-07",
+    "date": "2026-12-07",
+    "goalie": "Joonas Korpisalo",
+    "goalie_status": "confirmed"
+   },
+   "watch": [],
+   "goalie": "Joonas Korpisalo",
+   "goalie_status": "confirmed"
+  },
+  "WSH": {
+   "checked": "2026-12-07T15:23:05-05:00",
+   "tonight": {
+    "gid": "20261207_WSH_VAN",
+    "text": "Logan Thompson is the expected starter in goal; not yet confirmed.",
+    "source": "Daily Faceoff",
+    "url": "https://www.dailyfaceoff.com/starting-goalies/2026-12-07",
+    "date": "2026-12-07",
+    "goalie": "Logan Thompson",
+    "goalie_status": "expected"
+   },
+   "watch": [],
+   "goalie": "Logan Thompson",
+   "goalie_status": "expected"
+  },
+  "VAN": {
+   "checked": "2026-12-07T15:23:05-05:00",
+   "tonight": {
+    "gid": "20261207_WSH_VAN",
+    "text": "Leevi Merilainen is the confirmed starter in goal.",
+    "source": "Daily Faceoff",
+    "url": "https://www.dailyfaceoff.com/starting-goalies/2026-12-07",
+    "date": "2026-12-07",
+    "goalie": "Leevi Merilainen",
+    "goalie_status": "confirmed"
+   },
+   "watch": [],
+   "goalie": "Leevi Merilainen",
+   "goalie_status": "confirmed"
   }
  },
  "games": {

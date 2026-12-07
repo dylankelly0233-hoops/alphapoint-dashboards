@@ -1,6 +1,6 @@
 {
  "sport": "nba",
- "generated": "2026-12-06T18:07:38-05:00",
+ "generated": "2026-12-07T15:23:05-05:00",
  "teams": {
   "CLE": {
    "checked": "2026-12-06T16:58:00-05:00",
@@ -133,7 +133,119 @@
     "date": "2026-12-06"
    },
    "watch": []
+  },
+  "MIA": {
+   "checked": "2026-12-07T15:23:05-05:00",
+   "tonight": {
+    "gid": "20261207_MIA_IND",
+    "text": "Giannis Antetokounmpo (toe soreness) is questionable (may or may not play). Pelle Larsson (ankle) is probable.",
+    "source": "NBA official injury report (3:15 PM ET)",
+    "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-07_03_15PM.pdf",
+    "date": "2026-12-07"
+   },
+   "watch": []
+  },
+  "IND": {
+   "checked": "2026-12-07T15:23:05-05:00",
+   "tonight": {
+    "gid": "20261207_MIA_IND",
+    "text": "Guard Quenton Jackson (foot fracture) and Ben Sheppard (knee surgery) are out. Nobody new is listed.",
+    "source": "NBA official injury report (3:15 PM ET)",
+    "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-07_03_15PM.pdf",
+    "date": "2026-12-07"
+   },
+   "watch": []
+  },
+  "CHA": {
+   "checked": "2026-12-07T15:23:05-05:00",
+   "tonight": {
+    "gid": "20261207_CHA_TOR",
+    "text": "Rookie Kon Knueppel (hamstring) is out. Coby White (low back soreness) is questionable.",
+    "source": "NBA official injury report (3:15 PM ET)",
+    "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-07_03_15PM.pdf",
+    "date": "2026-12-07"
+   },
+   "watch": []
+  },
+  "TOR": {
+   "checked": "2026-12-07T15:23:05-05:00",
+   "tonight": {
+    "gid": "20261207_CHA_TOR",
+    "text": "Kawhi Leonard (knee management) is out. RJ Barrett is questionable and Trayce Jackson-Davis (ankle) is out.",
+    "source": "NBA official injury report (3:15 PM ET)",
+    "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-07_03_15PM.pdf",
+    "date": "2026-12-07"
+   },
+   "watch": []
+  },
+  "BKN": {
+   "checked": "2026-12-07T15:23:05-05:00",
+   "tonight": {
+    "gid": "20261207_BKN_CHI",
+    "text": "Moritz Wagner (knee management) and Nolan Traore (hamstring) are out. Egor Demin (back) is available.",
+    "source": "NBA official injury report (3:15 PM ET)",
+    "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-07_03_15PM.pdf",
+    "date": "2026-12-07"
+   },
+   "watch": []
+  },
+  "CHI": {
+   "checked": "2026-12-07T15:23:05-05:00",
+   "tonight": {
+    "gid": "20261207_BKN_CHI",
+    "text": "Norman Powell (hamstring) and Caleb Wilson (hand fracture) are out.",
+    "source": "NBA official injury report (3:15 PM ET)",
+    "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-07_03_15PM.pdf",
+    "date": "2026-12-07"
+   },
+   "watch": []
+  },
+  "GS": {
+   "checked": "2026-12-07T15:23:05-05:00",
+   "tonight": {
+    "gid": "20261207_GS_NO",
+    "text": "Stephen Curry (oblique tear) is questionable. Jimmy Butler, Moses Moody, Gary Payton II and Kristaps Porzingis are out.",
+    "source": "NBA official injury report (3:15 PM ET)",
+    "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-07_03_15PM.pdf",
+    "date": "2026-12-07"
+   },
+   "watch": []
+  },
+  "NO": {
+   "checked": "2026-12-07T15:23:05-05:00",
+   "tonight": {
+    "gid": "20261207_GS_NO",
+    "text": "Bennedict Mathurin (foot) and Karlo Matkovic (Achilles) are out. No other new absences.",
+    "source": "NBA official injury report (3:15 PM ET)",
+    "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-07_03_15PM.pdf",
+    "date": "2026-12-07"
+   },
+   "watch": []
   }
  },
- "games": {}
+ "games": {
+  "20261207_MIA_IND": {
+   "checked": "2026-12-07T15:23:05-05:00",
+   "verdict": "partly",
+   "why": "Heat star Giannis Antetokounmpo is questionable (may or may not play), which helps explain why the market is higher on Indiana. Most of the difference is still unexplained.",
+   "numbers": {
+    "gap_left": 4.5
+   },
+   "sources": [
+    {
+     "source": "NBA official injury report",
+     "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-07_03_15PM.pdf",
+     "date": "2026-12-07"
+    }
+   ],
+   "reasons": [
+    {
+     "text": "Giannis Antetokounmpo is questionable with toe soreness on the 3:15 PM report; Indiana's Quenton Jackson and Ben Sheppard are out. Tyrese Haliburton has missed games recently but is not on the report.",
+     "source": "NBA official injury report",
+     "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-07_03_15PM.pdf",
+     "date": "2026-12-07"
+    }
+   ]
+  }
+ }
 }
