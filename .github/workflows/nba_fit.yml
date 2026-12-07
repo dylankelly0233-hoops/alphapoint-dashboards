@@ -1,0 +1,19 @@
+# Manual, rarely needed: relearn the NBA player-value weights (nba_weights_fit.py). About 400 balldontlie calls.
+# Prints weights and summary numbers only: logs are public. Start it well away from the :17 build (shared call limit).
+name: NBA player values refit
+on: workflow_dispatch
+permissions:
+  contents: read
+jobs:
+  fit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -q pandas requests
+      - run: python nba_weights_fit.py
+        env:
+          BALLDONTLIE_API_KEY: ${{ secrets.BALLDONTLIE_API_KEY }}
