@@ -1,6 +1,6 @@
 {
  "sport": "nfl",
- "generated": "2026-12-06T18:07:38-05:00",
+ "generated": "2026-12-07T20:01:54-05:00",
  "teams": {
   "ARI": {
    "checked": "2026-12-06T09:30:00-05:00",
@@ -1256,7 +1256,7 @@
    ]
   },
   "2026_14_NO_CAR": {
-   "checked": "2026-12-03T10:36:48-05:00",
+   "checked": "2026-12-07T20:01:54-05:00",
    "verdict": "explained",
    "why": "Saints QB Shough is out indefinitely and Spencer Rattler is in line to start; that covers the gap.",
    "numbers": {
@@ -1279,7 +1279,10 @@
      "url": "https://www.cbssports.com/nfl/news/tyler-shough-injury-update-saints-qb-spencer-rattler/",
      "date": "2026-12-01"
     }
-   ]
+   ],
+   "swings": {
+    "CAR": "Nothing found on the Panthers' side beyond a 30-17 loss at Minnesota on Dec 6; the larger move is on New Orleans, where backup Spencer Rattler is starting for the injured Tyler Shough."
+   }
   },
   "2026_14_CHI_MIA": {
    "checked": "2026-12-02T17:40:22-05:00",
@@ -1381,9 +1384,10 @@
    ]
   },
   "2026_14_DEN_NYJ": {
-   "checked": "2026-12-04T17:55:00-05:00",
+   "checked": "2026-12-07T20:01:54-05:00",
    "swings": {
-    "NYJ": "Our Broncos rating fell 2.5 pts after the 27-5 loss at Pittsburgh (Nov 27), so our line moved toward the Jets; no Jets lineup change found after the 23-12 win at Miami."
+    "NYJ": "Our Broncos rating fell 2.5 pts after the 27-5 loss at Pittsburgh (Nov 27), so our line moved toward the Jets; no Jets lineup change found after the 23-12 win at Miami.",
+    "DEN": "Nothing found: the market moved on Denver without a clear reason; the Broncos beat Miami 41-10 on Dec 6 after a 27-5 loss at Pittsburgh, and all active Broncos practiced fully ahead of that game."
    }
   },
   "2026_14_HOU_WAS": {
@@ -1421,6 +1425,12 @@
      "date": "2026-12-02"
     }
    ]
+  },
+  "2026_14_BUF_GB": {
+   "swings": {
+    "BUF": "Our Bills rating fell 1.4 pts after the 26-24 loss at New England (Dec 6); no new Bills absence found beyond cornerback Christian Benford (groin) and lineman T.J. Sanders (shoulder) being questionable, so the swing looks like a results-driven rating drop."
+   },
+   "checked": "2026-12-07T20:01:54-05:00"
   }
  }
 }
