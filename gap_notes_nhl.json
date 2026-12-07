@@ -1,6 +1,6 @@
 {
  "sport": "nhl",
- "generated": "2026-12-06T18:07:38-05:00",
+ "generated": "2026-12-07T11:53:11-05:00",
  "teams": {
   "NSH": {
    "checked": "2026-12-06T16:58:00-05:00",
@@ -138,6 +138,34 @@
    },
    "goalie": "Joey Daccord",
    "goalie_status": "expected",
+   "watch": []
+  },
+  "COL": {
+   "checked": "2026-12-07T11:53:11-05:00",
+   "tonight": {
+    "gid": "20261207_COL_NYI",
+    "text": "Ilya Nabokov is the confirmed starter in goal, making his NHL debut; Mackenzie Blackwood is out. Nathan MacKinnon is on injured reserve.",
+    "source": "Daily Faceoff",
+    "url": "https://www.dailyfaceoff.com/starting-goalies",
+    "date": "2026-12-07",
+    "goalie": "Ilya Nabokov",
+    "goalie_status": "confirmed"
+   },
+   "injuries": "Nathan MacKinnon and Josh Manson are on injured reserve; Mackenzie Blackwood is out.",
+   "watch": []
+  },
+  "NYI": {
+   "checked": "2026-12-07T11:53:11-05:00",
+   "tonight": {
+    "gid": "20261207_COL_NYI",
+    "text": "Ilya Sorokin is the confirmed starter in goal after resting Friday. Ryan Pulock and Anthony Duclair are out.",
+    "source": "Daily Faceoff",
+    "url": "https://www.dailyfaceoff.com/starting-goalies",
+    "date": "2026-12-07",
+    "goalie": "Ilya Sorokin",
+    "goalie_status": "confirmed"
+   },
+   "injuries": "Ryan Pulock and Anthony Duclair are out; Alexander Romanov and Kyle Palmieri are on injured reserve.",
    "watch": []
   }
  },
