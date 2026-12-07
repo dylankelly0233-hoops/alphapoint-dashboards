@@ -680,7 +680,9 @@ td.pos { color: var(--pos); font-weight: 600; } td.neg { color: var(--neg); font
 dialog.tmodal { width: min(720px, calc(100vw - 24px)); max-height: calc(100vh - 32px); padding: 0; border: 1px solid var(--line);
                 border-radius: 14px; background: var(--surface); color: var(--ink); box-shadow: 0 24px 60px rgba(0, 0, 0, .35); }
 dialog.tmodal::backdrop { background: rgba(5, 10, 18, .6); }
-.tclose { position: absolute; top: 10px; right: 12px; width: 34px; height: 34px; border: 0; border-radius: 8px; cursor: pointer;
+dialog.tmodal[open] { display: flex; flex-direction: column; overflow: hidden; }      /* only .tbody scrolls: the X stays in view */
+dialog.tmodal > .tbody { overflow: auto; min-height: 0; overscroll-behavior: contain; }
+.tclose { position: absolute; top: 10px; right: 12px; z-index: 3; width: 34px; height: 34px; border: 0; border-radius: 8px; cursor: pointer;
           font-size: 24px; line-height: 1; color: var(--muted); background: var(--surface-2); }
 .tclose:hover { color: var(--ink); }
 .tbody { padding: 20px 20px 18px; }
@@ -730,6 +732,7 @@ dialog.tmodal::backdrop { background: rgba(5, 10, 18, .6); }
 .navlink { margin-left: 4px; align-self: center; padding: 4px 4px; white-space: nowrap; color: var(--mast-muted);
            font: 600 13px/1 var(--display); letter-spacing: .8px; text-transform: uppercase; text-decoration: none; }
 .navlink:hover { color: var(--mast-ink); }
+.navs { white-space: nowrap; }
 .tourbtn { background: none; border: 0; cursor: pointer; }
 .tour-on { outline: 3px solid var(--accent); outline-offset: 3px; border-radius: 6px; position: relative; z-index: 2; }
 .tourpop { position: fixed; left: 50%; bottom: 16px; transform: translateX(-50%); z-index: 60; width: min(440px, calc(100vw - 24px));
@@ -796,6 +799,8 @@ dialog.gmodal .lmove { display: block; }
   /* bigger tap targets: the ? tips and team-name links */
   .tip { position: relative; } .tip::after { content: ''; position: absolute; inset: -10px; }
   .tlink { padding: 4px 0; }
+  .favbtn { position: relative; } .favbtn::after { content: ''; position: absolute; inset: -12px -12px -12px -3px; }
+  .navs { flex-basis: 100%; margin-left: -8px; }
   .gmore { padding: 9px 12px; }
 }
 .colbtn, .mwhen { display: none; }
@@ -1153,14 +1158,23 @@ document.querySelectorAll('select.filter').forEach(sel => { if (sel.value) sel.o
     e.stopPropagation(); e.preventDefault();
     const same = b === owner; close(); if (same) return;
     box = document.createElement('div'); box.className = 'tipbox'; box.setAttribute('role', 'tooltip');
-    box.textContent = b.dataset.tip; document.body.appendChild(box);
-    const r = b.getBoundingClientRect(), w = box.offsetWidth;
+    box.textContent = b.dataset.tip;
+    const dlg = b.closest('dialog'), r = b.getBoundingClientRect();      // a pop-up covers the page, so its tips open inside it
+    (dlg || document.body).appendChild(box);
+    const w = box.offsetWidth;
+    if (dlg) {
+      box.style.position = 'fixed';
+      box.style.left = Math.max(12, Math.min(r.left - w / 2 + r.width / 2, innerWidth - w - 12)) + 'px';
+      const h = box.offsetHeight;
+      box.style.top = (r.bottom + 6 + h > innerHeight - 8 ? r.top - 6 - h : r.bottom + 6) + 'px';
+      owner = b; b.setAttribute('aria-expanded', 'true'); return;
+    }
     box.style.left = Math.max(12, Math.min(window.scrollX + r.left - w / 2 + r.width / 2, window.scrollX + innerWidth - w - 12)) + 'px';
     box.style.top = (window.scrollY + r.bottom + 6) + 'px';
     owner = b; b.setAttribute('aria-expanded', 'true');
   }, true);
   document.addEventListener('keydown', e => { if (e.key === 'Escape') close(); });
-  window.addEventListener('scroll', close, {passive: true});
+  window.addEventListener('scroll', close, {passive: true, capture: true});
 })();
 
 // Matchup panels: a [data-matchup] button opens that game's hidden <template> in the matchup dialog. On the website
@@ -1223,12 +1237,13 @@ document.querySelectorAll('table.sortable').forEach(t => {
   const hash = s => { let h = 0; for (let i = 0; i < s.length; i++) h = (h * 31 + s.charCodeAt(i)) | 0; return s ? String(h) : ''; };
   const foot = (c, label) => { const d = Array.from(c.querySelectorAll('footer > div')).find(x => x.textContent.indexOf(label) === 0);
                                return d ? clean(d.textContent.slice(label.length)).replace(/^[?] */, '') : ''; };
+  const line = s => /^(Not posted|Updates )/.test(s || '') ? '' : (s || '').replace(' (Pinnacle)', '');
   const fp = c => {
     let r = '';
     const ra = c.querySelector('.gapwhy');
     if (ra) { const cl = ra.cloneNode(true); cl.querySelectorAll('.hint').forEach(h => h.remove()); r = hash(clean(cl.textContent)); }
     const inj = c.querySelector('.injrow .injlist'), qb = c.querySelector('.qbrow');
-    return { m: foot(c, 'Market'), p: (foot(c, 'Projected') || foot(c, 'AlphaPoint')), i: hash(clean(inj ? inj.textContent : '')), r: r,
+    return { m: line(foot(c, 'Market')), p: (foot(c, 'Projected') || foot(c, 'AlphaPoint')), i: hash(clean(inj ? inj.textContent : '')), r: r,
              q: hash(clean(qb ? qb.textContent : '')) };
   };
   let base = null;
@@ -1245,6 +1260,7 @@ document.querySelectorAll('table.sortable').forEach(t => {
   cards.forEach(c => {
     const was = base.g[c.dataset.gid], is = now.g[c.dataset.gid];
     if (!was) return;
+    was.m = line(was.m);                                 // saved by an older version of this page
     const bits = [];
     if (was.m && is.m && was.m !== is.m) { bits.push('Market <b>' + was.m + '</b> → <b>' + is.m + '</b>'); L.add(c.dataset.gid); }
     else if (!was.m && is.m) { bits.push('Market line posted: <b>' + is.m + '</b>'); L.add(c.dataset.gid); }
@@ -1587,8 +1603,8 @@ def render_page(*, title, league, headline, meta_items, tabs, footer, extra='', 
     meta_items = [(k_, _clock(v) if k_ == 'Updated' else v) for k_, v in meta_items]
     meta = ''.join(f'<span>{esc(k)} <b>{esc(v)}</b></span>' for k, v in meta_items)
     if league != 'Home':   # outside the tab bar: a role="tablist" may only contain tabs (screen readers)
-        meta += '<a class="navlink" href="index.html#guide">How to use</a>'
-        meta += '<button type="button" class="navlink tourbtn">How to read a card</button>'
+        meta += '<span class="navs"><a class="navlink" href="index.html#guide">How to use</a>'
+        meta += '<button type="button" class="navlink tourbtn">How to read a card</button></span>'
     nav = ''.join(f'<button data-page="{tid}" role="tab">{esc(lbl)}</button>' for tid, lbl, _ in tabs)
     pages = ''.join(f'<section class="page" id="{tid}">{body}</section>' for tid, _, body in tabs)
     logo_css = badge_css()

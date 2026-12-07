@@ -202,7 +202,7 @@ def cbb_3p(p3, market, home, away, completed):
     team = home if side == 'home' else away
     own = market if side == 'home' else -market
     gap = abs(h[0] - a[0]) * 100
-    return [{'key': 'cbb_3p_fade', 'label': res['label'], 'pick': f'{_side(team, own)} (3P% edge {gap:.0f} pts to the other side)',
+    return [{'key': 'cbb_3p_fade', 'label': res['label'], 'pick': f'{_side(team, own)} (opponent {gap:.0f} pts hotter from 3)',
              'record': record_text(res), 'side': side, 'line': float(market), 'kind': 'spread',
              'why': f"{_poss(away if side == 'home' else home)} net 3-point % is {gap:.0f} pts better; hot shooting tends to cool off",
              'tentative': bool(res.get('tentative')), 'tracking': not strict(res, 'cbb_3p_fade')}]

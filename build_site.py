@@ -82,6 +82,7 @@ details.allspots { margin: 0 0 16px; } details.allspots > summary { cursor: poin
 .tile .name { font: 700 15px/1.1 var(--display); text-transform: uppercase; letter-spacing: .6px; }
 .tile .cov { color: var(--muted); font-size: 13px; }
 .tile .go { margin-top: 6px; font: 700 12px/1 var(--display); letter-spacing: 1.2px; text-transform: uppercase; color: var(--accent); }
+.tile.soon { border-top-color: var(--line); } .tile.soon .abbr { color: var(--muted); }
 .tile .warn { color: var(--neg); font-size: 12px; }
 @media (max-width: 560px) { .tiles { gap: 8px; grid-template-columns: repeat(2, minmax(0, 1fr)); }
                             .tile:last-child:nth-child(odd) { grid-column: span 2; } .tile { padding: 11px 10px 10px; } .tile .name { font-size: 12.5px; }
@@ -90,6 +91,7 @@ details.allspots { margin: 0 0 16px; } details.allspots > summary { cursor: poin
 @media (max-width: 560px) { .subtitle { display: none; } .tiles { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 6px; }
                             .tile { padding: 9px 6px 8px; align-items: center; text-align: center; }
                             .tile .abbr { font-size: 20px; } .tile .name, .tile .go, .tile .cov { display: none; }
+                            .tile.soon .cov { display: block; font-size: 0; line-height: 1; } .tile.soon .cov::after { content: 'Soon'; font-size: 12px; }
                             .tile:last-child:nth-child(odd) { grid-column: auto; }
                             .spots-head .hint { display: none; } .mk-l { display: none; } .mk-s { display: inline; }
                             .smatch { font-size: 14.5px; } .spotlist .sline { font-size: 12px; } }
@@ -209,14 +211,18 @@ details.allspots { margin: 0 0 16px; } details.allspots > summary { cursor: poin
 
 GUIDE_STEPS = [
     ('Start with the gap',
-     "Open a sport's Games tab, or Best spots on this page. Edge is how far our projected line is from the posted "
-     "spread, shown as the side our number likes; 3+ points is highlighted. Treat it as a reason to look closer, not a bet.",
+     "Open a sport's Games tab. Edge (Gap on the NBA and NHL pages) is how far our line, marked AlphaPoint, is from the "
+     "posted spread, shown as the side our number likes; 3+ points is highlighted. Treat it as a reason to look closer, not a bet.",
      'Games tab · Edge'),
+    ('Read the Research Assistant',
+     "It looks for the reason our number and the market disagree: injuries, a quarterback change, recent form. If the news "
+     "explains the gap, our number is probably missing something.",
+     'Game card · Research Assistant'),
     ('Check the confidence',
      "The Confidence row says whether the ratings behind our line agree. High means they do, so the number is on firm "
      "ground. Low means they disagree, so find out why before trusting the edge: one rating may be reacting to a single "
      "result, an injury or a quarterback change. Confidence only reflects the ratings, not injuries, news or weather.",
-     'Game card · Confidence row'),
+     'Full details · Confidence row'),
     ('Read the line movement',
      "If the market has moved toward our number since it opened, others see it too. If it moved away, the market likely "
      "knows something: injury news, weather, sharp money.",
@@ -250,7 +256,7 @@ def guide():
             + wx.weather_row({'temp': 38, 'wind': 18, 'gust': 29, 'wet': 30}))
     card = theme.game_card('Sun 11/08 · 1:00 PM ET', '', team('Baltimore Ravens', 0.6),
                            team('Buffalo Bills', 2.9, theme.signal_pill(-1.2, 0.75, 1.5)), 'Bills −4.5', 'Bills −3',
-                           edge=theme.edge_text(4.5, 3.0, 'Bills', 'Ravens'), move=rows)
+                           edge=theme.edge_text(4.5, 3.0, 'Bills', 'Ravens'), move=rows, popup=True, facts=rows)
     read = ("<p><b>Gap:</b> we have Bills −4.5 against a market of −3, a 1.5-point edge toward Buffalo.</p>"
             "<p><b>Confidence:</b> High. The ratings agree, so the number isn't resting on one source.</p>"
             "<p><b>Line:</b> the market has moved from −3.5 to −3, away from our number. Ask what it knows before "
@@ -1134,15 +1140,16 @@ def spots_guide():
     badges = ''.join(f'<dt>{_badge(t)}</dt><dd>{theme.esc(TIMING[t][2])}</dd>' for t in TIMING)
     intro = [
         ('How Best spots works',
-         '<p>Best spots lists upcoming games where a strategy that <b>passed all of our tests</b> applies. The tests: it '
-         'beat the line in the earlier and later years of past seasons on its own; the low end of its likely win rate is '
+         '<p>Best spots lists upcoming games where a strategy that <b>passed all of our tests</b> applies. Anything '
+         'short of that is listed under Tracking below and stays off. Past results are no guarantee, every record shown is '
+         'from the backtest, and this is research, not picks.</p><details class="method"><summary>The tests, and when a strategy is '
+         'paused</summary><div>To be listed, it beat the line in the earlier and later years of past seasons on its own; the low end of its likely win rate is '
          '51% or better (not a near miss); it has 300+ past games; its rule was set before the later years were looked at; '
          'its record beats what the best of the ideas tested alongside it would reach by luck alone; and it is still above '
          'break-even over the last five seasons. Once listed, it is paused if it stops working on new games: if its last '
          '200 live games drop under 50%, or sooner, after 20+ live games, if its record is too far under break-even to be '
-         'bad luck. Past results are no guarantee: every record shown is from the backtest. '
-         'Anything short of that is listed under Tracking below and stays off Best spots. It is research, not picks. '
-         'Everything is re-tested every month, and anything that stops holding up drops off on its own.</p><p>Each game is one line: the side, the strategy name, and a '
+         'bad luck. '
+         'Everything is re-tested every month, and anything that stops holding up drops off on its own.</div></details><p>Each game is one line: the side, the strategy name, and a '
          'colored badge for which line it was tested against. Tap it for the details and the game card. Use the chips at the top to show '
          'one sport or one strategy.</p>'),
         ('Which line each edge was tested against',
