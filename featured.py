@@ -179,7 +179,7 @@ def card(d, game_card_html, panel_html='', side_notes=''):
     return (f'<article class="card fx"><div class="fx-top">{reasons}</div>'
             f'<div class="fx-body"><div class="fx-text"><h3>{theme.esc(_named(d["away"], d.get("away_rank")))} @ '
             f'{theme.esc(_named(d["home"], d.get("home_rank")))}</h3><p class="fx-when">{theme.esc(d.get("when", ""))}</p>'
-            f'{pv}</div><div class="fx-side">{game_card_html}{side_notes}</div></div>{grid}</article>')
+            f'<div class="fx-words">{pv}</div></div><div class="fx-side">{game_card_html}{side_notes}</div></div>{grid}</article>')
 
 
 def notes(d):

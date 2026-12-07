@@ -185,4 +185,7 @@ jobs:
         working-directory: private_site
         run: |
           mkdir -p public && tar -xf /tmp/pages/artifact.tar -C public && test -s public/index.html
+          rm -rf public/_free
+          # the free version; if it fails its check it is left out and the full site still deploys
+          python3 free_copy.py public /tmp/free && mv /tmp/free public/_free || echo "No free copy this time"
           npx --yes wrangler@4.171.0 deploy

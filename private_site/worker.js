@@ -3,9 +3,15 @@
  * Testers sign in with a personal invite code. This is the piece Whop sign-in replaces later (see session()).
  * Secrets: SESSION_KEY  random string that signs the login cookie
  *          INVITES      {"sha256 of code": "tester name"}; remove a tester and their login stops working
+ * The switch: variable ACCESS in the Cloudflare dashboard (kept across deploys by keep_vars)
+ *   test  everyone needs to sign in; full site (also when ACCESS is missing or misspelled)
+ *   open  no sign-in; everyone gets the full site
+ *   paid  visitors get the free copy (_free/, made by free_copy.py); members sign in for the full site
+ * Signed in, /preview-free shows the free copy in any mode and /preview-full goes back.
  */
 const DAYS = 30;
 const COOKIE = '__Host-session';
+const PREVIEW = '__Host-preview';
 const enc = new TextEncoder();
 const hex = (b) => [...new Uint8Array(b)].map((x) => x.toString(16).padStart(2, '0')).join('');
 const unhex = (s) => new Uint8Array((s.match(/../g) || []).map((x) => parseInt(x, 16)));
@@ -45,6 +51,17 @@ small{display:block;margin-top:16px;color:#475569}</style></head><body>
 const go = (to, cookie) => new Response(null, { status: 303, headers: { ...HEADERS, Location: to, 'Set-Cookie': cookie } });
 const setCookie = (v, age) => `${COOKIE}=${v}; Path=/; Max-Age=${age}; HttpOnly; Secure; SameSite=Lax`;
 
+/** A page from the free copy, or null if there is none. Plain paths only, so nothing can climb out of _free/. */
+async function freePage(url, request, env) {
+  const path = url.pathname === '/' ? '/index.html' : url.pathname;
+  if (!/^\/[\w\-.\/]*$/.test(path) || path.includes('..') || path.includes('//')) return null;
+  const r = await env.ASSETS.fetch(new Request(`${url.origin}/_free${path}`, { method: request.method }));
+  return r.status === 200 ? r : null;
+}
+
+const BAR = '<div style="position:fixed;left:0;right:0;bottom:0;z-index:99999;background:#0f766e;color:#fff;padding:10px;text-align:center;font:14px system-ui">'
+  + 'This is the free version. <a style="color:#fff;font-weight:700" href="/preview-full">Back to the full site</a></div>';
+
 export default {
   async fetch(request, env) {
     let invites;
@@ -62,12 +79,28 @@ export default {
       const body = `${id}.${Date.now() + DAYS * 864e5}`;
       return go(next, setCookie(`${body}.${hex(await crypto.subtle.sign('HMAC', await key(env), enc.encode(body)))}`, DAYS * 86400));
     }
-    if (!(await session(request, env, invites))) return loginPage(safe(url.pathname), false);
-    if (url.pathname === '/login') return Response.redirect(url.origin + '/', 303);
+    const mode = ['open', 'paid'].includes(env.ACCESS) ? env.ACCESS : 'test';
+    const member = await session(request, env, invites);
+    if (url.pathname === '/login') return member ? Response.redirect(url.origin + '/', 303) : loginPage('/', false);
+    if (member && url.pathname === '/preview-free') return go('/', `${PREVIEW}=free; Path=/; HttpOnly; Secure; SameSite=Lax`);
+    if (member && url.pathname === '/preview-full') return go('/', `${PREVIEW}=; Path=/; Max-Age=0; HttpOnly; Secure; SameSite=Lax`);
+    if (!member && mode === 'test') return loginPage(safe(url.pathname), false);
+    const preview = member && (request.headers.get('Cookie') || '').split(/;\s*/).includes(PREVIEW + '=free');
+    if (preview || (!member && mode === 'paid')) {
+      const page = await freePage(url, request, env);
+      if (!page && preview) return new Response('Not in the free version. Go to /preview-full for the full site.', { status: 404, headers: HEADERS });
+      if (!page) return loginPage(safe(url.pathname), false);      // no free copy of this: never fall back to the full one
+      const html = (page.headers.get('Content-Type') || '').includes('text/html');
+      const r = preview && html && url.pathname.indexOf('_mu.html') < 0
+        ? new Response((await page.text()).replace('</body>', () => BAR + '</body>'), { headers: { 'Content-Type': 'text/html; charset=utf-8' } })
+        : new Response(page.body, page);
+      for (const [k, v] of Object.entries(HEADERS)) if (preview || k !== 'X-Robots-Tag') r.headers.set(k, v);
+      return r;
+    }
     if (url.pathname === '/') url.pathname = '/index.html';
     const page = await env.ASSETS.fetch(new Request(url, request));
     const r = new Response(page.body, page);
-    for (const [k, v] of Object.entries(HEADERS)) r.headers.set(k, v);
+    for (const [k, v] of Object.entries(HEADERS)) if (member || k !== 'X-Robots-Tag') r.headers.set(k, v);
     return r;
   },
 };

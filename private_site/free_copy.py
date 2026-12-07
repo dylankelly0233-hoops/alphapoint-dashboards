@@ -1,0 +1,147 @@
+"""
+Make the free copy of the site: the finished pages with every members-only part cut out (not hidden).
+
+    python free_copy.py <full site folder> <free folder>
+
+PAID below is the one list that decides what is paid: move a line in or out to change the split. The copy is checked
+before it is kept; if anything paid is still in it, nothing is written and the exit code is 1 (worker.js then shows
+visitors the sign-in page, never the full site). Only known file types are copied, so a new data file stays
+members-only until it is added to copy_site().
+"""
+import html
+import os
+import re
+import shutil
+import sys
+
+# class (or classes joined with a dot) -> what the visitor sees instead ('' = nothing)
+PAID = {
+    'gra': 'Research Assistant',                     # card front: the one-line read
+    'gapwhy': 'Research Assistant',                  # Full details: rating watch, why the market differs
+    'strats': 'Strategies',                          # Full details: the Strategies row
+    'pricing': '',                                   # cover chances (what the Fair Line Value strategy is made of)
+    'fx-words': 'The written preview',               # Featured tab write-up
+    'ftext': 'The written preview',                  # home page Featured cards
+    'fknow': '',
+    'fchip.proven': '', 'fchip.story': '',
+    'gtag.bounce': '', 'gtag.teaser': '', 'gtag.system': '',
+    'allspots': 'Best spots',                        # home page list of games with a tested strategy
+    'stratgrid': 'The strategies and their records',  # Strategies page (how we test stays free)
+}
+# Row labels that must be gone. They catch a paid row whose class was renamed without updating PAID.
+LABELS = ['Research Assistant', 'Strategies', 'Our pricing']
+NAME_OK = {'Fair Line Value'}      # strategy names the free "how we test" text may mention
+
+PAID_SETS = [(frozenset(k.split('.')), v) for k, v in PAID.items()]
+TOKEN = re.compile(r'<!--.*?-->|<(script|style)\b[^>]*>.*?</\1\s*>|<(/?)([a-zA-Z][\w-]*)((?:"[^"]*"|\'[^\']*\'|[^>"\'])*)>', re.S)
+VOID = {'area', 'base', 'br', 'col', 'embed', 'hr', 'img', 'input', 'link', 'meta', 'source', 'track', 'wbr'}
+
+
+def paid_box(attrs):
+    """The replacement label if this tag is members-only, else None."""
+    m = re.search(r'\bclass\s*=\s*["\']([^"\']*)["\']', attrs)
+    have = set(m.group(1).split()) if m else set()
+    return next((label for need, label in PAID_SETS if need <= have), None)
+
+
+def box(label):
+    return (f'<div class="members" style="margin:8px 14px;padding:9px 12px;border:1px dashed #64748b;border-radius:8px;'
+            f'font-size:13px">{html.escape(label)}: members only. <a href="/login">Sign in</a></div>') if label else ''
+
+
+def strip(s):
+    """(free page, [removed pieces]). Raises ValueError if a paid element never closes."""
+    out, cut, pos, i = [], [], 0, None
+    tag = depth = label = None
+    for m in TOKEN.finditer(s):
+        name = (m.group(3) or '').lower()
+        if not name or name in VOID or m.group(4).rstrip().endswith('/'):
+            continue
+        if tag:
+            if name == tag:
+                depth += -1 if m.group(2) else 1
+                if depth == 0:
+                    cut.append(s[i:m.end()])
+                    out.append(box(label))
+                    pos, tag = m.end(), None
+        elif not m.group(2):
+            label = paid_box(m.group(4))
+            if label is not None:
+                out.append(s[pos:m.start()])
+                tag, depth, i = name, 1, m.start()
+    if tag:
+        raise ValueError(f'<{tag}> at {i} never closes')
+    return ''.join(out) + s[pos:], cut
+
+
+def plain(s):
+    """Visible text plus tooltips, one space between words."""
+    s = re.sub(r'<(script|style)\b.*?</\1\s*>', ' ', s, flags=re.S)
+    return re.sub(r'\s+', ' ', html.unescape(re.sub(r'<[^>]*>', ' ', s)))
+
+
+def secrets_in(cut):
+    """Text that only members should see: strategy names, assistant reads, strategy picks and reasons."""
+    found = set()
+    for c in cut:
+        names = re.findall(r'id="strat-[^"]*"><h3>(.*?)</h3>', c, re.S)
+        lines = re.findall(r'class="(?:sname|swhy|sbet[^"]*|smatch)"[^>]*>([^<]+)<', c)
+        if c.startswith('<div class="gra"'):
+            lines.append(c.rsplit('</div>', 2)[-2] if c.count('</div>') > 1 else '')
+        found |= {plain(x).strip() for x in names}
+        found |= {t for t in (plain(x).strip() for x in lines) if len(t) >= 25}
+    return {f for f in found if len(f) >= 6} - NAME_OK
+
+
+def check(free, secrets):
+    """Problems found in the free files ({path: text}); empty when it is safe to publish."""
+    bad = []
+    for path, s in free.items():
+        for m in TOKEN.finditer(s):
+            if m.group(3) and not m.group(2) and paid_box(m.group(4)) is not None:
+                bad.append(f'{path}: paid element {m.group(0)[:80]}')
+        for label in LABELS:
+            if re.search(r'<span class="k">\s*' + re.escape(label) + r'\s*<', s):
+                bad.append(f'{path}: a "{label}" row')
+        # the raw file too, so text inside scripts, tooltips and data files counts
+        text = plain(s) + '\n' + html.unescape(s)
+        bad += [f'{path}: paid text "{x[:60]}"' for x in secrets if x in text]
+    return bad
+
+
+def copy_site(src, dst):
+    free, cut = {}, []
+    for f in sorted(os.listdir(src)):
+        if f.endswith('.html') or re.fullmatch(r'[a-z]+_teams\.json', f) or f in ('robots.txt', 'sitemap.xml'):
+            with open(os.path.join(src, f), encoding='utf-8') as fh:
+                s = fh.read()
+            if f.endswith('.html'):
+                s, c = strip(s)
+                cut += c
+            free[f] = s
+    if 'index.html' not in free:
+        raise ValueError('no index.html')
+    secrets = secrets_in(cut)
+    if not any('stratgrid' in c[:60] for c in cut) or not secrets:
+        raise ValueError('found no strategies to remove: did the Strategies page change?')
+    bad = check(free, secrets)
+    if bad:
+        raise ValueError('paid content in the free copy:\n  ' + '\n  '.join(bad[:20]))
+    shutil.rmtree(dst, ignore_errors=True)
+    os.makedirs(dst)
+    for f, s in free.items():
+        with open(os.path.join(dst, f), 'w', encoding='utf-8', newline='') as fh:
+            fh.write(s)
+    if os.path.isdir(os.path.join(src, 'brand')):
+        shutil.copytree(os.path.join(src, 'brand'), os.path.join(dst, 'brand'))
+    return len(free), len(cut), len(secrets)
+
+
+if __name__ == '__main__':
+    try:
+        n, c, k = copy_site(sys.argv[1], sys.argv[2])
+    except Exception as e:
+        shutil.rmtree(sys.argv[2], ignore_errors=True)      # never leave an older or half-made copy behind
+        print(f'::error::Free copy not made: {e}'.replace('\n', '%0A'))
+        sys.exit(1)
+    print(f'Free copy: {n} files, {c} paid parts removed, {k} paid phrases checked')
