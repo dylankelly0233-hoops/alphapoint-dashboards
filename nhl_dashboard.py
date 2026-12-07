@@ -16,6 +16,7 @@ and no Injury Wire: the Research Assistant's game-day notes fill the card's Inju
 import json
 import os
 import re
+import unicodedata
 from datetime import datetime
 
 import numpy as np
@@ -148,6 +149,64 @@ def injury_text(x):
     return '. '.join(bits) + '.' if bits else ''
 
 
+SKATERS     = []         # pro_feeds.nhl_skaters rows with a worth of EFFECT_MIN or more, set by main()
+TEAM_DATES  = {}         # {team: [dates of its finished games]}
+EFFECT_MIN  = 1.0        # win-chance points
+OLD_ABSENCE = 5          # out this many games or more: the recent lines our rating is built from already count it
+BACK        = re.compile(r'\b((is|are) back|returns? (tonight|to the lineup)|(was|were|been) activated)\b', re.I)
+MAYBE       = re.compile(r'\b(day-to-day|questionable|doubtful|game-time|uncertain|probable)\b', re.I)
+plain       = lambda s: unicodedata.normalize('NFKD', str(s)).encode('ascii', 'ignore').decode()
+
+
+def skater_effects(team, txt):
+    """
+    [(name, win-chance points, 'new' / 'maybe' / 'back' / 'old')] for the notable skaters a team's injury text names.
+    Games missed: since the '(since Nov 12)' the note gives, else the team's games less his own this season.
+    """
+    out = []
+    for part in re.split(r'(?<=[.;])\s+', plain(txt)):
+        for s in SKATERS:
+            first, _, last = plain(s['name']).partition(' ')
+            hit = re.search(rf"(?:\b([A-Z][A-Za-z'.-]*) )?\b{re.escape(last)}\b(?: \(since ([A-Z][a-z]{{2}})[a-z]* (\d+)\))?", part) if s['abbr'] == team and last else None
+            namesakes = [x for x in SKATERS if x['abbr'] == team and plain(x['name']).partition(' ')[2] == last]
+            given = hit and hit[1] if hit and hit[1] not in ('Goalie', 'Defenseman', 'Forward', 'Center', 'Winger', 'Captain', 'And') else None
+            if not hit or (given and given[0] != first[0]) or (not given and len(namesakes) > 1):
+                continue
+            dates = TEAM_DATES.get(team) or []
+            missed = sum(d <= s['asof'] for d in dates) - s['gp']
+            if hit[2]:
+                now = pd.Timestamp.now(tz=mr.ET).tz_localize(None)
+                day = pd.to_datetime(f'{hit[2]} {hit[3]} {now.year}', format='%b %d %Y', errors='coerce')
+                day = day - pd.DateOffset(years=1) if day == day and day > now else day
+                missed = sum(d >= str(day.date()) for d in dates) if day == day else missed
+            old = missed >= OLD_ABSENCE
+            kind = ('back' if old else '') if BACK.search(part) else 'old' if old else 'maybe' if MAYBE.search(part) else 'new'
+            if kind:
+                out.append((s['name'], s['pct'], kind))
+    return sorted(out, key=lambda x: -x[1])
+
+
+def _effect_html(team, txt):
+    """'Rough effect: −4% (Connor Bedard 2.5%, Patrick Kane 1.5%).' Dylan, 2026-12-06: a mental note, not in our number."""
+    fx_ = skater_effects(team, txt)
+    n = lambda v: f'{round(2 * v) / 2:g}%'
+    by = lambda k: [f'{a} {n(v)}' for a, v, kind in fx_ if kind == k]
+    bits = []
+    if by('new'):
+        bits.append(f"<b>−{n(sum(v for _, v, k in fx_ if k == 'new'))}</b> out ({theme.esc(', '.join(by('new')))})")
+    if by('maybe'):
+        bits.append(f"if out: {theme.esc(', '.join('−'.join(x.rsplit(' ', 1)).replace('−', ' −') for x in by('maybe')))}")
+    if by('back'):
+        bits.append(f"<b>+{n(sum(v for _, v, k in fx_ if k == 'back'))}</b> back ({theme.esc(', '.join(by('back')))})")
+    old = [a for a, _, k in fx_ if k == 'old']
+    if old:
+        bits.append(f"out {OLD_ABSENCE}+ games, so likely already in the line: {theme.esc(', '.join(old))}")
+    named = any(s['abbr'] == team and plain(s['name']).partition(' ')[2] in plain(txt) for s in SKATERS)    # e.g. which Hughes?
+    if not bits and SKATERS and HURT.search(txt) and not named and not re.match(r'no(ne)?', txt, re.I):
+        bits = ['likely under 1%']
+    return f'<span class="hint" style="display:block">Rough effect on win chance: {"; ".join(bits)}</span>' if bits else ''
+
+
 def _injury_row(g, short):
     """
     Card front (Dylan, 2026-12-06: every sport's card at the NFL level). We have no licensed NHL injury feed, so this is
@@ -162,7 +221,7 @@ def _injury_row(g, short):
         known += bool(txt)
         if txt:
             stamps.append(str((gr.notes('nhl')['teams'].get(t) or gr.notes('nhl')['teams'].get(short(t)) or {}).get('checked') or ''))
-        lines += f'<span class="inj"><b>{theme.esc(short(t))}:</b> {theme.esc(txt or "not checked yet")}</span>'
+        lines += f'<span class="inj"><b>{theme.esc(short(t))}:</b> {theme.esc(txt or "not checked yet")}{_effect_html(t, txt)}</span>'
     if not known:
         return ''
     when = min([s for s in stamps if s], default='')           # the older of the two checks
@@ -368,7 +427,8 @@ def generate_html(power, metrics, days, info):
             f'most-used goalies, because starters are often not known until game day. A goalie who has not played in '
             f'{GOALIE_AWAY_DAYS} days is left out. A market move of {NEWS_PCT:g}% or more is flagged: it usually means a '
             f'goalie change or injury news. <b>Injury check</b> is our Research Assistant\'s game-day look at the injury news: '
-            f'we have no live NHL injury feed, so check again close to the game. <b>Matchup</b> compares each team\'s '
+            f'we have no live NHL injury feed, so check again close to the game. Its win-chance effects are rough estimates from scoring and ice time, and are not in '
+            f'our number. <b>Matchup</b> compares each team\'s '
             f'chances, goals and goaltending with the team it faces.'))
 
     # --- Team pages ---
@@ -435,6 +495,12 @@ def main():
             f = firsts.get(g['game_id'])
             g['opened'] = np.nan if f is None else float(m.margin_from_prob(float(f) / 100, TOTAL))
             project(g, rating, goalies, baseline)
+    sk = pf.nhl_skaters()
+    if sk is not None:
+        sk['pct'] = [100 * m.prob_from_margin(v, TOTAL) - 50 for v in sk['value']]
+        SKATERS[:] = sk[sk['pct'] >= EFFECT_MIN].to_dict('records')
+        TEAM_DATES.update({t: sorted(res.loc[(res['home'] == t) | (res['away'] == t), 'date'].astype(str).str[:10]) for t in tm['abbr']})
+        print(f'  Skaters: {len(sk)} rated, {len(SKATERS)} worth {EFFECT_MIN:g}% or more, {sum(s["pct"] >= 3 for s in SKATERS)} worth 3%, most {sk["pct"].max():.1f}%')
     units = mu.hockey_units(res, xg, baseline)
     print(f'  Matchups: {len(units)} teams, {int(units.isna().any(axis=1).sum())} with a stat missing')
     print(f'  {sum(len(g) for _, g in days)} games over {len(days)} days, {sum(g["market"] == g["market"] for _, gs in days for g in gs)} with a line; '

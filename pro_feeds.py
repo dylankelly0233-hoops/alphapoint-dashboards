@@ -4,7 +4,7 @@ AlphaPoint Sports: commercially licensed feeds for the pro leagues (Dylan, 2026-
   NBA schedule, scores             balldontlie (BALLDONTLIE_API_KEY)
   NBA player stats, injuries       balldontlie NBA ALL-STAR plan, $9.99 a month (Dylan, 2026-12-06), same key
   NHL scores, 5v5 xG, goalie GSAx  PuckAPI free plan (PUCKAPI_API_KEY, 500 credits a month)
-PuckAPI budget: scores 5 + standings 2 once a day, goalies 10 every other day = about 370 a month.
+PuckAPI budget: scores 5 + standings 2 once a day, goalies 10 every other day, skaters 20 every 2 weeks = about 415 a month.
 Their terms don't allow passing the data on as files, and this repo and its 'data' branch are public: the saved copies
 (nbav_feed_*.csv, nhl_feed_*.csv) are git-ignored and live only in the Actions cache. Never commit or print them.
 
@@ -341,6 +341,63 @@ def nhl_goalies():
     g['value'] = ((g['gsax'] + p * m.GOALIE_PRIOR_GP) / (g['gp'] + m.GOALIE_PRIOR_GP)).round(3)
     g['key'], g['starts'] = g['name'].map(m.norm), g['gp']
     return g[['abbr', 'name', 'key', 'gp', 'starts', 'value', 'rest']].sort_values(['abbr', 'gp'], ascending=[True, False])
+
+
+def _minutes(v):
+    """Average ice time in minutes from '21:30', seconds or minutes."""
+    if isinstance(v, str) and ':' in v:
+        a, b = v.split(':')[:2]
+        return int(a) + int(b) / 60
+    v = pd.to_numeric(v, errors='coerce')
+    return v / 60 if v > 60 else v
+
+
+def _skaters(**args):
+    out = {}
+    for sort in ('points', 'assists', 'goals', 'shots'):      # 50 a call: between them, nearly every skater who matters
+        d = puck('get_skater_season_stats', sort_by=sort, min_games=5, limit=50, **args)
+        if d is None:
+            break
+        out.update({s['playerId']: s for s in d.get('skaters') or []})
+    return pd.DataFrame([{'id': s['playerId'], 'name': s['playerName'], 'abbr': TO_OURS.get(s['team'], s['team']), 'pos': s['position'],
+                          'gp': s['gamesPlayed'], 'pts': s['points'], 'toi': _minutes(s['avgToiPerGame'])} for s in out.values()])
+
+
+def nhl_skaters():
+    """
+    The league's leading skaters and a ROUGH worth in goals per game over a fill-in (Dylan, 2026-12-06: "a rough
+    assumption"): abbr, name, gp, value, asof (the date of gp). Not tested and never in our number. Set by hand so a
+    superstar is worth about 0.3 goals (5% win chance), a first-liner 0.1 (1.5-2%). Last season counts as PRIOR games.
+    """
+    PRIOR = 20
+    y = int(season_start()[:4])
+    path, last_path = f'nhl_feed_skaters_{y}.csv', f'nhl_feed_skaters_{y - 1}.csv'
+    df, fresh = _saved(path, 24 * 14)
+    if not fresh and (df is None or (_left[0] or 0) > 120):     # the scores come first when credits run low
+        new = _skaters(season=f'{y}{y + 1}')
+        if len(new) >= 40:
+            df = new.assign(asof=_today().strftime('%Y-%m-%d'))
+            df.to_csv(path, index=False)
+    if df is None or not len(df):
+        return None
+    last, _ = _saved(last_path, 1)
+    if last is None:
+        last = _skaters(season=f'{y - 1}{y}')
+        if len(last) >= 40:
+            last.to_csv(last_path, index=False)
+    both = df
+    if last is not None and len(last):
+        both = pd.concat([df, last[~last['id'].isin(df['id'])].assign(gp=0, pts=0)])      # e.g. a star hurt since opening night
+        both = both.merge(last[['id', 'gp', 'pts', 'toi']].rename(columns={'gp': 'gp0', 'pts': 'pts0', 'toi': 'toi0'}), on='id', how='left')
+    else:
+        both = both.assign(gp0=0, pts0=0, toi0=float('nan'))
+    d = both['pos'].astype(str).str.upper().str.startswith('D')
+    rate0 = (both['pts0'] / both['gp0']).where(both['gp0'] > 0, d.map({True: 0.25, False: 0.45}))
+    rate = (both['pts'] + PRIOR * rate0) / (both['gp'] + PRIOR)
+    toi = (both['toi'] * both['gp'] + both['toi0'].fillna(both['toi']) * PRIOR) / (both['gp'] + PRIOR)
+    fwd, dman = 0.22 * (rate - 0.45) + 0.006 * (toi - 17), 0.10 * (rate - 0.25) + 0.015 * (toi - 19)
+    both['value'] = fwd.where(~d, dman).clip(lower=0).round(3)
+    return both[['abbr', 'name', 'gp', 'value', 'asof']]
 
 
 if __name__ == '__main__':

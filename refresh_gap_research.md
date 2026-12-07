@@ -141,8 +141,10 @@ question: **what changed since these teams' last few games?** Keep usage low:
     every `checked` stamp; never guess a time.
   - NHL: also `"goalie": "Jordan Binnington", "goalie_status": "confirmed"` (or `expected`). The build works out whether
     he is the usual starter, so don't call a goalie a backup yourself.
-  - NHL: also `"injuries": "Kane, Bedard and Greene are out; Byram is day-to-day."`: the injuries from `text` alone, no
-    goalie news unless he is hurt (it is the card's Injury check row). Nobody out: "None reported." Leave it out if you
+  - NHL: also `"injuries": "Connor Bedard (since Nov 12) and Ryan Greene are out; Bowen Byram is day-to-day. Frank Nazar is back."`:
+    the injuries from `text` alone, no goalie news unless he is hurt (it is the card's Injury check row). The build sizes each
+    skater from this text, so use full names, put out / day-to-day / back in separate clauses, and add `(since Nov 12)`,
+    the date he got hurt or last played, whenever the page shows it (no extra search for it). Nobody out: "None reported." Leave it out if you
     found no injury page for the team.
   - NHL injuries need their own page: the goalie page doesn't list them. Every game gets them, late games included.
   - The reader sees `text`: write about the team, never about your search ("not confirmed", "the page I read"). If one
