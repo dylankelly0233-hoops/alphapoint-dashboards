@@ -123,7 +123,7 @@ def preview(d):
     if d.get('wind') and d['wind'] >= WIND_NOTE:
         checks.append(f'Kickoff wind is forecast around {round(d["wind"])} mph, enough to cap the passing game.')
     for t in d.get('tags') or []:
-        checks.append(f'Situational tag: {t}.')
+        checks.append(f'\x01Situational tag: {t}.\x02')      # members only (private_site/free_copy.py), marked up below
     if checks:
         paras.append(' '.join(checks[:4]))
 
@@ -145,9 +145,9 @@ def preview(d):
         # our ratings and a tested strategy point opposite ways (2026-11-23 audit: Tennessee lean vs Maryland +4.5)
         side_home = edge > 0
         other = next(x for x in d['proven_sides'] if (x[2] == 'home') != side_home)
-        bottom = (f'<b>Mixed signals.</b> Our ratings lean {theme.esc(side_line(h if side_home else a, mkt, side_home))}, '
+        bottom = (f'<span class="fmixed"><b>Mixed signals.</b> Our ratings lean {theme.esc(side_line(h if side_home else a, mkt, side_home))}, '
                   f'but {theme.esc(other[0])} (a tested pattern) favors {theme.esc(other[1].split(" (")[0])}. They point '
-                  f'opposite ways, so there is no lean here.')
+                  f'opposite ways, so there is no lean here.</span>')
     elif edge is not None and abs(edge) >= LEAN_MIN:
         side_home = edge > 0
         side = h if side_home else a
@@ -163,7 +163,8 @@ def preview(d):
         bottom = '<b>No lean.</b> Our number agrees with the market; this is one to watch, not to force.'
     else:
         bottom = '<b>No lean yet.</b> Check back once a line is posted.'
-    return ''.join(f'<p>{theme.esc(p)}</p>' for p in paras) + f'<p class="fx-bottom">{bottom}</p>'
+    text = ''.join(f'<p>{theme.esc(p)}</p>' for p in paras).replace('\x01', '<span class="fstrat">').replace('\x02', '</span>')
+    return text + f'<p class="fx-bottom">{bottom}</p>'
 
 
 PREVIEWS = {}     # game id -> this build's preview, so the home page can show a shortened copy (extras.write_spots)

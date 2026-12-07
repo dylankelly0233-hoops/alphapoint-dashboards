@@ -21,7 +21,7 @@ const call = (path, e, Cookie, opts = {}) => worker.fetch(new Request('https://t
 const login = (code, e, next = '/') => call('/login', e, null, { method: 'POST', body: new URLSearchParams({ code, next }) });
 let bad = 0;
 const check = (name, ok) => { console.log(ok ? 'ok  ' : 'FAIL', name); bad += !ok; };
-const FULL = 'class="gra"';
+const FULL = '>Our pricing<';      // a members-only row (the Research Assistant is free on featured games)
 const PAGES = ['/', '/nfl.html', '/cfb.html', '/cbb.html', '/nba.html', '/nhl.html', '/legal.html', '/nfl_teams.json', '/nfl_mu.html'];
 
 const signed = await login(CODE, env(), '/nfl.html');

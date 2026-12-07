@@ -14,22 +14,24 @@ import re
 import shutil
 import sys
 
-# class (or classes joined with a dot) -> what the visitor sees instead ('' = nothing)
+# class (or classes joined with a dot) -> what the visitor sees instead ('' = nothing, '=text' = that text, no box)
 PAID = {
     'gra': 'Research Assistant',                     # card front: the one-line read
     'gapwhy': 'Research Assistant',                  # Full details: rating watch, why the market differs
     'strats': 'Strategies',                          # Full details: the Strategies row
     'pricing': '',                                   # cover chances (what the Fair Line Value strategy is made of)
-    'fx-words': 'The written preview',               # Featured tab write-up
-    'ftext': 'The written preview',                  # home page Featured cards
-    'fknow': '',
-    'fchip.proven': '', 'fchip.story': '',
+    'fstrat': '',                                    # a strategy named in a featured write-up
+    'fmixed': '=No lean. Our signals are mixed on this one.',
+    'fchip.proven': '',
     'gtag.bounce': '', 'gtag.teaser': '', 'gtag.system': '',
     'allspots': 'Best spots',                        # home page list of games with a tested strategy
     'stratgrid': 'The strategies and their records',  # Strategies page (how we test stays free)
 }
+# Featured games are the teaser (Dylan, 2026-12-06): write-up and full Research Assistant are free on the home page and
+# in each Featured tab. Strategies and pricing stay members-only there too.
+FEATURED_FREE = {'gra', 'gapwhy'}
 # Row labels that must be gone. They catch a paid row whose class was renamed without updating PAID.
-LABELS = ['Research Assistant', 'Strategies', 'Our pricing']
+LABELS = {'Research Assistant': 'gra', 'Strategies': 'strats', 'Our pricing': 'pricing'}
 NAME_OK = {'Fair Line Value'}      # strategy names the free "how we test" text may mention
 
 PAID_SETS = [(frozenset(k.split('.')), v) for k, v in PAID.items()]
@@ -37,20 +39,48 @@ TOKEN = re.compile(r'<!--.*?-->|<(script|style)\b[^>]*>.*?</\1\s*>|<(/?)([a-zA-Z
 VOID = {'area', 'base', 'br', 'col', 'embed', 'hr', 'img', 'input', 'link', 'meta', 'source', 'track', 'wbr'}
 
 
-def paid_box(attrs):
+def featured_parts(s):
+    """The page cut into [(text, is a Featured tab game)]."""
+    parts, start, depth, pos = [], None, 0, 0
+    for m in TOKEN.finditer(s):
+        if (m.group(3) or '').lower() != 'article':
+            continue
+        if start is None:
+            if not m.group(2) and 'class="card fx"' in m.group(4):
+                parts.append((s[pos:m.start()], False))
+                start, depth = m.start(), 1
+            continue
+        depth += -1 if m.group(2) else 1
+        if depth == 0:
+            parts.append((s[start:m.end()], True))
+            pos, start = m.end(), None
+    if start is not None:
+        raise ValueError('a featured game never closes')
+    return parts + [(s[pos:], False)]
+
+
+def paid_box(attrs, featured=False):
     """The replacement label if this tag is members-only, else None."""
     m = re.search(r'\bclass\s*=\s*["\']([^"\']*)["\']', attrs)
     have = set(m.group(1).split()) if m else set()
-    return next((label for need, label in PAID_SETS if need <= have), None)
+    return next((label for need, label in PAID_SETS if need <= have and not (featured and need <= FEATURED_FREE)), None)
 
 
 def box(label):
+    if label.startswith('='):
+        return html.escape(label[1:])
     return (f'<div class="members" style="margin:8px 14px;padding:9px 12px;border:1px dashed #64748b;border-radius:8px;'
             f'font-size:13px">{html.escape(label)}: members only. <a href="/login">Sign in</a></div>') if label else ''
 
 
 def strip(s):
-    """(free page, [removed pieces]). Raises ValueError if a paid element never closes."""
+    """(free page, [removed pieces])."""
+    done = [strip_part(p, featured) for p, featured in featured_parts(s)]
+    return ''.join(d[0] for d in done), [c for d in done for c in d[1]]
+
+
+def strip_part(s, featured):
+    """strip() for one part. Raises ValueError if a paid element never closes."""
     out, cut, pos, i = [], [], 0, None
     tag = depth = label = None
     for m in TOKEN.finditer(s):
@@ -65,7 +95,7 @@ def strip(s):
                     out.append(box(label))
                     pos, tag = m.end(), None
         elif not m.group(2):
-            label = paid_box(m.group(4))
+            label = paid_box(m.group(4), featured)
             if label is not None:
                 out.append(s[pos:m.start()])
                 tag, depth, i = name, 1, m.start()
@@ -80,14 +110,18 @@ def plain(s):
     return re.sub(r'\s+', ' ', html.unescape(re.sub(r'<[^>]*>', ' ', s)))
 
 
-def secrets_in(cut):
-    """Text that only members should see: strategy names, assistant reads, strategy picks and reasons."""
+def secrets_in(cut, teaser=''):
+    """
+    Text that only members should see: strategy names, assistant reads, strategy picks and reasons. `teaser` is the text
+    of the featured games: an assistant read shown there is not a secret.
+    """
     found = set()
     for c in cut:
         names = re.findall(r'id="strat-[^"]*"><h3>(.*?)</h3>', c, re.S)
         lines = re.findall(r'class="(?:sname|swhy|sbet[^"]*|smatch)"[^>]*>([^<]+)<', c)
         if c.startswith('<div class="gra"'):
-            lines.append(c.rsplit('</div>', 2)[-2] if c.count('</div>') > 1 else '')
+            read = c.rsplit('</div>', 2)[-2] if c.count('</div>') > 1 else ''
+            lines += [read] if plain(read).strip() not in teaser else []
         found |= {plain(x).strip() for x in names}
         found |= {t for t in (plain(x).strip() for x in lines) if len(t) >= 25}
     return {f for f in found if len(f) >= 6} - NAME_OK
@@ -97,12 +131,13 @@ def check(free, secrets):
     """Problems found in the free files ({path: text}); empty when it is safe to publish."""
     bad = []
     for path, s in free.items():
-        for m in TOKEN.finditer(s):
-            if m.group(3) and not m.group(2) and paid_box(m.group(4)) is not None:
-                bad.append(f'{path}: paid element {m.group(0)[:80]}')
-        for label in LABELS:
-            if re.search(r'<span class="k">\s*' + re.escape(label) + r'\s*<', s):
-                bad.append(f'{path}: a "{label}" row')
+        for part, featured in featured_parts(s):
+            for m in TOKEN.finditer(part):
+                if m.group(3) and not m.group(2) and paid_box(m.group(4), featured) is not None:
+                    bad.append(f'{path}: paid element {m.group(0)[:80]}')
+            for label, cls in LABELS.items():
+                if not (featured and cls in FEATURED_FREE) and re.search(r'<span class="k">\s*' + re.escape(label) + r'\s*<', part):
+                    bad.append(f'{path}: a "{label}" row')
         # the raw file too, so text inside scripts, tooltips and data files counts
         text = plain(s) + '\n' + html.unescape(s)
         bad += [f'{path}: paid text "{x[:60]}"' for x in secrets if x in text]
@@ -121,7 +156,10 @@ def copy_site(src, dst):
             free[f] = s
     if 'index.html' not in free:
         raise ValueError('no index.html')
-    secrets = secrets_in(cut)
+    # home page write-ups and Featured tab games, as published to visitors
+    teaser = ' '.join(plain(p) for f, s in free.items() if f.endswith('.html') for p, feat in featured_parts(s) if feat)
+    teaser += ' '.join(plain(p) for p in re.findall(r'<article class="card featcard">.*?</article>', free['index.html'], re.S))
+    secrets = secrets_in(cut, teaser)
     if not any('stratgrid' in c[:60] for c in cut) or not secrets:
         raise ValueError('found no strategies to remove: did the Strategies page change?')
     bad = check(free, secrets)

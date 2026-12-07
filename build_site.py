@@ -621,8 +621,8 @@ def featured_games():
                 know.append(f'<b>Why the market differs:</b> {theme.esc(gn.get("why") or gn["summary"])}')
             for x in s.get('systems') or []:
                 if not x.get('tracking'):
-                    know.append(f'<b>{theme.esc(sy.NAMES.get(x.get("key"), "Strategy"))}:</b> {theme.esc(x.get("pick", ""))}')
-            know_html = ('<ul class="fknow">' + ''.join(f'<li>{k}</li>' for k in know) + '</ul>') if know else ''
+                    know.append(f'<li class="fstrat"><b>{theme.esc(sy.NAMES.get(x.get("key"), "Strategy"))}:</b> {theme.esc(x.get("pick", ""))}</li>')
+            know_html = ('<ul class="fknow">' + ''.join(k if k.startswith('<li') else f'<li>{k}</li>' for k in know) + '</ul>') if know else ''
             html += (f'<article class="card featcard">'
                      f'<span class="fmeta"><span class="fsport">{theme.esc(s["sport"])}</span>{theme.esc(t)} ET</span>'
                      f'<h3 class="fmatch">{theme.esc(pv.get("title") or s["away"] + " @ " + s["home"])}</h3>'
