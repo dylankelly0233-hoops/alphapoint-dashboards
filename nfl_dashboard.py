@@ -297,9 +297,9 @@ def qb_row(qb, away, home):
     for t in (away, home):
         q = qb.get(t) or {}
         name, team = q.get('name'), vm.full_name(t).split()[-1]      # nickname, as on the cards
-        adj = f"proposed adjustment {q.get('points', -2.5):+.1f}, not in our line".replace('-', '−')
+        adj = f"a change like this is worth about {abs(q.get('points', -2.5)):g} points, and our line does not include it"
         if q.get('wire') == 'new_starter':
-            txt = (f"{team}: new starter this week per the Injury Wire ({name or 'the previous starter'} started last "
+            txt = (f"{team}: a new starter this week ({name or 'the previous starter'} started last "
                    f"game{'; ' + adj if q.get('backup') else ''})")
         elif not name:
             txt = f'{team}: starter not known yet'
@@ -313,9 +313,9 @@ def qb_row(qb, away, home):
             txt += (f" ({'started last game' if n == 1 else f'{n} straight starts'}"
                     + (f'; {reg} started more of the last 8 games' if reg and reg != name else '') + f'; {adj})')
         elif q.get('wire') == 'uncertain':
-            txt += ' (starter uncertain per the Injury Wire)'
+            txt += ' (not certain to start)'
         elif q.get('wire') == 'returning':
-            txt += ' (regular starter returning per the Injury Wire)'
+            txt += ' (the regular starter is coming back)'
         parts.append(theme.esc(txt))
     return f'<div class="lmove qbrow">{theme.k("QB")}{" · ".join(parts)}</div>'
 
@@ -584,8 +584,8 @@ def generate_html(power, vals, sched, week, info):
             short = lambda ab: nick(vm.full_name(ab))
             mu_html = mu.card_row(r.game_id, mu.headline(prof, MU_CATS, r.away, r.home, short))
         move = ra_html + qb_html + odds_html + line_html + strat_html + conf_html + wx_html + inj_html + why_html + mu_html
-        facts = (qb_html if 'proposed adjustment' in qb_html or 'new starter' in qb_html else '') + line_html + odds_html
-        blurb = gr.blurb('nfl', r.game_id, r.margin, r.market, bool(r.score))
+        facts = (qb_html if 'a change like this' in qb_html or 'a new starter' in qb_html else '') + line_html + odds_html
+        blurb = gr.blurb('nfl', r.game_id, r.margin, r.market, bool(r.score), kick=r.kick, teams=((r.away, away), (r.home, home)))
         if r.home in prof and r.away in prof:
             panels[r.game_id] = mu.panel(r.away, r.home, short, prof, MU_CATS, MU_STYLES, info['mu_games'],
                                          theme.kick_text(r.kick), ex.line_text(nick(home), nick(away), pm) if not pd.isna(pm) else '')

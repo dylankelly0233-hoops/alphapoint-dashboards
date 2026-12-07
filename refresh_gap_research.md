@@ -40,12 +40,13 @@ re-check.
 the numbers · sources · last verified, with `reasons` folded under "Details". Fill it like this:
 - `why`: one plain line a bettor reads in five seconds. **Required on every game entry with a verdict** (it is the
   sentence on the card's front; without it the card falls back to a detail sentence). Replaces `summary`.
-  When part of the gap is unexplained, say "~X pts unaccounted for", never "pts left" (Dylan, 2026-11-30).
+  When part of the gap is unexplained, end with "About X points are still unexplained." (Dylan, 2026-12-07; was "~X pts
+  unaccounted for").
   **Never restate a line or the gap's size** (Dylan, 2026-12-06): no "The market has the Bills −8.5; our line has
   −4", no "covers the 2.7-pt gap", no line moves ("rose from −4.5 to −6.5"). The card shows our line, the market and
   the edge right above the `why`, live, while the note's numbers go stale and then contradict them. Say what explains
-  the gap: "DeVito starts for the injured Maye and two starters are out; ~1.7 pts unaccounted for." The only number
-  the `why` may carry is the "~X pts unaccounted for" from `gap_left`. The build strips line-quoting clauses anyway.
+  the gap: "Backup quarterback Tommy DeVito starts for the injured Drake Maye, and two other starters are out. About 1.7 points
+  are still unexplained." The only number the `why` may carry is that last one, from `gap_left`. The build strips line-quoting clauses anyway.
   **Our line never includes the backup-QB adjustment** (since 2026-11-30 it is shown only as a proposed adjustment).
   A backup QB reaches our line only through the games he played, which are in our ratings. So never write "our line
   counts [backup]" or "the adjustment drops out if the starter plays"; say "our rating fell after [result] in
@@ -73,9 +74,21 @@ sense on its own.
 - **Describe our model only with facts the candidates give you** (`qb.in_our_line`, `rating_change`, `injury_pts`,
   `history`). Never guess at what our line "counts", "assumes" or "includes". Our ratings come from past results; news
   changes our line only after games are played.
+- **Spoon-feed it (Dylan, 2026-12-07: "something that anyone can easily decipher").** Picture a friend who watches a few
+  games a year. After one read they should know what happened and which team it helps.
+  - Short sentences, about 20 words at most. Lead with the news, then say what it means: "Star quarterback Lamar Jackson
+    is out, so the Ravens are weaker than usual." Every `why`, swing and rating-watch item says which team is helped or hurt.
+  - Full name and spelled-out position the first time: "left tackle Charles Cross", not "LT Cross". "QB" is fine;
+    "injured reserve", not "IR"; "points", not "pts"; "about", not "~" or "≈".
+  - Say what a status means when it matters: "questionable (may or may not play)".
+  - Leave out what doesn't change the reader's picture: long lists of backups, practice-by-practice history, report names.
+    Name at most three players in a `why`.
+  - Not: "Simmons (Texas) is reported cleared; Baker, Frazier and Bobo are still game-time calls and Goosby is out."
+    Write: "Texas gets its best pass rusher, Colin Simmons, back, which helps the Longhorns. Both teams have starters who
+    may not play."
 - **Plain words, no shorthand.** Team names, not abbreviations ("Buccaneers −6.5", not "TB -6.5"). "Our line" and
   "the market's line", not "ours" / "mkt". No betting jargon (steam, sharp money, fade, priced in, juice): say what
-  happened ("the line moved from Buccaneers −4.5 to −6.5"). Use "unaccounted for", never "left".
+  happened ("the line moved from Buccaneers −4.5 to −6.5"). Say "still unexplained", never "left".
 - **One idea per sentence, one hedge at most** ("likely", not "may possibly perhaps"). Points to one decimal at most.
 - **Don't overclaim.** Say "could explain part of" unless the numbers show it covers the whole gap.
 
@@ -179,7 +192,7 @@ question: **what changed since these teams' last few games?** Keep usage low:
 - Scores: quote only results listed in `recent_games`. No records or streaks. A games-missed count only from `missed`.
   The hourly build fact-checks these notes against the score feeds and flags what doesn't match.
 - `gap_left` must fit the verdict: `unexplained` means nearly all of the gap is left; if rest or news covers part, it is `partly`.
-- NHL sizes are in goals: `gap_left` in goals, "~0.2 goals unaccounted for", and `explained` needs 0.1 or less left.
+- NHL sizes are in goals: `gap_left` in goals, "About 0.2 goals are still unexplained", and `explained` needs 0.1 or less left.
 - Every note still needs a source link. Cite the page you opened, never our data feeds.
 - Never call the gap an edge or suggest a side. If you find nothing, the verdict is `unexplained` and `why` says the
   news doesn't show a reason.

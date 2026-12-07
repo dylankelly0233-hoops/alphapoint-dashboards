@@ -388,7 +388,8 @@ def generate_html(power, metrics, days, info):
             move = (gr.card_row('nhl', g['game_id'], g['margin'], g['mkt_margin'], g['home'], g['away'],
                                 short(g['home']), short(g['away']), bool(g['score']))
                     + inj_html + line_html + goalie_html + mu_html + why)
-            blurb = gr.blurb('nhl', g['game_id'], g['margin'], g['mkt_margin'], bool(g['score']), names=short_map)
+            blurb = gr.blurb('nhl', g['game_id'], g['margin'], g['mkt_margin'], bool(g['score']), names=short_map, kick=g['kick'],
+                             teams=tuple((t, short_map.get(t, t)) for t in (g['away'], g['home'])))
             texts[g['game_id']] = (proj, mkt)
             side = lambda t: {'name': full.get(t, t), 'logo': logo(t), 'rating': info['rating'].get(t, np.nan), 'sd': sd,
                               'key': t, 'signal': pill(t), 'color': color.get(t, ''), 'fmt': G2}

@@ -53,19 +53,19 @@ def _today_game(gid):
 
 def changed_bits(sport, teams, gid):
     """What our feeds say changed lately, one plain line per fact (pro_facts.py). teams: (key, display name) pairs."""
-    out, u = [], _u(sport)
-    who = lambda rows: ', '.join(f"{x['player']} ({x['status']}, ≈{x['pts']:g} {u})" for x in rows[:3])
+    out = []
+    who = lambda rows: ', '.join(f"{x['player']} ({x['status']}, worth about {x['pts']:g} {long_u(sport)})" for x in rows[:3])
     for t, name in teams:
         f = _pf(sport, t)
         if f.get('out'):
-            out.append(f'{name} without {who(f["out"])}')
+            out.append(f'The {name} are missing {who(f["out"])}')
         if f.get('back'):
-            out.append(f'{name} have back {who(f["back"])}')
+            out.append(f'The {name} have {who(f["back"])} back')
         if f.get('played_yesterday') and _today_game(gid):
-            out.append(f'{name} played yesterday, so the No. 2 goalie is more likely')
+            out.append(f'The {name} played yesterday, so their backup goalie is more likely to start')
         if f.get('market_lately'):
             x = f['market_lately']
-            out.append(f'The lines for the {name} in their last 3 games were ≈{abs(x):g} {u} {"higher" if x > 0 else "lower"} than our rating of them')
+            out.append(f'Over their last 3 games, the betting market has rated the {name} about {abs(x):g} {long_u(sport)} {"better" if x > 0 else "worse"} than we do')
     return out
 
 
@@ -75,6 +75,10 @@ def _r(sport, x):
 
 def _u(sport):
     return UNIT.get(sport, 'pts')
+
+
+def long_u(sport):
+    return UNIT.get(sport, 'points')
 
 
 def _team_gaps(sport):
@@ -124,9 +128,9 @@ def history_text(h, name, sport=None):
         return ''
     big = 1.5 * ONE.get(sport, 1.0)
     if h['higher'] >= max(4, h['n'] - 1) and h['avg'] >= big:
-        return f'We have been higher on {name} than the market in {h["higher"]} of their last {h["n"]} games (average +{h["avg"]:g} {_u(sport)}).'
+        return f'We have rated {name} better than the market has in {h["higher"]} of their last {h["n"]} games, by about {h["avg"]:g} {long_u(sport)} on average.'
     if h['lower'] >= max(4, h['n'] - 1) and h['avg'] <= -big:
-        return f'We have been lower on {name} than the market in {h["lower"]} of their last {h["n"]} games (average {h["avg"]:g} {_u(sport)}).'
+        return f'We have rated {name} worse than the market has in {h["lower"]} of their last {h["n"]} games, by about {-h["avg"]:g} {long_u(sport)} on average.'
     return ''
 
 
@@ -829,7 +833,118 @@ def strip_lines(why):
 def reword(why):
     """'~1.5 pts left' -> '~1.5 pts unaccounted for' (Dylan, 2026-11-30), so notes written before the wording change read
     the same as new ones; and no restated lines (2026-12-06)."""
-    return strip_lines(_LEFT.sub(r'\1 unaccounted for', why or ''))
+    return plain(strip_lines(_LEFT.sub(r'\1 unaccounted for', why or '')))
+
+
+# Plain English (Dylan, 2026-12-07: 'something that anyone can easily decipher ... spoon-feeding the user'). Notes are
+# cleaned up as they are shown, so old ones read like new ones; the notes files themselves are not changed.
+_POS = {'LT': 'left tackle', 'RT': 'right tackle', 'LG': 'left guard', 'RG': 'right guard',
+        'OL': 'offensive lineman', 'DL': 'defensive lineman', 'DT': 'defensive tackle', 'DE': 'defensive end',
+        'LB': 'linebacker', 'OLB': 'outside linebacker', 'CB': 'cornerback', 'TE': 'tight end', 'WR': 'receiver',
+        'RB': 'running back', 'OC': 'offensive coordinator', 'DC': 'defensive coordinator', 'IR': 'injured reserve', 'TDs': 'touchdowns',
+        'CBs': 'cornerbacks', 'LBs': 'linebackers', 'WRs': 'receivers', 'RBs': 'running backs', 'TEs': 'tight ends', 'DTs': 'defensive tackles'}      # not OT: overtime
+_ONE = {'C': 'center', 'G': 'guard', 'S': 'safety'}      # only right before a name: 'C Shelton'
+_POS_RX = re.compile(r'(?<![\w.&-])(?:(' + '|'.join(_POS) + r')(?![\w&-])|([CGS])(?= [A-Z][A-Za-z.]))')
+_NUM = r'(?:about |roughly |~|≈)?\s*(\d+(?:\.\d+)?)\s*(pts?|points?|goals?)'
+_OPEN = re.compile(r'(?:^|([;,.:]?)\s+)(?:small, )?(?:so |and )?' + _NUM + r'(?: of (?:the|our) (?:gap|difference))? (?:are |is )?(?:still )?unaccounted for(?=[.;,]|$)', re.I)
+
+
+def plain(text):
+    """Position codes and shorthand spelled out; '~2.5 pts unaccounted for' -> 'About 2.5 points are still unexplained'."""
+    t = ' '.join(str(text or '').split())
+    def left(m):
+        one, mid = float(m.group(2)) == 1, m.group(1) == ',' and 'so ' not in m.group(0).lower()
+        u = 'goal' if m.group(3).lower().startswith('goal') else 'point'
+        return f"{',' if mid else '.' if m.start() else ''} {'about' if mid else 'About'} {m.group(2)} {u}{' is' if one else 's are'} still unexplained"
+    t = _OPEN.sub(left, t).strip()
+    t = re.sub(r'[;,]? (?:so )?little is unaccounted for', '. That explains most of the difference', t)
+    t = re.sub(r'; that covers the (?:gap|difference)', '. That explains the difference', t)
+    t = re.sub(r'\bunaccounted for\b', 'unexplained', t)
+    t = re.sub(r'(\d)[- ]pts?\b(?=\s+(?:gap|difference|swing|lead))', r'\1-point', t)
+    t = re.sub(r'(?<![\d.])1 pt\b', '1 point', t)
+    t = re.sub(r'(\d)\s*pts?\b', r'\1 points', t)
+    t = re.sub(r'[~≈]\s*(?=\d)', 'about ', t)
+    t = re.sub(r'\bthe gap\b', 'the difference', t)
+    t = _POS_RX.sub(lambda m: (lambda w: w[0].upper() + w[1:] if m.start() == 0 or t[:m.start()].rstrip()[-1:] in '.!?' else w)(_POS.get(m.group(1)) or _ONE[m.group(2)]), t)
+    return re.sub(r'\.{2,}', '.', t)
+
+
+# When the Research Assistant looks at a game (Dylan, 2026-12-07: 'make a note of when research will be provided'). Times
+# are when the notes are on the page, about 10-20 minutes after each cloud run starts; keep in step with the runs' schedule
+# (claude.ai/code/routines). Keys: weekday -> (hour, minute) ET.
+_EVERY = lambda *t: {d: list(t) for d in range(7)}
+RUNS = {'nfl': {**_EVERY((10, 45)), **{d: [(10, 45), (17, 45)] for d in (0, 2, 3, 4)}, 6: [(10, 45), (12, 30)]},
+        'cfb': _EVERY((9, 45)), 'cbb': _EVERY((12, 0), (17, 0))}
+CFB_SKIP = (7, 9, 11, 13)       # days of the month with no CFB run
+ET = 'America/New_York'
+
+
+def _clock(t, now):
+    day = t.strftime('%a') if (t.normalize() - now.normalize()).days < 6 else t.strftime('%a %b %d').replace(' 0', ' ')
+    return day, t.strftime('%I:%M %p').lstrip('0').replace(':00 ', ' ')
+
+
+def next_run(sport, kick, now, start=None):
+    """'Mon about 5:45 PM ET': the first check on the page before kickoff and after `start`, or ''."""
+    if sport in LEAN:       # game day: from 2 PM, or 5 hours before an earlier game; runs are up to 2 hours apart
+        lo = min(kick.normalize() + pd.Timedelta(hours=14.5), kick - pd.Timedelta(hours=4.75)).ceil('30min')
+        lo = max(lo, kick.normalize() + pd.Timedelta(hours=7.5))
+        hi = min(lo + pd.Timedelta(hours=2), kick)
+        if hi <= now:
+            return 'any time now, before the game starts'
+        (day, a), (_, b) = _clock(lo, now), _clock(hi, now)
+        return f'{day} between {a} and {b} ET'
+    start = max(now, start) if start is not None else now
+    for i in range(0, 45):
+        d = start.normalize() + pd.DateOffset(days=i)
+        if d > kick:
+            return ''
+        if sport == 'cfb' and d.day in CFB_SKIP:
+            continue
+        for h, m in RUNS.get(sport, {}).get(d.weekday(), []):
+            t = d + pd.DateOffset(hours=h, minutes=m)
+            if start < t < kick:
+                return '{} about {} ET'.format(*_clock(t, now))
+    return ''
+
+
+def check_text(sport, gid, kick, teams, start=None, has_line=True):
+    """
+    'First check: Mon between 2:30 PM and 4:30 PM ET' or 'Checked Mon 10:36 AM ET: no big news. Next check: ...' for an
+    upcoming game. teams: (key, name) pairs. start: research doesn't begin before this (a bowl: 7 days out).
+    """
+    now = pd.Timestamp.now(tz=ET)
+    kick = pd.Timestamp(kick) if kick is not None else pd.NaT
+    if sport not in RUNS and sport not in LEAN or pd.isna(kick):
+        return ''
+    kick = kick.tz_localize(ET) if kick.tzinfo is None else kick.tz_convert(ET)
+    if kick <= now:
+        return ''
+    n, t = (notes(sport).get('games') or {}).get(str(gid)) or {}, notes(sport).get('teams') or {}
+    rows = [t.get(k) or t.get(nm) or {} for k, nm in teams]
+    fresh = kick - pd.Timedelta(hours=40 if sport == 'cbb' else 24 * 7)      # an older check was for the team's last game
+    if sport in LEAN:
+        rows = [x for x, (k, nm) in zip(rows, teams) if _tonight(sport, gid, k, nm)]
+    stamps = []
+    for x in [n] + rows:
+        try:
+            c = pd.Timestamp(x.get('checked'))
+            c = c.tz_localize(ET) if c.tzinfo is None else c.tz_convert(ET)
+            if not pd.isna(c) and c >= (fresh if start is None else start):
+                stamps.append(min(c, now))
+        except (ValueError, TypeError, AttributeError):
+            continue
+    if not has_line and sport not in LEAN and start is None:      # needs a line first: usually up by game day
+        start = kick.normalize()
+    if not stamps:
+        nxt = next_run(sport, kick, now, start)
+        return f'First check: {nxt}.' if nxt else '' if has_line else 'First check: once a betting line is posted.'
+    watch = any(x.get('watch') for x in rows)
+    more = watch or bool(n.get('verdict') or n.get('swings'))
+    nxt = '' if sport in LEAN else next_run(sport, kick, now, start)
+    nxt = nxt or ('in the last 2 hours before the game' if more and kick - now > pd.Timedelta(hours=2) else '')
+    news = ('' if n.get('verdict') else ': team news is in Full details' if watch or sport in LEAN else ': no big news')
+    return f"Checked {'{} {} ET'.format(*_clock(max(stamps), now))}{news}." + (f' Next check: {nxt}.' if nxt else '')
 
 
 VERDICT_LABEL = {'explained': 'Explained', 'partly': 'Partly', 'unexplained': 'Unexplained'}
@@ -852,7 +967,7 @@ def _goalie_change(team, x):
     last = lambda n: n.lower().split()[-1]
     if not g or not who or last(g) == last(who):
         return ''
-    return f"{who} in goal ({x.get('goalie_status') or 'expected'}); {g} has played most"
+    return f"{who} is in goal ({x.get('goalie_status') or 'expected'}) instead of {g}, who has played most"
 
 
 def not_in_line(sport, gid, names):
@@ -867,7 +982,7 @@ def not_in_line(sport, gid, names):
     for t in ids[1:3] if sport in LEAN and len(ids) == 3 else []:
         name = names.get(t, t)
         x, f, bits = _tonight(sport, gid, t, name), _pf(sport, t), []
-        for k, w in (('out', 'out, ≈{:g} pts'), ('back', 'back, ≈{:g} pts'), ('maybe', 'questionable, ≈{:g} pts if he sits')):
+        for k, w in (('out', 'out, worth about {:g} points'), ('back', 'back, worth about {:g} points'), ('maybe', 'questionable, worth about {:g} points if he sits')):
             bits += [f"{p['player']} ({w.format(p['pts'])})" for p in f.get(k) or [] if p['pts'] >= NEW_PTS]
         if sport == 'nhl':
             bits += [b for b in (_goalie_change(t, x), 'second game in two nights' if f.get('played_yesterday') and _today_game(gid) else '') if b]
@@ -876,18 +991,21 @@ def not_in_line(sport, gid, names):
             bits.append(new)
         if bits:
             out.append(f'{name}: {", ".join(bits)}')
-    return f'Our line may not include: {". ".join(out)}.' if out else ''
+    return plain(f'Our line may not include this news. {". ".join(out)}.') if out else ''
 
 
-def blurb(sport, gid, ours, market, completed=False, names={}):
+def blurb(sport, gid, ours, market, completed=False, names={}, kick=None, teams=()):
     """
     The Research Assistant's one-line answer for the front of a pop-up game card (Dylan, 2026-11-30): verdict and why.
     Shown when the game has a researched note, or 'Not researched yet' when the gap is GAP_MIN+ and nothing is in yet.
-    The full block (numbers, sources, last verified) stays in the card's Full details.
+    The full block (numbers, sources, last checked) stays in the card's Full details.
+    kick + teams ((key, name) pairs): adds when the game was or will be checked, in its own line (.gwhen).
     """
     if completed or ours is None or ours != ours:
         return ''
     n = (notes(sport).get('games') or {}).get(str(gid)) or {}
+    when = check_text(sport, gid, kick, teams, has_line=market is not None and market == market) if teams else ''
+    when = f'<div class="gwhen"><b>Research:</b> {theme.esc(when)}</div>' if when else ''
     v = n.get('verdict')
     why = ''
     for cand in (n.get('why'), n.get('summary'), *[r.get('text') for r in (n.get('reasons') or [])]):
@@ -900,11 +1018,10 @@ def blurb(sport, gid, ours, market, completed=False, names={}):
     if not (v in VERDICT_LABEL and why):
         known = not_in_line(sport, gid, names)
         if not big:
-            return f'<div class="gra"><div class="grh">{theme.k("Research Assistant")}</div>{theme.esc(known)}</div>' if known else ''
-        why = ('Not researched yet: the Research Assistant looks into gaps like this on game day.'
-               + (f' {known}' if known else '') if sport in LEAN else
-               'Not researched yet: our line is well off the market; the Research Assistant checks it on its next run.')
-    return (f'<div class="gra"><div class="grh">{theme.k("Research Assistant")}</div>{theme.esc(why)}</div>')
+            return (f'<div class="gra"><div class="grh">{theme.k("Research Assistant")}</div>{theme.esc(known)}</div>' if known else '') + when
+        why = ('Not researched yet. Our line and the market are far apart here, and the Research Assistant will look into why.'
+               + (f' {known}' if known else ''))
+    return (f'<div class="gra"><div class="grh">{theme.k("Research Assistant")}</div>{theme.esc(why)}</div>' + when)
 
 
 QB_SPORTS = {'nfl', 'cfb'}
@@ -944,8 +1061,8 @@ def partly(sport, gid):
 def _vs(gap, name, sport=None):
     """'3.0 pts higher on Vikings than the market' (gap = our line minus the market's, from this team's side)."""
     if abs(gap) < 0.5 * ONE.get(sport, 1.0):
-        return f'in line with the market on {name}'
-    return f'{abs(gap):.{DIGITS.get(sport, 1)}f} {_u(sport)} {"higher" if gap > 0 else "lower"} on {name} than the market'
+        return f'rated {name} about the same as the market did'
+    return f'rated {name} about {abs(gap):.{DIGITS.get(sport, 1)}f} {long_u(sport)} {"better" if gap > 0 else "worse"} than the market did'
 
 
 VERDICT_TEXT = {'explained': 'Explained', 'partly': 'Partly explained', 'unexplained': 'Unexplained'}
@@ -964,8 +1081,8 @@ def when_text(iso):
         return str(iso or '')[:10]
 
 
-DIR_TEXT = {'too_low': 'our rating may be too LOW', 'too_high': 'our rating may be too HIGH',
-            'unclear': 'could move our rating either way'}
+DIR_TEXT = {'too_low': 'may be better than our rating says', 'too_high': 'may be worse than our rating says',
+            'unclear': 'may be different from what our rating says'}
 
 
 def watch_bits(sport, team, name):
@@ -976,7 +1093,7 @@ def watch_bits(sport, team, name):
         src = (f' <a href="{theme.esc(it["url"])}" target="_blank" rel="noopener">{theme.esc(it.get("source") or "source")}</a>'
                if it.get('url') else '')
         d = DIR_TEXT.get(it.get('direction'), '')
-        out.append(f'· <b>{theme.esc(name)}</b>{" — " + theme.esc(d) if d else ""}: {theme.esc(it.get("text", ""))}{src}')
+        out.append(f'· <b>{theme.esc(name)}{" " + theme.esc(d) if d else ""}:</b> {theme.esc(plain(it.get("text", "")))}{src}')
     return out
 
 
@@ -988,7 +1105,7 @@ def tonight_bits(sport, gid, teams):
         if x.get('text'):
             src = (f' <a href="{theme.esc(x["url"])}" target="_blank" rel="noopener">{theme.esc(x.get("source") or "source")}</a>'
                    if x.get('url') else '')
-            out.append(f'· <b>{theme.esc(name)}</b>: {theme.esc(x["text"])}{src}')
+            out.append(f'· <b>{theme.esc(name)}</b>: {theme.esc(plain(x["text"]))}{src}')
     return out
 
 
@@ -1030,15 +1147,15 @@ def pinnacle_text(sport, pf, home_name=None, away_name=None):
         return ''
     mv = pf['spread_move']
     if not mv:
-        return 'Pinnacle: no move since first seen' if pf['first'].get('seen') != pf['now'].get('as_of') else ''
-    side = (('toward' if pf['toward_us'] else 'away from') + ' our number') if sport in LEAN and 'toward_us' in pf else 'toward us' if pf.get('toward_us') else 'away from us' if 'toward_us' in pf else (
+        return 'Pinnacle (a major sportsbook) has not moved its line' if pf['first'].get('seen') != pf['now'].get('as_of') else ''
+    side = (('toward' if pf['toward_us'] else 'away from') + ' our number') if sport in LEAN and 'toward_us' in pf else 'toward our number' if pf.get('toward_us') else 'away from our number' if 'toward_us' in pf else (
         f'toward {home_name if mv > 0 else away_name}' if home_name else '')
     when = ''
     ch = [c for c in pf.get('changes') or [] if 'spread_home' in c]
     if ch:
         a, b = ch[-1]['between']
         when = f' (last move between {oa_when(a)} and {oa_when(b)})' if a and b else ''
-    return f'Pinnacle moved {_num_text(sport, mv)} {side}{when}'.strip()
+    return f'Pinnacle (a major sportsbook) moved its line {_num_text(sport, mv)} {long_u(sport)} {side}{when}'.strip()
 
 
 def oa_when(t):
@@ -1050,7 +1167,7 @@ def oa_when(t):
         return str(t)
 
 
-def numbers_line(sport, num, auto, ours, sharp, home_name, away_name):
+def numbers_line(sport, num, auto, ours, sharp, home_name, away_name, said=False):
     """
     ['<b>Numbers:</b> injuries … · Pinnacle moved … · gap left …'] or []. The research note's own numbers win; the
     build's (auto: {'injury_pts': {name: pts}, 'gap_after': x}) fill in what the note leaves out, so every gap card
@@ -1062,24 +1179,25 @@ def numbers_line(sport, num, auto, ours, sharp, home_name, away_name):
     if inj is None:
         inj = {t: x for t, x in (auto.get('injury_pts') or {}).items() if x} or None
     if isinstance(inj, dict):
-        inj = ', '.join(f'{esc(t)} ≈{_num_text(sport, x)}' for t, x in inj.items() if x)
+        inj = ' and '.join(f'{esc(t)} about {_num_text(sport, x)} {long_u(sport)} weaker' for t, x in inj.items() if x)
     elif inj is not None:
-        inj = f'≈{_num_text(sport, inj)}'
+        inj = f'worth about {_num_text(sport, inj)} {long_u(sport)}'
     if inj:
-        parts.append(f'injuries {inj} {_u(sport)}')
+        parts.append(f'Injuries: {inj}')
     pt = pinnacle_text(sport, pinnacle_facts(sharp, ours), home_name, away_name) if sharp else ''
     if pt:
         parts.append(esc(pt))
     elif num.get('pinnacle'):
-        parts.append(esc(num['pinnacle']))
+        parts.append(esc(plain(num['pinnacle'])).rstrip('.'))
     if num.get('gap_left') is not None:
-        parts.append(f'≈{_num_text(sport, num["gap_left"])} {_u(sport)} unaccounted for')
+        if not said:
+            parts.append(f'Still unexplained: about {_num_text(sport, num["gap_left"])} {long_u(sport)}')
     elif auto.get('gap_after') is not None:
         ga, g0 = auto['gap_after'], auto.get('gap') or 0
         what = 'lineup changes' if sport in LEAN else 'injuries'
-        parts.append(f'{what} more than cover the gap' if ga * g0 < 0 else
-                     f'gap after {what} ≈{_num_text(sport, ga)} {_u(sport)}')
-    return ['<b>Numbers:</b> ' + ' · '.join(parts)] if parts else []
+        parts.append(f'{what.capitalize()} more than explain the difference' if ga * g0 < 0 else
+                     f'Still unexplained after {what}: about {_num_text(sport, ga)} {long_u(sport)}')
+    return ['<b>How it adds up:</b> ' + '. '.join(parts) + '.'] if parts else []
 
 
 def standard_block(sport, n, ours, sharp, home_name, away_name, auto=None):
@@ -1096,7 +1214,7 @@ def standard_block(sport, n, ours, sharp, home_name, away_name, auto=None):
     why = reword(n.get('why') or n.get('summary') or '')
     out = [f'<span class="gverdict {esc(v or "")}">{esc(VERDICT_TEXT.get(v, v or ""))}</span> {esc(why)}']
     num = n.get('numbers') if isinstance(n.get('numbers'), dict) else {}   # one old note had a sentence here
-    out += numbers_line(sport, num, auto, ours, sharp, home_name, away_name)
+    out += numbers_line(sport, num, auto, ours, sharp, home_name, away_name, said='still unexplained' in why)
     srcs, seen = [], set()
     for r in list(n.get('sources') or []) + list(n.get('reasons') or []):
         url = r.get('url')
@@ -1107,9 +1225,9 @@ def standard_block(sport, n, ours, sharp, home_name, away_name, auto=None):
                     + (f' <span class="muted">{esc(str(r["date"])[:10])}</span>' if r.get('date') else ''))
     if srcs:
         out.append('<b>Sources:</b> ' + ' · '.join(srcs[:4]))
-    details = [esc(r.get('text', '')) for r in n.get('reasons') or [] if r.get('text')]
+    details = [esc(plain(r.get('text', ''))) for r in n.get('reasons') or [] if r.get('text')]
     if details:
-        out.append('<details><summary>Details</summary>' + ''.join(f'<div>· {d}</div>' for d in details) + '</details>')
+        out.append('<details><summary>More detail</summary>' + ''.join(f'<div>· {d}</div>' for d in details) + '</details>')
     return out
 
 
@@ -1136,11 +1254,11 @@ def card_row(sport, gid, ours, market, home, away, home_name, away_name, complet
     news = tonight_bits(sport, gid, ((away, away_name), (home, home_name))) if sport in LEAN else []
     bits = ['<span class="gsub">Team news</span>'] + news if news else []
     if watch:
-        bits.append('<span class="gsub">Rating watch</span>')
+        bits.append('<span class="gsub">News our rating may be missing</span>')
         bits += watch
     auto = None
     if big:
-        bits.append('<span class="gsub">Why the market differs</span>')
+        bits.append('<span class="gsub">Why our line and the market disagree</span>')
         hp, ap = injury_points(sport, gid, home, wire_items)[0], injury_points(sport, gid, away, wire_items)[0]
         hn, an = (lineup_net(sport, gid, t, wire_items) for t in (home, away)) if sport in LEAN else (hp, ap)
         auto = {'injury_pts': {home_name: hp, away_name: ap},
@@ -1149,45 +1267,43 @@ def card_row(sport, gid, ours, market, home, away, home_name, away_name, complet
         bits += standard_block(sport, n, ours, sharp, home_name, away_name, auto)
     elif big:
         bits += numbers_line(sport, {}, auto, ours, sharp, home_name, away_name)
-        bits.append('<span class="hint">Not researched yet: the Research Assistant checks gaps like this '
-                    + ('on game day' if sport in LEAN else 'on its next run') + '.</span>')
+        bits.append('<span class="hint">Not researched yet. The front of the card says when the next check is due.</span>')
     changed = changed_bits(sport, ((away, away_name), (home, home_name)), gid) if sport in LEAN else []
     if changed:     # scripted facts on every NBA / NHL card, gap or not
         bits.append('<span class="gsub">What changed lately</span>')
         bits += [f'· {theme.esc(x)}.' for x in changed]
-        bits.append('<span class="hint">From our data feeds. Our line is built from past games, so it may not include these. '
-                    + ('Points are our estimate of the change from each team\'s recent games. An absence with no number is already in those games\' lines, or worth under 0.4 points. ' if sport == 'nba' else '')
-                    + 'A gap is something to explain, not an edge.</span>')
+        bits.append('<span class="hint">Our line is built from past games, so it may not include these changes yet. '
+                    + ('The points are our estimate. A missing player with no number has been out long enough to be counted already, or makes little difference. ' if sport == 'nba' else '')
+                    + 'A difference from the market is something to explain, not a reason to bet.</span>')
     io = if_out_game(sport, gid, home, away, ours, wire_items)
     if io:          # what would move this line (Dylan, 2026-11-30): questionable key players, sized
         names = {home: home_name, away: away_name}
-        bits.append('<span class="gsub">What would move this line</span>')
+        bits.append('<span class="gsub">What could change our line</span>')
         for x in io[:4]:
             pos = f"{x['pos']} " if x.get('pos') else ''
             bits.append(f"· If {theme.esc(pos)}<b>{theme.esc(x['player'])}</b> ({theme.esc(names[x['team']])}, questionable) "
-                        f"sits: ≈{x['pts']:.1f} {_u(sport)} → our line <b>{theme.esc(_line1(home_name, away_name, x['line_if_out']))}</b>")
-        bits.append('<span class="hint">' + ('NFL: the typical market move when a starter at that position is out, '
-                                             'a floor for stars. ' if sport == 'nfl' else 'Our player value. ')
-                    + 'The pre-game check confirms who plays.</span>')
+                        f"sits out, our line would move about {x['pts']:.1f} {long_u(sport)}, to <b>{theme.esc(_line1(home_name, away_name, x['line_if_out']))}</b>")
+        bits.append('<span class="hint">' + ('Based on how much lines usually move when a starter at that position is out; stars can be worth more.'
+                                             if sport == 'nfl' else 'Based on our estimate of what each player is worth.') + '</span>')
     for team, name, g in ((home, home_name, gap), (away, away_name, -gap)):
         h = history(sport, team, g)
         t = history_text(h, name, sport)
         if t:
-            bits.append(f'· {theme.esc(t)} Could be a team the market prices differently.')
+            bits.append(f'· {theme.esc(t)} The market may simply see this team differently.')
         if h and abs(h.get('swing') or 0) >= SWING[sport]:
             why = ((n_any or {}).get('swings') or {}).get(team) or ((n_any or {}).get('swings') or {}).get(name)
-            bits.append(f'· <b>Swing on {theme.esc(name)}:</b> last game we were {theme.esc(_vs(h["last"], name, sport))}; this game '
-                        f'we are {theme.esc(_vs(g, name, sport))}, a {abs(h["swing"]):g}-{_u(sport).rstrip("s")} swing. '
-                        + (f'<b>Why:</b> {theme.esc(why)}' if why else
-                           'Not researched yet; usually a player returning or going out that our ratings do not see yet.'))
+            bits.append(f'· <b>A big change on {theme.esc(name)}:</b> last game we {theme.esc(_vs(h["last"], name, sport))}. This game '
+                        f'we {theme.esc(_vs(g, name, sport).replace("rated", "rate", 1).replace("market did", "market does"))}. '
+                        + (f'<b>Why:</b> {theme.esc(plain(why))}' if why else
+                           'Not researched yet. The usual reason is a player who just returned or just got hurt.'))
     if not bits:
         return ''
     if sport in LEAN and not (n_any or {}).get('verdict') and not news and not watch:      # only scripted facts: nobody has researched this game
         return (f'<div class="lmove gapwhy">{theme.k("Research Assistant")}' + ''.join(f'<div>{b}</div>' for b in bits) + '</div>')
     gen = last_verified(sport, gid, (home, home_name), (away, away_name))
-    bits.append(f'<span class="hint">{"Last verified " + theme.esc(when_text(gen)) if gen else "Not researched yet"}. '
-                f'AI-assisted research from the linked sources: check them before relying on it. '
-                f'Research only: our line is not changed.</span>')
+    bits.append(f'<span class="hint">{"Last checked " + theme.esc(when_text(gen)) if gen else "Not researched yet"}. '
+                f'Written with AI from the linked sources, so check them before relying on it. '
+                f'This news does not change our line.</span>')
     return (f'<div class="lmove gapwhy">{theme.k("Research Assistant")}'
             + ''.join(f'<div>{b}</div>' for b in bits) + '</div>')
 

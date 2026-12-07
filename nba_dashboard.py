@@ -249,7 +249,8 @@ def generate_html(power, metrics, days, info):
                                 short.get(g['home'], g['home']), short.get(g['away'], g['away']), bool(g['score']),
                                 sharp=info['sharp'].get(frozenset((g['home'], g['away']))) if g['market'] == g['market'] else None)
                     + line_html + move)
-            blurb = gr.blurb('nba', g['game_id'], margin, g['market'], bool(g['score']), names=short)
+            blurb = gr.blurb('nba', g['game_id'], margin, g['market'], bool(g['score']), names=short, kick=g['kick'],
+                             teams=tuple((t, short.get(t, t)) for t in (g['away'], g['home'])))
             tot = info['sharp'].get(frozenset((g['home'], g['away'])), {}).get('now', (None, None))[1] if g['cold'] else None
             coldl = sy.nba_cold_over(info['cold3'], g['home'], g['away'], bool(g['score']), tot) if g['cold'] else []
             move += sy.tag_html(coldl, theme.esc, k=theme.k)          # tracking only, not on Best spots

@@ -356,7 +356,14 @@ def bowl_season():
     """The last regular week's number once bowl season is on (from 6 PM ET on the Sunday after the conference title games, once
     the bowls are announced and only Army-Navy is left, through the title game), else None. The page then shows that week AND every bowl as one list:
     CFBD's calendar moves to 'postseason' on the morning of Army-Navy, which would drop the game on game day."""
-    cal = vm.cfbd_get('/calendar', params={'year': YEAR}) or []
+    import time
+    for wait in (0, 10, 20):     # a timeout here once built the page with Army-Navy only, no bowls (2026-12-07 test)
+        time.sleep(wait)
+        cal = vm.cfbd_get('/calendar', params={'year': YEAR}) or []
+        if cal:
+            break
+    else:
+        raise RuntimeError('CFBD calendar unavailable: keeping the last good page')
     reg = [w for w in cal if w.get('seasonType', 'regular') == 'regular']
     if not reg or len(reg) == len(cal):
         return None
@@ -392,8 +399,9 @@ def bowl_news_row(r, wire_data):
         note = teams.get(t) or {}
         items = ((wire_data.get('items') or {}).get(t) or []) if wire_data.get('mode') == 'curated' else []
         for it in list(items) + list(note.get('watch') or []):
-            txt = ' '.join(str(it.get('text') or '').split())
-            if not wire.BOWL_NEWS.search(txt) or (it.get('url') or txt) in seen:
+            raw = ' '.join(str(it.get('text') or '').split())
+            txt = gr.plain(raw)
+            if not wire.BOWL_NEWS.search(raw) or (it.get('url') or txt) in seen:
                 continue
             seen.add(it.get('url') or txt)
             src = (f' <a href="{theme.esc(it["url"])}" target="_blank" rel="noopener">{theme.esc(it.get("source") or "source")}</a>'
@@ -407,9 +415,9 @@ def bowl_news_row(r, wire_data):
             checked.append(False)
     if not out:
         out = ['No opt-out, transfer portal or coaching news found.' if all(checked) else
-               'Opt-outs, transfers and coaching changes are checked in the week before the game.']
-    elif not all(checked):
-        out.append('<span class="hint">Checked again in the week before the game.</span>')
+               'Opt-outs, transfers and coaching changes are not checked yet.']
+    if r.kick is not None and not pd.isna(r.kick):
+        out.append(f'<div class="hint">{theme.esc(gr.check_text("cfb", r.game_id, r.kick, ((r.away, r.away), (r.home, r.home)), start=r.kick - BOWL_WINDOW))}</div>')
     return f'<div class="lmove bowlnews">{theme.k("Bowl news")}{"".join(out)}</div>'
 
 
@@ -999,13 +1007,12 @@ def generate_html(p4, vals, sched, week, season_type, info):
         qb_html, qb_flag = ('', False) if r.completed else qb_row(r, qbs, info['wire'])
         move += qb_html
         facts = (qb_html if qb_flag else '') + line_html + odds_html
-        blurb = gr.blurb('cfb', r.game_id, r.margin, mkt_margin, bool(r.completed))
+        blurb = gr.blurb('cfb', r.game_id, r.margin, mkt_margin, bool(r.completed), kick=r.kick,
+                         teams=() if bowl else ((r.away, r.away), (r.home, r.home)))     # a bowl's check times are in its Bowl news
         if bowl:
             move += conf_adj_row(r, info['conf_raw'])
             if not r.completed:
                 facts = bowl_news_row(r, info['wire']) + facts
-                if not soon(r.kick):
-                    move, blurb = (x.replace('on its next run', 'in the week before kickoff') for x in (move, blurb))
         if r.home in prof and r.away in prof:
             panels[r.game_id] = mu.panel(r.away, r.home, str, prof, MU_CATS, MU_STYLES, info['mu_games'], when,
                                          ex.line_text(r.home, r.away, pm) if not pd.isna(pm) else '')
@@ -1249,6 +1256,8 @@ def main():
             import time
             time.sleep(10)
             post = build_schedule(1, 'postseason', fbs_names, power, fcs, metrics, model)
+        if post.empty:
+            raise RuntimeError('CFBD sent no bowl games: keeping the last good page')
         print(f'  Bowl season: {len(post)} bowls with both teams set, {len(sched)} Week {week} games.')
         sched = pd.concat([d for d in (sched, post) if not d.empty] or [sched], ignore_index=True)
         if not sched.empty:

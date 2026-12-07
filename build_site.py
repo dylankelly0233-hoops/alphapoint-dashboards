@@ -216,7 +216,7 @@ GUIDE_STEPS = [
      'Games tab · Edge'),
     ('Read the Research Assistant',
      "It looks for the reason our number and the market disagree: injuries, a quarterback change, recent form. If the news "
-     "explains the gap, our number is probably missing something.",
+     "explains the difference, our number is probably missing something. Each card says when the next check is due.",
      'Game card · Research Assistant'),
     ('Check the confidence',
      "The Confidence row says whether the ratings behind our line agree. High means they do, so the number is on firm "
@@ -621,10 +621,10 @@ def featured_games():
             for tk, tn in ((f.get('away_key'), s['away']), (f.get('home_key'), s['home'])):
                 w = ((gr.notes(key).get('teams') or {}).get(tk) or {}).get('watch') or []
                 if w and len(know) < 2:
-                    know.append(f'<b>{theme.esc(tn)}:</b> {theme.esc(w[0].get("text", ""))}')
+                    know.append(f'<b>{theme.esc(tn)}:</b> {theme.esc(gr.plain(w[0].get("text", "")))}')
             gn = (gr.notes(key).get('games') or {}).get(str(s.get('gid'))) or {}
             if (gn.get('why') or gn.get('summary')) and len(know) < 2:
-                know.append(f'<b>Why the market differs:</b> {theme.esc(gn.get("why") or gn["summary"])}')
+                know.append(f'<b>Why our line and the market disagree:</b> {theme.esc(gr.reword(gn.get("why") or gn["summary"]))}')
             for x in s.get('systems') or []:
                 if not x.get('tracking'):
                     know.append(f'<li class="fstrat"><b>{theme.esc(sy.NAMES.get(x.get("key"), "Strategy"))}:</b> {theme.esc(x.get("pick", ""))}</li>')
