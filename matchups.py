@@ -280,12 +280,47 @@ def cover_log_box(box, spreads):
 
 
 # ==========================================
+# HOCKEY
+# ==========================================
+# Our licensed feed has no power play or shot-type stats, so these are chances, goals and goaltending.
+HOCKEY_CATS = [
+    Cat('xg', '5-on-5 chances', 'off_xg', 'def_xg', 'chance creation', 'chance prevention'),
+    Cat('goals', 'Goals, season', 'off_g', 'def_g', 'scoring', 'goal prevention'),
+    Cat('last', 'Goals, last 10', 'off_g10', 'def_g10', 'recent scoring', 'recent goal prevention'),
+    Cat('goalie', 'Scoring vs goalies', 'off_g', 'def_gk', 'scoring', 'goaltending'),
+]
+
+
+def hockey_units(res, xg, baseline, min_games=10):
+    """
+    Per team, per game: expected goals at 5-on-5 (xg: pro_feeds.nhl_teams), goals this season and over the last 10 games
+    (res: pro_feeds.nhl_scores; the extra goal a shootout winner is given is left out), and the usual goalies' goals
+    saved above expected (baseline; def_gk is its negative, so higher = easier to score on).
+    """
+    r = res.copy()
+    so = r['end'] == 'SO'
+    r.loc[so & (r['home_goals'] > r['away_goals']), 'home_goals'] -= 1
+    r.loc[so & (r['away_goals'] > res['home_goals']), 'away_goals'] -= 1
+    cols = ['date', 'team', 'gf', 'ga']
+    g = pd.concat([r[['date', 'home', 'home_goals', 'away_goals']].set_axis(cols, axis=1),
+                   r[['date', 'away', 'away_goals', 'home_goals']].set_axis(cols, axis=1)]).sort_values('date')
+    by, last = g.groupby('team')[['gf', 'ga']], g.groupby('team').tail(10).groupby('team')[['gf', 'ga']].mean()
+    u = by.mean().rename(columns={'gf': 'off_g', 'ga': 'def_g'})
+    u['off_g10'], u['def_g10'] = last['gf'], last['ga']
+    x = xg.set_index('abbr')
+    u['off_xg'], u['def_xg'] = x['xgf_raw'] / x['gp'], x['xga_raw'] / x['gp']
+    u['def_gk'] = [-baseline[t] if t in baseline else float('nan') for t in u.index]
+    return u[by.size() >= min_games]
+
+
+# ==========================================
 # HTML
 # ==========================================
-def panel(away, home, name, prof, cats, styles, games_by_team, when='', our_line='', extra='', head=True):
+def panel(away, home, name, prof, cats, styles, games_by_team, when='', our_line='', extra='', head=True,
+          ball='ball'):
     """
     The full matchup panel for one game (rendered into a hidden <template>). name(team) → display name.
-    extra: optional line under the scoreboard (basketball's pace line).
+    extra: optional line under the scoreboard (basketball's pace line). No styles = no style trends section (hockey).
     """
     a, h = name(away), name(home)
     sides = {away: ('mg-away', a), home: ('mg-home', h)}
@@ -310,8 +345,8 @@ def panel(away, home, name, prof, cats, styles, games_by_team, when='', our_line
     for (off_t, def_t), rows in pairs.items():
         for c, op, dw, s, orank, drank in rows:
             by_cat[c.key][off_t] = (s, orank, drank, def_t)
-    cells = (f'<div class="mg-h"></div><div class="mg-h">{theme.esc(a)} {_verb(a)} the ball</div>'
-             f'<div class="mg-h">{theme.esc(h)} {_verb(h)} the ball</div>')
+    cells = (f'<div class="mg-h"></div><div class="mg-h">{theme.esc(a)} {_verb(a)} the {ball}</div>'
+             f'<div class="mg-h">{theme.esc(h)} {_verb(h)} the {ball}</div>')
     for c in cats:
         cells += f'<div class="mg-l">{theme.esc(c.label)}</div>'
         for off_t in (away, home):
@@ -351,7 +386,7 @@ def panel(away, home, name, prof, cats, styles, games_by_team, when='', our_line
             f'in that category). Colors '
             f'follow the team with the edge: {theme.esc(a)} <i class="mg-key mg-away"></i> · {theme.esc(h)} '
             f'<i class="mg-key mg-home"></i>; darker = bigger edge.</p>'
-            f'<section class="mu-card"><h3>Style trends · vs opponents like this one</h3>{trends}</section>'
+            + (f'<section class="mu-card"><h3>Style trends · vs opponents like this one</h3>{trends}</section>' if styles else '') +
             f'<p class="mu-note">Season stats, not adjusted for opponents. Matchups are research context: they don\'t '
             f'change our projected line.</p>')
 

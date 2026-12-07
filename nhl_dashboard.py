@@ -10,11 +10,12 @@ Dylan Kelly
   4. Games          — our win probability and fair moneyline, Pinnacle's no-vig moneyline, the gap, and our number
                       with each of a team's two usual goalies
 Data: The Odds API (schedule, Pinnacle), PuckAPI (scores, expected goals, goalies). No ESPN or MoneyPuck since 2026-12-06,
-and no Injury Wire: the Research Assistant covers the injuries behind big gaps.
+and no Injury Wire: the Research Assistant's game-day notes fill the card's Injury check row.
 """
 
 import json
 import os
+import re
 from datetime import datetime
 
 import numpy as np
@@ -26,6 +27,7 @@ import featured as fx
 import gap_research as gr
 import markets as mk
 import market_rating as mr
+import matchups as mu
 import pro_facts
 import pro_feeds as pf
 import nhl_model as m
@@ -128,6 +130,44 @@ def _goalie_row(g, short):
         if opts:
             bits.append(f'{theme.esc(short(g[ha]))} ' + ', '.join(f'<b>{_pct(p)}</b> with {theme.esc(n)}' for n, p in opts))
     return f'<div class="lmove">{theme.k("Goalies")}{" · ".join(bits)}</div>' if bits else ''
+
+
+GOALIE_TALK = re.compile(r'\b(starter|starting|starts?|in goal|in net|not yet confirmed|confirmed)\b', re.I)
+HURT        = re.compile(r'\b(out|injur\w*|day-to-day|questionable|doubtful|returns?|back from)\b', re.I)
+
+
+def injury_text(x):
+    """
+    The injuries in a team's researched game-day note: its 'injuries' field, or for notes without one, the sentences of
+    'text' that aren't about who starts in goal. '' = the note doesn't cover injuries.
+    """
+    if x.get('injuries'):
+        return str(x['injuries']).strip()
+    bits = [b.strip(' .;') for b in re.split(r'(?<=[.;])\s+', str(x.get('text') or ''))]
+    bits = [b[0].upper() + b[1:] for b in bits if b and (HURT.search(b) or not GOALIE_TALK.search(b))]
+    return '. '.join(bits) + '.' if bits else ''
+
+
+def _injury_row(g, short):
+    """
+    Card front (Dylan, 2026-12-06: every sport's card at the NFL level). We have no licensed NHL injury feed, so this is
+    the Research Assistant's game-day check, with its time (sources are on its Team news). No row until one of the teams has been checked.
+    """
+    if g['score']:
+        return ''
+    lines, known, stamps = '', 0, []
+    for t in (g['away'], g['home']):
+        x = gr._tonight('nhl', g['game_id'], t, short(t))
+        txt = injury_text(x)
+        known += bool(txt)
+        if txt:
+            stamps.append(str((gr.notes('nhl')['teams'].get(t) or gr.notes('nhl')['teams'].get(short(t)) or {}).get('checked') or ''))
+        lines += f'<span class="inj"><b>{theme.esc(short(t))}:</b> {theme.esc(txt or "not checked yet")}</span>'
+    if not known:
+        return ''
+    when = min([s for s in stamps if s], default='')           # the older of the two checks
+    return (f'<div class="lmove injrow">{theme.k("Injury check")}<span class="injlist">{lines}</span>'
+            + (f'<span class="hint injasof">Checked {theme.esc(gr.when_text(when))}</span>' if when else '') + '</div>')
 
 
 def _move_row(g, short):
@@ -251,7 +291,8 @@ def generate_html(power, metrics, days, info):
             + theme.table('goalie-table', [('Goalie', 'l'), ('Team', 'l'), ('Starts', ''), ('GSAx / game', '')], g_rows))
 
     # --- Games tab ---
-    sections, spots, features, plog, texts = '', [], [], [], {}
+    sections, spots, features, plog, texts, panels = '', [], [], [], {}, {}
+    mprof = info['mu_prof']
     sigs = {t: (signal(t), comp.get(t)) for t in comp}
     for day, games in days:
         cards = ''
@@ -267,18 +308,22 @@ def generate_html(power, metrics, days, info):
             hfa_g = 0.0 if g['neutral'] else HFA_GOALS
             why = ex.why_row([('Ratings', g['margin'] - hfa_g), ('Home ice', hfa_g)], g['margin'], np.nan, g['home'], g['away'],
                              short, unit=' goals', digits=2)
-            line_html, goalie_html = _move_row(g, short), _goalie_row(g, short)
+            line_html, goalie_html, inj_html = _move_row(g, short), _goalie_row(g, short), _injury_row(g, short)
+            has_mu, mu_html = g['home'] in mprof and g['away'] in mprof, ''
+            if has_mu:
+                mu_html = mu.card_row(g['game_id'], mu.headline(mprof, mu.HOCKEY_CATS, g['away'], g['home'], short))
+                panels[g['game_id']] = mu.panel(g['away'], g['home'], short, mprof, mu.HOCKEY_CATS, [], {}, _when(g), ball='puck')
             # Pop-up card (same as NFL / CFB / CBB): Research Assistant, line and goalies first, the rest under Full details
             move = (gr.card_row('nhl', g['game_id'], g['margin'], g['mkt_margin'], g['home'], g['away'],
                                 short(g['home']), short(g['away']), bool(g['score']))
-                    + line_html + goalie_html + why)
+                    + inj_html + line_html + goalie_html + mu_html + why)
             blurb = gr.blurb('nhl', g['game_id'], g['margin'], g['mkt_margin'], bool(g['score']), names=short_map)
             texts[g['game_id']] = (proj, mkt)
             side = lambda t: {'name': full.get(t, t), 'logo': logo(t), 'rating': info['rating'].get(t, np.nan), 'sd': sd,
                               'key': t, 'signal': pill(t), 'color': color.get(t, ''), 'fmt': G2}
             card = theme.game_card(mr.when(g), 'Neutral site' if g['neutral'] else '',
                                    side(g['away']), side(g['home']), proj, mkt, g['score'], mr.gap_html('nhl', _gap(g)), move=move, edge_label='Gap',
-                                   gid=g['game_id'], popup=True, blurb=blurb, facts=line_html + goalie_html)
+                                   gid=g['game_id'], popup=True, blurb=blurb, facts=inj_html + line_html + goalie_html)
             cards += card
             reasons = info['featured'].get(g['game_id'])
             if reasons:
@@ -287,7 +332,8 @@ def generate_html(power, metrics, days, info):
                      'preview_html': mr.preview('nhl', short(g['away']), short(g['home']), proj, mkt, _gap(g), [
                          'Check before the game: the starting goalies and the morning injury news.']),
                      'signals': {short(t): sigs[t] for t in (g['away'], g['home']) if t in sigs}}
-                features.append(fx.card(d, card, '', fx.notes(d)))
+                grid = mu.panel(g['away'], g['home'], short, mprof, mu.HOCKEY_CATS, [], {}, head=False, ball='puck') if has_mu else ''
+                features.append(fx.card(d, card, grid, fx.notes(d)))
             if not g['started']:
                 news = bool(g['p_open'] and g['p_mkt'] and abs(100 * (g['p_mkt'] - g['p_open'])) >= NEWS_PCT)
                 plog.append({'game_id': g['game_id'], 'kickoff': g['kick'], 'home': g['home'], 'away': g['away'],
@@ -321,7 +367,9 @@ def generate_html(power, metrics, days, info):
             f'{mr.GAP_STRONG["nhl"]:g}% or more are highlighted. <b>Goalies</b> shows our number with each of a team\'s two '
             f'most-used goalies, because starters are often not known until game day. A goalie who has not played in '
             f'{GOALIE_AWAY_DAYS} days is left out. A market move of {NEWS_PCT:g}% or more is flagged: it usually means a '
-            f'goalie change or injury news.'))
+            f'goalie change or injury news. <b>Injury check</b> is our Research Assistant\'s game-day look at the injury news: '
+            f'we have no live NHL injury feed, so check again close to the game. <b>Matchup</b> compares each team\'s '
+            f'chances, goals and goaltending with the team it faces.'))
 
     # --- Team pages ---
     trend = ex.series(hist)
@@ -342,7 +390,7 @@ def generate_html(power, metrics, days, info):
               ('value', 'Value Metrics', value_html), ('games', 'Games', games_html)],
         footer='AlphaPoint Sports · Data: The Odds API, PuckAPI · '
                'Not financial or gambling advice',
-        extra=ex.team_modal(teams))
+        extra=ex.team_modal(teams) + mu.templates(panels))
     theme.write_outputs(page, HTML_OUTPUT, SHARE_OUTPUT, 'NHL_NO_BROWSER')
 
 
@@ -387,6 +435,8 @@ def main():
             f = firsts.get(g['game_id'])
             g['opened'] = np.nan if f is None else float(m.margin_from_prob(float(f) / 100, TOTAL))
             project(g, rating, goalies, baseline)
+    units = mu.hockey_units(res, xg, baseline)
+    print(f'  Matchups: {len(units)} teams, {int(units.isna().any(axis=1).sum())} with a stat missing')
     print(f'  {sum(len(g) for _, g in days)} games over {len(days)} days, {sum(g["market"] == g["market"] for _, gs in days for g in gs)} with a line; '
           f'{sum(len(g["swing"]) for _, gs in days for g in gs)} teams with two goalies to compare')
     json.dump({'sport': 'nhl', 'games': [], 'teams': {}}, open('injury_candidates_nhl.json', 'w'))      # the research run expects the file
@@ -407,7 +457,8 @@ def main():
     generate_html(power, metrics, days, {
         'history': ex.snapshot_ratings('nhl', rating), 'records': m.records(res), 'results': res, 'rating': rating, 'rank': rk,
         'freshness': [daily('Scores', 'nhl_feed_scores.csv'), daily('Expected goals', 'nhl_feed_teams.csv'), lines_fresh],
-        'baseline': baseline, 'goalies': goalies, 'featured': featured})
+        'baseline': baseline, 'goalies': goalies, 'featured': featured,
+        'mu_prof': mu.profiles(units, mu.HOCKEY_CATS, []) if len(units) else {}})
 
 
 if __name__ == '__main__':

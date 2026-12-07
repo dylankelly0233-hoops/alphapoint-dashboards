@@ -141,6 +141,9 @@ question: **what changed since these teams' last few games?** Keep usage low:
     every `checked` stamp; never guess a time.
   - NHL: also `"goalie": "Jordan Binnington", "goalie_status": "confirmed"` (or `expected`). The build works out whether
     he is the usual starter, so don't call a goalie a backup yourself.
+  - NHL: also `"injuries": "Kane, Bedard and Greene are out; Byram is day-to-day."`: the injuries from `text` alone, no
+    goalie news unless he is hurt (it is the card's Injury check row). Nobody out: "None reported." Leave it out if you
+    found no injury page for the team.
   - NHL injuries need their own page: the goalie page doesn't list them. Every game gets them, late games included.
   - The reader sees `text`: write about the team, never about your search ("not confirmed", "the page I read"). If one
     page has nothing on a team, open another, or use `injury_wire`. A team playing yesterday doesn't tell you which
