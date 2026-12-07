@@ -375,7 +375,7 @@ def generate_html(power, metrics, days, info):
             proj = _side_text(short(g['home']) if p >= 0.5 else short(g['away']), p if p >= 0.5 else 1 - p) if p == p else '—'
             pm = g['p_mkt']
             mkt = (_side_text(short(g['home']) if pm >= 0.5 else short(g['away']), pm if pm >= 0.5 else 1 - pm)
-                   if pm else 'Not posted yet' if not g['score'] else '—')     # same wording as NFL / CFB / CBB
+                   if pm else mr.no_line(g) if not g['score'] else '—')
             hfa_g = 0.0 if g['neutral'] else HFA_GOALS
             why = ex.why_row([('Ratings', g['margin'] - hfa_g), ('Home ice', hfa_g)], g['margin'], np.nan, g['home'], g['away'],
                              short, unit=' goals', digits=2)

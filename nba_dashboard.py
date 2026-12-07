@@ -230,7 +230,7 @@ def generate_html(power, metrics, days, info):
                 margin = pre
             pm = theme.round_half(margin)
             proj = '—' if pd.isna(pm) else _line_text(short[g['home']] if pm >= 0 else short[g['away']], abs(pm))
-            mkt = (('Not posted yet' if not g['score'] else '—') if pd.isna(g['market'])   # same wording as NFL / CFB / CBB
+            mkt = ((mr.no_line(g) if not g['score'] else '—') if pd.isna(g['market'])
                    else _line_text(short[g['home']] if g['market'] >= 0 else short[g['away']], abs(g['market'])))
             side = lambda t, rt: {'name': full.get(t, t), 'logo': logo(t), 'rating': rt, 'sd': sd, 'key': t,
                                   'signal': _pill(comp.get(t), gp.get(t, 0)), 'color': color.get(t, '')}

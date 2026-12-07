@@ -28,9 +28,10 @@ BASE = 'https://api.the-odds-api.com/v4/sports'
 SPORT_KEYS = {'nfl': 'americanfootball_nfl', 'cbb': 'basketball_ncaab', 'cfb': 'americanfootball_ncaaf',
               'nba': 'basketball_nba', 'nhl': 'icehockey_nhl'}
 # NBA / NHL (2026-12-06, market_rating.py): Pinnacle is the market line on their cards. One market each (1 credit), a
-# midday fetch (12:00-1:59 PM ET, before the 2 PM research) and a pre-game one ('early pre' = before a matinee), only
+# morning fetch (10:00-11:59 AM ET, the 10:17 build; Dylan, 2026-12-07: was midday, lines showed up too late) and a pre-game one ('early pre' = before a matinee), only
 # from credits the football and college pre-game fetches don't need. About 130 credits a month for both.
 PRE_ONLY = ('nba', 'nhl')
+PRO_AM_HOUR = 10
 MARKETS = {'nba': 'spreads', 'nhl': 'h2h'}       # everything else: spreads,totals
 # Sports whose fetch also asks for totals today (+1 credit): nba_dashboard adds 'nba' on days with a Cold Snap Over game
 # (Dylan, 2026-12-06), about 15 credits a month.
@@ -105,7 +106,7 @@ def _slot(now, kicks, sport='nfl'):
         started = any(k <= now and k.tz_convert(ET).strftime('%Y-%m-%d') == day for k in kicks)
         if early and not started:
             return day + ' early pre'
-        return day + ' mid' if 12 <= now.hour < 14 else None
+        return day + ' am' if PRO_AM_HOUR <= now.hour < 12 else None
     if 10 <= now.hour < 12:
         return day + ' am'
     if SHOW_BEST and 17 <= now.hour < 19:

@@ -132,6 +132,16 @@ def slate(sport, n_days, scores):
     return [(d, sorted(days[d].values(), key=lambda g: g['kick'])) for d in sorted(days)[:n_days]]
 
 
+def no_line(g):
+    """What an NBA / NHL card says with no market line: when we next check, or that Pinnacle has none yet."""
+    now = pd.Timestamp.now(tz=ET)
+    if g['started']:
+        return 'Not posted yet'
+    if g['kick'].date() > now.date():
+        return f'Updates {g["kick"]:%a} 10:20 AM'
+    return 'Updates 10:20 AM' if now.hour < oa.PRO_AM_HOUR else 'Not posted yet'
+
+
 def when(g):
     """'7:30 PM ET', with '· started' once it is under way (no live scores)."""
     return g['kick'].strftime('%I:%M %p').lstrip('0') + ' ET' + (' · started' if g['started'] and not g['score'] else '')
@@ -272,7 +282,7 @@ def preview(sport, away, home, ours, market, gap, extra=()):
     import dashboard_theme as theme
     out = [f'The {away} visit the {home}. How the market has rated these teams lately makes it {"a pick'em" if ours == "PICK" else ours}.']
     if gap is None or gap != gap:
-        out.append('No line is posted yet.')
+        out.append('We don\'t have a line for this game yet.')
     elif abs(gap) < GAP_STRONG[sport]:
         out.append(f'The current line is {market}, in step with that.')
     else:
