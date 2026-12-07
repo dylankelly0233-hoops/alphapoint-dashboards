@@ -216,7 +216,7 @@ GUIDE_STEPS = [
      'Games tab · Edge'),
     ('Read the Research Assistant',
      "It looks for the reason our number and the market disagree: injuries, a quarterback change, recent form. If the news "
-     "explains the difference, our number is probably missing something. Each card says when the notes arrive.",
+     "explains the difference, our number is probably missing something. Each card says when the notes arrive, or that none are coming.",
      'Game card · Research Assistant'),
     ('Check the confidence',
      "The Confidence row says whether the ratings behind our line agree. High means they do, so the number is on firm "

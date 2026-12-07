@@ -856,7 +856,12 @@ def generate_html(power, metrics, days, info):
                                       bool(g['score']), sharp=(info.get('sharp') or {}).get(frozenset((g['home'], g['away']))),
                                       wire_items=info['wire'].get('items'))
                 blurb = gr.blurb('cbb', g['game_id'], margin, g['market'], bool(g['score']), kick=g['kick'],
-                                 teams=((g['away'], g['away']), (g['home'], g['home'])) if g['game_id'] in ra_scope else ())
+                                 teams=((g['away'], g['away']), (g['home'], g['home'])) if g['game_id'] in ra_scope else (),
+                                 power=bool({g['home'], g['away']} & p4set))
+            if not blurb and not g['score'] and not g.get('tbd') and g['kick'] > pd.Timestamp.now(tz='America/New_York'):
+                blurb = gr.no_notes('We skip games where one team is favored by 20 or more points.' if big else
+                                    'We cover power-conference teams, our top 100 teams and national TV games.'
+                                    if g['game_id'] not in ra_scope else '')
             if not g['score']:
                 move += ex.injury_card_row(info['wire'].get('items') if info['wire'].get('mode') == 'curated' else {},
                                            g['away'], g['home'], sport='cbb')
@@ -929,7 +934,7 @@ def generate_html(power, metrics, days, info):
                                           for t in (p['home'], p['away'])}), info['wire'].get('items'))
     gr.write_candidates('cbb', [{'gid': str(p['game_id']), 'kick': p['kickoff'], 'home': p['home'], 'away': p['away'],
                                  'home_name': p['home'], 'away_name': p['away'], 'ours': p['ours'], 'market': p['market'],
-                                 'opened': p.get('opened'),
+                                 'opened': p.get('opened'), 'power': bool({p['home'], p['away']} & p4set),
                                  'sources': {k: v for k, v in (p.get('sources') or {}).items() if '(shadow)' not in k}}
                                 for p in plog if pd.Timestamp(p['kickoff']) > now and 'lopsided' not in p['flags']
                                 and p['game_id'] in ra_scope],   # Research Assistant coverage: see ra_scope above

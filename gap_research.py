@@ -686,6 +686,8 @@ def write_candidates(sport, games, wire_path=None, wire=None, sharp=None, linele
         if not flag and sport not in WATCH_ALL:
             continue
         rec = {k: g.get(k) for k in ('gid', 'home', 'away', 'home_name', 'away_name', 'weather')}
+        if g.get('power'):          # CBB Power 4 / Big East game: gap_todo.power_missed makes sure it gets looked at
+            rec['power'] = True
         rec.update({'kick': pd.Timestamp(g['kick']).isoformat(), 'ours': _r(sport, o), 'market': m,
                     'opened': g.get('opened'), 'gap': _r(sport, gap), 'gap_flag': bool(flag),
                     'we_like': g['home_name'] if gap > 0 else g['away_name'],
@@ -910,10 +912,11 @@ def next_run(sport, kick, now, start=None):
     return ''
 
 
-def check_text(sport, gid, kick, teams, start=None, has_line=True):
+def check_text(sport, gid, kick, teams, start=None, has_line=True, power=False):
     """
     (waiting?, text) for an upcoming game: (True, 'Research Assistant notes arrive today between 2:30 and 4:30 PM ET.') or
-    (False, 'Updated today 10:36 AM ET: no big news. Next update today about 5:45 PM ET.'); text is '' with nothing to say. teams: (key, name) pairs. start: research doesn't begin before this (a bowl: 7 days out).
+    (False, 'Updated today 10:36 AM ET: no big news. Next update today about 5:45 PM ET.'); text is '' with nothing to say.
+    power: a CBB Power 4 / Big East game, which the catch-up run picks up when the scheduled runs miss it. teams: (key, name) pairs. start: research doesn't begin before this (a bowl: 7 days out).
     """
     now = pd.Timestamp.now(tz=ET)
     kick = pd.Timestamp(kick) if kick is not None else pd.NaT
@@ -940,6 +943,12 @@ def check_text(sport, gid, kick, teams, start=None, has_line=True):
         start = kick.normalize()
     if not stamps:
         nxt = next_run(sport, kick, now, start)
+        if power and kick.hour < 13 and (has_line or kick.date() > now.date()):      # tips off before the day's first run
+            nxt = {'today': 'this morning', 'tomorrow': 'tomorrow morning'}.get(_clock(kick, now)[0], f'{_clock(kick, now)[0]} morning') + ', before the game'
+            if kick.date() == now.date() and kick - now < pd.Timedelta(hours=2):
+                nxt = 'any time now, before the game starts'
+        elif power and has_line and not nxt:
+            nxt = 'any time now, before the game starts'
         nxt = nxt or ('' if has_line else 'once a betting line is posted')
         return True, f'Research Assistant notes {"should " if nxt.startswith("any") else ""}arrive {nxt}.' if nxt else ''
     watch = any(x.get('watch') for x in rows)
@@ -997,7 +1006,12 @@ def not_in_line(sport, gid, names):
     return plain(f'Our line may not include this news. {". ".join(out)}.') if out else ''
 
 
-def blurb(sport, gid, ours, market, completed=False, names={}, kick=None, teams=(), start=None, covers=''):
+def no_notes(why):
+    """Small line on an upcoming card that gets no research, so a blank is never a mystery (Dylan, 2026-12-07)."""
+    return f'<div class="gwhen"><b>No Research Assistant notes for this game.</b> {theme.esc(why)}</div>'
+
+
+def blurb(sport, gid, ours, market, completed=False, names={}, kick=None, teams=(), start=None, covers='', power=False):
     """
     The Research Assistant's one-line answer for the front of a pop-up game card (Dylan, 2026-11-30): verdict and why.
     Shown when the game has a researched note, or 'Not researched yet' when the gap is GAP_MIN+ and nothing is in yet.
@@ -1008,7 +1022,7 @@ def blurb(sport, gid, ours, market, completed=False, names={}, kick=None, teams=
     if completed or ours is None or ours != ours:
         return ''
     n = (notes(sport).get('games') or {}).get(str(gid)) or {}
-    waiting, when = check_text(sport, gid, kick, teams, start, market is not None and market == market) if teams else (False, '')
+    waiting, when = check_text(sport, gid, kick, teams, start, market is not None and market == market, power) if teams else (False, '')
     soon = f'<b>{theme.esc(when)}</b> ' if when and waiting else ''
     when = f'<div class="gwhen"><b>Research Assistant:</b> {theme.esc(when)}</div>' if when and not waiting else ''
     v = n.get('verdict')

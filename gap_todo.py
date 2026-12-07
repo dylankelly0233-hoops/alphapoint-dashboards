@@ -7,7 +7,8 @@ candidates (gap_candidates_{sport}.json, from the hourly build) with the latest 
   gaps    flagged gap games (gap_flag) with no verdict yet, kicking off within the sport's window
   swings  swings_to_explain entries with no sentence yet, same window
   stale   teams playing within STALE_SOON hours when the sport's notes are older than STALE_H hours (their Rating
-          watch needs a fresh look before the game)
+          watch needs a fresh look before the game). CBB: also both teams of a Power 4 / Big East game (candidate
+          'power') the scheduled runs missed (power_missed)
   final   games showing research that start within FINAL_H hours and were not verified inside that window: the
           pre-game check (statuses, inactives, late scratches) every card gets before kickoff
 Windows: football 7 days (lines post a week ahead), basketball 36 hours (lines post the day before).
@@ -31,6 +32,7 @@ LEAN_HOUR, LEAN_H = 14, 5
 LEAN_FINAL_FIRES = True      # an NBA / NHL pre-game re-check may start a run, at the normal spacing (Dylan OK'd 2026-12-06)
 WINDOW_H = {'nfl': 24 * 7, 'cfb': 24 * 7, 'nba': 36, 'cbb': 36, 'nhl': 36, 'epl': 72}
 STALE_H, STALE_SOON = 12, 12
+POWER_H, POWER_FRESH_H = 5, 40       # POWER_FRESH_H: same as gap_research.check_text for CBB
 FINAL_H = 2          # every game showing research is re-verified within its last 2 hours before kickoff
 
 
@@ -60,6 +62,26 @@ def _latest(stamps):
         except (TypeError, ValueError):
             continue
     return best
+
+
+def power_missed(games, teams, notes, now):
+    """
+    CBB (Dylan, 2026-12-07: the bigger games must get notes): teams of a Power 4 / Big East game tipping off within
+    POWER_H hours, when nobody has looked at the game yet. Before noon only for games starting before 1 PM: the 11:40 AM
+    run covers the rest. 20+ point games and games with no line are not candidates, so never here.
+    """
+    out, tz = [], ZoneInfo('America/New_York')
+    for gid, g in games.items():
+        k = _kick(g)
+        if not g.get('power') or k is None or not now < k <= now + timedelta(hours=POWER_H):
+            continue
+        if now.astimezone(tz).hour < 12 and k.astimezone(tz).hour >= 13:
+            continue
+        pair = (g.get('home'), g.get('away'))
+        last = _latest([(notes.get(gid) or {}).get('checked')] + [(teams.get(t) or {}).get('checked') for t in pair])
+        if last is None or last < k - timedelta(hours=POWER_FRESH_H):
+            out += pair
+    return out
 
 
 def todo(sport, cand_dir='.', now=None):
@@ -110,6 +132,8 @@ def todo(sport, cand_dir='.', now=None):
         for g in games.values():
             if upcoming(g, STALE_SOON):
                 stale += [g.get('away'), g.get('home')]
+    if sport == 'cbb':
+        stale += power_missed(games, teams, notes, now)
     if sport in LEAN:                                 # each team once per game day, in the same window as the gaps
         for g in games.values():
             for t, nm in ((g.get('away'), g.get('away_name')), (g.get('home'), g.get('home_name'))) if upcoming(g, win) else ():
@@ -149,7 +173,7 @@ if __name__ == '__main__':
             if t['gaps'] or t['swings'] or t['stale'] or t['final'] or t['audit'] or t['nowhy']:
                 any_ = True
                 print(f"{sp.upper()}: {len(t['gaps'])} gap games to research, {len(t['swings'])} swings to explain, "
-                      f"{len(t['stale'])} teams playing within {STALE_SOON}h with notes older than {STALE_H}h, "
+                      f"{len(t['stale'])} teams playing soon that need a fresh check, "
                       f"{len(t['final'])} games due their pre-game check, {len(t['audit'])} fact-check flags, "
                       f"{len(t['nowhy'])} researched games with no one-line why")
                 for g in t['gaps']:
