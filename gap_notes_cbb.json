@@ -1,6 +1,6 @@
 {
  "sport": "cbb",
- "generated": "2026-12-07T07:19:48-05:00",
+ "generated": "2026-12-07T11:45:00-05:00",
  "teams": {
   "Dayton": {
    "checked": "2026-12-05T10:20:14-05:00",
@@ -839,20 +839,20 @@
   },
   "Indiana": {
    "watch": [],
-   "checked": "2026-12-07T07:19:48-05:00"
+   "checked": "2026-12-07T11:45:00-05:00"
   },
   "Iowa": {
    "watch": [
     {
      "direction": "too_high",
      "since": "2026-12-01",
-     "text": "Centers Trevin Jirak (20.4 minutes a game, ankle) and Drew McKeever (back) are both uncertain for Monday; Jirak left the Dec. 1 win at Purdue and wore a boot afterward.",
-     "source": "Yahoo Sports",
-     "url": "https://sports.yahoo.com/mens-college-basketball/articles/ben-mccollum-previews-iowa-basketballs-165932355.html",
+     "text": "Centers Trevin Jirak (20.4 minutes a game, ankle) and Drew McKeever (back) are both uncertain for Monday; Jirak left the Dec. 1 win at Purdue and no final status was found.",
+     "source": "The Gazette",
+     "url": "https://www.thegazette.com/sports/college/iowa-basketball/iowa-vs-indiana-men-s-basketball-glance-time-tv-game-info-december-7-2026/article_6b255e70-527f-40a1-ab4e-298db36cd8ef.html",
      "date": "2026-12-05"
     }
    ],
-   "checked": "2026-12-07T07:19:48-05:00"
+   "checked": "2026-12-07T11:45:00-05:00"
   },
   "Jacksonville": {
    "watch": [],
@@ -867,8 +867,17 @@
    "checked": "2026-12-06T17:03:01-05:00"
   },
   "Rutgers": {
-   "watch": [],
-   "checked": "2026-12-01T18:30:00-05:00"
+   "checked": "2026-12-07T11:45:00-05:00",
+   "watch": [
+    {
+     "direction": "too_high",
+     "since": "2026-12-04",
+     "text": "Starting center Christian Gurdak (25.1 minutes a game, team's top scorer and rebounder) broke his nose in practice Dec. 4; he plans to play in a mask, evaluated game by game.",
+     "source": "Yahoo Sports",
+     "url": "https://sports.yahoo.com/mens-college-basketball/articles/rutgers-hoops-could-down-key-162917024.html",
+     "date": "2026-12-05"
+    }
+   ]
   },
   "SE Louisiana": {
    "watch": [],
@@ -2737,7 +2746,7 @@
    }
   },
   "401921882": {
-   "checked": "2026-12-06T16:47:10-05:00",
+   "checked": "2026-12-07T11:45:00-05:00",
    "verdict": "partly",
    "why": "Iowa's two centers, Trevin Jirak (ankle) and Drew McKeever (back), are both in doubt, which likely explains part of the difference; ~2.6 pts unaccounted for.",
    "numbers": {
