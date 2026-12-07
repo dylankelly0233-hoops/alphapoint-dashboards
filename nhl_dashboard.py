@@ -202,7 +202,7 @@ def _effect_html(team, txt):
     if old:
         bits.append(f"out {OLD_ABSENCE}+ games, so likely already in the line: {theme.esc(', '.join(old))}")
     named = any(s['abbr'] == team and plain(s['name']).partition(' ')[2] in plain(txt) for s in SKATERS)    # e.g. which Hughes?
-    if not bits and SKATERS and HURT.search(txt) and not named and not re.match(r'no(ne)?', txt, re.I):
+    if not bits and SKATERS and HURT.search(txt) and not named and not re.match(r'no(ne)?\b', txt, re.I):
         bits = ['likely under 1%']
     return f'<span class="hint" style="display:block">Rough effect on win chance: {"; ".join(bits)}</span>' if bits else ''
 
