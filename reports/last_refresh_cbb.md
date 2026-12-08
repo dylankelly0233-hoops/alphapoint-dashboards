@@ -1,5 +1,5 @@
-Date: 2026-12-08 11:41
+Date: 2026-12-08 16:55
 Status: pushed
-Week 20261208; inputs built 2026-12-08 11:19 ET; full Injury Wire run, re-check of the 10:21 notes.
-Injury Wire: 12 items (dropped games already played; Illinois' Ivisic now out vs Minnesota). Web search returned little fresh news; no new official reports found for tonight's games.
-Research Assistant: added Illinois rating watch; existing notes kept (4 flagged gap games: 0 explained, 2 partly, 2 unexplained).
+Week 20261208; inputs built 2026-12-08 16:23 ET; late check after the 11:41 full run; notes were re-done at 16:20 ET by the catch-up run, so this was a re-check.
+Injury Wire: 12 items unchanged (searches for Alabama, Illinois, Michigan State, Duke / Georgia found no new tonight-specific reports; results were old seasons).
+Research Assistant: no changes; existing notes kept (6 flagged gap games; 1 explained, 2 partly, 2 unexplained + 1 other in notes).
