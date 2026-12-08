@@ -1,6 +1,6 @@
 {
  "sport": "cbb",
- "generated": "2026-12-07T22:30:00-05:00",
+ "generated": "2026-12-08T00:35:00-05:00",
  "teams": {
   "Dayton": {
    "checked": "2026-12-05T10:20:14-05:00",
@@ -389,7 +389,7 @@
   },
   "Colorado State": {
    "watch": [],
-   "checked": "2026-12-05T16:50:00-05:00"
+   "checked": "2026-12-08T00:35:00-05:00"
   },
   "Duke": {
    "checked": "2026-12-01T20:19:43-05:00",
@@ -792,15 +792,15 @@
    "checked": "2026-12-03T18:19:53-05:00"
   },
   "Syracuse": {
-   "checked": "2026-12-01T19:21:16-05:00",
+   "checked": "2026-12-08T00:35:00-05:00",
    "watch": [
     {
      "direction": "too_high",
-     "since": "2026-11-25",
-     "text": "Guard Garwey Dual (24.2 mpg) rolled his ankle vs Lafayette, sat out the 74-53 UAlbany win and is a game-time decision at Oklahoma; if he sits, Syracuse is weaker than its recent results.",
-     "source": "Roundtable Sports (Yahoo)",
-     "url": "https://sports.yahoo.com/mens-college-basketball/articles/syracuse-mens-basketball-orange-set-132902054.html",
-     "date": "2026-12-01"
+     "since": "2026-12-01",
+     "text": "Gavin Doty (27 minutes a game) missed the Dec 1 Oklahoma win with a back injury and Garwey Dual left that game with an ankle injury; neither has a confirmed return, so Syracuse may be weaker than its results.",
+     "source": "Daily Orange",
+     "url": "https://dailyorange.com/2026/12/syracuse-mens-basketball-colgate-beat-writers-prediction/",
+     "date": "2026-12-08"
     }
    ]
   },
@@ -1147,6 +1147,14 @@
      "date": "2026-12-07"
     }
    ]
+  },
+  "Colgate": {
+   "watch": [],
+   "checked": "2026-12-08T00:35:00-05:00"
+  },
+  "Queens University": {
+   "watch": [],
+   "checked": "2026-12-08T00:35:00-05:00"
   }
  },
  "games": {
@@ -2866,6 +2874,70 @@
     "61-57",
     "98-92"
    ]
+  },
+  "401909721": {
+   "checked": "2026-12-08T00:35:00-05:00",
+   "verdict": "partly",
+   "why": "Syracuse may again lack starters Gavin Doty (back) and Garwey Dual (ankle), which should make the Orange weaker. Still, about 3 points are unexplained.",
+   "numbers": {
+    "injury_pts": {
+     "Syracuse": 3.5
+    },
+    "gap_left": 3.0
+   },
+   "sources": [
+    {
+     "source": "Daily Orange",
+     "url": "https://dailyorange.com/2026/12/syracuse-mens-basketball-colgate-beat-writers-prediction/",
+     "date": "2026-12-08"
+    },
+    {
+     "source": "Yahoo Sports",
+     "url": "https://sports.yahoo.com/mens-college-basketball/articles/syracuse-mens-basketball-dotys-injury-132112525.html",
+     "date": "2026-12-02"
+    }
+   ],
+   "reasons": [
+    {
+     "text": "Syracuse beat Oklahoma 66-62 without Gavin Doty (27 minutes a game), who hurt his back; no return date was given.",
+     "source": "Yahoo Sports",
+     "url": "https://sports.yahoo.com/mens-college-basketball/articles/syracuse-mens-basketball-dotys-injury-132112525.html",
+     "date": "2026-12-02"
+    },
+    {
+     "text": "Guard Garwey Dual left the Oklahoma game with an ankle injury; the Daily Orange preview does not say if he plays against Colgate.",
+     "source": "Daily Orange",
+     "url": "https://dailyorange.com/2026/12/syracuse-mens-basketball-colgate-beat-writers-prediction/",
+     "date": "2026-12-08"
+    }
+   ]
+  },
+  "401922234": {
+   "checked": "2026-12-08T00:35:00-05:00",
+   "verdict": "unexplained",
+   "why": "We found no injury or lineup news that explains why we rate Colorado State higher. Colorado State's top reported absence is Ghoreishi. About 5 points are still unexplained.",
+   "numbers": {
+    "gap_left": 5.0
+   },
+   "sources": [
+    {
+     "source": "Covers",
+     "url": "https://www.covers.com/sport/basketball/ncaab/matchup/391280",
+     "date": "2026-12-08"
+    }
+   ],
+   "reasons": [
+    {
+     "text": "Covers lists no injuries for Queens University (including Jordan Watford, who missed the Houston loss) and only Ghoreishi out indefinitely for Colorado State.",
+     "source": "Covers",
+     "url": "https://www.covers.com/sport/basketball/ncaab/matchup/391280",
+     "date": "2026-12-08"
+    }
+   ],
+   "swings": {
+    "Colorado State": "Colorado State lost 75-60 at Colorado on Dec 5, and no lineup news explains our line moving 5.8 points since its last game.",
+    "Queens University": "Our gap on Queens moved 5.8 points since its last game, after it beat Gardner-Webb 86-75; Jordan Watford, who missed the Houston loss, is listed healthy."
+   }
   }
  }
 }
