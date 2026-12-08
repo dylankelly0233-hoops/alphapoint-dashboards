@@ -1,6 +1,6 @@
 {
  "sport": "nba",
- "generated": "2026-12-07T17:23:07-05:00",
+ "generated": "2026-12-08T14:20:14-05:00",
  "teams": {
   "CLE": {
    "checked": "2026-12-06T16:58:00-05:00",
@@ -221,6 +221,50 @@
     "date": "2026-12-07"
    },
    "watch": []
+  },
+  "ATL": {
+   "checked": "2026-12-08T14:20:14-05:00",
+   "tonight": {
+    "gid": "20261208_BOS_ATL",
+    "text": "CJ McCollum (calf) and Luguentz Dort (shoulder) are out, along with Mouhamed Gueye.",
+    "source": "CBS Sports NBA injuries",
+    "url": "https://www.cbssports.com/nba/injuries/",
+    "date": "2026-12-08"
+   },
+   "watch": []
+  },
+  "BOS": {
+   "checked": "2026-12-08T14:20:14-05:00",
+   "tonight": {
+    "gid": "20261208_BOS_ATL",
+    "text": "No Celtics players are on the injury report.",
+    "source": "CBS Sports NBA injuries",
+    "url": "https://www.cbssports.com/nba/injuries/",
+    "date": "2026-12-08"
+   },
+   "watch": []
+  },
+  "MEM": {
+   "checked": "2026-12-08T14:20:14-05:00",
+   "tonight": {
+    "gid": "20261208_SA_MEM",
+    "text": "Ty Jerome (hamstring) and Cameron Boozer (ankle) are out; Cedric Coward, Jerami Grant and Scotty Pippen Jr. are game-time decisions.",
+    "source": "CBS Sports NBA injuries",
+    "url": "https://www.cbssports.com/nba/injuries/",
+    "date": "2026-12-08"
+   },
+   "watch": []
+  },
+  "SA": {
+   "checked": "2026-12-08T14:20:14-05:00",
+   "tonight": {
+    "gid": "20261208_SA_MEM",
+    "text": "Luke Kornet (personal) and Tobias Harris (calf) are out. Victor Wembanyama played the last game.",
+    "source": "CBS Sports NBA injuries",
+    "url": "https://www.cbssports.com/nba/injuries/",
+    "date": "2026-12-08"
+   },
+   "watch": []
   }
  },
  "games": {
@@ -244,6 +288,33 @@
      "source": "NBA official injury report",
      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-07_05_00PM.pdf",
      "date": "2026-12-07"
+    }
+   ]
+  },
+  "20261208_SA_MEM": {
+   "checked": "2026-12-08T14:20:14-05:00",
+   "verdict": "partly",
+   "why": "Memphis is missing Ty Jerome and rookie Cameron Boozer, with three more players game-time decisions, which hurts the Grizzlies. About 2 points are still unexplained.",
+   "numbers": {
+    "injury_pts": {
+     "Grizzlies": 0.6,
+     "Spurs": 0.6
+    },
+    "gap_left": 2.0
+   },
+   "sources": [
+    {
+     "source": "CBS Sports NBA injuries",
+     "url": "https://www.cbssports.com/nba/injuries/",
+     "date": "2026-12-08"
+    }
+   ],
+   "reasons": [
+    {
+     "text": "Jerome (hamstring) is out and Coward, Grant and Pippen are game-time decisions; Boozer has missed Memphis's last three games, so our rating already reflects his absence.",
+     "source": "CBS Sports NBA injuries",
+     "url": "https://www.cbssports.com/nba/injuries/",
+     "date": "2026-12-08"
     }
    ]
   }
