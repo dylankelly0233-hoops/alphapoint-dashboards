@@ -1,5 +1,5 @@
-Date: 2026-12-07 16:46
+Date: 2026-12-08 11:41
 Status: pushed
-Week 20261207; inputs built 2026-12-07 16:43 ET; late check (re-check of the 11:45 run).
-Injury Wire: 15 items, unchanged; Iowa's Jirak and McKeever still questionable for tonight's Indiana game (no newer report found as of 16:46 ET). Searches for Illinois, Michigan State, Michigan/Rutgers, Alabama, Duke/Georgia found nothing newer.
-Research Assistant: 3 teams with rating-watch items; 1 gap game (0 explained, 1 partly, 0 unexplained); Iowa-Indiana re-verified, Pinnacle total moved 137.5 to 140 today.
+Week 20261208; inputs built 2026-12-08 11:19 ET; full Injury Wire run, re-check of the 10:21 notes.
+Injury Wire: 12 items (dropped games already played; Illinois' Ivisic now out vs Minnesota). Web search returned little fresh news; no new official reports found for tonight's games.
+Research Assistant: added Illinois rating watch; existing notes kept (4 flagged gap games: 0 explained, 2 partly, 2 unexplained).

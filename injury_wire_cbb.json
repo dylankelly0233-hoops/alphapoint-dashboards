@@ -1,18 +1,8 @@
 {
  "sport": "cbb",
- "week": 20261207,
- "generated": "2026-12-07T16:46:24-05:00",
+ "week": 20261208,
+ "generated": "2026-12-08T11:41:47-05:00",
  "movers": [
-  {
-   "team": "Iowa",
-   "tag": "KEY",
-   "player": "Trevin Jirak",
-   "status": "questionable",
-   "text": "Iowa C Trevin Jirak (20.4 mpg) is questionable for Monday's Indiana game after an ankle injury at Purdue; C Drew McKeever (back) is also uncertain. No final status found.",
-   "source": "The Gazette",
-   "url": "https://www.thegazette.com/sports/college/iowa-basketball/iowa-vs-indiana-men-s-basketball-glance-time-tv-game-info-december-7-2026/article_6b255e70-527f-40a1-ab4e-298db36cd8ef.html",
-   "date": "2026-12-05"
-  },
   {
    "team": "Oregon",
    "tag": "KEY",
@@ -34,14 +24,14 @@
    "date": "2026-12-04"
   },
   {
-   "team": "Gonzaga",
+   "team": "Kansas",
    "tag": "KEY",
-   "player": "Isiah Harwell",
-   "status": "questionable",
-   "text": "Gonzaga G Isiah Harwell (26.6 mpg) missed the Eastern Oregon game with a lower-back injury and is day-to-day; his status for UCLA is unclear.",
-   "source": "Beloud / Spokesman-Review",
-   "url": "https://www.beloud.com/news/150508699",
-   "date": "2026-12-03"
+   "player": "Dennis Parker Jr.",
+   "status": "out",
+   "text": "Kansas G Dennis Parker Jr. (13.0 mpg) tore his left ACL at Friday's practice and is out for the season, Bill Self announced Saturday; Self also misses Sunday's Missouri game after a heart procedure.",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/mens-college-basketball/articles/kansas-jayhawks-guard-dennis-parker-162001975.html",
+   "date": "2026-12-06"
   },
   {
    "team": "California",
@@ -52,6 +42,16 @@
    "source": "Yahoo Sports",
    "url": "https://sports.yahoo.com/mens-college-basketball/articles/vanderbilt-vs-cal-prediction-pick-130023939.html",
    "date": "2026-12-06"
+  },
+  {
+   "team": "Rutgers",
+   "tag": "KEY",
+   "player": "Christian Gurdak",
+   "status": "limited",
+   "text": "Rutgers C Christian Gurdak (25.1 mpg, 16.0 ppg) broke his nose in practice Dec. 4; he plans to play Wednesday vs Michigan in a mask, evaluated game by game.",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/mens-college-basketball/articles/rutgers-hoops-could-down-key-162917024.html",
+   "date": "2026-12-05"
   }
  ],
  "teams": {
@@ -103,16 +103,6 @@
    {
     "team": "Kansas",
     "tag": "KEY",
-    "player": "Tyran Stokes",
-    "status": "questionable",
-    "text": "Kansas F Tyran Stokes (25.0 mpg) sat out the Northern Iowa game with a knee issue by design; Bill Self says 'I anticipate him being available' Sunday vs Missouri.",
-    "source": "On3",
-    "url": "https://www.on3.com/sites/jayhawk-slant/news/bill-self-expects-tyran-stokes-to-return-for-missouri-game/",
-    "date": "2026-12-04"
-   },
-   {
-    "team": "Kansas",
-    "tag": "KEY",
     "player": "Dennis Parker Jr.",
     "status": "out",
     "text": "Kansas G Dennis Parker Jr. (13.0 mpg) tore his left ACL at Friday's practice and is out for the season, Bill Self announced Saturday; Self also misses Sunday's Missouri game after a heart procedure.",
@@ -143,18 +133,6 @@
     "date": "2026-12-03"
    }
   ],
-  "Michigan State": [
-   {
-    "team": "Michigan State",
-    "tag": "KEY",
-    "player": "Jesse McCulloch",
-    "status": "out",
-    "text": "Michigan State C Jesse McCulloch (13.1 mpg) hurt his left knee vs Minnesota; MRI results pending, and Tom Izzo is about 99% sure he misses Saturday's game vs Drake.",
-    "source": "On3",
-    "url": "https://www.on3.com/teams/michigan-state-spartans/news/michigan-state-hc-tom-izzo-provides-injury-update-on-jesse-mcculloch/",
-    "date": "2026-12-04"
-   }
-  ],
   "Wisconsin": [
    {
     "team": "Wisconsin",
@@ -179,28 +157,16 @@
     "date": "2026-11-28"
    }
   ],
-  "Iowa": [
-   {
-    "team": "Iowa",
-    "tag": "KEY",
-    "player": "Trevin Jirak",
-    "status": "questionable",
-    "text": "Iowa C Trevin Jirak (20.4 mpg) is questionable for Monday's Indiana game after an ankle injury at Purdue; C Drew McKeever (back) is also uncertain. No final status found.",
-    "source": "The Gazette",
-    "url": "https://www.thegazette.com/sports/college/iowa-basketball/iowa-vs-indiana-men-s-basketball-glance-time-tv-game-info-december-7-2026/article_6b255e70-527f-40a1-ab4e-298db36cd8ef.html",
-    "date": "2026-12-05"
-   }
-  ],
   "Illinois": [
    {
     "team": "Illinois",
     "tag": "KEY",
     "player": "Zvonimir Ivisic",
-    "status": "questionable",
-    "text": "Illinois C Zvonimir Ivisic (13.0 mpg) hurt his right shoulder vs UConn and left in a sling; Brad Underwood said he doesn't know the extent.",
-    "source": "Yahoo Sports",
-    "url": "https://sports.yahoo.com/mens-college-basketball/articles/illinois-brad-underwood-shares-uncertain-185855790.html",
-    "date": "2026-12-05"
+    "status": "out",
+    "text": "Illinois C Zvonimir Ivisic (13.0 mpg) hurt his right shoulder vs UConn and will miss the Minnesota game, Brad Underwood said Monday; no return date.",
+    "source": "Sports Illustrated",
+    "url": "https://www.si.com/college/illinois/basketball/zvonimir-ivisic-out-shoulder-injury-how-illinois-basketball-must-respond",
+    "date": "2026-12-07"
    }
   ],
   "California": [
