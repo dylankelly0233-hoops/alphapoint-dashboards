@@ -1,6 +1,6 @@
 {
  "sport": "cbb",
- "generated": "2026-12-08T08:21:07-05:00",
+ "generated": "2026-12-08T10:21:33-05:00",
  "teams": {
   "Dayton": {
    "checked": "2026-12-05T10:20:14-05:00",
@@ -935,8 +935,8 @@
    "checked": "2026-12-05T13:19:38-05:00"
   },
   "Texas State": {
-   "watch": [],
-   "checked": "2026-12-02T18:15:00-05:00"
+   "checked": "2026-12-08T10:21:33-05:00",
+   "watch": []
   },
   "Louisiana Tech": {
    "watch": [
@@ -1155,6 +1155,10 @@
   "Queens University": {
    "watch": [],
    "checked": "2026-12-08T00:35:00-05:00"
+  },
+  "UT Rio Grande Valley": {
+   "checked": "2026-12-08T10:21:33-05:00",
+   "watch": []
   }
  },
  "games": {
@@ -2942,6 +2946,35 @@
     "Colorado State": "Colorado State lost 75-60 at Colorado on Dec 5, and no lineup news explains our line moving 5.8 points since its last game.",
     "Queens University": "Our gap on Queens moved 5.8 points since its last game, after it beat Gardner-Webb 86-75; Jordan Watford, who missed the Houston loss, is listed healthy."
    }
+  },
+  "401925110": {
+   "checked": "2026-12-08T10:21:33-05:00",
+   "verdict": "unexplained",
+   "why": "The news doesn't show a reason: neither team has a reported injury, and Texas State's last loss was to No. 1 Houston. Nearly all of the gap is still unexplained.",
+   "numbers": {
+    "gap_left": 4.5
+   },
+   "sources": [
+    {
+     "source": "Texas State Athletics",
+     "url": "https://txst.com/news/2026/12/5/mens-basketball-bobcats-push-no-1-houston-in-first-setback-of-2026-27.aspx",
+     "date": "2026-12-05"
+    }
+   ],
+   "reasons": [
+    {
+     "text": "Texas State lost at top-ranked Houston, the only recent result against a team much stronger than it; that loss moved our rating of the Bobcats down only 0.4 points.",
+     "source": "Texas State Athletics",
+     "url": "https://txst.com/news/2026/12/5/mens-basketball-bobcats-push-no-1-houston-in-first-setback-of-2026-27.aspx",
+     "date": "2026-12-05"
+    },
+    {
+     "text": "Neither team has a player listed out on our Injury Wire, and no news turned up of a key player missing or returning.",
+     "source": "Texas State Athletics",
+     "url": "https://txst.com/news/2026/12/5/mens-basketball-bobcats-push-no-1-houston-in-first-setback-of-2026-27.aspx",
+     "date": "2026-12-05"
+    }
+   ]
   }
  }
 }
