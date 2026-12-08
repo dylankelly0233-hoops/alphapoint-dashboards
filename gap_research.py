@@ -943,7 +943,7 @@ def check_text(sport, gid, kick, teams, start=None, has_line=True, power=False):
         return False, ''
     n = game_note(sport, gid)
     rows = [team_note(sport, gid, k, nm) for k, nm in teams]
-    fresh = kick - pd.Timedelta(hours=40 if sport == 'cbb' else 24 * 7)      # an older check was for the team's last game
+    fresh = kick - pd.Timedelta(hours=40 if sport == 'cbb' else 24 * 8)      # an older check was for the team's last game
     stamps = []
     for x in [n] + rows:
         try:
@@ -1342,7 +1342,7 @@ def card_row(sport, gid, ours, market, home, away, home_name, away_name, complet
     if sport in LEAN and not (n_any or {}).get('verdict') and not news and not watch:      # only scripted facts: nobody has researched this game
         return (f'<div class="lmove gapwhy">{theme.k("Research Assistant")}' + ''.join(f'<div>{b}</div>' for b in bits) + '</div>')
     gen = last_verified(sport, gid, (home, home_name), (away, away_name))
-    bits.append(f'<span class="hint">{"Last checked " + theme.esc(when_text(gen)) if gen else "Not researched yet"}. '
+    bits.append(f'<span class="hint">{"Last checked " + theme.esc(when_text(gen)) + ". " if gen else ""}'
                 f'Written with AI from the linked sources, so check them before relying on it. '
                 f'This news does not change our line.</span>')
     return (f'<div class="lmove gapwhy">{theme.k("Research Assistant")}'

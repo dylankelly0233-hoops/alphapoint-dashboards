@@ -780,6 +780,7 @@ def generate_html(power, metrics, days, info):
     # Research Assistant coverage (Dylan, 2026-11-22: 'please enhance the coverage'): P4 / Big East games, plus any game
     # with a top-RA_TOP team in our ratings or on national TV (was P4 / Big East only: often a single flagged game a day)
     top_ra = set(sorted(rating, key=lambda t: -rating[t] if rating[t] == rating[t] else 0)[:RA_TOP])
+    fx.college_game_of_the_day(days, info['featured'], rating, p4set)
     ra_scope = set()
     for day, games in days:
         cards = ''
@@ -933,7 +934,7 @@ def generate_html(power, metrics, days, info):
                                 for p in plog if pd.Timestamp(p['kickoff']) > now and 'lopsided' not in p['flags']
                                 and p['game_id'] in ra_scope],   # Research Assistant coverage: see ra_scope above
                       wire=info['wire'].get('items'), sharp=info.get('sharp'))          # with player values attached (injuries in points)
-    featured_html = fx.tab(''.join(features), ('Featured games', 'Top 25 clashes and upset watch, next three game days'),
+    featured_html = fx.tab(''.join(features), ('Featured games', 'Top 25 clashes, upset watch and the Game of the Day, next three game days'),
                            'No ranked-vs-ranked or upset-watch games in the next three game days.')
     games_html = (
         theme.filter_bar('games-conf', 'cbb-games', 'Conference', conf_opts, 'Either team in it', default='P4')

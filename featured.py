@@ -250,6 +250,27 @@ def college_reasons(away, home, ranks, home_margin):
     return reasons
 
 
+BIG_TOP, BIG_LINE = 50, 8.0
+
+
+def college_game_of_the_day(days, featured, rating, power_teams):
+    """
+    CBB (Dylan, 2026-12-07: big college games come before NBA and NHL): a day with no Top 25 clash or upset watch that has
+    a line gets its best power-conference matchup instead: both teams in our top BIG_TOP, a spread of BIG_LINE or less,
+    then the highest combined rating minus half the spread. Adds to featured ({game id: reasons}).
+    """
+    rank = {t: i + 1 for i, t in enumerate(sorted((t for t in rating if not _nan(rating[t])), key=lambda t: -rating[t]))}
+    for day, games in days:
+        live = [g for g in games if not g['score'] and not _nan(g['market'])]
+        if any(featured.get(g['game_id']) for g in live):
+            continue
+        live = [g for g in live if {g['home'], g['away']} <= power_teams and abs(g['market']) <= BIG_LINE
+                and max(rank.get(g['home'], 999), rank.get(g['away'], 999)) <= BIG_TOP]
+        if live:
+            g = max(live, key=lambda g: rating[g['home']] + rating[g['away']] - 0.5 * abs(g['market']))
+            featured[g['game_id']] = ['Game of the Day', f"#{rank[g['away']]} vs #{rank[g['home']]} in our power ratings"]
+
+
 def nfl_slot(kick, neutral):
     """The NFL's marquee windows: Thursday/Sunday/Monday night, international and holiday games (kick in ET)."""
     if kick is None or kick != kick:

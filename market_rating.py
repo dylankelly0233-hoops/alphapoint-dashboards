@@ -284,7 +284,7 @@ def preview(sport, away, home, ours, market, gap, extra=()):
     if gap is None or gap != gap:
         out.append('We don\'t have a line for this game yet.')
     elif abs(gap) < GAP_STRONG[sport]:
-        out.append(f'The current line is {market}, in step with that.')
+        out.append(f'The current line is {market}, close to that.')
     else:
         out.append(f'The current line is {market}. A gap that size usually means something changed: an injury, rest'
                    + (', the starting goalie' if sport == 'nhl' else '') + ' or a new opinion of one of the teams.')

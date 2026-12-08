@@ -16,7 +16,7 @@ from datetime import datetime, timedelta, timezone
 
 SPORTS = ('nfl', 'cfb', 'cbb')
 LENGTH = {'nfl': 3.5, 'cfb': 4, 'cbb': 2.5}        # hours from kickoff until the game is over
-WINDOW = {'nfl': 24 * 7, 'cfb': 24 * 7, 'cbb': 40}
+WINDOW = {'nfl': 24 * 8, 'cfb': 24 * 7, 'cbb': 40}
 MAX_AGE = {'nfl': 72, 'cfb': 72, 'cbb': 40}
 HERE = os.path.dirname(os.path.abspath(__file__))
 _GAMES = {}
