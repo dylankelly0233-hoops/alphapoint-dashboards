@@ -1,6 +1,6 @@
 {
  "sport": "cbb",
- "generated": "2026-12-07T19:19:51-05:00",
+ "generated": "2026-12-07T22:30:00-05:00",
  "teams": {
   "Dayton": {
    "checked": "2026-12-05T10:20:14-05:00",
@@ -530,8 +530,17 @@
    ]
   },
   "SMU": {
-   "checked": "2026-12-05T16:50:00-05:00",
-   "watch": []
+   "checked": "2026-12-07T22:30:00-05:00",
+   "watch": [
+    {
+     "direction": "too_low",
+     "since": "2026-11-26",
+     "text": "Forward Jermaine O'Neal Jr. (about 23 minutes a game) has been out injured since before Thanksgiving and missed SMU's last three games. If he returns, SMU is likely stronger than its recent results show.",
+     "source": "UTSA Athletics preview",
+     "url": "https://goutsa.com/news/2026/12/07/mbb2026-smu-preview",
+     "date": "2026-12-07"
+    }
+   ]
   },
   "Saint Louis": {
    "checked": "2026-11-29T13:44:22-05:00",
@@ -1125,6 +1134,19 @@
   "Houston": {
    "watch": [],
    "checked": "2026-12-07T17:23:07-05:00"
+  },
+  "UTSA": {
+   "checked": "2026-12-07T22:30:00-05:00",
+   "watch": [
+    {
+     "direction": "unclear",
+     "since": "2026-11-01",
+     "text": "UTSA is led by interim head coach Nick Bowman, and this is his 10th game in charge. No injuries were listed for UTSA.",
+     "source": "UTSA Athletics preview",
+     "url": "https://goutsa.com/news/2026/12/07/mbb2026-smu-preview",
+     "date": "2026-12-07"
+    }
+   ]
   }
  },
  "games": {
@@ -2804,6 +2826,46 @@
     "Belmont": "Belmont's top two scorers, Jack Smiley and Eoin Dillon, missed its Dec. 5 win over Middle Tennessee, and the market's view of Belmont moved on that; their status for tonight is not confirmed (Belmont Athletics, 2026-12-05)."
    },
    "checked": "2026-12-07T19:19:51-05:00"
+  },
+  "401918974": {
+   "checked": "2026-12-07T22:30:00-05:00",
+   "verdict": "partly",
+   "why": "SMU's top forward Jermaine O'Neal Jr. has been out for weeks, and its last two wins were close. The market may be doubting SMU. About 3.5 points are still unexplained.",
+   "numbers": {
+    "injury_pts": {
+     "SMU": 2.2
+    },
+    "gap_left": 3.5
+   },
+   "sources": [
+    {
+     "source": "UTSA Athletics preview",
+     "url": "https://goutsa.com/news/2026/12/07/mbb2026-smu-preview",
+     "date": "2026-12-07"
+    }
+   ],
+   "reasons": [
+    {
+     "text": "SMU forward Jermaine O'Neal Jr. has been out since before Thanksgiving. Our rating already includes games played without him, so this explains only a small part.",
+     "source": "UTSA Athletics preview",
+     "url": "https://goutsa.com/news/2026/12/07/mbb2026-smu-preview",
+     "date": "2026-12-07"
+    },
+    {
+     "text": "SMU beat DePaul 61-57 on the road and Stephen F. Austin 98-92 at home, both without O'Neal. UTSA is on a three-game losing streak under interim coach Nick Bowman.",
+     "source": "UTSA Athletics preview",
+     "url": "https://goutsa.com/news/2026/12/07/mbb2026-smu-preview",
+     "date": "2026-12-07"
+    }
+   ],
+   "returning": [],
+   "swings": {
+    "SMU": "Our SMU rating rose 0.7 points after the 61-57 win at DePaul and the 98-92 win over Stephen F. Austin. The market gave no matching boost, and O'Neal has missed all three recent games (UTSA preview, Dec 7)."
+   },
+   "verified_numbers": [
+    "61-57",
+    "98-92"
+   ]
   }
  }
 }
