@@ -1,6 +1,6 @@
 {
  "sport": "cfb",
- "generated": "2026-12-08T09:33:34-05:00",
+ "generated": "2026-12-08T18:20:29-05:00",
  "teams": {
   "San José State": {
    "checked": "2026-11-26T09:42:42-05:00",
@@ -660,8 +660,17 @@
    ]
   },
   "Tulsa": {
-   "checked": "2026-11-25T09:43:59-05:00",
-   "watch": []
+   "checked": "2026-12-08T18:20:29-05:00",
+   "watch": [
+    {
+     "direction": "too_high",
+     "since": "2026-12-01",
+     "text": "Starting quarterback Baylor Hayes entered the transfer portal and will not play in the bowl game, so Tulsa is likely weaker than its results; Dexter Williams is likely to start.",
+     "source": "RotoWire",
+     "url": "https://www.rotowire.com/cfootball/headlines/baylor-hayes-news-wont-play-in-bowl-game-242772",
+     "date": "2026-12-07"
+    }
+   ]
   },
   "Texas A&M": {
    "checked": "2026-11-26T09:41:56-05:00",
@@ -1035,7 +1044,7 @@
    "watch": []
   },
   "Kennesaw State": {
-   "checked": "2026-11-25T09:46:00-05:00",
+   "checked": "2026-12-08T18:20:29-05:00",
    "watch": [
     {
      "direction": "unclear",
@@ -2062,7 +2071,7 @@
   },
   "401858314": {
    "checked": "2026-11-26T09:41:56-05:00",
-   "verdict": "explained",
+   "verdict": "partly",
    "summary": "Syracuse starts Malachi Nelson for injured QB Steve Angeli while Notre Dame is missing several defensive starters; our line and the market now agree within a point.",
    "reasons": [
     {
@@ -2082,7 +2091,7 @@
   },
   "401856764": {
    "checked": "2026-11-26T09:41:56-05:00",
-   "verdict": "explained",
+   "verdict": "partly",
    "summary": "Clemson starts third-string QB Trent Pearman while South Carolina has LaNorris Sellers back plus three starters who missed Georgia, which covers the gap.",
    "reasons": [
     {
@@ -2288,7 +2297,7 @@
   },
   "401858315": {
    "checked": "2026-11-26T09:41:56-05:00",
-   "verdict": "explained",
+   "verdict": "partly",
    "summary": "Pitt is 1-5 since QB Mason Heintschel's ACL tear, still hasn't picked a QB for Cal and lists leading RB Damon Ferguson Jr. doubtful; our ratings still carry Heintschel's early games.",
    "reasons": [
     {
@@ -2410,7 +2419,7 @@
   },
   "401862843": {
    "checked": "2026-11-26T09:41:56-05:00",
-   "verdict": "explained",
+   "verdict": "partly",
    "summary": "North Texas is down to its fourth QB: Tayven Jackson is out and Chris Jimerson Jr. is done for the season, so WR James Tyre may start; our ratings were built with Jackson.",
    "reasons": [
     {
@@ -2541,7 +2550,7 @@
   },
   "401869532": {
    "checked": "2026-12-05T18:45:00-05:00",
-   "verdict": "explained",
+   "verdict": "partly",
    "reasons": [
     {
      "text": "QB Tayven Jackson (collarbone) practiced two days in a row and may return; backup James Tyre started the 23-8 win over UAB. Not confirmed.",
@@ -2843,6 +2852,37 @@
    ],
    "swings": {
     "Texas Tech": "Nothing found: Texas Tech's gap moved 3.6 points after its 48-27 win over TCU with no lineup change on the report."
+   }
+  },
+  "401874403": {
+   "checked": "2026-12-08T18:20:29-05:00",
+   "verdict": "partly",
+   "why": "Tulsa's starting quarterback, Baylor Hayes, is leaving for the transfer portal and will skip the bowl game, which hurts the Golden Hurricane.",
+   "numbers": {
+    "gap_left": 2.0
+   },
+   "sources": [
+    {
+     "source": "RotoWire",
+     "url": "https://www.rotowire.com/cfootball/headlines/baylor-hayes-news-wont-play-in-bowl-game-242772",
+     "date": "2026-12-07"
+    },
+    {
+     "source": "NewsOn6",
+     "url": "https://www.newson6.com/university-of-tulsa/tulsa-kennesaw-state-salute-to-veterans-bowl-2026-kickoff-time-how-to-watch",
+     "date": "2026-12-08"
+    }
+   ],
+   "reasons": [
+    {
+     "text": "Hayes will not play in the bowl, and Dexter Williams is likely to start in his place, so Tulsa is weaker than the team that earned our rating.",
+     "source": "RotoWire",
+     "url": "https://www.rotowire.com/cfootball/headlines/baylor-hayes-news-wont-play-in-bowl-game-242772",
+     "date": "2026-12-07"
+    }
+   ],
+   "swings": {
+    "Tulsa": "Our line moved toward Tulsa since its last game, but Hayes, its starting quarterback, is now out for the bowl, so that jump looks too high."
    }
   }
  }

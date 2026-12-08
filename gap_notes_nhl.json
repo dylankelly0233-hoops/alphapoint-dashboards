@@ -1,6 +1,6 @@
 {
  "sport": "nhl",
- "generated": "2026-12-08T14:20:14-05:00",
+ "generated": "2026-12-08T18:20:29-05:00",
  "teams": {
   "NSH": {
    "checked": "2026-12-08T14:20:14-05:00",
@@ -230,23 +230,18 @@
    "injuries": "Jesper Bratt, Anthony Mantha and Johnathan Kovacevic are on injured reserve; Brett Pesce is out."
   },
   "NYR": {
-   "checked": "2026-12-08T14:20:14-05:00",
+   "checked": "2026-12-08T18:20:29-05:00",
    "tonight": {
     "gid": "20261208_NYR_CAR",
-    "text": "Dylan Garand starts in goal with Igor Shesterkin out; several forwards are out.",
-    "source": "Daily Faceoff / CBS Sports NHL injuries",
-    "url": "https://www.dailyfaceoff.com/starting-goalies",
+    "text": "Dylan Garand is expected in goal with Igor Shesterkin out; Eeli Tolvanen and Alberts Smits are out, and Mika Zibanejad misses the game for personal reasons.",
+    "source": "Yahoo Sports",
+    "url": "https://sports.yahoo.com/nhl/articles/hurricanes-look-extend-division-lead-200000666.html",
     "date": "2026-12-08"
    },
    "watch": [],
    "goalie": "Dylan Garand",
-   "goalie_status": "confirmed",
-   "injuries": "Igor Shesterkin, Eeli Tolvanen, Pavel Dorofeyev, Gabe Perreault, Oliver Bjorkstrand and Joseph Veleno are out.",
-   "injuries_source": {
-    "source": "Daily Faceoff",
-    "url": "https://www.dailyfaceoff.com/teams/new-york-rangers/line-combinations",
-    "date": "2026-12-07"
-   }
+   "goalie_status": "expected",
+   "injuries": "Igor Shesterkin, Eeli Tolvanen (since Dec 7) and Alberts Smits are out; Mika Zibanejad is out for personal reasons."
   },
   "WSH": {
    "checked": "2026-12-07T17:23:07-05:00",
@@ -305,18 +300,18 @@
    "watch": []
   },
   "CAR": {
-   "checked": "2026-12-08T14:20:14-05:00",
+   "checked": "2026-12-08T18:20:29-05:00",
    "tonight": {
     "gid": "20261208_NYR_CAR",
-    "text": "Pyotr Kochetkov is likely in goal; Andrei Svechnikov and Nikolaj Ehlers are day-to-day.",
-    "source": "Daily Faceoff / CBS Sports NHL injuries",
-    "url": "https://www.dailyfaceoff.com/starting-goalies",
+    "text": "Pyotr Kochetkov is expected in goal. Nikolaj Ehlers is out; Andrei Svechnikov may return.",
+    "source": "Yahoo Sports",
+    "url": "https://sports.yahoo.com/nhl/articles/hurricanes-look-extend-division-lead-200000666.html",
     "date": "2026-12-08"
    },
+   "watch": [],
    "goalie": "Pyotr Kochetkov",
    "goalie_status": "expected",
-   "injuries": "Andrei Svechnikov and Nikolaj Ehlers are day-to-day.",
-   "watch": []
+   "injuries": "Nikolaj Ehlers is out; Andrei Svechnikov is questionable (may or may not play)."
   },
   "CGY": {
    "checked": "2026-12-08T14:20:14-05:00",
@@ -436,6 +431,40 @@
      "source": "Daily Faceoff",
      "url": "https://www.dailyfaceoff.com/starting-goalies",
      "date": "2026-12-06"
+    }
+   ]
+  },
+  "20261208_NYR_CAR": {
+   "checked": "2026-12-08T18:20:29-05:00",
+   "verdict": "partly",
+   "why": "The Rangers are missing their starting goalie, Igor Shesterkin, and center Mika Zibanejad, and they lost 9-2 last night. About 0.2 goals are still unexplained.",
+   "numbers": {
+    "gap_left": 0.2
+   },
+   "sources": [
+    {
+     "source": "Yahoo Sports",
+     "url": "https://sports.yahoo.com/nhl/articles/hurricanes-look-extend-division-lead-200000666.html",
+     "date": "2026-12-08"
+    },
+    {
+     "source": "Daily Faceoff",
+     "url": "https://www.dailyfaceoff.com/news/new-york-rangers-mika-zibanejad-out-carolina-hurricanes-personal-reasons-nhl-news",
+     "date": "2026-12-08"
+    }
+   ],
+   "reasons": [
+    {
+     "text": "Mika Zibanejad is out for personal reasons and Eeli Tolvanen is hurt, which makes the Rangers weaker than their recent games.",
+     "source": "Daily Faceoff",
+     "url": "https://www.dailyfaceoff.com/news/new-york-rangers-mika-zibanejad-out-carolina-hurricanes-personal-reasons-nhl-news",
+     "date": "2026-12-08"
+    },
+    {
+     "text": "The Rangers play on back-to-back nights, which our line does not account for. Carolina may get Andrei Svechnikov back.",
+     "source": "Yahoo Sports",
+     "url": "https://sports.yahoo.com/nhl/articles/hurricanes-look-extend-division-lead-200000666.html",
+     "date": "2026-12-08"
     }
    ]
   }
