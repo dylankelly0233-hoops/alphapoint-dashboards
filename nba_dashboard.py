@@ -219,7 +219,7 @@ def generate_html(power, metrics, days, info):
                 f'{vm.SPOT_MIN:g} / {vm.STRONG_MIN:g} wins, or {vm.SPOT_RATE:.0%} / {vm.STRONG_RATE:.0%} of games).'))
 
     # --- Games tab ---
-    sections, spots, panels, features, plog = '', [], {}, [], []
+    sections, spots, panels, features, plog, home_feat = '', [], {}, [], [], []
     for day, games in days:
         cards = ''
         for g in games:
@@ -288,6 +288,8 @@ def generate_html(power, metrics, days, info):
                 grid = (mu.panel(g['away'], g['home'], nm, mprof, mu.BASKETBALL_CATS, mu.BASKETBALL_STYLES, info['mu_games'],
                                  extra=mu.pace_line(info['mu_units'], g['away'], g['home'], nm), head=False) if has_mu else '')
                 features.append(fx.card(d, card, grid, fx.notes(d)))
+                home_feat.append({'gid': g['game_id'], 'kick': g['kick'], 'away': nm(g['away']), 'home': nm(g['home']), 'away_key': g['away'],
+                                  'home_key': g['home'], 'ours': proj, 'market': mkt, 'market_num': g['market']})
             hfa_g = g['hfa']
             plog.append({'game_id': g['game_id'], 'kickoff': g['kick'], 'home': g['home'], 'away': g['away'],
                          'neutral': g['neutral'], 'ours': margin, 'market': g['market'],
@@ -302,6 +304,7 @@ def generate_html(power, metrics, days, info):
         sections += (f'<div class="sechead"><h2>{day.strftime("%A, %b %d").replace(" 0", " ")}</h2>'
                      f'<span class="hint">{len(games)} game{"" if len(games) == 1 else "s"} · projected lines include '
                      f'{HFA_POINTS:.1f} points of home court</span></div><div class="games">{cards}</div>')
+    ex.write_home_featured('nba', home_feat)
     ex.write_spots('nba', [])          # market-based line: no priced edges, nothing for Best spots
     ex.log_projections('nba', plog)
     now = pd.Timestamp.now(tz='America/New_York')

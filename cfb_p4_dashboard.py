@@ -394,9 +394,8 @@ def soon(kick):
 def bowl_news_row(r, wire_data):
     """Opt-out, transfer portal and coaching news for both teams (Injury Wire, then Rating watch); '' until both are checked."""
     seen, out, checked = set(), [], []
-    teams = gr.notes('cfb').get('teams') or {}
     for t in (r.away, r.home):
-        note = teams.get(t) or {}
+        note = gr.team_note('cfb', r.game_id, t)
         items = ((wire_data.get('items') or {}).get(t) or []) if wire_data.get('mode') == 'curated' else []
         for it in list(items) + list(note.get('watch') or []):
             raw = ' '.join(str(it.get('text') or '').split())
@@ -427,7 +426,6 @@ def qb_row(r, qbs, wire_data):
     """(row html, worth showing on the card front). Like the NFL card: who plays quarterback, flagged when last game's
     passer isn't the usual one, when two have shared the job, or when there is quarterback news since the last game."""
     parts, flag = [], False
-    notes = gr.notes('cfb').get('teams') or {}
     for t in (r.away, r.home):
         q = qbs.get(t)
         if not q:
@@ -444,7 +442,7 @@ def qb_row(r, qbs, wire_data):
             txt = q['main']
         items = [(i, str(i.get('tag', '')).upper() == 'QB') for i in
                  (((wire_data.get('items') or {}).get(t) or []) if wire_data.get('mode') == 'curated' else [])]
-        items += [(i, False) for i in (notes.get(t) or {}).get('watch') or []]
+        items += [(i, False) for i in gr.team_note('cfb', r.game_id, t).get('watch') or []]
         news = next((i for i, qb in items if str(i.get('date') or '') >= q['date']
                      and (qb or any(k in str(i.get('text') or '') for k in (q['last'], q['main'])))), None)
         extra = ''

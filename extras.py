@@ -606,6 +606,25 @@ def write_spots(sport, spots):
     save_first_totals(sport.lower())
 
 
+def write_home_featured(sport, games):
+    """
+    NBA / NHL Game of the Day for the home page's Featured games (build_site.featured_games). Kept out of spots_{sport}.json
+    so it can never reach Best spots. games: [{gid, kick, away, home (names), away_key, home_key, ours, market (texts), market_num}]
+    """
+    import featured
+    out = []
+    for g in games:
+        kick = pd.Timestamp(g['kick'])
+        kick = kick.tz_localize('America/New_York') if kick.tzinfo is None else kick
+        out.append({'sport': sport.upper(), 'page': f'{sport}.html#games~g-{g["gid"]}', 'kick': kick.isoformat(), 'away': g['away'], 'home': g['home'],
+                    'ours': g['ours'], 'market': g['market'], 'gid': str(g['gid']),
+                    'market_num': None if _nan(g['market_num']) else float(g['market_num']),
+                    'feat': {'key': sport, 'away_key': g['away_key'], 'home_key': g['home_key'], 'marquee': 'Game of the Day',
+                             'preview': featured.PREVIEWS.get(str(g['gid']))}})
+    with open(f'spots_home_{sport}.json', 'w', encoding='utf-8') as f:
+        json.dump(out, f, ensure_ascii=False, indent=1)
+
+
 NO_EDGE = 'No spread or total clears −110 right now.'
 LOPSIDED_NOTE = 'Not priced: in lopsided games the market has been more accurate than ratings.'
 HOME_LABELS = ('Home court', 'Home field', 'Home ice')

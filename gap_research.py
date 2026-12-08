@@ -24,6 +24,7 @@ from datetime import datetime, timezone
 import pandas as pd
 
 import dashboard_theme as theme
+import note_fresh
 
 GAP_MIN = {'nfl': 2.0, 'cfb': 3.0, 'nba': 3.0, 'cbb': 4.0, 'nhl': 0.3, 'epl': 0.4}   # NHL / EPL in goals (~biggest quarter)
 WATCH_ALL = {'nfl', 'cfb', 'nba', 'cbb', 'nhl', 'epl'}   # Rating watch for every team on the slate (CBB: games with a Power 4 / Big East team)
@@ -800,8 +801,22 @@ def notes(sport):
     return _NOTES[sport]
 
 
+def game_note(sport, gid):
+    """This game's note, or {} when there is none or it is out of date (note_fresh.py)."""
+    n = (notes(sport).get('games') or {}).get(str(gid)) or {}
+    return n if note_fresh.fresh(sport, gid, n.get('checked')) else {}
+
+
+def team_note(sport, gid, key, name=None):
+    """A team's note for this game, or {} when it was written for an earlier game (note_fresh.py; NBA / NHL: another gid)."""
+    t = notes(sport).get('teams') or {}
+    x = t.get(key) or t.get(name) or {}
+    ok = bool(_tonight(sport, gid, key, name)) if sport in LEAN else note_fresh.fresh(sport, gid, x.get('checked'), key)
+    return x if ok else {}
+
+
 def verdict(sport, gid):
-    return ((notes(sport).get('games') or {}).get(str(gid)) or {}).get('verdict')
+    return game_note(sport, gid).get('verdict')
 
 
 _LEFT = re.compile(r'(\d+(?:\.\d+)?\s*(?:pts?|points?))\s+left\b(?!\s+over)')
@@ -926,11 +941,9 @@ def check_text(sport, gid, kick, teams, start=None, has_line=True, power=False):
     kick = kick.tz_localize(ET) if kick.tzinfo is None else kick.tz_convert(ET)
     if kick <= now:
         return False, ''
-    n, t = (notes(sport).get('games') or {}).get(str(gid)) or {}, notes(sport).get('teams') or {}
-    rows = [t.get(k) or t.get(nm) or {} for k, nm in teams]
+    n = game_note(sport, gid)
+    rows = [team_note(sport, gid, k, nm) for k, nm in teams]
     fresh = kick - pd.Timedelta(hours=40 if sport == 'cbb' else 24 * 7)      # an older check was for the team's last game
-    if sport in LEAN:
-        rows = [x for x, (k, nm) in zip(rows, teams) if _tonight(sport, gid, k, nm)]
     stamps = []
     for x in [n] + rows:
         try:
@@ -940,8 +953,16 @@ def check_text(sport, gid, kick, teams, start=None, has_line=True, power=False):
                 stamps.append(min(c, now))
         except (ValueError, TypeError, AttributeError):
             continue
+    t = notes(sport).get('teams') or {}
+    if sport not in LEAN and not n.get('verdict') and not any(x.get('watch') for x in rows) and any(
+            not x and (t.get(k) or t.get(nm) or {}).get('watch') for x, (k, nm) in zip(rows, teams)):
+        stamps = []          # one team's news is hidden until its next check, so 'no big news' would be a guess
     if not has_line and sport not in LEAN and start is None:      # needs a line first: usually up by game day
         start = kick.normalize()
+    ready = None if sport in LEAN else note_fresh.ready_at(sport, gid)      # both teams' previous games are over
+    if ready is not None:
+        ready = pd.Timestamp(ready).tz_convert(ET)
+        start = ready if start is None else max(start, ready)
     if not stamps:
         nxt = next_run(sport, kick, now, start)
         if power and kick.hour < 13 and (has_line or kick.date() > now.date()):      # tips off before the day's first run
@@ -1022,7 +1043,7 @@ def blurb(sport, gid, ours, market, completed=False, names={}, kick=None, teams=
     """
     if completed or ours is None or ours != ours:
         return ''
-    n = (notes(sport).get('games') or {}).get(str(gid)) or {}
+    n = game_note(sport, gid)
     waiting, when = check_text(sport, gid, kick, teams, start, market is not None and market == market, power) if teams else (False, '')
     soon = f'<b>{theme.esc(when)}</b> ' if when and waiting else ''
     when = f'<div class="gwhen"><b>Research Assistant:</b> {theme.esc(when)}</div>' if when and not waiting else ''
@@ -1068,6 +1089,8 @@ def lean_hold(sport, gid, home, away, home_name, away_name, wire_items):
                 return (f"{theme.possessive(name)} quarterback situation has changed and our ratings were built on the old one: "
                         f"{str(q[0].get('text', '')).strip().rstrip('.')}.")
     n = ((notes(sport).get('games') or {}).get(str(gid)) or {})
+    if n.get('verdict') == 'explained' and not game_note(sport, gid):      # out of date: stay on hold until it is checked again
+        return 'our last check found news that covers most of the gap between our number and the market. It is due for a fresh check.'
     if n.get('verdict') == 'explained':
         return f"the news covers most of the gap between our number and the market: {str(n.get('why') or n.get('summary') or '').strip().rstrip('.')}."
     return None
@@ -1075,7 +1098,7 @@ def lean_hold(sport, gid, home, away, home_name, away_name, wire_items):
 
 def partly(sport, gid):
     """The Research Assistant's one-line summary when it found news that covers part of the gap, else None."""
-    n = ((notes(sport).get('games') or {}).get(str(gid)) or {})
+    n = game_note(sport, gid)
     return str(n.get('why') or n.get('summary') or '').strip().rstrip('.') or None if n.get('verdict') == 'partly' else None
 
 
@@ -1106,9 +1129,9 @@ DIR_TEXT = {'too_low': 'may be better than our rating says', 'too_high': 'may be
             'unclear': 'may be different from what our rating says'}
 
 
-def watch_bits(sport, team, name):
+def watch_bits(sport, gid, team, name):
     """Rating watch lines for one team (notes 'teams'): news this week or recent weeks our ratings may not reflect."""
-    w = ((notes(sport).get('teams') or {}).get(team) or (notes(sport).get('teams') or {}).get(name) or {})
+    w = team_note(sport, gid, team, name)
     out = []
     for it in w.get('watch') or []:
         src = (f' <a href="{theme.esc(it["url"])}" target="_blank" rel="noopener">{theme.esc(it.get("source") or "source")}</a>'
@@ -1138,10 +1161,7 @@ def last_verified(sport, gid, *teams):
     teams: (key, display name) pairs, matched like watch_bits.
     """
     n = notes(sport)
-    stamps = [((n.get('games') or {}).get(str(gid)) or {}).get('checked')]
-    for key, name in teams:
-        t = (n.get('teams') or {}).get(key) or (n.get('teams') or {}).get(name) or {}
-        stamps.append(t.get('checked'))
+    stamps = [game_note(sport, gid).get('checked')] + [team_note(sport, gid, key, name).get('checked') for key, name in teams]
     best = None
     for s in stamps:
         if not s:
@@ -1155,7 +1175,7 @@ def last_verified(sport, gid, *teams):
         except (ValueError, TypeError):
             continue
     best = min(best, pd.Timestamp.now(tz='UTC')) if best is not None else None      # a run once stamped a time ahead of now
-    return best.isoformat() if best is not None else n.get('generated')
+    return best.isoformat() if best is not None else None if sport in note_fresh.SPORTS else n.get('generated')
 
 
 def _num_text(sport, x):
@@ -1269,9 +1289,9 @@ def card_row(sport, gid, ours, market, home, away, home_name, away_name, complet
         return ''
     gap = ours - market
     big = abs(gap) >= GAP_MIN[sport]
-    n_any = (notes(sport).get('games') or {}).get(str(gid))
+    n_any = game_note(sport, gid) or None
     n = n_any if big else None
-    watch = watch_bits(sport, away, away_name) + watch_bits(sport, home, home_name)
+    watch = watch_bits(sport, gid, away, away_name) + watch_bits(sport, gid, home, home_name)
     news = tonight_bits(sport, gid, ((away, away_name), (home, home_name))) if sport in LEAN else []
     bits = ['<span class="gsub">Team news</span>'] + news if news else []
     if watch:

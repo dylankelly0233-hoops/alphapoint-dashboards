@@ -362,7 +362,7 @@ def generate_html(power, metrics, days, info):
             + theme.table('goalie-table', [('Goalie', 'l'), ('Team', 'l'), ('Starts', ''), ('GSAx / game', '')], g_rows))
 
     # --- Games tab ---
-    sections, spots, features, plog, texts, panels = '', [], [], [], {}, {}
+    sections, spots, features, plog, texts, panels, home_feat = '', [], [], [], {}, {}, []
     mprof = info['mu_prof']
     sigs = {t: (signal(t), comp.get(t)) for t in comp}
     for day, games in days:
@@ -406,6 +406,8 @@ def generate_html(power, metrics, days, info):
                      'signals': {short(t): sigs[t] for t in (g['away'], g['home']) if t in sigs}}
                 grid = mu.panel(g['away'], g['home'], short, mprof, mu.HOCKEY_CATS, [], {}, head=False, ball='puck') if has_mu else ''
                 features.append(fx.card(d, card, grid, fx.notes(d)))
+                home_feat.append({'gid': g['game_id'], 'kick': g['kick'], 'away': short(g['away']), 'home': short(g['home']), 'away_key': g['away'],
+                                  'home_key': g['home'], 'ours': proj, 'market': mkt, 'market_num': g['mkt_margin']})
             if not g['started']:
                 news = bool(g['p_open'] and g['p_mkt'] and abs(100 * (g['p_mkt'] - g['p_open'])) >= NEWS_PCT)
                 plog.append({'game_id': g['game_id'], 'kickoff': g['kick'], 'home': g['home'], 'away': g['away'],
@@ -420,6 +422,7 @@ def generate_html(power, metrics, days, info):
         sections += (f'<div class="sechead"><h2>{day.strftime("%A, %b %d").replace(" 0", " ")}</h2>'
                      f'<span class="hint">{len(games)} game{"" if len(games) == 1 else "s"} · win probabilities include '
                      f'{HFA_GOALS:g} goals of home ice</span></div><div class="games">{cards}</div>')
+    ex.write_home_featured('nhl', home_feat)
     ex.write_spots('nhl', [])          # market-based line: no priced edges, nothing for Best spots
     ex.log_projections('nhl', plog)
     now = pd.Timestamp.now(tz='America/New_York')

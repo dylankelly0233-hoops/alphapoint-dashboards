@@ -501,6 +501,14 @@ strict_proof = sy.strict_proof                                  # shared with th
 
 FEAT_POINTS = {'marquee': 2, 'competitive': 1, 'tv': 1, 'story': 1, 'proven': 1}
 FEAT_MIN, FEAT_PER_DAY, FEAT_PER_SPORT = 1, 2, 1   # Dylan, 2026-11-20: 'one or maybe 2 max per day'
+# who gets the day's featured spots first (Dylan, 2026-12-07: NBA and NHL can be featured, but big CBB games come first)
+FEAT_ORDER = ('nfl', 'big college', 'cfb', 'nba', 'cbb', 'nhl')      # big college = a CFB or CBB marquee matchup
+
+
+def _feat_tier(key, marquee):
+    return FEAT_ORDER.index('big college' if marquee and key in ('cfb', 'cbb') else key)
+
+
 CLOSE_LINE = {'nfl': 3.0, 'cfb': 3.0, 'nba': 4.0, 'cbb': 4.0}
 
 
@@ -530,6 +538,8 @@ def featured_games():
       a storyline: a Research Assistant rating-watch item on either team, or an unexplained gap             1
       a proven strategy applies (once)                                                                       1
       tracking strategies: tiebreaker only
+    Sports go in FEAT_ORDER: NFL, big college games, other college football, the NBA Game of the Day, other college
+    basketball, the NHL Game of the Day. The points decide within each step.
     It needs FEAT_MIN points; up to FEAT_PER_DAY per day and FEAT_PER_SPORT per sport, ties to the bigger gap from the
     market, then the earlier start. Lopsided games and games on hold (data not in yet) are skipped.
     """
@@ -538,6 +548,12 @@ def featured_games():
     for sport in BEST_SPORTS:
         try:
             with open(os.path.join(HERE, f'spots_{sport}.json'), encoding='utf-8') as f:
+                spots += json.load(f)
+        except (OSError, ValueError):
+            continue
+    for sport in ('nba', 'nhl'):          # Game of the Day only; never read by Best spots
+        try:
+            with open(os.path.join(HERE, f'spots_home_{sport}.json'), encoding='utf-8') as f:
                 spots += json.load(f)
         except (OSError, ValueError):
             continue
@@ -565,10 +581,9 @@ def featured_games():
             score += FEAT_POINTS['competitive']          # still scores; no chip (Dylan, 2026-11-20)
         if f.get('tv'):
             score += FEAT_POINTS['tv']; chips.append(('tv', f['tv']))
-        notes = gr.notes(key)
         story = []
         for tk, tn in ((f.get('away_key'), s['away']), (f.get('home_key'), s['home'])):
-            w = ((notes.get('teams') or {}).get(tk) or {}).get('watch') or []
+            w = gr.team_note(key, s.get('gid'), tk).get('watch') or []
             if w:
                 story.append((tn, w[0]))
         if story or gr.verdict(key, s.get('gid')) == 'unexplained':
@@ -582,7 +597,7 @@ def featured_games():
         tracking = [x for x in s.get('systems') or [] if x.get('tracking')]
         if score < FEAT_MIN:
             continue
-        cands.append((score + 0.01 * min(len(tracking), 5), s.get('edge') or 0, dt, s, chips))
+        cands.append((score - 100 * _feat_tier(key, f.get('marquee')) + 0.01 * min(len(tracking), 5), s.get('edge') or 0, dt, s, chips))
     days = {}
     for c in sorted(cands, key=lambda c: (-c[0], -c[1], c[2])):
         d = c[2].date()
@@ -615,10 +630,12 @@ def featured_games():
             key = f.get('key') or s['sport'].lower()
             know = []
             for tk, tn in ((f.get('away_key'), s['away']), (f.get('home_key'), s['home'])):
-                w = ((gr.notes(key).get('teams') or {}).get(tk) or {}).get('watch') or []
+                w = gr.team_note(key, s.get('gid'), tk).get('watch') or []
+                if not w and key in gr.LEAN:
+                    w = [x for x in (gr._tonight(key, s.get('gid'), tk, tn),) if x.get('text')]
                 if w and len(know) < 2:
                     know.append(f'<b>{theme.esc(tn)}:</b> {theme.esc(gr.plain(w[0].get("text", "")))}')
-            gn = (gr.notes(key).get('games') or {}).get(str(s.get('gid'))) or {}
+            gn = gr.game_note(key, s.get('gid'))
             if (gn.get('why') or gn.get('summary')) and len(know) < 2:
                 know.append(f'<b>Why our line and the market disagree:</b> {theme.esc(gr.reword(gn.get("why") or gn["summary"]))}')
             for x in s.get('systems') or []:

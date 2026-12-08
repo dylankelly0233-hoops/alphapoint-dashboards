@@ -6,6 +6,8 @@ Read by the catch-up cloud run (refresh_catchup.md), ra_trigger.py (fires that r
 candidates (gap_candidates_{sport}.json, from the hourly build) with the latest notes (gap_notes_{sport}.json) and lists:
   gaps    flagged gap games (gap_flag) with no verdict yet, kicking off within the sport's window
   swings  swings_to_explain entries with no sentence yet, same window
+          NFL / CFB / CBB: a note from before either team's last game no longer counts (the card hides it, note_fresh.py),
+          and a game isn't listed until both teams' previous games are over
   stale   teams playing within STALE_SOON hours when the sport's notes are older than STALE_H hours (their Rating
           watch needs a fresh look before the game). CBB: also both teams of a Power 4 / Big East game (candidate
           'power') the scheduled runs missed (power_missed)
@@ -21,6 +23,8 @@ import os
 import sys
 from datetime import datetime, timedelta, timezone
 from zoneinfo import ZoneInfo
+
+import note_fresh
 
 SPORTS = ('nfl', 'cfb', 'cbb', 'nba', 'nhl')   # EPL is 'coming soon' and gets no Research Assistant work until it returns
 # NBA / NHL (Dylan, 2026-12-06: research back on, mindful of usage): only the big gaps, once, on game day when the
@@ -78,7 +82,8 @@ def power_missed(games, teams, notes, now):
         if now.astimezone(tz).hour < 12 and k.astimezone(tz).hour >= 13:
             continue
         pair = (g.get('home'), g.get('away'))
-        last = _latest([(notes.get(gid) or {}).get('checked')] + [(teams.get(t) or {}).get('checked') for t in pair])
+        last = _latest([(notes.get(gid) or {}).get('checked')] + [c for t in pair for c in [(teams.get(t) or {}).get('checked')]
+                                                                 if note_fresh.fresh('cbb', gid, c, t, now)])      # since its last game
         if last is None or last < k - timedelta(hours=POWER_FRESH_H):
             out += pair
     return out
@@ -97,7 +102,11 @@ def todo(sport, cand_dir='.', now=None):
         et = now.astimezone(ZoneInfo('America/New_York'))
         mid = (et + timedelta(days=1)).replace(hour=3, minute=0)          # tonight's slate, late West Coast starts included
         win = max(LEAN_H, (mid - et).total_seconds() / 3600 if et.hour >= LEAN_HOUR else 0)
-    gaps = [g for g in games.values() if g.get('gap_flag') and upcoming(g, win)
+    every = notes                                      # the pre-game check below looks at every note, shown or not
+    if sport in note_fresh.SPORTS:
+        notes = {k: x for k, x in notes.items() if note_fresh.fresh(sport, k, x.get('checked'), now=now)}
+    ready = lambda g: sport not in note_fresh.SPORTS or (note_fresh.ready_at(sport, g['gid']) or now) <= now
+    gaps = [g for g in games.values() if g.get('gap_flag') and upcoming(g, win) and ready(g)
             and not (notes.get(str(g['gid'])) or {}).get('verdict')]
     # researched but no one-line 'why' for the card (Dylan, 2026-11-30: a card showed a news line instead of an answer)
     nowhy = [g for g in games.values() if upcoming(g, win) and (notes.get(str(g['gid'])) or {}).get('verdict')
@@ -105,7 +114,7 @@ def todo(sport, cand_dir='.', now=None):
     swings = []
     for s in ([] if sport in LEAN else c.get('swings_to_explain') or []):
         g = games.get(str(s['gid']))
-        if g and upcoming(g, win) and not ((notes.get(str(s['gid'])) or {}).get('swings') or {}).get(s['team']):
+        if g and upcoming(g, win) and ready(g) and not ((notes.get(str(s['gid'])) or {}).get('swings') or {}).get(s['team']):
             swings.append({**s, 'game': f"{g.get('away')} @ {g.get('home')}", 'kick': g.get('kick')})
     try:
         age = (now - datetime.fromisoformat(n['generated'])).total_seconds() / 3600
@@ -119,7 +128,7 @@ def todo(sport, cand_dir='.', now=None):
         k = _kick(g)
         if k is None or not (now < k <= now + timedelta(hours=FINAL_H)):
             continue
-        entry = notes.get(gid) or {}
+        entry = every.get(gid) or {}
         tw = [teams.get(g.get('home')) or {}, teams.get(g.get('away')) or {}]
         if not (entry.get('verdict') or entry.get('swings') or any(t.get('watch') for t in tw)):
             continue
