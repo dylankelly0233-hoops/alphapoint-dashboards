@@ -250,7 +250,7 @@ def college_reasons(away, home, ranks, home_margin):
     return reasons
 
 
-BIG_TOP, BIG_LINE = 50, 8.0
+BIG_TOP, BIG_LINE = 50, 12.0
 
 
 def college_game_of_the_day(days, featured, rating, power_teams):
