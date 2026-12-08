@@ -1,1371 +1,463 @@
 {
  "sport": "nfl",
- "generated": "2026-12-07T17:38:05-05:00",
+ "generated": "2026-12-08T10:36:40-05:00",
  "teams": {
-  "ARI": {
-   "checked": "2026-12-07T10:36:21-05:00",
-   "watch": [
-    {
-     "direction": "unclear",
-     "since": "2026-11-16",
-     "text": "QB Carson Beck (back spasms) missed Weeks 11-12 and practice again Thursday; Kedon Slovis is expected to make his first NFL start, the fifth QB the Cardinals use this season.",
-     "source": "Yahoo Sports",
-     "url": "https://sports.yahoo.com/nfl/articles/cardinals-eagles-week-13-injury-110000234.html",
-     "date": "2026-12-04"
-    },
-    {
-     "direction": "unclear",
-     "since": "2026-11-23",
-     "text": "The Cardinals fired defensive coordinator Nick Rallis on Nov. 23; Teryl Austin is interim DC.",
-     "source": "ESPN",
-     "url": "https://www.espn.com/nfl/story/_/id/50575938/cardinals-fire-defensive-coordinator-nick-rallis-sources-say",
-     "date": "2026-11-23"
-    }
-   ]
-  },
   "ATL": {
-   "checked": "2026-12-07T17:38:05-05:00",
+   "checked": "2026-12-08T10:36:40-05:00",
    "watch": [
     {
      "direction": "too_high",
-     "since": "2026-12-07",
-     "text": "Quarterback Michael Penix Jr. is out for the Browns game with a left shoulder injury, so Andy Dalton likely starts. Our Falcons rating comes from games with Penix, so it likely overstates them now.",
+     "since": "2026-12-06",
+     "text": "QB Michael Penix Jr. (shoulder) is out vs. Cleveland and Andy Dalton starts; our rating was built mostly with Penix.",
      "source": "ESPN",
      "url": "https://www.espn.com/nfl/story/_/id/50715286/falcons-rule-michael-penix-jr-shoulder-week-14",
      "date": "2026-12-07"
     }
    ]
   },
+  "BAL": {
+   "checked": "2026-12-08T10:36:40-05:00",
+   "watch": []
+  },
   "BUF": {
-   "checked": "2026-12-07T17:38:05-05:00",
+   "checked": "2026-12-08T10:36:40-05:00",
    "watch": [
     {
-     "direction": "too_high",
-     "since": "2026-12-06",
-     "text": "Right guard O'Cyrus Torrence left Foxboro in a walking boot after the 26-24 loss to New England and is being evaluated.",
+     "direction": "unclear",
+     "since": "2026-12-07",
+     "text": "Right guard O'Cyrus Torrence left in a walking boot and is being evaluated.",
      "source": "Yahoo Sports",
      "url": "https://sports.yahoo.com/nfl/articles/bills-vs-packers-injury-buffalo-124004267.html",
      "date": "2026-12-07"
-    },
-    {
-     "direction": "too_high",
-     "since": "2026-11-22",
-     "text": "CB Christian Benford (groin) and DL T.J. Sanders (shoulder) are questionable after limited practice all week; Buffalo has no one ruled out.",
-     "source": "Patriots injury report",
-     "url": "https://www.patriots.com/news/week-13-injury-report-patriots-vs-bills",
-     "date": "2026-12-02"
     }
    ]
   },
   "CAR": {
-   "checked": "2026-12-07T10:36:21-05:00",
+   "checked": "2026-12-08T10:36:40-05:00",
    "watch": [
     {
      "direction": "too_high",
-     "since": "2026-11-28",
-     "text": "LB Patrick Jones II (ankle) missed Monday's 38-20 win at Tampa Bay and CBs Jaycee Horn and Akayleb Evans are on IR.",
+     "since": "2026-12-01",
+     "text": "Cornerbacks Jaycee Horn and Akayleb Evans are on injured reserve.",
      "source": "NFL injury report",
      "url": "https://www.nfl.com/injuries/",
      "date": "2026-12-01"
-    },
-    {
-     "direction": "too_low",
-     "since": "2026-09-21",
-     "text": "CB Jaycee Horn (quad, on IR since Week 3) is expected to have his practice window opened this week; his return isn't guaranteed for Week 13.",
-     "source": "Pro Football Rumors",
-     "url": "https://www.profootballrumors.com/2026/12/panthers-cb-jaycee-horn-expected-to-return-to-practice",
-     "date": "2026-12-02"
-    },
-    {
-     "direction": "too_low",
-     "since": "2026-12-04",
-     "text": "LB Patrick Jones II (ankle) has no injury designation for Minnesota; OT Rasheed Walker and Monroe Freeling are questionable.",
-     "source": "Panthers.com",
-     "url": "https://www.panthers.com/news/week-13-friday-injury-report-starting-tackles-listed-as-questionable-monroe-freeling-rasheed-walker-panthers-vikings",
-     "date": "2026-12-04"
     }
    ]
   },
   "CHI": {
-   "checked": "2026-12-07T10:36:21-05:00",
-   "watch": [
-    {
-     "direction": "too_high",
-     "since": "2026-11-26",
-     "text": "CB Kyler Gordon (shoulder, missed the last two games) and RT Darnell Wright (calf) are questionable for Jacksonville; TE Colston Loveland (knee) is out.",
-     "source": "Chicago Bears",
-     "url": "https://www.chicagobears.com/news/injury-update-colston-loveland-out-darnell-wright-questionable-for-jaguars-game",
-     "date": "2026-12-04"
-    }
-   ],
-   "verified_numbers": [
-    "two"
-   ]
+   "checked": "2026-12-08T10:36:40-05:00",
+   "watch": []
   },
   "CIN": {
-   "watch": [
-    {
-     "direction": "too_low",
-     "since": "2026-11-29",
-     "text": "G Dalton Risner (knee) practiced fully; QB Joe Burrow (ankle) went full Thursday and WR Tee Higgins (hamstring) was upgraded to limited.",
-     "source": "Bengals injury report",
-     "url": "https://www.bengals.com/news/week-13-2026-injury-report-browns-bengals",
-     "date": "2026-12-04"
-    }
-   ],
-   "checked": "2026-12-07T10:36:21-05:00"
+   "checked": "2026-12-08T10:36:40-05:00",
+   "watch": []
   },
   "CLE": {
-   "watch": [
-    {
-     "direction": "too_high",
-     "since": "2026-11-29",
-     "text": "QB Deshaun Watson is out for the season (fractured tibial plateau, lateral ligaments; surgery Monday) and Shedeur Sanders starts; our ratings carry Watson's starts.",
-     "source": "Cleveland Browns",
-     "url": "https://www.clevelandbrowns.com/news/deshaun-watson-to-undergo-season-ending-surgery-to-repair-fracture-and-lateral-ligaments",
-     "date": "2026-11-30"
-    }
-   ],
-   "checked": "2026-12-07T10:36:21-05:00"
-  },
-  "DAL": {
-   "checked": "2026-12-07T17:38:05-05:00",
+   "checked": "2026-12-08T10:36:40-05:00",
    "watch": [
     {
      "direction": "too_high",
      "since": "2026-11-30",
-     "text": "Tight end Jake Ferguson, receivers KaVontae Turpin and Jonathan Mingo, and guard T.J. Bass are out Monday night, and guard Tyler Booker is questionable (may or may not play). Defensive tackle Quinnen Williams has no designation.",
-     "source": "Dallas News",
-     "url": "https://www.dallasnews.com/sports/cowboys/article/cowboys-seahawks-final-injury-report-tyler-booker-22566730.php",
-     "date": "2026-12-07"
+     "text": "QB Deshaun Watson is out for the season; Shedeur Sanders starts.",
+     "source": "Cleveland Browns",
+     "url": "https://www.clevelandbrowns.com/news/deshaun-watson-to-undergo-season-ending-surgery-to-repair-fracture-and-lateral-ligaments",
+     "date": "2026-11-30"
     }
    ]
   },
   "DEN": {
-   "checked": "2026-12-07T10:36:21-05:00",
-   "watch": [
-    {
-     "direction": "unclear",
-     "since": "2026-12-04",
-     "text": "RB RJ Harvey (knee) is questionable after practicing fully all week; TE Caleb Lohner (foot) is the only Bronco ruled out.",
-     "source": "Denver Broncos",
-     "url": "https://www.denverbroncos.com/news/injuryreport/injury-report-rb-rj-harvey-listed-as-questionable-for-broncos-week-13-game-vs-dolphins",
-     "date": "2026-12-04"
-    }
-   ]
+   "checked": "2026-12-08T10:36:40-05:00",
+   "watch": []
   },
   "DET": {
-   "checked": "2026-12-07T17:38:05-05:00",
+   "checked": "2026-12-08T10:36:40-05:00",
    "watch": [
     {
      "direction": "too_high",
-     "since": "2026-12-06",
-     "text": "Star left tackle Penei Sewell (MCL sprain) is expected out at least six weeks, and running back Jahmyr Gibbs has a low ankle sprain (day to day). Our rating includes games with both, so it likely overstates the Lions.",
+     "since": "2026-12-07",
+     "text": "Left tackle Penei Sewell (MCL) is out at least six weeks, and Aidan Hutchinson is out for the season.",
      "source": "Yahoo Sports",
      "url": "https://sports.yahoo.com/nfl/articles/penei-sewell-suffers-knee-injury-193728181.html",
      "date": "2026-12-07"
-    },
-    {
-     "direction": "too_high",
-     "since": "2026-11-16",
-     "text": "DE Aidan Hutchinson (ACL, season) and LB Jack Campbell are on IR and rookie DT Skyler Gill-Howard went on IR; our ratings include games with them.",
-     "source": "NFL.com",
-     "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-wednesday-nov-25",
-     "date": "2026-11-25"
     }
    ]
   },
   "GB": {
-   "checked": "2026-12-07T17:38:05-05:00",
+   "checked": "2026-12-08T10:36:40-05:00",
    "watch": [
     {
-     "direction": "too_high",
-     "since": "2026-12-06",
-     "text": "Right guard Aaron Banks left the win over New Orleans with an elbow injury that the team calls short term.",
+     "direction": "unclear",
+     "since": "2026-12-07",
+     "text": "Right guard Aaron Banks left Sunday's game with an elbow injury, described as short-term.",
      "source": "Yahoo Sports",
      "url": "https://sports.yahoo.com/nfl/articles/bills-vs-packers-injury-buffalo-124004267.html",
      "date": "2026-12-07"
-    },
-    {
-     "direction": "too_low",
-     "since": "2026-11-25",
-     "text": "Edge Micah Parsons made his season debut at the Rams (Nov. 25); our ratings were built without him.",
-     "source": "ESPN",
-     "url": "https://www.espn.com/nfl/story/_/id/50602564/packers-micah-parsons-accountability-rams-return",
-     "date": "2026-11-26"
-    },
-    {
-     "direction": "too_low",
-     "since": "2026-11-29",
-     "text": "RB Josh Jacobs (fractured finger), out two of the last three games, was limited Wednesday and is expected back at New Orleans.",
-     "source": "Saints injury report",
-     "url": "https://www.neworleanssaints.com/news/injury-report-green-bay-packers-vs-new-orleans-saints-2026-nfl-week-13-wednesday",
-     "date": "2026-12-02"
     }
    ]
   },
   "HOU": {
-   "checked": "2026-12-07T10:36:21-05:00",
-   "watch": [
-    {
-     "direction": "unclear",
-     "since": "2026-11-29",
-     "text": "Official Friday report: DE Danielle Hunter (hamstring) is out (DNP all week); DE Will Anderson Jr. (eye) practiced fully Thursday and Friday. WR Kayshon Boutte is also out; WR Marvin Harrison Jr. (full Friday) and Tank Dell are questionable.",
-     "source": "Steelers.com injury report",
-     "url": "https://www.steelers.com/news/week-13-injury-report-texans",
-     "date": "2026-12-04"
-    },
-    {
-     "direction": "too_high",
-     "since": "2026-11-17",
-     "text": "LB Azeez Al-Shaair is on IR and DE Chris Braswell is out for the season; G Keylan Rutledge (neck) missed Week 12.",
-     "source": "NFL injury report",
-     "url": "https://www.nfl.com/injuries/",
-     "date": "2026-11-30"
-    }
-   ]
-  },
-  "JAX": {
-   "checked": "2026-12-07T10:36:21-05:00",
+   "checked": "2026-12-08T10:36:40-05:00",
    "watch": [
     {
      "direction": "too_high",
-     "since": "2026-11-29",
-     "text": "LT Walker Little and CB Jarrian Jones are out for the season (knees), the Jaguars' fourth and fifth season-ending losses; TE Brenton Strange is in the concussion protocol.",
-     "source": "ESPN",
-     "url": "https://www.espn.com/nfl/story/_/id/50644007/sources-walker-little-feared-season-ending-injury",
-     "date": "2026-11-30"
-    },
-    {
-     "direction": "too_high",
-     "since": "2026-11-22",
-     "text": "WR Parker Washington (shoulder), RB Bhayshul Tuten and TE Brenton Strange (concussion) are all ruled out for Chicago; RT Anton Harrison is on IR.",
-     "source": "Yahoo Sports",
-     "url": "https://sports.yahoo.com/nfl/articles/bears-final-injury-report-game-192934140.html",
-     "date": "2026-12-04"
-    }
-   ]
-  },
-  "KC": {
-   "checked": "2026-12-07T17:38:05-05:00",
-   "watch": [
-    {
-     "direction": "too_low",
-     "since": "2026-12-07",
-     "text": "Right guard Trey Smith and tackle Josh Ezeudu are progressing and could play at Cincinnati, per Andy Reid; defensive end R Mason Thomas hurt an ankle against the Rams.",
-     "source": "A to Z Sports",
-     "url": "https://atozsports.com/nfl/kansas-city-chiefs-news/chiefs-andy-reid-latest-injury-updates-week-14-tyquan-thornton-omarr-norman-lott-trey-smith/",
-     "date": "2026-12-07"
-    },
-    {
-     "direction": "too_low",
-     "since": "2026-11-09",
-     "text": "RB Kenneth Walker III (groin) missed three straight games and returned for Thursday's game at the Rams, active with no injury designation.",
-     "source": "AP via KSL",
-     "url": "https://www.ksl.com/article/51649739/chiefs-rb-kenneth-walker-back-from-3-game-injury-absence-to-face-rams",
-     "date": "2026-12-04",
-     "checked": "2026-12-06T18:07:38-05:00",
-     "verified_numbers": [
-      "three"
-     ]
-    }
-   ]
-  },
-  "LA": {
-   "checked": "2026-12-07T17:38:05-05:00",
-   "watch": [
-    {
-     "direction": "too_high",
-     "since": "2026-10-11",
-     "text": "Receiver Davante Adams stays on injured reserve; coach Sean McVay says his practice window won't open this week, so he misses a seventh straight game. Receiver Puka Nacua is out for the season.",
-     "source": "Yahoo Sports",
-     "url": "https://sports.yahoo.com/nfl/articles/rams-davante-adams-week-14-181500268.html",
-     "date": "2026-12-07"
-    },
-    {
-     "direction": "too_high",
-     "since": "2026-11-12",
-     "text": "WR Puka Nacua (MCL surgery) is out and the Rams won't open WR Davante Adams' practice window, so both miss Kansas City.",
-     "source": "NBC Sports",
-     "url": "https://nbcsports.com/fantasy/football/player-news/2026-11-28/rams-wont-open-davante-adams-practice-window",
-     "date": "2026-11-28"
-    },
-    {
-     "direction": "too_high",
-     "since": "2026-11-25",
-     "text": "LG Bill Murray (Achilles) is out for the season and TE Davis Allen went on IR, leaving the Rams thin at tight end.",
-     "source": "Rams",
-     "url": "https://www.therams.com/news/rams-injury-updates-steve-avila-bill-murray-davis-allen-tyler-higbee-davante-adams-week-13-2026-chiefs",
-     "date": "2026-11-28"
-    }
-   ]
-  },
-  "LAC": {
-   "checked": "2026-12-07T10:36:21-05:00",
-   "watch": [
-    {
-     "direction": "unclear",
-     "since": "2026-11-22",
-     "text": "QB Justin Herbert (concussion) missed the loss to New England; he was a full participant Thursday and Friday, and a Saturday report says he cleared the protocol and will play Sunday.",
-     "source": "Bleacher Report (citing Tom Pelissero)",
-     "url": "https://bleacherreport.com/articles/25538439-justin-herbert-injury-update-latest-chargers-qbs-recovery-concussion-and-status-vs-bucs",
-     "date": "2026-12-05"
-    },
-    {
-     "direction": "too_low",
-     "since": "2026-11-29",
-     "text": "The 35-10 home loss came with DJ Uiagalelei in his first NFL start; if Herbert returns, that result is a poor guide to this week's team.",
-     "source": "Yahoo Sports",
-     "url": "https://sports.yahoo.com/nfl/articles/patriots-accomplished-something-against-chargers-113541418.html",
-     "date": "2026-11-30"
-    }
-   ]
-  },
-  "MIA": {
-   "checked": "2026-12-07T17:38:05-05:00",
-   "watch": [
-    {
-     "direction": "too_low",
-     "since": "2026-12-07",
-     "text": "Quarterback Malik Willis (out since Week 9) returns to practice Wednesday; coach Jeff Hafley doesn't yet know if he can play. Our rating comes from games with backup Kyle McCord, so it could be too low if Willis plays.",
-     "source": "Yahoo Sports",
-     "url": "https://sports.yahoo.com/nfl/articles/dolphins-quarterback-malik-willis-return-204133525.html",
-     "date": "2026-12-07"
-    },
-    {
-     "direction": "too_high",
-     "since": "2026-11-09",
-     "text": "QB Malik Willis (groin/core) is on IR and Kyle McCord has started three straight; RT Austin Jackson (elbow/knee), WR Jared Wayne and punter Bradley Pinion are out, C Aaron Brewer is questionable.",
-     "source": "Miami Dolphins",
-     "url": "https://www.miamidolphins.com/news/injury-report-week-13-dolphins-at-broncos",
-     "date": "2026-12-05"
-    }
-   ]
-  },
-  "MIN": {
-   "checked": "2026-12-07T17:38:05-05:00",
-   "watch": [
-    {
-     "direction": "too_high",
-     "since": "2026-12-06",
-     "text": "Pass rusher Andrew Van Ginkel hurt his shoulder in the win over Carolina, and linebacker Blake Cashman and cornerback Isaiah Rodgers are also hurt. Minnesota plays Thursday on a short week.",
-     "source": "Heavy.com",
-     "url": "https://heavy.com/sports/nfl/minnesota-vikings/new-injury-concern-short-week/",
-     "date": "2026-12-07"
-    },
-    {
-     "direction": "unclear",
-     "since": "2026-11-15",
-     "text": "Kirk Cousins, acquired after Kyler Murray's hamstring strain, has started Weeks 10-12 and stays the starter though Murray is healthy again; our ratings also carry Murray's earlier starts.",
-     "source": "Yahoo Sports",
-     "url": "https://sports.yahoo.com/nfl/articles/vikings-decision-kyler-murray-comes-164500194.html",
-     "date": "2026-11-27"
-    }
-   ]
-  },
-  "NE": {
-   "checked": "2026-12-07T17:38:05-05:00",
-   "watch": [
-    {
-     "direction": "too_high",
-     "since": "2026-11-15",
-     "text": "Quarterback Drake Maye (fractured fibula) is still out, so backup Tommy DeVito likely starts Thursday. Our rating comes partly from games with Maye. Defensive tackle Christian Barmore could return.",
-     "source": "Heavy.com",
-     "url": "https://heavy.com/sports/nfl/new-england-patriots/patriots-christian-barmore-injury-return-vikings/",
-     "date": "2026-12-07"
-    },
-    {
-     "direction": "too_high",
-     "since": "2026-11-15",
-     "text": "QB Drake Maye (fractured fibula) is out and Tommy DeVito starts; our ratings carry Maye's games, though DeVito went 17 of 22 for 2 TDs in the 35-10 win at the Chargers.",
-     "source": "Yahoo Sports",
-     "url": "https://sports.yahoo.com/nfl/articles/patriots-accomplished-something-against-chargers-113541418.html",
-     "date": "2026-11-30"
-    }
-   ]
-  },
-  "NO": {
-   "checked": "2026-12-07T10:36:21-05:00",
-   "watch": [
-    {
-     "direction": "too_high",
-     "since": "2026-11-29",
-     "text": "QB Tyler Shough is out indefinitely with an AC joint sprain in his throwing shoulder (hurt in the 19-9 loss at Cincinnati); Spencer Rattler starts. Our ratings were built with Shough.",
-     "source": "NBC Sports",
-     "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-01/pelissero-shough-shoulder-out-indefinitely",
-     "date": "2026-12-01"
-    },
-    {
-     "direction": "too_low",
-     "since": "2026-11-09",
-     "text": "OTs Taliese Fuaga and Asim Richards (knees), inactive at Cincinnati, were limited Wednesday and could return vs. Green Bay.",
-     "source": "Saints injury report",
-     "url": "https://www.neworleanssaints.com/news/injury-report-green-bay-packers-vs-new-orleans-saints-2026-nfl-week-13-wednesday",
+     "since": "2026-11-30",
+     "text": "Linebacker Azeez Al-Shaair is on injured reserve and DE Chris Braswell is out for the season.",
+     "source": "Heavy (KPRC report)",
+     "url": "https://heavy.com/sports/nfl/houston-texans/anderson-practice-injury-update-roster-steelers/",
      "date": "2026-12-02"
-    }
-   ]
-  },
-  "NYG": {
-   "checked": "2026-12-07T17:38:05-05:00",
-   "watch": [
-    {
-     "direction": "too_low",
-     "since": "2026-12-07",
-     "text": "Coach John Harbaugh is optimistic running backs Cam Skattebo and Tyrone Tracy Jr. can return against Seattle, and says Abdul Carter's neck issue is not long term.",
-     "source": "Yahoo Sports",
-     "url": "https://sports.yahoo.com/nfl/articles/cam-skattebo-giants-john-harbaugh-211113513.html",
-     "date": "2026-12-07"
-    },
-    {
-     "direction": "too_high",
-     "since": "2026-11-29",
-     "text": "WR Malik Nabers (heel), Edge Abdul Carter (neck) and RB Cam Skattebo did not practice Wednesday; Harbaugh expects Nabers and Carter to 'probably' play.",
-     "source": "Sports Illustrated",
-     "url": "https://www.si.com/nfl/giants/onsi/giants-injury-report-week-13-carter-nabers-skattebo-49ers-01m8wa5qc9g7",
-     "date": "2026-12-02"
-    }
-   ]
-  },
-  "PHI": {
-   "checked": "2026-12-07T10:36:21-05:00",
-   "watch": [
-    {
-     "direction": "too_high",
-     "since": "2026-10-25",
-     "text": "Jalen Hurts is on IR; Tanner McKee and Joe Milton have started since Week 7. Our ratings still carry early-season games with Hurts.",
-     "source": "Eagles",
-     "url": "https://www.philadelphiaeagles.com/team/injury-report/week/reg-12",
-     "date": "2026-11-23"
-    },
-    {
-     "direction": "too_high",
-     "since": "2026-11-26",
-     "text": "TE Dallas Goedert (shoulder) is out for Arizona; WR DeVonta Smith (glute, elbow) is questionable on the final report, and RB Saquon Barkley (stinger) returned to practice.",
-     "source": "Yahoo Sports",
-     "url": "https://sports.yahoo.com/nfl/articles/devonta-smith-injury-reveals-eagles-125131611.html",
-     "date": "2026-12-05"
-    }
-   ]
-  },
-  "PIT": {
-   "checked": "2026-12-07T10:36:21-05:00",
-   "watch": [
-    {
-     "direction": "too_high",
-     "since": "2026-11-24",
-     "text": "Pittsburgh benched and released QB Aaron Rodgers; Mason Rudolph started the 27-5 win over Denver (two defensive TDs). Our ratings carry Rodgers' starts.",
-     "source": "CBS Sports",
-     "url": "https://www.cbssports.com/nfl/news/steelers-vs-broncos-live-updates-score-highlights/live/",
-     "date": "2026-11-27"
-    },
-    {
-     "direction": "too_high",
-     "since": "2026-12-02",
-     "text": "S DeShon Elliott is going back on IR for another surgery on the same knee, likely ending his season, per ESPN's Brooke Pryor.",
-     "source": "Behind the Steel Curtain",
-     "url": "https://behindthesteelcurtain.com/pittsburgh-steelers-news/178923/steelers-safety-deshon-elliott-going-back-on-ir",
-     "date": "2026-12-02"
-    }
-   ]
-  },
-  "SEA": {
-   "checked": "2026-12-07T17:38:05-05:00",
-   "watch": [
-    {
-     "direction": "too_low",
-     "since": "2026-11-16",
-     "text": "Guard Quenton Nelson returns Monday night after missing three games, which helps Seattle. Running back Jadarian Price tore his ACL and right tackle Abraham Lucas is out again.",
-     "source": "Seattle Sports",
-     "url": "https://sports.mynorthwest.com/nfl/seattle-seahawks/injury-report-seattle-seahawks-rule-out-4-players-vs-cowboys",
-     "date": "2026-12-07"
-    },
-    {
-     "direction": "too_low",
-     "since": "2026-11-24",
-     "text": "QB Sam Darnold, who missed Weeks 9-10 (Drew Lock started), returned for the 20-17 loss at San Francisco; our ratings still carry the Lock games.",
-     "source": "Seahawks",
-     "url": "https://www.seahawks.com/news/sam-darnold-set-to-return-for-seahawks-week-12-road-game-vs-49ers-it-s-great-to-be-back",
-     "date": "2026-11-27"
-    }
-   ]
-  },
-  "SF": {
-   "watch": [
-    {
-     "direction": "unclear",
-     "since": "2026-11-23",
-     "text": "QB Brock Purdy (ankle) missed Week 12 and is trending toward playing; GM John Lynch said he starts if he passes all his markers. Mac Jones was also limited.",
-     "source": "Niners Nation",
-     "url": "https://www.ninersnation.com/san-francisco-49ers-injuries/166684/mike-evans-and-deebo-samuel-miss-practice-brock-purdy-is-trending-in-the-right-direction",
-     "date": "2026-12-04"
-    },
-    {
-     "direction": "too_high",
-     "since": "2026-11-29",
-     "text": "RG Dominick Puni (knee) is week-to-week and RT Colton McKivitz is on IR, so two starting linemen are out.",
-     "source": "49ers Webzone",
-     "url": "https://www.49erswebzone.com/articles/205684-report-dominick-considered-week-to-week-injury/",
-     "date": "2026-11-30"
-    }
-   ],
-   "checked": "2026-12-07T10:36:21-05:00"
-  },
-  "TB": {
-   "checked": "2026-12-07T10:36:21-05:00",
-   "watch": [
-    {
-     "direction": "too_high",
-     "since": "2026-11-23",
-     "text": "S Antoine Winfield Jr. (ankle) has missed two games, including Monday's 38-20 home loss to Carolina, and did not practice Thursday.",
-     "source": "Buccaneers.com",
-     "url": "https://buccaneers.com/news/buccaneers-chargers-injury-report-dec-3-week-13",
-     "date": "2026-12-04"
-    },
-    {
-     "direction": "too_high",
-     "since": "2026-11-22",
-     "text": "QB Baker Mayfield is playing through plantar fasciitis and a right thumb issue; after Monday's loss he said his poor game was 'not injury-related at all.'",
-     "source": "Yahoo Sports",
-     "url": "https://sports.yahoo.com/nfl/articles/baker-mayfield-gives-fiery-answer-120000200.html",
-     "date": "2026-12-01"
-    }
-   ]
-  },
-  "TEN": {
-   "checked": "2026-12-07T15:23:05-05:00",
-   "watch": [
-    {
-     "direction": "too_high",
-     "since": "2026-11-08",
-     "text": "Three OL starters are on IR (Skoronski, Slater, Carmona); CB Cordale Flott (neck) was inactive at Jacksonville.",
-     "source": "ESPN game-day inactives",
-     "url": "https://www.espn.com/nfl/game/_/gameId/401873090",
-     "date": "2026-11-29"
-    }
-   ]
-  },
-  "WAS": {
-   "checked": "2026-12-07T17:38:05-05:00",
-   "watch": [
-    {
-     "direction": "too_high",
-     "since": "2026-12-06",
-     "text": "Quarterback Jayden Daniels sprained his left ankle in the loss to Tennessee but had a clean MRI, and the Commanders expect him to practice. If he sits, our rating likely overstates the team.",
-     "source": "Yahoo Sports",
-     "url": "https://sports.yahoo.com/nfl/articles/commanders-reveal-good-news-jayden-201653769.html",
-     "date": "2026-12-07"
-    },
-    {
-     "direction": "too_high",
-     "since": "2026-11-29",
-     "text": "Rookie WR Antonio Williams is expected to have meniscus surgery this week and miss at least a few weeks; WR Terry McLaurin is on IR.",
-     "source": "CBS Sports",
-     "url": "https://www.cbssports.com/nfl/news/commanders-antonio-williams-expected-to-have-surgery-miss-few-weeks/",
-     "date": "2026-11-30"
-    },
-    {
-     "direction": "too_high",
-     "since": "2026-11-20",
-     "text": "G Sam Cosmi and OLB Odafe Oweh went full Thursday and Friday with no game designation; G Lucas Patrick is questionable; WR Antonio Williams, WR Luke McCaffrey and CB Amik Robertson are out.",
-     "source": "Commanders",
-     "url": "https://www.commanders.com/news/commanders-vs-titans-week-13-injury-report-2026",
-     "date": "2026-12-04"
     }
    ]
   },
   "IND": {
+   "checked": "2026-12-08T10:36:40-05:00",
+   "watch": []
+  },
+  "JAX": {
+   "checked": "2026-12-08T10:36:40-05:00",
    "watch": [
     {
-     "direction": "unclear",
-     "since": "2026-11-29",
-     "text": "The Colts released QB Daniel Jones; Anthony Richardson Sr. started the 34-30 loss to the Giants and is the starter. Our ratings carry 11 games with Jones.",
+     "direction": "too_high",
+     "since": "2026-11-30",
+     "text": "Left tackle Walker Little and cornerback Jarrian Jones are out for the season.",
      "source": "ESPN",
-     "url": "https://www.espn.com/nfl/story/_/id/50542293/colts-release-qb-daniel-jones-blowout-loss-texans",
-     "date": "2026-11-24"
+     "url": "https://www.espn.com/nfl/story/_/id/50644007/sources-walker-little-feared-season-ending-injury",
+     "date": "2026-11-30"
     }
-   ],
-   "checked": "2026-12-07T10:36:21-05:00"
+   ]
   },
-  "LV": {
-   "watch": [
-    {
-     "direction": "unclear",
-     "since": "2026-11-15",
-     "text": "Fernando Mendoza has started since Week 10 after the Raiders traded Kirk Cousins to Minnesota; our ratings still carry Cousins' earlier starts.",
-     "source": "NBC Sports",
-     "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-11-10/mendoza-to-take-over-as-raiders-starter",
-     "date": "2026-11-10"
-    }
-   ],
-   "checked": "2026-12-07T10:36:21-05:00"
-  },
-  "BAL": {
-   "checked": "2026-12-07T10:36:21-05:00",
+  "KC": {
+   "checked": "2026-12-08T10:36:40-05:00",
    "watch": [
     {
      "direction": "too_low",
-     "since": "2026-11-05",
-     "text": "QB Lamar Jackson (thumb surgery, injured reserve) has missed the Ravens' losing streak; if he returns, results with Brissett understate the team. No return date set.",
-     "source": "Rotoballer",
-     "url": "https://www.rotoballer.com/player-news/ravens-do-not-have-a-timeline-on-lamar-jacksons-return/2008679",
-     "date": "2026-12-02"
+     "since": "2026-12-07",
+     "text": "Guard Trey Smith and tackle Josh Ezeudu are progressing toward a return; left tackle Josh Simmons is out for the season.",
+     "source": "A to Z Sports",
+     "url": "https://atozsports.com/nfl/kansas-city-chiefs-news/chiefs-andy-reid-latest-injury-updates-week-14-tyquan-thornton-omarr-norman-lott-trey-smith/",
+     "date": "2026-12-07"
+    }
+   ]
+  },
+  "LA": {
+   "checked": "2026-12-08T10:36:40-05:00",
+   "watch": [
+    {
+     "direction": "too_high",
+     "since": "2026-12-07",
+     "text": "Wide receivers Puka Nacua (out for the season) and Davante Adams (injured reserve) are both out.",
+     "source": "Yahoo Sports",
+     "url": "https://sports.yahoo.com/nfl/articles/rams-davante-adams-week-14-181500268.html",
+     "date": "2026-12-07"
+    }
+   ]
+  },
+  "LAC": {
+   "checked": "2026-12-08T10:36:40-05:00",
+   "watch": [
+    {
+     "direction": "too_low",
+     "since": "2026-12-06",
+     "text": "QB Justin Herbert is back from a concussion; the Chargers lost 35-10 to New England in Week 12 with a backup QB, which may leave us too low on them.",
+     "source": "Chargers inactives report",
+     "url": "https://www.nfl.com/injuries/",
+     "date": "2026-12-06"
+    }
+   ]
+  },
+  "LV": {
+   "checked": "2026-12-08T10:36:40-05:00",
+   "watch": []
+  },
+  "MIA": {
+   "checked": "2026-12-08T10:36:40-05:00",
+   "watch": [
+    {
+     "direction": "unclear",
+     "since": "2026-11-22",
+     "text": "Miami has lost three straight with Kyle McCord; QB Malik Willis (core, on IR) may return, which would raise the Dolphins.",
+     "source": "Yahoo Sports",
+     "url": "https://sports.yahoo.com/nfl/articles/dolphins-quarterback-malik-willis-return-204133525.html",
+     "date": "2026-12-07"
+    }
+   ]
+  },
+  "MIN": {
+   "checked": "2026-12-08T10:36:40-05:00",
+   "watch": [
+    {
+     "direction": "unclear",
+     "since": "2026-12-07",
+     "text": "Edge Andrew Van Ginkel hurt his shoulder Sunday with no update.",
+     "source": "Heavy.com",
+     "url": "https://heavy.com/sports/nfl/minnesota-vikings/new-injury-concern-short-week/",
+     "date": "2026-12-07"
+    }
+   ]
+  },
+  "NE": {
+   "checked": "2026-12-08T10:36:40-05:00",
+   "watch": [
+    {
+     "direction": "too_high",
+     "since": "2026-11-15",
+     "text": "QB Drake Maye (fractured fibula) has been out since Week 10; ratings include games with Tommy DeVito, so the Patriots may be rated a bit differently once Maye returns (possibly Week 18).",
+     "source": "Heavy.com",
+     "url": "https://heavy.com/sports/nfl/minnesota-vikings/drake-maye-injury-week-14/",
+     "date": "2026-12-07"
+    }
+   ]
+  },
+  "NO": {
+   "checked": "2026-12-08T10:36:40-05:00",
+   "watch": [
+    {
+     "direction": "unclear",
+     "since": "2026-12-06",
+     "text": "QB Tyler Shough (shoulder) missed last game; Spencer Rattler started.",
+     "source": "Yahoo Sports Week 13 inactives",
+     "url": "https://sports.yahoo.com/nfl/live/nfl-scores-news-live-updates-week-13-schedule-inactives-highlights-stats-where-to-watch-140614037.html",
+     "date": "2026-12-06"
+    }
+   ]
+  },
+  "NYG": {
+   "checked": "2026-12-08T10:36:40-05:00",
+   "watch": [
+    {
+     "direction": "too_low",
+     "since": "2026-12-07",
+     "text": "Running backs Cam Skattebo and Tyrone Tracy Jr. may return; Brian Burns and Tremaine Edmunds are on injured reserve.",
+     "source": "Yahoo Sports",
+     "url": "https://sports.yahoo.com/nfl/articles/cam-skattebo-giants-john-harbaugh-211113513.html",
+     "date": "2026-12-07"
     }
    ]
   },
   "NYJ": {
-   "watch": [],
-   "checked": "2026-12-07T10:36:21-05:00"
-  }
- },
- "games": {
-  "2026_13_KC_LA": {
-   "checked": "2026-12-07T10:36:21-05:00",
-   "verdict": "partly",
-   "reasons": [
-    {
-     "text": "Rams WRs Puka Nacua and Davante Adams miss Thursday, and C Coleman Shelton (hamstring) was ruled out on the final report; LG Steve Avila has no status and returns.",
-     "source": "Rams injury report",
-     "url": "https://www.therams.com/news/rams-injury-report-week-13-2026-vs-chiefs-coleman-shelton-ruled-out-steve-avila-good-to-go-for-thursday-night-football",
-     "date": "2026-12-02"
-    },
-    {
-     "text": "The Chiefs ruled out RG Trey Smith and OT Jaylon Moore (ankles), which cuts toward the Rams, but RB Kenneth Walker III (groin, out three games) is expected to play.",
-     "source": "NFL injury report",
-     "url": "https://www.nfl.com/news/nfl-week-13-injury-report-2026-season",
-     "date": "2026-12-02"
-    },
-    {
-     "text": "Pinnacle moved from Rams +1.5 to Rams +2.5 (away from our line) between Mon 7 PM and Tue 10 AM; no single news item found in that window beyond Monday's practice report.",
-     "source": "Arrowhead Pride",
-     "url": "https://www.arrowheadpride.com/kansas-city-chiefs-injuries/218025/chiefs-rams-week-13-monday-injury-report-3-chiefs-miss-practice",
-     "date": "2026-11-30"
-    }
-   ],
-   "returning": [
-    {
-     "team": "LA",
-     "player": "Steve Avila",
-     "text": "LG (hamstring) missed two games; limited on Monday's estimated report.",
-     "url": "https://www.therams.com/news/rams-injury-updates-steve-avila-bill-murray-davis-allen-tyler-higbee-davante-adams-week-13-2026-chiefs"
-    },
-    {
-     "team": "KC",
-     "player": "Kenneth Walker III",
-     "text": "RB (groin) missed three straight games; full participant Monday.",
-     "url": "https://www.espn.com/nfl/story/_/id/50594656/chiefs-rb-kenneth-walker-iii-groin-thursday-vs-bills"
-    }
-   ],
-   "swings": {
-    "KC": "Our Chiefs rating fell 1.3 pts this week after the 13-10 loss at Buffalo, while the market moved toward Kansas City on the Rams' receiver injuries (Nacua, Adams) and Walker's return."
-   },
-   "why": "The market has the Chiefs −2.5; our line has the Rams −0.5. The Rams play without Nacua, Adams and C Shelton, and Walker is back for Kansas City; ~1.5 pts unaccounted for.",
-   "numbers": {
-    "injury_pts": {
-     "Los Angeles Rams": 1.1,
-     "Kansas City Chiefs": 0.6
-    },
-    "gap_left": 1.5
-   },
-   "sources": [
-    {
-     "source": "NFL injury report",
-     "url": "https://www.nfl.com/news/nfl-week-13-injury-report-2026-season",
-     "date": "2026-12-02"
-    },
-    {
-     "source": "Rams injury report",
-     "url": "https://www.therams.com/news/rams-injury-report-week-13-2026-vs-chiefs-coleman-shelton-ruled-out-steve-avila-good-to-go-for-thursday-night-football",
-     "date": "2026-12-02"
-    }
-   ],
-   "verified_numbers": [
-    "13-10"
-   ]
+   "checked": "2026-12-08T10:36:40-05:00",
+   "watch": []
   },
-  "2026_13_DET_ATL": {
-   "checked": "2026-12-07T10:36:21-05:00",
-   "verdict": "partly",
-   "reasons": [
+  "PHI": {
+   "checked": "2026-12-08T10:36:40-05:00",
+   "watch": [
     {
-     "text": "Penix (back) is questionable but NFL Network reports he is expected to start after an MRI showed no concerning damage; Dalton is the fallback.",
-     "source": "NFL Network",
-     "url": "https://www.nfl.com/news/falcons-qb-michael-penix-jr-back-lions-expected-to-start",
-     "date": "2026-12-06"
-    },
-    {
-     "text": "Falcons QB Penix (back) is questionable and did not practice; Andy Dalton starts if he can't go. Lions CB Rakestraw and LB Rodriguez are out.",
-     "source": "Falcons Wire (Yahoo)",
-     "url": "https://sports.yahoo.com/nfl/articles/falcons-vs-lions-final-week-204829075.html",
-     "date": "2026-12-04"
-    },
-    {
-     "text": "DE Aidan Hutchinson (ACL) and LB Jack Campbell are on IR and DT Skyler Gill-Howard went on IR; our ratings include games with them.",
-     "source": "NFL.com",
-     "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-wednesday-nov-25",
-     "date": "2026-11-25"
-    }
-   ],
-   "swings": {
-    "ATL": "Nothing found on Atlanta beyond the 28-14 loss at Minnesota (Nov 29); the swing comes from our higher Detroit rating, not a Falcons lineup change.",
-    "DET": "The market has moved toward Detroit since the opener (Lions −3.5 to about −5.5 at Pinnacle) while our Lions rating slipped 0.6 pts after the 39-35 loss to Chicago, so our edge on Detroit shrank; the Lions' Thursday report showed G Tate Ratledge back at practice (Pride of Detroit, Dec 3), and no new Detroit absence explains our line falling."
-   },
-   "verified_numbers": [
-    "39-35",
-    "28-14"
-   ],
-   "why": "Penix is active for Atlanta; Detroit's defense lost Hutchinson and Campbell and has CB Rakestraw and edge Moore inactive; little is unaccounted for.",
-   "numbers": {
-    "gap_left": 0.5
-   },
-   "sources": [
-    {
-     "source": "Yahoo Sports Week 13 inactives",
-     "url": "https://sports.yahoo.com/nfl/live/nfl-scores-news-live-updates-week-13-schedule-inactives-highlights-stats-where-to-watch-140614037.html",
-     "date": "2026-12-06"
-    }
-   ]
-  },
-  "2026_13_JAX_CHI": {
-   "checked": "2026-12-07T10:36:21-05:00",
-   "verdict": "partly",
-   "reasons": [
-    {
-     "text": "Coen confirmed LT Walker Little and CB Jarrian Jones (knees) are out for the season; TE Brenton Strange is in the concussion protocol and RT Anton Harrison is on IR.",
-     "source": "ESPN",
-     "url": "https://www.espn.com/nfl/story/_/id/50644007/sources-walker-little-feared-season-ending-injury",
-     "date": "2026-11-30"
-    },
-    {
-     "text": "WR Parker Washington (shoulder) and RB Bhayshul Tuten were inactive in Week 12.",
-     "source": "ESPN game-day inactives",
-     "url": "https://www.espn.com/nfl/game/_/gameId/401873090",
-     "date": "2026-11-29"
-    },
-    {
-     "text": "Bears TE Colston Loveland (knee) is out; RT Darnell Wright (calf), CB Kyler Gordon (shoulder) and TE Hayden Large are questionable; Caleb Williams (finger) is on the report but Ben Johnson says no issue. Jaguars WR Parker Washington, RB Bhayshul Tuten and TE Brenton Strange (concussion) are out.",
-     "source": "Chicago Bears",
-     "url": "https://www.chicagobears.com/news/injury-update-colston-loveland-out-darnell-wright-questionable-for-jaguars-game",
-     "date": "2026-12-05"
-    }
-   ],
-   "why": "Jacksonville lost LT Little for the season and has WR Washington, RB Tuten and TE Strange inactive; Chicago has CB Gordon and TE Loveland inactive; ~2 pts unaccounted for.",
-   "numbers": {
-    "injury_pts": {
-     "Jacksonville Jaguars": 1.2,
-     "Chicago Bears": 0.4
-    },
-    "gap_left": 2.0
-   },
-   "sources": [
-    {
-     "source": "Yahoo Sports Week 13 inactives",
-     "url": "https://sports.yahoo.com/nfl/live/nfl-scores-news-live-updates-week-13-schedule-inactives-highlights-stats-where-to-watch-140614037.html",
-     "date": "2026-12-06"
-    }
-   ],
-   "verified_numbers": [
-    "two"
-   ]
-  },
-  "2026_13_GB_NO": {
-   "checked": "2026-12-07T10:36:21-05:00",
-   "verdict": "explained",
-   "why": "Saints QB Shough is inactive and Rattler starts, with two corners and a tackle also out; Packers guard Zeitler and tackle Becton are inactive; most of the gap is explained.",
-   "numbers": {
-    "injury_pts": {
-     "New Orleans Saints": 3.1
-    },
-    "gap_left": 0.8
-   },
-   "sources": [
-    {
-     "source": "Yahoo Sports Week 13 inactives",
-     "url": "https://sports.yahoo.com/nfl/live/nfl-scores-news-live-updates-week-13-schedule-inactives-highlights-stats-where-to-watch-140614037.html",
-     "date": "2026-12-06"
-    }
-   ],
-   "reasons": [
-    {
-     "text": "Saints QB Shough is out on the Friday report; Packers list 10 questionable incl. Jacobs, Watson, Zeitler, Parsons has no status.",
-     "source": "Packers.com Week 13 injury report",
-     "url": "https://packers.com/news/packers-list-10-players-questionable-vs-saints-week-13-injury-report",
-     "date": "2026-12-04"
-    },
-    {
-     "text": "QB Tyler Shough (throwing-shoulder AC sprain, out indefinitely) did not practice Wednesday; Spencer Rattler starts. Packers RB Josh Jacobs was limited and is expected back.",
-     "source": "Saints injury report",
-     "url": "https://www.neworleanssaints.com/news/injury-report-green-bay-packers-vs-new-orleans-saints-2026-nfl-week-13-wednesday",
-     "date": "2026-12-02"
-    },
-    {
-     "text": "Saints OTs Taliese Fuaga and Asim Richards (knees), both inactive at Cincinnati (about 0.6 pts), were limited Wednesday; if both play, a little more of the gap is unaccounted for.",
-     "source": "Saints injury report",
-     "url": "https://www.neworleanssaints.com/news/injury-report-green-bay-packers-vs-new-orleans-saints-2026-nfl-week-13-wednesday",
-     "date": "2026-12-02"
-    }
-   ],
-   "swings": {
-    "NO": "The market moved toward Green Bay (−5.5 to −7.5) after Tyler Shough's throwing-shoulder injury at Cincinnati; on Dec. 1 he was reported out indefinitely, with Spencer Rattler starting."
-   },
-   "returning": [
-    {
-     "team": "GB",
-     "player": "Josh Jacobs",
-     "text": "RB (fractured finger) missed two of the last three games; expected to play.",
-     "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-11-29/packers-expect-jacobs-finger-to-play-in-week-13"
-    }
-   ],
-   "verified_numbers": [
-    "1-13"
-   ]
-  },
-  "2026_13_LAC_TB": {
-   "checked": "2026-12-07T10:36:21-05:00",
-   "verdict": "explained",
-   "reasons": [
-    {
-     "text": "Herbert was a full participant Friday and a Saturday report says he cleared the concussion protocol and will play (not yet on an official team update); Buccaneers S Antoine Winfield Jr. is out.",
-     "source": "Bleacher Report (citing Tom Pelissero)",
-     "url": "https://bleacherreport.com/articles/25538439-justin-herbert-injury-update-latest-chargers-qbs-recovery-concussion-and-status-vs-bucs",
-     "date": "2026-12-05"
-    },
-    {
-     "text": "Chargers QB Justin Herbert (concussion) returned to practice Wednesday but has not been cleared; DJ Uiagalelei starts again if he isn't. Our backup-QB adjustment (2.5) is not in our line.",
-     "source": "NBC Sports",
-     "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-02/herbert-concussion-will-resume-practicing-wed",
-     "date": "2026-12-02"
-    },
-    {
-     "text": "The Chargers' 35-10 home loss to New England came in DJ Uiagalelei's first start, and that game drives our lower Chargers rating.",
-     "source": "ESPN",
-     "url": "https://www.espn.com/nfl/story/_/id/50615818/qb-dj-uiagalelei-start-chargers-justin-herbert-concussion-protocol",
-     "date": "2026-11-27"
-    }
-   ],
-   "swings": {},
-   "verified_numbers": [
-    "35-10",
-    "38-20"
-   ],
-   "why": "Our Chargers rating fell 2.3 pts after the loss in Uiagalelei's start; Herbert is expected to start and Buccaneers safety Winfield is inactive.",
-   "numbers": {
-    "gap_left": 0.5
-   },
-   "sources": [
-    {
-     "source": "Yahoo Sports Week 13 inactives",
-     "url": "https://sports.yahoo.com/nfl/live/nfl-scores-news-live-updates-week-13-schedule-inactives-highlights-stats-where-to-watch-140614037.html",
-     "date": "2026-12-06"
-    }
-   ]
-  },
-  "2026_13_PHI_ARI": {
-   "checked": "2026-12-07T10:36:21-05:00",
-   "verdict": "partly",
-   "reasons": [
-    {
-     "text": "Cardinals QB Carson Beck is out on Friday's final report (third straight game missed), so Kedon Slovis makes his first NFL start; RBs Jeremiyah Love and Bam Knight are also out.",
-     "source": "Yahoo Sports (Cardinals final injury report)",
-     "url": "https://sports.yahoo.com/nfl/articles/cardinals-final-injury-report-jeremiyah-000026128.html",
-     "date": "2026-12-05"
-    },
-    {
-     "text": "LaFleur said Wednesday Arizona is proceeding as if QB Carson Beck (back spasms, missed Weeks 11-12) won't play; Kedon Slovis, claimed off waivers Tuesday, would make his first start.",
-     "source": "Arizona Republic (Yahoo)",
-     "url": "https://sports.yahoo.com/nfl/articles/cardinals-more-bad-news-carson-194731608.html",
-     "date": "2026-12-02"
-    },
-    {
-     "text": "Arizona fired DC Nick Rallis on Nov. 23 and lost 27-17 to Washington; Teryl Austin is interim DC.",
-     "source": "NBC Sports (PFT)",
-     "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/carson-beck-ruled-out-for-week-12-josh-johnson-to-start",
-     "date": "2026-11-27"
-    }
-   ],
-   "verified_numbers": [
-    "27-17",
-    "39-38"
-   ],
-   "why": "Beck is out, so Kedon Slovis makes his first NFL start for Arizona; ~1.2 pts unaccounted for.",
-   "numbers": {
-    "injury_pts": {
-     "Arizona Cardinals": 2.5,
-     "Philadelphia Eagles": 0.4
-    },
-    "gap_left": 1.2
-   },
-   "sources": [
-    {
-     "source": "Arizona Republic (Yahoo)",
-     "url": "https://sports.yahoo.com/nfl/articles/cardinals-more-bad-news-carson-194731608.html",
-     "date": "2026-12-02"
-    },
-    {
+     "direction": "too_high",
+     "since": "2026-11-22",
+     "text": "QB Jalen Hurts is on injured reserve; Joe Milton III starts and TE Dallas Goedert is out.",
      "source": "NBC Sports Philadelphia",
      "url": "https://nbcsportsphiladelphia.com/nfl/philadelphia-eagles/eagles-injury-update-dallas-goedert-out-week-13-cardinals/771352",
      "date": "2026-12-02"
     }
    ]
   },
-  "2026_13_MIA_DEN": {
-   "checked": "2026-12-07T10:36:21-05:00",
-   "verdict": "partly",
-   "why": "Denver's 27-5 loss at Pittsburgh dropped our rating, and Miami is on backup QB McCord; ~4 pts unaccounted for.",
-   "numbers": {
-    "gap_left": 4.0
-   },
-   "sources": [
+  "PIT": {
+   "checked": "2026-12-08T10:36:40-05:00",
+   "watch": [
     {
-     "source": "Sports Illustrated",
-     "url": "https://www.si.com/nfl/dolphins/onsi/what-to-make-of-the-mid-game-austin-jackson-move-01m8mcnnjkzh",
-     "date": "2026-11-30"
-    }
-   ],
-   "reasons": [
-    {
-     "text": "Our Broncos rating fell 2.5 pts this week after the 27-5 loss at Pittsburgh; the market barely moved (Pinnacle Broncos −15 since Monday).",
-     "source": "CBS Sports",
-     "url": "https://www.cbssports.com/nfl/news/steelers-vs-broncos-live-updates-score-highlights/live/",
-     "date": "2026-11-27"
-    },
-    {
-     "text": "Kyle McCord has started three straight games with Malik Willis on IR, so our ratings already include his starts; the build's 2.5-pt backup adjustment likely overstates what is left.",
-     "source": "Sports Illustrated",
-     "url": "https://www.si.com/nfl/dolphins/onsi/what-to-make-of-the-mid-game-austin-jackson-move-01m8mcnnjkzh",
-     "date": "2026-11-30"
-    },
-    {
-     "text": "WR Malik Washington (torn ACL) is out for the season and Miami's defensive line has lost several players, most recently DT Jordan Phillips.",
-     "source": "Sports Illustrated",
-     "url": "https://www.si.com/nfl/dolphins/onsi/what-to-make-of-the-mid-game-austin-jackson-move-01m8mcnnjkzh",
-     "date": "2026-11-30"
-    }
-   ],
-   "swings": {
-    "DEN": "Denver's 27-5 loss at Pittsburgh (Nov 27) cut our rating 2.5 pts this week, while the market stayed near −15 because Miami is on backup QB McCord."
-   }
-  },
-  "2026_13_BUF_NE": {
-   "checked": "2026-12-07T10:36:21-05:00",
-   "verdict": "partly",
-   "reasons": [
-    {
-     "text": "Patriots QB Maye is out, so DeVito starts; CB Davis and DT Barmore are also out, while Bills CB Benford and DL Sanders are questionable.",
-     "source": "Buffalo Down",
-     "url": "https://buffalowdown.com/bills-vs-patriots-final-week-13-injury-report-christian-benford-questionable-to-play-01m8wg8vsmdj",
-     "date": "2026-12-04"
-    },
-    {
-     "text": "QB Drake Maye (fibula) did not practice Wednesday and Tommy DeVito stays QB1; LT Will Campbell (ankle), CB Carlton Davis III and DT Christian Barmore (knees) also sat. Buffalo had no DNPs.",
-     "source": "Patriots injury report",
-     "url": "https://www.patriots.com/news/week-13-injury-report-patriots-vs-bills",
-     "date": "2026-12-02"
-    },
-    {
-     "text": "Our Patriots rating rose 3.3 pts after the 35-10 win at the Chargers, who started backup DJ Uiagalelei; that result likely flatters New England.",
-     "source": "Yahoo Sports",
-     "url": "https://sports.yahoo.com/nfl/articles/justin-herbert-still-concussion-protocol-143001155.html",
-     "date": "2026-11-30"
-    }
-   ],
-   "verified_numbers": [
-    "35-10"
-   ],
-   "why": "DeVito starts for the injured Maye, and the Patriots are also without Davis and Barmore; ~1.7 pts unaccounted for.",
-   "numbers": {
-    "injury_pts": {
-     "New England Patriots": 2.8
-    },
-    "gap_left": 1.7
-   },
-   "sources": [
-    {
-     "source": "Patriots injury report",
-     "url": "https://www.patriots.com/news/week-13-injury-report-patriots-vs-bills",
-     "date": "2026-12-02"
-    }
-   ]
-  },
-  "2026_13_DAL_SEA": {
-   "checked": "2026-12-07T17:38:05-05:00",
-   "verdict": "explained",
-   "reasons": [
-    {
-     "text": "QB Sam Darnold returned from his Weeks 9-10 absence for the 20-17 loss at San Francisco; LT Charles Cross is back too.",
-     "source": "Seahawks",
-     "url": "https://www.seahawks.com/news/sam-darnold-set-to-return-for-seahawks-week-12-road-game-vs-49ers-it-s-great-to-be-back",
-     "date": "2026-11-27"
-    },
-    {
-     "text": "Seattle G Quenton Nelson is cleared to play (no designation) after missing three games; RT Abraham Lucas is out again with an ankle injury, and RB Jadarian Price, G Anthony Bradford and DE Jarran Reed are out.",
-     "source": "Sportsbetting Dime",
-     "url": "https://www.sportsbettingdime.com/news/nfl/final-cowboys-vs-seahawks-injury-reports-updates-on-ferguson-turpin-mingo-price-more/",
-     "date": "2026-12-07"
-    },
-    {
-     "text": "Dallas G TJ Bass is out (knee) and G Tyler Booker (ankle) is questionable, so rookie Drew Shelton could start; TE Jake Ferguson, WR KaVontae Turpin and WR Jonathan Mingo are also out (about 0.6 pts for the line).",
-     "source": "Sportsbetting Dime",
-     "url": "https://www.sportsbettingdime.com/news/nfl/final-cowboys-vs-seahawks-injury-reports-updates-on-ferguson-turpin-mingo-price-more/",
-     "date": "2026-12-07"
-    }
-   ],
-   "returning": [
-    {
-     "team": "SEA",
-     "player": "Sam Darnold",
-     "text": "Starting QB back after missing Weeks 9-10 (quadriceps/rib).",
-     "url": "https://www.seahawks.com/news/sam-darnold-set-to-return-for-seahawks-week-12-road-game-vs-49ers-it-s-great-to-be-back"
-    }
-   ],
-   "verified_numbers": [
-    "20-17",
-    "39-38"
-   ],
-   "why": "Darnold and LT Cross are back and Nelson is cleared for Seattle, while Dallas is down guards and Ferguson, Turpin and Mingo; little is unaccounted for.",
-   "numbers": {
-    "injury_pts": {
-     "Dallas Cowboys": 0.6
-    },
-    "gap_left": 0.5
-   },
-   "sources": [
-    {
-     "source": "Seahawks",
-     "url": "https://www.seahawks.com/news/sam-darnold-set-to-return-for-seahawks-week-12-road-game-vs-49ers-it-s-great-to-be-back",
-     "date": "2026-11-27"
-    },
-    {
-     "source": "Dallas Cowboys",
-     "url": "https://www.dallascowboys.com/news/tj-bass-to-miss-time-cowboys-ol-options-explained",
-     "date": "2026-11-30"
-    },
-    {
-     "source": "Sportsbetting Dime",
-     "url": "https://www.sportsbettingdime.com/news/nfl/final-cowboys-vs-seahawks-injury-reports-updates-on-ferguson-turpin-mingo-price-more/",
-     "date": "2026-12-07"
-    }
-   ]
-  },
-  "2026_13_HOU_PIT": {
-   "checked": "2026-12-07T10:36:21-05:00",
-   "swings": {
-    "HOU": "Our Texans rating fell 1.4 pts after a 26-23 home win over Baltimore without DE Danielle Hunter, while Pittsburgh's rose after Rudolph's 27-5 win; the market stays Texans −3.",
-    "PIT": "Pittsburgh's rating jumped after the 27-5 win over Denver on Nov 27 with Rudolph replacing the released Rodgers; the market is still Houston -3."
-   },
-   "verdict": "partly",
-   "why": "Rudolph replacing the released Rodgers covers most of it; ~1 pt unaccounted for.",
-   "numbers": {
-    "injury_pts": {
-     "Pittsburgh Steelers": 2.5
-    },
-    "gap_left": 1.0
-   },
-   "sources": [
-    {
-     "source": "Yahoo Sports",
-     "url": "https://sports.yahoo.com/nfl/articles/texans-hc-reveals-positive-anderson-173851731.html",
-     "date": "2026-11-30"
-    },
-    {
+     "direction": "too_high",
+     "since": "2026-11-27",
+     "text": "Mason Rudolph replaced the released Aaron Rodgers at QB; safety DeShon Elliott is likely done for the season.",
      "source": "CBS Sports",
      "url": "https://www.cbssports.com/nfl/news/steelers-vs-broncos-live-updates-score-highlights/live/",
      "date": "2026-11-27"
     }
-   ],
-   "reasons": [
-    {
-     "text": "Pittsburgh released Aaron Rodgers and Mason Rudolph starts; our proposed backup-QB adjustment (about 2.5) is not in our line.",
-     "source": "CBS Sports",
-     "url": "https://www.cbssports.com/nfl/news/steelers-vs-broncos-live-updates-score-highlights/live/",
-     "date": "2026-11-27"
-    },
-    {
-     "text": "Texans DE Will Anderson Jr. (eye) practiced fully Thursday and Friday; DE Danielle Hunter (hamstring) is out. Pinnacle moved from Texans −3 to −2.5 (toward us) midweek.",
-     "source": "Steelers.com injury report",
-     "url": "https://www.steelers.com/news/week-13-injury-report-texans",
-     "date": "2026-12-04"
-    },
-    {
-     "text": "Steelers S DeShon Elliott is going back on IR with another knee surgery, likely ending his season (a small loss, about 0.3 pts at most).",
-     "source": "Behind the Steel Curtain",
-     "url": "https://behindthesteelcurtain.com/pittsburgh-steelers-news/178923/steelers-safety-deshon-elliott-going-back-on-ir",
-     "date": "2026-12-02"
-    }
-   ],
-   "verified_numbers": [
-    "27-5",
-    "26-23"
    ]
   },
-  "2026_13_SF_NYG": {
-   "checked": "2026-12-07T10:36:21-05:00",
-   "swings": {
-    "SF": "Last week the market priced Brock Purdy out (Mac Jones started the 20-17 win over Seattle); at 49ers −6 it now looks to expect his return, which is not yet confirmed.",
-    "NYG": "The Giants' 34-30 win at Indianapolis (Nov 29) lifted our rating 2 pts; the market's 49ers −6 likely prices a Purdy return. RB Cam Skattebo (calf) is uncertain."
-   },
-   "verified_numbers": [
-    "34-30",
-    "20-17"
-   ],
-   "verdict": "explained",
-   "why": "Purdy starts for San Francisco, but WR Samuel and G Puni are inactive; Giants edge Carter and RB Skattebo are inactive.",
-   "numbers": {
-    "gap_left": 0
-   },
-   "sources": [
+  "SEA": {
+   "checked": "2026-12-08T10:36:40-05:00",
+   "watch": [
     {
+     "direction": "too_low",
+     "since": "2026-12-07",
+     "text": "Guard Quenton Nelson returned after missing three games.",
+     "source": "Seattle Sports",
+     "url": "https://sports.mynorthwest.com/nfl/seattle-seahawks/injury-report-seattle-seahawks-rule-out-4-players-vs-cowboys",
+     "date": "2026-12-07"
+    }
+   ]
+  },
+  "SF": {
+   "checked": "2026-12-08T10:36:40-05:00",
+   "watch": [
+    {
+     "direction": "too_high",
+     "since": "2026-12-06",
+     "text": "Right tackle Colton McKivitz is on injured reserve and guard Dominick Puni (knee) was inactive Sunday.",
      "source": "Yahoo Sports Week 13 inactives",
      "url": "https://sports.yahoo.com/nfl/live/nfl-scores-news-live-updates-week-13-schedule-inactives-highlights-stats-where-to-watch-140614037.html",
      "date": "2026-12-06"
     }
-   ],
-   "reasons": [
-    {
-     "text": "Purdy is good to go per Shanahan; Giants RB Skattebo is out, Nabers and Carter are questionable.",
-     "source": "Yahoo Sports injury tracker",
-     "url": "https://ca.sports.yahoo.com/news/nfl-injury-tracker-week-13-latest-news-fantasy-implications-as-cam-skattebo-ruled-out-tee-higgins-hamstring-questionable-brock-purdy-ankle-to-start-vs-giants-211246911.html",
-     "date": "2026-12-04"
-    },
-    {
-     "text": "Since Nov. 30 a backup QB is shown as a proposed adjustment, not put in our line: with Purdy we are near the market's SF -6; with Mac Jones (Week 12 starter) about SF -4.",
-     "source": "NFL.com",
-     "url": "https://www.nfl.com/news/brock-purdy-ankle-out-49ers-seahawks-mac-jones-start",
-     "date": "2026-11-29"
-    },
-    {
-     "text": "Purdy (ankle) and Mac Jones (ankle) were both limited Wednesday and Shanahan doesn't know who starts; RG Dominick Puni (knee) is week-to-week.",
-     "source": "49ers Webzone",
-     "url": "https://www.49erswebzone.com/articles/205758-49ers-brock-limited-wednesday-practice/",
-     "date": "2026-12-02"
-    }
    ]
   },
-  "2026_13_CAR_MIN": {
-   "checked": "2026-12-07T10:36:21-05:00",
-   "verdict": "explained",
-   "reasons": [
+  "TB": {
+   "checked": "2026-12-08T10:36:40-05:00",
+   "watch": [
     {
-     "text": "Vikings WR Jordan Addison (thumb, out three games) and LT Christian Darrisaw (shoulder) were limited Wednesday; CB Isaiah Rodgers and LB Blake Cashman did not practice.",
-     "source": "Vikings injury report",
-     "url": "https://www.vikings.com/news/panthers-injury-report-week-13-2026-nfl-season",
-     "date": "2026-12-02"
-    },
-    {
-     "text": "Kirk Cousins has started Weeks 10-12 and remains the starter though Kyler Murray is healthy, so the build's backup-QB adjustment doesn't fit this game.",
-     "source": "Yahoo Sports",
-     "url": "https://sports.yahoo.com/nfl/articles/vikings-decision-kyler-murray-comes-164500194.html",
-     "date": "2026-11-27"
-    },
-    {
-     "text": "Carolina won 38-20 at Tampa Bay on Monday without LB Patrick Jones II; CBs Horn and Evans are on IR.",
-     "source": "Yahoo Sports",
-     "url": "https://sports.yahoo.com/nfl/articles/baker-mayfield-buccaneers-continue-slide-062603814.html",
-     "date": "2026-12-01"
-    }
-   ],
-   "returning": [
-    {
-     "team": "MIN",
-     "player": "Christian Darrisaw",
-     "text": "LT out vs. Atlanta with a shoulder injury; O'Connell hopes he plays in Week 13.",
-     "url": "https://sports.yahoo.com/nfl/articles/vikings-injuries-did-not-stop-033521395.html"
-    }
-   ],
-   "why": "Minnesota's injured starters (Addison, Darrisaw) are nearing a return; Kirk Cousins, not a backup, has started the last three games.",
-   "numbers": {
-    "injury_pts": {
-     "Minnesota Vikings": 0
-    },
-    "gap_left": 0.5
-   },
-   "sources": [
-    {
-     "source": "Yahoo Sports",
-     "url": "https://sports.yahoo.com/nfl/articles/vikings-injuries-did-not-stop-033521395.html",
-     "date": "2026-11-30"
-    },
-    {
-     "source": "Yahoo Sports",
-     "url": "https://sports.yahoo.com/nfl/articles/vikings-decision-kyler-murray-comes-164500194.html",
-     "date": "2026-11-27"
-    }
-   ],
-   "verified_numbers": [
-    "28-14",
-    "38-20"
-   ]
-  },
-  "2026_13_CIN_CLE": {
-   "checked": "2026-12-07T10:36:21-05:00",
-   "verdict": "explained",
-   "why": "Browns QB Watson is out for the season and Shedeur Sanders starts; Burrow is active but WR Higgins is a surprise inactive for Cincinnati.",
-   "numbers": {
-    "gap_left": 0
-   },
-   "sources": [
-    {
+     "direction": "too_high",
+     "since": "2026-12-06",
+     "text": "Safety Antoine Winfield Jr. (ankle) has missed three straight games.",
      "source": "Yahoo Sports Week 13 inactives",
      "url": "https://sports.yahoo.com/nfl/live/nfl-scores-news-live-updates-week-13-schedule-inactives-highlights-stats-where-to-watch-140614037.html",
      "date": "2026-12-06"
     }
-   ],
-   "reasons": [
-    {
-     "text": "Bengals QB Burrow (ankle) and WR Higgins are questionable after limited Friday practice; Zac Taylor expects both to play.",
-     "source": "Yahoo Sports injury tracker",
-     "url": "https://ca.sports.yahoo.com/news/nfl-injury-tracker-week-13-latest-news-fantasy-implications-as-cam-skattebo-ruled-out-tee-higgins-hamstring-questionable-brock-purdy-ankle-to-start-vs-giants-211246911.html",
-     "date": "2026-12-04"
-    },
-    {
-     "text": "Browns QB Deshaun Watson needs season-ending surgery (fractured tibial plateau, lateral ligaments); Shedeur Sanders starts. The line moved from CIN -5.5 to -7.",
-     "source": "Cleveland Browns",
-     "url": "https://www.clevelandbrowns.com/news/deshaun-watson-to-undergo-season-ending-surgery-to-repair-fracture-and-lateral-ligaments",
-     "date": "2026-11-30"
-    },
-    {
-     "text": "Burrow (ankle) was limited Wednesday and is expected to play; WR Tee Higgins (hamstring) did not practice, and G Dalton Risner was a full participant.",
-     "source": "Bengals injury report",
-     "url": "https://www.bengals.com/news/week-13-2026-injury-report-browns-bengals",
-     "date": "2026-12-02"
-    }
    ]
   },
+  "TEN": {
+   "checked": "2026-12-08T10:36:40-05:00",
+   "watch": []
+  },
+  "WAS": {
+   "checked": "2026-12-08T10:36:40-05:00",
+   "watch": [
+    {
+     "direction": "unclear",
+     "since": "2026-12-06",
+     "text": "QB Jayden Daniels (ankle sprain) aims to play Houston after a clean MRI; if he sits, Washington is weaker than our rating.",
+     "source": "Yahoo Sports",
+     "url": "https://sports.yahoo.com/nfl/articles/commanders-reveal-good-news-jayden-201653769.html",
+     "date": "2026-12-07"
+    }
+   ]
+  }
+ },
+ "games": {
   "2026_14_MIN_NE": {
-   "checked": "2026-12-07T17:38:05-05:00",
+   "checked": "2026-12-08T10:36:40-05:00",
    "verdict": "partly",
-   "why": "Backup quarterback Tommy DeVito likely starts again for the injured Drake Maye, and Vikings pass rusher Andrew Van Ginkel hurt his shoulder. About 2.5 points are still unexplained.",
+   "why": "Patriots star quarterback Drake Maye is out with a broken leg, and backup Tommy DeVito starts. About 2.6 points are still unexplained.",
    "numbers": {
+    "gap_left": 2.6,
     "injury_pts": {
-     "New England Patriots": 2.5,
-     "Minnesota Vikings": 0
+     "New England Patriots": 2.5
+    }
+   },
+   "sources": [
+    {
+     "source": "Heavy.com",
+     "url": "https://heavy.com/sports/nfl/minnesota-vikings/drake-maye-injury-week-14/",
+     "date": "2026-12-07"
+    }
+   ],
+   "reasons": [
+    {
+     "text": "Maye (fractured fibula) is out for Thursday; DeVito has started the last three games, so our Patriots rating already reflects life without Maye (it rose 0.5 after the 26-24 win over Buffalo).",
+     "source": "Heavy.com",
+     "url": "https://heavy.com/sports/nfl/minnesota-vikings/drake-maye-injury-week-14/",
+     "date": "2026-12-07"
     },
+    {
+     "text": "Vikings pass rusher Andrew Van Ginkel hurt his shoulder Sunday and has no update; Pinnacle's line has not moved since Dec 3.",
+     "source": "Heavy.com",
+     "url": "https://heavy.com/sports/nfl/minnesota-vikings/new-injury-concern-short-week/",
+     "date": "2026-12-07"
+    }
+   ]
+  },
+  "2026_14_TB_BAL": {
+   "checked": "2026-12-08T10:36:40-05:00",
+   "verdict": "unexplained",
+   "why": "The news we found does not show why the market has Baltimore ahead. About 2.9 points are still unexplained.",
+   "numbers": {
+    "gap_left": 2.9
+   },
+   "sources": [
+    {
+     "source": "Yahoo Sports Week 13 inactives",
+     "url": "https://sports.yahoo.com/nfl/live/nfl-scores-news-live-updates-week-13-schedule-inactives-highlights-stats-where-to-watch-140614037.html",
+     "date": "2026-12-06"
+    }
+   ],
+   "reasons": [
+    {
+     "text": "Ravens QB Lamar Jackson and Tyler Huntley have missed recent games; Jacoby Brissett started the last three (0-3). We could not confirm this week's quarterback status from an official report yet.",
+     "source": "Yahoo Sports Week 13 inactives",
+     "url": "https://sports.yahoo.com/nfl/live/nfl-scores-news-live-updates-week-13-schedule-inactives-highlights-stats-where-to-watch-140614037.html",
+     "date": "2026-12-06"
+    }
+   ]
+  },
+  "2026_14_TEN_DET": {
+   "checked": "2026-12-08T10:36:40-05:00",
+   "verdict": "partly",
+   "why": "Lions left tackle Penei Sewell is out at least six weeks and running back Jahmyr Gibbs is day-to-day, which weakens Detroit. About 2.5 points are still unexplained.",
+   "numbers": {
     "gap_left": 2.5
    },
    "sources": [
     {
-     "source": "Sports Illustrated",
-     "url": "https://www.si.com/betting/bills-vs-patriots-prediction-odds-spread-injuries-trends-for-nfl-week-13-2026",
-     "date": "2026-12-01"
-    },
-    {
      "source": "Yahoo Sports",
-     "url": "https://sports.yahoo.com/nfl/articles/vikings-injuries-did-not-stop-033521395.html",
-     "date": "2026-11-30"
+     "url": "https://sports.yahoo.com/nfl/articles/penei-sewell-suffers-knee-injury-193728181.html",
+     "date": "2026-12-07"
     }
    ],
    "reasons": [
     {
-     "text": "Patriots QB Drake Maye (fractured fibula) is still out and Tommy DeVito is expected to start Thursday; DT Christian Barmore could return.",
-     "source": "Heavy.com",
-     "url": "https://heavy.com/sports/nfl/new-england-patriots/patriots-christian-barmore-injury-return-vikings/",
-     "date": "2026-12-07"
-    },
-    {
-     "text": "Vikings edge rusher Andrew Van Ginkel hurt his shoulder Sunday, and LB Blake Cashman and CB Isaiah Rodgers are also hurt; this weakens Minnesota, which our line already expects more than the market does.",
-     "source": "Heavy.com",
-     "url": "https://heavy.com/sports/nfl/minnesota-vikings/new-injury-concern-short-week/",
-     "date": "2026-12-07"
-    },
-    {
-     "text": "Our Patriots rating rose 3.3 pts after the 35-10 win over a Chargers team starting backup DJ Uiagalelei, which likely flatters New England.",
+     "text": "Sewell (MCL sprain) is expected to miss six-plus weeks; Larry Borom replaces him. Gibbs has a low ankle sprain. Pinnacle moved toward Tennessee by 2 points in the same days.",
      "source": "Yahoo Sports",
-     "url": "https://sports.yahoo.com/nfl/articles/justin-herbert-still-concussion-protocol-143001155.html",
-     "date": "2026-11-30"
-    }
-   ]
-  },
-  "2026_14_NO_CAR": {
-   "checked": "2026-12-07T10:36:21-05:00",
-   "verdict": "explained",
-   "why": "Saints QB Shough is out indefinitely and Spencer Rattler is in line to start; that covers the gap.",
-   "numbers": {
-    "injury_pts": {
-     "New Orleans Saints": 2.5
+     "url": "https://sports.yahoo.com/nfl/articles/penei-sewell-suffers-knee-injury-193728181.html",
+     "date": "2026-12-07"
     },
-    "gap_left": 0
-   },
-   "sources": [
     {
-     "source": "NBC Sports",
-     "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-01/pelissero-shough-shoulder-out-indefinitely",
-     "date": "2026-12-01"
-    }
-   ],
-   "reasons": [
-    {
-     "text": "QB Tyler Shough is out indefinitely with an AC joint sprain in his throwing shoulder; one report puts it at about six weeks, so Rattler likely starts here too.",
-     "source": "CBS Sports",
-     "url": "https://www.cbssports.com/nfl/news/tyler-shough-injury-update-saints-qb-spencer-rattler/",
-     "date": "2026-12-01"
+     "text": "Detroit also has pass rusher Aidan Hutchinson, linebacker Jack Campbell and two linemen on injured reserve; our Lions rating barely moved after the win at Atlanta.",
+     "source": "NFL injury report",
+     "url": "https://www.nfl.com/injuries/",
+     "date": "2026-11-30"
     }
    ],
    "swings": {
-    "CAR": "Nothing found on the Panthers' side beyond a 30-17 loss at Minnesota on Dec 6; the larger move is on New Orleans, where backup Spencer Rattler is starting for the injured Tyler Shough."
+    "DET": "Our Lions rating is higher than the market after Sewell's injury news on Dec 7; the market moved toward Tennessee."
    }
   },
   "2026_14_CHI_MIA": {
-   "checked": "2026-12-07T17:38:05-05:00",
+   "checked": "2026-12-08T10:36:40-05:00",
    "verdict": "partly",
-   "why": "Miami's backup quarterback Kyle McCord has started three straight, and Malik Willis may return, while the defensive line has lost several players. About 4 points are still unexplained.",
+   "why": "Chicago has won three straight and Miami has lost badly with backup quarterback Kyle McCord; the market weighs that more than we do. About 4 points are still unexplained.",
    "numbers": {
     "gap_left": 4.0
    },
    "sources": [
     {
-     "source": "Sports Illustrated",
-     "url": "https://www.si.com/nfl/dolphins/onsi/what-to-make-of-the-mid-game-austin-jackson-move-01m8mcnnjkzh",
-     "date": "2026-11-30"
+     "source": "Yahoo Sports",
+     "url": "https://sports.yahoo.com/nfl/articles/dolphins-quarterback-malik-willis-return-204133525.html",
+     "date": "2026-12-07"
     }
    ],
    "reasons": [
     {
-     "text": "Kyle McCord has started three straight with Malik Willis on IR, so our ratings already include his starts; the 2.5-pt backup adjustment likely overstates what is left.",
-     "source": "Sports Illustrated",
-     "url": "https://www.si.com/nfl/dolphins/onsi/what-to-make-of-the-mid-game-austin-jackson-move-01m8mcnnjkzh",
-     "date": "2026-11-30"
+     "text": "Miami lost 41-10 at Denver with McCord starting; our Dolphins rating fell 1.2 and Bears rose 1.2. Willis (core, IR) may return, but his status is unknown.",
+     "source": "Yahoo Sports",
+     "url": "https://sports.yahoo.com/nfl/articles/dolphins-quarterback-malik-willis-return-204133525.html",
+     "date": "2026-12-07"
     },
     {
-     "text": "Miami's defensive line has lost several players for the season and WR Malik Washington (torn ACL) is out.",
-     "source": "Sports Illustrated",
-     "url": "https://www.si.com/nfl/dolphins/onsi/what-to-make-of-the-mid-game-austin-jackson-move-01m8mcnnjkzh",
-     "date": "2026-11-30"
-    }
-   ],
-   "returning": [
-    {
-     "team": "MIA",
-     "player": "Malik Willis",
-     "text": "Quarterback returns to practice Wednesday after missing since Week 9; his Sunday status is unknown.",
-     "url": "https://sports.yahoo.com/nfl/articles/dolphins-quarterback-malik-willis-return-204133525.html"
+     "text": "Bears QB Caleb Williams (finger) played last week.",
+     "source": "Yahoo Sports",
+     "url": "https://sports.yahoo.com/nfl/articles/dolphins-quarterback-malik-willis-return-204133525.html",
+     "date": "2026-12-07"
     }
    ]
   },
   "2026_14_IND_PHI": {
-   "checked": "2026-12-07T10:36:21-05:00",
-   "verdict": "explained",
-   "why": "The Colts released Daniel Jones and Anthony Richardson Sr. starts; that covers the gap.",
+   "checked": "2026-12-08T10:36:40-05:00",
+   "verdict": "partly",
+   "why": "Eagles QB Joe Milton III and tight end Dallas Goedert (out) weaken Philadelphia, but the market still has the Eagles ahead. About 0.1 points are still unexplained.",
    "numbers": {
+    "gap_left": 0.1,
     "injury_pts": {
      "Indianapolis Colts": 2.5
-    },
-    "gap_left": 0.2
+    }
    },
    "sources": [
     {
-     "source": "ESPN",
-     "url": "https://www.espn.com/nfl/story/_/id/50542293/colts-release-qb-daniel-jones-blowout-loss-texans",
-     "date": "2026-11-24"
+     "source": "NBC Sports Philadelphia",
+     "url": "https://nbcsportsphiladelphia.com/nfl/philadelphia-eagles/eagles-injury-update-dallas-goedert-out-week-13-cardinals/771352",
+     "date": "2026-12-02"
     }
    ],
    "reasons": [
     {
-     "text": "The Colts released Daniel Jones after the 26-3 loss to Houston; Richardson started the 34-30 loss to the Giants, his first start in 707 days.",
-     "source": "Colts",
-     "url": "https://www.colts.com/news/707-days-later-anthony-richardson-sr-impresses-coaches-teammates-as-colts-starting-quarterback",
-     "date": "2026-11-30"
-    },
-    {
-     "text": "Eagles TE Dallas Goedert (shoulder) is week-to-week; RB Saquon Barkley (stinger) returned to practice Dec. 2.",
+     "text": "Goedert (shoulder) is out week-to-week; WR DeVonta Smith and RB Saquon Barkley were limited with injuries last week. Colts have gone back and forth between Daniel Jones and Anthony Richardson at QB.",
      "source": "NBC Sports Philadelphia",
      "url": "https://nbcsportsphiladelphia.com/nfl/philadelphia-eagles/eagles-injury-update-dallas-goedert-out-week-13-cardinals/771352",
      "date": "2026-12-02"
@@ -1373,201 +465,101 @@
    ]
   },
   "2026_14_LAC_LV": {
-   "checked": "2026-12-07T10:36:21-05:00",
+   "checked": "2026-12-08T10:36:40-05:00",
    "verdict": "partly",
-   "why": "Our Chargers rating fell after Uiagalelei's first start, and Herbert may return; ~1.5 pts unaccounted for.",
+   "why": "Chargers QB Justin Herbert is back from his concussion, and Las Vegas starts rookie Fernando Mendoza instead of Kirk Cousins. About 0.4 points are still unexplained.",
    "numbers": {
+    "gap_left": 0.4,
     "injury_pts": {
-     "Los Angeles Chargers": 0,
-     "Las Vegas Raiders": 0
-    },
-    "gap_left": 1.5
+     "Las Vegas Raiders": 2.5
+    }
    },
    "sources": [
     {
-     "source": "Yahoo Sports",
-     "url": "https://sports.yahoo.com/nfl/articles/justin-herbert-still-concussion-protocol-143001155.html",
-     "date": "2026-11-30"
-    },
-    {
-     "source": "NBC Sports",
-     "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-11-10/mendoza-to-take-over-as-raiders-starter",
-     "date": "2026-11-10"
+     "source": "Chargers inactives report",
+     "url": "https://www.nfl.com/injuries/",
+     "date": "2026-12-06"
     }
    ],
    "reasons": [
     {
-     "text": "Our Chargers rating fell 2.4 pts after the 35-10 loss to New England in DJ Uiagalelei's first start; Herbert returned to practice Dec. 2, so we are likely too low on the Chargers once he is cleared.",
-     "source": "NBC Sports",
-     "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-02/herbert-concussion-will-resume-practicing-wed",
-     "date": "2026-12-02"
-    },
-    {
-     "text": "Fernando Mendoza has started since Week 10 after the Cousins trade, so our ratings already include his starts; the build's backup-QB adjustment for Las Vegas doesn't fit.",
-     "source": "NBC Sports",
-     "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-11-10/mendoza-to-take-over-as-raiders-starter",
-     "date": "2026-11-10"
+     "text": "Herbert returned and started the 20-12 loss at Tampa Bay; the Raiders won 16-13 at Cleveland with Mendoza and without Brock Bowers.",
+     "source": "NFL injury report",
+     "url": "https://www.nfl.com/injuries/",
+     "date": "2026-12-06"
     }
    ]
-  },
-  "2026_14_DEN_NYJ": {
-   "checked": "2026-12-07T10:36:21-05:00",
-   "swings": {
-    "NYJ": "Our Broncos rating fell 2.5 pts after the 27-5 loss at Pittsburgh (Nov 27), so our line moved toward the Jets; no Jets lineup change found after the 23-12 win at Miami.",
-    "DEN": "Nothing found: the market moved on Denver without a clear reason; the Broncos beat Miami 41-10 on Dec 6 after a 27-5 loss at Pittsburgh, and all active Broncos practiced fully ahead of that game."
-   }
-  },
-  "2026_14_HOU_WAS": {
-   "checked": "2026-12-07T10:36:21-05:00",
-   "swings": {
-    "HOU": "Our Texans rating fell 1.5 pts after a 26-23 home win over Baltimore without DE Danielle Hunter (hamstring, week-to-week); the market stayed near Texans −2.5."
-   },
-   "reasons": []
-  },
-  "2026_14_NYG_SEA": {
-   "checked": "2026-12-07T17:38:05-05:00",
-   "swings": {
-    "NYG": "The Giants' 34-30 win at Indianapolis (Nov 29) lifted our rating 1.9 pts and Seattle's 20-17 loss at San Francisco cut ours 1.1; the market moved less."
-   }
-  },
-  "2026_14_TEN_DET": {
-   "checked": "2026-12-07T17:38:05-05:00",
-   "verdict": "unexplained",
-   "why": "Detroit lost star left tackle Penei Sewell for at least six weeks, and running back Jahmyr Gibbs is day to day, which weakens the Lions. About 3 points are still unexplained.",
-   "numbers": {
-    "gap_left": 3.0
-   },
-   "sources": [
-    {
-     "source": "Yahoo Sports",
-     "url": "https://sports.yahoo.com/nfl/articles/penei-sewell-suffers-knee-injury-193728181.html",
-     "date": "2026-12-07"
-    }
-   ],
-   "reasons": [
-    {
-     "text": "Penei Sewell is expected to miss at least six weeks with an MCL sprain; Larry Borom replaces him. Jahmyr Gibbs has a low ankle sprain and is day to day.",
-     "source": "Yahoo Sports",
-     "url": "https://sports.yahoo.com/nfl/articles/penei-sewell-suffers-knee-injury-193728181.html",
-     "date": "2026-12-07"
-    },
-    {
-     "text": "Detroit has played without DE Aidan Hutchinson (torn ACL) since Week 10 and beat Atlanta 20-12 on Dec. 6, so our rating already reflects that. Week 14 injury reports are not out yet.",
-     "source": "Pride of Detroit",
-     "url": "https://www.prideofdetroit.com/detroit-lions-injuries/183216/lions-falcons-week-13-injury-report-several-starters-trending-right-way",
-     "date": "2026-12-02"
-    }
-   ],
-   "swings": {
-    "DET": "Detroit lost left tackle Penei Sewell (MCL sprain, at least six weeks) and running back Jahmyr Gibbs (ankle) in the 20-12 win over Atlanta on Dec. 6; the market likely moved on that news."
-   }
   },
   "2026_14_BUF_GB": {
-   "swings": {
-    "BUF": "Our Bills rating fell 1.4 pts after the 26-24 loss at New England (Dec 6); no new Bills absence found beyond cornerback Christian Benford (groin) and lineman T.J. Sanders (shoulder) being questionable, so the swing looks like a results-driven rating drop. Right guard O'Cyrus Torrence left in a walking boot."
-   },
-   "checked": "2026-12-07T17:38:05-05:00"
-  },
-  "2026_14_TB_BAL": {
-   "checked": "2026-12-07T10:36:21-05:00",
-   "verdict": "partly",
-   "why": "Baltimore has played without Lamar Jackson (thumb surgery, injured reserve) and lost seven straight; a Jackson return would make us too low on the Ravens. ~1.5 pts unaccounted for.",
+   "checked": "2026-12-08T10:36:40-05:00",
+   "verdict": "unexplained",
+   "why": "Nothing we found explains this small difference. Bills guard O'Cyrus Torrence left Sunday in a walking boot, and Packers guard Aaron Banks has an elbow injury.",
    "numbers": {
-    "injury_pts": {
-     "Baltimore Ravens": 2.5
-    },
-    "gap_left": 1.5
+    "gap_left": 1.4
    },
    "sources": [
     {
-     "source": "Rotoballer",
-     "url": "https://www.rotoballer.com/player-news/ravens-do-not-have-a-timeline-on-lamar-jacksons-return/2008679",
-     "date": "2026-12-02"
-    },
-    {
      "source": "Yahoo Sports",
-     "url": "https://sports.yahoo.com/nfl/articles/4-things-ravens-learned-26-145318164.html",
-     "date": "2026-11-30"
+     "url": "https://sports.yahoo.com/nfl/articles/bills-vs-packers-injury-buffalo-124004267.html",
+     "date": "2026-12-07"
     }
    ],
    "reasons": [
     {
-     "text": "Jackson broke and dislocated his right thumb in Week 8, had surgery and went on injured reserve Nov. 5; Baltimore has no return date, and this Dec. 13 game is the first he could play in after the Week 13 bye.",
-     "source": "Rotoballer",
-     "url": "https://www.rotoballer.com/player-news/ravens-do-not-have-a-timeline-on-lamar-jacksons-return/2008679",
-     "date": "2026-12-02"
-    },
-    {
-     "text": "Jacoby Brissett started the recent games, including the 26-23 overtime loss at Houston; those results lowered our Ravens rating, so a Jackson return would likely leave us too low on Baltimore.",
+     "text": "Torrence (right guard) is being evaluated; Banks is short-term per coach Matt LaFleur.",
      "source": "Yahoo Sports",
-     "url": "https://sports.yahoo.com/nfl/articles/4-things-ravens-learned-26-145318164.html",
-     "date": "2026-11-30"
-    },
-    {
-     "text": "Tampa Bay's S Antoine Winfield Jr. (ankle) has missed three straight games; our Buccaneers rating fell 2.1 pts after the 38-20 home loss to Carolina, then they beat the Chargers 20-12.",
-     "source": "Buccaneers.com",
-     "url": "https://buccaneers.com/news/buccaneers-chargers-injury-report-dec-3-week-13",
-     "date": "2026-12-04"
+     "url": "https://sports.yahoo.com/nfl/articles/bills-vs-packers-injury-buffalo-124004267.html",
+     "date": "2026-12-07"
     }
    ],
-   "returning": [
+   "swings": {
+    "BUF": "Our Bills rating fell after the 26-24 loss at New England; Torrence's boot adds uncertainty."
+   }
+  },
+  "2026_14_DEN_NYJ": {
+   "checked": "2026-12-08T10:36:40-05:00",
+   "verdict": "unexplained",
+   "why": "Nothing found explains the small difference; Denver coming off a 41-10 win lifted our rating of the Broncos.",
+   "numbers": {
+    "gap_left": 1.0
+   },
+   "sources": [
     {
-     "team": "BAL",
-     "player": "Lamar Jackson",
-     "text": "QB (thumb, injured reserve since Nov. 5) has no return timeline; Dec. 13 is the earliest he could play.",
-     "url": "https://www.rotoballer.com/player-news/ravens-do-not-have-a-timeline-on-lamar-jacksons-return/2008679"
+     "source": "NFL injury report",
+     "url": "https://www.nfl.com/injuries/",
+     "date": "2026-12-08"
     }
-   ]
+   ],
+   "reasons": [],
+   "swings": {
+    "DEN": "Our Broncos rating rose 1.5 after the 41-10 win over Miami on Dec 6."
+   }
   },
   "2026_14_PIT_JAX": {
-   "swings": {
-    "JAX": "Our Jaguars rating fell 1.0 pt after the 27-9 loss at Chicago (Dec 6), played without LT Walker Little, CB Jarrian Jones, TE Brenton Strange and WR Parker Washington; the market line has not moved since Dec 3, so no market reason found."
-   },
-   "checked": "2026-12-07T10:36:21-05:00"
-  },
-  "2026_14_LA_SF": {
-   "checked": "2026-12-07T17:38:05-05:00",
+   "checked": "2026-12-08T10:36:40-05:00",
    "verdict": "partly",
-   "why": "The 49ers have quarterback Brock Purdy back, and the Rams are missing receivers Puka Nacua and Davante Adams, which favors San Francisco. About 1.5 points are still unexplained.",
+   "why": "Steelers QB Mason Rudolph replaces the released Aaron Rodgers, and Jacksonville has several linemen and defensive backs out. About 1.2 points are still unexplained.",
    "numbers": {
-    "gap_left": 1.5
+    "gap_left": 1.2
    },
    "sources": [
     {
-     "source": "Niners Nation",
-     "url": "https://www.ninersnation.com/san-francisco-49ers-injuries/166684/mike-evans-and-deebo-samuel-miss-practice-brock-purdy-is-trending-in-the-right-direction",
-     "date": "2026-12-04"
-    },
-    {
-     "source": "Rams",
-     "url": "https://www.therams.com/news/rams-injury-updates-steve-avila-bill-murray-davis-allen-tyler-higbee-davante-adams-week-13-2026-chiefs",
-     "date": "2026-11-28"
+     "source": "CBS Sports",
+     "url": "https://www.cbssports.com/nfl/news/steelers-vs-broncos-live-updates-score-highlights/live/",
+     "date": "2026-11-27"
     }
    ],
    "reasons": [
     {
-     "text": "Rams WR Davante Adams stays on injured reserve (practice window not opened) and WR Puka Nacua is out for the season, which favors San Francisco.",
-     "source": "Yahoo Sports",
-     "url": "https://sports.yahoo.com/nfl/articles/rams-davante-adams-week-14-181500268.html",
-     "date": "2026-12-07"
-    },
-    {
-     "text": "Purdy returned from his ankle injury and started the 33-23 win at the Giants; receiver Deebo Samuel and guard Dominick Puni were inactive.",
-     "source": "Yahoo Sports",
-     "url": "https://sports.yahoo.com/nfl/live/nfl-scores-news-live-updates-week-13-schedule-inactives-highlights-stats-where-to-watch-140614037.html",
-     "date": "2026-12-06"
-    },
-    {
-     "text": "The Rams lost 17-10 to Kansas City without Nacua and Adams, and left guard Bill Murray is out for the season; our Rams rating fell 0.5 points. No Week 14 injury report is out yet, so this lineup picture may change.",
-     "source": "Rams",
-     "url": "https://www.therams.com/news/rams-injury-updates-steve-avila-bill-murray-davis-allen-tyler-higbee-davante-adams-week-13-2026-chiefs",
-     "date": "2026-11-28"
+     "text": "Jaguars left tackle Walker Little and cornerback Jarrian Jones are out for the season.",
+     "source": "ESPN",
+     "url": "https://www.espn.com/nfl/story/_/id/50644007/sources-walker-little-feared-season-ending-injury",
+     "date": "2026-11-30"
     }
    ],
-   "verified_numbers": [
-    "33-23",
-    "17-10"
-   ]
+   "swings": {
+    "JAX": "Our Jaguars rating fell 1.1 after the 27-9 loss at Chicago; Jacksonville has two linemen and two defensive backs on injured reserve."
+   }
   }
  }
 }

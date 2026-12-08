@@ -1,8 +1,17 @@
 {
  "sport": "nfl",
- "week": 13,
- "generated": "2026-12-07T17:37:34-05:00",
+ "week": 14,
+ "generated": "2026-12-08T10:36:07-05:00",
  "movers": [
+  {
+   "team": "MIA",
+   "tag": "QB",
+   "text": "QB Malik Willis (core, on IR since Week 9) returned to practice Wednesday; coach Jeff Hafley says his status vs. Chicago is unknown. Kyle McCord starts if he isn't cleared.",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/dolphins-quarterback-malik-willis-return-204133525.html",
+   "date": "2026-12-07",
+   "qb_status": "uncertain"
+  },
   {
    "team": "ATL",
    "tag": "QB",
@@ -13,30 +22,21 @@
    "qb_status": "new_starter"
   },
   {
-   "team": "DET",
-   "tag": "KEY",
-   "text": "LT Penei Sewell (MCL sprain) is expected to miss at least six weeks and go on IR; Larry Borom replaces him. RB Jahmyr Gibbs (low ankle sprain) is day-to-day.",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/articles/penei-sewell-suffers-knee-injury-193728181.html",
-   "date": "2026-12-07"
-  },
-  {
    "team": "WAS",
    "tag": "QB",
-   "text": "QB Jayden Daniels (left ankle sprain, left Sunday's loss twice) had a clean MRI; Dan Quinn says he is to practice this week and aims to play the Texans.",
+   "text": "QB Jayden Daniels (left ankle sprain, left Sunday's loss twice) had a clean MRI; Dan Quinn expects him to practice this week and aims to play him vs. Houston.",
    "source": "Yahoo Sports",
    "url": "https://sports.yahoo.com/nfl/articles/commanders-reveal-good-news-jayden-201653769.html",
    "date": "2026-12-07",
    "qb_status": "uncertain"
   },
   {
-   "team": "MIA",
-   "tag": "QB",
-   "text": "QB Malik Willis (core, IR since Week 9) returns to practice Wednesday; Jeff Hafley says his Bears game status is unknown. Kyle McCord starts if he isn't cleared.",
+   "team": "DET",
+   "tag": "KEY",
+   "text": "LT Penei Sewell (MCL sprain) is expected to miss at least six weeks and go on IR; Larry Borom replaces him. RB Jahmyr Gibbs (low ankle sprain) is day-to-day.",
    "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/articles/dolphins-quarterback-malik-willis-return-204133525.html",
-   "date": "2026-12-07",
-   "qb_status": "uncertain"
+   "url": "https://sports.yahoo.com/nfl/articles/penei-sewell-suffers-knee-injury-193728181.html",
+   "date": "2026-12-07"
   },
   {
    "team": "NE",
@@ -82,14 +82,6 @@
   "SF": [
    {
     "team": "SF",
-    "tag": "KEY",
-    "text": "QB Brock Purdy (ankle) is starting vs. the Giants; WR Mike Evans and DT DeForest Buckner are playing. WR Deebo Samuel Sr. and G Dominick Puni are inactive.",
-    "source": "Yahoo Sports Week 13 inactives",
-    "url": "https://sports.yahoo.com/nfl/live/nfl-scores-news-live-updates-week-13-schedule-inactives-highlights-stats-where-to-watch-140614037.html",
-    "date": "2026-12-06"
-   },
-   {
-    "team": "SF",
     "tag": "CLUSTER",
     "text": "OL: RG Dominick Puni (knee) is inactive vs. the Giants and RT Colton McKivitz (ankle) is on IR.",
     "source": "Yahoo Sports Week 13 inactives",
@@ -100,19 +92,10 @@
   "LAC": [
    {
     "team": "LAC",
-    "tag": "QB",
-    "text": "QB Justin Herbert (concussion, cleared protocol) is expected to start at Tampa Bay; backup Jake Browning is the emergency third QB. LB Daiyan Henley is inactive.",
-    "source": "Yahoo Sports Week 13 inactives",
-    "url": "https://sports.yahoo.com/nfl/live/nfl-scores-news-live-updates-week-13-schedule-inactives-highlights-stats-where-to-watch-140614037.html",
-    "date": "2026-12-06",
-    "qb_status": "uncertain"
-   },
-   {
-    "team": "LAC",
-    "tag": "CLUSTER",
-    "text": "Chargers inactives: LB Daiyan Henley, WR Derius Davis, RBs Kimani Vidal and Jaleel McLaughlin, OLB Bud Dupree, G Logan Taylor; OTs Slater and Penning and S Derwin James are on IR.",
-    "source": "Yahoo Sports Week 13 inactives",
-    "url": "https://sports.yahoo.com/nfl/live/nfl-scores-news-live-updates-week-13-schedule-inactives-highlights-stats-where-to-watch-140614037.html",
+    "tag": "RETURNING",
+    "text": "QB Justin Herbert returned from his concussion and started at Tampa Bay (12-20 loss); he missed the Week 12 game vs. New England.",
+    "source": "Chargers inactives report",
+    "url": "https://www.nfl.com/injuries/",
     "date": "2026-12-06"
    }
   ],
@@ -120,38 +103,11 @@
    {
     "team": "NO",
     "tag": "QB",
-    "text": "QB Tyler Shough (shoulder) is inactive; Spencer Rattler starts vs. Green Bay. CB Martin Emerson, CB Quincy Riley and OL Asim Richards are also inactive.",
+    "text": "QB Tyler Shough (shoulder) was inactive last week and Spencer Rattler started; Shough's Week 14 status at Carolina has not been reported yet.",
     "source": "Yahoo Sports Week 13 inactives",
     "url": "https://sports.yahoo.com/nfl/live/nfl-scores-news-live-updates-week-13-schedule-inactives-highlights-stats-where-to-watch-140614037.html",
     "date": "2026-12-06",
-    "qb_status": "new_starter"
-   },
-   {
-    "team": "NO",
-    "tag": "CLUSTER",
-    "text": "OTs Taliese Fuaga and Asim Richards (knees), both inactive at Cincinnati, were limited Wednesday, as were TE Juwan Johnson and G David Edwards; CB Quincy Riley did not practice.",
-    "source": "Saints injury report",
-    "url": "https://www.neworleanssaints.com/news/injury-report-green-bay-packers-vs-new-orleans-saints-2026-nfl-week-13-wednesday",
-    "date": "2026-12-02"
-   }
-  ],
-  "ARI": [
-   {
-    "team": "ARI",
-    "tag": "QB",
-    "text": "QB Carson Beck (back spasms) is out for Sunday per Friday's report; Kedon Slovis is set for his first NFL start vs. the Eagles. RB Jeremiyah Love not activated.",
-    "source": "Yahoo Sports injury tracker",
-    "url": "https://ca.sports.yahoo.com/news/nfl-injury-tracker-week-13-latest-news-fantasy-implications-as-cam-skattebo-ruled-out-tee-higgins-hamstring-questionable-brock-purdy-ankle-to-start-vs-giants-211246911.html",
-    "date": "2026-12-04",
-    "qb_status": "new_starter"
-   },
-   {
-    "team": "ARI",
-    "tag": "CLUSTER",
-    "text": "OL: LT Paris Johnson Jr. is on IR and G Jon Gaines II (ankle) was out in Week 12; DBs Will Johnson and Andrew Wingard are on IR.",
-    "source": "NFL injury report",
-    "url": "https://www.nfl.com/injuries/",
-    "date": "2026-11-30"
+    "qb_status": "uncertain"
    }
   ],
   "NE": [
@@ -171,16 +127,6 @@
     "source": "Patriots injury report",
     "url": "https://www.patriots.com/news/week-13-injury-report-patriots-vs-bills",
     "date": "2026-12-02"
-   }
-  ],
-  "CIN": [
-   {
-    "team": "CIN",
-    "tag": "KEY",
-    "text": "WR Tee Higgins (hamstring) is a surprise inactive vs. Cleveland; QB Joe Burrow (ankle) is active after being questionable.",
-    "source": "Yahoo Sports Week 13 inactives",
-    "url": "https://sports.yahoo.com/nfl/live/nfl-scores-news-live-updates-week-13-schedule-inactives-highlights-stats-where-to-watch-140614037.html",
-    "date": "2026-12-06"
    }
   ],
   "HOU": [
@@ -209,21 +155,13 @@
     "source": "ESPN",
     "url": "https://www.espn.com/nfl/story/_/id/50644007/sources-walker-little-feared-season-ending-injury",
     "date": "2026-11-30"
-   },
-   {
-    "team": "JAX",
-    "tag": "KEY",
-    "text": "WR Parker Washington, RB Bhayshul Tuten and TE Brenton Strange are inactive at Chicago; OL Wyatt Milum is inactive too. QB Trevor Lawrence is active.",
-    "source": "Yahoo Sports Week 13 inactives",
-    "url": "https://sports.yahoo.com/nfl/live/nfl-scores-news-live-updates-week-13-schedule-inactives-highlights-stats-where-to-watch-140614037.html",
-    "date": "2026-12-06"
    }
   ],
   "WAS": [
    {
     "team": "WAS",
     "tag": "QB",
-    "text": "QB Jayden Daniels (left ankle sprain, left Sunday's loss twice) had a clean MRI; Dan Quinn says he is to practice this week and aims to play the Texans.",
+    "text": "QB Jayden Daniels (left ankle sprain, left Sunday's loss twice) had a clean MRI; Dan Quinn expects him to practice this week and aims to play him vs. Houston.",
     "source": "Yahoo Sports",
     "url": "https://sports.yahoo.com/nfl/articles/commanders-reveal-good-news-jayden-201653769.html",
     "date": "2026-12-07",
@@ -284,16 +222,6 @@
     "date": "2026-12-02"
    }
   ],
-  "CHI": [
-   {
-    "team": "CHI",
-    "tag": "KEY",
-    "text": "CB Kyler Gordon (shoulder) and TE Colston Loveland (knee) are inactive vs. Jacksonville; QB Caleb Williams (finger) is active.",
-    "source": "Yahoo Sports Week 13 inactives",
-    "url": "https://sports.yahoo.com/nfl/live/nfl-scores-news-live-updates-week-13-schedule-inactives-highlights-stats-where-to-watch-140614037.html",
-    "date": "2026-12-06"
-   }
-  ],
   "PHI": [
    {
     "team": "PHI",
@@ -344,7 +272,7 @@
    {
     "team": "MIA",
     "tag": "QB",
-    "text": "QB Malik Willis (core, IR since Week 9) returns to practice Wednesday; Jeff Hafley says his Bears game status is unknown. Kyle McCord starts if he isn't cleared.",
+    "text": "QB Malik Willis (core, on IR since Week 9) returned to practice Wednesday; coach Jeff Hafley says his status vs. Chicago is unknown. Kyle McCord starts if he isn't cleared.",
     "source": "Yahoo Sports",
     "url": "https://sports.yahoo.com/nfl/articles/dolphins-quarterback-malik-willis-return-204133525.html",
     "date": "2026-12-07",
@@ -397,26 +325,6 @@
     "source": "NFL injury report",
     "url": "https://www.nfl.com/injuries/",
     "date": "2026-11-30"
-   }
-  ],
-  "TEN": [
-   {
-    "team": "TEN",
-    "tag": "CLUSTER",
-    "text": "LT Dan Moore Jr., CB Alontae Taylor, S Terrell Burgess and DL John Franklin-Myers are inactive at Washington; OL Skoronski, Slater and Carmona are on IR.",
-    "source": "Yahoo Sports Week 13 inactives",
-    "url": "https://sports.yahoo.com/nfl/live/nfl-scores-news-live-updates-week-13-schedule-inactives-highlights-stats-where-to-watch-140614037.html",
-    "date": "2026-12-06"
-   }
-  ],
-  "DAL": [
-   {
-    "team": "DAL",
-    "tag": "CLUSTER",
-    "text": "TE Jake Ferguson, WR KaVontae Turpin, WR Jonathan Mingo and G T.J. Bass are out vs. Seattle; G Tyler Booker (ankle) is questionable. DT Quinnen Williams has no designation.",
-    "source": "Dallas News",
-    "url": "https://www.dallasnews.com/sports/cowboys/article/cowboys-seahawks-final-injury-report-tyler-booker-22566730.php",
-    "date": "2026-12-07"
    }
   ],
   "ATL": [
