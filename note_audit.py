@@ -374,7 +374,8 @@ def write_qb_starts():
     import pandas as pd
     try:
         g = pd.read_csv('https://github.com/nflverse/nfldata/raw/master/data/games.csv', low_memory=False)
-        g = g[(g.season == SEASONS['nfl'][0]) & g.home_score.notna()].sort_values(['gameday', 'gametime'])
+        import nfl_model
+        g = nfl_model.true_starters(g[(g.season == SEASONS['nfl'][0]) & g.home_score.notna()].sort_values(['gameday', 'gametime']), SEASONS['nfl'][0])
     except Exception as e:
         print(f'  ! nfl_qb_starts: {e}')
         return

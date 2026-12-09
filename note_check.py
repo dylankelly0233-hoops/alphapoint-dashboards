@@ -1,6 +1,6 @@
 """
 note_check.py — AlphaPoint Sports: check Research Assistant notes before anyone reads them (Dylan, 2026-12-08, after a
-'status for Florida' note on Duke's Georgia card and a wrong 'out since Week 10').
+'status for Florida' note on Duke's Georgia card).
 
 Two levels:
   block   wrong or misleading: an earlier game's status, a QB start count the records contradict, betting advice, broken

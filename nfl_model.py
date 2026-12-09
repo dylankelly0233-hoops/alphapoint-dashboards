@@ -102,6 +102,32 @@ def auto_backups(year, asof=None):
 
 
 _ST = {}
+PASSERS = 'https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_{}.csv'
+
+
+def true_starters(g, year):
+    """
+    g (nflverse games.csv rows) with wrong starters fixed for this season: a listed starter who threw no pass in a game
+    didn't start it, so the team's busiest passer takes his place (2026-12-08, Dylan caught it: games.csv had Drake Maye
+    starting Week 12 when Tommy DeVito threw every pass). Unchanged when the passing stats can't be read.
+    """
+    try:
+        s = pd.read_csv(PASSERS.format(year), low_memory=False, usecols=['player_id', 'player_display_name', 'team', 'week', 'attempts'])
+    except Exception as e:
+        print(f'  ! passing stats (starter check): {e}')
+        return g
+    s = s[s.attempts > 0].sort_values('attempts')
+    by = {k: x for k, x in s.groupby(['team', 'week'])}
+    g = g.copy()
+    for i, r in g[g.season == year].iterrows():
+        for side in ('home', 'away'):
+            x = by.get((r[f'{side}_team'], r['week']))
+            if x is None or r[f'{side}_qb_id'] in set(x.player_id):
+                continue
+            top = x.iloc[-1]
+            print(f"  starter fixed: Week {r['week']} {r[f'{side}_team']} {r[f'{side}_qb_name']} -> {top.player_display_name}")
+            g.loc[i, [f'{side}_qb_id', f'{side}_qb_name']] = [top.player_id, top.player_display_name]
+    return g
 
 
 def _starters(year, asof=None):
@@ -112,11 +138,11 @@ def _starters(year, asof=None):
         return _ST[key]
     try:
         g = pd.read_csv('https://github.com/nflverse/nfldata/raw/master/data/games.csv', low_memory=False,
-                        usecols=['season', 'gameday', 'home_team', 'away_team', 'home_qb_id', 'away_qb_id',
+                        usecols=['season', 'week', 'gameday', 'home_team', 'away_team', 'home_qb_id', 'away_qb_id',
                                  'home_qb_name', 'away_qb_name', 'home_score'])
     except Exception:
         return {}
-    g = g[g.season.between(year - 1, year) & g.home_score.notna()]
+    g = true_starters(g[g.season.between(year - 1, year) & g.home_score.notna()], year)
     if asof is not None:
         g = g[pd.to_datetime(g.gameday) < pd.Timestamp(asof)]
     rows = [(d, FIX.get(t, t), q, n) for d, h, a, hq, aq, hn, an in

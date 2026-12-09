@@ -61,8 +61,7 @@ points, what they leave open, the backup-quarterback note, the line move. You wr
   card leads with it ("New today: ..."). A player ruled out, cleared, back at practice, a coach's decision. Not a re-check with
   no change, and not news that was already in the note. Leave an older `update` alone; the site drops it when it is old.
 - **Quarterbacks (NFL):** use `qb.straight_starts` and `starts_in_last_8` from the candidates. Never count starts or write "out since Week N"
-  from memory or an article: the checker compares them with the official records (2026-12-08: a note had Maye out since Week
-  10 when he started Week 12).
+  from memory or an article: the checker compares them with the game records. Coming on in relief is not a start.
 - **Two facts in one summary must make sense together.** When you re-check a `watch` item, rewrite it for the game coming up:
   never leave "his status for Florida" on a card for Georgia, or a trail of "still no update as of Dec. 5".
 - `swings`, `reasons` and `watch` are still written as before; `sources` are listed under the summary.
