@@ -186,7 +186,8 @@ question: **what changed since these teams' last few games?** Keep usage low:
   - **Keys are the team codes** in the candidates' `home` / `away` (`CLE`, `WPG`), never the team names. Run `date` for
     every `checked` stamp; never guess a time.
   - NHL: also `"goalie": "Jordan Binnington", "goalie_status": "confirmed"` (or `expected`). The build works out whether
-    he is the usual starter, so don't call a goalie a backup yourself.
+    he is the usual starter, so don't call a goalie a backup yourself. It also writes who starts, the usual starter
+    and the backup in plain words on every card, so a `story` only adds why (hurt, resting).
   - NHL: also `"injuries": "Connor Bedard (since Nov 12) and Ryan Greene are out; Bowen Byram is day-to-day. Frank Nazar is back."`:
     the injuries from `text` alone, no goalie news unless he is hurt (it is the card's Injury check row). The build sizes each
     skater from this text, so use full names, put out / day-to-day / back in separate clauses, and add `(since Nov 12)`,

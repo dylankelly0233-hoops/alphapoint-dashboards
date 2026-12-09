@@ -986,13 +986,64 @@ def _tonight(sport, gid, key, name):
     return x if str(x.get('gid')) == str(gid) else {}
 
 
-def _goalie_change(team, x):
-    """'Binnington in goal (confirmed); Hofer has played most' when tonight's goalie isn't the team's most-used one."""
-    g, who = (_pf('nhl', team).get('goalies') or [{}])[0].get('name'), str(x.get('goalie') or '').strip()
-    last = lambda n: unicodedata.normalize('NFKD', n).encode('ascii', 'ignore').decode().lower().split()[-1]      # Meriläinen = Merilainen
-    if not g or not who or last(g) == last(who):
+SHARE = 1.3            # NHL: the most-used goalie is 'the usual starter' with this many times the next one's starts
+
+
+def goalie_last(n):
+    return unicodedata.normalize('NFKD', str(n)).encode('ascii', 'ignore').decode().lower().split()[-1]      # Meriläinen = Merilainen
+
+
+def goalie_role(team, name):
+    """'starter', 'shares' (two goalies split the job) or 'backup' for one of a team's goalies; '' when we have no starts."""
+    g = _pf('nhl', team).get('goalies') or []
+    if not g:
         return ''
-    return f"{who} is in goal ({x.get('goalie_status') or 'expected'}) instead of {g}, who has played most"
+    split = len(g) > 1 and g[0]['games'] < SHARE * g[1]['games']
+    spot = next((i for i, x in enumerate(g) if goalie_last(x['name']) == goalie_last(name)), None)
+    return 'shares' if split and spot in (0, 1) else 'starter' if spot == 0 else 'backup'
+
+
+def goalie_text(team, name, x):
+    """
+    Who is in goal and what he is to the team, for a reader who doesn't follow hockey (Dylan, 2026-12-08): 'Pyotr Kochetkov is
+    expected to start in goal for the Hurricanes. He is their usual starter, and Brandon Bussi is the backup.'
+    x: the team's game-day note ({} when there is none). Starts decide the roles, not the note.
+    """
+    g, who = _pf('nhl', team).get('goalies') or [], str(x.get('goalie') or '').strip()
+    if not g:
+        return ''
+    role = goalie_role(team, who) if who else ''
+    pair = f"{g[0]['name']} and {g[1]['name']} share the job" if goalie_role(team, g[0]['name']) == 'shares' else ''
+    if not who:
+        return f"We don't know yet who starts in goal for the {name}. " + (f'{pair}.' if pair else f"{g[0]['name']} is the usual starter" + (f", and {g[1]['name']} is the backup." if len(g) > 1 else '.'))
+    out = f"{who} {'will start' if x.get('goalie_status') == 'confirmed' else 'is expected to start'} in goal for the {name}. "
+    if role == 'shares':
+        return out + f"He shares the job with {next(y['name'] for y in g[:2] if goalie_last(y['name']) != goalie_last(who))}."
+    if role == 'starter':
+        return out + 'He is their usual starter' + (f", and {g[1]['name']} is the backup." if len(g) > 1 else '.')
+    return out + (f"He is a backup. {g[0]['name']} and {g[1]['name']} have played most of their games." if pair else
+                  f"He is a backup, playing instead of their usual starter, {g[0]['name']}.")
+
+
+def _goalie_change(team, x):
+    """'backup Dylan Garand is expected in goal instead of the usual starter, Igor Shesterkin' when it isn't the most-used one."""
+    g, who = (_pf('nhl', team).get('goalies') or [{}])[0].get('name'), str(x.get('goalie') or '').strip()
+    if not g or not who or goalie_last(g) == goalie_last(who):
+        return ''
+    be = 'will start' if x.get('goalie_status') == 'confirmed' else 'is expected'
+    if goalie_role(team, who) == 'shares':
+        return f'{who} {be} in goal (he shares the job with {g})'
+    return f'backup {who} {be} in goal instead of ' + (f'{g}, who has played most' if goalie_role(team, g) == 'shares' else f'the usual starter, {g}')
+
+
+_IN_GOAL = re.compile(r"[^.;]*?\b(?:in goal|in net|expected goalie|(?:confirmed|expected|likely) starter)\b(?:(?! with )[^.;])*(?: with ([^.;]+?) out)?[^.;]*(?:[.;]\s*|$)", re.I)
+
+
+def no_goalie_talk(text):
+    """A hockey note without its who's-in-goal sentence (goalie_text says it): '... in goal with Igor Shesterkin out; A is out' -> 'Igor Shesterkin is out. A is out'."""
+    t = _IN_GOAL.sub(lambda m: f'{m.group(1)} is out. ' if m.group(1) else '', str(text or '')).strip()
+    t = re.sub(r'(^|[.] )not yet confirmed[.]?\s*', r'\1', t)
+    return t[:1].upper() + t[1:]
 
 
 def not_in_line(sport, gid, names):

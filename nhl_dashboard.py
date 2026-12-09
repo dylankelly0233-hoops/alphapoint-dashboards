@@ -124,13 +124,16 @@ def _side_text(team, p):
 
 
 def _goalie_row(g, short):
-    """Win probability with each of the team's goalies: starters are often not known ahead of time, so show both."""
+    """Who is in goal, what he is to the team (gr.goalie_text), and our win probability with each goalie, one line per team."""
     bits = []
+    label = {'starter': 'usual starter ', 'backup': 'backup '}
     for ha in ('away', 'home'):
-        opts = g['swing'].get(ha) or []
-        if opts:
-            bits.append(f'{theme.esc(short(g[ha]))} ' + ', '.join(f'<b>{_pct(p)}</b> with {theme.esc(n)}' for n, p in opts))
-    return f'<div class="lmove">{theme.k("Goalies")}{" · ".join(bits)}</div>' if bits else ''
+        t, opts = g[ha], g['swing'].get(ha) or []
+        say = '' if g['score'] else gr.goalie_text(t, short(t), gr.team_note('nhl', g['game_id'], t, short(t)))
+        odds = ', '.join(f'<b>{_pct(p)}</b> with {label.get(gr.goalie_role(t, n), "")}{theme.esc(n)}' for n, p in opts)
+        if say or odds:
+            bits.append(f'<div><b>{theme.esc(short(t))}:</b> {theme.esc(say)}' + (f' Win chance: {odds}.' if odds else '') + '</div>')
+    return f'<div class="lmove">{theme.k("Goalies")}{"".join(bits)}</div>' if bits else ''
 
 
 GOALIE_TALK = re.compile(r'\b(starter|starting|starts?|in goal|in net|not yet confirmed|confirmed)\b', re.I)
@@ -154,7 +157,7 @@ TEAM_DATES  = {}         # {team: [dates of its finished games]}
 EFFECT_MIN  = 1.0        # win-chance points
 OLD_ABSENCE = 5          # out this many games or more: the recent lines our rating is built from already count it
 BACK        = re.compile(r'\b((is|are) back|returns? (tonight|to the lineup)|(was|were|been) activated)\b', re.I)
-MAYBE       = re.compile(r'\b(day-to-day|questionable|doubtful|game-time|uncertain|probable)\b', re.I)
+MAYBE       = re.compile(r'\b((may|might|could) (return|play|be back)|day-to-day|questionable|doubtful|game-time|uncertain|probable)\b', re.I)
 plain       = lambda s: unicodedata.normalize('NFKD', str(s)).encode('ascii', 'ignore').decode()
 
 

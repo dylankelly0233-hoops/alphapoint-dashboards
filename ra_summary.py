@@ -181,7 +181,8 @@ def news(sport, gid, note, teams, sized=()):
         tonight = gr._tonight(sport, gid, key, name) if sport in gr.LEAN else {}
         if tonight.get('text'):
             src.append(tonight)
-            t = ' '.join(s for s in _SENT.split(_end(gr.plain(tonight['text']))) if 'played the last game' not in s)      # feed wording
+            raw = gr.no_goalie_talk(tonight['text']) if sport == 'nhl' and gr.goalie_text(key, name, x) else tonight['text']
+            t = ' '.join(s for s in _SENT.split(_end(gr.plain(raw))) if 'played the last game' not in s)      # feed wording
             if t and not story and not (_names(t) - _names(name)) & _names(said):
                 out.append(t if name.split()[-1] in t else f'{_the(sport, name, True)}: {t}')
         items = x.get('watch') or []
@@ -280,7 +281,8 @@ def block(sport, gid, ours, market, home, away, home_name, away_name, wire=None,
     if not told and not note.get('verdict') and checked:
         told = ['We checked both teams and found no big news.']
     new = newest(sport, gid, note, teams)
-    paras = [f'<b>{theme.esc(new[0])}:</b> {theme.esc(new[1])}' if new else '', live(line_text(sport, shown, market, home_name, away_name, probs, big)), ' '.join(theme.esc(t) for t in told) + ' ' + ' '.join(live(t) for t in worth),
+    goalies = [t for t in (gr.goalie_text(k, n, gr.team_note(sport, gid, k, n)) for k, n in teams) if t] if sport == 'nhl' and checked else []
+    paras = [f'<b>{theme.esc(new[0])}:</b> {theme.esc(new[1])}' if new else '', live(line_text(sport, shown, market, home_name, away_name, probs, big)), ' '.join(live(t) for t in goalies), ' '.join(theme.esc(t) for t in told) + ' ' + ' '.join(live(t) for t in worth),
              ' '.join(swings + [live(t) for t in more])]
     gen = gr.last_verified(sport, gid, (home, home_name), (away, away_name)) if checked else None
     sure = SURE.get(note.get('basis')) if note.get('story') else None

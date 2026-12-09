@@ -552,6 +552,11 @@ def main():
                     [ra_measure.pace(df)] + ra_measure.summary(df, 'All sports') + ra_measure.pro_lines() + ['']
     except Exception as e:
         body += [f'Research Assistant measurement: failed ({e})', '']
+    try:      # before deciding on paying for X (Dylan, 2026-12-08)
+        import late_news
+        body += ['Late news our notes missed (PRIVATE; for the X decision in January)'] + late_news.summary() + ['']
+    except Exception as e:
+        body += [f'Late news: failed ({e})', '']
     try:
         import situational
         body += [f'Game situations in use (since {situational.SINCE})'] + situational.live_check(scored) + ['']
