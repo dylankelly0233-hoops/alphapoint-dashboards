@@ -107,14 +107,19 @@ def _injuries(sport, gid, team, name, wire):
     if q.get('backup') and q.get('points'):
         pts, who = round(pts - abs(float(q['points'])), 1), who[1:]
     out = ''
-    be = 'are' if sport in PRO else 'is'
     if pts >= 0.5 and who:
         names = [gr.plain(w) for w in who if w]
         names = names[:3] + ([f'{len(names) - 3} more'] if len(names) > 3 else [])
-        out = f'We estimate {_the(sport, name)} {be} about {_pts(pts)} weaker without {_list(names)}.' if names else ''
+        # pts is only the part the line hasn't caught up with, not all he is worth
+        out = (f'Our line does not fully account for {_list(names)} being out, so {_the(sport, name)} may be about {_pts(pts)} worse than it shows.'
+               if names else '')
     back = gr._pf(sport, team).get('back') or [] if sport in gr.LEAN else []
     if sum(x['pts'] for x in back) >= 0.5:
-        out += f' Getting {_list([x["player"] for x in back[:3]])} back is worth about {_pts(sum(x["pts"] for x in back))} to the {name}.'
+        # 'back' = playing now but missed some of the games behind our line; he may have returned a while ago (Dylan, 2026-12-08)
+        new = all(x.get('status') == 'new to the team' for x in back)
+        are = 'is' if len(back) == 1 else 'are'
+        out += (f' {_list([x["player"] for x in back[:3]])} {are} ' + ('new to the team' if new else 'playing now but missed some of the earlier games our line is based on')
+                + f', so the {name} may be about {_pts(sum(x["pts"] for x in back))} better than it shows.')
     return out.strip()
 
 
@@ -138,8 +143,9 @@ def _names(t):
     return {w for w in re.findall(r"[A-Z][a-zA-Z'’.-]{3,}", t or '')}
 
 
-def news(sport, gid, note, teams):
-    """(sentences, sources) from the notes. teams: ((key, name), ...) away first."""
+def news(sport, gid, note, teams, sized=()):
+    """(sentences, sources) from the notes. teams: ((key, name), ...) away first; sized: teams whose
+    absences get their own sentence with a number, so 'may be worse' is not said twice."""
     esc, src, out = theme.esc, list(note.get('sources') or []) + list(note.get('reasons') or []), []
     story = gr.reword(note.get('story') or '')
     if story:
@@ -152,8 +158,8 @@ def news(sport, gid, note, teams):
         tonight = gr._tonight(sport, gid, key, name) if sport in gr.LEAN else {}
         if tonight.get('text'):
             src.append(tonight)
-            t = _end(gr.plain(tonight['text']))
-            if not story and not (_names(t) - _names(name)) & _names(said):
+            t = ' '.join(s for s in _SENT.split(_end(gr.plain(tonight['text']))) if 'played the last game' not in s)      # feed wording
+            if t and not story and not (_names(t) - _names(name)) & _names(said):
                 out.append(t if name.split()[-1] in t else f'{_the(sport, name, True)}: {t}')
         items = x.get('watch') or []
         src += items
@@ -165,7 +171,8 @@ def news(sport, gid, note, teams):
             t = _end(gr.plain(i.get('text', '')))
             out.append(t if name.split()[-1] in t else f'{_the(sport, name, True)}: {t}')
         d = {i.get('direction') for i in items}
-        if len(d) == 1 and d <= {'too_low', 'too_high'}:
+        if len(d) == 1 and d <= {'too_low', 'too_high'} and not (key in sized and d == {'too_high'}) and not re.search(
+                r'weaker|stronger|our (?:\w+ )?rating|(?:helps|hurts) ', ' '.join(i.get('text', '') for i in items), re.I):
             out.append(f'So {_the(sport, name)} may be {"better" if d == {"too_low"} else "worse"} than our rating says.')
     links, seen = [], set()
     for s in src:
@@ -187,12 +194,14 @@ def block(sport, gid, ours, market, home, away, home_name, away_name, wire=None,
     note = gr.game_note(sport, gid)
     teams = ((away, away_name), (home, home_name))
     live = lambda t: f'<span class="ranum">{theme.esc(t)}</span>'
-    told, links = news(sport, gid, note, teams)
+    sized = {k for k, n in teams if 'worse than it shows' in _injuries(sport, gid, k, n, wire) or _qb(sport, ((k, n),))}
+    told, links = news(sport, gid, note, teams, sized)
     qb = [t for t in (_qb(sport, teams),) if t]
     inj = [t for t in (_injuries(sport, gid, k, n, wire) for k, n in teams) if t]
     if sport == 'nhl':
         inj += [f'The {n} played yesterday, so their backup goalie is more likely to start.' for k, n in teams
-                if gr._pf(sport, k).get('played_yesterday') and gr._today_game(gid) and 'backup goalie' not in ' '.join(told)]
+                if gr._pf(sport, k).get('played_yesterday') and gr._today_game(gid)
+                and not gr.team_note(sport, gid, k, n).get('goalie')]      # the notes already name tonight's goalie
     worth = qb + inj
     if big:
         net = lambda t: gr.lineup_net(sport, gid, t, wire) if sport in gr.LEAN else gr.injury_points(sport, gid, t, wire)[0]

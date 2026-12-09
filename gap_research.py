@@ -994,7 +994,7 @@ def not_in_line(sport, gid, names):
     for t in ids[1:3] if sport in LEAN and len(ids) == 3 else []:
         name = names.get(t, t)
         x, f, bits = _tonight(sport, gid, t, name), _pf(sport, t), []
-        for k, w in (('out', 'out, worth about {:g} points'), ('back', 'back, worth about {:g} points'), ('maybe', 'questionable, worth about {:g} points if he sits')):
+        for k, w in (('out', 'out, worth about {:g} points'), ('back', 'playing now but missed earlier games, worth about {:g} points'), ('maybe', 'questionable, worth about {:g} points if he sits')):
             bits += [f"{p['player']} ({w.format(p['pts'])})" for p in f.get(k) or [] if p['pts'] >= NEW_PTS]
         if sport == 'nhl':
             bits += [b for b in (_goalie_change(t, x), 'second game in two nights' if f.get('played_yesterday') and _today_game(gid) else '') if b]

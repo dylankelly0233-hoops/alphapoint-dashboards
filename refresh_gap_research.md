@@ -52,6 +52,8 @@ points, what they leave open, the backup-quarterback note, the line move. You wr
   gap games only (the build uses `tonight` for the rest).
 - **Whenever you change a game's `why` or `reasons`, or a `watch` / `tonight` item of a team in it, re-read its `story` and
   update it**, catch-up and pre-game checks included. The card shows the story in place of those items.
+- **Two facts in one summary must make sense together.** When you re-check a `watch` item, rewrite it for the game coming up:
+  never leave "his status for Florida" on a card for Georgia, or a trail of "still no update as of Dec. 5".
 - `swings`, `reasons` and `watch` are still written as before; `sources` are listed under the summary.
 
 **Standard card format (Dylan, 2026-11-30; the block itself was replaced by the summary above, the fields stay).** Each researched game shows one tight block: verdict · one-line `why` ·
@@ -166,6 +168,8 @@ question: **what changed since these teams' last few games?** Keep usage low:
   `injury_wire` in the candidates. Search for a single team only when those pages raise a question (about 6-10 page
   reads for both leagues together). Write in `teams[<key>]`:
   `"checked": "<now>", "tonight": {"gid": "<gid>", "text": "...", "new": "...", "source": "...", "url": "...", "date": "..."}, "watch": [...]`
+  - Never copy a `what_changed` status into a note ("played the last game"). `back` there means he is playing now but missed
+    some earlier games our line is based on; he may have returned a while ago, so don't call him "back tonight". The build says it.
   - `tonight` is **required for every team**, one or two short sentences: key players out or questionable, who is back,
     and for NHL the expected goalie and whether he is confirmed. Nothing to report: "No new absences on the injury report."
     Replace the previous game's `tonight`.
