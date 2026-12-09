@@ -1,12 +1,12 @@
 {
  "sport": "nfl",
  "week": 14,
- "generated": "2026-12-08T10:36:07-05:00",
+ "generated": "2026-12-09T10:50:00-05:00",
  "movers": [
   {
    "team": "MIA",
    "tag": "QB",
-   "text": "QB Malik Willis (core, on IR since Week 9) returned to practice Wednesday; coach Jeff Hafley says his status vs. Chicago is unknown. Kyle McCord starts if he isn't cleared.",
+   "text": "QB Malik Willis (core, on IR) is expected to start practicing this week; coach Jeff Hafley says his Bears-game status depends on the week. Kyle McCord starts if he isn't cleared.",
    "source": "Yahoo Sports",
    "url": "https://sports.yahoo.com/nfl/articles/dolphins-quarterback-malik-willis-return-204133525.html",
    "date": "2026-12-07",
@@ -41,11 +41,19 @@
   {
    "team": "NE",
    "tag": "QB",
-   "text": "QB Drake Maye (fractured fibula) is still out for Thursday's Vikings game; Tommy DeVito is expected to start again. Maye could return for the final week or the playoffs per Adam Schefter.",
-   "source": "Heavy.com",
-   "url": "https://heavy.com/sports/nfl/minnesota-vikings/drake-maye-injury-week-14/",
-   "date": "2026-12-07",
+   "text": "QB Drake Maye (fractured fibula) did not practice Monday or Tuesday and is expected out Thursday; Tommy DeVito (chest) was a full participant Tuesday and is expected to start again.",
+   "source": "Patriots.com injury report",
+   "url": "https://www.patriots.com/news/week-14-injury-report-patriots-vs-vikings",
+   "date": "2026-12-08",
    "qb_status": "settled"
+  },
+  {
+   "team": "MIN",
+   "tag": "KEY",
+   "text": "Edge rusher Andrew Van Ginkel (team-high 10 sacks) goes on injured reserve and will have season-ending shoulder surgery, coach Kevin O'Connell said Tuesday; cornerback Isaiah Rodgers did not practice.",
+   "source": "Vikings.com",
+   "url": "https://www.vikings.com/news/andrew-van-ginkel-outside-linebacker-injured-reserve-2026-nfl-season",
+   "date": "2026-12-08"
   }
  ],
  "teams": {
@@ -114,19 +122,11 @@
    {
     "team": "NE",
     "tag": "QB",
-    "text": "QB Drake Maye (fractured fibula) is still out for Thursday's Vikings game; Tommy DeVito is expected to start again. Maye could return for the final week or the playoffs per Adam Schefter.",
-    "source": "Heavy.com",
-    "url": "https://heavy.com/sports/nfl/minnesota-vikings/drake-maye-injury-week-14/",
-    "date": "2026-12-07",
+    "text": "QB Drake Maye (fractured fibula) did not practice Monday or Tuesday and is expected out Thursday; Tommy DeVito (chest) was a full participant Tuesday and is expected to start again.",
+    "source": "Patriots.com injury report",
+    "url": "https://www.patriots.com/news/week-14-injury-report-patriots-vs-vikings",
+    "date": "2026-12-08",
     "qb_status": "settled"
-   },
-   {
-    "team": "NE",
-    "tag": "KEY",
-    "text": "LT Will Campbell (ankle), CB Carlton Davis III (knee) and DT Christian Barmore (knee) did not practice Wednesday; QB Drake Maye (fibula) also DNP. WR A.J. Brown is on IR.",
-    "source": "Patriots injury report",
-    "url": "https://www.patriots.com/news/week-13-injury-report-patriots-vs-bills",
-    "date": "2026-12-02"
    }
   ],
   "HOU": [
@@ -272,7 +272,7 @@
    {
     "team": "MIA",
     "tag": "QB",
-    "text": "QB Malik Willis (core, on IR since Week 9) returned to practice Wednesday; coach Jeff Hafley says his status vs. Chicago is unknown. Kyle McCord starts if he isn't cleared.",
+    "text": "QB Malik Willis (core, on IR) is expected to start practicing this week; coach Jeff Hafley says his Bears-game status depends on the week. Kyle McCord starts if he isn't cleared.",
     "source": "Yahoo Sports",
     "url": "https://sports.yahoo.com/nfl/articles/dolphins-quarterback-malik-willis-return-204133525.html",
     "date": "2026-12-07",
@@ -303,10 +303,10 @@
    {
     "team": "MIN",
     "tag": "KEY",
-    "text": "Edge Andrew Van Ginkel hurt his shoulder in Sunday's win; Kevin O'Connell had no update. LB Blake Cashman and CB Isaiah Rodgers are also dealing with injuries for Thursday.",
-    "source": "Heavy.com",
-    "url": "https://heavy.com/sports/nfl/minnesota-vikings/new-injury-concern-short-week/",
-    "date": "2026-12-07"
+    "text": "Edge rusher Andrew Van Ginkel (team-high 10 sacks) goes on injured reserve and will have season-ending shoulder surgery, coach Kevin O'Connell said Tuesday; cornerback Isaiah Rodgers did not practice.",
+    "source": "Vikings.com",
+    "url": "https://www.vikings.com/news/andrew-van-ginkel-outside-linebacker-injured-reserve-2026-nfl-season",
+    "date": "2026-12-08"
    }
   ],
   "DET": [

@@ -1,6 +1,6 @@
-Date: 2026-12-08 10:40
+Date: 2026-12-09 10:55
 Status: pushed
-Week 14; inputs built 2026-12-08 10:31 ET; full run (previous notes were from Dec 7 evening).
-Injury Wire: 28 items across 22 teams; top movers: Malik Willis (MIA) QB status, Michael Penix Jr. out (ATL), Jayden Daniels (WAS).
-Research Assistant: 22 teams with rating-watch items; 9 gap games (0 explained, 7 partly, 2 unexplained)
-Warning: web search returned mostly older seasons; notes rest on the candidates' curated items; no new Tuesday official reports yet.
+Week 14; inputs built 2026-12-09 10:19 ET. Full run (previous wire was a day old). Not all games re-researched in depth.
+Injury Wire: 30 items; movers: MIN Van Ginkel out for season (IR, surgery), NE Maye still out / DeVito full practice Tuesday, MIA Willis practice window.
+Research Assistant: 5 teams re-checked (MIN, NE, MIA, DET, WAS); 4 games re-written with stories; verdicts carried from Dec 8 (not re-stamped); other teams/games keep Dec 8 stamps.
+Warnings: limited re-check; Daniels' and Gibbs' Wednesday practice status not found; Sneed return from IR (KC) not added.

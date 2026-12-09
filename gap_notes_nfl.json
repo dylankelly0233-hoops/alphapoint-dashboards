@@ -1,6 +1,6 @@
 {
  "sport": "nfl",
- "generated": "2026-12-08T16:20:09-05:00",
+ "generated": "2026-12-09T10:50:00-05:00",
  "teams": {
   "ATL": {
    "checked": "2026-12-08T10:36:40-05:00",
@@ -71,7 +71,7 @@
    "watch": []
   },
   "DET": {
-   "checked": "2026-12-08T10:36:40-05:00",
+   "checked": "2026-12-09T10:50:00-05:00",
    "watch": [
     {
      "direction": "too_high",
@@ -170,12 +170,12 @@
    "watch": []
   },
   "MIA": {
-   "checked": "2026-12-08T10:36:40-05:00",
+   "checked": "2026-12-09T10:50:00-05:00",
    "watch": [
     {
      "direction": "unclear",
      "since": "2026-11-22",
-     "text": "Miami has lost three straight with Kyle McCord; QB Malik Willis (core, on IR) may return, which would raise the Dolphins.",
+     "text": "Miami has lost three straight with Kyle McCord at quarterback. Malik Willis (core injury, on injured reserve) may return this week, which would help the Dolphins.",
      "source": "Yahoo Sports",
      "url": "https://sports.yahoo.com/nfl/articles/dolphins-quarterback-malik-willis-return-204133525.html",
      "date": "2026-12-07"
@@ -183,25 +183,25 @@
    ]
   },
   "MIN": {
-   "checked": "2026-12-08T10:36:40-05:00",
+   "checked": "2026-12-09T10:50:00-05:00",
    "watch": [
     {
-     "direction": "unclear",
-     "since": "2026-12-07",
-     "text": "Edge Andrew Van Ginkel hurt his shoulder Sunday with no update.",
-     "source": "Heavy.com",
-     "url": "https://heavy.com/sports/nfl/minnesota-vikings/new-injury-concern-short-week/",
-     "date": "2026-12-07"
+     "direction": "too_high",
+     "since": "2026-12-08",
+     "text": "Pass rusher Andrew Van Ginkel, the Vikings' sack leader with 10, is out for the season with a shoulder injury.",
+     "source": "Vikings.com",
+     "url": "https://www.vikings.com/news/andrew-van-ginkel-outside-linebacker-injured-reserve-2026-nfl-season",
+     "date": "2026-12-08"
     }
    ]
   },
   "NE": {
-   "checked": "2026-12-08T10:36:40-05:00",
+   "checked": "2026-12-09T10:50:00-05:00",
    "watch": [
     {
      "direction": "too_high",
      "since": "2026-11-15",
-     "text": "Quarterback Drake Maye (broken leg) is out and could return in Week 18. Tommy DeVito has started the last two games, so our Patriots rating already reflects part of the change.",
+     "text": "Quarterback Drake Maye (broken leg) did not practice Monday or Tuesday, so Tommy DeVito starts again. Maye could return in Week 18.",
      "source": "Heavy.com",
      "url": "https://heavy.com/sports/nfl/minnesota-vikings/drake-maye-injury-week-14/",
      "date": "2026-12-07"
@@ -308,7 +308,7 @@
    "watch": []
   },
   "WAS": {
-   "checked": "2026-12-08T10:36:40-05:00",
+   "checked": "2026-12-09T10:50:00-05:00",
    "watch": [
     {
      "direction": "unclear",
@@ -323,20 +323,26 @@
  },
  "games": {
   "2026_14_MIN_NE": {
-   "checked": "2026-12-08T10:36:40-05:00",
+   "checked": "2026-12-09T10:50:00-05:00",
    "verdict": "partly",
    "why": "Patriots star quarterback Drake Maye is out with a broken leg, and backup Tommy DeVito starts. About 2.6 points are still unexplained.",
    "numbers": {
     "gap_left": 2.6,
     "injury_pts": {
-     "New England Patriots": 2.5
+     "New England Patriots": 2.5,
+     "Minnesota Vikings": 0.4
     }
    },
    "sources": [
     {
-     "source": "Heavy.com",
-     "url": "https://heavy.com/sports/nfl/minnesota-vikings/drake-maye-injury-week-14/",
-     "date": "2026-12-07"
+     "source": "Patriots.com injury report",
+     "url": "https://www.patriots.com/news/week-14-injury-report-patriots-vs-vikings",
+     "date": "2026-12-08"
+    },
+    {
+     "source": "Vikings.com",
+     "url": "https://www.vikings.com/news/andrew-van-ginkel-outside-linebacker-injured-reserve-2026-nfl-season",
+     "date": "2026-12-08"
     }
    ],
    "reasons": [
@@ -347,12 +353,18 @@
      "date": "2026-12-07"
     },
     {
-     "text": "Vikings pass rusher Andrew Van Ginkel hurt his shoulder Sunday and has no update; Pinnacle's line has not moved since Dec 3.",
-     "source": "Heavy.com",
-     "url": "https://heavy.com/sports/nfl/minnesota-vikings/new-injury-concern-short-week/",
-     "date": "2026-12-07"
+     "text": "Vikings pass rusher Andrew Van Ginkel is out for the season after shoulder surgery was announced Tuesday.",
+     "source": "Vikings.com",
+     "url": "https://www.vikings.com/news/andrew-van-ginkel-outside-linebacker-injured-reserve-2026-nfl-season",
+     "date": "2026-12-08"
     }
-   ]
+   ],
+   "basis": "official",
+   "story": "Patriots quarterback Drake Maye, who has a broken leg, missed practice Monday and Tuesday, so backup Tommy DeVito starts again. That hurts New England. Vikings pass rusher Andrew Van Ginkel is out for the season with a shoulder injury, which hurts Minnesota.",
+   "update": {
+    "text": "Vikings pass rusher Andrew Van Ginkel is out for the season.",
+    "at": "2026-12-09T10:50:00-05:00"
+   }
   },
   "2026_14_TB_BAL": {
    "checked": "2026-12-08T10:36:40-05:00",
@@ -378,7 +390,7 @@
    ]
   },
   "2026_14_TEN_DET": {
-   "checked": "2026-12-08T16:20:09-05:00",
+   "checked": "2026-12-09T10:50:00-05:00",
    "verdict": "partly",
    "why": "Lions left tackle Penei Sewell is out at least six weeks and running back Jahmyr Gibbs is day-to-day, which weakens Detroit. About 2.5 points are still unexplained.",
    "numbers": {
@@ -408,10 +420,12 @@
    "swings": {
     "DET": "Our Lions rating is higher than the market after Sewell's injury news on Dec 7; the market moved toward Tennessee.",
     "TEN": "Our Titans line moved against the market's after Detroit lost left tackle Penei Sewell on Dec 7 and the market moved toward Tennessee; nothing else new was found on Tennessee."
-   }
+   },
+   "basis": "reported",
+   "story": "Lions left tackle Penei Sewell has a sprained knee and is expected to miss at least six weeks, which hurts Detroit. Running back Jahmyr Gibbs has a sprained ankle and is day-to-day, so his status for Sunday is the thing to watch."
   },
   "2026_14_CHI_MIA": {
-   "checked": "2026-12-08T10:36:40-05:00",
+   "checked": "2026-12-09T10:50:00-05:00",
    "verdict": "partly",
    "why": "Chicago has won three straight and Miami has lost badly with backup quarterback Kyle McCord; the market weighs that more than we do. About 4 points are still unexplained.",
    "numbers": {
@@ -437,7 +451,13 @@
      "url": "https://sports.yahoo.com/nfl/articles/dolphins-quarterback-malik-willis-return-204133525.html",
      "date": "2026-12-07"
     }
-   ]
+   ],
+   "basis": "reported",
+   "story": "Dolphins quarterback Malik Willis, out with a core injury since Week 9, may practice this week, but his status for Sunday is not decided. If he is not cleared, Kyle McCord starts again, which hurts Miami. Chicago quarterback Caleb Williams played last week with a minor finger injury.",
+   "update": {
+    "text": "Dolphins quarterback Malik Willis is expected to start practicing this week.",
+    "at": "2026-12-09T10:50:00-05:00"
+   }
   },
   "2026_14_IND_PHI": {
    "checked": "2026-12-08T10:36:40-05:00",
@@ -561,6 +581,11 @@
    "swings": {
     "JAX": "Our Jaguars rating fell 1.1 after the 27-9 loss at Chicago; Jacksonville has two linemen and two defensive backs on injured reserve."
    }
+  },
+  "2026_14_HOU_WAS": {
+   "checked": "2026-12-09T10:50:00-05:00",
+   "basis": "reported",
+   "story": "Commanders quarterback Jayden Daniels had a clean MRI on his sprained ankle, and coach Dan Quinn expects him to practice this week. If he cannot play, Washington is weaker than our rating."
   }
  }
 }
