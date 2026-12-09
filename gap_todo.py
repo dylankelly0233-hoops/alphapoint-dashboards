@@ -167,7 +167,11 @@ def todo(sport, cand_dir='.', now=None):
             if audited and chk and chk > audited:
                 continue
             audit.append({'where': f.get('where'), 'issues': f.get('issues'), 'text': f.get('text')})
-    return {'audit': audit, 'gaps': [{'gid': g['gid'], 'game': f"{g.get('away')} @ {g.get('home')}", 'kick': g.get('kick'),
+    # Rating watch items written for an earlier game: hidden on the card until rewritten. Not a reason to start a run
+    # (ra_trigger.py ignores it), just work for the next one.
+    old = [{'team': t, 'game': f"{g.get('away')} @ {g.get('home')}", 'text': i.get('text')} for g in games.values() if upcoming(g, win) and ready(g)
+           for t in (g.get('away'), g.get('home')) for i in (teams.get(t) or {}).get('watch') or [] if note_fresh.outdated(sport, g['gid'], t, i)]
+    return {'outdated': old, 'audit': audit, 'gaps': [{'gid': g['gid'], 'game': f"{g.get('away')} @ {g.get('home')}", 'kick': g.get('kick'),
                       'gap': g.get('gap')} for g in sorted(gaps, key=lambda g: -abs(g.get('gap') or 0))],
             'nowhy': [{'gid': g['gid'], 'game': f"{g.get('away')} @ {g.get('home')}", 'kick': g.get('kick')} for g in nowhy],
             'swings': swings, 'stale': sorted({t for t in stale if t}), 'final': final, 'no_injuries': no_inj, 'notes_age_h': age}
@@ -181,7 +185,7 @@ if __name__ == '__main__':
     else:
         any_ = False
         for sp, t in out.items():
-            if t['gaps'] or t['swings'] or t['stale'] or t['final'] or t['audit'] or t['nowhy'] or t['no_injuries']:
+            if t['gaps'] or t['swings'] or t['stale'] or t['final'] or t['audit'] or t['nowhy'] or t['no_injuries'] or t['outdated']:
                 any_ = True
                 print(f"{sp.upper()}: {len(t['gaps'])} gap games to research, {len(t['swings'])} swings to explain, "
                       f"{len(t['stale'])} teams playing soon that need a fresh check, "
@@ -195,6 +199,8 @@ if __name__ == '__main__':
                     print('  stale  ' + ', '.join(t['stale']))
                 if t['no_injuries']:
                     print('  injuries  ' + ', '.join(x['team'] for x in t['no_injuries']) + '  (no `injuries` text yet)')
+                for x in t['outdated']:
+                    print(f"  outdated  {x['team']}  ({x['game']})  {x['text'][:120]}")
                 for a in t['audit']:
                     print(f"  audit  {a['where']}  {'; '.join(a['issues'] or [])}")
                 for g in t['nowhy']:

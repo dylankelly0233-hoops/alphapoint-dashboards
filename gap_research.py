@@ -788,7 +788,10 @@ def team_note(sport, gid, key, name=None):
     t = notes(sport).get('teams') or {}
     x = t.get(key) or t.get(name) or {}
     ok = bool(_tonight(sport, gid, key, name)) if sport in LEAN else note_fresh.fresh(sport, gid, x.get('checked'), key)
-    return x if ok else {}
+    if not ok or sport in LEAN or not x.get('watch'):
+        return x if ok else {}
+    keep = [i for i in x['watch'] if not note_fresh.outdated(sport, gid, key, i)]
+    return {**x, 'watch': keep} if keep else {}      # all outdated: the team counts as not checked yet
 
 
 def verdict(sport, gid):

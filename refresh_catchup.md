@@ -34,6 +34,9 @@ sport's current `injury_wire_{sport}.json`, then use `/tmp/in/gap_candidates_{sp
 - **stale**, other sports: re-check those teams' Rating watch for news since the notes were written (scratches, returns, status
   changes); update, add or remove their items. Stamp `checked` on every listed team, adding an entry for a team that has
   none, even when there is no news: the game card reads it.
+- **outdated**: a Rating watch item written for an earlier game (an open status from before the team's last game, or the
+  wrong opponent). The card hides it. Find the player's status now (did he play last game?), then rewrite the item for the
+  game coming up with the new source and `date`, or delete it. Never just re-stamp it. One look per team; delete it if you find nothing.
 - **audit** (fact-check flags from `note_audit.py`, which GitHub Actions runs twice a day against the nflverse / CFBD / CBBD results): the
   sentence at `where` in `gap_notes_{sport}.json` has a score, record, named result or games-missed count that
   couldn't be confirmed. Check it against `reports/scores_{sport}.csv` or the player's game log on the team's site (see "Verify every result"

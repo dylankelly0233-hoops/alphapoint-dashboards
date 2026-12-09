@@ -12,6 +12,7 @@ gap_todo.py (what still needs research). Standard library only: gap_todo runs in
 """
 import csv
 import os
+import re
 from datetime import datetime, timedelta, timezone
 
 SPORTS = ('nfl', 'cfb', 'cbb')
@@ -66,3 +67,27 @@ def fresh(sport, gid, checked, team=None, now=None):
     c, ready = stamp(checked), ready_at(sport, gid, team)
     now = now or datetime.now(timezone.utc)
     return bool(c and ready and c >= ready and now - c <= timedelta(hours=MAX_AGE[sport]))
+
+
+# A run can re-stamp `checked` and leave old text: 'his status for Florida is up in the air' on Duke's Georgia card
+# (Dylan, 2026-12-08). So each Rating watch item is also checked on its own words.
+OPEN_STATUS = re.compile(r'\b(?:status|questionable|doubtful|uncertain|day-to-day|game-time|up in the air|if he sits|aims to|no (?:report|update)'
+                         r'|cleared for|expected (?:\w+ )?back|(?:may|could|might) (?:return|play|miss))\b', re.I)
+FOR_GAME = re.compile(r"\b(?:status|cleared|questionable|doubtful|probable|available|out|ready) (?:for|vs\.?|against) (?:the )?([A-Z][\w.'&-]*(?: [A-Z][\w.'&-]*)*)")
+
+
+def outdated(sport, gid, team, item):
+    """
+    Was this Rating watch item written for an earlier game? Yes when a player's status was still open and the source is
+    from before the team's last game (it has played since, so the question is answered), or when it names a status
+    for a game against another team (college: our team keys are school names).
+    """
+    games, teams = _games(sport) if sport in SPORTS else ({}, {})
+    if str(gid) not in games:
+        return False
+    kick, home, away = games[str(gid)]
+    text, src = str(item.get('text') or ''), stamp(str(item.get('date') or '')[:10])
+    before = [k for k in teams.get(team, []) if k < kick]
+    if src and before and OPEN_STATUS.search(text) and src.date() < (max(before) - timedelta(hours=5)).date():      # ET day
+        return True
+    return any(m in teams and m not in (home, away) for m in (x.rstrip('.') for x in FOR_GAME.findall(text)))
