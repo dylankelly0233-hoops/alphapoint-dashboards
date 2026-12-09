@@ -1,6 +1,6 @@
 {
  "sport": "cbb",
- "generated": "2026-12-09T00:20:51-05:00",
+ "generated": "2026-12-09T03:21:22-05:00",
  "teams": {
   "Dayton": {
    "checked": "2026-12-08T22:45:00-05:00",
@@ -850,7 +850,7 @@
   },
   "George Washington": {
    "watch": [],
-   "checked": "2026-12-01T11:44:51-05:00"
+   "checked": "2026-12-09T03:21:22-05:00"
   },
   "Indiana": {
    "watch": [],
@@ -988,7 +988,7 @@
   },
   "American University": {
    "watch": [],
-   "checked": "2026-12-06T11:25:00-05:00"
+   "checked": "2026-12-09T03:21:22-05:00"
   },
   "Austin Peay": {
    "watch": [],
@@ -3079,10 +3079,37 @@
    "checked": "2026-12-08T19:19:44-05:00"
   },
   "401911214": {
-   "swings": {
-    "George Washington": "Nothing found: the market moved on George Washington without a clear reason; no injury or lineup news turned up for either team before the Dec 9 game."
+   "checked": "2026-12-09T03:21:22-05:00",
+   "verdict": "unexplained",
+   "why": "No injuries are reported for either team. Our ratings have George Washington stronger and American weaker after recent results.",
+   "story": "Neither George Washington nor American has anyone on the injury report today. George Washington has won its last three home games by 17 points or more. American lost 86-58 at UCF on Sunday, which lowered our rating of the Eagles.",
+   "basis": "reported",
+   "numbers": {
+    "gap_left": 4.4
    },
-   "checked": "2026-12-09T00:20:51-05:00"
+   "sources": [
+    {
+     "source": "Covers",
+     "url": "https://www.covers.com/sport/basketball/ncaab/injuries",
+     "date": "2026-12-09"
+    }
+   ],
+   "reasons": [
+    {
+     "text": "Covers lists no injuries for American or George Washington on game day. American lost 86-58 at UCF on Dec. 6; George Washington beat Long Island 88-57 on Dec. 5.",
+     "source": "Covers",
+     "url": "https://www.covers.com/sport/basketball/ncaab/injuries",
+     "date": "2026-12-09"
+    }
+   ],
+   "returning": [],
+   "swings": {
+    "George Washington": "Nothing found: no injury or lineup news explains the move. Our rating of George Washington rose after its 88-57 win over Long Island on Dec. 5, while the market stayed put."
+   },
+   "verified_numbers": [
+    "86-58",
+    "88-57"
+   ]
   },
   "401917564": {
    "swings": {
