@@ -1,6 +1,6 @@
 {
  "sport": "nhl",
- "generated": "2026-12-08T18:20:29-05:00",
+ "generated": "2026-12-09T14:21:49-05:00",
  "teams": {
   "NSH": {
    "checked": "2026-12-08T14:20:14-05:00",
@@ -214,20 +214,18 @@
    }
   },
   "NJ": {
-   "checked": "2026-12-07T15:23:05-05:00",
+   "checked": "2026-12-09T14:21:49-05:00",
    "tonight": {
-    "gid": "20261207_NJ_NYR",
-    "text": "Connor Hellebuyck is the confirmed starter in goal. Jesper Bratt is on injured reserve.",
-    "source": "Daily Faceoff",
-    "url": "https://www.dailyfaceoff.com/starting-goalies/2026-12-07",
-    "date": "2026-12-07",
-    "goalie": "Connor Hellebuyck",
-    "goalie_status": "confirmed"
+    "gid": "20261209_DET_NJ",
+    "text": "Connor Hellebuyck is likely in goal. Jesper Bratt, Cody Glass and Evan Rodrigues are out.",
+    "source": "Daily Faceoff / CBS Sports NHL injuries",
+    "url": "https://www.dailyfaceoff.com/starting-goalies",
+    "date": "2026-12-09"
    },
    "watch": [],
    "goalie": "Connor Hellebuyck",
-   "goalie_status": "confirmed",
-   "injuries": "Jesper Bratt, Anthony Mantha and Johnathan Kovacevic are on injured reserve; Brett Pesce is out."
+   "goalie_status": "expected",
+   "injuries": "Jesper Bratt, Cody Glass, Evan Rodrigues, Brett Pesce, Amadeus Lombardi, Johnathan Kovacevic and Anthony Mantha are out."
   },
   "NYR": {
    "checked": "2026-12-08T18:20:29-05:00",
@@ -384,17 +382,17 @@
    "watch": []
   },
   "SJ": {
-   "checked": "2026-12-08T14:20:14-05:00",
+   "checked": "2026-12-09T14:21:49-05:00",
    "tonight": {
-    "gid": "20261208_SEA_SJ",
-    "text": "Yaroslav Askarov starts in goal; Mason Marchment is day-to-day.",
+    "gid": "20261209_SJ_LA",
+    "text": "Alex Nedeljkovic is expected in goal. Mason Marchment is day-to-day.",
     "source": "Daily Faceoff / CBS Sports NHL injuries",
     "url": "https://www.dailyfaceoff.com/starting-goalies",
-    "date": "2026-12-08"
+    "date": "2026-12-09"
    },
-   "goalie": "Yaroslav Askarov",
-   "goalie_status": "confirmed",
-   "injuries": "Mason Marchment is day-to-day; Igor Chernyshov is out.",
+   "goalie": "Alex Nedeljkovic",
+   "goalie_status": "expected",
+   "injuries": "Igor Chernyshov is out; Mason Marchment is day-to-day.",
    "watch": []
   },
   "VGK": {
@@ -410,6 +408,62 @@
    "goalie_status": "confirmed",
    "injuries": "Noah Hanifin is out, expected back no earlier than Dec 8; Alex Pietrangelo is out.",
    "watch": []
+  },
+  "DET": {
+   "checked": "2026-12-09T14:21:49-05:00",
+   "tonight": {
+    "gid": "20261209_DET_NJ",
+    "text": "Daniil Tarasov is confirmed in goal; Sam Montembeault is out. Mason Appleton is also out.",
+    "source": "Daily Faceoff / CBS Sports NHL injuries",
+    "url": "https://www.dailyfaceoff.com/starting-goalies",
+    "date": "2026-12-09"
+   },
+   "watch": [],
+   "goalie": "Daniil Tarasov",
+   "goalie_status": "confirmed",
+   "injuries": "Sam Montembeault, Mason Appleton and Michael Rasmussen are out."
+  },
+  "DAL": {
+   "checked": "2026-12-09T14:21:49-05:00",
+   "tonight": {
+    "gid": "20261209_TOR_DAL",
+    "text": "Jake Oettinger is confirmed in goal. Matt Duchene and Radek Faksa are out.",
+    "source": "Daily Faceoff / CBS Sports NHL injuries",
+    "url": "https://www.dailyfaceoff.com/starting-goalies",
+    "date": "2026-12-09"
+   },
+   "watch": [],
+   "goalie": "Jake Oettinger",
+   "goalie_status": "confirmed",
+   "injuries": "Matt Duchene, Radek Faksa, Kyle Capobianco and Lian Bichsel are out."
+  },
+  "TOR": {
+   "checked": "2026-12-09T14:21:49-05:00",
+   "tonight": {
+    "gid": "20261209_TOR_DAL",
+    "text": "Sergei Bobrovsky is confirmed in goal. Oliver Ekman-Larsson is day-to-day; Christopher Tanev and Max Domi are out.",
+    "source": "Daily Faceoff / CBS Sports NHL injuries",
+    "url": "https://www.dailyfaceoff.com/starting-goalies",
+    "date": "2026-12-09"
+   },
+   "watch": [],
+   "goalie": "Sergei Bobrovsky",
+   "goalie_status": "confirmed",
+   "injuries": "Christopher Tanev, Miles Wood, Max Domi, Gavin McKenna, Marshall Rifai and Cole McWard are out; Oliver Ekman-Larsson is day-to-day."
+  },
+  "LA": {
+   "checked": "2026-12-09T14:21:49-05:00",
+   "tonight": {
+    "gid": "20261209_SJ_LA",
+    "text": "Darcy Kuemper is likely in goal. Erik Gustafsson is out.",
+    "source": "Daily Faceoff / CBS Sports NHL injuries",
+    "url": "https://www.dailyfaceoff.com/starting-goalies",
+    "date": "2026-12-09"
+   },
+   "watch": [],
+   "goalie": "Darcy Kuemper",
+   "goalie_status": "expected",
+   "injuries": "Erik Gustafsson is out."
   }
  },
  "games": {
