@@ -61,7 +61,8 @@ Follow `refresh_injury_curation.md` for each sport, writing `injury_wire_{sport}
 Follow `refresh_gap_research.md` for each sport, writing `gap_notes_{sport}.json`. Read the Injury Wire you just
 wrote: it is newer than the `injury_wire` items inside the candidates file.
 
-## 4. Push
+## 4. Check, then push
+Run `python3 note_check.py --since 3` and fix what it lists until it says `ALL CLEAR` (see refresh_gap_research.md).
 ```
 git add injury_wire_SPORT.json gap_notes_SPORT.json reports/last_refresh_SPORT.md
 git commit -m "SPORT MODE refresh (cloud)"

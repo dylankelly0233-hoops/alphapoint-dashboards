@@ -30,6 +30,7 @@ re-check.
    "<gid>": {"checked": "2026-11-20T10:15:00-05:00", "verdict": "explained",
              "why": "One line, under ~140 characters: why the market is where it is.",
              "story": "Two to four sentences: the news, who it helps, what to watch (see 'The summary').",
+             "basis": "official", "update": {"text": "Andrew Van Ginkel is out for Thursday.", "at": "2026-11-20T10:15:00-05:00"},
              "numbers": {"injury_pts": {"<team name>": 1.5}, "gap_left": 1.0},
              "sources": [{"source": "NFL.com", "url": "https://...", "date": "2026-11-19"}],
              "reasons": [{"text": "...", "source": "ESPN", "url": "https://...", "date": "2026-11-19"}],
@@ -52,6 +53,16 @@ points, what they leave open, the backup-quarterback note, the line move. You wr
   gap games only (the build uses `tonight` for the rest).
 - **Whenever you change a game's `why` or `reasons`, or a `watch` / `tonight` item of a team in it, re-read its `story` and
   update it**, catch-up and pre-game checks included. The card shows the story in place of those items.
+- **`basis`, required with every `story`: how sure is its main news?** (Dylan, 2026-12-08) `official` (an official injury or
+  availability report you opened), `team` (the team or coach said so), `reported` (a reporter or outlet says so),
+  `unclear` (not decided yet, or sources disagree). Pick the lowest that fits. The card shows it in words. Match it in the
+  story too: "is out" only for official / team; "is expected to miss, according to ..." for reported.
+- **`update`, only when something changed since the last note**: one sentence under 20 words, plus `at` = when you wrote it. The
+  card leads with it ("New today: ..."). A player ruled out, cleared, back at practice, a coach's decision. Not a re-check with
+  no change, and not news that was already in the note. Leave an older `update` alone; the site drops it when it is old.
+- **Quarterbacks (NFL):** use `qb.straight_starts` and `starts_in_last_8` from the candidates. Never count starts or write "out since Week N"
+  from memory or an article: the checker compares them with the official records (2026-12-08: a note had Maye out since Week
+  10 when he started Week 12).
 - **Two facts in one summary must make sense together.** When you re-check a `watch` item, rewrite it for the game coming up:
   never leave "his status for Florida" on a card for Georgia, or a trail of "still no update as of Dec. 5".
 - `swings`, `reasons` and `watch` are still written as before; `sources` are listed under the summary.
@@ -265,6 +276,20 @@ and the market prices him, the adjustment is part of the explanation. When the r
 after an ankle sprain), our line is the with-regular number, and `if_out` gives the backup case.
 
 Write `why` as one plain sentence a bettor can read in five seconds. If a team's `history` shows we've been higher or lower on it for 4+ straight games, say whether you found a reason or not.
+
+## Before you push: the checker (Dylan, 2026-12-08)
+Run `python3 note_check.py --since 3`. It reads every note you stamped in the last 3 hours. Fix what it lists and run it again
+until it says `ALL CLEAR`. BLOCK = wrong, and the site hides it anyway; FIX = unclear to a reader. Fix the sentence, never the
+checker, and never re-stamp an entry to get past it. If one is a false alarm, reword the sentence; still stuck after two tries,
+push and name it in your report.
+
+## Where to look first (2026-12-08: searches kept returning last season's stories)
+Open these pages directly before you search. Check the date and the week on the page.
+- **NFL**: `https://www.nfl.com/injuries/` (all teams, this week) and each team's `/team/injury-report` page (`https://www.patriots.com/team/injury-report`).
+- **CFB**: `https://www.secsports.com/fbreports` for the SEC; the other conferences' availability pages from a search. Bowls: team sites and beat writers.
+- **CBB**: `https://www.cbssports.com/college-basketball/injuries/` (every team on one page), then the conference availability report or the team's site.
+- **NBA**: `https://official.nba.com/nba-injury-report-2026-27-season/` links the latest official report.
+When you do search, put the season and the date in the query ("December 8 2026"), and drop any result from another season.
 
 ## Rules
 **Verify every result before you write it** (2026-11-23: a note written from search snippets claimed a Nevada loss

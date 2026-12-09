@@ -297,7 +297,8 @@ def qb_row(qb, away, home):
     for t in (away, home):
         q = qb.get(t) or {}
         name, team = q.get('name'), vm.full_name(t).split()[-1]      # nickname, as on the cards
-        adj = f"a change like this is worth about {abs(q.get('points', -2.5)):g} points, and our line does not include it"
+        adj = f"a change like this is worth about {abs(q.get('points', -2.5)):g} points, and our line " + (
+            'already reflects part of it' if q.get('why') != 'wire' and (q.get('starts') or 0) >= 2 else 'does not include it')
         if q.get('wire') == 'new_starter':
             txt = (f"{team}: a new starter this week ({name or 'the previous starter'} started last "
                    f"game{'; ' + adj if q.get('backup') else ''})")

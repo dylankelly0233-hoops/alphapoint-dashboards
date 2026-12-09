@@ -62,7 +62,10 @@ publisher's page itself and cite its own URL, never a news.google.com link.
 **Edit, don't rewrite**: load the current `gap_notes_{sport}.json`, change only the entries above, keep every other
 game and team exactly as it is, and set `generated` to now.
 
-**Before you push, run `python3 gap_todo.py --dir /tmp/in` again.** Finish anything it still lists, once; what you can't
+**Before you push, run `python3 note_check.py --since 3`** and fix what it lists until it says `ALL CLEAR` ("Before you push" in
+refresh_gap_research.md). When news changed, write the game's `update` line too.
+
+**Then run `python3 gap_todo.py --dir /tmp/in` again.** Finish anything it still lists, once; what you can't
 settle after that goes in the report.
 
 ## 3. Push

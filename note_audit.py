@@ -366,6 +366,25 @@ def main():
     open('reports/note_audit.md', 'w', encoding='utf-8').write('\n'.join(lines) + '\n')
     print('\n'.join(lines))
     write_scores()
+    write_qb_starts()
+
+
+def write_qb_starts():
+    """reports/nfl_qb_starts.json: {team: [[week, quarterback, date], ...]} this season (nflverse), for note_check.py."""
+    import pandas as pd
+    try:
+        g = pd.read_csv('https://github.com/nflverse/nfldata/raw/master/data/games.csv', low_memory=False)
+        g = g[(g.season == SEASONS['nfl'][0]) & g.home_score.notna()].sort_values(['gameday', 'gametime'])
+    except Exception as e:
+        print(f'  ! nfl_qb_starts: {e}')
+        return
+    out = {}
+    for r in g.itertuples():
+        for t, q in ((r.home_team, r.home_qb_name), (r.away_team, r.away_qb_name)):
+            if isinstance(q, str):
+                out.setdefault(t, []).append([int(r.week), q, r.gameday])
+    if out:
+        json.dump(out, open('reports/nfl_qb_starts.json', 'w', encoding='utf-8'), ensure_ascii=False)
 
 
 def write_scores():

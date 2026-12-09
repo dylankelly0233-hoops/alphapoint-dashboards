@@ -132,7 +132,7 @@ def _starters(year, asof=None):
         top = max(cnt.values())           # SEA Lock 4 / Darnold 4 made Lock 'regular' while Darnold had 3 of the last 4)
         last_idx = {q: i for i, q in enumerate(x.qb)}
         reg = max((q for q in cnt if cnt[q] == top), key=lambda q: last_idx[q])
-        out[team] = {'last': names[x.qb.iloc[-1]], 'regular': names[reg], 'auto': len(x) >= 3 and x.qb.iloc[-1] != reg,
+        out[team] = {'last': names[x.qb.iloc[-1]], 'regular': names[reg], 'auto': len(x) >= 3 and x.qb.iloc[-1] != reg, 'starts': cnt[x.qb.iloc[-1]],
                      'streak': next((i for i, q in enumerate(x.qb.iloc[::-1]) if q != x.qb.iloc[-1]), len(x))}
     _ST[key] = out
     return out
@@ -158,7 +158,7 @@ def qb_table(year, wire_items=None, asof=None):
         auto_on = bool(s.get('auto')) and 'returning' not in qbs
         out[t] = {'name': s.get('last'), 'regular': s.get('regular'), 'backup': wire_on or auto_on,
                   'why': 'wire' if wire_on else 'auto' if auto_on else None, 'wire': qbs[0] if qbs else None,
-                  'streak': s.get('streak'), 'points': round(pts, 1)}
+                  'streak': s.get('streak'), 'starts': s.get('starts'), 'points': round(pts, 1)}
     return out
 
 

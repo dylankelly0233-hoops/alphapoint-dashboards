@@ -24,6 +24,7 @@ import sys
 from datetime import datetime, timedelta, timezone
 from zoneinfo import ZoneInfo
 
+import note_check
 import note_fresh
 
 SPORTS = ('nfl', 'cfb', 'cbb', 'nba', 'nhl')   # EPL is 'coming soon' and gets no Research Assistant work until it returns
@@ -170,7 +171,9 @@ def todo(sport, cand_dir='.', now=None):
     # Rating watch items written for an earlier game: hidden on the card until rewritten. Not a reason to start a run
     # (ra_trigger.py ignores it), just work for the next one.
     old = [{'team': t, 'game': f"{g.get('away')} @ {g.get('home')}", 'text': i.get('text')} for g in games.values() if upcoming(g, win) and ready(g)
-           for t in (g.get('away'), g.get('home')) for i in (teams.get(t) or {}).get('watch') or [] if note_fresh.outdated(sport, g['gid'], t, i)]
+           for t in (g.get('away'), g.get('home')) for i in (teams.get(t) or {}).get('watch') or [] if note_fresh.outdated(sport, g['gid'], t, i) or note_check.blocks(sport, [t], i.get('text'))]
+    old += [{'team': f, 'game': f"{g.get('away')} @ {g.get('home')}", 'text': str(x)} for g in games.values() if upcoming(g, win)
+            for f in ('why', 'story') for x in [(every.get(str(g['gid'])) or {}).get(f)] if x and note_check.blocks(sport, [g.get('home'), g.get('away')], x)]
     return {'outdated': old, 'audit': audit, 'gaps': [{'gid': g['gid'], 'game': f"{g.get('away')} @ {g.get('home')}", 'kick': g.get('kick'),
                       'gap': g.get('gap')} for g in sorted(gaps, key=lambda g: -abs(g.get('gap') or 0))],
             'nowhy': [{'gid': g['gid'], 'game': f"{g.get('away')} @ {g.get('home')}", 'kick': g.get('kick')} for g in nowhy],

@@ -25,6 +25,8 @@ import pandas as pd
 import gap_research as gr
 
 SPORTS = ('nfl', 'cfb', 'cbb')
+PRO = ('nba', 'nhl')               # added 2026-12-08, kept apart from the pooled answer: the notes do a different job there
+BAR = 300                          # researched games needed
 ORDER = ('unexplained', 'partly', 'explained', 'not researched')
 
 
@@ -54,10 +56,15 @@ def _ci(k, n):
 def rows(sport):
     p = pd.read_csv(f'projections_{sport}.csv')
     res = _results(sport)
+    pro = sport in PRO            # line movement only (Q1, Q3): no results file on the data branch
+    now = pd.Timestamp.now(tz='UTC')
+    k = pd.to_datetime(p['kickoff'], utc=True, errors='coerce')
+    if pro:                       # since the market-based line and its notes went live
+        p = p[(k < now) & (k >= pd.Timestamp('2026-12-07', tz='America/New_York'))]
     out = []
     for g in p.itertuples():
         gid = str(g.game_id)
-        if gid not in res or any(pd.isna(x) for x in (g.ours_first, g.ours_last, g.market_first, g.market_last)):
+        if (not pro and gid not in res) or any(pd.isna(x) for x in (g.ours_first, g.ours_last, g.market_first, g.market_last)):
             continue
         gap0 = g.ours_first - g.market_first
         if abs(gap0) < gr.GAP_MIN.get(sport, 3):
@@ -68,7 +75,7 @@ def rows(sport):
             v = None
         move = g.market_last - g.market_first
         gap1 = g.ours_last - g.market_last
-        m = res[gid] - g.market_last
+        m = 0 if pro else res[gid] - g.market_last
         out.append({'sport': sport, 'kick': g.kickoff, 'v': v or 'not researched',
                     'toward': np.nan if move == 0 else float(np.sign(move) == np.sign(gap0)),
                     'covered': np.nan if m == 0 or gap1 == 0 else float(np.sign(m) == np.sign(gap1)),
@@ -91,6 +98,24 @@ def summary(df, label):
     return lines
 
 
+def pace(df):
+    """'53 of 300 researched games, about 20 a week: there around March 4'."""
+    n = int((df.v != 'not researched').sum())
+    k = pd.to_datetime(df.kick, utc=True)
+    wk = int(((df.v != 'not researched') & (k >= pd.Timestamp.now(tz='UTC') - pd.Timedelta(days=14))).sum()) / 2
+    eta = f'{pd.Timestamp.now() + pd.Timedelta(weeks=(BAR - n) / wk):%B %d}' if wk and n < BAR else ''
+    return f'{n} of {BAR} researched games' + (f', about {wk:.0f} a week: there around {eta}' if eta else '')
+
+
+def pro_lines():
+    out = []
+    for s in PRO:
+        x = pd.DataFrame(rows(s))
+        if len(x):
+            out += [l.replace('covered close nan% of 0 (nan%-nan%)', 'not graded') for l in summary(x, s.upper() + ' (line movement only)')]
+    return out
+
+
 def main():
     subprocess.run(['git', 'fetch', '-q', 'origin', 'data'], check=False)
     df = pd.DataFrame([r for s in SPORTS for r in rows(s)])
@@ -101,11 +126,13 @@ def main():
         researched = df[df.v != 'not researched']
         out.append(f'Research Assistant measurement (private), {pd.Timestamp.now():%Y-%m-%d}. '
                    f'Researched gap games: {len(researched)}; the bar is 300+.')
+        out.append(pace(df))
         out += summary(df, 'All sports')
         for s in SPORTS:
             x = df[df.sport == s]
             if len(x):
                 out += summary(x, s.upper())
+        out += pro_lines()
         # first half vs second half by kickoff (the both-halves check, once samples allow)
         df = df.sort_values('kick')
         h = len(df) // 2

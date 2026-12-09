@@ -549,7 +549,7 @@ def main():
         df = pd.DataFrame([r for s in ra_measure.SPORTS for r in ra_measure.rows(s)])
         if not df.empty:
             body += ['Research Assistant measurement (PRIVATE; bar is 300+ researched games)'] + \
-                    ra_measure.summary(df, 'All sports') + ['']
+                    [ra_measure.pace(df)] + ra_measure.summary(df, 'All sports') + ra_measure.pro_lines() + ['']
     except Exception as e:
         body += [f'Research Assistant measurement: failed ({e})', '']
     try:

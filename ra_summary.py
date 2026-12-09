@@ -9,6 +9,7 @@ is not 'new research' to the since-last-visit script); the news comes from the n
 without one, its `why` and the teams' Rating watch items.
 """
 import re
+from zoneinfo import ZoneInfo
 
 import dashboard_theme as theme
 import gap_research as gr
@@ -88,16 +89,33 @@ def line_text(sport, ours, market, home, away, probs=None, big=False):
 
 
 def _qb(sport, teams):
-    """NFL backup quarterbacks (Dylan, 2026-12-08: about 2.5 points in general, more or less case by case; the reader judges)."""
-    rows = [(n, abs(float(q['points']))) for k, n in teams for q in [gr.NFL_QB.get(k) or {}] if sport == 'nfl' and q.get('backup') and q.get('points')]
+    """
+    NFL quarterback changes, case by case (Dylan, 2026-12-08: about 2.5 points in general, more or less by player; the reader
+    judges). How many of the last 8 games he started decides how much of it our rating already holds (nfl_qb_fade_test.py:
+    the drop is bigger at 0-1 starts, smaller at 2+; that split failed the bar for a number, so it is words only).
+    """
+    rows = [(n, q) for k, n in teams for q in [gr.NFL_QB.get(k) or {}] if sport == 'nfl' and q.get('backup') and q.get('points')]
     if not rows:
         return ''
+    size = _pts(abs(float(rows[0][1]['points'])))
+    out = []
+    for name, q in rows:
+        if settled(q):
+            s, n = q.get('streak') or 1, q.get('starts')
+            did = f'the last {s} games' if s >= 2 else f'{n} of the last 8 games'
+            out.append(f'{q["name"]} has started {did} for the {name}, so our line already reflects part of that change.')
+        elif q.get('why') == 'wire':
+            out.append(f'Our line does not adjust for the {name}\' new quarterback.')
+        else:
+            out.append(f'{q["name"]} has made just one recent start for the {name}, so our line barely reflects the change.')
     if len(rows) == 2:
-        return ('Both teams have changed quarterbacks, and our line does not adjust for either one. A backup is generally worth about '
-                f'{_pts(rows[0][1])} less than the starter, so the two may roughly cancel out. It can be more or less depending on the player, so use your own judgment.')
-    name, pts = rows[0]
-    return (f'Our line does not adjust for the {name}\' change at quarterback. A backup is generally worth about {_pts(pts)} less than the '
-            f'starter, but it can be more or less depending on the player, so use your own judgment.')
+        return ' '.join(out) + f' A quarterback change generally costs a team about {size}, but it varies by player, so use your own judgment.'
+    tail = ('the rest of the drop may be smaller, and some changes are upgrades' if settled(rows[0][1]) else 'it can be more or less depending on the player')
+    return out[0] + f' A quarterback change generally costs a team about {size}, but {tail}, so use your own judgment.'
+
+
+def settled(q):
+    return q.get('why') != 'wire' and (q.get('starts') or 0) >= 2
 
 
 def _injuries(sport, gid, team, name, wire):
@@ -108,7 +126,7 @@ def _injuries(sport, gid, team, name, wire):
         pts, who = round(pts - abs(float(q['points'])), 1), who[1:]
     out = ''
     if pts >= 0.5 and who:
-        names = [gr.plain(w) for w in who if w]
+        names = [(lambda t: t if t == w else t[0].lower() + t[1:])(gr.plain(w)) for w in who if w]
         names = names[:3] + ([f'{len(names) - 3} more'] if len(names) > 3 else [])
         # pts is only the part the line hasn't caught up with, not all he is worth
         out = (f'Our line does not fully account for {_list(names)} being out, so {_the(sport, name)} may be about {_pts(pts)} worse than it shows.'
@@ -123,11 +141,16 @@ def _injuries(sport, gid, team, name, wire):
     return out.strip()
 
 
-def _left(sport, gap, after, verdict):
-    """What the injuries and the news leave open, from the live gap."""
-    moved = after is not None and abs(after - gap) >= 0.3 and sport not in ('nhl', 'epl')
+def _left(sport, gap, after, verdict, rough=False):
+    """What the injuries and the news leave open, from the live gap. rough: part of it is already in our line (a quarterback
+    with 2+ starts), so say which way it points without a number."""
+    moved = after is not None and abs(after - gap) >= 0.5 and sport not in ('nhl', 'epl')
     if verdict == 'explained':
         return 'That news explains most of the difference.'
+    if rough and moved:
+        if abs(after) < abs(gap):
+            return 'That could explain part of the difference.' + (' We don\'t have a clear reason for the rest.' if verdict else '')
+        return 'That points the other way, so it doesn\'t explain the difference.'
     if moved and after * gap < 0 and abs(after) >= 1:
         return 'Counting that, the difference would flip the other way.'
     if moved and abs(after) < abs(gap):
@@ -183,6 +206,24 @@ def news(sport, gid, note, teams, sized=()):
     return out, links
 
 
+SURE = {'official': 'confirmed by an official injury report', 'team': 'confirmed by the team or coach', 'reported': 'from news reports, not confirmed by the team',
+        'unclear': 'not settled yet, so check again before the game'}
+NEW_H = {'nfl': 48, 'cfb': 48}            # hours an update counts as new (other sports 18)
+
+
+def newest(sport, gid, note, teams):
+    """The newest news, first line of the summary (Dylan, 2026-12-08): the notes' `update`, or None. Not taken
+    from the NFL report feed: its dates called a Nov 30 injury new."""
+    up = note.get('update') or {}
+    at = gr.note_fresh.stamp(up.get('at'))
+    now = gr.note_fresh.datetime.now(gr.note_fresh.timezone.utc)
+    if up.get('text') and at and 0 <= (now - at).total_seconds() / 3600 + 0.5 <= NEW_H.get(sport, 18):
+        day = at.astimezone(ZoneInfo(gr.ET))
+        when = 'today' if day.date() == now.astimezone(ZoneInfo(gr.ET)).date() else day.strftime('%A')
+        return f'New {when}', _end(gr.plain(up['text']))
+    return None
+
+
 def block(sport, gid, ours, market, home, away, home_name, away_name, wire=None, opened=None, probs=None):
     """The whole block, or '' when there is nothing beyond the two lines to say."""
     no_line = market is None or market != market
@@ -206,7 +247,8 @@ def block(sport, gid, ours, market, home, away, home_name, away_name, wire=None,
     if big:
         net = lambda t: gr.lineup_net(sport, gid, t, wire) if sport in gr.LEAN else gr.injury_points(sport, gid, t, wire)[0]
         hp, ap = net(home), net(away)
-        left = _left(sport, shown - market, shown - market - hp + ap if hp or ap else None, note.get('verdict'))
+        left = _left(sport, shown - market, shown - market - hp + ap if hp or ap else None, note.get('verdict'),
+                     any(settled(gr.NFL_QB.get(k) or {}) and (gr.NFL_QB.get(k) or {}).get('backup') for k, _ in teams) if sport == 'nfl' else False)
         if left:
             worth.append(left)
         if not note.get('verdict'):
@@ -233,14 +275,16 @@ def block(sport, gid, ours, market, home, away, home_name, away_name, wire=None,
     if maybe:
         more.append(f'Watch the status of {_list(maybe)}: {"he is" if len(maybe) == 1 else "both are"} questionable, and the line could move if {"he sits" if len(maybe) == 1 else "either sits"}.')
     checked = note.get('verdict') or told or all(gr.team_note(sport, gid, k, n) for k, n in teams)
-    if not (told or worth or swings or maybe or checked):      # a line move alone is on the card's Line row
+    if not (told or worth or swings or maybe or checked or newest(sport, gid, note, teams)):      # a line move alone is on the card's Line row
         return ''
     if not told and not note.get('verdict') and checked:
         told = ['We checked both teams and found no big news.']
-    paras = [live(line_text(sport, shown, market, home_name, away_name, probs, big)), ' '.join(theme.esc(t) for t in told) + ' ' + ' '.join(live(t) for t in worth),
+    new = newest(sport, gid, note, teams)
+    paras = [f'<b>{theme.esc(new[0])}:</b> {theme.esc(new[1])}' if new else '', live(line_text(sport, shown, market, home_name, away_name, probs, big)), ' '.join(theme.esc(t) for t in told) + ' ' + ' '.join(live(t) for t in worth),
              ' '.join(swings + [live(t) for t in more])]
     gen = gr.last_verified(sport, gid, (home, home_name), (away, away_name)) if checked else None
-    foot = ' · '.join(([f'Sources: {", ".join(links)}'] if links else []) + ([f'Checked {theme.esc(gr.when_text(gen))}'] if gen else []))
+    sure = SURE.get(note.get('basis')) if note.get('story') else None
+    foot = ' · '.join(([f'How sure: {sure}'] if sure else []) + ([f'Sources: {", ".join(links)}'] if links else []) + ([f'Checked {theme.esc(gr.when_text(gen))}'] if gen else []))
     foot = (foot + '. ' if foot else '') + ('Written with AI, so check the sources before relying on it. News does not change our line.' if links else '')
     return (f'<div class="lmove gapwhy">{theme.k("Research Assistant")}' + ''.join(f'<p>{p.strip()}</p>' for p in paras if re.sub('<[^>]+>', '', p).strip())
             + (f'<div><span class="hint">{foot.strip()}</span></div>' if foot else '') + '</div>')

@@ -24,6 +24,7 @@ from datetime import datetime, timezone
 import pandas as pd
 
 import dashboard_theme as theme
+import note_check
 import note_fresh
 
 GAP_MIN = {'nfl': 2.0, 'cfb': 3.0, 'nba': 3.0, 'cbb': 4.0, 'nhl': 0.3, 'epl': 0.4}   # NHL / EPL in goals (~biggest quarter)
@@ -708,6 +709,7 @@ def write_candidates(sport, games, wire_path=None, wire=None, sharp=None, linele
                                      if x.get('why') == 'wire' else x.get('name')),
                          'regular': x.get('regular'), 'backup': bool(x.get('backup')),
                          'proposed_adjustment': x.get('points') if x.get('backup') else 0.0,
+                         'straight_starts': 0 if x.get('why') == 'wire' else x.get('streak'), 'starts_in_last_8': 0 if x.get('why') == 'wire' else x.get('starts'),
                          'in_our_line': False}       # since 2026-11-30 our line is rated with the regular QB
             rec['qb'] = q
         io = if_out_game(sport, g['gid'], g['home'], g['away'], o, wire)
@@ -780,7 +782,15 @@ def notes(sport):
 def game_note(sport, gid):
     """This game's note, or {} when there is none or it is out of date (note_fresh.py)."""
     n = (notes(sport).get('games') or {}).get(str(gid)) or {}
-    return n if note_fresh.fresh(sport, gid, n.get('checked')) else {}
+    if not n or not note_fresh.fresh(sport, gid, n.get('checked')):
+        return {}
+    ids = [t for t in (note_fresh._games(sport)[0].get(str(gid)) or ())[1:]] if sport in note_fresh.SPORTS else []
+    bad = lambda t: note_check.blocks(sport, ids, t)             # wrong facts and advice never show (note_check.py)
+    if any(bad(n.get(f)) for f in ('why', 'summary')):
+        return {}
+    up = n.get('update') if isinstance(n.get('update'), dict) else {}
+    return {**n, 'story': None if bad(n.get('story')) else n.get('story'), 'update': None if bad(up.get('text')) else up,
+            'swings': {t: x for t, x in (n.get('swings') or {}).items() if not bad(x)}}
 
 
 def team_note(sport, gid, key, name=None):
@@ -790,7 +800,7 @@ def team_note(sport, gid, key, name=None):
     ok = bool(_tonight(sport, gid, key, name)) if sport in LEAN else note_fresh.fresh(sport, gid, x.get('checked'), key)
     if not ok or sport in LEAN or not x.get('watch'):
         return x if ok else {}
-    keep = [i for i in x['watch'] if not note_fresh.outdated(sport, gid, key, i)]
+    keep = [i for i in x['watch'] if not note_fresh.outdated(sport, gid, key, i) and not note_check.blocks(sport, [key], i.get('text'))]
     return {**x, 'watch': keep} if keep else {}      # all outdated: the team counts as not checked yet
 
 
@@ -839,7 +849,7 @@ def reword(why):
 # cleaned up as they are shown, so old ones read like new ones; the notes files themselves are not changed.
 _POS = {'LT': 'left tackle', 'RT': 'right tackle', 'LG': 'left guard', 'RG': 'right guard',
         'OL': 'offensive lineman', 'DL': 'defensive lineman', 'DT': 'defensive tackle', 'DE': 'defensive end',
-        'LB': 'linebacker', 'OLB': 'outside linebacker', 'CB': 'cornerback', 'TE': 'tight end', 'WR': 'receiver',
+        'LB': 'linebacker', 'OLB': 'outside linebacker', 'CB': 'cornerback', 'DB': 'defensive back', 'TE': 'tight end', 'WR': 'receiver',
         'RB': 'running back', 'OC': 'offensive coordinator', 'DC': 'defensive coordinator', 'IR': 'injured reserve', 'TDs': 'touchdowns',
         'CBs': 'cornerbacks', 'LBs': 'linebackers', 'WRs': 'receivers', 'RBs': 'running backs', 'TEs': 'tight ends', 'DTs': 'defensive tackles'}      # not OT: overtime
 _ONE = {'C': 'center', 'G': 'guard', 'S': 'safety'}      # only right before a name: 'C Shelton'
