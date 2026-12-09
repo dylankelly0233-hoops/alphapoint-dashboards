@@ -175,6 +175,8 @@ def news(sport, gid, note, teams, sized=()):
         out = [story]
     elif note.get('verdict'):
         out = [s for s in _SENT.split(gr.reword(note.get('why') or note.get('summary') or '')) if s and not _OPEN.search(s)]
+    if sport == 'nhl':
+        out = [s for t in out for s in _SENT.split(t) if not gr.wrong_starter(gid, s)]
     said = ' '.join(out)
     for key, name in teams:
         x = gr.team_note(sport, gid, key, name)

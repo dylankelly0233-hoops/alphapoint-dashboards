@@ -1036,6 +1036,19 @@ def _goalie_change(team, x):
     return f'backup {who} {be} in goal instead of ' + (f'{g}, who has played most' if goalie_role(team, g) == 'shares' else f'the usual starter, {g}')
 
 
+_NO1 = re.compile(r"(?:starting|usual|top|No\. 1|number one) goalie,? ([A-Z][\w'’.-]+ [A-Z][\w'’-]+)")
+
+
+def wrong_starter(gid, text):
+    """Does a sentence call someone a team's starting goalie when the starts say otherwise? (2026-12-08: 'missing their starting
+    goalie, Igor Shesterkin', out since October with Dylan Garand starting; the line has long counted that.)"""
+    teams = str(gid).split('_')[1:3]
+    for who in _NO1.findall(str(text or '')):
+        if not any(goalie_role(t, who) in ('starter', 'shares') for t in teams) and any(_pf('nhl', t).get('goalies') for t in teams):
+            return True
+    return False
+
+
 _IN_GOAL = re.compile(r"[^.;]*?\b(?:in goal|in net|expected goalie|(?:confirmed|expected|likely) starter)\b(?:(?! with )[^.;])*(?: with ([^.;]+?) out)?[^.;]*(?:[.;]\s*|$)", re.I)
 
 
