@@ -1036,7 +1036,7 @@ def _goalie_change(team, x):
     return f'backup {who} {be} in goal instead of ' + (f'{g}, who has played most' if goalie_role(team, g) == 'shares' else f'the usual starter, {g}')
 
 
-_NO1 = re.compile(r"(?:starting|usual|top|No\. 1|number one) goalie,? ([A-Z][\w'’.-]+ [A-Z][\w'’-]+)")
+_NO1 = re.compile(r"(?:starting|usual|top|No\. 1|number one) goalie,? ([A-Z][\w'’.-]+ [A-Z][\w'’-]+)")
 
 
 def wrong_starter(gid, text):
