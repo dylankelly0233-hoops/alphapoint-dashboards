@@ -1,9 +1,9 @@
 {
  "sport": "cbb",
- "generated": "2026-12-08T20:19:56-05:00",
+ "generated": "2026-12-08T22:45:00-05:00",
  "teams": {
   "Dayton": {
-   "checked": "2026-12-05T10:20:14-05:00",
+   "checked": "2026-12-08T22:45:00-05:00",
    "watch": [
     {
      "direction": "too_high",
@@ -19,7 +19,10 @@
      "text": "Wing Zaide Lowery (ankle) missed four games (Nov. 8 through Nov. 18) and has been back since Nov. 20 (26 and 30 min); ratings still carry those four games.",
      "source": "Dayton Daily News",
      "url": "https://www.daytondailynews.com/sports/dayton-basketball-lowery-returns-after-missing-four-games/article_faa196e6-21a1-5366-894a-1cc91e3f73ab.html",
-     "date": "2026-11-21"
+     "date": "2026-11-21",
+     "verified_numbers": [
+      "four"
+     ]
     }
    ],
    "verified_numbers": [
@@ -523,15 +526,18 @@
    ]
   },
   "Providence": {
-   "checked": "2026-12-05T10:20:14-05:00",
+   "checked": "2026-12-08T22:45:00-05:00",
    "watch": [
     {
      "direction": "too_low",
      "since": "2026-11-10",
-     "text": "Leading scorer Devin Vanterpool (shoulder sprain, 16 ppg) has missed the last 6 games (Colorado through the Dec. 1 Stonehill win, including all of the Maui Invitational); if he is cleared, our rating built without him understates the Friars.",
+     "text": "Leading scorer Devin Vanterpool (shoulder sprain, 16 ppg) has missed the last 6 games (Colorado through the Dec. 2 Stonehill win, including all of the Maui Invitational); if he is cleared, our rating built without him understates the Friars.",
      "source": "SI (BYU On SI)",
      "url": "https://www.si.com/college/byu/basketball/previewing-byu-basketball-vs-providence-in-maui-invitational",
-     "date": "2026-11-25"
+     "date": "2026-11-25",
+     "verified_numbers": [
+      "6"
+     ]
     }
    ],
    "verified_numbers": [
@@ -697,15 +703,15 @@
    "checked": "2026-12-05T13:19:38-05:00"
   },
   "Michigan State": {
-   "checked": "2026-12-02T16:48:00-05:00",
+   "checked": "2026-12-08T22:45:00-05:00",
    "watch": [
     {
-     "direction": "unclear",
-     "since": "2026-11-21",
-     "text": "Coen Carr (knee tendinitis) and Jordan Scott (shoulder) both missed the Nov. 21 win over Detroit Mercy; Tom Izzo expected both back. One game without them carries little weight in our rating now.",
-     "source": "Detroit Free Press",
-     "url": "https://sports.yahoo.com/articles/michigan-state-basketball-expects-injured-165052874.html",
-     "date": "2026-11-23"
+     "direction": "too_high",
+     "since": "2026-12-02",
+     "text": "Forward Jesse McCulloch (left knee MCL sprain) is expected to miss multiple weeks, and Coen Carr has been playing through an injury; Carr and Jordan Scott returned Dec. 2 after missing one game.",
+     "source": "Yahoo Sports",
+     "url": "https://sports.yahoo.com/mens-college-basketball/articles/michigan-state-basketball-awaiting-results-112757646.html",
+     "date": "2026-12-02"
     }
    ]
   },
@@ -926,13 +932,13 @@
     {
      "direction": "unclear",
      "since": "2026-11-29",
-     "text": "Guard Kanye Clary has reportedly missed the last two games with an injury and is listed questionable tonight; no official report found. Still no same-day report as of Dec. 5 pre-game.",
+     "text": "Guard Kanye Clary was reported questionable with an injury before the Dec. 5 Saint Mary's game; we found no official report on his status since.",
      "source": "Grand Canyon athletics game preview (via search summary) / Covers injuries",
      "url": "https://gculopes.com/news/2026/12/1/mens-basketball-grand-canyon-oklahoma-state-game-preview",
      "date": "2026-12-01"
     }
    ],
-   "checked": "2026-12-05T13:19:38-05:00"
+   "checked": "2026-12-08T22:45:00-05:00"
   },
   "Texas State": {
    "checked": "2026-12-08T18:20:43-05:00",
@@ -3027,7 +3033,7 @@
    ]
   },
   "401921743": {
-   "checked": "2026-12-08T16:20:09-05:00",
+   "checked": "2026-12-08T22:45:00-05:00",
    "verdict": "explained",
    "why": "Starting guard Robert Wright III is back for BYU after missing four games, so BYU is stronger than its recent results show. About 1 point is still unexplained.",
    "numbers": {
@@ -3042,7 +3048,7 @@
    ],
    "reasons": [
     {
-     "text": "Wright (about 30 minutes a game) missed BYU's Nov. 19-25 games and returned against Northwestern; our BYU rating still carries several results without him, so we are likely too low on BYU.",
+     "text": "Wright (about 30 minutes a game) missed four BYU games in late November and returned against Northwestern; our BYU rating still carries several results without him, so we are likely too low on BYU.",
      "source": "Vanquish the Foe",
      "url": "https://www.vanquishthefoe.com/byu-basketball/28252/byu-basketball-vs-northwestern-preview-byu-back-in-action-after-long-maui-break",
      "date": "2026-12-05"
@@ -3053,7 +3059,9 @@
      "url": "https://www.cachevalleydaily.com/sports/updates-on-utah-state-mens-basketball-injuries/article_60923e62-2dba-4da3-9ca9-44f152d0d042.html",
      "date": "2026-12-07"
     }
-   ]
+   ],
+   "story": "BYU guard Robert Wright III is back after missing four games, so the Cougars are stronger than their recent results show. Utah State has no new absences, though one guard is out with a torn ACL and its center is not at full health.",
+   "basis": "reported"
   },
   "401921883": {
    "checked": "2026-12-08T17:21:41-05:00"

@@ -1,6 +1,6 @@
 {
  "sport": "cfb",
- "generated": "2026-12-08T18:20:29-05:00",
+ "generated": "2026-12-08T22:45:00-05:00",
  "teams": {
   "San José State": {
    "checked": "2026-11-26T09:42:42-05:00",
@@ -279,15 +279,18 @@
    ]
   },
   "Georgia": {
-   "checked": "2026-12-05T14:25:00-05:00",
+   "checked": "2026-12-08T22:45:00-05:00",
    "watch": [
     {
      "direction": "too_high",
      "since": "2026-11-28",
-     "text": "RB Nate Frazier and C Drew Bobo (missed 3 games) are still questionable on Friday's SEC availability report; three defenders are out.",
-     "source": "Yahoo Sports",
-     "url": "https://sports.yahoo.com/college-football/articles/seven-sec-players-status-doubt-180906942.html",
-     "date": "2026-12-04"
+     "text": "Starting center Drew Bobo (back) missed recent games and running back Nate Frazier (left ankle) was held out of the 34-17 SEC title win over Texas; both statuses for the playoff are unclear.",
+     "source": "Atlanta Journal-Constitution",
+     "url": "https://www.ajc.com/news/2026/12/no-1-georgia-leans-on-gunner-stockton-to-carry-heavier-load-than-usual-in-sec-title-game-win/",
+     "date": "2026-12-06",
+     "verified_numbers": [
+      "34-17"
+     ]
     },
     {
      "direction": "too_high",
@@ -660,15 +663,15 @@
    ]
   },
   "Tulsa": {
-   "checked": "2026-12-08T18:20:29-05:00",
+   "checked": "2026-12-08T22:45:00-05:00",
    "watch": [
     {
      "direction": "too_high",
-     "since": "2026-12-01",
-     "text": "Starting quarterback Baylor Hayes entered the transfer portal and will not play in the bowl game, so Tulsa is likely weaker than its results; Dexter Williams is likely to start.",
-     "source": "RotoWire",
-     "url": "https://www.rotowire.com/cfootball/headlines/baylor-hayes-news-wont-play-in-bowl-game-242772",
-     "date": "2026-12-07"
+     "since": "2026-12-08",
+     "text": "Starting quarterback Baylor Hayes is reportedly opting out of the bowl, so Dexter Williams II is expected to start; our rating is built with Hayes, so it likely overstates Tulsa.",
+     "source": "The Game Haus",
+     "url": "https://thegamehaus.com/college-football/2026-is4s-salute-to-veterans-bowl-preview/2026/12/08/",
+     "date": "2026-12-08"
     }
    ]
   },
@@ -913,7 +916,7 @@
    "watch": []
   },
   "Indiana": {
-   "checked": "2026-12-05T18:45:00-05:00",
+   "checked": "2026-12-08T22:45:00-05:00",
    "watch": [
     {
      "direction": "too_low",
@@ -929,7 +932,7 @@
     {
      "direction": "too_low",
      "since": "2026-11-28",
-     "text": "LB Rolijah Hardy returned vs Purdue after missing three games.",
+     "text": "LB Rolijah Hardy returned vs Purdue after missing several games.",
      "source": "CBS Sports",
      "url": "https://www.cbssports.com/college-football/news/2026-big-ten-championship-game-indiana-ucla/",
      "date": "2026-11-29"
@@ -1044,20 +1047,19 @@
    "watch": []
   },
   "Kennesaw State": {
-   "checked": "2026-12-08T18:20:29-05:00",
+   "checked": "2026-12-08T22:45:00-05:00",
    "watch": [
     {
      "direction": "unclear",
      "since": "2026-11-07",
-     "text": "Landon Varnes has started the last three games (KSU 3-0) after Rickie Collins was benched and then hurt; KSU was 2-6 before, and Collins was questionable on the C-USA report on Nov. 21.",
-     "source": "RotoWire",
-     "url": "https://www.rotowire.com/cfootball/headlines/rickie-collins-injury-officially-deemed-questionable-240766",
-     "date": "2026-11-21"
+     "text": "Landon Varnes started the last three games (Kennesaw State won all three) while Rickie Collins was out; Collins is listed questionable for the bowl, so the quarterback is not settled.",
+     "source": "The Game Haus",
+     "url": "https://thegamehaus.com/college-football/2026-is4s-salute-to-veterans-bowl-preview/2026/12/08/",
+     "date": "2026-12-08",
+     "verified_numbers": [
+      "three"
+     ]
     }
-   ],
-   "verified_numbers": [
-    "3-0",
-    "2-6"
    ]
   },
   "Georgia State": {
@@ -1229,7 +1231,7 @@
    "watch": []
   },
   "Buffalo": {
-   "checked": "2026-12-05T10:20:14-05:00",
+   "checked": "2026-12-08T22:45:00-05:00",
    "watch": []
   },
   "Georgia Southern": {
@@ -1373,17 +1375,19 @@
    "watch": []
   },
   "North Texas": {
-   "checked": "2026-12-05T18:45:00-05:00",
+   "checked": "2026-12-08T22:45:00-05:00",
    "watch": [
     {
      "direction": "too_high",
      "since": "2026-11-14",
-     "text": "QB Tayven Jackson (collarbone) missed 2 games and practiced two days running; he is trending toward playing vs UTSA but the call is not final. Backup James Tyre started vs UAB.",
-     "source": "Rotowire",
-     "url": "https://www.rotowire.com/cfootball/headlines/tayven-jackson-injury-practicing-hoping-to-play-in-aac-title-game-242464",
-     "date": "2026-12-02",
+     "text": "QB Tayven Jackson (broken collarbone, hurt Nov. 14) missed the last three games, including the 39-38 title-game loss to UTSA. His bowl status is unconfirmed, so we may be too high on North Texas.",
+     "source": "ESPN",
+     "url": "https://www.espn.com/college-football/story/_/id/50628522/emergency-qb-james-tyre-propels-north-texas-american-title-game",
+     "date": "2026-12-06",
      "verified_numbers": [
-      "2"
+      "39-38",
+      "three",
+      "last two"
      ]
     }
    ]
@@ -2884,6 +2888,31 @@
    "swings": {
     "Tulsa": "Our line moved toward Tulsa since its last game, but Hayes, its starting quarterback, is now out for the bowl, so that jump looks too high."
    }
+  },
+  "401874404": {
+   "checked": "2026-12-08T22:45:00-05:00",
+   "verdict": "unexplained",
+   "basis": "unclear",
+   "why": "North Texas quarterback Tayven Jackson has been out with a broken collarbone and his bowl status is unconfirmed, which could explain part of the difference. Part of the difference is still unexplained.",
+   "story": "North Texas quarterback Tayven Jackson, who broke his collarbone Nov. 14, missed the last three games, and his bowl status is not confirmed. Reports mention running back Jahiem White as a possible opt-out for North Texas and Messiah Burch for Buffalo, but nothing is confirmed. Watch for opt-outs and Jackson's status before kickoff.",
+   "numbers": {
+    "gap_left": 2.0
+   },
+   "sources": [
+    {
+     "source": "ESPN",
+     "url": "https://www.espn.com/college-football/story/_/id/50628522/emergency-qb-james-tyre-propels-north-texas-american-title-game",
+     "date": "2026-12-06"
+    }
+   ],
+   "reasons": [
+    {
+     "text": "Quarterback Tayven Jackson (broken collarbone) missed the last three games and his bowl status is unconfirmed; if he sits, North Texas is weaker than our line assumes.",
+     "source": "ESPN",
+     "url": "https://www.espn.com/college-football/story/_/id/50628522/emergency-qb-james-tyre-propels-north-texas-american-title-game",
+     "date": "2026-12-06"
+    }
+   ]
   }
  }
 }
