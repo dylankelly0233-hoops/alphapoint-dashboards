@@ -250,7 +250,7 @@ def items(n):
                 yield f'teams/{t}/tonight/new', v, v['tonight']['new'], [t], v['tonight'].get('gid')
             yield f'teams/{t}/tonight', v, v['tonight']['text'], [t], v['tonight'].get('gid')
     for g, v in (n.get('games') or {}).items():
-        for fld in ('why', 'summary'):
+        for fld in ('why', 'summary', 'story'):
             if v.get(fld):
                 yield f'games/{g}/{fld}', v, v[fld], [], g
         for i, r in enumerate(v.get('reasons') or []):

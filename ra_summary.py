@@ -1,0 +1,237 @@
+"""
+ra_summary.py — AlphaPoint Sports: the Research Assistant block in a card's Full details, as a short written summary
+(Dylan, 2026-12-08: 5-7 sentences that explain our line, the market and the gap, instead of lists; every sport, and games
+where we agree with the market too).
+
+Always in this order: our line and the market · the news and who it helps · what it is worth and what is still open ·
+what else to know. Sentences with numbers are written here from live data on every build (class ranum, so a moving number
+is not 'new research' to the since-last-visit script); the news comes from the notes: a game's `story`, or, for notes
+without one, its `why` and the teams' Rating watch items.
+"""
+import re
+
+import dashboard_theme as theme
+import gap_research as gr
+
+PRO = ('nfl', 'nba', 'nhl', 'epl')
+_OPEN = re.compile(r'still unexplained|\bnothing (?:we |was |else )?found|does(?: not|n.t) show why|no (?:[a-z]+ ){0,4}news that explains|explains? (?:most of |part of )?(?:the|this) (?:small )?(?:gap|difference)', re.I)
+_SENT = re.compile(r'(?<=[.!?])\s+(?=[A-Z"])')
+
+
+def _the(sport, name, cap=False):
+    return f'{"The" if cap else "the"} {name}' if sport in PRO else name
+
+
+def _num(x, d=1):
+    return f'{abs(x):.{d}f}'.rstrip('0').rstrip('.')
+
+
+def _pts(x):
+    n = _num(x)
+    return 'half a point' if n == '0.5' else f'{n} point' + ('' if n == '1' else 's')
+
+
+def _a(x):
+    n = _num(x)
+    return f'{"an" if n.split(".")[0] in ("8", "11", "18") else "a"} {n}-point difference'
+
+
+def _list(xs):
+    return xs[0] if len(xs) == 1 else ', '.join(xs[:-1]) + ' and ' + xs[-1]
+
+
+def _end(t):
+    t = t.strip()
+    return t if not t or t[-1] in '.!?' else t + '.'
+
+
+def line_text(sport, ours, market, home, away, probs=None, big=False):
+    """Our line, the market's, and the gap in words. ours / market: home margins as the card shows them."""
+    team = lambda m: _the(sport, home if m > 0 else away)
+    lean = sport in gr.LEAN
+    start = 'Going by how the market has rated these teams lately, ' if lean else 'We '
+    if sport == 'nhl':
+        if not probs or probs[0] is None or probs[0] != probs[0]:
+            return ''
+        p, q = probs
+        fav = home if p >= 0.5 else away
+        one = lambda x: f'{100 * (x if fav == home else 1 - x):.0f}%'
+        out = f'{start}the {fav} would have a {one(p)} chance to win. '
+        if not q or q != q:
+            return out + 'No betting line is posted yet.'
+        out += f'The current line gives them {one(q)}.'
+        return out + (f' That is a real difference, with the market higher on the {home if q > p else away}.' if big else
+                      ' The two agree.' if one(p) == one(q) else ' That is close.' if abs(p - q) < 0.05 else ' That is not a big difference.')
+    if sport == 'epl':
+        return ''
+    if market is None or market != market:
+        return (f'{start}{team(ours)} would be favored by {_num(ours)}. ' if lean and ours else f'We have {team(ours)} favored by {_num(ours)}. ' if ours else
+                'We see this as an even game. ') + 'No betting line is posted yet.'
+    who = 'the current line' if lean else 'the market'
+    a = ((f'{start}{team(ours)} would be favored by {_num(ours)}' if ours else f'{start}this would be an even game') if lean else
+         f'We have {team(ours)} favored by {_num(ours)}' if ours else 'We see this as an even game')
+    g = ours - market
+    if not g:
+        return f'{a}, and {who} says the same.'
+    if not market:
+        b = f', while {who} has it even'
+    elif ours and (ours > 0) == (market > 0):
+        b = f', and {who} has {"them" if sport in PRO else "the same team"} favored by {_num(market)}'
+    else:
+        b = f', while {who} has {team(market)} favored by {_num(market)}'
+    if not big:
+        return f'{a}{b}. ' + (f'That is only {_pts(g)} apart, so ' + ('not much has changed.' if lean else 'we mostly agree.') if abs(g) < 2 else
+                             f'That is {_pts(g)} apart, which is not a big difference.')
+    if lean:
+        return f'{a}{b}. That is {_a(g)}, which usually means something changed.'
+    return f'{a}{b}. That is {_a(g)}, with our number higher on {team(g)}.'
+
+
+def _qb(sport, teams):
+    """NFL backup quarterbacks (Dylan, 2026-12-08: about 2.5 points in general, more or less case by case; the reader judges)."""
+    rows = [(n, abs(float(q['points']))) for k, n in teams for q in [gr.NFL_QB.get(k) or {}] if sport == 'nfl' and q.get('backup') and q.get('points')]
+    if not rows:
+        return ''
+    if len(rows) == 2:
+        return ('Both teams have changed quarterbacks, and our line does not adjust for either one. A backup is generally worth about '
+                f'{_pts(rows[0][1])} less than the starter, so the two may roughly cancel out. It can be more or less depending on the player, so use your own judgment.')
+    name, pts = rows[0]
+    return (f'Our line does not adjust for the {name}\' change at quarterback. A backup is generally worth about {_pts(pts)} less than the '
+            f'starter, but it can be more or less depending on the player, so use your own judgment.')
+
+
+def _injuries(sport, gid, team, name, wire):
+    """('The Bills are about 0.6 points weaker with ... out', points) apart from a backup quarterback (_qb)."""
+    pts, who = gr.injury_points(sport, gid, team, wire)
+    q = gr.NFL_QB.get(team) or {} if sport == 'nfl' else {}
+    if q.get('backup') and q.get('points'):
+        pts, who = round(pts - abs(float(q['points'])), 1), who[1:]
+    out = ''
+    be = 'are' if sport in PRO else 'is'
+    if pts >= 0.5 and who:
+        names = [gr.plain(w) for w in who if w]
+        names = names[:3] + ([f'{len(names) - 3} more'] if len(names) > 3 else [])
+        out = f'We estimate {_the(sport, name)} {be} about {_pts(pts)} weaker without {_list(names)}.' if names else ''
+    back = gr._pf(sport, team).get('back') or [] if sport in gr.LEAN else []
+    if sum(x['pts'] for x in back) >= 0.5:
+        out += f' Getting {_list([x["player"] for x in back[:3]])} back is worth about {_pts(sum(x["pts"] for x in back))} to the {name}.'
+    return out.strip()
+
+
+def _left(sport, gap, after, verdict):
+    """What the injuries and the news leave open, from the live gap."""
+    moved = after is not None and abs(after - gap) >= 0.3 and sport not in ('nhl', 'epl')
+    if verdict == 'explained':
+        return 'That news explains most of the difference.'
+    if moved and after * gap < 0 and abs(after) >= 1:
+        return 'Counting that, the difference would flip the other way.'
+    if moved and abs(after) < abs(gap):
+        rest = 'That would cover most of the difference' if abs(after) <= 1 else f'Counting that, the difference would shrink to about {_pts(after)}'
+        return rest + ('.' if abs(after) <= 1 else ', and we don\'t have a clear reason for the rest.' if verdict else '.')
+    if moved:
+        return f'Counting that, the difference would grow to about {_pts(after)}, so the injuries don\'t explain it.'
+    return {'partly': 'That explains part of the difference. We don\'t have a clear reason for the rest.',
+            'unexplained': 'We didn\'t find news that explains the difference, so treat it as an open question.'}.get(verdict, '')
+
+
+def _names(t):
+    return {w for w in re.findall(r"[A-Z][a-zA-Z'’.-]{3,}", t or '')}
+
+
+def news(sport, gid, note, teams):
+    """(sentences, sources) from the notes. teams: ((key, name), ...) away first."""
+    esc, src, out = theme.esc, list(note.get('sources') or []) + list(note.get('reasons') or []), []
+    story = gr.reword(note.get('story') or '')
+    if story:
+        out = [story]
+    elif note.get('verdict'):
+        out = [s for s in _SENT.split(gr.reword(note.get('why') or note.get('summary') or '')) if s and not _OPEN.search(s)]
+    said = ' '.join(out)
+    for key, name in teams:
+        x = gr.team_note(sport, gid, key, name)
+        tonight = gr._tonight(sport, gid, key, name) if sport in gr.LEAN else {}
+        if tonight.get('text'):
+            src.append(tonight)
+            t = _end(gr.plain(tonight['text']))
+            if not story and not (_names(t) - _names(name)) & _names(said):
+                out.append(t if name.split()[-1] in t else f'{_the(sport, name, True)}: {t}')
+        items = x.get('watch') or []
+        src += items
+        if story:
+            continue
+        # skip an item about a player the note already covers
+        items = [i for i in items if not (_names(i.get('text')) - _names(name)) & _names(said)][:1 if said else 2]
+        for i in items:
+            t = _end(gr.plain(i.get('text', '')))
+            out.append(t if name.split()[-1] in t else f'{_the(sport, name, True)}: {t}')
+        d = {i.get('direction') for i in items}
+        if len(d) == 1 and d <= {'too_low', 'too_high'}:
+            out.append(f'So {_the(sport, name)} may be {"better" if d == {"too_low"} else "worse"} than our rating says.')
+    links, seen = [], set()
+    for s in src:
+        url, label = s.get('url'), s.get('source') or 'source'
+        if url and url not in seen and label not in seen and len(links) < 4:
+            seen |= {url, label}
+            links.append(f'<a href="{esc(url)}" target="_blank" rel="noopener">{esc(label)}</a>')
+    return out, links
+
+
+def block(sport, gid, ours, market, home, away, home_name, away_name, wire=None, opened=None, probs=None):
+    """The whole block, or '' when there is nothing beyond the two lines to say."""
+    no_line = market is None or market != market
+    raw = 0.0 if no_line else ours - market
+    big = not no_line and abs(raw) >= gr.GAP_MIN[sport]
+    shown = ours if sport in ('nhl', 'epl') else theme.round_half(ours)
+    if big and sport not in ('nhl', 'epl') and abs(shown - market) < gr.GAP_MIN[sport]:
+        big = False                                   # the card shows the rounded line
+    note = gr.game_note(sport, gid)
+    teams = ((away, away_name), (home, home_name))
+    live = lambda t: f'<span class="ranum">{theme.esc(t)}</span>'
+    told, links = news(sport, gid, note, teams)
+    qb = [t for t in (_qb(sport, teams),) if t]
+    inj = [t for t in (_injuries(sport, gid, k, n, wire) for k, n in teams) if t]
+    if sport == 'nhl':
+        inj += [f'The {n} played yesterday, so their backup goalie is more likely to start.' for k, n in teams
+                if gr._pf(sport, k).get('played_yesterday') and gr._today_game(gid) and 'backup goalie' not in ' '.join(told)]
+    worth = qb + inj
+    if big:
+        net = lambda t: gr.lineup_net(sport, gid, t, wire) if sport in gr.LEAN else gr.injury_points(sport, gid, t, wire)[0]
+        hp, ap = net(home), net(away)
+        left = _left(sport, shown - market, shown - market - hp + ap if hp or ap else None, note.get('verdict'))
+        if left:
+            worth.append(left)
+        if not note.get('verdict'):
+            worth.append('Not researched yet. The front of the card says when the notes arrive.')
+    more, swings = [], []
+    for k, n, g in ((away, away_name, -raw), (home, home_name, raw)):
+        h = None if no_line else gr.history(sport, k, g)
+        if big and sport not in gr.LEAN and gr.history_text(h, n, sport):
+            side = 'higher' if h['avg'] > 0 else 'lower'
+            more.append(f'We have been {side} on {_the(sport, n)} than the market in {h[side]} of their last {h["n"]} games.')
+        if h and abs(h.get('swing') or 0) >= gr.SWING[sport]:
+            why = (note.get('swings') or {}).get(k) or (note.get('swings') or {}).get(n)
+            # a game's story or verdict already covers it
+            if why and not note.get('story') and not big and not swings and not re.match(r'nothing (?:was )?found', why, re.I):
+                swings.append(theme.esc(_end(gr.plain(why))))
+    if not no_line and opened is not None and opened == opened and abs(market - opened) >= 1 and sport not in ('nhl', 'epl'):
+        a, b = abs(shown - market), abs(shown - opened)
+        way = '' if abs(a - b) < 0.25 else f' {"toward" if a < b else "away from"} our number'
+        more.append(f'The line has moved {_pts(market - opened)}{way} since we first saw it.')
+    maybe = []
+    for x in gr.if_out_game(sport, gid, home, away, ours, wire)[:2]:
+        pos = gr.plain(f'{x["pos"]} X')[:-1] if x.get('pos') else ''
+        maybe.append(f'{pos}{x["player"]} of {_the(sport, home_name if x["team"] == home else away_name)} (about {_pts(x["pts"])})')
+    if maybe:
+        more.append(f'Watch the status of {_list(maybe)}: {"he is" if len(maybe) == 1 else "both are"} questionable, and the line could move if {"he sits" if len(maybe) == 1 else "either sits"}.')
+    checked = note.get('verdict') or told or all(gr.team_note(sport, gid, k, n) for k, n in teams)
+    if not (told or worth or swings or maybe or checked):      # a line move alone is on the card's Line row
+        return ''
+    if not told and not note.get('verdict') and checked:
+        told = ['We checked both teams and found no big news.']
+    paras = [live(line_text(sport, shown, market, home_name, away_name, probs, big)), ' '.join(theme.esc(t) for t in told) + ' ' + ' '.join(live(t) for t in worth),
+             ' '.join(swings + [live(t) for t in more])]
+    gen = gr.last_verified(sport, gid, (home, home_name), (away, away_name)) if checked else None
+    foot = ' · '.join(([f'Sources: {", ".join(links)}'] if links else []) + ([f'Checked {theme.esc(gr.when_text(gen))}'] if gen else []))
+    foot = (foot + '. ' if foot else '') + ('Written with AI, so check the sources before relying on it. News does not change our line.' if links else '')
+    return (f'<div class="lmove gapwhy">{theme.k("Research Assistant")}' + ''.join(f'<p>{p.strip()}</p>' for p in paras if re.sub('<[^>]+>', '', p).strip())
+            + (f'<div><span class="hint">{foot.strip()}</span></div>' if foot else '') + '</div>')

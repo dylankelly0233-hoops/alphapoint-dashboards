@@ -577,7 +577,7 @@ def generate_html(power, vals, sched, week, info):
                               r.margin, r.market, r.home, r.away, lambda t: nick(vm.full_name(t)), lead=pr,
                               note='' if r.score else ex.NO_EDGE)
         ra_html = gr.card_row('nfl', r.game_id, r.margin, r.market, r.home, r.away, nick(home), nick(away), bool(r.score),
-                              sharp=info['sharp'].get(frozenset((r.home, r.away))))
+                              sharp=info['sharp'].get(frozenset((r.home, r.away))), opened=info['opened'].get(str(r.game_id)))
         mu_html = ''
         prof = info['mu_prof']
         if r.home in prof and r.away in prof:

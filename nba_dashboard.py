@@ -247,7 +247,8 @@ def generate_html(power, metrics, days, info):
             # Pop-up card (same as NFL / CFB / CBB): Research Assistant and line first, the rest under Full details
             move = (gr.card_row('nba', g['game_id'], margin, g['market'], g['home'], g['away'],
                                 short.get(g['home'], g['home']), short.get(g['away'], g['away']), bool(g['score']),
-                                sharp=info['sharp'].get(frozenset((g['home'], g['away']))) if g['market'] == g['market'] else None)
+                                sharp=info['sharp'].get(frozenset((g['home'], g['away']))) if g['market'] == g['market'] else None,
+                                opened=info['opened'].get(g['game_id']))
                     + line_html + move)
             blurb = gr.blurb('nba', g['game_id'], margin, g['market'], bool(g['score']), names=short, kick=g['kick'],
                              teams=tuple((t, short.get(t, t)) for t in (g['away'], g['home'])))

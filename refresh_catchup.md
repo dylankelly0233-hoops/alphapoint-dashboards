@@ -22,7 +22,7 @@ If it prints `NOTHING TO DO`, finish with the single line `Catch-up: nothing new
 ## 2. Research only those items
 For each sport with work, read `refresh_gap_research.md` (the rules, sources, verdicts and JSON format) and the
 sport's current `injury_wire_{sport}.json`, then use `/tmp/in/gap_candidates_{sport}.json` for each game's details:
-- **gap**: write the game's `verdict`, one-line `why`, `numbers`, `sources`, `reasons` (and `returning`) in the
+- **gap**: write the game's `verdict`, one-line `why`, `story` (the summary's news part, see "The summary"), `numbers`, `sources`, `reasons` (and `returning`) in the
   standard card format the runbook describes (`why` is required: it is the sentence on the card).
 - **nowhy**: the game is researched but has no one-line `why`, so the card shows a detail sentence instead of an
   answer. Write the `why` from the existing `reasons` (plain-language rules in the runbook; re-check the news only if
@@ -47,6 +47,8 @@ sport's current `injury_wire_{sport}.json`, then use `/tmp/in/gap_candidates_{sp
   player's status if it changed, remove what no longer applies, add a late scratch or a surprise return. Re-read the
   verdict: change it if the news changed. Then stamp `checked` on the game entry and both team entries, even when
   nothing changed.
+
+**Stories:** after any change to a game or team entry, re-read that game's `story` and update it so it still matches.
 
 Every entry you touch gets `"checked": "<now>"` (see refresh_gap_research.md): that stamp is the "Last verified" time
 the card shows.

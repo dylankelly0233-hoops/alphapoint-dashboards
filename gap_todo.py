@@ -130,7 +130,7 @@ def todo(sport, cand_dir='.', now=None):
             continue
         entry = every.get(gid) or {}
         tw = [teams.get(g.get('home')) or {}, teams.get(g.get('away')) or {}]
-        if not (entry.get('verdict') or entry.get('swings') or any(t.get('watch') for t in tw)):
+        if not (entry.get('verdict') or entry.get('swings') or entry.get('story') or any(t.get('watch') for t in tw)):
             continue
         last = _latest([entry.get('checked')] + [t.get('checked') for t in tw]) or _latest([n.get('generated')])
         if last is None or last < k - timedelta(hours=FINAL_H):

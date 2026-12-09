@@ -995,7 +995,7 @@ def generate_html(p4, vals, sched, week, season_type, info):
         why_html = ex.why_row([('Ratings', r.margin - _hfa(r)), ('Home field', _hfa(r))], r.margin, mkt_margin, r.home, r.away, lead=pr,
                               note='' if r.completed else ex.LOPSIDED_NOTE if big else ex.NO_EDGE)
         ra_html = gr.card_row('cfb', r.game_id, r.margin, mkt_margin, r.home, r.away, r.home, r.away, bool(r.completed),
-                              sharp=(info.get('sharp') or {}).get(frozenset((r.home, r.away))))
+                              sharp=(info.get('sharp') or {}).get(frozenset((r.home, r.away))), opened=info['opened'].get(str(r.game_id)))
         mu_html = ''
         prof = info['mu_prof']
         if r.home in prof and r.away in prof:

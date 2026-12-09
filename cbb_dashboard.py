@@ -849,7 +849,7 @@ def generate_html(power, metrics, days, info):
             if not big:
                 ra_html = gr.card_row('cbb', g['game_id'], margin, g['market'], g['home'], g['away'], g['home'], g['away'],
                                       bool(g['score']), sharp=(info.get('sharp') or {}).get(frozenset((g['home'], g['away']))),
-                                      wire_items=info['wire'].get('items'))
+                                      wire_items=info['wire'].get('items'), opened=info['opened'].get(g['game_id']))
                 blurb = gr.blurb('cbb', g['game_id'], margin, g['market'], bool(g['score']), kick=g['kick'],
                                  teams=((g['away'], g['away']), (g['home'], g['home'])) if g['game_id'] in ra_scope else (),
                                  power=bool({g['home'], g['away']} & p4set))

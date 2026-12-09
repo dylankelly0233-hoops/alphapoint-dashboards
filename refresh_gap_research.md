@@ -29,6 +29,7 @@ re-check.
  "games": {
    "<gid>": {"checked": "2026-11-20T10:15:00-05:00", "verdict": "explained",
              "why": "One line, under ~140 characters: why the market is where it is.",
+             "story": "Two to four sentences: the news, who it helps, what to watch (see 'The summary').",
              "numbers": {"injury_pts": {"<team name>": 1.5}, "gap_left": 1.0},
              "sources": [{"source": "NFL.com", "url": "https://...", "date": "2026-11-19"}],
              "reasons": [{"text": "...", "source": "ESPN", "url": "https://...", "date": "2026-11-19"}],
@@ -36,21 +37,38 @@ re-check.
              "swings": {"<team key>": "One sentence: what changed since its last game, with the source."}}}}
 ```
 
-**Standard card format (Dylan, 2026-11-30).** Each researched game shows one tight block: verdict · one-line `why` ·
+**The summary (Dylan, 2026-12-08: a short written summary instead of lists).** A card's Full details is now one summary of
+about 5-7 sentences. The build writes every sentence with a number in it, live: our line, the market, the gap, injury
+points, what they leave open, the backup-quarterback note, the line move. You write the news part, `games[<gid>].story`:
+- **Two to four short sentences, 70 words at most**, that read as one paragraph: the news that matters most and which team
+  it helps or hurts; the next most important thing, usually on the other team; last, what to watch before the game, if
+  anything. Plain-language rules below apply.
+- **No lines, gap sizes, point values or "still unexplained"**: the build adds them around your text. Don't repeat it.
+- Good: "Patriots quarterback Drake Maye is out with a broken leg, so backup Tommy DeVito starts again. That hurts New
+  England. Vikings pass rusher Andrew Van Ginkel hurt his shoulder Sunday, and his status for Thursday is the thing to watch."
+- **Write one for every game with a verdict, and for every NFL, CFB and CBB game where either team has a rating-watch
+  item, even when our line agrees with the market** (Dylan: readers still need the news there). Create the game entry if it
+  has none; it can hold only `story` and `checked`. No extra searches: write it from what you already found. NBA and NHL:
+  gap games only (the build uses `tonight` for the rest).
+- **Whenever you change a game's `why` or `reasons`, or a `watch` / `tonight` item of a team in it, re-read its `story` and
+  update it**, catch-up and pre-game checks included. The card shows the story in place of those items.
+- `swings`, `reasons` and `watch` are still written as before; `sources` are listed under the summary.
+
+**Standard card format (Dylan, 2026-11-30; the block itself was replaced by the summary above, the fields stay).** Each researched game shows one tight block: verdict · one-line `why` ·
 the numbers · sources · last verified, with `reasons` folded under "Details". Fill it like this:
 - `why`: one plain line a bettor reads in five seconds. **Required on every game entry with a verdict** (it is the
   sentence on the card's front; without it the card falls back to a detail sentence). Replaces `summary`.
-  When part of the gap is unexplained, end with "About X points are still unexplained." (Dylan, 2026-12-07; was "~X pts
-  unaccounted for").
+  When part of the gap is unexplained, end with "Part of the difference is still unexplained." (no number: it goes out of
+  date when the line moves).
   **Never restate a line or the gap's size** (Dylan, 2026-12-06): no "The market has the Bills −8.5; our line has
   −4", no "covers the 2.7-pt gap", no line moves ("rose from −4.5 to −6.5"). The card shows our line, the market and
   the edge right above the `why`, live, while the note's numbers go stale and then contradict them. Say what explains
-  the gap: "Backup quarterback Tommy DeVito starts for the injured Drake Maye, and two other starters are out. About 1.7 points
-  are still unexplained." The only number the `why` may carry is that last one, from `gap_left`. The build strips line-quoting clauses anyway.
+  the gap: "Backup quarterback Tommy DeVito starts for the injured Drake Maye, and two other starters are out. Part of the
+  difference is still unexplained." The build strips line-quoting clauses anyway.
   **Our line never includes the backup-QB adjustment** (since 2026-11-30 it is shown only as a proposed adjustment).
-  A backup QB reaches our line only through the games he played, which are in our ratings. So never write "our line
-  counts [backup]" or "the adjustment drops out if the starter plays"; say "our rating fell after [result] in
-  [backup]'s start" instead (Dylan, 2026-11-30, LAC @ TB).
+  The build says so on the card, with the size (about 2.5 points in general, more or less case by case), so just name who
+  starts and why. Never write "our line counts [backup]" or that our rating already reflects him. Only when the regular is
+  coming BACK may you say "our rating fell after [result] in [backup]'s start" (Dylan, 2026-11-30, LAC @ TB).
 - `numbers.injury_pts`: points each team is weaker by from the absences you counted (from `injury_pts` / the
   `[worth ≈X]` values / `player_values`; omit a team at 0). `numbers.gap_left`: your estimate of the points of our
   gap still unexplained after everything you found (0 when fully explained). Omit a number you can't size.
@@ -192,7 +210,7 @@ question: **what changed since these teams' last few games?** Keep usage low:
 - Scores: quote only results listed in `recent_games`. No records or streaks. A games-missed count only from `missed`.
   The hourly build fact-checks these notes against the score feeds and flags what doesn't match.
 - `gap_left` must fit the verdict: `unexplained` means nearly all of the gap is left; if rest or news covers part, it is `partly`.
-- NHL sizes are in goals: `gap_left` in goals, "About 0.2 goals are still unexplained", and `explained` needs 0.1 or less left.
+- NHL sizes are in goals: `gap_left` in goals, and `explained` needs 0.1 or less left.
 - Every note still needs a source link. Cite the page you opened, never our data feeds.
 - Never call the gap an edge or suggest a side. If you find nothing, the verdict is `unexplained` and `why` says the
   news doesn't show a reason.

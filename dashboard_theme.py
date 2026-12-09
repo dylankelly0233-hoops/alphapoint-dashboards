@@ -622,6 +622,7 @@ td.pos { color: var(--pos); font-weight: 600; } td.neg { color: var(--neg); font
 .strats .sbet.close, .strats .sbet.teaser { color: #0f766e; }
 .strats .sitem { margin-top: 5px; }
 .gapwhy div { margin: 2px 0; font-size: 13.5px; line-height: 1.45; } .gapwhy a { color: var(--accent); }
+.gapwhy p { margin: 6px 0; font-size: 14px; line-height: 1.55; color: var(--ink); }
 .gapwhy .gsub { font: 700 10.5px/1 var(--display); letter-spacing: .8px; text-transform: uppercase; color: var(--ink);
                 display: inline-block; margin-top: 6px; }
 .gverdict { font: 700 11px/1 var(--display); letter-spacing: .6px; text-transform: uppercase; padding: 3px 6px;
@@ -1258,7 +1259,7 @@ document.querySelectorAll('table.sortable').forEach(t => {
   const fp = c => {
     let r = '';
     const ra = c.querySelector('.gapwhy');
-    if (ra) { const cl = ra.cloneNode(true); cl.querySelectorAll('.hint').forEach(h => h.remove()); r = hash(clean(cl.textContent)); }
+    if (ra) { const cl = ra.cloneNode(true); cl.querySelectorAll('.hint, .ranum').forEach(h => h.remove()); r = hash(clean(cl.textContent)); }
     const inj = c.querySelector('.injrow .injlist'), qb = c.querySelector('.qbrow');
     return { m: line(foot(c, 'Market')), p: (foot(c, 'Projected') || foot(c, 'AlphaPoint')), i: hash(clean(inj ? inj.textContent : '')), r: r,
              q: hash(clean(qb ? qb.textContent : '')) };
