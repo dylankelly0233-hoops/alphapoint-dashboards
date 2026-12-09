@@ -1,4 +1,4 @@
-Date: 2026-12-08 21:09
+Date: 2026-12-08 22:18
 Flagged: 7 note sentences could not be confirmed against the results feeds
 
 CFB teams/Georgia/watch[0]: games-missed count ("missed 3 games") last verified 3 days ago: re-count it from the game log
