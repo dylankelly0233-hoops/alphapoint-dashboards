@@ -1,6 +1,6 @@
-Date: 2026-12-09 11:41
+Date: 2026-12-09 16:46
 Status: pushed
-Week 20261209; inputs built 2026-12-09 11:19 ET; full run (wire was from Dec 8, notes older than 90 min), but web searches returned mostly old-season stories.
-Injury Wire: 12 items kept unchanged (no newer verified reports found; Cal and Rutgers statuses are from Dec 5-6 and unconfirmed for tonight).
-Research Assistant: 13 games and their teams re-stamped, no new verdicts; existing notes kept (1 flagged gap game: Utah State @ BYU, explained).
-! Search tools gave little current info; CBS injuries page is not readable by fetch.
+Week 20261209; inputs built 2026-12-09 16:24 ET (late check). Morning run: 12 wire items; laptop Research Assistant run at 16:20 kept as is (re-check).
+Late check: searched Iowa/Cy-Hawk, Michigan State, Tennessee-Purdue and the CBS injuries page; nothing current or verifiable found, so no wire changes (12 items; Cal and Rutgers statuses are from Dec 5-6, unconfirmed for tonight). Notes not changed, not re-stamped.
+Research Assistant: no change from the 16:20 laptop run (1 flagged gap game, Utah State @ BYU, explained).
+! Search tools returned mostly old-season stories; CBS page unreadable by fetch.
