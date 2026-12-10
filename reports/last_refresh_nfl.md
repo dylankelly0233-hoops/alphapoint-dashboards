@@ -1,6 +1,6 @@
-Date: 2026-12-10 10:37
+Date: 2026-12-10 17:38
 Status: pushed
-Week 14; inputs built 2026-12-10 10:19 ET. Full run (previous wire was 17 hours old), daily mode; Thursday's official report only covers the Vikings-Patriots game, so other teams' statuses are still Wednesday's.
-Injury Wire: 30 items; movers: MIA Willis limited (starter undecided), WAS Daniels limited, DET Gibbs/Sewell, NO Shough DNP, ATL Penix on IR (Dalton); NE Maye out, MIN Van Ginkel/Rodgers/Price out.
-Research Assistant: 32 teams stamped, 15 Week 14 games re-checked against today's report and given stories (added NYG-SEA, LA-SF, DEN-NYJ, LAC-LV, PIT-JAX); verdicts carried from earlier runs, 8 flagged Week 14 games and 7 flagged Week 15 games not re-researched in depth.
-Warnings: Week 15 games not re-checked; Thursday and Friday practice reports will change statuses.
+Week 14; inputs built 2026-12-10 17:22 ET. Full run (previous wire was 7 hours old), evening mode; Thursday practice news added for NO (Shough DNP twice, Rattler likely), MIA (Willis limited again), DET (Gibbs 2nd DNP, Sewell ~6 wks), WAS (Daniels full), CIN (Burrow/Higgins full), NYG (Skattebo limited), KC OL returning.
+Injury Wire: 35 items; movers: NO Shough, MIA Willis, DET Gibbs/Sewell, WAS Daniels, NE Maye out; added LA Garrett and LV Crosby (Wednesday news).
+Research Assistant: 28 teams stamped; 15 Week 14 games re-checked, 6 stories updated; Week 15 flagged games not re-researched (reports not out yet). Gap games unchanged: partly/unexplained verdicts kept.
+Warnings: Thursday report only partly separable by day on NFL.com; Steelers/Jaguars (Monday) report not out yet.
