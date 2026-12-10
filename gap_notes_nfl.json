@@ -1,6 +1,6 @@
 {
  "sport": "nfl",
- "generated": "2026-12-09T17:37:12-05:00",
+ "generated": "2026-12-10T06:20:05-05:00",
  "teams": {
   "ATL": {
    "checked": "2026-12-09T17:37:12-05:00",
@@ -192,7 +192,7 @@
    ]
   },
   "MIN": {
-   "checked": "2026-12-09T17:37:12-05:00",
+   "checked": "2026-12-10T06:20:05-05:00",
    "watch": [
     {
      "direction": "too_high",
@@ -205,15 +205,15 @@
    ]
   },
   "NE": {
-   "checked": "2026-12-09T17:37:12-05:00",
+   "checked": "2026-12-10T06:20:05-05:00",
    "watch": [
     {
      "direction": "too_high",
      "since": "2026-11-15",
-     "text": "Quarterback Drake Maye (broken leg) did not practice Monday or Tuesday, so Tommy DeVito starts again. Maye could return in Week 18.",
-     "source": "Heavy.com",
-     "url": "https://heavy.com/sports/nfl/minnesota-vikings/drake-maye-injury-week-14/",
-     "date": "2026-12-07"
+     "text": "Quarterback Drake Maye (broken leg) did not practice Monday, Tuesday or Wednesday and is officially out Thursday, so Tommy DeVito starts again. Maye could return in Week 18.",
+     "source": "Patriots.com injury report",
+     "url": "https://www.patriots.com/news/week-14-injury-report-patriots-vs-vikings",
+     "date": "2026-12-09"
     }
    ]
   },
@@ -332,7 +332,7 @@
  },
  "games": {
   "2026_14_MIN_NE": {
-   "checked": "2026-12-09T17:37:12-05:00",
+   "checked": "2026-12-10T06:20:05-05:00",
    "verdict": "partly",
    "why": "Patriots star quarterback Drake Maye is out with a broken leg, and backup Tommy DeVito starts. About 2.6 points are still unexplained.",
    "numbers": {
