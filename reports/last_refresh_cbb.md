@@ -1,6 +1,6 @@
-Date: 2026-12-09 16:46
+Date: 2026-12-10 11:42
 Status: pushed
-Week 20261209; inputs built 2026-12-09 16:24 ET (late check). Morning run: 12 wire items; laptop Research Assistant run at 16:20 kept as is (re-check).
-Late check: searched Iowa/Cy-Hawk, Michigan State, Tennessee-Purdue and the CBS injuries page; nothing current or verifiable found, so no wire changes (12 items; Cal and Rutgers statuses are from Dec 5-6, unconfirmed for tonight). Notes not changed, not re-stamped.
-Research Assistant: no change from the 16:20 laptop run (1 flagged gap game, Utah State @ BYU, explained).
-! Search tools returned mostly old-season stories; CBS page unreadable by fetch.
+Week 20261210; inputs built 2026-12-10 11:19 ET. Full run (wire was from Dec 9 4:46 PM); 16 wire items.
+Movers: BYU's Collin Chandler out 4-6 weeks (wrist surgery); Florida State's Shon Abaev out for season, Anthony Robinson II out; Syracuse's Gavin Doty out ~2 months. Also Michigan's Thiam, Louisville's Trimble, Iowa's Jirak, Texas's Johnson updated.
+Research Assistant: 2 teams with rating-watch items; 0 gap games (only 2 games on the Power 4 slate, Iowa-Iowa State and Cal-SE Louisiana, none flagged).
+! Search tools returned mostly old stories and CBS page was unreadable; Iowa State and Cal statuses for tonight unconfirmed.

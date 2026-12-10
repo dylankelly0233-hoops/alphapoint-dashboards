@@ -1,8 +1,38 @@
 {
  "sport": "cbb",
- "week": 20261209,
- "generated": "2026-12-09T16:46:17-05:00",
+ "week": 20261210,
+ "generated": "2026-12-10T11:42:09-05:00",
  "movers": [
+  {
+   "tag": "KEY",
+   "player": "Collin Chandler",
+   "status": "out",
+   "text": "BYU guard Collin Chandler (19.9 points a game) had wrist surgery and is expected to miss 4-6 weeks, the school said Wednesday night.",
+   "source": "Deseret News",
+   "url": "https://www.deseret.com/sports/2026/12/09/collin-chandler-missing-extended-time-with-wrist-injury/",
+   "date": "2026-12-09",
+   "team": "BYU"
+  },
+  {
+   "tag": "KEY",
+   "player": "Shon Abaev",
+   "status": "out",
+   "text": "Florida State F Shon Abaev (26.9 mpg) had ankle surgery and is out for the season.",
+   "source": "SportsNewsReport",
+   "url": "https://sportsnewsreport.com/stories/fsu-basketballs-shon-abaev-out-for-season-after-surgery-mxgg6l4i-t14x",
+   "date": "2026-12-09",
+   "team": "Florida State"
+  },
+  {
+   "tag": "KEY",
+   "player": "Gavin Doty",
+   "status": "out",
+   "text": "Syracuse G Gavin Doty (27.1 mpg) had a right-knee procedure Dec. 8; the school gave no return date, and Syracuse.com reported at least two months.",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/mens-college-basketball/articles/gavin-doty-undergo-knee-procedure-201046145.html",
+   "date": "2026-12-08",
+   "team": "Syracuse"
+  },
   {
    "team": "Oregon",
    "tag": "KEY",
@@ -14,16 +44,6 @@
    "date": "2026-12-03"
   },
   {
-   "team": "Florida State",
-   "tag": "KEY",
-   "player": "Shon Abaev",
-   "status": "out",
-   "text": "Florida State F Shon Abaev (26.9 mpg) is out indefinitely with a lower-leg injury that likely needs surgery; he could miss the rest of the season.",
-   "source": "On3",
-   "url": "https://www.on3.com/teams/florida-state-seminoles/news/injuries-mounting-for-florida-state-men-ahead-of-home-game-against-dayton/",
-   "date": "2026-12-04"
-  },
-  {
    "team": "Kansas",
    "tag": "KEY",
    "player": "Dennis Parker Jr.",
@@ -32,26 +52,6 @@
    "source": "Yahoo Sports",
    "url": "https://sports.yahoo.com/mens-college-basketball/articles/kansas-jayhawks-guard-dennis-parker-162001975.html",
    "date": "2026-12-06"
-  },
-  {
-   "team": "California",
-   "tag": "KEY",
-   "player": "Nojus Indrusaitis",
-   "status": "questionable",
-   "text": "Cal G Nojus Indrusaitis (29.6 mpg, 17.6 ppg) missed the Utah win with a lower-body injury; coach Mark Madsen said he had to see a specialist, and he is listed questionable vs Vanderbilt.",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/mens-college-basketball/articles/vanderbilt-vs-cal-prediction-pick-130023939.html",
-   "date": "2026-12-06"
-  },
-  {
-   "team": "Rutgers",
-   "tag": "KEY",
-   "player": "Christian Gurdak",
-   "status": "limited",
-   "text": "Rutgers C Christian Gurdak (25.1 mpg, 16.0 ppg) broke his nose in practice Dec. 4; he plans to play Wednesday vs Michigan in a mask, evaluated game by game.",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/mens-college-basketball/articles/rutgers-hoops-could-down-key-162917024.html",
-   "date": "2026-12-05"
   }
  ],
  "teams": {
@@ -79,24 +79,24 @@
   ],
   "Florida State": [
    {
-    "team": "Florida State",
+    "tag": "KEY",
+    "player": "Anthony Robinson II",
+    "status": "out",
+    "text": "Florida State G Anthony Robinson II (25.2 mpg) dislocated his left shoulder vs Dayton and will be re-evaluated in two weeks; his return could stretch into January.",
+    "source": "Yahoo Sports",
+    "url": "https://sports.yahoo.com/mens-college-basketball/articles/answer-call-injury-hit-florida-044238468.html",
+    "date": "2026-12-09",
+    "team": "Florida State"
+   },
+   {
     "tag": "KEY",
     "player": "Shon Abaev",
     "status": "out",
-    "text": "Florida State F Shon Abaev (26.9 mpg) is out indefinitely with a lower-leg injury that likely needs surgery; he could miss the rest of the season.",
-    "source": "On3",
-    "url": "https://www.on3.com/teams/florida-state-seminoles/news/injuries-mounting-for-florida-state-men-ahead-of-home-game-against-dayton/",
-    "date": "2026-12-04"
-   },
-   {
-    "team": "Florida State",
-    "tag": "KEY",
-    "player": "Sebastian Rancik",
-    "status": "questionable",
-    "text": "Florida State G Sebastian Rancik (29.8 mpg) played through a knee injury vs Tennessee; Jon Loucks is hopeful he, Anthony Robinson II and Alex Steen are ready for Dayton.",
-    "source": "Yahoo Sports",
-    "url": "https://sports.yahoo.com/mens-college-basketball/articles/florida-state-basketball-battling-injuries-110628964.html",
-    "date": "2026-12-04"
+    "text": "Florida State F Shon Abaev (26.9 mpg) had ankle surgery and is out for the season.",
+    "source": "SportsNewsReport",
+    "url": "https://sportsnewsreport.com/stories/fsu-basketballs-shon-abaev-out-for-season-after-surgery-mxgg6l4i-t14x",
+    "date": "2026-12-09",
+    "team": "Florida State"
    }
   ],
   "Kansas": [
@@ -133,30 +133,6 @@
     "date": "2026-12-03"
    }
   ],
-  "Wisconsin": [
-   {
-    "team": "Wisconsin",
-    "tag": "KEY",
-    "player": "Jack Janicki",
-    "status": "out",
-    "text": "Wisconsin guard Jack Janicki (17.8 mpg) hurt his foot in the Murray State loss and is having season-ending surgery, Greg Gard said; he missed the Nov. 26 win.",
-    "source": "NBC Sports",
-    "url": "https://nbcsports.com/mens-college-basketball/news/wisconsin-guard-jack-janicki-is-undergoing-season-ending-foot-surgery",
-    "date": "2026-11-23"
-   }
-  ],
-  "Nebraska": [
-   {
-    "team": "Nebraska",
-    "tag": "KEY",
-    "player": "Jacob Lanier",
-    "status": "out",
-    "text": "Nebraska G Jacob Lanier (14.1 mpg) sprained the MCL in his right knee in the Nov. 25 Southern win and is out 6 to 8 weeks, the school said Nov. 28.",
-    "source": "ESPN",
-    "url": "https://www.espn.com/mens-college-basketball/story/_/id/50624161/no-21-nebraska-loses-freshman-jacob-lanier-mcl-sprain",
-    "date": "2026-11-28"
-   }
-  ],
   "Illinois": [
    {
     "team": "Illinois",
@@ -171,14 +147,14 @@
   ],
   "California": [
    {
-    "team": "California",
     "tag": "KEY",
     "player": "Nojus Indrusaitis",
-    "status": "questionable",
-    "text": "Cal G Nojus Indrusaitis (29.6 mpg, 17.6 ppg) missed the Utah win with a lower-body injury; coach Mark Madsen said he had to see a specialist, and he is listed questionable vs Vanderbilt.",
-    "source": "Yahoo Sports",
-    "url": "https://sports.yahoo.com/mens-college-basketball/articles/vanderbilt-vs-cal-prediction-pick-130023939.html",
-    "date": "2026-12-06"
+    "status": "returning",
+    "text": "Cal G Nojus Indrusaitis (29.9 mpg) missed the Dec. 2 Utah game with a lower-body injury, then played a team-high 32 minutes vs Vanderbilt on Dec. 6.",
+    "source": "SI.com Cal",
+    "url": "https://www.si.com/college/cal/basketball/cal-hangs-with-vanderbilt-before-nation-s-12th-ranked-team-pulls-away-01m96837m9z5",
+    "date": "2026-12-06",
+    "team": "California"
    }
   ],
   "Rutgers": [
@@ -191,6 +167,78 @@
     "source": "Yahoo Sports",
     "url": "https://sports.yahoo.com/mens-college-basketball/articles/rutgers-hoops-could-down-key-162917024.html",
     "date": "2026-12-05"
+   }
+  ],
+  "BYU": [
+   {
+    "tag": "KEY",
+    "player": "Collin Chandler",
+    "status": "out",
+    "text": "BYU guard Collin Chandler (19.9 points a game) had wrist surgery and is expected to miss 4-6 weeks, the school said Wednesday night.",
+    "source": "Deseret News",
+    "url": "https://www.deseret.com/sports/2026/12/09/collin-chandler-missing-extended-time-with-wrist-injury/",
+    "date": "2026-12-09",
+    "team": "BYU"
+   }
+  ],
+  "Michigan": [
+   {
+    "tag": "KEY",
+    "player": "Moustapha Thiam",
+    "status": "questionable",
+    "text": "Michigan C Moustapha Thiam (24.1 mpg) rolled his ankle in practice and missed Wednesday's game at Rutgers; a spokesman said no walking boot and it shouldn't be long-term.",
+    "source": "Detroit Free Press via Yahoo Sports",
+    "url": "https://sports.yahoo.com/mens-college-basketball/articles/michigan-basketball-center-moustapha-thiam-212633228.html",
+    "date": "2026-12-09",
+    "team": "Michigan"
+   }
+  ],
+  "Iowa": [
+   {
+    "tag": "KEY",
+    "player": "Trevin Jirak",
+    "status": "limited",
+    "text": "Iowa C Trevin Jirak (20.1 mpg) is playing through a high ankle sprain; coach Ben McCollum expects him to play Thursday vs Iowa State. Andrew McKeever (back) is doubtful.",
+    "source": "Yahoo Sports / Hawkeyes Wire",
+    "url": "https://sports.yahoo.com/mens-college-basketball/articles/iowa-basketball-updates-injury-front-203012211.html",
+    "date": "2026-12-09",
+    "team": "Iowa"
+   }
+  ],
+  "Louisville": [
+   {
+    "tag": "KEY",
+    "player": "Seth Trimble",
+    "status": "questionable",
+    "text": "Louisville G Seth Trimble (27.3 mpg, team-high 15.7 points) hurt his right ankle vs Michigan and is day-to-day for Saturday's game at Kentucky, coach Pat Kelsey said Dec. 9.",
+    "source": "Yahoo Sports",
+    "url": "https://sports.yahoo.com/mens-college-basketball/articles/seth-trimble-play-louisville-vs-144407265.html",
+    "date": "2026-12-09",
+    "team": "Louisville"
+   }
+  ],
+  "Syracuse": [
+   {
+    "tag": "KEY",
+    "player": "Gavin Doty",
+    "status": "out",
+    "text": "Syracuse G Gavin Doty (27.1 mpg) had a right-knee procedure Dec. 8; the school gave no return date, and Syracuse.com reported at least two months.",
+    "source": "Yahoo Sports",
+    "url": "https://sports.yahoo.com/mens-college-basketball/articles/gavin-doty-undergo-knee-procedure-201046145.html",
+    "date": "2026-12-08",
+    "team": "Syracuse"
+   }
+  ],
+  "Texas": [
+   {
+    "tag": "KEY",
+    "player": "Isaiah Johnson",
+    "status": "questionable",
+    "text": "Texas G Isaiah Johnson (27.3 mpg) left the Jackson State game with an ankle sprain; Sean Miller called it very mild ('I think he's fine'). Status for Saturday vs Miami not confirmed.",
+    "source": "Sports Illustrated",
+    "url": "https://www.si.com/college/texas/basketball/sean-miller-shares-positive-injury-update-isaiah-johnson-before-texas-miami",
+    "date": "2026-12-09",
+    "team": "Texas"
    }
   ]
  }
