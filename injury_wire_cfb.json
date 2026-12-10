@@ -1,7 +1,79 @@
 {
  "sport": "cfb",
  "week": 15,
- "generated": "2026-12-08T09:33:34-05:00",
- "movers": [],
- "teams": {}
+ "generated": "2026-12-10T09:36:58-05:00",
+ "movers": [
+  {
+   "team": "Tulsa",
+   "tag": "QB",
+   "qb_status": "new_starter",
+   "text": "Quarterback Baylor Hayes is out for the bowl and entering the transfer portal; Dexter Williams is expected to start for Tulsa.",
+   "source": "RotoWire",
+   "url": "https://www.rotowire.com/cfootball/headlines/baylor-hayes-news-wont-play-in-bowl-game-242772",
+   "date": "2026-12-07"
+  },
+  {
+   "team": "North Texas",
+   "tag": "QB",
+   "qb_status": "uncertain",
+   "text": "Quarterback Tayven Jackson (broken collarbone, hurt Nov. 14) missed the last three games; his bowl status is unconfirmed. James Tyre started in his place.",
+   "source": "ESPN",
+   "url": "https://www.espn.com/college-football/story/_/id/50628522/emergency-qb-james-tyre-propels-north-texas-american-title-game",
+   "date": "2026-12-06"
+  },
+  {
+   "team": "Kennesaw State",
+   "tag": "QB",
+   "qb_status": "uncertain",
+   "text": "Quarterback Rickie Collins is questionable for the bowl; Landon Varnes has started Kennesaw State's recent games in his place.",
+   "source": "The Game Haus",
+   "url": "https://thegamehaus.com/college-football/2026-is4s-salute-to-veterans-bowl-preview/2026/12/08/",
+   "date": "2026-12-08"
+  }
+ ],
+ "teams": {
+  "Tulsa": [
+   {
+    "team": "Tulsa",
+    "tag": "QB",
+    "qb_status": "new_starter",
+    "text": "Quarterback Baylor Hayes is out for the bowl and entering the transfer portal; Dexter Williams is expected to start for Tulsa.",
+    "source": "RotoWire",
+    "url": "https://www.rotowire.com/cfootball/headlines/baylor-hayes-news-wont-play-in-bowl-game-242772",
+    "date": "2026-12-07"
+   }
+  ],
+  "North Texas": [
+   {
+    "team": "North Texas",
+    "tag": "QB",
+    "qb_status": "uncertain",
+    "text": "Quarterback Tayven Jackson (broken collarbone, hurt Nov. 14) missed the last three games; his bowl status is unconfirmed. James Tyre started in his place.",
+    "source": "ESPN",
+    "url": "https://www.espn.com/college-football/story/_/id/50628522/emergency-qb-james-tyre-propels-north-texas-american-title-game",
+    "date": "2026-12-06"
+   }
+  ],
+  "Kennesaw State": [
+   {
+    "team": "Kennesaw State",
+    "tag": "QB",
+    "qb_status": "uncertain",
+    "text": "Quarterback Rickie Collins is questionable for the bowl; Landon Varnes has started Kennesaw State's recent games in his place.",
+    "source": "The Game Haus",
+    "url": "https://thegamehaus.com/college-football/2026-is4s-salute-to-veterans-bowl-preview/2026/12/08/",
+    "date": "2026-12-08"
+   }
+  ],
+  "Army": [
+   {
+    "team": "Army",
+    "tag": "KEY",
+    "text": "Army defensive back and co-captain Stephen Nnadozie will miss the Navy game after a right-leg injury against Rice.",
+    "source": "CBS Sports",
+    "url": "https://www.cbssports.com/college-football/news/army-and-navy-clash-for-pride-and-tradition-in-127th-rivalry-game/",
+    "date": "2026-12-09"
+   }
+  ]
+ }
 }

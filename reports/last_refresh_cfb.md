@@ -1,6 +1,6 @@
-Date: 2026-12-08 09:33
+Date: 2026-12-10 09:37
 Status: pushed
-Week 15 (Army-Navy, Dec 12); inputs built 2026-12-08 09:19 ET. Full run (existing notes were over 90 min old).
-Injury Wire: 0 items. Searches found no current-season availability news for Army or Navy.
-Research Assistant: 1 team with rating-watch items (Army, offensive line, carried over); 0 gap games (Army-Navy not flagged, no swings).
-Warning: searches returned only 2025 injury stories and previews; no official 2026 reports yet.
+Week 15 (Army-Navy Dec 12; bowls Dec 15-16); inputs built 2026-12-10 09:19 ET. Full run (existing notes were over 90 min old).
+Injury Wire: 4 items; movers: Tulsa QB Baylor Hayes out for bowl (Dexter Williams expected), North Texas QB Tayven Jackson and Kennesaw State QB Rickie Collins both unconfirmed.
+Research Assistant: 6 teams with rating-watch items; 3 gap games (0 explained, 2 partly, 1 unexplained) plus Army-Navy story.
+Warning: search coverage thin; no official bowl availability reports yet, so statuses are from previews.
