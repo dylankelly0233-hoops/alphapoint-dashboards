@@ -109,16 +109,20 @@ def _qb(sport, teams):
         else:
             out.append(f'{q["name"]} has made just one recent start for the {name}, so our line barely reflects the change.')
     if len(rows) == 2:
+        if not settled(rows[0][1]) and all(q.get('why') == 'wire' for _, q in rows):
+            out = ["Both teams have a new quarterback, and our line does not adjust for either one."]
         return ' '.join(out) + f' A quarterback change generally costs a team about {size}, but it varies by player, so use your own judgment.'
-    tail = ('the rest of the drop may be smaller, and some changes are upgrades' if settled(rows[0][1]) else 'it can be more or less depending on the player')
-    return out[0] + f' A quarterback change generally costs a team about {size}, but {tail}, so use your own judgment.'
+    return out[0] + f' A quarterback change generally costs a team about {size}, but it varies by player, so use your own judgment.'
 
 
 def settled(q):
     return q.get('why') != 'wire' and (q.get('starts') or 0) >= 2
 
 
-def _injuries(sport, gid, team, name, wire):
+_UNSURE = re.compile(r'questionable|doubtful|game-time|day-to-day|may (?:or may )?not play|uncertain|\bout\b', re.I)
+
+
+def _injuries(sport, gid, team, name, wire, notes_text=''):
     """('The Bills are about 0.6 points weaker with ... out', points) apart from a backup quarterback (_qb)."""
     pts, who = gr.injury_points(sport, gid, team, wire)
     q = gr.NFL_QB.get(team) or {} if sport == 'nfl' else {}
@@ -131,7 +135,18 @@ def _injuries(sport, gid, team, name, wire):
         # pts is only the part the line hasn't caught up with, not all he is worth
         out = (f'Our line does not fully account for {_list(names)} being out, so {_the(sport, name)} may be about {_pts(pts)} worse than it shows.'
                if names else '')
+    if out and sport in gr.LEAN:            # doubtful is not out yet
+        st = [str(x.get('status') or '').lower() for x in gr._pf(sport, team).get('out') or []]
+        if st and any('doubtful' in s for s in st):
+            out = out.replace(' being out,', ' being doubtful,' if all('doubtful' in s for s in st) else ' being out or doubtful,')
     back = gr._pf(sport, team).get('back') or [] if sport in gr.LEAN else []
+    # he may not play tonight (the feed or the notes say so): 'a game-time decision' and 'playing now' must not both show (2026-12-10)
+    clauses = re.split(r'(?<=[.;])\s+', str(notes_text or ''))
+    unsure = lambda x: bool(_UNSURE.search(str(x.get('status') or ''))) or any(x['player'].split()[-1] in c and _UNSURE.search(c) for c in clauses)
+    for x in [x for x in back if unsure(x) and x['pts'] >= 0.5][:2]:
+        out += (f' If {x["player"]} plays, the {name} may be about {_pts(x["pts"])} better than our line shows, because he missed some of the '
+                f'earlier games it is based on.')
+    back = [x for x in back if not unsure(x)]
     if sum(x['pts'] for x in back) >= 0.5:
         # 'back' = playing now but missed some of the games behind our line; he may have returned a while ago (Dylan, 2026-12-08)
         new = all(x.get('status') == 'new to the team' for x in back)
@@ -241,7 +256,8 @@ def block(sport, gid, ours, market, home, away, home_name, away_name, wire=None,
     sized = {k for k, n in teams if 'worse than it shows' in _injuries(sport, gid, k, n, wire) or _qb(sport, ((k, n),))}
     told, links = news(sport, gid, note, teams, sized)
     qb = [t for t in (_qb(sport, teams),) if t]
-    inj = [t for t in (_injuries(sport, gid, k, n, wire) for k, n in teams) if t]
+    said = ' '.join(told + [str((gr._tonight(sport, gid, k, n) or {}).get('text') or '') for k, n in teams if sport in gr.LEAN])
+    inj = [t for t in (_injuries(sport, gid, k, n, wire, said) for k, n in teams) if t]
     if sport == 'nhl':
         inj += [f'The {n} played yesterday, so their backup goalie is more likely to start.' for k, n in teams
                 if gr._pf(sport, k).get('played_yesterday') and gr._today_game(gid)
@@ -281,7 +297,7 @@ def block(sport, gid, ours, market, home, away, home_name, away_name, wire=None,
     if not (told or worth or swings or maybe or checked or newest(sport, gid, note, teams)):      # a line move alone is on the card's Line row
         return ''
     if not told and not note.get('verdict') and checked:
-        told = ['We checked both teams and found no big news.']
+        told = ['We found no other big news on either team.' if sport == 'nhl' else 'We checked both teams and found no big news.']
     new = newest(sport, gid, note, teams)
     goalies = [t for t in (gr.goalie_text(k, n, gr.team_note(sport, gid, k, n)) for k, n in teams) if t] if sport == 'nhl' and checked else []
     paras = [f'<b>{theme.esc(new[0])}:</b> {theme.esc(new[1])}' if new else '', live(line_text(sport, shown, market, home_name, away_name, probs, big)), ' '.join(live(t) for t in goalies), ' '.join(theme.esc(t) for t in told) + ' ' + ' '.join(live(t) for t in worth),

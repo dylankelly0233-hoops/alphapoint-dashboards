@@ -17,6 +17,7 @@ replace nfelo (100+ games, average miss no worse than nfelo's).
 """
 import json
 import os
+import re
 import sys
 
 import numpy as np
@@ -182,6 +183,10 @@ def qb_table(year, wire_items=None, asof=None):
         s = st.get(t, {})
         wire_on = any(x in BACKUP_STATUSES for x in qbs)
         auto_on = bool(s.get('auto')) and 'returning' not in qbs
+        # a 'new starter' item that names last game's starter is last week's news: he is not new any more (2026-12-10, CLE Sanders)
+        words = ' '.join(str(it.get('text') or '') for it in (wire_items or {}).get(t) or [] if str(it.get('tag', '')).upper() == 'QB')
+        if wire_on and auto_on and s.get('last') and re.search(re.escape(s['last'].split()[-1]) + r"[^.;]{0,30}\bstart", words):
+            wire_on = False
         out[t] = {'name': s.get('last'), 'regular': s.get('regular'), 'backup': wire_on or auto_on,
                   'why': 'wire' if wire_on else 'auto' if auto_on else None, 'wire': qbs[0] if qbs else None,
                   'streak': s.get('streak'), 'starts': s.get('starts'), 'points': round(pts, 1)}
