@@ -1185,13 +1185,13 @@ def add_strategies(page):
     with open(path, encoding='utf-8') as f:
         s = f.read()
     s = re.sub(r'<button data-page="strategies" role="tab">.*?</button>', '', s)
-    s = re.sub(r'<!--strategies-->.*?<!--/strategies-->', '', s, flags=re.S)
+    s = re.sub(r'<section class="page" id="strategies">.*?<i class="stratend" hidden></i></section>', '', s, flags=re.S)
     btn = re.search(r'<button data-page="featured" role="tab">.*?</button>', s)
     if not btn or s.count('</div></main>') != 1:
         raise ValueError('no place for the tab')
     body = league_strategies(page[:-5])
     s = s[:btn.end()] + '<button data-page="strategies" role="tab">Strategies</button>' + s[btn.end():]
-    s = s.replace('</div></main>', f'<!--strategies--><section class="page" id="strategies">{body}</section><!--/strategies--></div></main>')
+    s = s.replace('</div></main>', f'<section class="page" id="strategies">{body}<i class="stratend" hidden></i></section></div></main>')
     with open(path, 'w', encoding='utf-8') as f:
         f.write(s)
 

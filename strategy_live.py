@@ -48,12 +48,13 @@ def text(df, key, sport=None):
         return 'no finished games yet. Results show here as games finish.'
     d = pd.to_datetime(y['day'], utc=True).min().tz_convert('America/New_York')
     since = f'since {d:%b} {d.day}'
+    pct = f' ({100 * w / n:.0f}%)' if n >= 10 else ''
     few = ' That is too few games to judge.' if n < FEW else ''
     if key == 'watch':
-        return f'{since}, the line moved toward our number in {w} of the {n} games where it moved ({100 * w / n:.0f}%).{few}'
+        return f'{since}, the line moved toward our number in {w} of the {n} games where it moved{pct}.{few}'
     if key == 'teaser':
-        return f'{since}, {w} of {n} teaser legs won ({100 * w / n:.0f}%). It takes 72.4% per leg to break even at \u2212110.{few}'
-    return (f'{since}, {w} win{"" if w == 1 else "s"} and {n - w} loss{"" if n - w == 1 else "es"} ({100 * w / n:.0f}%). '
+        return f'{since}, {w} of {n} teaser legs won{pct}. It takes 72.4% per leg to break even at \u2212110.{few}'
+    return (f'{since}, {w} win{"" if w == 1 else "s"} and {n - w} loss{"" if n - w == 1 else "es"}{pct}. '
             f'It takes 52.4% to break even at \u2212110.{few}')
 
 
