@@ -143,7 +143,7 @@ def preview(d):
     elif news:
         moved = theme.spread_num(theme.round_half(abs(mkt - d['opened'])))
         bottom = (f'<b>Hold.</b> The line has moved {moved} points since it opened, which usually means news (an injury or '
-                  f'lineup change) that our ratings don\'t know about yet. Check the Injury Wire before trusting any edge.')
+                  f'lineup change) that our ratings don\'t know about yet. Check the Injury Wire.')
     elif d.get('lopsided'):
         bottom = ('<b>No lean.</b> In lopsided games like this the market has been more accurate than power ratings, so '
                   'our number is context, not a reason to bet.')

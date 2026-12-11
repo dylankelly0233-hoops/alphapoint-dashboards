@@ -359,10 +359,10 @@ def block(sport, gid, ours, market, home, away, home_name, away_name, wire=None,
     if not no_line and opened is not None and opened == opened and abs(market - opened) >= 1 and sport not in ('nhl', 'epl'):
         a, b = abs(shown - market), abs(shown - opened)
         if (opened - shown) * (market - shown) < 0 and min(a, b) >= 0.25:
-            way = ', past our number'                       # it crossed our line: not 'toward' (Dylan, 2026-12-11)
+            more.append(f'The line has moved {_pts(market - opened)} since we first saw it, past our number.')   # crossed our line (Dylan, 2026-12-11)
         else:
             way = '' if abs(a - b) < 0.25 else f' {"toward" if a < b else "away from"} our number'
-        more.append(f'The line has moved {_pts(market - opened)}{way} since we first saw it.')
+            more.append(f'The line has moved {_pts(market - opened)}{way} since we first saw it.')
     maybe = []
     for x in gr.if_out_game(sport, gid, home, away, ours, wire)[:2]:
         pos = gr.plain(f'{x["pos"]} X')[:-1] if x.get('pos') else ''
