@@ -1,6 +1,5 @@
-Date: 2026-12-10 17:38
+Date: 2026-12-11 10:50
 Status: pushed
-Week 14; inputs built 2026-12-10 17:22 ET. Full run (previous wire was 7 hours old), evening mode; Thursday practice news added for NO (Shough DNP twice, Rattler likely), MIA (Willis limited again), DET (Gibbs 2nd DNP, Sewell ~6 wks), WAS (Daniels full), CIN (Burrow/Higgins full), NYG (Skattebo limited), KC OL returning.
-Injury Wire: 35 items; movers: NO Shough, MIA Willis, DET Gibbs/Sewell, WAS Daniels, NE Maye out; added LA Garrett and LV Crosby (Wednesday news).
-Research Assistant: 28 teams stamped; 15 Week 14 games re-checked, 6 stories updated; Week 15 flagged games not re-researched (reports not out yet). Gap games unchanged: partly/unexplained verdicts kept.
-Warnings: Thursday report only partly separable by day on NFL.com; Steelers/Jaguars (Monday) report not out yet.
+Week 14 (also week 15 gaps); inputs built 2026-12-11 10:21 ET. Full run; Friday official reports not yet out, so updated from Thursday's.
+Injury Wire: 36 items; movers NO (Shough unlikely, Kamara back), MIA (Willis maybe), SEA (Nelson downgraded to DNP).
+Research Assistant: 32 teams with rating-watch items (some empty); 12 gap games (0 explained, 5 partly, 7 unexplained); added 7 week-15 gap games.
