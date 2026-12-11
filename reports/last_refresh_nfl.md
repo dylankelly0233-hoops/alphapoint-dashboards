@@ -1,5 +1,6 @@
-Date: 2026-12-11 10:50
+Date: 2026-12-11 17:37
 Status: pushed
-Week 14 (also week 15 gaps); inputs built 2026-12-11 10:21 ET. Full run; Friday official reports not yet out, so updated from Thursday's.
-Injury Wire: 36 items; movers NO (Shough unlikely, Kamara back), MIA (Willis maybe), SEA (Nelson downgraded to DNP).
-Research Assistant: 32 teams with rating-watch items (some empty); 12 gap games (0 explained, 5 partly, 7 unexplained); added 7 week-15 gap games.
+Week 14 (also week 15 gaps); inputs built 2026-12-11 17:21 ET. Evening run after Friday reports, full run (morning run was 7h old).
+Injury Wire: movers NO (Shough out), MIA (Willis questionable), DET (Gibbs questionable, Sewell out), WAS (Daniels full), TB (Winfield, Skule out).
+Research Assistant: updated 5 games from Friday reports (NO-CAR, CHI-MIA, TEN-DET, HOU-WAS, TB-BAL); other games and week-15 notes carried from 10:37 AM, not re-checked.
+Warnings: Friday reports for NE, BAL, NYG-SEA etc. not re-checked; Ravens Friday status not confirmed.
