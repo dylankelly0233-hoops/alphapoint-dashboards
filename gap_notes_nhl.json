@@ -1,6 +1,6 @@
 {
  "sport": "nhl",
- "generated": "2026-12-11T14:20:15-05:00",
+ "generated": "2026-12-11T18:05:34-05:00",
  "teams": {
   "NSH": {
    "checked": "2026-12-10T19:25:00-05:00",
@@ -157,7 +157,7 @@
    "goalie_status": "expected"
   },
   "NYI": {
-   "checked": "2026-12-11T14:20:15-05:00",
+   "checked": "2026-12-11T18:05:34-05:00",
    "tonight": {
     "gid": "20261211_NYI_CAR",
     "text": "Semyon Varlamov is confirmed in goal a night after Ilya Sorokin played. Ryan Pulock is out.",
@@ -290,10 +290,10 @@
    "watch": []
   },
   "CAR": {
-   "checked": "2026-12-11T14:20:15-05:00",
+   "checked": "2026-12-11T18:05:34-05:00",
    "tonight": {
     "gid": "20261211_NYI_CAR",
-    "text": "Brandon Bussi is likely in goal. Nikolaj Ehlers is day-to-day.",
+    "text": "Brandon Bussi is likely in goal. Nikolaj Ehlers is out with a lower-body injury.",
     "source": "Daily Faceoff / CBS Sports NHL injuries",
     "url": "https://www.dailyfaceoff.com/starting-goalies",
     "date": "2026-12-11"
@@ -301,10 +301,10 @@
    "watch": [],
    "goalie": "Brandon Bussi",
    "goalie_status": "expected",
-   "injuries": "Nikolaj Ehlers is day-to-day with a lower-body injury."
+   "injuries": "Nikolaj Ehlers is out with a lower-body injury (expected to miss until at least Dec 13)."
   },
   "CGY": {
-   "checked": "2026-12-11T14:20:15-05:00",
+   "checked": "2026-12-11T18:05:34-05:00",
    "tonight": {
     "gid": "20261211_CGY_PHI",
     "text": "Devin Cooley is confirmed in goal a night after Dustin Wolf played.",
@@ -315,7 +315,7 @@
    "watch": [],
    "goalie": "Devin Cooley",
    "goalie_status": "confirmed",
-   "injuries": "Brennan Othmann and Jonathan Huberdeau are out."
+   "injuries": "Brennan Othmann, Jonathan Huberdeau and Kevin Bahl are out."
   },
   "FLA": {
    "checked": "2026-12-10T15:21:20-05:00",
@@ -346,7 +346,7 @@
    "watch": []
   },
   "PHI": {
-   "checked": "2026-12-11T14:20:15-05:00",
+   "checked": "2026-12-11T18:05:34-05:00",
    "tonight": {
     "gid": "20261211_CGY_PHI",
     "text": "Joseph Woll is confirmed in goal; Dan Vladar is out. Porter Martone is day-to-day with an illness.",
@@ -589,10 +589,10 @@
    ]
   },
   "20261211_NYI_CAR": {
-   "checked": "2026-12-11T14:20:15-05:00",
+   "checked": "2026-12-11T18:05:34-05:00",
    "verdict": "explained",
    "why": "The Islanders play a second game in two nights with backup goalie Semyon Varlamov, while Carolina is rested.",
-   "story": "Islanders goalie Ilya Sorokin played Thursday, so backup Semyon Varlamov is confirmed in goal against rested Carolina. That hurts New York. Ryan Pulock was also added to the Islanders' injury list this week. Carolina's Brandon Bussi is likely in goal, with Nikolaj Ehlers day-to-day.",
+   "story": "Islanders goalie Ilya Sorokin played Thursday, so backup Semyon Varlamov is confirmed in goal against rested Carolina. That hurts New York. Defenseman Ryan Pulock is also out for the Islanders. Carolina's Brandon Bussi is likely in goal, and Nikolaj Ehlers is out.",
    "basis": "reported",
    "numbers": {
     "gap_left": 0.1
@@ -612,6 +612,36 @@
    "reasons": [
     {
      "text": "Backup Semyon Varlamov starts for the Islanders on the second night of back-to-back games, and our line does not count tired legs.",
+     "source": "Daily Faceoff",
+     "url": "https://www.dailyfaceoff.com/starting-goalies",
+     "date": "2026-12-11"
+    }
+   ]
+  },
+  "20261211_CGY_PHI": {
+   "checked": "2026-12-11T18:05:34-05:00",
+   "verdict": "partly",
+   "basis": "reported",
+   "why": "The Flames play a second game in two nights with backup goalie Devin Cooley, which our line does not count.",
+   "story": "Flames goalie Dustin Wolf played Thursday, so backup Devin Cooley is confirmed in goal for the second night in a row, which hurts Calgary. Flyers goalie Joseph Woll is confirmed, with Dan Vladar out. Calgary also has Brennan Othmann and Jonathan Huberdeau out.",
+   "numbers": {
+    "gap_left": 0.2
+   },
+   "sources": [
+    {
+     "source": "Daily Faceoff starting goalies",
+     "url": "https://www.dailyfaceoff.com/starting-goalies",
+     "date": "2026-12-11"
+    },
+    {
+     "source": "CBS Sports NHL injuries",
+     "url": "https://www.cbssports.com/nhl/injuries/",
+     "date": "2026-12-11"
+    }
+   ],
+   "reasons": [
+    {
+     "text": "Calgary played Thursday at the Islanders and starts backup Devin Cooley tonight; our line does not count tired legs.",
      "source": "Daily Faceoff",
      "url": "https://www.dailyfaceoff.com/starting-goalies",
      "date": "2026-12-11"

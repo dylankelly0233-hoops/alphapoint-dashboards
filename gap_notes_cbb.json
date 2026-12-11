@@ -1,18 +1,10 @@
 {
  "sport": "cbb",
- "generated": "2026-12-11T16:46:27-05:00",
+ "generated": "2026-12-11T18:05:34-05:00",
  "teams": {
   "Dayton": {
-   "checked": "2026-12-08T22:45:00-05:00",
+   "checked": "2026-12-11T18:05:34-05:00",
    "watch": [
-    {
-     "direction": "too_high",
-     "since": "2026-11-20",
-     "text": "Starting PG Landen Joseph (ankle, hurt Nov. 20 vs Utah) sat out the Nov. 22 loss to Northwestern; his status for Memphis is unknown.",
-     "source": "Substack preview",
-     "url": "https://roaclear.substack.com/p/what-to-expect-when-no-24-memphis-5f4",
-     "date": "2026-11-28"
-    },
     {
      "direction": "too_low",
      "since": "2026-11-20",
@@ -40,7 +32,7 @@
      "date": "2026-11-17"
     }
    ],
-   "checked": "2026-12-05T14:25:00-05:00"
+   "checked": "2026-12-11T18:05:34-05:00"
   },
   "North Carolina": {
    "checked": "2026-12-06T13:30:00-05:00",
@@ -64,8 +56,17 @@
    ]
   },
   "Tennessee": {
-   "checked": "2026-12-11T11:41:31-05:00",
-   "watch": []
+   "checked": "2026-12-11T18:05:34-05:00",
+   "watch": [
+    {
+     "direction": "unclear",
+     "since": "2026-12-11",
+     "text": "Ralph Scott is out with a knee injury for the Purdue game, according to a game preview; no official report was found.",
+     "source": "Pick Dawgz",
+     "url": "https://pickdawgz.com/college-basketball-picks/tennessee-vs-purdue-prediction-12-11-2026-todays-college-basketball-picks/",
+     "date": "2026-12-11"
+    }
+   ]
   },
   "Oregon State": {
    "checked": "2026-12-05T16:50:00-05:00",
@@ -88,8 +89,17 @@
    "watch": []
   },
   "Michigan": {
-   "watch": [],
-   "checked": "2026-12-09T16:58:00-05:00"
+   "watch": [
+    {
+     "direction": "too_high",
+     "since": "2026-12-05",
+     "text": "Starting center Moustapha Thiam (ankle, hurt Dec. 5 against Louisville) missed the 83-73 loss at Rutgers on Dec. 9. His status for Northwestern is not announced.",
+     "source": "Yahoo Sports",
+     "url": "https://sports.yahoo.com/mens-college-basketball/articles/michigan-center-moustapha-thiam-ruled-223654631.html",
+     "date": "2026-12-09"
+    }
+   ],
+   "checked": "2026-12-11T18:05:34-05:00"
   },
   "Creighton": {
    "watch": [],
@@ -192,7 +202,7 @@
   },
   "Nevada": {
    "watch": [],
-   "checked": "2026-12-09T11:41:30-05:00"
+   "checked": "2026-12-11T18:05:34-05:00"
   },
   "San Francisco": {
    "watch": [],
@@ -266,7 +276,7 @@
   },
   "Colorado": {
    "watch": [],
-   "checked": "2026-12-05T16:50:00-05:00"
+   "checked": "2026-12-11T18:05:34-05:00"
   },
   "Stanford": {
    "checked": "2026-12-02T19:19:46-05:00",
@@ -281,7 +291,7 @@
    "checked": "2026-11-24T15:50:00-05:00"
   },
   "Wyoming": {
-   "checked": "2026-12-11T06:20:16-05:00",
+   "checked": "2026-12-11T18:05:34-05:00",
    "watch": []
   },
   "Oklahoma": {
@@ -319,7 +329,7 @@
   },
   "Purdue": {
    "watch": [],
-   "checked": "2026-12-11T11:41:31-05:00"
+   "checked": "2026-12-11T18:05:34-05:00"
   },
   "Illinois State": {
    "watch": [],
@@ -372,21 +382,21 @@
    "checked": "2026-12-05T11:20:27-05:00"
   },
   "Clemson": {
-   "checked": "2026-12-01T17:19:58-05:00",
+   "checked": "2026-12-11T18:05:34-05:00",
+   "watch": []
+  },
+  "Colorado State": {
    "watch": [
     {
      "direction": "unclear",
-     "since": "2026-11-25",
-     "text": "Starter Liutauras Lelevicius (30.0 mpg, lower leg) missed the Nov. 25 loss to Colorado State; no update for Auburn. If he plays, that loss understates Clemson; if not, the rating is a bit high.",
-     "source": "Action Network",
-     "url": "https://www.actionnetwork.com/ncaab/auburn-tigers-vs-clemson-tigers-prediction-pick-odds-college-basketball-tuesday-december-1",
-     "date": "2026-12-01"
+     "since": "2026-12-11",
+     "text": "Forward Jaden Ghoreishi is questionable (may or may not play) with an undisclosed injury, according to one injury listing; another site lists him out.",
+     "source": "Athlon Sports",
+     "url": "https://athlonsports.com/college-basketball/wyoming-cowboys-at-colorado-state-rams-ncaab-prediction-picks-odds-dec11-2026",
+     "date": "2026-12-11"
     }
-   ]
-  },
-  "Colorado State": {
-   "watch": [],
-   "checked": "2026-12-11T06:20:16-05:00"
+   ],
+   "checked": "2026-12-11T18:05:34-05:00"
   },
   "Duke": {
    "checked": "2026-12-08T19:19:44-05:00",
@@ -423,8 +433,17 @@
    ]
   },
   "Grand Canyon": {
-   "watch": [],
-   "checked": "2026-12-05T16:50:00-05:00"
+   "watch": [
+    {
+     "direction": "too_high",
+     "since": "2026-12-01",
+     "text": "Starting guard Makaih Williams (11.1 points a game) and forward Omaha Biliew have been out in recent games; their status for Memphis is not confirmed.",
+     "source": "Grand Canyon Athletics (preview)",
+     "url": "https://gculopes.com/news/2026/12/10/mens-basketball-grand-canyon-lopes-memphis-tigers-preview",
+     "date": "2026-12-10"
+    }
+   ],
+   "checked": "2026-12-11T18:05:34-05:00"
   },
   "High Point": {
    "watch": [],
@@ -456,23 +475,23 @@
    "checked": "2026-12-05T12:19:52-05:00"
   },
   "Memphis": {
-   "checked": "2026-12-05T11:20:27-05:00",
+   "checked": "2026-12-11T18:05:34-05:00",
    "watch": [
     {
      "direction": "too_low",
-     "since": "2026-11-27",
-     "text": "Nemanja Popovic debuted Nov. 27 vs Wake Forest (17 min, 9 pts) after an NCAA-mandated six-game withholding; our ratings were built without him.",
-     "source": "Substack preview",
-     "url": "https://roaclear.substack.com/p/what-to-expect-when-no-24-memphis-5f4",
-     "date": "2026-11-28"
+     "since": "2026-11-29",
+     "text": "Guard Luke Almodovar (about 15 points a game, knee) missed the Dec. 2 Jackson State game, returned at Baylor on Dec. 5 and scored 18. One injury listing still has him questionable for Grand Canyon.",
+     "source": "Grand Canyon Athletics (preview)",
+     "url": "https://gculopes.com/news/2026/12/10/mens-basketball-grand-canyon-lopes-memphis-tigers-preview",
+     "date": "2026-12-10"
     },
     {
-     "direction": "too_low",
-     "since": "2026-11-29",
-     "text": "Guard Luke Almodovar (15 points a game) left the Nov. 29 Dayton loss early and sat out Dec. 2; Dec. 4 previews expect him back at Baylor, but no official report was found. Our rating fell after the Dayton loss that he missed most of.",
-     "source": "Sports Radio Harrisburg (AP preview)",
-     "url": "https://www.sportsradioharrisburg.com/2026/12/04/memphis-visits-baylor-in-clash-of-tourney-tested-teams/",
-     "date": "2026-12-04"
+     "direction": "too_high",
+     "since": "2026-11-27",
+     "text": "Center Nemanja Popovic has an Achilles injury and his status for Grand Canyon is unknown; backup big man Maxim Logue is questionable with a concussion.",
+     "source": "Grand Canyon Athletics (preview)",
+     "url": "https://gculopes.com/news/2026/12/10/mens-basketball-grand-canyon-lopes-memphis-tigers-preview",
+     "date": "2026-12-10"
     }
    ]
   },
@@ -548,7 +567,7 @@
   },
   "Santa Clara": {
    "watch": [],
-   "checked": "2026-12-05T16:50:00-05:00"
+   "checked": "2026-12-11T18:05:34-05:00"
   },
   "South Carolina": {
    "watch": [],
@@ -563,13 +582,13 @@
     {
      "direction": "too_low",
      "since": "2026-11-09",
-     "text": "Forward Cade Phillips (18 minutes a game, the team's top shot-blocker) has missed about three weeks with an MCL injury and is expected back tonight on limited minutes per coach Bucky McMillan (some trackers still list him questionable); our rating was built mostly without him.",
-     "source": "Aggies Wire (Yahoo Sports)",
-     "url": "https://sports.yahoo.com/mens-college-basketball/articles/texas-m-f-cade-phillips-101700375.html",
-     "date": "2026-12-01"
+     "text": "Forward Cade Phillips (right knee, hurt Nov. 9) missed about three weeks and returned Dec. 2 against Stanford, playing 19 minutes with four blocks; most of our rating was built without him.",
+     "source": "KBTX",
+     "url": "https://www.kbtx.com/2026/12/03/game-rundown-texas-am-mens-hoops-survives-stanford-secacc-challenge/",
+     "date": "2026-12-03"
     }
    ],
-   "checked": "2026-12-02T19:19:46-05:00"
+   "checked": "2026-12-11T18:05:34-05:00"
   },
   "USC": {
    "watch": [],
@@ -767,7 +786,7 @@
   },
   "Murray State": {
    "watch": [],
-   "checked": "2026-12-06T15:04:25-05:00"
+   "checked": "2026-12-11T18:05:34-05:00"
   },
   "Washington State": {
    "watch": [],
@@ -867,15 +886,15 @@
    "checked": "2026-12-06T17:03:01-05:00"
   },
   "Rutgers": {
-   "checked": "2026-12-09T16:58:00-05:00",
+   "checked": "2026-12-11T18:05:34-05:00",
    "watch": [
     {
-     "direction": "too_high",
+     "direction": "unclear",
      "since": "2026-12-04",
-     "text": "Starting center Christian Gurdak (25.1 minutes a game, team's top scorer and rebounder) broke his nose in practice Dec. 4; he plans to play in a mask, and as of Dec. 9 his status is still game by game.",
-     "source": "Yahoo Sports",
-     "url": "https://sports.yahoo.com/mens-college-basketball/articles/rutgers-hoops-could-down-key-162917024.html",
-     "date": "2026-12-05"
+     "text": "Starting center Christian Gurdak (broken nose, hurt in practice Dec. 4) missed the 83-73 win over Michigan on Dec. 9. He is expected back for Seton Hall, but the team's trainer and doctor make the call.",
+     "source": "Rutgers Athletics / Yahoo Sports",
+     "url": "https://sports.yahoo.com/mens-college-basketball/articles/rutgers-basketball-makes-statement-stifling-014735400.html",
+     "date": "2026-12-10"
     }
    ]
   },
@@ -934,7 +953,7 @@
    "checked": "2026-12-02T18:15:00-05:00"
   },
   "California": {
-   "checked": "2026-12-10T20:19:51-05:00",
+   "checked": "2026-12-11T18:05:34-05:00",
    "watch": [
     {
      "direction": "too_low",
@@ -943,14 +962,6 @@
      "source": "Cal Athletics",
      "url": "https://calbears.com/news/2026/11/30/mens-basketball-cal-visits-utah-in-wednesday-road-test",
      "date": "2026-11-30"
-    },
-    {
-     "direction": "too_high",
-     "since": "2026-12-02",
-     "text": "Leading scorer Nojus Indrusaitis missed the Dec. 2 Utah game with a lower-body injury, then played 32 minutes against Vanderbilt on Dec. 6. No update on his health since; he is a watch for tonight.",
-     "source": "SI.com",
-     "url": "https://www.si.com/college/cal/basketball/cal-hangs-with-vanderbilt-before-nation-s-12th-ranked-team-pulls-away-01m96837m9z5",
-     "date": "2026-12-06"
     }
    ]
   },
@@ -1042,7 +1053,7 @@
   },
   "Seton Hall": {
    "watch": [],
-   "checked": "2026-12-04T00:20:26-05:00"
+   "checked": "2026-12-11T18:05:34-05:00"
   },
   "Florida A&M": {
    "watch": [],
@@ -1189,6 +1200,14 @@
   },
   "Montana State": {
    "checked": "2026-12-11T10:20:03-05:00",
+   "watch": []
+  },
+  "Central Arkansas": {
+   "checked": "2026-12-11T18:05:34-05:00",
+   "watch": []
+  },
+  "Sam Houston": {
+   "checked": "2026-12-11T18:05:34-05:00",
    "watch": []
   }
  },
@@ -3248,7 +3267,9 @@
     "Colorado State": "Nothing found: no injury or lineup news turned up for Colorado State; the 60-75 loss at Colorado on Dec. 5 and the narrow 88-85 win over Queens on Dec. 8 moved the market on the Rams without a clear reason.",
     "Wyoming": "Nothing found: no Wyoming injury news; a narrow 65-62 home win over San Diego on Dec. 5 moved the market on the Cowboys without a clear reason."
    },
-   "checked": "2026-12-11T06:20:16-05:00"
+   "checked": "2026-12-11T18:05:34-05:00",
+   "basis": "unclear",
+   "story": "Colorado State forward Jaden Ghoreishi is questionable (may or may not play) with an undisclosed injury, according to one listing, while another lists him out. That would hurt the Rams. Wyoming has no confirmed injuries. No official report was found."
   },
   "401925883": {
    "swings": {
@@ -3320,15 +3341,77 @@
    "checked": "2026-12-11T11:41:31-05:00"
   },
   "401906856": {
-   "basis": "unclear",
-   "story": "Injury news is thin for Tennessee at Purdue. One tracker lists Tennessee forward C. Fermin as questionable with a knee issue, and Purdue has no injuries listed. Neither is confirmed by an official report.",
-   "checked": "2026-12-11T11:41:31-05:00"
+   "basis": "reported",
+   "story": "Tennessee will be without Ralph Scott because of a knee injury, according to a game preview, which hurts the Volunteers. Purdue has no players on its injury report. No official report was found for this game.",
+   "checked": "2026-12-11T18:05:34-05:00",
+   "update": {
+    "text": "Tennessee's Ralph Scott is out with a knee injury, per a game preview.",
+    "at": "2026-12-11T18:05:34-05:00"
+   }
   },
   "401909559": {
    "swings": {
     "George Washington": "Nothing found: no injury news for George Washington; its rating rose 1.2 points after wins over Long Island University (88-57) and American (88-67)."
    },
    "checked": "2026-12-11T16:20:00-05:00"
+  },
+  "401911402": {
+   "basis": "unclear",
+   "story": "Memphis guard Luke Almodovar is back from a knee injury after sitting out one game, which helps the Tigers, though one listing still has him questionable (may or may not play). Memphis center Nemanja Popovic has an Achilles injury and his status is unknown. Grand Canyon has been without starting guard Makaih Williams in recent games.",
+   "checked": "2026-12-11T18:05:34-05:00"
+  },
+  "401921889": {
+   "basis": "reported",
+   "story": "Michigan starting center Moustapha Thiam rolled his ankle against Louisville on Dec. 5 and missed the loss at Rutgers on Dec. 9. His status for Northwestern is not announced, and without him Michigan is weaker. Northwestern has no new injury news.",
+   "swings": {
+    "Northwestern": "Our Northwestern rating fell 1.9 points after the 34-point loss at BYU on Dec. 5; no new Northwestern injury news was found."
+   },
+   "checked": "2026-12-11T18:05:34-05:00"
+  },
+  "401920891": {
+   "basis": "reported",
+   "story": "Rutgers starting center Christian Gurdak broke his nose in practice on Dec. 4 and missed the win over Michigan on Dec. 9. He is expected back for Seton Hall, but the team's medical staff makes the final call. If he sits, that hurts Rutgers. Seton Hall has no injury news.",
+   "swings": {
+    "Seton Hall": "Nothing found: no Seton Hall injury news; the 70-33 win over NJIT on Dec. 8 moved the market on the Pirates without a clear reason."
+   },
+   "checked": "2026-12-11T18:05:34-05:00"
+  },
+  "401909766": {
+   "swings": {
+    "Central Arkansas": "Nothing found: the only injury news is guard Iaroslav Niagu listed as sidelined; a 77-38 loss at Houston on Dec. 3 and a 117-52 win over Kansas Christian on Dec. 5 moved the market on the Bears."
+   },
+   "checked": "2026-12-11T18:05:34-05:00"
+  },
+  "401911462": {
+   "swings": {
+    "Sam Houston": "Nothing found: no Sam Houston injury news; the 79-71 loss at Rice on Dec. 5 and the 77-64 win at Denver on Dec. 9 moved the market on the Bearkats without a clear reason."
+   },
+   "checked": "2026-12-11T18:05:34-05:00"
+  },
+  "401917570": {
+   "verdict": "unexplained",
+   "basis": "unclear",
+   "why": "No injury or lineup news explains why the market makes Murray State a clear favorite. The game is played in Las Vegas.",
+   "story": "Neither Murray State nor Santa Clara has a reported injury, so the news does not show why the market is so much higher on Murray State. The game is in Las Vegas, not at Murray State. Murray State won at Georgia Tech on Dec. 6, and Santa Clara lost at Grand Canyon the same day.",
+   "numbers": {
+    "gap_left": 4.0
+   },
+   "sources": [
+    {
+     "source": "Murray State Athletics",
+     "url": "https://goracers.com/news/2026/12/11/mens-basketball-racers-set-for-meeting-with-santa-clara-in-las-vegas",
+     "date": "2026-12-11"
+    }
+   ],
+   "reasons": [
+    {
+     "text": "No injury news turned up for either team; the game is listed in Las Vegas.",
+     "source": "Murray State Athletics",
+     "url": "https://goracers.com/news/2026/12/11/mens-basketball-racers-set-for-meeting-with-santa-clara-in-las-vegas",
+     "date": "2026-12-11"
+    }
+   ],
+   "checked": "2026-12-11T18:05:34-05:00"
   }
  }
 }
