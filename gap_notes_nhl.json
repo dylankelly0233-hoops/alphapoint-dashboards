@@ -1,6 +1,6 @@
 {
  "sport": "nhl",
- "generated": "2026-12-10T19:25:00-05:00",
+ "generated": "2026-12-11T14:20:15-05:00",
  "teams": {
   "NSH": {
    "checked": "2026-12-10T19:25:00-05:00",
@@ -157,18 +157,19 @@
    "goalie_status": "expected"
   },
   "NYI": {
-   "checked": "2026-12-10T15:21:20-05:00",
+   "checked": "2026-12-11T14:20:15-05:00",
    "tonight": {
-    "gid": "20261210_CGY_NYI",
-    "text": "Ilya Sorokin is confirmed in goal.",
-    "source": "Daily Faceoff starting goalies",
+    "gid": "20261211_NYI_CAR",
+    "text": "Semyon Varlamov is confirmed in goal a night after Ilya Sorokin played. Ryan Pulock is out.",
+    "source": "Daily Faceoff / CBS Sports NHL injuries",
     "url": "https://www.dailyfaceoff.com/starting-goalies",
-    "date": "2026-12-10"
+    "date": "2026-12-11",
+    "new": "Ryan Pulock (shoulder) was added to the injury list Dec 10."
    },
-   "injuries": "Ryan Pulock, Anthony Duclair and Alexander Romanov are out.",
    "watch": [],
-   "goalie": "Ilya Sorokin",
-   "goalie_status": "confirmed"
+   "goalie": "Semyon Varlamov",
+   "goalie_status": "confirmed",
+   "injuries": "Ryan Pulock (since Dec 10), Anthony Duclair, Kyle Palmieri and Alexander Romanov are out."
   },
   "CBJ": {
    "checked": "2026-12-10T15:21:20-05:00",
@@ -223,18 +224,18 @@
    "injuries": "Jesper Bratt, Cody Glass, Evan Rodrigues, Brett Pesce, Amadeus Lombardi, Johnathan Kovacevic and Anthony Mantha are out."
   },
   "NYR": {
-   "checked": "2026-12-08T18:20:29-05:00",
+   "checked": "2026-12-11T14:20:15-05:00",
    "tonight": {
-    "gid": "20261208_NYR_CAR",
-    "text": "Dylan Garand is expected in goal with Igor Shesterkin out; Eeli Tolvanen and Alberts Smits are out, and Mika Zibanejad misses the game for personal reasons.",
-    "source": "Yahoo Sports",
-    "url": "https://sports.yahoo.com/nhl/articles/hurricanes-look-extend-division-lead-200000666.html",
-    "date": "2026-12-08"
+    "gid": "20261211_NYR_DET",
+    "text": "Joonas Korpisalo is likely in goal with Igor Shesterkin out.",
+    "source": "Daily Faceoff / CBS Sports NHL injuries",
+    "url": "https://www.dailyfaceoff.com/starting-goalies",
+    "date": "2026-12-11"
    },
    "watch": [],
-   "goalie": "Dylan Garand",
+   "goalie": "Joonas Korpisalo",
    "goalie_status": "expected",
-   "injuries": "Igor Shesterkin, Eeli Tolvanen (since Dec 7) and Alberts Smits are out; Mika Zibanejad is out for personal reasons."
+   "injuries": "Igor Shesterkin, Eeli Tolvanen, Alberts Smits, Oliver Bjorkstrand and Pavel Dorofeyev are out."
   },
   "WSH": {
    "checked": "2026-12-10T15:21:20-05:00",
@@ -289,32 +290,32 @@
    "watch": []
   },
   "CAR": {
-   "checked": "2026-12-08T18:20:29-05:00",
+   "checked": "2026-12-11T14:20:15-05:00",
    "tonight": {
-    "gid": "20261208_NYR_CAR",
-    "text": "Pyotr Kochetkov is expected in goal. Nikolaj Ehlers is out; Andrei Svechnikov may return.",
-    "source": "Yahoo Sports",
-    "url": "https://sports.yahoo.com/nhl/articles/hurricanes-look-extend-division-lead-200000666.html",
-    "date": "2026-12-08"
+    "gid": "20261211_NYI_CAR",
+    "text": "Brandon Bussi is likely in goal. Nikolaj Ehlers is day-to-day.",
+    "source": "Daily Faceoff / CBS Sports NHL injuries",
+    "url": "https://www.dailyfaceoff.com/starting-goalies",
+    "date": "2026-12-11"
    },
    "watch": [],
-   "goalie": "Pyotr Kochetkov",
+   "goalie": "Brandon Bussi",
    "goalie_status": "expected",
-   "injuries": "Nikolaj Ehlers is out; Andrei Svechnikov is questionable (may or may not play)."
+   "injuries": "Nikolaj Ehlers is day-to-day with a lower-body injury."
   },
   "CGY": {
-   "checked": "2026-12-10T15:21:20-05:00",
+   "checked": "2026-12-11T14:20:15-05:00",
    "tonight": {
-    "gid": "20261210_CGY_NYI",
-    "text": "Dustin Wolf is confirmed in goal.",
-    "source": "Daily Faceoff starting goalies",
+    "gid": "20261211_CGY_PHI",
+    "text": "Devin Cooley is confirmed in goal a night after Dustin Wolf played.",
+    "source": "Daily Faceoff / CBS Sports NHL injuries",
     "url": "https://www.dailyfaceoff.com/starting-goalies",
-    "date": "2026-12-10"
+    "date": "2026-12-11"
    },
-   "goalie": "Dustin Wolf",
+   "watch": [],
+   "goalie": "Devin Cooley",
    "goalie_status": "confirmed",
-   "injuries": "Brennan Othmann and Jonathan Huberdeau are out.",
-   "watch": []
+   "injuries": "Brennan Othmann and Jonathan Huberdeau are out."
   },
   "FLA": {
    "checked": "2026-12-10T15:21:20-05:00",
@@ -345,18 +346,18 @@
    "watch": []
   },
   "PHI": {
-   "checked": "2026-12-08T14:20:14-05:00",
+   "checked": "2026-12-11T14:20:15-05:00",
    "tonight": {
-    "gid": "20261208_PHI_WPG",
-    "text": "Joseph Woll starts in goal with Dan Vladar out.",
+    "gid": "20261211_CGY_PHI",
+    "text": "Joseph Woll is confirmed in goal; Dan Vladar is out. Porter Martone is day-to-day with an illness.",
     "source": "Daily Faceoff / CBS Sports NHL injuries",
     "url": "https://www.dailyfaceoff.com/starting-goalies",
-    "date": "2026-12-08"
+    "date": "2026-12-11"
    },
+   "watch": [],
    "goalie": "Joseph Woll",
    "goalie_status": "confirmed",
-   "injuries": "Dan Vladar and Nikita Grebenkin are out; Noel Acciari is day-to-day.",
-   "watch": []
+   "injuries": "Dan Vladar and Nikita Grebenkin are out; Porter Martone is day-to-day."
   },
   "PIT": {
    "checked": "2026-12-10T15:21:20-05:00",
@@ -373,18 +374,18 @@
    "watch": []
   },
   "SJ": {
-   "checked": "2026-12-09T14:21:49-05:00",
+   "checked": "2026-12-11T14:20:15-05:00",
    "tonight": {
-    "gid": "20261209_SJ_LA",
-    "text": "Alex Nedeljkovic is expected in goal. Mason Marchment is day-to-day.",
+    "gid": "20261211_LA_SJ",
+    "text": "Alex Nedeljkovic is likely in goal. Igor Chernyshov is out.",
     "source": "Daily Faceoff / CBS Sports NHL injuries",
     "url": "https://www.dailyfaceoff.com/starting-goalies",
-    "date": "2026-12-09"
+    "date": "2026-12-11"
    },
+   "watch": [],
    "goalie": "Alex Nedeljkovic",
    "goalie_status": "expected",
-   "injuries": "Igor Chernyshov is out; Mason Marchment is day-to-day.",
-   "watch": []
+   "injuries": "Igor Chernyshov and Kyle Keyser are out."
   },
   "VGK": {
    "checked": "2026-12-10T15:21:20-05:00",
@@ -401,13 +402,13 @@
    "watch": []
   },
   "DET": {
-   "checked": "2026-12-09T14:21:49-05:00",
+   "checked": "2026-12-11T14:20:15-05:00",
    "tonight": {
-    "gid": "20261209_DET_NJ",
-    "text": "Daniil Tarasov is confirmed in goal; Sam Montembeault is out. Mason Appleton is also out.",
+    "gid": "20261211_NYR_DET",
+    "text": "Daniil Tarasov is confirmed in goal; Sam Montembeault is out. Mason Appleton and Michael Rasmussen are also out.",
     "source": "Daily Faceoff / CBS Sports NHL injuries",
     "url": "https://www.dailyfaceoff.com/starting-goalies",
-    "date": "2026-12-09"
+    "date": "2026-12-11"
    },
    "watch": [],
    "goalie": "Daniil Tarasov",
@@ -443,13 +444,13 @@
    "injuries": "Christopher Tanev, Miles Wood, Max Domi, Gavin McKenna, Marshall Rifai and Cole McWard are out; Oliver Ekman-Larsson is day-to-day."
   },
   "LA": {
-   "checked": "2026-12-09T14:21:49-05:00",
+   "checked": "2026-12-11T14:20:15-05:00",
    "tonight": {
-    "gid": "20261209_SJ_LA",
-    "text": "Darcy Kuemper is likely in goal. Erik Gustafsson is out.",
+    "gid": "20261211_LA_SJ",
+    "text": "Darcy Kuemper is the expected starter but is not yet confirmed. Erik Gustafsson is out.",
     "source": "Daily Faceoff / CBS Sports NHL injuries",
     "url": "https://www.dailyfaceoff.com/starting-goalies",
-    "date": "2026-12-09"
+    "date": "2026-12-11"
    },
    "watch": [],
    "goalie": "Darcy Kuemper",
@@ -584,6 +585,36 @@
      "source": "CBS Sports NHL injuries",
      "url": "https://www.cbssports.com/nhl/injuries/",
      "date": "2026-12-10"
+    }
+   ]
+  },
+  "20261211_NYI_CAR": {
+   "checked": "2026-12-11T14:20:15-05:00",
+   "verdict": "explained",
+   "why": "The Islanders play a second game in two nights with backup goalie Semyon Varlamov, while Carolina is rested.",
+   "story": "Islanders goalie Ilya Sorokin played Thursday, so backup Semyon Varlamov is confirmed in goal against rested Carolina. That hurts New York. Ryan Pulock was also added to the Islanders' injury list this week. Carolina's Brandon Bussi is likely in goal, with Nikolaj Ehlers day-to-day.",
+   "basis": "reported",
+   "numbers": {
+    "gap_left": 0.1
+   },
+   "sources": [
+    {
+     "source": "Daily Faceoff starting goalies",
+     "url": "https://www.dailyfaceoff.com/starting-goalies",
+     "date": "2026-12-11"
+    },
+    {
+     "source": "CBS Sports NHL injuries",
+     "url": "https://www.cbssports.com/nhl/injuries/",
+     "date": "2026-12-11"
+    }
+   ],
+   "reasons": [
+    {
+     "text": "Backup Semyon Varlamov starts for the Islanders on the second night of back-to-back games, and our line does not count tired legs.",
+     "source": "Daily Faceoff",
+     "url": "https://www.dailyfaceoff.com/starting-goalies",
+     "date": "2026-12-11"
     }
    ]
   }
