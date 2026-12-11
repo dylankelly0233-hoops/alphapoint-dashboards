@@ -1,12 +1,12 @@
 {
  "sport": "nhl",
- "generated": "2026-12-10T15:21:20-05:00",
+ "generated": "2026-12-10T19:25:00-05:00",
  "teams": {
   "NSH": {
-   "checked": "2026-12-10T15:21:20-05:00",
+   "checked": "2026-12-10T19:25:00-05:00",
    "tonight": {
     "gid": "20261210_NSH_VAN",
-    "text": "Juuse Saros is expected in goal.",
+    "text": "Juuse Saros is expected in goal (unconfirmed).",
     "source": "Daily Faceoff starting goalies",
     "url": "https://www.dailyfaceoff.com/starting-goalies",
     "date": "2026-12-10"
@@ -17,7 +17,7 @@
    "injuries": "Mavrik Bourque is day-to-day."
   },
   "STL": {
-   "checked": "2026-12-10T15:21:20-05:00",
+   "checked": "2026-12-10T19:25:00-05:00",
    "tonight": {
     "gid": "20261210_STL_UTAH",
     "text": "Joel Hofer is confirmed in goal.",
@@ -256,10 +256,10 @@
    }
   },
   "VAN": {
-   "checked": "2026-12-10T15:21:20-05:00",
+   "checked": "2026-12-10T19:25:00-05:00",
    "tonight": {
     "gid": "20261210_NSH_VAN",
-    "text": "Leevi Merilainen is expected in goal.",
+    "text": "Leevi Merilainen was in the starter's net at the morning skate; Daily Faceoff lists him as likely.",
     "source": "Daily Faceoff starting goalies",
     "url": "https://www.dailyfaceoff.com/starting-goalies",
     "date": "2026-12-10"
@@ -457,7 +457,7 @@
    "injuries": "Erik Gustafsson is out."
   },
   "UTAH": {
-   "checked": "2026-12-10T15:21:20-05:00",
+   "checked": "2026-12-10T19:25:00-05:00",
    "tonight": {
     "gid": "20261210_STL_UTAH",
     "text": "Karel Vejmelka is expected in goal.",
@@ -528,7 +528,7 @@
    ]
   },
   "20261210_STL_UTAH": {
-   "checked": "2026-12-10T15:21:20-05:00",
+   "checked": "2026-12-10T19:25:00-05:00",
    "verdict": "unexplained",
    "basis": "reported",
    "why": "St. Louis's usual starter Joel Hofer is confirmed in goal, which does not explain why the market favors Utah. Nothing found explains the difference.",
@@ -558,7 +558,7 @@
    ]
   },
   "20261210_NSH_VAN": {
-   "checked": "2026-12-10T15:21:20-05:00",
+   "checked": "2026-12-10T19:25:00-05:00",
    "verdict": "partly",
    "basis": "reported",
    "why": "Vancouver is missing star center Elias Pettersson and forwards Filip Chytil and Brendan Gallagher, and starting goalie Thatcher Demko is out, which helps Nashville. Part of the difference is still unexplained.",

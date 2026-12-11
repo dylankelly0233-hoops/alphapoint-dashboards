@@ -1,6 +1,6 @@
 {
  "sport": "nba",
- "generated": "2026-12-10T15:21:20-05:00",
+ "generated": "2026-12-10T19:25:00-05:00",
  "teams": {
   "CLE": {
    "checked": "2026-12-10T15:21:20-05:00",
@@ -91,7 +91,7 @@
    "watch": []
   },
   "OKC": {
-   "checked": "2026-12-10T15:21:20-05:00",
+   "checked": "2026-12-10T19:25:00-05:00",
    "tonight": {
     "gid": "20261210_OKC_PHX",
     "text": "Chet Holmgren, Jalen Williams, Cason Wallace and Thomas Sorber are out long term; Jaylin Williams (back) is out.",
@@ -267,10 +267,10 @@
    "watch": []
   },
   "DAL": {
-   "checked": "2026-12-10T15:21:20-05:00",
+   "checked": "2026-12-10T19:25:00-05:00",
    "tonight": {
     "gid": "20261210_POR_DAL",
-    "text": "P.J. Washington (illness) and Walter Clayton Jr. (knee) are game-time decisions; Dereck Lively II (foot) is out.",
+    "text": "Dereck Lively II (foot) is out. P.J. Washington and Walter Clayton Jr. are no longer on the injury report.",
     "source": "CBS Sports NBA injuries",
     "url": "https://www.cbssports.com/nba/injuries/",
     "date": "2026-12-10"
@@ -311,10 +311,10 @@
    "watch": []
   },
   "PHX": {
-   "checked": "2026-12-10T15:21:20-05:00",
+   "checked": "2026-12-10T19:25:00-05:00",
    "tonight": {
     "gid": "20261210_OKC_PHX",
-    "text": "Only Mark Williams (shoulder, long term) is listed.",
+    "text": "Luke Kennard (back) is a game-time decision; Mark Williams (shoulder) is out long term.",
     "source": "CBS Sports NBA injuries",
     "url": "https://www.cbssports.com/nba/injuries/",
     "date": "2026-12-10"
@@ -322,7 +322,7 @@
    "watch": []
   },
   "POR": {
-   "checked": "2026-12-10T15:21:20-05:00",
+   "checked": "2026-12-10T19:25:00-05:00",
    "tonight": {
     "gid": "20261210_POR_DAL",
     "text": "Damian Lillard (calf) and Jrue Holiday (shoulder) are out.",
@@ -412,11 +412,11 @@
    ]
   },
   "20261210_POR_DAL": {
-   "checked": "2026-12-10T15:21:20-05:00",
+   "checked": "2026-12-10T19:25:00-05:00",
    "verdict": "partly",
    "basis": "reported",
    "why": "Trail Blazers guards Damian Lillard and Jrue Holiday are both out, which hurts Portland. The market has also been rating Dallas higher than we do lately. Part of the difference is still unexplained.",
-   "story": "Portland is without guards Damian Lillard and Jrue Holiday, which hurts the Trail Blazers. Lillard has missed Portland's last three games, so our rating already reflects much of that. Dallas forward P.J. Washington has an illness and may or may not play, which would hurt the Mavericks.",
+   "story": "Portland is without guards Damian Lillard and Jrue Holiday, which hurts the Trail Blazers. Lillard has missed Portland's last three games, so our rating already reflects much of that. Dallas's P.J. Washington and Walter Clayton Jr. are no longer on the injury report; Dereck Lively II is out.",
    "numbers": {
     "gap_left": 2.5
    },
@@ -429,19 +429,23 @@
    ],
    "reasons": [
     {
-     "text": "Lillard (calf) and Holiday (shoulder) are out through at least Dec. 12; Washington (illness) and Walter Clayton Jr. (knee) are game-time decisions for Dallas.",
+     "text": "Lillard (calf) and Holiday (shoulder) are out through at least Dec. 12; Dallas's Washington and Clayton are no longer listed.",
      "source": "CBS Sports NBA injuries",
      "url": "https://www.cbssports.com/nba/injuries/",
      "date": "2026-12-10"
     }
-   ]
+   ],
+   "update": {
+    "text": "Dallas's Washington and Clayton came off the injury report; Portland's guards remain out.",
+    "at": "2026-12-10T19:25:00-05:00"
+   }
   },
   "20261210_OKC_PHX": {
-   "checked": "2026-12-10T15:21:20-05:00",
+   "checked": "2026-12-10T19:25:00-05:00",
    "verdict": "unexplained",
    "basis": "reported",
    "why": "Nothing new on the injury report explains why the market is so much higher on Oklahoma City than our line is.",
-   "story": "Oklahoma City is again without Chet Holmgren and Jalen Williams, who also missed its last three games, so our rating already reflects that. Big man Jaylin Williams is also out, which hurts the Thunder. Phoenix has no new injuries listed.",
+   "story": "Oklahoma City is again without Chet Holmgren and Jalen Williams, who also missed its last three games, so our rating already reflects that. Big man Jaylin Williams is also out, which hurts the Thunder. Phoenix guard Luke Kennard (back) is a game-time decision.",
    "numbers": {
     "gap_left": 3.1
    },
@@ -458,8 +462,18 @@
      "source": "CBS Sports NBA injuries",
      "url": "https://www.cbssports.com/nba/injuries/",
      "date": "2026-12-10"
+    },
+    {
+     "text": "Phoenix's Luke Kennard (back) is a game-time decision.",
+     "source": "CBS Sports NBA injuries",
+     "url": "https://www.cbssports.com/nba/injuries/",
+     "date": "2026-12-10"
     }
-   ]
+   ],
+   "update": {
+    "text": "Phoenix's Luke Kennard is now a game-time decision with a back issue.",
+    "at": "2026-12-10T19:25:00-05:00"
+   }
   },
   "20261210_DEN_GS": {
    "checked": "2026-12-10T15:21:20-05:00",
