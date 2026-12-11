@@ -1,6 +1,6 @@
 {
  "sport": "cbb",
- "generated": "2026-12-10T20:19:51-05:00",
+ "generated": "2026-12-11T06:20:16-05:00",
  "teams": {
   "Dayton": {
    "checked": "2026-12-08T22:45:00-05:00",
@@ -281,7 +281,7 @@
    "checked": "2026-11-24T15:50:00-05:00"
   },
   "Wyoming": {
-   "checked": "2026-12-02T16:48:00-05:00",
+   "checked": "2026-12-11T06:20:16-05:00",
    "watch": []
   },
   "Oklahoma": {
@@ -347,17 +347,17 @@
    ]
   },
   "Alabama": {
+   "checked": "2026-12-11T06:20:16-05:00",
    "watch": [
     {
      "direction": "too_high",
-     "since": "2026-11-27",
-     "text": "Forward London Jemison (hip) is doubtful after sitting out practice all week; center Brandon Garrison (ankle, hurt Nov. 27 vs Miami) and Tarris Bouie (lower leg) were expected to play per Nate Oats on Wednesday; our rating comes from games they mostly played.",
-     "source": "On3 / SI (Alabama)",
-     "url": "https://www.on3.com/teams/alabama-crimson-tide/news/injury-updates-on-four-alabama-basketball-players-before-game-at-miami/",
-     "date": "2026-12-02"
+     "since": "2026-12-08",
+     "text": "Center Tarris Bouie (leg) is shut down for a couple of weeks and guard Keitenn Bristow (hip) is week-to-week, so Alabama is likely thinner against St. John's; forward London Jemison is expected back.",
+     "source": "Yahoo Sports",
+     "url": "https://sports.yahoo.com/mens-college-basketball/articles/alabama-basketball-without-three-players-181501953.html",
+     "date": "2026-12-08"
     }
-   ],
-   "checked": "2026-12-08T17:21:41-05:00"
+   ]
   },
   "Arizona": {
    "watch": [],
@@ -386,7 +386,7 @@
   },
   "Colorado State": {
    "watch": [],
-   "checked": "2026-12-08T19:19:44-05:00"
+   "checked": "2026-12-11T06:20:16-05:00"
   },
   "Duke": {
    "checked": "2026-12-08T19:19:44-05:00",
@@ -625,7 +625,8 @@
    "watch": []
   },
   "Miami": {
-   "watch": []
+   "watch": [],
+   "checked": "2026-12-11T06:20:16-05:00"
   },
   "App State": {
    "watch": [],
@@ -653,7 +654,7 @@
    ]
   },
   "Texas": {
-   "checked": "2026-12-10T16:46:32-05:00",
+   "checked": "2026-12-11T06:20:16-05:00",
    "watch": [
     {
      "direction": "too_high",
@@ -3202,9 +3203,34 @@
    "story": "Louisville guard Seth Trimble, the team's leading scorer, hurt his right ankle against Michigan and is day-to-day for Saturday, coach Pat Kelsey said Wednesday. If he sits, Louisville is weaker. No injury news turned up for Kentucky."
   },
   "401906872": {
-   "checked": "2026-12-10T16:46:32-05:00",
+   "checked": "2026-12-11T06:20:16-05:00",
    "basis": "team",
-   "story": "Texas guard Isaiah Johnson sprained his ankle against Jackson State; coach Sean Miller called it very mild and expects him to play Saturday. If he sits, Texas is weaker. No injury news turned up for Miami."
+   "story": "Texas guard Isaiah Johnson sprained his ankle against Jackson State; coach Sean Miller called it very mild and expects him to play Saturday. If he sits, Texas is weaker. Miami has no confirmed injury news; guard Caleb Gaskins is listed questionable by one unofficial tracker.",
+   "verdict": "unexplained",
+   "why": "No news explains Texas −1.5 (opened −1.5) vs our Miami −3; Texas guard Isaiah Johnson (ankle) is expected to play.",
+   "numbers": {
+    "gap_left": 4.6
+   },
+   "sources": [
+    {
+     "source": "Yahoo Sports",
+     "url": "https://sports.yahoo.com/mens-college-basketball/articles/isaiah-johnson-injury-report-texas-205923735.html",
+     "date": "2026-12-10"
+    }
+   ],
+   "reasons": [
+    {
+     "text": "Miller called Johnson's ankle sprain very low-level and expects him to play Saturday against Miami; non-conference games have no official injury report.",
+     "source": "Yahoo Sports",
+     "url": "https://sports.yahoo.com/mens-college-basketball/articles/isaiah-johnson-injury-report-texas-205923735.html",
+     "date": "2026-12-10"
+    }
+   ],
+   "returning": [],
+   "swings": {
+    "Texas": "Texas guard Isaiah Johnson sprained his ankle Dec. 9 vs Jackson State but is expected to play (Yahoo Sports); otherwise Texas has won its last games easily, 83-41 over Jackson State.",
+    "Miami": "Nothing found: no confirmed Miami injury news; the 102-61 win over Stetson on Dec. 5 nudged the rating up."
+   }
   },
   "401909498": {
    "checked": "2026-12-10T16:46:32-05:00",
@@ -3213,9 +3239,10 @@
   },
   "401924923": {
    "swings": {
-    "Colorado State": "Nothing found: no injury or lineup news turned up for Colorado State; the 60-75 loss at Colorado on Dec. 5 and the narrow 88-85 win over Queens on Dec. 8 moved the market on the Rams without a clear reason."
+    "Colorado State": "Nothing found: no injury or lineup news turned up for Colorado State; the 60-75 loss at Colorado on Dec. 5 and the narrow 88-85 win over Queens on Dec. 8 moved the market on the Rams without a clear reason.",
+    "Wyoming": "Nothing found: no Wyoming injury news; a narrow 65-62 home win over San Diego on Dec. 5 moved the market on the Cowboys without a clear reason."
    },
-   "checked": "2026-12-10T17:30:00-05:00"
+   "checked": "2026-12-11T06:20:16-05:00"
   },
   "401925883": {
    "swings": {
