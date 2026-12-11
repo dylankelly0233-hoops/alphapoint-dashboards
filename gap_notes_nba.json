@@ -1,6 +1,6 @@
 {
  "sport": "nba",
- "generated": "2026-12-10T19:25:00-05:00",
+ "generated": "2026-12-10T20:19:51-05:00",
  "teams": {
   "CLE": {
    "checked": "2026-12-10T15:21:20-05:00",
@@ -25,7 +25,7 @@
    "watch": []
   },
   "UTAH": {
-   "checked": "2026-12-10T15:21:20-05:00",
+   "checked": "2026-12-10T20:19:51-05:00",
    "tonight": {
     "gid": "20261210_UTAH_LAL",
     "text": "Lauri Markkanen (hand) is a game-time decision; Jaren Jackson Jr., Svi Mykhailiuk and Josh Green are out.",
@@ -102,7 +102,7 @@
    "watch": []
   },
   "DEN": {
-   "checked": "2026-12-10T15:21:20-05:00",
+   "checked": "2026-12-10T20:19:51-05:00",
    "tonight": {
     "gid": "20261210_DEN_GS",
     "text": "Only Spencer Jones (thumb) is listed out. Jamal Murray, Aaron Gordon and Christian Braun are not on the report.",
@@ -124,7 +124,7 @@
    "watch": []
   },
   "LAL": {
-   "checked": "2026-12-10T15:21:20-05:00",
+   "checked": "2026-12-10T20:19:51-05:00",
    "tonight": {
     "gid": "20261210_UTAH_LAL",
     "text": "Luka Doncic (calf) is out.",
@@ -201,7 +201,7 @@
    "watch": []
   },
   "GS": {
-   "checked": "2026-12-10T15:21:20-05:00",
+   "checked": "2026-12-10T20:19:51-05:00",
    "tonight": {
     "gid": "20261210_DEN_GS",
     "text": "Gary Payton II (knee) is a game-time decision; Moses Moody, Kristaps Porzingis and Jimmy Butler are out long term. Stephen Curry is not listed.",
@@ -476,11 +476,11 @@
    }
   },
   "20261210_DEN_GS": {
-   "checked": "2026-12-10T15:21:20-05:00",
+   "checked": "2026-12-10T20:19:51-05:00",
    "verdict": "unexplained",
    "basis": "reported",
    "why": "The injury reports show nothing that explains why the market has Golden State slightly ahead of Denver.",
-   "story": "Denver has only Spencer Jones listed out, so it is healthier than in its loss at Detroit on Nov. 30, when Jamal Murray, Aaron Gordon and Christian Braun were out. Golden State is without Moses Moody, Kristaps Porzingis and Jimmy Butler, and Gary Payton II may or may not play. Stephen Curry is not on the report.",
+   "story": "Denver has only Spencer Jones listed out, so it is healthier than in its loss at Detroit on Nov. 30, when Jamal Murray, Aaron Gordon and Christian Braun were out. Golden State is without Moses Moody, Kristaps Porzingis and Jimmy Butler. Gary Payton II and Stephen Curry are not on the report.",
    "numbers": {
     "gap_left": 5.0
    },
@@ -493,7 +493,7 @@
    ],
    "reasons": [
     {
-     "text": "Denver's only listed absence is Spencer Jones (thumb). Golden State's Payton II (knee) is a game-time decision.",
+     "text": "Denver's only listed absence is Spencer Jones (thumb). Golden State's Moody, Porzingis and Butler are out; Payton II is no longer listed.",
      "source": "CBS Sports NBA injuries",
      "url": "https://www.cbssports.com/nba/injuries/",
      "date": "2026-12-10"
@@ -501,11 +501,11 @@
    ]
   },
   "20261210_UTAH_LAL": {
-   "checked": "2026-12-10T15:21:20-05:00",
+   "checked": "2026-12-10T20:19:51-05:00",
    "verdict": "explained",
    "basis": "reported",
    "why": "Lakers star Luka Doncic is out with a calf injury, which makes the Lakers weaker than our line assumes.",
-   "story": "Lakers star Luka Doncic is out with a calf injury, which hurts Los Angeles. Utah's Lauri Markkanen (hand) may or may not play, and Jaren Jackson Jr. and Svi Mykhailiuk are out. Jackson and Mykhailiuk have missed Utah's recent games, so those are already in our rating.",
+   "story": "Lakers star Luka Doncic is out with a calf injury, which hurts Los Angeles. Utah's Lauri Markkanen (hand) may or may not play, and Jaren Jackson Jr., Svi Mykhailiuk and Josh Green are out. Jackson and Mykhailiuk have missed Utah's recent games, so those are already in our rating.",
    "numbers": {
     "injury_pts": {
      "Lakers": 3.2
