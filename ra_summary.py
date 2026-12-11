@@ -224,6 +224,76 @@ def news(sport, gid, note, teams, sized=()):
     return out, links
 
 
+EARLY_H = 36          # an injury list says little about a game further out
+SETTLED_OUT = 10      # games missed in a row: the line already counts it
+
+
+def early(sport, gid, teams, kick):
+    """
+    The early look on an NBA / NHL game before its research is in (Dylan, 2026-12-11: no game that day should have nothing):
+    (front of the card, [sentences for Full details]), written here from our own feeds on every build, so it costs no Claude
+    usage. ('', []) once either team's notes are in, or when the game has started or is more than EARLY_H away.
+    teams: (key, name) pairs, away first.
+    """
+    import pandas as pd
+    import pro_facts
+    if sport not in gr.LEAN or kick is None:
+        return '', []
+    now, kick = pd.Timestamp.now(tz=gr.ET), pd.Timestamp(kick)
+    if pd.isna(kick):
+        return '', []
+    kick = kick.tz_localize(gr.ET) if kick.tzinfo is None else kick.tz_convert(gr.ET)
+    if not now < kick < now + pd.Timedelta(hours=EARLY_H) or gr.game_note(sport, gid) or any(gr.team_note(sport, gid, k, n) for k, n in teams):
+        return '', []
+    front, full = [], []
+    settled_ = lambda r: not r['pts'] and (r['never'] or r['missed'] >= SETTLED_OUT)      # pts = the part our line still misses
+    before = str((kick - pd.Timedelta(days=1)).date())
+    for k, n in teams:
+        f = gr._pf(sport, k)
+        if sport == 'nba' and pro_facts.WHO:
+            rows = pro_facts.WHO.get(k) or []
+            out = [r for r in rows if any(g in r['status'] for g in pro_facts.GONE)]
+            new, old = [r['player'] for r in out if not settled_(r)], [r['player'] for r in out if settled_(r)]
+            maybe = [r['player'] for r in rows if r not in out]
+            cut = lambda xs: _list(xs[:3] + ([f'{len(xs) - 3} more'] if len(xs) > 3 else []))
+            bits = []
+            if new:
+                bits.append(f'The {n} are without {cut(new)}.')
+            if old:
+                bits.append((f'{cut(old)} {"has" if len(old) == 1 else "have"}' if new else f'The {n} have been without {cut(old)}, who {"has" if len(old) == 1 else "have"}')
+                            + ' been out a long time, so our line already counts that.')
+            if maybe:
+                bits.append(f'{cut(maybe)} {"is" if len(maybe) == 1 else "are"} questionable (may or may not play){"" if new or old else f" for the {n}"}.')
+            full.append(' '.join(bits) or f'The {n} have no regular players on the injury list.')
+            if new or maybe:
+                front.append(f'{n}: ' + '; '.join(([f'{cut(new)} out'] if new else []) + ([f'{cut(maybe)} questionable'] if maybe else [])))
+        elif sport == 'nhl':
+            t = gr.goalie_text(k, n, {})
+            if t:
+                full.append(t)
+                g = f.get('goalies') or []
+                split = len(g) > 1 and gr.goalie_role(k, g[0]['name']) == 'shares'
+                front.append((f'{g[0]["name"]} or {g[1]["name"]}' if split else g[0]['name']) + f' for the {n}')
+        rec = f.get('recent_games') or []
+        if sport == 'nba' and rec and rec[0]['date'] == before:
+            full.append(f'The {n} played the night before, and our line already counts that.')
+    form = []
+    for k, n in teams:
+        rec = gr._pf(sport, k).get('recent_games') or []
+        if len(rec) == 3:
+            w = sum(x['result'].startswith('W') for x in rec)
+            form.append(f'The {n} {("lost their", "won one of their", "won two of their", "won their")[w]} last three games.')
+    if not full:
+        return '', []
+    if sport == 'nhl':
+        head = f"Starting goalies aren't known yet. The usual ones are {' and '.join(front)}." if front else ''
+        tired = [n for k, n in teams if gr._pf(sport, k).get('played_yesterday') and gr._today_game(gid)]
+        head += f' The {" and the ".join(tired)} played last night.' if tired else ''
+    else:
+        head = '. '.join(front) + '.' if front else 'Neither team has a new injury to a regular player.' if pro_facts.WHO else ''
+    return head.strip(), full + form
+
+
 SURE = {'official': 'confirmed by an official injury report', 'team': 'confirmed by the team or coach', 'reported': 'from news reports, not confirmed by the team',
         'unclear': 'not settled yet, so check again before the game'}
 NEW_H = {'nfl': 48, 'cfb': 48}            # hours an update counts as new (other sports 18)
@@ -242,7 +312,7 @@ def newest(sport, gid, note, teams):
     return None
 
 
-def block(sport, gid, ours, market, home, away, home_name, away_name, wire=None, opened=None, probs=None):
+def block(sport, gid, ours, market, home, away, home_name, away_name, wire=None, opened=None, probs=None, kick=None):
     """The whole block, or '' when there is nothing beyond the two lines to say."""
     no_line = market is None or market != market
     raw = 0.0 if no_line else ours - market
@@ -256,13 +326,14 @@ def block(sport, gid, ours, market, home, away, home_name, away_name, wire=None,
     sized = {k for k, n in teams if 'worse than it shows' in _injuries(sport, gid, k, n, wire) or _qb(sport, ((k, n),))}
     told, links = news(sport, gid, note, teams, sized)
     qb = [t for t in (_qb(sport, teams),) if t]
-    said = ' '.join(told + [str((gr._tonight(sport, gid, k, n) or {}).get('text') or '') for k, n in teams if sport in gr.LEAN])
+    said = ' '.join(told + early(sport, gid, teams, kick)[1] + [str((gr._tonight(sport, gid, k, n) or {}).get('text') or '') for k, n in teams if sport in gr.LEAN])
     inj = [t for t in (_injuries(sport, gid, k, n, wire, said) for k, n in teams) if t]
     if sport == 'nhl':
         inj += [f'The {n} played yesterday, so their backup goalie is more likely to start.' for k, n in teams
                 if gr._pf(sport, k).get('played_yesterday') and gr._today_game(gid)
                 and not gr.team_note(sport, gid, k, n).get('goalie')]      # the notes already name tonight's goalie
     worth = qb + inj
+    look = early(sport, gid, teams, kick)[1]
     if big:
         net = lambda t: gr.lineup_net(sport, gid, t, wire) if sport in gr.LEAN else gr.injury_points(sport, gid, t, wire)[0]
         hp, ap = net(home), net(away)
@@ -271,7 +342,8 @@ def block(sport, gid, ours, market, home, away, home_name, away_name, wire=None,
         if left:
             worth.append(left)
         if not note.get('verdict'):
-            worth.append('Not researched yet. The front of the card says when the notes arrive.')
+            if not look:
+                worth.append('Not researched yet. The front of the card says when the notes arrive.')
     more, swings = [], []
     for k, n, g in ((away, away_name, -raw), (home, home_name, raw)):
         h = None if no_line else gr.history(sport, k, g)
@@ -294,17 +366,20 @@ def block(sport, gid, ours, market, home, away, home_name, away_name, wire=None,
     if maybe:
         more.append(f'Watch the status of {_list(maybe)}: {"he is" if len(maybe) == 1 else "both are"} questionable, and the line could move if {"he sits" if len(maybe) == 1 else "either sits"}.')
     checked = note.get('verdict') or told or all(gr.team_note(sport, gid, k, n) for k, n in teams)
-    if not (told or worth or swings or maybe or checked or newest(sport, gid, note, teams)):      # a line move alone is on the card's Line row
+    if not (look or told or worth or swings or maybe or checked or newest(sport, gid, note, teams)):      # a line move alone is on the card's Line row
         return ''
     if not told and not note.get('verdict') and checked:
         told = ['We found no other big news on either team.' if sport == 'nhl' else 'We checked both teams and found no big news.']
     new = newest(sport, gid, note, teams)
     goalies = [t for t in (gr.goalie_text(k, n, gr.team_note(sport, gid, k, n)) for k, n in teams) if t] if sport == 'nhl' and checked else []
-    paras = [f'<b>{theme.esc(new[0])}:</b> {theme.esc(new[1])}' if new else '', live(line_text(sport, shown, market, home_name, away_name, probs, big)), ' '.join(live(t) for t in goalies), ' '.join(theme.esc(t) for t in told) + ' ' + ' '.join(live(t) for t in worth),
+    paras = [f'<b>{theme.esc(new[0])}:</b> {theme.esc(new[1])}' if new else '', live('Early look, before our full research.') if look else '', live(line_text(sport, shown, market, home_name, away_name, probs, big)), ' '.join(live(t) for t in goalies), ' '.join(live(t) for t in look), ' '.join(theme.esc(t) for t in told) + ' ' + ' '.join(live(t) for t in worth),
              ' '.join(swings + [live(t) for t in more])]
     gen = gr.last_verified(sport, gid, (home, home_name), (away, away_name)) if checked else None
     sure = SURE.get(note.get('basis')) if note.get('story') else None
     foot = ' · '.join(([f'How sure: {sure}'] if sure else []) + ([f'Sources: {", ".join(links)}'] if links else []) + ([f'Checked {theme.esc(gr.when_text(gen))}'] if gen else []))
+    if look:
+        when = gr.check_text(sport, gid, kick, teams)[1].replace('Research Assistant notes arrive', 'Full research arrives').replace('Research Assistant notes', 'Full research')
+        foot = f'Written automatically from the injury list, scores and stats we have now. {when}'.strip().rstrip('.')
     foot = (foot + '. ' if foot else '') + ('Written with AI, so check the sources before relying on it. News does not change our line.' if links else '')
     return (f'<div class="lmove gapwhy">{theme.k("Research Assistant")}' + ''.join(f'<p>{p.strip()}</p>' for p in paras if re.sub('<[^>]+>', '', p).strip())
             + (f'<div><span class="hint">{foot.strip()}</span></div>' if foot else '') + '</div>')

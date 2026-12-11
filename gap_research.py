@@ -1100,7 +1100,7 @@ def blurb(sport, gid, ours, market, completed=False, names={}, kick=None, teams=
         return ''
     n = game_note(sport, gid)
     waiting, when = check_text(sport, gid, kick, teams, start, market is not None and market == market, power) if teams else (False, '')
-    soon = f'<b>{theme.esc(when)}</b> ' if when and waiting else ''
+    soon, when_ = f'<b>{theme.esc(when)}</b> ' if when and waiting else '', when
     when = f'<div class="gwhen"><b>Research Assistant:</b> {theme.esc(when)}</div>' if when and not waiting else ''
     v = n.get('verdict')
     why = ''
@@ -1113,6 +1113,14 @@ def blurb(sport, gid, ours, market, completed=False, names={}, kick=None, teams=
     # it). The verdict stays in Full details, spelled out ('Partly explained').
     if not (v in VERDICT_LABEL and why):
         known = not_in_line(sport, gid, names)
+        look = ''
+        if sport in LEAN and waiting:
+            import ra_summary
+            look = ra_summary.early(sport, gid, teams, kick)[0]
+        if look:            # our own feeds' first read, until the research is in (Dylan, 2026-12-11)
+            far = ' Our line and the market are far apart here, and the research will look into why.' if big else ''
+            return (f'<div class="gra"><div class="grh">{theme.k("Research Assistant")}</div><span class="ranum"><b>Early look:</b> {theme.esc(look + far)} '
+                    f'<b>{theme.esc(when_.replace("Research Assistant notes arrive", "Full research arrives").replace("Research Assistant notes", "Full research"))}</b></span></div>')
         if not big:
             return (f'<div class="gra"><div class="grh">{theme.k("Research Assistant")}</div>{soon}{theme.esc(known)}</div>' if known else
                     f'<div class="gsoon">{soon}{theme.esc(covers)}</div>' if soon else '') + when
@@ -1195,7 +1203,7 @@ def last_verified(sport, gid, *teams):
     return best.isoformat() if best is not None else None if sport in note_fresh.SPORTS else n.get('generated')
 
 
-def card_row(sport, gid, ours, market, home, away, home_name, away_name, completed=False, sharp=None, wire_items=None, opened=None, probs=None):
+def card_row(sport, gid, ours, market, home, away, home_name, away_name, completed=False, sharp=None, wire_items=None, opened=None, probs=None, kick=None):
     """
     The Research Assistant block in a card's Full details: a short written summary (ra_summary.py; Dylan, 2026-12-08, was
     lists). Notes never change our line. opened: the first line we saw (home margin). probs: NHL (our, market) home win chance.
@@ -1204,7 +1212,7 @@ def card_row(sport, gid, ours, market, home, away, home_name, away_name, complet
     if completed or ours is None or ours != ours or (no_line and sport not in LEAN):
         return ''
     import ra_summary
-    return ra_summary.block(sport, gid, ours, market, home, away, home_name, away_name, wire_items, opened, probs)
+    return ra_summary.block(sport, gid, ours, market, home, away, home_name, away_name, wire_items, opened, probs, kick)
 
 
 CSS = """

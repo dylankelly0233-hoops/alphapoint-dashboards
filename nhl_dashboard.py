@@ -411,7 +411,7 @@ def generate_html(power, metrics, days, info):
                 panels[g['game_id']] = mu.panel(g['away'], g['home'], short, mprof, mu.HOCKEY_CATS, [], {}, _when(g), hockey=hk)
             # Pop-up card (same as NFL / CFB / CBB): Research Assistant, line and goalies first, the rest under Full details
             move = (gr.card_row('nhl', g['game_id'], g['margin'], g['mkt_margin'], g['home'], g['away'],
-                                short(g['home']), short(g['away']), bool(g['score']), probs=(p, pm))
+                                short(g['home']), short(g['away']), bool(g['score']), probs=(p, pm), kick=g['kick'])
                     + inj_html + line_html + goalie_html + mu_html + why)
             blurb = gr.blurb('nhl', g['game_id'], g['margin'], g['mkt_margin'], bool(g['score']), names=short_map, kick=g['kick'],
                              teams=tuple((t, short_map.get(t, t)) for t in (g['away'], g['home'])))
