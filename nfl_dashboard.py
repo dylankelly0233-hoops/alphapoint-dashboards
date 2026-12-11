@@ -99,10 +99,10 @@ TEASER_POINTS    = 6
 
 # Matchup categories and style dimensions (matchups.py), from nfl_value_metrics.load_unit_stats().
 MU_CATS = [
-    mu.Cat('run', 'Run game', 'off_run', 'def_run', 'run game', 'run defense'),
-    mu.Cat('pass', 'Passing', 'off_pass', 'def_pass', 'passing game', 'pass defense'),
-    mu.Cat('protect', 'Protection', 'off_sack', 'def_sack', 'pass protection', 'pass rush', higher_is_better=False),
-    mu.Cat('explosive', 'Big plays', 'off_expl', 'def_expl', 'big-play offense', 'big-play defense'),
+    mu.Cat('run', 'Run game', 'off_run', 'def_run', 'run game', 'run defense', note='How well running plays work'),
+    mu.Cat('pass', 'Passing', 'off_pass', 'def_pass', 'passing game', 'pass defense', note='How well passing plays work'),
+    mu.Cat('protect', 'Protecting the quarterback', 'off_sack', 'def_sack', 'pass protection', 'pass rush', higher_is_better=False, note='Avoiding sacks, or getting them'),
+    mu.Cat('explosive', 'Big plays', 'off_expl', 'def_expl', 'big-play offense', 'big-play defense', note='How often long gains happen'),
 ]
 MU_STYLES = [
     mu.Style('run_rate', 'run_rate', 'run-heavy offenses', 'pass-heavy offenses', 'off'),

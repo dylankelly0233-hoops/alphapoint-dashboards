@@ -40,6 +40,7 @@ class Cat:
     off_noun: str         # "run game"
     def_noun: str         # "run defense"
     higher_is_better: bool = True    # for the offense; False for things like sacks allowed
+    note: str = ''        # what the row measures, for a reader who doesn't follow the sport (Dylan, 2026-12-10)
 
 
 @dataclass
@@ -121,9 +122,9 @@ def verdict(score, off_name, def_name):
     if score <= -EDGE:
         return f'{def_name} edge', 'd'
     if score >= SLIGHT:
-        return f'Slight {off_name}', 'slight'
+        return f'Small {off_name} edge', 'slight'
     if score <= -SLIGHT:
-        return f'Slight {def_name}', 'slight'
+        return f'Small {def_name} edge', 'slight'
     return 'Even', 'even'
 
 
@@ -190,11 +191,11 @@ def style_trends(team, games, prof, styles, opponent):
 # ==========================================
 # The Four Factors plus 3-point shooting. Offense columns are what a team does; def_ columns what it allows.
 BASKETBALL_CATS = [
-    Cat('shoot', 'Shooting', 'off_efg', 'def_efg', 'shooting', 'shooting defense'),
-    Cat('tov', 'Turnovers', 'off_tov', 'def_tov', 'ball security', 'pressure defense', higher_is_better=False),
-    Cat('orb', 'Offensive glass', 'off_orb', 'def_orb', 'offensive rebounding', 'defensive rebounding'),
-    Cat('ftr', 'Free throws', 'off_ftr', 'def_ftr', 'free-throw attack', 'foul discipline'),
-    Cat('three', '3-point shooting', 'off_3p', 'def_3p', '3-point shooting', '3-point defense'),
+    Cat('shoot', 'Shooting', 'off_efg', 'def_efg', 'shooting', 'shooting defense', note='How often shots go in, with threes counting extra'),
+    Cat('tov', 'Turnovers', 'off_tov', 'def_tov', 'ball security', 'pressure defense', higher_is_better=False, note='Losing the ball, or forcing the other team to'),
+    Cat('orb', 'Second chances', 'off_orb', 'def_orb', 'offensive rebounding', 'defensive rebounding', note='Getting the rebound after your own miss'),
+    Cat('ftr', 'Free throws', 'off_ftr', 'def_ftr', 'free-throw attack', 'foul discipline', note='Getting to the line, or fouling too much'),
+    Cat('three', '3-point shooting', 'off_3p', 'def_3p', '3-point shooting', '3-point defense', note='How often threes go in'),
 ]
 BASKETBALL_STYLES = [
     Style('tempo', 'tempo', 'fast-paced teams', 'slow-paced teams', 'off'),
@@ -282,45 +283,132 @@ def cover_log_box(box, spreads):
 # ==========================================
 # HOCKEY
 # ==========================================
-# Our licensed feed has no power play or shot-type stats, so these are chances, goals and goaltending.
+# Rebuilt 2026-12-10 (Dylan: 'What do these stats mean? Are these the best we got? Scoring vs goalies??'). The grid holds the
+# two things an attack does against a defense; tonight's goalies, shot control and recent form have their own rows below it.
+# Our licensed feed's free plan has no power-play success rates.
 HOCKEY_CATS = [
-    Cat('xg', '5-on-5 chances', 'off_xg', 'def_xg', 'chance creation', 'chance prevention'),
-    Cat('goals', 'Goals, season', 'off_g', 'def_g', 'scoring', 'goal prevention'),
-    Cat('last', 'Goals, last 10', 'off_g10', 'def_g10', 'recent scoring', 'recent goal prevention'),
-    Cat('goalie', 'Scoring vs goalies', 'off_g', 'def_gk', 'scoring', 'goaltending'),
+    Cat('xg', 'Good scoring chances', 'off_xg', 'def_xg', 'scoring chances', 'defense against scoring chances',
+        note='Dangerous shots, not counting penalties'),
+    Cat('goals', 'Goals scored', 'off_g', 'def_g', 'scoring', 'defense', note='Goals per game this season, scored or given up'),
 ]
+FEW_GOALIE = 8            # games a goalie needs to be ranked
+GOALIE_STEPS = (0.10, 0.25, 0.40)      # goals saved per game apart: small edge / edge / big edge
+SHOT_STEPS = (2.0, 5.0, 8.0)           # points of shot share apart
 
 
-def hockey_units(res, xg, baseline, min_games=10):
+def hockey_units(res, xg, min_games=10):
     """
     Per team, per game: expected goals at 5-on-5 (xg: pro_feeds.nhl_teams), goals this season and over the last 10 games
-    (res: pro_feeds.nhl_scores; the extra goal a shootout winner is given is left out), and the usual goalies' goals
-    saved above expected (baseline; def_gk is its negative, so higher = easier to score on).
+    (res: pro_feeds.nhl_scores; the extra goal a shootout winner is given is left out), wins in the last 10, and the share of
+    shot attempts at 5-on-5 (corsi).
     """
     r = res.copy()
     so = r['end'] == 'SO'
     r.loc[so & (r['home_goals'] > r['away_goals']), 'home_goals'] -= 1
     r.loc[so & (r['away_goals'] > res['home_goals']), 'away_goals'] -= 1
-    cols = ['date', 'team', 'gf', 'ga']
-    g = pd.concat([r[['date', 'home', 'home_goals', 'away_goals']].set_axis(cols, axis=1),
-                   r[['date', 'away', 'away_goals', 'home_goals']].set_axis(cols, axis=1)]).sort_values('date')
-    by, last = g.groupby('team')[['gf', 'ga']], g.groupby('team').tail(10).groupby('team')[['gf', 'ga']].mean()
+    r['hw'] = (res['home_goals'] > res['away_goals']).astype(int)
+    r['aw'] = 1 - r['hw']
+    cols = ['date', 'team', 'gf', 'ga', 'win']
+    g = pd.concat([r[['date', 'home', 'home_goals', 'away_goals', 'hw']].set_axis(cols, axis=1),
+                   r[['date', 'away', 'away_goals', 'home_goals', 'aw']].set_axis(cols, axis=1)]).sort_values('date')
+    by, last = g.groupby('team')[['gf', 'ga']], g.groupby('team').tail(10).groupby('team')[['gf', 'ga', 'win']].mean()
     u = by.mean().rename(columns={'gf': 'off_g', 'ga': 'def_g'})
-    u['off_g10'], u['def_g10'] = last['gf'], last['ga']
+    u['off_g10'], u['def_g10'], u['w10'] = last['gf'], last['ga'], (last['win'] * 10).round()
     x = xg.set_index('abbr')
     u['off_xg'], u['def_xg'] = x['xgf_raw'] / x['gp'], x['xga_raw'] / x['gp']
-    u['def_gk'] = [-baseline[t] if t in baseline else float('nan') for t in u.index]
+    u['corsi'] = pd.to_numeric(x['corsi'], errors='coerce') if 'corsi' in x else float('nan')
+    u['corsi_rank'] = _rank(u['corsi'], True)
     return u[by.size() >= min_games]
+
+
+def _step(diff, steps, a, h):
+    """(words, 'away' / 'home' / None, css) for how far apart two numbers are (+ = the away team is better)."""
+    d = abs(diff)
+    if diff != diff or d < steps[0]:
+        return 'Even', None, ''
+    who, side = (a, 'away') if diff > 0 else (h, 'home')
+    if d < steps[1]:
+        return f'Small {who} edge', None, ''
+    return f'{who} {"big " if d >= steps[2] else ""}edge', side, ' big' if d >= steps[2] else ''
+
+
+def _rows(rows, a, h):
+    """A two-team comparison: [(label, what it means, away cell, home cell)]; a cell is (big text, small text, css)."""
+    cell = lambda c: f'<div class="mg-c{c[2]}"><b>{theme.esc(c[0])}</b>' + (f'<span>{theme.esc(c[1])}</span>' if c[1] else '') + '</div>'
+    return ('<div class="mu-grid"><div class="mg-h"></div>' + ''.join(f'<div class="mg-h">{theme.esc(x)}</div>' for x in (a, h))
+            + ''.join(f'<div class="mg-l">{theme.esc(l)}<small>{theme.esc(n)}</small></div>{cell(x)}{cell(y)}' for l, n, x, y in rows) + '</div>')
+
+
+def hockey_extra(away, home, name, units, goalies, starters):
+    """
+    The hockey panel's own sections: (goalie section HTML, sections below the grid, [who has each edge: 'away' / 'home' / None]).
+    starters: {team: (goalie row of `goalies`, 'Expected to start' ..., role)}; a team without one is left out with its section.
+    """
+    a, h, edges = name(away), name(home), []
+    top = below = ''
+    ok = lambda v: v is not None and v == v
+    tint = lambda side, big: {'away': (f' mg-away{big}', ''), 'home': ('', f' mg-home{big}')}.get(side, ('', ''))
+    x, y = starters.get(away), starters.get(home)
+    if x and y:
+        reg = goalies[goalies['gp'] >= FEW_GOALIE]
+        n = len(reg)
+
+        def stat(g, col):
+            if not ok(g[col]):
+                return '—', '', ''
+            rank = int((reg[col] > g[col]).sum()) + 1
+            return f'{100 * g[col]:.1f}%', f'#{rank} of {n} goalies' if g['gp'] >= FEW_GOALIE else f'only {int(g["gp"])} games', ''
+        say, side, big = _step(x[0]['value'] - y[0]['value'], GOALIE_STEPS, a, h)
+        edges.append(side)
+        ca, ch = tint(side, big)
+
+        def saved(g):
+            v = g['gsax']
+            if not ok(v):
+                return '—', '', ''
+            return 'About average' if abs(v) < 0.5 else f'{abs(v):.0f} {"more" if v > 0 else "fewer"} than average', f'in {int(g["gp"])} games', ''
+
+        def form(g):
+            if not ok(g['sv10']) or not ok(g['sv']) or g['gp'] < FEW_GOALIE:
+                return '—', 'too few games', ''
+            d = 100 * (g['sv10'] - g['sv'])
+            return f'{100 * g["sv10"]:.1f}%', 'better than his season' if d >= 0.5 else 'worse than his season' if d <= -0.5 else 'about the same as his season', ''
+        rows = [('Who is in goal', '', (x[0]['name'], ' · '.join(b for b in x[1:] if b), ca), (y[0]['name'], ' · '.join(b for b in y[1:] if b), ch)),
+                ('Goals saved', 'Next to an average goalie facing the same shots', saved(x[0]), saved(y[0]))]
+        if reg['sv'].notna().any():
+            avg = 100 * (reg['sv'] * reg['gp']).sum() / reg.loc[reg['sv'].notna(), 'gp'].sum()
+            rows += [('Shots stopped', f'This season. Average is {avg:.1f}%', stat(x[0], 'sv'), stat(y[0], 'sv')),
+                     ('Hardest shots stopped', 'Shots from right in front of the net', stat(x[0], 'sv_hd'), stat(y[0], 'sv_hd')),
+                     ('Lately', 'Shots stopped, his last 10 games', form(x[0]), form(y[0]))]
+        top = f'<h3 class="mu-sec">The goalies<span>{theme.esc(say)}</span></h3>' + _rows(rows, a, h)
+    u, v = units.loc[away], units.loc[home]
+    n = len(units)
+    if ok(u['corsi']) and ok(v['corsi']):
+        say, side, big = _step(u['corsi'] - v['corsi'], SHOT_STEPS, a, h)
+        edges.append(side)
+        ca, ch = tint(side, big)
+        below += (f'<h3 class="mu-sec">Who controls the puck<span>{theme.esc(say)}</span></h3>'
+                  + _rows([('Share of the shots', 'Not counting penalties. 50% is even',
+                            (f'{u["corsi"]:.0f}%', f'#{int(u["corsi_rank"])} of {n} teams', ca),
+                            (f'{v["corsi"]:.0f}%', f'#{int(v["corsi_rank"])} of {n} teams', ch))], a, h))
+    rec = lambda z: (f'{int(z["w10"])} win{"" if z["w10"] == 1 else "s"}, {10 - int(z["w10"])} loss{"" if z["w10"] == 9 else "es"}', '', '')
+    per = lambda z, k: (f'{z[k + "10"]:.1f} a game', f'{z[k]:.1f} for the season', '')
+    below += ('<h3 class="mu-sec">Last 10 games</h3>'
+              + _rows([('Record', '', rec(u), rec(v)), ('Goals scored', '', per(u, 'off_g'), per(v, 'off_g')),
+                       ('Goals given up', '', per(u, 'def_g'), per(v, 'def_g'))], a, h)
+              + '<p class="mu-note">Ten games can be mostly luck, so this part is not counted as an edge for either team.</p>')
+    return top, below, edges
 
 
 # ==========================================
 # HTML
 # ==========================================
 def panel(away, home, name, prof, cats, styles, games_by_team, when='', our_line='', extra='', head=True,
-          ball='ball'):
+          ball='ball', hockey=None):
     """
     The full matchup panel for one game (rendered into a hidden <template>). name(team) → display name.
     extra: optional line under the scoreboard (basketball's pace line). No styles = no style trends section (hockey).
+    hockey: hockey_extra's sections and edges (goalies above the grid, shot control and form below it).
     """
     a, h = name(away), name(home)
     sides = {away: ('mg-away', a), home: ('mg-home', h)}
@@ -333,10 +421,14 @@ def panel(away, home, name, prof, cats, styles, games_by_team, when='', our_line
                 edges[off_t] += 1
             elif s <= -EDGE:
                 edges[def_t] += 1
+    for side in (hockey or ('', '', []))[2]:
+        n_total += 1
+        if side:
+            edges[away if side == 'away' else home] += 1
     if edges[away] or edges[home]:
         lead, trail = (away, home) if edges[away] >= edges[home] else (home, away)
         score = (f'{theme.esc(name(lead))} {_verb(name(lead))} the edge in '
-                 f'{edges[lead]} of {n_total} matchups · {theme.esc(name(trail))} in {edges[trail]}')
+                 f'{edges[lead]} of {n_total} matchups' + (f' · {theme.esc(name(trail))} in {edges[trail]}' if edges[trail] else ''))
     else:
         score = 'No clear edges: these units line up evenly, so the game likely turns on overall strength'
 
@@ -345,10 +437,10 @@ def panel(away, home, name, prof, cats, styles, games_by_team, when='', our_line
     for (off_t, def_t), rows in pairs.items():
         for c, op, dw, s, orank, drank in rows:
             by_cat[c.key][off_t] = (s, orank, drank, def_t)
-    cells = (f'<div class="mg-h"></div><div class="mg-h">{theme.esc(a)} {_verb(a)} the {ball}</div>'
-             f'<div class="mg-h">{theme.esc(h)} {_verb(h)} the {ball}</div>')
+    cells = '<div class="mg-h"></div>' + ''.join(
+        f'<div class="mg-h">{theme.esc(f"{x} attack" if hockey and x.endswith("s") else f"{x} attacks" if hockey else f"{x} {_verb(x)} the {ball}")}</div>' for x in (a, h))
     for c in cats:
-        cells += f'<div class="mg-l">{theme.esc(c.label)}</div>'
+        cells += f'<div class="mg-l">{theme.esc(c.label)}' + (f'<small>{theme.esc(c.note)}</small>' if c.note else '') + '</div>'
         for off_t in (away, home):
             hit = by_cat[c.key].get(off_t)
             if not hit:
@@ -359,7 +451,7 @@ def panel(away, home, name, prof, cats, styles, games_by_team, when='', our_line
             team_cls = sides[off_t][0] if cls in ('a', 'a-big') else sides[def_t][0] if cls in ('d', 'd-big') else ''
             big = ' big' if cls.endswith('big') else ''
             cells += (f'<div class="mg-c {cls.split("-")[0]} {team_cls}{big}"><b>{theme.esc(text)}</b>'
-                      f'<span>#{orank} vs #{drank}</span></div>')
+                      f'<span>Offense #{orank} · Defense #{drank}</span></div>')
     n = prof[away]['n']
 
     # Style trends as chips
@@ -381,9 +473,9 @@ def panel(away, home, name, prof, cats, styles, games_by_team, when='', our_line
            if head else '<h3 class="fx-mu-title">Matchup</h3>')
     return (top +
             f'<p class="mu-score">{score}</p>{extra}'
-            f'<div class="mu-grid">{cells}</div>'
-            f"<p class=\"mu-note\">Each cell shows the offense's rank vs the defense's rank, out of {n} teams (#1 = best "
-            f'in that category). Colors '
+            + (f'{hockey[0]}<h3 class="mu-sec">Attack against defense</h3>' if hockey else '')
+            + f'<div class="mu-grid">{cells}</div>' + (hockey[1] if hockey else '') +
+            f'<p class="mu-note">{"In the attack against defense part, each" if hockey else "Each"} box compares one team\'s offense with the defense it faces. Ranks are out of {n} teams, and #1 is the best. Colors '
             f'follow the team with the edge: {theme.esc(a)} <i class="mg-key mg-away"></i> · {theme.esc(h)} '
             f'<i class="mg-key mg-home"></i>; darker = bigger edge.</p>'
             + (f'<section class="mu-card"><h3>Style trends · vs opponents like this one</h3>{trends}</section>' if styles else '') +

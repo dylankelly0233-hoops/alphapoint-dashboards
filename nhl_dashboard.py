@@ -123,6 +123,24 @@ def _side_text(team, p):
     return f'{team} {_pct(p)} ({m.fair_odds(p)})'
 
 
+def _starter(g, t, short, goalies):
+    """(goalie row, 'Will start' / 'Expected to start' / 'Not announced yet', his role) for the matchup panel; the most-used healthy goalie
+    when no one is named. None without a usable row."""
+    x = gr.team_note('nhl', g['game_id'], t, short(t))
+    row = m.goalie_for(goalies, t, x.get('goalie'))
+    if x.get('goalie') and row is None:
+        return None                                 # named, but not in our stats: no guess
+    say = 'Will start' if x.get('goalie_status') == 'confirmed' else 'Expected to start'
+    if row is None:
+        own = goalies[(goalies['abbr'] == t) & ~(goalies['rest'] > GOALIE_AWAY_DAYS)].sort_values('starts', ascending=False)
+        if own.empty:
+            return None
+        row, say = own.iloc[0], 'Starter not announced yet'
+    if g['score']:
+        say = ''
+    return row, say, {'starter': 'usual starter', 'shares': 'shares the job', 'backup': 'backup'}.get(gr.goalie_role(t, row['name']), '')
+
+
 def _goalie_row(g, short):
     """Who is in goal, what he is to the team (gr.goalie_text), and our win probability with each goalie, one line per team."""
     bits = []
@@ -386,7 +404,8 @@ def generate_html(power, metrics, days, info):
             has_mu, mu_html = g['home'] in mprof and g['away'] in mprof, ''
             if has_mu:
                 mu_html = mu.card_row(g['game_id'], mu.headline(mprof, mu.HOCKEY_CATS, g['away'], g['home'], short))
-                panels[g['game_id']] = mu.panel(g['away'], g['home'], short, mprof, mu.HOCKEY_CATS, [], {}, _when(g), ball='puck')
+                hk = mu.hockey_extra(g['away'], g['home'], short, info['mu_units'], info['goalies'], {t: _starter(g, t, short, info['goalies']) for t in (g['away'], g['home'])})
+                panels[g['game_id']] = mu.panel(g['away'], g['home'], short, mprof, mu.HOCKEY_CATS, [], {}, _when(g), hockey=hk)
             # Pop-up card (same as NFL / CFB / CBB): Research Assistant, line and goalies first, the rest under Full details
             move = (gr.card_row('nhl', g['game_id'], g['margin'], g['mkt_margin'], g['home'], g['away'],
                                 short(g['home']), short(g['away']), bool(g['score']), probs=(p, pm))
@@ -407,7 +426,7 @@ def generate_html(power, metrics, days, info):
                      'preview_html': mr.preview('nhl', short(g['away']), short(g['home']), proj, mkt, _gap(g), [
                          'Check before the game: the starting goalies and the morning injury news.']),
                      'signals': {short(t): sigs[t] for t in (g['away'], g['home']) if t in sigs}}
-                grid = mu.panel(g['away'], g['home'], short, mprof, mu.HOCKEY_CATS, [], {}, head=False, ball='puck') if has_mu else ''
+                grid = mu.panel(g['away'], g['home'], short, mprof, mu.HOCKEY_CATS, [], {}, head=False, hockey=hk) if has_mu else ''
                 features.append(fx.card(d, card, grid, fx.notes(d)))
                 home_feat.append({'gid': g['game_id'], 'kick': g['kick'], 'away': short(g['away']), 'home': short(g['home']), 'away_key': g['away'],
                                   'home_key': g['home'], 'ours': proj, 'market': mkt, 'market_num': g['mkt_margin']})
@@ -520,7 +539,7 @@ def main():
         SKATERS[:] = sk[sk['pct'] >= EFFECT_MIN].to_dict('records')
         TEAM_DATES.update({t: sorted(res.loc[(res['home'] == t) | (res['away'] == t), 'date'].astype(str).str[:10]) for t in tm['abbr']})
         print(f'  Skaters: {len(sk)} rated, {len(SKATERS)} worth {EFFECT_MIN:g}% or more, {sum(s["pct"] >= 3 for s in SKATERS)} worth 3%, most {sk["pct"].max():.1f}%')
-    units = mu.hockey_units(res, xg, baseline)
+    units = mu.hockey_units(res, xg)
     print(f'  Matchups: {len(units)} teams, {int(units.isna().any(axis=1).sum())} with a stat missing')
     print(f'  {sum(len(g) for _, g in days)} games over {len(days)} days, {sum(g["market"] == g["market"] for _, gs in days for g in gs)} with a line; '
           f'{sum(len(g["swing"]) for _, gs in days for g in gs)} teams with two goalies to compare')
@@ -543,7 +562,7 @@ def main():
         'history': ex.snapshot_ratings('nhl', rating), 'records': m.records(res), 'results': res, 'rating': rating, 'rank': rk,
         'freshness': [daily('Scores', 'nhl_feed_scores.csv'), daily('Expected goals', 'nhl_feed_teams.csv'), lines_fresh],
         'baseline': baseline, 'goalies': goalies, 'featured': featured,
-        'mu_prof': mu.profiles(units, mu.HOCKEY_CATS, []) if len(units) else {}})
+        'mu_units': units, 'mu_prof': mu.profiles(units, mu.HOCKEY_CATS, []) if len(units) else {}})
 
 
 if __name__ == '__main__':

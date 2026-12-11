@@ -854,6 +854,9 @@ nav.tabs { scrollbar-width: none; } nav.tabs::-webkit-scrollbar { display: none;
 .mu-grid { display: grid; grid-template-columns: minmax(86px, .75fr) minmax(0, 1fr) minmax(0, 1fr); gap: 6px; margin-bottom: 8px; }
 .mg-h { padding: 2px 4px; font: 700 11px/1.2 var(--display); letter-spacing: .8px; text-transform: uppercase; color: var(--muted); }
 .mg-l { align-self: center; font-weight: 600; font-size: 13.5px; }
+.mg-l small { display: block; margin-top: 2px; font-weight: 400; font-size: 11.5px; line-height: 1.3; color: var(--muted); }
+.mu-sec { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 10px; margin: 16px 0 6px; font: 700 15px/1.2 var(--display); letter-spacing: .4px; text-transform: uppercase; }
+.mu-sec span { font-size: 12.5px; color: var(--muted); letter-spacing: .4px; }
 .mg-c { padding: 8px 10px; border-radius: 8px; background: var(--surface-2); border: 1px solid var(--line); font-size: 13px; line-height: 1.3; }
 .mg-c b { display: block; font-weight: 600; }
 .mg-c span { display: block; margin-top: 2px; font-size: 11.5px; color: var(--muted); }
@@ -874,7 +877,7 @@ nav.tabs { scrollbar-width: none; } nav.tabs::-webkit-scrollbar { display: none;
 .mu-chip.pos { background: var(--pos-bg); border-color: transparent; } .mu-chip.pos b { color: var(--pos); }
 .mu-chip.neg { background: var(--neg-bg); border-color: transparent; } .mu-chip.neg b { color: var(--neg); }
 .mu-note { margin: 6px 0 0; color: var(--muted); font-size: 12.5px; }
-@media (max-width: 560px) { .mu-grid { grid-template-columns: minmax(60px, .55fr) minmax(0, 1fr) minmax(0, 1fr); gap: 5px; }
+@media (max-width: 560px) { .mu-grid { grid-template-columns: minmax(92px, .8fr) minmax(0, 1fr) minmax(0, 1fr); gap: 5px; }
                             .mg-c { padding: 7px 8px; font-size: 12.5px; } .mg-l { font-size: 12.5px; } }
 
 /* Featured games */

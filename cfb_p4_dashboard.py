@@ -661,11 +661,11 @@ def build_schedule(week, season_type, p4_names, power, fcs, metrics, model=None)
 # Matchup categories and style dimensions (matchups.py), from CFBD's season advanced stats.
 # Offense columns are what a unit produces; defense columns are what it allows.
 MU_CATS = [
-    mu.Cat('run', 'Run game', 'off_run', 'def_run', 'run game', 'run defense'),
-    mu.Cat('pass', 'Passing', 'off_pass', 'def_pass', 'passing game', 'pass defense'),
-    mu.Cat('line', 'Line play', 'off_line', 'def_line', 'offensive line', 'defensive front'),
-    mu.Cat('explosive', 'Big plays', 'off_expl', 'def_expl', 'big-play offense', 'big-play defense'),
-    mu.Cat('finish', 'Finishing drives', 'off_finish', 'def_finish', 'red-zone offense', 'red-zone defense'),
+    mu.Cat('run', 'Run game', 'off_run', 'def_run', 'run game', 'run defense', note='How well running plays work'),
+    mu.Cat('pass', 'Passing', 'off_pass', 'def_pass', 'passing game', 'pass defense', note='How well passing plays work'),
+    mu.Cat('line', 'Blocking up front', 'off_line', 'def_line', 'offensive line', 'defensive front', note='How much room the big linemen make for runs'),
+    mu.Cat('explosive', 'Big plays', 'off_expl', 'def_expl', 'big-play offense', 'big-play defense', note='How often long gains happen'),
+    mu.Cat('finish', 'Finishing drives', 'off_finish', 'def_finish', 'red-zone offense', 'red-zone defense', note='Turning chances near the goal line into points'),
 ]
 MU_STYLES = [
     mu.Style('run_rate', 'run_rate', 'run-first offenses', 'pass-first offenses', 'off'),

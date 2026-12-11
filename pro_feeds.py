@@ -302,13 +302,14 @@ def nhl_teams():
     """Per team this season: abbr, gp, gf, ga, xgf_raw, xga_raw (expected goals at 5-on-5 only). None without data."""
     path = 'nhl_feed_teams.csv'
     old, fresh = _saved(path, 20)
+    fresh = fresh and 'corsi' in old            # a file saved before 2026-12-10 has no shot share: ask again
     d = None if fresh else puck('get_standings')
     rows = (d or {}).get('standings') or []
     if len(rows) < 32:
         return old
     df = pd.DataFrame([{'abbr': TO_OURS.get(r['teamAbbrev'], r['teamAbbrev']), 'gp': r['gamesPlayed'],
                         'gf': r['goalsForPerGame'] * r['gamesPlayed'], 'ga': r['goalsAgainstPerGame'] * r['gamesPlayed'],
-                        'xgf_raw': r['expectedGoalsFor'], 'xga_raw': r['expectedGoalsAgainst']} for r in rows])
+                        'xgf_raw': r['expectedGoalsFor'], 'xga_raw': r['expectedGoalsAgainst'], 'corsi': r.get('corsiPct')} for r in rows])
     df.to_csv(path, index=False)
     return df
 
@@ -321,7 +322,8 @@ def _goalies(**args):
             return None
         out.update({(g['playerId'], g['team']): g for g in d.get('goalies') or []})
     return pd.DataFrame([{'id': g['playerId'], 'name': g['playerName'], 'abbr': TO_OURS.get(g['team'], g['team']),
-                          'gp': g['gamesPlayed'], 'gsax': g.get('gsax'), 'rest': g.get('restDays')} for g in out.values()])
+                          'gp': g['gamesPlayed'], 'gsax': g.get('gsax'), 'rest': g.get('restDays'), 'sv': g.get('savePct'), 'sv_hd': g.get('highDangerSavePct'),
+                          'sv10': g.get('rollingSavePct')} for g in out.values()])
 
 
 def nhl_goalies():
@@ -333,7 +335,7 @@ def nhl_goalies():
     y = int(season_start()[:4])
     path, last_path = 'nhl_feed_goalies.csv', f'nhl_feed_goalies_{y - 1}.csv'
     df, fresh = _saved(path, 44)
-    if not fresh:
+    if not fresh or 'sv' not in df:             # a file saved before 2026-12-10 has no save percentages
         new = _goalies()
         if new is not None and len(new) >= 40:
             df = new
@@ -350,7 +352,9 @@ def nhl_goalies():
     p = g['id'].map(prior).fillna(0.0) * m.GOALIE_LAST_W
     g['value'] = ((g['gsax'] + p * m.GOALIE_PRIOR_GP) / (g['gp'] + m.GOALIE_PRIOR_GP)).round(3)
     g['key'], g['starts'] = g['name'].map(m.norm), g['gp']
-    return g[['abbr', 'name', 'key', 'gp', 'starts', 'value', 'rest']].sort_values(['abbr', 'gp'], ascending=[True, False])
+    for c in ('sv', 'sv_hd', 'sv10'):           # share of shots stopped: season, hardest shots, last 10 games
+        g[c] = pd.to_numeric(g[c], errors='coerce') if c in g else float('nan')
+    return g[['abbr', 'name', 'key', 'gp', 'starts', 'value', 'rest', 'gsax', 'sv', 'sv_hd', 'sv10']].sort_values(['abbr', 'gp'], ascending=[True, False])
 
 
 def _minutes(v):
