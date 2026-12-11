@@ -1,6 +1,6 @@
 {
  "sport": "cfb",
- "generated": "2026-12-11T12:19:49-05:00",
+ "generated": "2026-12-11T16:20:00-05:00",
  "teams": {
   "San José State": {
    "checked": "2026-11-26T09:42:42-05:00",
@@ -209,7 +209,7 @@
    "watch": []
   },
   "Alabama": {
-   "checked": "2026-11-26T09:41:56-05:00",
+   "checked": "2026-12-11T16:20:00-05:00",
    "watch": [
     {
      "direction": "unclear",
@@ -1368,7 +1368,7 @@
    ]
   },
   "Cincinnati": {
-   "checked": "2026-11-26T09:41:56-05:00",
+   "checked": "2026-12-11T16:20:00-05:00",
    "watch": []
   },
   "North Texas": {
@@ -2966,6 +2966,35 @@
    "checked": "2026-12-10T09:36:58-05:00",
    "basis": "reported",
    "story": "Army co-captain and defensive back Stephen Nnadozie is out with a right-leg injury suffered against Rice, which hurts Army. No quarterback injuries are reported for either team. Final availability comes with game-day reports."
+  },
+  "401874406": {
+   "checked": "2026-12-11T16:20:00-05:00",
+   "verdict": "unexplained",
+   "why": "No opt-outs or injuries are confirmed for either team yet, so nothing found explains why the market is lower on Alabama. Part of the difference is still unexplained.",
+   "story": "This is the Gasparilla Bowl, and no player opt-outs or injuries are confirmed for Alabama or Cincinnati yet. Cincinnati lost 42-10 at BYU in its last game, which hurt our rating of the Bearcats, and Alabama lost to Auburn 30-23. Watch for opt-outs and transfers before the game.",
+   "basis": "unclear",
+   "numbers": {
+    "gap_left": 11.2
+   },
+   "sources": [
+    {
+     "source": "Sports Betting Dime bowl opt-out tracker",
+     "url": "https://www.sportsbettingdime.com/news/college-football/2026-bowl-opt-out-tracker-players-injuries/",
+     "date": "2026-12-11"
+    }
+   ],
+   "reasons": [
+    {
+     "text": "The bowl opt-out tracker lists no confirmed player updates for Alabama or Cincinnati as of Dec. 11.",
+     "source": "Sports Betting Dime",
+     "url": "https://www.sportsbettingdime.com/news/college-football/2026-bowl-opt-out-tracker-players-injuries/",
+     "date": "2026-12-11"
+    }
+   ],
+   "swings": {
+    "Alabama": "The 30-23 loss to Auburn barely changed our Alabama rating; the new bowl matchup is the main change, and no opt-outs are confirmed yet.",
+    "Cincinnati": "Cincinnati's 42-10 loss at BYU cut our rating by 2.5 points; no opt-outs or injuries are confirmed for the bowl yet."
+   }
   }
  }
 }
