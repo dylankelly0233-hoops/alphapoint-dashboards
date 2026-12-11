@@ -35,7 +35,9 @@ MAYBE = re.compile(r'\b(?:if|may|might|could|questionable|until|when|not)\b', re
 NAME = re.compile(r"\b[A-Z][\w'’.-]+ (?:[A-Z][\w'’-]+)(?: (?:Jr\.|Sr\.|II|III|IV))?")
 STARTED = re.compile(r"(?:started|starting)[^.;]{0,25}?\b(?:last|past|previous)?\s*(\w+) (?:straight |consecutive )?(?:games|starts)|(\w+) straight starts", re.I)
 SINCE = re.compile(r'\b(?:out|sidelined|on (?:injured reserve|IR))\b[^.;]{0,20}? since Week (\d+)', re.I)
-_QB = None
+DEBUT = re.compile(r"\b(?:debut|(?:has|had|have)(?:n't| not| yet to) play(?:ed)? (?:yet |a (?:game|minute) )?(?:this|all) (?:season|year)|yet to play)\b", re.I)
+DEBUTED = re.compile(r'\b(?:made|since|after|in) (?:his|her|the|a) (?:\w+ )?debut\b', re.I)
+_QB, _PLAYED = None, {}
 
 
 def _qb_starts():
@@ -47,6 +49,31 @@ def _qb_starts():
         except (OSError, ValueError):
             _QB = {}
     return _QB
+
+
+def _played(sport):
+    """{team: [players with minutes this season]}, from the rosters in injury_candidates_{sport}.json."""
+    if sport not in _PLAYED:
+        try:
+            t = json.load(open(os.path.join(HERE, f'injury_candidates_{sport}.json'), encoding='utf-8')).get('teams') or {}
+        except (OSError, ValueError):
+            t = {}
+        _PLAYED[sport] = {k: [p['name'] for p in v.get('roster') or [] if (p.get('mpg') or 0) > 0] for k, v in t.items()
+                          if isinstance(v, dict)}
+    return _PLAYED[sport]
+
+
+def debut_issue(sport, teams, text):
+    """'Has not played this season' / 'his debut' about someone who has already played (Solo Ball, UConn, 2026-12-11), or None."""
+    for s in re.split(r'(?<=[.;])\s+', text):
+        if not DEBUT.search(s) or DEBUTED.search(s):
+            continue
+        for t in teams:
+            for p in _played(sport).get(t) or []:
+                last = re.sub(r' (?:Jr\.|Sr\.|II|III|IV)$', '', p)
+                if re.search(rf'\b{re.escape(last)}\b', s):
+                    return f'{p} has already played this season'
+    return None
 
 
 def qb_issue(teams, text):
@@ -91,7 +118,7 @@ def blocks(sport, teams, text):
     m = BROKEN.search(text)
     if m:
         return f'"{m.group(0)}": broken text'
-    return qb_issue(teams, text) if sport == 'nfl' else None
+    return qb_issue(teams, text) if sport == 'nfl' else debut_issue(sport, teams, text)
 
 
 def _style(text, most, words=34):

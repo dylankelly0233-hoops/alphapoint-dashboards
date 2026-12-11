@@ -383,6 +383,10 @@ def bowl_name(note):
     return re.sub(r'(First Round|Quarterfinal|Semifinal) Game\b', r'\1', s) or 'Bowl game'
 
 
+# Dylan, 2026-12-11: bowls get no cover chances and stay off Best spots. Our v2 lines in bowls 2019-26: gaps of 3+ points went
+# 103-107 vs the close (58-47 vs the opener, too few to trust) and missed by 13.6 points a game, the closing line by 12.0.
+BOWL_NOTE = ("Not priced: our ratings don't know about bowl opt-outs, transfers or coaching changes. In past bowls where we were "
+             "3+ points off the closing line, our side won 103 and lost 107.")
 BOWL_WINDOW = pd.Timedelta(days=7)      # news scan and Research Assistant work: bowls kicking off within a week
 
 
@@ -969,6 +973,8 @@ def generate_html(p4, vals, sched, week, season_type, info):
                                    'marquee': next(iter(info['featured'].get(r.game_id) or []), None),
                                    'tv': getattr(r, 'tv', None) if isinstance(getattr(r, 'tv', None), str) else None},
                              open_src='cfbd' if str(r.game_id) in info.get('open_cfbd', ()) else None, hold=nh)
+        if bowl and sp:                              # BOWL_NOTE: no bowl is priced or listed on Best spots
+            sp.update(priced=[], watch=None, systems=[])
         if not held:
             extra += sy.flv_items('cfb', (sp or {}).get('priced'), (sp or {}).get('flags'))
         tag_html = ex.tag(bowl_name(r.note), 'watch', r.note) if bowl else ''
@@ -989,11 +995,11 @@ def generate_html(p4, vals, sched, week, season_type, info):
         if not r.completed:
             odds_html = oa.sharp_row((info.get('sharp') or {}).get(frozenset((r.home, r.away))),
                                      str, info.get('odds_fetched'), theme.k, theme.esc)
-        pr = '' if big or r.completed else val.card_row('cfb', r.margin, mk_t, r.home, r.away, info['val_live'])
-        pr += '' if r.completed else tot.card_row('cfb', t_ours, t_mkt)
+        pr = '' if big or bowl or r.completed else val.card_row('cfb', r.margin, mk_t, r.home, r.away, info['val_live'])
+        pr += '' if bowl or r.completed else tot.card_row('cfb', t_ours, t_mkt)
         # since 2026-11-24 the line is our model's: its own home-field part (no separate crowd term), rating gap the rest
         why_html = ex.why_row([('Ratings', r.margin - _hfa(r)), ('Home field', _hfa(r))], r.margin, mkt_margin, r.home, r.away, lead=pr,
-                              note='' if r.completed else ex.LOPSIDED_NOTE if big else ex.NO_EDGE)
+                              note='' if r.completed else BOWL_NOTE if bowl else ex.LOPSIDED_NOTE if big else ex.NO_EDGE)
         ra_html = gr.card_row('cfb', r.game_id, r.margin, mkt_margin, r.home, r.away, r.home, r.away, bool(r.completed),
                               sharp=(info.get('sharp') or {}).get(frozenset((r.home, r.away))), opened=info['opened'].get(str(r.game_id)))
         mu_html = ''

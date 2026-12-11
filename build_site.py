@@ -892,7 +892,7 @@ INFO = [      # high level on purpose (Dylan, 2026-12-07): what goes in and how 
                                    "games, by more than luck would explain, and still be working in recent seasons. Most ideas "
                                    "we test fail."),
         ('How it gets out', "We keep scoring every strategy on new games. If it stops working, it is paused."),
-        ('What is left out', "Games where news explains why we differ from the market, and blowouts. The NBA and NHL have nothing "
+        ('What is left out', "Games where news explains why we differ from the market, college bowl games, and blowouts. The NBA and NHL have nothing "
                              "listed until a strategy there passes."),
     ]),
     ('How the site updates', [

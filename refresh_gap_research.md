@@ -279,6 +279,9 @@ after an ankle sprain), our line is the with-regular number, and `if_out` gives 
 Write `why` as one plain sentence a bettor can read in five seconds. If a team's `history` shows we've been higher or lower on it for 4+ straight games, say whether you found a reason or not.
 
 ## Before you push: the checker (Dylan, 2026-12-08)
+Before you write "debut" or "has not played this season", look him up in the `roster` in `injury_candidates_<sport>.json` and
+on the Injury Wire: minutes a game there means he has played.
+
 Run `python3 note_check.py --since 3`. It reads every note you stamped in the last 3 hours. Fix what it lists and run it again
 until it says `ALL CLEAR`. BLOCK = wrong, and the site hides it anyway; FIX = unclear to a reader. Fix the sentence, never the
 checker, and never re-stamp an entry to get past it. If one is a false alarm, reword the sentence; still stuck after two tries,
