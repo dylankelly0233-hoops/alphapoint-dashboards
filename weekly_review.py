@@ -353,17 +353,13 @@ def kill_switch(df):
     return out
 
 
-def best_spots_record(scored):
-    """
-    Live record of Best spots (best_spots_log.csv, written by build_site.py the first time each pick is listed):
-    did the side win against the line it was listed at, and did the line move its way by the close? Grouped by why it
-    was listed (each proven spot / system / teaser legs / line-move watch) and, for Priced value, by strength tier.
-    Internal only: it checks that what we proved on past seasons is holding up; it is not a public record of picks.
-    """
+def spots_rows(scored):
+    """One graded row per finished Best spots pick (best_spots_log.csv), or None with no log. Shared by the Sunday email
+    (best_spots_record) and the live records on the site (strategy_live.py), so the two always agree."""
     try:
         log = pd.read_csv('best_spots_log.csv', dtype={'gid': str})
     except (OSError, ValueError):
-        return ['  No Best spots logged yet.']
+        return None
     rows = []
     for r in log.itertuples():
         d = scored.get(r.sport)
@@ -401,7 +397,20 @@ def best_spots_record(scored):
         key = (r.detail if r.reason == 'system' else 'teaser' if r.reason == 'teaser' else
                f'{r.sport}_{r.kind}|{str(r.detail).rsplit(" ", 1)[0]}' if r.reason == 'priced' else None)
         rows.append({'group': f'{r.sport.upper()} {r.reason}: {r.detail}', 'reason': r.reason, 'tier': tier, 'won': won, 'clv': clv,
-                     'key': key, 'listed': r.listed})
+                     'key': key, 'listed': r.listed, 'sport': r.sport, 'gid': str(r.gid), 'kind': r.kind, 'day': g['kickoff']})
+    return rows
+
+
+def best_spots_record(scored):
+    """
+    Live record of Best spots (best_spots_log.csv, written by build_site.py the first time each pick is listed):
+    did the side win against the line it was listed at, and did the line move its way by the close? Grouped by why it
+    was listed (each proven spot / system / teaser legs / line-move watch) and, for Priced value, by strength tier.
+    Internal only: it checks that what we proved on past seasons is holding up; it is not a public record of picks.
+    """
+    rows = spots_rows(scored)
+    if rows is None:
+        return ['  No Best spots logged yet.']
     if not rows:
         return ['  No finished Best spots games yet.']
     df = pd.DataFrame(rows)
@@ -442,7 +451,7 @@ def nba_points():
     return {} if d is None or d.empty else dict(zip(zip(d['date'].astype(str), d['home'], d['away']), (d['home_pts'] + d['away_pts']).astype(float)))
 
 
-def tracking_record(scored):
+def tracking_rows(scored):
     """Leans we track but have NOT proven (never on Best spots): graded vs the first-seen line and the last line.
     CFB logs context 'los' = [side, gap]; CBB and NFL log context 'track' = [[key, side], ...] (spreads only);
     NBA logs Cold Snap Over with Pinnacle's last total in context 'total', graded on total points."""
@@ -465,11 +474,18 @@ def tracking_record(scored):
                     line = (ctx.get('total') or [None, None])[1]
                     t = pts.get((g.kickoff.tz_convert(ET).strftime('%Y-%m-%d'), g.home, g.away))
                     if line and t is not None and t != line:
-                        rows.append({'key': key, 'bench': 'last total', 'won': float(t > line)})
+                        rows.append({'key': key, 'bench': 'last total', 'won': float(t > line), 'gid': str(g.game_id), 'sport': sport, 'day': g.kickoff})
                     continue
                 for bench, line in (('first seen', g.opened), ('last line', g.market_last)):
                     if line == line and line is not None and g.result != line:
-                        rows.append({'key': key, 'bench': bench, 'won': float((g.result > line) == (side == 'home'))})
+                        rows.append({'key': key, 'bench': bench, 'won': float((g.result > line) == (side == 'home')), 'gid': str(g.game_id),
+                                     'sport': sport, 'day': g.kickoff})
+    return rows
+
+
+def tracking_record(scored):
+    """tracking_rows, summed up for the Sunday email."""
+    rows = tracking_rows(scored)
     if not rows:
         return ['  No finished tracked games yet.']
     df = pd.DataFrame(rows)

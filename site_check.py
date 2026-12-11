@@ -128,6 +128,8 @@ def check_page(sport, path):
     stats.update(cards=len(cards), upcoming=len(up))
     if not cards:
         warns.append('no game cards (off day?)')
+    if 'id="strategies"' not in page:
+        warns.append('no Strategies tab')
     no_line, no_pop, broken, no_mkt, no_pin, unresearched = [], [], [], 0, 0, []
     disagree = []
     owed = _owed(sport)       # gaps the Research Assistant owes now (gap_todo)

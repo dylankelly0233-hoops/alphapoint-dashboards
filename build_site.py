@@ -303,14 +303,14 @@ def proven_markets():
 SLICE_NAMES, slice_label = sy.SLICE_NAMES, sy.slice_label      # shared with the game cards (systems.flv_items)
 
 
-def proven_list():
-    """Every proven slice in segment_test.json, in words."""
+def proven_list(sport=None):
+    """Every proven slice in segment_test.json (or one sport's), in words."""
     try:
         mk = json.load(open(os.path.join(HERE, 'segment_test.json'), encoding='utf-8'))['markets']
     except (OSError, ValueError, KeyError):
         return 'none yet'
     names = [slice_label(m.split('_')[0], m.split('_')[1], sl) for m, segs in mk.items()
-             for sl, r in segs.items() if r.get('passed') and not r.get('off_best_spots') and m.split('_')[0] in BEST_SPORTS
+             for sl, r in segs.items() if r.get('passed') and not r.get('off_best_spots') and m.split('_')[0] in ((sport,) if sport else BEST_SPORTS)
              and strict_proof(r.get('all') or {}, f'{m}|{sl}')]
     return ', '.join(names) or 'none yet'
 
@@ -1039,7 +1039,7 @@ def criteria_why(key):
             f'({c["recent_seasons"]}).')
 
 
-def strategy_record(key, sysr):
+def strategy_record(key, sysr, sport=None):
     """One line on how a strategy has done, from the same test files the site uses."""
     if key in sysr:
         r = sysr[key]
@@ -1048,7 +1048,9 @@ def strategy_record(key, sysr):
         return (f'{100 * a["rate"]:.0f}% of {a["n"]:,} past games against the {"opening" if b == "open" else "closing"} line'
                 + (' (only just passed)' if r.get('tentative') else '')
                 + ('' if r.get('passed') else ' (not passing right now, so not on Best spots)'))
-    return {'priced': f'listed only in markets that passed: {proven_list()}; each row shows that market\'s own record',
+    if key == 'priced' and sport and proven_list(sport) == 'none yet':
+        return f'nothing in {"the NFL" if sport == "nfl" else SPORT_LABEL[sport].lower()} has passed our tests yet'
+    return {'priced': f'listed only in markets that passed: {proven_list(sport)}; each row shows that market\'s own record',
             'teaser': '76% of 746 legs at the closing line, 2014–26 (75–78% in each of the last five seasons). A two-team '
                       'teaser at −110 needs 72.4% per leg, which this clears; at −120 it needs 73.9%, too thin to prove, '
                       'so it only clears break-even at −110 or better',
@@ -1063,8 +1065,22 @@ def strategy_record(key, sysr):
             'nfl_def_fade': '54% of 1,061 against the close, 53% of 1,004 against the opener (retired)'}.get(key, '')
 
 
-def spots_guide():
-    """The Strategies page: what each Best spots strategy does, in plain English, with its badge and record."""
+_LIVE = []
+
+
+def live_records():
+    """strategy_live.load(), once per build."""
+    if not _LIVE:
+        import strategy_live
+        _LIVE.append(strategy_live.load())
+    return _LIVE[0]
+
+
+LEAGUE_STRATS = {'nfl': ('NFL',), 'cfb': ('college football',), 'cbb': ('college basketball',), 'nba': ('NBA',), 'nhl': ('NHL',)}
+
+
+def strategy_cards(sport=None):
+    """(cards on Best spots, cards we only track) as HTML: every strategy, or one league's (its page's Strategies tab)."""
     try:
         sysr = {k: r for rs in json.load(open(os.path.join(HERE, 'system_test.json'), encoding='utf-8'))
                 .get('systems', {}).values() for k, r in rs.items()}
@@ -1104,33 +1120,91 @@ def spots_guide():
         if r.get('passed'):
             return False, 'It passed, but only just: the low end of its likely range is under 51%.'
         return False, 'It is not passing its test right now.'
+    import strategy_live
+    live = live_records()
     cards, tracked = '', ''
     for key, sports, what, why in STRATEGY_GUIDE:
+        if sport and not any(w.lower() in sports.lower() for w in LEAGUE_STRATS[sport]):
+            continue
         on, why_not = status(key)
+        if sport and key == 'nfl_def_fade':              # retired: kept on the Strategies page only, with the story
+            continue
+        if sport and key == 'priced' and on and proven_list(sport) == 'none yet':
+            on, why_not = False, f'It has passed our tests in other leagues, but not for the {SPORT_LABEL[sport]} yet.' \
+                if sport == 'nfl' else f'It has passed our tests in other leagues, but not for {SPORT_LABEL[sport].lower()} yet.'
+        now = strategy_live.text(live, key, sport) if key not in ('nfl_def_fade', 'mlb_aces_under') else ''
+        if key == 'priced' and not on and 'no finished games' in now:      # shown grey on cards there, not graded
+            now = ''
         t = timing[key] if key in timing else system_timing(key)
         card = (f'<section class="card strat" id="strat-{key}"><h3>{theme.esc(sy.NAMES.get(key, key))}</h3>'
                   f'<p class="stratmeta">{_badge(t) if t and on else "<span class=\"tm timing\">Tracking</span>"}'
-                  f'<span>{theme.esc(sports)}</span></p>'
+                  f'<span>{theme.esc(SPORT_LABEL[sport] if sport else sports)}</span></p>'
                   + (f'<p class="hint"><b>Not on Best spots.</b> {theme.esc(why_not)}'
                      + ('' if key in ('nfl_def_fade', 'mlb_aces_under') else
                         ' It shows on game cards (grey).' if key in ('cfb_lag', 'nba_cold_over') else
                         ' It still shows on game cards (grey), and is re-tested every month.')
                      + '</p>' if not on else '')
                   + f'<p><b>What it does.</b> {theme.esc(what)}</p>'
-                  f'<p><b>Why it can work.</b> {theme.esc(why.format(proven=proven_list()))}</p>'
-                  f'<p class="hint"><b>Record:</b> {theme.esc(strategy_record(key, sysr))}</p>'
+                  f'<p><b>Why it can work.</b> {theme.esc(why.format(proven=proven_list(sport)))}</p>'
+                  f'<p class="{"srec" if sport else "hint"}"><b>{"Past seasons" if now else "Record"}:</b> {theme.esc(strategy_record(key, sysr, sport))}</p>'
+                  + (f'<p class="{"srec" if sport else "hint"}"><b>Live:</b> {theme.esc(now)}</p>' if now else '')
+                  + ''
                   + (f'<p class="hint"><b>Checks:</b> {theme.esc(criteria_text(key))}</p>' if criteria_text(key) else '')
                   + '</section>')
         if on:
             cards += card
         else:
             tracked += card
+    return cards, tracked
+
+
+def league_strategies(sport):
+    """The Strategies tab on a league page (Dylan, 2026-12-10): this league's strategies, the proven ones first, with their
+    past-season and live records. Added to the built page by add_strategies, so every build has the latest numbers."""
+    cards, tracked = strategy_cards(sport)
+    lead = ('<section class="card"><h3>Strategies</h3><p>A strategy is a simple rule that points to one side of a game. We test each '
+            'one on past seasons, then keep score on new games. <b>Past seasons</b> is how it did in our tests. <b>Live</b> is how it '
+            'has done on real games since we started keeping score, updated every hour. Past results are no guarantee. This is '
+            'research, not picks. <a href="index.html#spotsguide">How we test, and what the labels mean</a></p></section>')
+    if not cards and not tracked:
+        body = ('<section class="card"><h3>None yet</h3><p>We have tested many hockey ideas on past seasons, such as fading backup goalies '
+                'and tired teams. None has held up well enough to list or track. If one does, it will show here.</p></section>')
+    else:
+        body = ((f'<h2 class="stratsh">Passed our tests</h2><div class="stratgrid">{cards}</div>' if cards else '')
+                + (f'<h2 class="stratsh">Tracking: not proven yet</h2><div class="stratgrid">{tracked}</div>' if tracked else ''))
+    css = '\n'.join(l for l in LANDING_CSS.splitlines() if l.startswith(('.tm', '.strat', '@media (max-width: 560px) { .stratgrid'))
+                    or l.startswith('      border-radius: 4px; color: #fff; margin-right: 6px'))
+    return (f'<style>{css}\n.leaguestrats {{ display: grid; gap: 16px; }} .leaguestrats .card {{ padding: 16px 18px; }} .leaguestrats h3 {{ margin: 0 0 8px; }}'
+            f'.leaguestrats p {{ margin: 0 0 10px; font-size: 14px; line-height: 1.5; }} .leaguestrats p:last-child {{ margin-bottom: 0; }} .leaguestrats a {{ color: var(--accent); }} '
+            f'.leaguestrats .srec {{ background: rgba(100, 116, 139, .1); border-radius: 6px; padding: 8px 10px; }}</style><div class="info leaguestrats">{lead}{body}</div>')
+
+
+def add_strategies(page):
+    """Put the Strategies tab into a built league page, after Featured (replacing the one in a kept copy of the live page)."""
+    path = os.path.join(SITE, page)
+    with open(path, encoding='utf-8') as f:
+        s = f.read()
+    s = re.sub(r'<button data-page="strategies" role="tab">.*?</button>', '', s)
+    s = re.sub(r'<!--strategies-->.*?<!--/strategies-->', '', s, flags=re.S)
+    btn = re.search(r'<button data-page="featured" role="tab">.*?</button>', s)
+    if not btn or s.count('</div></main>') != 1:
+        raise ValueError('no place for the tab')
+    body = league_strategies(page[:-5])
+    s = s[:btn.end()] + '<button data-page="strategies" role="tab">Strategies</button>' + s[btn.end():]
+    s = s.replace('</div></main>', f'<!--strategies--><section class="page" id="strategies">{body}</section><!--/strategies--></div></main>')
+    with open(path, 'w', encoding='utf-8') as f:
+        f.write(s)
+
+
+def spots_guide():
+    """The Strategies page: what each Best spots strategy does, in plain English, with its badge and record."""
+    cards, tracked = strategy_cards()
     badges = ''.join(f'<dt>{_badge(t)}</dt><dd>{theme.esc(TIMING[t][2])}</dd>' for t in TIMING)
     intro = [
         ('How Best spots works',
          '<p>Best spots lists upcoming games where a strategy that <b>passed all of our tests</b> applies. Anything '
-         'short of that is listed under Tracking below and stays off. Past results are no guarantee, every record shown is '
-         'from the backtest, and this is research, not picks.</p><details class="method"><summary>The tests, and when a strategy is '
+         'short of that is listed under Tracking below and stays off. Past results are no guarantee, each strategy shows '
+         'its past-season test and its live results since we started keeping score, and this is research, not picks.</p><details class="method"><summary>The tests, and when a strategy is '
          'paused</summary><div>To be listed, it beat the line in the earlier and later years of past seasons on its own; the low end of its likely win rate is '
          '51% or better (not a near miss); it has 300+ past games; its rule was set before the later years were looked at; '
          'its record beats what the best of the ideas tested alongside it would reach by luck alone; and it is still above '
@@ -1510,6 +1584,11 @@ def main():
         model_performance.build()
     except Exception as e:
         print(f'  ! model performance: {e}')
+    for page in sorted(ACTIVE):                     # each league page's Strategies tab, with records graded just above
+        try:
+            add_strategies(page)
+        except Exception as e:                      # never block publishing: the page works without the tab
+            print(f'  ! {page}: no Strategies tab: {e}')
     # Render before opening the file: a crash used to leave an empty home page live (2026-11-29). On failure the
     # last published copy is kept instead.
     for page, render in (('index.html', lambda: landing(results)), ('legal.html', legal_page)):
