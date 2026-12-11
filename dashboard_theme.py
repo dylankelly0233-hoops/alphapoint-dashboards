@@ -112,7 +112,7 @@ TIPS = {
     'Edge': 'How far our line is from the market, shown as the side our number likes. It is a reason to look closer, not a bet.',
     'Research Assistant': 'An AI assistant reads the news before the game and answers two questions. What has changed that our line may not know about, like an injury, a player coming back or a new coach? And when our line is far from the market, why? Each item links to its source. It never changes our line.',
     'Strategies': 'Every strategy that applies to this game, grouped by what it says to bet. Each line names the strategy and why it applies. Green = proven (it can appear on Best spots); grey "tracking" = being watched, not proven, never a Best spots pick. See the Strategies tab for how each one works.',
-    'Line': 'Where the spread opened (or was first seen) and where it is now. A move toward our number means the market is coming around to it; a move away means it disagrees.',
+    'Line': 'Where the spread opened (or was first seen) and where it is now. A move toward our number means the market is coming around to it; a move away means it disagrees; past our number means it crossed our line and kept going.',
     'Value': 'What our disagreement with the market is worth. Fair = the market moved only part of the way toward our number: the share of past gaps vs the opening line that showed up in results (it is small, and re-tuned weekly). The cover chance at the posted line counts key numbers (NFL 3 and 7) and pushes; −110 needs 52.4% to break even. The second line is how often gaps this size saw the line move toward our number.',
     'Our pricing': 'How our line is built, in points toward each team: the rating gap, then home edge and any crowd, game-situation, back-to-back or goalie adjustments. A Spread line appears only when the posted spread clears −110 at our fair line (the market moved part of the way toward our number, by how much of past gaps showed up in results, with key numbers and pushes counted). A Total line appears when our total clears −110 or sits 3+ points from the market. Hover the percentage for the fair number.',
     'Why': 'How our projected line is built, in points toward each team: the rating gap between the teams, then home edge and any game-situation or goalie adjustments. It adds up to our line, so you can see whether a gap with the market comes from the ratings or from an adjustment the market may already know about.',
@@ -305,8 +305,8 @@ def game_card(when, venue, away, home, projected, market, final='', edge='', tag
         chips.append(f'<span class="gchip">Injuries ({n_inj})</span>')
     if 'Lopsided (' in (move or ''):
         chips.append('<span class="gchip warnc">Lopsided liquidity</span>')
-    if 'BIG EDGE' in (move or '').upper() and 'Matchup' in (move or ''):
-        chips.append('<span class="gchip">Matchup edge</span>')
+    if 'BIG ADVANTAGE' in (move or '').upper() and 'Matchup' in (move or ''):
+        chips.append('<span class="gchip">Matchup advantage</span>')
     if popup:
         title = f'{esc(away["name"])} {"vs" if (venue or "").startswith("Neutral") else "at"} {esc(home["name"])}'
         toggle = ''

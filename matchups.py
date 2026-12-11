@@ -491,7 +491,7 @@ def card_row(game_id, text_score):
     """The one-line Matchup summary + button for a game card."""
     if text_score:
         text, s = text_score
-        badge = 'Big edge' if abs(s) >= BIG else 'Edge'
+        badge = 'Big advantage' if abs(s) >= BIG else 'Advantage'     # not 'edge': that word means a betting edge here
         summary = f'<span class="mu-pill{" big" if abs(s) >= BIG else ""}">{badge}</span> {theme.esc(text)}'
     else:
         summary = '<span class="hint">No big mismatches</span>'

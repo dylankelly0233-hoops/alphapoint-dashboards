@@ -450,7 +450,7 @@ def bet_text(it, ctx):
     if b == 'close' and it.get('name') == NAMES['nba_cold_over']:
         return 'Tested vs the closing total, not proven yet'
     if b == 'close':
-        return f'Tested vs the closing line: {what} (held up against the closing line in past seasons)'
+        return f'Tested angle: {what}. In past seasons this side beat the closing line.'
     ctx = ctx or {}
     if side in ('home', 'away'):
         o, now = ctx.get('opened'), ctx.get('market')

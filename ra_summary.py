@@ -214,7 +214,8 @@ def news(sport, gid, note, teams, sized=()):
         d = {i.get('direction') for i in items}
         if len(d) == 1 and d <= {'too_low', 'too_high'} and not (key in sized and d == {'too_high'}) and not re.search(
                 r'weaker|stronger|our (?:\w+ )?rating|(?:helps|hurts) ', ' '.join(i.get('text', '') for i in items), re.I):
-            out.append(f'So {_the(sport, name)} may be {"better" if d == {"too_low"} else "worse"} than our rating says.')
+            out.append(f'Our rating may not fully reflect that yet, so {_the(sport, name)} could be '
+                       f'{"stronger" if d == {"too_low"} else "weaker"} than it shows.')
     links, seen = [], set()
     for s in src:
         url, label = s.get('url'), s.get('source') or 'source'
@@ -357,7 +358,10 @@ def block(sport, gid, ours, market, home, away, home_name, away_name, wire=None,
                 swings.append(theme.esc(_end(gr.plain(why))))
     if not no_line and opened is not None and opened == opened and abs(market - opened) >= 1 and sport not in ('nhl', 'epl'):
         a, b = abs(shown - market), abs(shown - opened)
-        way = '' if abs(a - b) < 0.25 else f' {"toward" if a < b else "away from"} our number'
+        if (opened - shown) * (market - shown) < 0 and min(a, b) >= 0.25:
+            way = ', past our number'                       # it crossed our line: not 'toward' (Dylan, 2026-12-11)
+        else:
+            way = '' if abs(a - b) < 0.25 else f' {"toward" if a < b else "away from"} our number'
         more.append(f'The line has moved {_pts(market - opened)}{way} since we first saw it.')
     maybe = []
     for x in gr.if_out_game(sport, gid, home, away, ours, wire)[:2]:

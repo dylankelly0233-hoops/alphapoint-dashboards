@@ -47,6 +47,7 @@ points, what they leave open, the backup-quarterback note, the line move. You wr
 - **No lines, gap sizes, point values or "still unexplained"**: the build adds them around your text. Don't repeat it.
 - Good: "Patriots quarterback Drake Maye is out with a broken leg, so backup Tommy DeVito starts again. That hurts New
   England. Vikings pass rusher Andrew Van Ginkel hurt his shoulder Sunday, and his status for Thursday is the thing to watch."
+- **Plain sentences (Dylan, 2026-12-11).** One player per clause, each with his status now: "X is out for the season (knee); Y is out with a foot injury", never "X is out, after Y (foot)". Say who is out *now*, not the order they got hurt, and don't pack stats, dates and statuses into one sentence.
 - **Write one for every game with a verdict, and for every NFL, CFB and CBB game where either team has a rating-watch
   item, even when our line agrees with the market** (Dylan: readers still need the news there). Create the game entry if it
   has none; it can hold only `story` and `checked`. No extra searches: write it from what you already found. NBA and NHL:

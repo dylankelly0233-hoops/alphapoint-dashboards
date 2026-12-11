@@ -413,12 +413,14 @@ def line_move(opened, current, ours, home, away, label='Opened'):
     if abs(current - opened) < 0.5:
         return f'<div class="lmove">{theme.k("Line")}{label} {was} · no move</div>'
     verdict = ''
-    if not _nan(ours) and abs(abs(ours - current) - abs(ours - opened)) >= 0.25:
+    if not _nan(ours) and (opened - ours) * (current - ours) < 0 and min(abs(opened - ours), abs(current - ours)) >= 0.25:
+        verdict = ' · <span class="neg">moved past our number</span>'       # crossed it: not 'toward' (Dylan, 2026-12-11)
+    elif not _nan(ours) and abs(abs(ours - current) - abs(ours - opened)) >= 0.25:
         toward = abs(ours - current) < abs(ours - opened)
         verdict = (f' · <span class="{"pos" if toward else "neg"}">'
                    f'{"toward" if toward else "away from"} our number</span>')
-    news = (f'<span class="newsflag">Big move: likely news (injury or lineup). Check the Injury Wire before trusting '
-            f'the edge.</span>' if news_move(opened, current) else '')
+    news = ('<span class="newsflag">Big move: likely news (injury or lineup). Check the Injury Wire.</span>'
+            if news_move(opened, current) else '')
     return f'<div class="lmove">{theme.k("Line")}{label} {was} → now <b>{now}</b>{verdict}{news}</div>'
 
 
@@ -625,7 +627,7 @@ def write_home_featured(sport, games):
         json.dump(out, f, ensure_ascii=False, indent=1)
 
 
-NO_EDGE = 'No spread or total clears −110 right now.'
+NO_EDGE = 'At standard −110 prices, our numbers show no value on either side or the total right now.'
 LOPSIDED_NOTE = 'Not priced: in lopsided games the market has been more accurate than ratings.'
 HOME_LABELS = ('Home court', 'Home field', 'Home ice')
 
@@ -650,7 +652,7 @@ def why_row(parts, ours, market, home, away, name=lambda t: t, unit='', digits=1
         if v is None or _nan(v) or abs(v) < 0.5 / 10 ** digits:
             continue
         team = name(home) if v > 0 else name(away)
-        bits.append(f'{theme.esc(lab)} <b>{theme.esc(team)} +{abs(v):.{digits}f}</b>')
+        bits.append(f'{theme.esc(lab)}: <b>{theme.esc(team)} by {abs(v):.{digits}f}</b>')   # not '+0.5' (reads as the underdog)
     if not bits and not lead:
         return ''
     built = f'<span class="pline">Built from: {" · ".join(bits)}</span>' if bits else ''
