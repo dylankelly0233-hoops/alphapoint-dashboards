@@ -349,7 +349,11 @@ def hockey_extra(away, home, name, units, goalies, starters):
     ok = lambda v: v is not None and v == v
     tint = lambda side, big: {'away': (f' mg-away{big}', ''), 'home': ('', f' mg-home{big}')}.get(side, ('', ''))
     x, y = starters.get(away), starters.get(home)
-    if x and y:
+    no_stats = [z for z in (x, y) if isinstance(z, str)]
+    if no_stats:
+        top = (f'<h3 class="mu-sec">The goalies</h3><p class="mu-note">We have no stats yet for {theme.esc(" or ".join(no_stats))}, who is expected in goal, '
+               f'so we can\'t compare the goalies in this game.</p>')
+    elif x and y:
         reg = goalies[goalies['gp'] >= FEW_GOALIE]
         n = len(reg)
 

@@ -128,8 +128,11 @@ def _starter(g, t, short, goalies):
     when no one is named. None without a usable row."""
     x = gr.team_note('nhl', g['game_id'], t, short(t))
     row = m.goalie_for(goalies, t, x.get('goalie'))
+    if x.get('goalie') and row is None:             # traded this season: his stats may sit under his old team
+        hit = goalies[goalies['key'] == m.norm(x['goalie'])].sort_values('gp', ascending=False)
+        row = hit.iloc[0] if len(hit) else None
     if x.get('goalie') and row is None:
-        return None                                 # named, but not in our stats: no guess
+        return str(x['goalie'])                      # named, but not in our stats: the panel says so, no guess
     say = 'Will start' if x.get('goalie_status') == 'confirmed' else 'Expected to start'
     if row is None:
         own = goalies[(goalies['abbr'] == t) & ~(goalies['rest'] > GOALIE_AWAY_DAYS)].sort_values('starts', ascending=False)
