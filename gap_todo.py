@@ -38,6 +38,7 @@ LEAN_FINAL_FIRES = True      # an NBA / NHL pre-game re-check may start a run, a
 WINDOW_H = {'nfl': 24 * 7, 'cfb': 24 * 7, 'nba': 36, 'cbb': 36, 'nhl': 36, 'epl': 72}
 STALE_H, STALE_SOON = 12, 12
 POWER_H, POWER_FRESH_H = 5, 40       # POWER_FRESH_H: same as gap_research.check_text for CBB
+POWER_EVE_HOUR = 18                  # Power 4 / Big East games are due from 6 PM ET the evening before (Dylan, 2026-12-11)
 FINAL_H = 2          # every game showing research is re-verified within its last 2 hours before kickoff
 
 
@@ -71,16 +72,19 @@ def _latest(stamps):
 
 def power_missed(games, teams, notes, now):
     """
-    CBB (Dylan, 2026-12-07: the bigger games must get notes): teams of a Power 4 / Big East game tipping off within
-    POWER_H hours, when nobody has looked at the game yet. Before noon only for games starting before 1 PM: the 11:40 AM
-    run covers the rest. 20+ point games and games with no line are not candidates, so never here.
+    CBB (Dylan, 2026-12-07: the bigger games must get notes; 2026-12-11: earlier, especially Saturdays): teams of a
+    Power 4 / Big East game, from POWER_EVE_HOUR ET the evening before its tip-off day (or within POWER_H hours), when
+    nobody has looked at it since its teams' last games. Games with no line yet are included (news only). 20+ point
+    games are not candidates, so never here.
     """
     out, tz = [], ZoneInfo('America/New_York')
     for gid, g in games.items():
         k = _kick(g)
-        if not g.get('power') or k is None or not now < k <= now + timedelta(hours=POWER_H):
+        if not g.get('power') or k is None or not now < k:
             continue
-        if now.astimezone(tz).hour < 12 and k.astimezone(tz).hour >= 13:
+        kd = k.astimezone(tz)
+        eve = (kd.replace(hour=0, minute=0, second=0, microsecond=0) - timedelta(days=1)).replace(hour=POWER_EVE_HOUR)
+        if now < eve and not k <= now + timedelta(hours=POWER_H):
             continue
         pair = (g.get('home'), g.get('away'))
         last = _latest([(notes.get(gid) or {}).get('checked')] + [c for t in pair for c in [(teams.get(t) or {}).get('checked')]

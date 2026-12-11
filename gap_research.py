@@ -656,7 +656,7 @@ def write_candidates(sport, games, wire_path=None, wire=None, sharp=None, linele
     for g in games:
         o, m = g.get('ours'), g.get('market')
         no_line = m is None or m != m
-        if o is None or o != o or (no_line and sport not in LEAN and not lineless):
+        if o is None or o != o or (no_line and sport not in LEAN and not lineless and not g.get('power')):   # CBB P4: news before lines
             continue
         if no_line:                 # NBA / NHL: every game is researched, line or not
             m = o
@@ -948,7 +948,7 @@ def check_text(sport, gid, kick, teams, start=None, has_line=True, power=False):
     if sport not in LEAN and not n.get('verdict') and not any(x.get('watch') for x in rows) and any(
             not x and (t.get(k) or t.get(nm) or {}).get('watch') for x, (k, nm) in zip(rows, teams)):
         stamps = []          # one team's news is hidden until its next check, so 'no big news' would be a guess
-    if not has_line and sport not in LEAN and start is None:      # needs a line first: usually up by game day
+    if not has_line and sport not in LEAN and start is None and not power:      # needs a line first: usually up by game day
         start = kick.normalize()
     ready = None if sport in LEAN else note_fresh.ready_at(sport, gid)      # both teams' previous games are over
     if ready is not None:
@@ -956,12 +956,10 @@ def check_text(sport, gid, kick, teams, start=None, has_line=True, power=False):
         start = ready if start is None else max(start, ready)
     if not stamps:
         nxt = next_run(sport, kick, now, start)
-        if power and kick.hour < 13 and (has_line or kick.date() > now.date()):      # tips off before the day's first run
-            nxt = {'today': 'this morning', 'tomorrow': 'tomorrow morning'}.get(_clock(kick, now)[0], f'{_clock(kick, now)[0]} morning') + ', before the game'
-            if kick.date() == now.date() and kick - now < pd.Timedelta(hours=2):
-                nxt = 'any time now, before the game starts'
-        elif power and has_line and not nxt:
-            nxt = 'any time now, before the game starts'
+        if power:            # P4 / Big East: from 6 PM ET the evening before (gap_todo.POWER_EVE_HOUR)
+            eve = (kick.normalize() - pd.Timedelta(days=1)) + pd.Timedelta(hours=18)
+            nxt = ('any time now, before the game starts' if now >= eve else
+                   'the evening before the game, from about 6 PM ET')
         nxt = nxt or ('' if has_line else 'once a betting line is posted')
         return True, f'Research Assistant notes {"should " if nxt.startswith("any") else ""}arrive {nxt}.' if nxt else ''
     watch = any(x.get('watch') for x in rows)
