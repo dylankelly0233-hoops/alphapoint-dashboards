@@ -1,12 +1,28 @@
 {
- "generated": "2026-12-11T15:48:25+00:00",
+ "generated": "2026-12-12T08:28:25+00:00",
  "items": [
   {
    "sport": "cfb",
-   "where": "teams/Wyoming/watch[0]",
-   "text": "QB Tyler Hughes (small right forearm fracture) missed the last three games (Nov. 15, 21 and 28); backup Landon Sims went 1-2 and no return has been announced.",
+   "where": "teams/Georgia/watch[0]",
+   "text": "Starting center Drew Bobo (back) missed recent games and running back Nate Frazier (left ankle) was held out of the 34-17 SEC title win over Texas; both statuses for the playoff are unclear.",
    "issues": [
-    "games-missed count (\"missed three games\") last verified 3 days ago: re-count it from the game log"
+    "games-missed count (\"missed recent games\") last verified 3 days ago: re-count it from the game log"
+   ]
+  },
+  {
+   "sport": "cfb",
+   "where": "teams/Indiana/watch[1]",
+   "text": "LB Rolijah Hardy returned vs Purdue after missing several games.",
+   "issues": [
+    "games-missed count (\"missed several games\") last verified 3 days ago: re-count it from the game log"
+   ]
+  },
+  {
+   "sport": "cbb",
+   "where": "teams/Washington/watch[0]",
+   "text": "Wesley Yates III (calf / blood clots) missed 4 straight games through Nov. 29 and Lathan Sommerville (concussion) 2; Washington lost 77-72 at USC on Dec. 2 and we found no report on whether either played or is cleared for Utah. As of Dec. 5 pre-game, still no report on their status. Still no status report as of Dec. 8 pre-game (re-checked).",
+   "issues": [
+    "games-missed count (\"missed 4 games\") last verified 3 days ago: re-count it from the game log"
    ]
   }
  ]
