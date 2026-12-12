@@ -1,6 +1,6 @@
 {
  "sport": "cbb",
- "generated": "2026-12-11T18:05:34-05:00",
+ "generated": "2026-12-11T20:20:46-05:00",
  "teams": {
   "Dayton": {
    "checked": "2026-12-11T18:05:34-05:00",
@@ -35,12 +35,12 @@
    "checked": "2026-12-11T18:05:34-05:00"
   },
   "North Carolina": {
-   "checked": "2026-12-06T13:30:00-05:00",
+   "checked": "2026-12-11T20:20:46-05:00",
    "watch": [
     {
      "direction": "too_high",
      "since": "2026-11-14",
-     "text": "Starter Neo Avdalas (23.8 mpg) broke his left wrist in the 70-78 loss to Georgia on Nov. 14 and was ruled out about two months; his absence is already in our recent results.",
+     "text": "Starter Neo Avdalas (about 24 minutes a game) broke his left wrist in the 70-78 loss to Georgia on Nov. 14 and was ruled out about two months; his absence is already in our recent results.",
      "source": "ESPN",
      "url": "https://www.espn.com/mens-college-basketball/story/_/id/50511206/north-carolina-guard-neo-avdalas-wrist-2-months",
      "date": "2026-11-17"
@@ -81,7 +81,7 @@
    "watch": []
   },
   "San Diego State": {
-   "checked": "2026-12-11T10:20:03-05:00",
+   "checked": "2026-12-11T20:20:46-05:00",
    "watch": []
   },
   "Iowa State": {
@@ -103,7 +103,7 @@
   },
   "Creighton": {
    "watch": [],
-   "checked": "2026-12-09T11:41:30-05:00"
+   "checked": "2026-12-11T20:20:46-05:00"
   },
   "Temple": {
    "checked": "2026-12-01T16:50:00-05:00",
@@ -214,7 +214,7 @@
   },
   "Youngstown State": {
    "watch": [],
-   "checked": "2026-11-23T16:45:00-05:00"
+   "checked": "2026-12-11T20:20:46-05:00"
   },
   "BYU": {
    "checked": "2026-12-09T20:20:19-05:00",
@@ -325,7 +325,7 @@
   },
   "DePaul": {
    "watch": [],
-   "checked": "2026-12-05T16:50:00-05:00"
+   "checked": "2026-12-11T20:20:46-05:00"
   },
   "Purdue": {
    "watch": [],
@@ -420,7 +420,7 @@
    "checked": "2026-12-09T11:41:30-05:00"
   },
   "Gonzaga": {
-   "checked": "2026-12-10T16:46:32-05:00",
+   "checked": "2026-12-11T20:20:46-05:00",
    "watch": [
     {
      "direction": "too_high",
@@ -450,7 +450,7 @@
    "checked": "2026-12-02T17:20:34-05:00"
   },
   "Kansas State": {
-   "checked": "2026-12-11T10:20:03-05:00",
+   "checked": "2026-12-11T20:20:46-05:00",
    "watch": []
   },
   "LSU": {
@@ -472,7 +472,7 @@
   },
   "Marquette": {
    "watch": [],
-   "checked": "2026-12-05T12:19:52-05:00"
+   "checked": "2026-12-11T20:20:46-05:00"
   },
   "Memphis": {
    "checked": "2026-12-11T18:05:34-05:00",
@@ -506,15 +506,24 @@
      "date": "2026-11-30"
     }
    ],
-   "checked": "2026-12-02T19:19:46-05:00"
+   "checked": "2026-12-11T20:20:46-05:00"
   },
   "Ohio State": {
    "watch": [],
-   "checked": "2026-12-06T10:01:56-05:00"
+   "checked": "2026-12-11T20:20:46-05:00"
   },
   "Oregon": {
-   "watch": [],
-   "checked": "2026-12-01T11:44:51-05:00"
+   "watch": [
+    {
+     "direction": "too_high",
+     "since": "2026-12-04",
+     "text": "Forward Taylor Bol Bowen and guard Jasper Johnson were both reported out indefinitely on Dec. 4, so Oregon may be weaker than its earlier results show.",
+     "source": "Action Network via Tip-Off Status",
+     "url": "https://tipoffstatus.com/changes/",
+     "date": "2026-12-04"
+    }
+   ],
+   "checked": "2026-12-11T20:20:46-05:00"
   },
   "Penn State": {
    "checked": "2026-12-08T18:20:43-05:00",
@@ -530,18 +539,15 @@
    ]
   },
   "Providence": {
-   "checked": "2026-12-08T22:45:00-05:00",
+   "checked": "2026-12-11T20:20:46-05:00",
    "watch": [
     {
      "direction": "too_low",
      "since": "2026-11-10",
-     "text": "Leading scorer Devin Vanterpool (shoulder sprain, 16 ppg) has missed the last 6 games (Colorado through the Dec. 2 Stonehill win, including all of the Maui Invitational); if he is cleared, our rating built without him understates the Friars.",
-     "source": "SI (BYU On SI)",
-     "url": "https://www.si.com/college/byu/basketball/previewing-byu-basketball-vs-providence-in-maui-invitational",
-     "date": "2026-11-25",
-     "verified_numbers": [
-      "6"
-     ]
+     "text": "Leading scorer Devin Vanterpool (shoulder sprain, 16 points a game) was reported out indefinitely on Dec. 5; our rating was built without him, so it is not too high, and it understates the Friars only if he returns.",
+     "source": "Action Network via Tip-Off Status",
+     "url": "https://tipoffstatus.com/changes/",
+     "date": "2026-12-05"
     }
    ],
    "verified_numbers": [
@@ -549,7 +555,7 @@
    ]
   },
   "SMU": {
-   "checked": "2026-12-08T18:20:43-05:00",
+   "checked": "2026-12-11T20:20:46-05:00",
    "watch": [
     {
      "direction": "too_low",
@@ -562,7 +568,7 @@
    ]
   },
   "Saint Louis": {
-   "checked": "2026-11-29T13:44:22-05:00",
+   "checked": "2026-12-11T20:20:46-05:00",
    "watch": []
   },
   "Santa Clara": {
@@ -571,7 +577,7 @@
   },
   "South Carolina": {
    "watch": [],
-   "checked": "2026-12-01T17:19:58-05:00"
+   "checked": "2026-12-11T20:20:46-05:00"
   },
   "St. John's": {
    "watch": [],
@@ -687,7 +693,7 @@
   },
   "Georgetown": {
    "watch": [],
-   "checked": "2026-12-02T16:48:00-05:00"
+   "checked": "2026-12-11T20:20:46-05:00"
   },
   "UCLA": {
    "watch": [],
@@ -777,7 +783,7 @@
    "watch": []
   },
   "Wichita State": {
-   "checked": "2026-12-11T10:20:03-05:00",
+   "checked": "2026-12-11T20:20:46-05:00",
    "watch": []
   },
   "Southeast Missouri State": {
@@ -849,7 +855,7 @@
   },
   "Indiana": {
    "watch": [],
-   "checked": "2026-12-07T17:23:07-05:00"
+   "checked": "2026-12-11T20:20:46-05:00"
   },
   "Iowa": {
    "checked": "2026-12-10T16:46:32-05:00",
@@ -879,7 +885,7 @@
   },
   "Missouri": {
    "watch": [],
-   "checked": "2026-12-06T16:47:10-05:00"
+   "checked": "2026-12-11T20:20:46-05:00"
   },
   "NC State": {
    "watch": [],
@@ -913,7 +919,7 @@
      "date": "2026-12-06"
     }
    ],
-   "checked": "2026-12-06T11:25:00-05:00"
+   "checked": "2026-12-11T20:20:46-05:00"
   },
   "UT Arlington": {
    "watch": [],
@@ -983,7 +989,7 @@
   },
   "Butler": {
    "watch": [],
-   "checked": "2026-12-06T13:30:00-05:00"
+   "checked": "2026-12-11T20:20:46-05:00"
   },
   "Dartmouth": {
    "watch": [],
@@ -1003,7 +1009,7 @@
   },
   "Minnesota": {
    "watch": [],
-   "checked": "2026-12-08T17:21:41-05:00"
+   "checked": "2026-12-11T20:20:46-05:00"
   },
   "Nebraska": {
    "watch": [
@@ -1016,20 +1022,20 @@
      "date": "2026-12-01"
     }
    ],
-   "checked": "2026-12-08T18:20:43-05:00"
+   "checked": "2026-12-11T20:20:46-05:00"
   },
   "Notre Dame": {
    "watch": [
     {
      "direction": "unclear",
      "since": "2026-11-28",
-     "text": "Leading scorer Braeden Shrewsberry (ankle, missed the Nov. 28 Stonehill game) and center Logan Duncomb (leg cramps) are both expected to play today per Dec. 4 coverage, though neither is at 100%; guard Tommy Ahneman is still out (right arm) until about early January.",
+     "text": "Leading scorer Braeden Shrewsberry (ankle) and center Logan Duncomb (leg cramps) were expected to play Dec. 4 but were not at 100%; guard Tommy Ahneman is out (right arm) until about early January.",
      "source": "Field Level Media via The Ticket",
      "url": "https://www.theticket.com/2026/12/04/notre-dame-tcu-prepare-for-rematch-of-last-years-ot-battle/",
      "date": "2026-12-04"
     }
    ],
-   "checked": "2026-12-05T12:19:52-05:00"
+   "checked": "2026-12-11T20:20:46-05:00"
   },
   "Pacific": {
    "watch": [],
@@ -1199,7 +1205,7 @@
    "checked": "2026-12-09T20:20:19-05:00"
   },
   "Montana State": {
-   "checked": "2026-12-11T10:20:03-05:00",
+   "checked": "2026-12-11T20:20:46-05:00",
    "watch": []
   },
   "Central Arkansas": {
@@ -1209,6 +1215,10 @@
   "Sam Houston": {
    "checked": "2026-12-11T18:05:34-05:00",
    "watch": []
+  },
+  "Indiana State": {
+   "watch": [],
+   "checked": "2026-12-11T20:20:46-05:00"
   }
  },
  "games": {
@@ -3275,7 +3285,7 @@
    "swings": {
     "Montana State": "Nothing found: no status update on guard Christian King (missed the Nov. 30 game); the 61-80 loss at Northern Arizona on Dec. 5 likely moved the market against Montana State."
    },
-   "checked": "2026-12-11T10:20:03-05:00",
+   "checked": "2026-12-11T20:20:46-05:00",
    "verdict": "unexplained",
    "why": "The news shows no reason for the market's smaller number. Montana State guard Christian King's status is not confirmed. Our line is more confident in San Diego State.",
    "story": "Montana State lost 80-61 at Northern Arizona on Dec. 5 and then beat a weak opponent. Guard Christian King has been in and out of the lineup, and no status is posted for this game. San Diego State has no reported absences.",
@@ -3322,7 +3332,7 @@
    }
   },
   "401909803": {
-   "checked": "2026-12-11T10:20:03-05:00",
+   "checked": "2026-12-11T20:20:46-05:00",
    "swings": {
     "Wichita State": "Wichita State's 93-75 win over Boise State lifted our rating of it, while the market looks to be waiting; no injury news explains the change.",
     "Kansas State": "Kansas State's win over IU Indianapolis moved our rating up slightly; sources disagree on injuries and none was confirmed."
@@ -3412,6 +3422,12 @@
     }
    ],
    "checked": "2026-12-11T18:05:34-05:00"
+  },
+  "401916309": {
+   "checked": "2026-12-11T20:20:46-05:00",
+   "swings": {
+    "SMU": "SMU's wins over DePaul and UTSA raised our rating of it, but forward Jermaine O'Neal Jr. was reported likely out on Dec. 4 and may still miss this game; the market looks to be pricing that."
+   }
   }
  }
 }
