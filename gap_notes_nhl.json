@@ -1,6 +1,6 @@
 {
  "sport": "nhl",
- "generated": "2026-12-12T08:21:52-05:00",
+ "generated": "2026-12-12T11:46:20-05:00",
  "teams": {
   "NSH": {
    "checked": "2026-12-10T19:25:00-05:00",
@@ -92,18 +92,23 @@
    }
   },
   "WPG": {
-   "checked": "2026-12-10T15:21:20-05:00",
+   "checked": "2026-12-12T11:46:20-05:00",
    "tonight": {
-    "gid": "20261210_CHI_WPG",
-    "text": "Nico Daws is confirmed in goal.",
+    "gid": "20261212_WPG_MIN",
+    "text": "Nico Daws is expected in goal.",
     "source": "Daily Faceoff starting goalies",
     "url": "https://www.dailyfaceoff.com/starting-goalies",
-    "date": "2026-12-10"
+    "date": "2026-12-12"
    },
    "goalie": "Nico Daws",
-   "goalie_status": "confirmed",
+   "goalie_status": "expected",
    "watch": [],
-   "injuries": "Alex Iafallo, Dylan DeMelo and Nick Bjugstad are out."
+   "injuries": "Nick Bjugstad and Dylan DeMelo are out; Alex Iafallo is day-to-day.",
+   "injuries_source": {
+    "source": "Daily Faceoff",
+    "url": "https://www.dailyfaceoff.com/teams/winnipeg-jets/line-combinations",
+    "date": "2026-12-12"
+   }
   },
   "ANA": {
    "checked": "2026-12-10T15:21:20-05:00",
@@ -196,22 +201,22 @@
    }
   },
   "TB": {
-   "checked": "2026-12-10T15:21:20-05:00",
+   "checked": "2026-12-12T11:46:20-05:00",
    "tonight": {
-    "gid": "20261210_BOS_TB",
+    "gid": "20261212_PIT_TB",
     "text": "Andrei Vasilevskiy is expected in goal.",
     "source": "Daily Faceoff starting goalies",
     "url": "https://www.dailyfaceoff.com/starting-goalies",
-    "date": "2026-12-10"
+    "date": "2026-12-12"
    },
    "watch": [],
    "goalie": "Andrei Vasilevskiy",
    "goalie_status": "expected",
-   "injuries": "Nikita Kucherov, Anthony Cirelli, Brandon Hagel and Sam O'Reilly are out, along with Conor Geekie and others long term.",
+   "injuries": "Brandon Hagel, Emil Lilleberg, Pontus Holmberg and Conor Geekie are out; Nikita Kucherov, Anthony Cirelli and Sam O'Reilly are day-to-day.",
    "injuries_source": {
     "source": "Daily Faceoff",
     "url": "https://www.dailyfaceoff.com/teams/tampa-bay-lightning/line-combinations",
-    "date": "2026-12-07"
+    "date": "2026-12-12"
    }
   },
   "NJ": {
@@ -347,18 +352,23 @@
    "watch": []
   },
   "MIN": {
-   "checked": "2026-12-10T15:21:20-05:00",
+   "checked": "2026-12-12T11:46:20-05:00",
    "tonight": {
-    "gid": "20261210_MIN_CBJ",
-    "text": "Filip Gustavsson is confirmed in goal.",
+    "gid": "20261212_WPG_MIN",
+    "text": "Jesper Wallstedt is confirmed in goal.",
     "source": "Daily Faceoff starting goalies",
     "url": "https://www.dailyfaceoff.com/starting-goalies",
-    "date": "2026-12-10"
+    "date": "2026-12-12"
    },
-   "goalie": "Filip Gustavsson",
+   "goalie": "Jesper Wallstedt",
    "goalie_status": "confirmed",
-   "injuries": "Jonas Brodin, Olli Maatta, Yakov Trenin and Danila Yurov are out.",
-   "watch": []
+   "injuries": "Olli Maatta and Yakov Trenin are out; Jonas Brodin and Nick Foligno are day-to-day.",
+   "watch": [],
+   "injuries_source": {
+    "source": "Daily Faceoff",
+    "url": "https://www.dailyfaceoff.com/teams/minnesota-wild/line-combinations",
+    "date": "2026-12-12"
+   }
   },
   "PHI": {
    "checked": "2026-12-11T18:05:34-05:00",
@@ -375,18 +385,23 @@
    "injuries": "Dan Vladar and Nikita Grebenkin are out; Porter Martone is day-to-day."
   },
   "PIT": {
-   "checked": "2026-12-10T15:21:20-05:00",
+   "checked": "2026-12-12T11:46:20-05:00",
    "tonight": {
-    "gid": "20261210_PIT_FLA",
-    "text": "Arturs Silovs is confirmed in goal.",
+    "gid": "20261212_PIT_TB",
+    "text": "Arturs Silovs is expected in goal.",
     "source": "Daily Faceoff starting goalies",
     "url": "https://www.dailyfaceoff.com/starting-goalies",
-    "date": "2026-12-10"
+    "date": "2026-12-12"
    },
    "goalie": "Arturs Silovs",
-   "goalie_status": "confirmed",
-   "injuries": "Nicholas Robertson, Elmer Soderblom, Egor Chinakhov and Ryan Graves are out.",
-   "watch": []
+   "goalie_status": "expected",
+   "injuries": "Ryan Graves, Egor Chinakhov and Elmer Soderblom are out; Trevor van Riemsdyk is day-to-day.",
+   "watch": [],
+   "injuries_source": {
+    "source": "Daily Faceoff",
+    "url": "https://www.dailyfaceoff.com/teams/pittsburgh-penguins/line-combinations",
+    "date": "2026-12-12"
+   }
   },
   "SJ": {
    "checked": "2026-12-11T14:20:15-05:00",
