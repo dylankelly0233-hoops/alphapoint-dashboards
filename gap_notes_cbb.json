@@ -1,6 +1,6 @@
 {
  "sport": "cbb",
- "generated": "2026-12-12T16:46:21-05:00",
+ "generated": "2026-12-12T16:49:17-05:00",
  "teams": {
   "Dayton": {
    "checked": "2026-12-11T18:05:34-05:00",
@@ -462,8 +462,17 @@
    ]
   },
   "Marquette": {
-   "watch": [],
-   "checked": "2026-12-11T20:20:46-05:00"
+   "watch": [
+    {
+     "direction": "too_high",
+     "since": "2026-12-10",
+     "text": "Guard Colin Porter (leg) missed the New Hampshire game and is listed questionable for Mississippi State; if he sits, our rating of Marquette is a little high.",
+     "source": "Rotowire",
+     "url": "https://www.rotowire.com/betting/college-basketball/game/marquette-vs-mississippi-state-odds-2026-12-12-3006378",
+     "date": "2026-12-12"
+    }
+   ],
+   "checked": "2026-12-12T16:49:17-05:00"
   },
   "Memphis": {
    "checked": "2026-12-11T18:05:34-05:00",
@@ -487,17 +496,8 @@
    ]
   },
   "Mississippi State": {
-   "watch": [
-    {
-     "direction": "unclear",
-     "since": "2026-11-26",
-     "text": "No. 2 scorer King Grace (wrist) missed the Penn State loss; Chris Jans called it not long-term but gave no return date for Georgia Tech.",
-     "source": "On3",
-     "url": "https://www.on3.com/teams/mississippi-state-bulldogs/news/king-grace-injury-not-long-term-per-mississippi-state-hc-chris-jans/",
-     "date": "2026-11-30"
-    }
-   ],
-   "checked": "2026-12-11T20:20:46-05:00"
+   "watch": [],
+   "checked": "2026-12-12T16:49:17-05:00"
   },
   "Ohio State": {
    "watch": [],
