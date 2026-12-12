@@ -1,6 +1,6 @@
 {
  "sport": "nhl",
- "generated": "2026-12-11T18:05:34-05:00",
+ "generated": "2026-12-12T08:21:52-05:00",
  "teams": {
   "NSH": {
    "checked": "2026-12-10T19:25:00-05:00",
@@ -73,18 +73,23 @@
    "injuries": "Warren Foegele and William Eklund are out."
   },
   "MTL": {
-   "checked": "2026-12-10T15:21:20-05:00",
+   "checked": "2026-12-12T08:21:52-05:00",
    "tonight": {
-    "gid": "20261210_ANA_MTL",
-    "text": "Jacob Fowler is confirmed in goal.",
+    "gid": "20261212_MTL_CBJ",
+    "text": "Jakub Dobes is confirmed in goal.",
     "source": "Daily Faceoff starting goalies",
     "url": "https://www.dailyfaceoff.com/starting-goalies",
-    "date": "2026-12-10"
+    "date": "2026-12-12"
    },
    "watch": [],
-   "goalie": "Jacob Fowler",
+   "goalie": "Jakub Dobes",
    "goalie_status": "confirmed",
-   "injuries": "Chris Kreider, Zack Bolduc and David Reinbacher (illness) are out; Ivan Demidov is day-to-day."
+   "injuries": "Chris Kreider and Zack Bolduc are out; Ivan Demidov and David Reinbacher are day-to-day.",
+   "injuries_source": {
+    "source": "Daily Faceoff",
+    "url": "https://www.dailyfaceoff.com/teams/montreal-canadiens/line-combinations",
+    "date": "2026-12-11"
+   }
   },
   "WPG": {
    "checked": "2026-12-10T15:21:20-05:00",
@@ -172,22 +177,22 @@
    "injuries": "Ryan Pulock (since Dec 10), Anthony Duclair, Kyle Palmieri and Alexander Romanov are out."
   },
   "CBJ": {
-   "checked": "2026-12-10T15:21:20-05:00",
+   "checked": "2026-12-12T08:21:52-05:00",
    "tonight": {
-    "gid": "20261210_MIN_CBJ",
-    "text": "Jet Greaves is confirmed in goal.",
+    "gid": "20261212_MTL_CBJ",
+    "text": "Cam Talbot is the expected starter in goal.",
     "source": "Daily Faceoff starting goalies",
     "url": "https://www.dailyfaceoff.com/starting-goalies",
-    "date": "2026-12-10"
+    "date": "2026-12-12"
    },
    "watch": [],
-   "goalie": "Jet Greaves",
-   "goalie_status": "confirmed",
+   "goalie": "Cam Talbot",
+   "goalie_status": "expected",
    "injuries": "Mathieu Olivier is out.",
    "injuries_source": {
     "source": "Daily Faceoff",
     "url": "https://www.dailyfaceoff.com/teams/columbus-blue-jackets/line-combinations",
-    "date": "2026-12-07"
+    "date": "2026-12-11"
    }
   },
   "TB": {
@@ -210,18 +215,23 @@
    }
   },
   "NJ": {
-   "checked": "2026-12-09T14:21:49-05:00",
+   "checked": "2026-12-12T08:21:52-05:00",
    "tonight": {
-    "gid": "20261209_DET_NJ",
-    "text": "Connor Hellebuyck is likely in goal. Jesper Bratt, Cody Glass and Evan Rodrigues are out.",
-    "source": "Daily Faceoff / CBS Sports NHL injuries",
+    "gid": "20261212_NJ_BOS",
+    "text": "Connor Hellebuyck is the expected starter in goal.",
+    "source": "Daily Faceoff starting goalies",
     "url": "https://www.dailyfaceoff.com/starting-goalies",
-    "date": "2026-12-09"
+    "date": "2026-12-12"
    },
    "watch": [],
    "goalie": "Connor Hellebuyck",
    "goalie_status": "expected",
-   "injuries": "Jesper Bratt, Cody Glass, Evan Rodrigues, Brett Pesce, Amadeus Lombardi, Johnathan Kovacevic and Anthony Mantha are out."
+   "injuries": "Jesper Bratt, Brett Pesce, Johnathan Kovacevic and Cody Glass are out; Evan Rodrigues is day-to-day.",
+   "injuries_source": {
+    "source": "Daily Faceoff",
+    "url": "https://www.dailyfaceoff.com/teams/new-jersey-devils/line-combinations",
+    "date": "2026-12-11"
+   }
   },
   "NYR": {
    "checked": "2026-12-11T14:20:15-05:00",
@@ -276,18 +286,23 @@
    }
   },
   "BOS": {
-   "checked": "2026-12-10T15:21:20-05:00",
+   "checked": "2026-12-12T08:21:52-05:00",
    "tonight": {
-    "gid": "20261210_BOS_TB",
-    "text": "Michael DiPietro is confirmed in goal.",
+    "gid": "20261212_NJ_BOS",
+    "text": "Jeremy Swayman is the expected starter in goal.",
     "source": "Daily Faceoff starting goalies",
     "url": "https://www.dailyfaceoff.com/starting-goalies",
-    "date": "2026-12-10"
+    "date": "2026-12-12"
    },
-   "goalie": "Michael DiPietro",
-   "goalie_status": "confirmed",
-   "injuries": "David Pastrnak and Elias Lindholm are out; Tanner Jeannot and Will Borgen are out with illness.",
-   "watch": []
+   "goalie": "Jeremy Swayman",
+   "goalie_status": "expected",
+   "injuries": "David Pastrnak and Elias Lindholm are out; Tanner Jeannot and Will Borgen are day-to-day.",
+   "watch": [],
+   "injuries_source": {
+    "source": "Daily Faceoff",
+    "url": "https://www.dailyfaceoff.com/teams/boston-bruins/line-combinations",
+    "date": "2026-12-11"
+   }
   },
   "CAR": {
    "checked": "2026-12-11T18:05:34-05:00",
