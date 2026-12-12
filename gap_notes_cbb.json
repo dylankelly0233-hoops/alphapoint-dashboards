@@ -1,6 +1,6 @@
 {
  "sport": "cbb",
- "generated": "2026-12-11T23:20:00-05:00",
+ "generated": "2026-12-12T01:22:00-05:00",
  "teams": {
   "Dayton": {
    "checked": "2026-12-11T18:05:34-05:00",
@@ -633,15 +633,15 @@
    "checked": "2026-11-25T17:42:56-05:00"
   },
   "Wisconsin": {
-   "checked": "2026-12-11T16:46:27-05:00",
+   "checked": "2026-12-12T01:22:00-05:00",
    "watch": [
     {
      "direction": "too_high",
      "since": "2026-11-21",
-     "text": "Wisconsin is down two guards: freshman Jackson Ball is out for the season (knee; hurt Nov. 25 vs Northeastern, announced Nov. 30), and Jack Janicki (17.8 minutes a game) is out with a foot injury.",
-     "source": "WMTV 15 News",
-     "url": "https://www.wmtv15news.com/2026/12/01/wisconsin-guard-jackson-ball-out-season-with-knee-injury-brown-enroll-early/",
-     "date": "2026-11-30"
+     "text": "Wisconsin has lost four guards for the rest of the season: Jack Janicki (foot), Jackson Ball (knee), Josh Manchester (preseason injury) and LaTrevion Fenderson (academically ineligible). Our rating still carries games they played in.",
+     "source": "The Daily Cardinal",
+     "url": "https://www.dailycardinal.com/article/2026/12/wisconsin-basketball-decimated-by-injuries-adds-reclassified-freshman-to-squad",
+     "date": "2026-12-11"
     }
    ]
   },
@@ -931,7 +931,7 @@
   },
   "Villanova": {
    "watch": [],
-   "checked": "2026-12-11T16:46:27-05:00"
+   "checked": "2026-12-12T01:22:00-05:00"
   },
   "Virginia Tech": {
    "watch": [],
@@ -3434,6 +3434,40 @@
     "Ohio State": "Ohio State lost 65-66 at home to Maryland on Dec. 6, and our rating of the Buckeyes fell 0.9 points. I found no injury news that explains the loss."
    },
    "checked": "2026-12-11T23:20:00-05:00"
+  },
+  "401920897": {
+   "checked": "2026-12-12T01:22:00-05:00",
+   "verdict": "partly",
+   "basis": "reported",
+   "why": "Wisconsin has lost four guards for the season, which makes the Badgers weaker than their past results show.",
+   "story": "Wisconsin has lost four guards for the rest of the year: Jack Janicki (foot), Jackson Ball (knee), Josh Manchester (preseason injury) and LaTrevion Fenderson (academically ineligible). That hurts the Badgers, who lost their last two games, and freshman Jalen Brown joined early but may take time to get big minutes. We found no confirmed injury news for Villanova.",
+   "numbers": {
+    "gap_left": 2.0
+   },
+   "sources": [
+    {
+     "source": "The Daily Cardinal",
+     "url": "https://www.dailycardinal.com/article/2026/12/wisconsin-basketball-decimated-by-injuries-adds-reclassified-freshman-to-squad",
+     "date": "2026-12-11"
+    }
+   ],
+   "reasons": [
+    {
+     "text": "Four Wisconsin guards are out for the season; four-star freshman Jalen Brown joined the team early but may take time to earn minutes.",
+     "source": "The Daily Cardinal",
+     "url": "https://www.dailycardinal.com/article/2026/12/wisconsin-basketball-decimated-by-injuries-adds-reclassified-freshman-to-squad",
+     "date": "2026-12-11"
+    }
+   ],
+   "returning": [],
+   "swings": {
+    "Wisconsin": "Wisconsin lost 85-52 at Marquette on Dec. 5 and 65-62 to Purdue on Dec. 9 while down four guards, and the market now rates the Badgers lower than our results-based line does.",
+    "Villanova": "Nothing found: the market moved on Villanova without a clear reason; its recent wins over Temple and Saint Joseph's likely nudged it up."
+   },
+   "verified_numbers": [
+    "85-52",
+    "65-62"
+   ]
   }
  }
 }
