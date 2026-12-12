@@ -1,6 +1,6 @@
 {
  "sport": "cbb",
- "generated": "2026-12-12T01:22:00-05:00",
+ "generated": "2026-12-12T03:22:10-05:00",
  "teams": {
   "Dayton": {
    "checked": "2026-12-11T18:05:34-05:00",
@@ -276,7 +276,7 @@
   },
   "Colorado": {
    "watch": [],
-   "checked": "2026-12-11T18:05:34-05:00"
+   "checked": "2026-12-12T03:22:10-05:00"
   },
   "Stanford": {
    "checked": "2026-12-02T19:19:46-05:00",
@@ -1209,8 +1209,17 @@
    "watch": []
   },
   "Central Arkansas": {
-   "checked": "2026-12-11T18:05:34-05:00",
-   "watch": []
+   "checked": "2026-12-12T03:22:10-05:00",
+   "watch": [
+    {
+     "direction": "too_high",
+     "since": "2026-12-05",
+     "text": "Guard Luke Moore, the Bears' second-leading scorer, missed their last game and has no reported status for Colorado, so Central Arkansas may be weaker than its results.",
+     "source": "Associated Press",
+     "url": "https://www.durangoherald.com/articles/associated-press/colorado-hosts-robinson-and-central-arkansas",
+     "date": "2026-12-11"
+    }
+   ]
   },
   "Sam Houston": {
    "checked": "2026-12-11T18:05:34-05:00",
@@ -3387,10 +3396,41 @@
    "checked": "2026-12-11T18:05:34-05:00"
   },
   "401909766": {
-   "swings": {
-    "Central Arkansas": "Nothing found: the only injury news is guard Iaroslav Niagu listed as sidelined; a 77-38 loss at Houston on Dec. 3 and a 117-52 win over Kansas Christian on Dec. 5 moved the market on the Bears."
+   "verdict": "unexplained",
+   "why": "We found no injury news for either team that explains it. Central Arkansas guard Luke Moore's status is unknown.",
+   "story": "Central Arkansas guard Luke Moore, its second-leading scorer at 9.4 points a game, missed the last game and has no reported status for Saturday. That would hurt the Bears if he stays out. We found no injury news for Colorado.",
+   "basis": "unclear",
+   "numbers": {
+    "injury_pts": {
+     "Central Arkansas": 1.4
+    },
+    "gap_left": 3.5
    },
-   "checked": "2026-12-11T18:05:34-05:00"
+   "sources": [
+    {
+     "source": "Colorado Athletics",
+     "url": "https://cubuffs.com/news/2026/12/10/mens-basketball-buffs-continue-home-stand-with-central-arkansas",
+     "date": "2026-12-10"
+    },
+    {
+     "source": "Associated Press",
+     "url": "https://www.durangoherald.com/articles/associated-press/colorado-hosts-robinson-and-central-arkansas",
+     "date": "2026-12-11"
+    }
+   ],
+   "reasons": [
+    {
+     "text": "Central Arkansas guard Luke Moore missed the 117-52 win over Kansas Christian on Dec. 5 and has no reported status for Saturday.",
+     "source": "Associated Press",
+     "url": "https://www.durangoherald.com/articles/associated-press/colorado-hosts-robinson-and-central-arkansas",
+     "date": "2026-12-11"
+    }
+   ],
+   "returning": [],
+   "swings": {
+    "Central Arkansas": "Our line on the Bears moved after a 38-77 loss at Houston and a 117-52 win without guard Luke Moore; we found no news explaining the change."
+   },
+   "checked": "2026-12-12T03:22:10-05:00"
   },
   "401911462": {
    "swings": {
