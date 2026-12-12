@@ -1,6 +1,6 @@
 {
  "sport": "cbb",
- "generated": "2026-12-12T05:20:11-05:00",
+ "generated": "2026-12-12T10:20:12-05:00",
  "teams": {
   "Dayton": {
    "checked": "2026-12-11T18:05:34-05:00",
@@ -35,7 +35,7 @@
    "checked": "2026-12-11T18:05:34-05:00"
   },
   "North Carolina": {
-   "checked": "2026-12-11T20:20:46-05:00",
+   "checked": "2026-12-12T10:20:12-05:00",
    "watch": [
     {
      "direction": "too_high",
@@ -103,7 +103,7 @@
   },
   "Creighton": {
    "watch": [],
-   "checked": "2026-12-11T20:20:46-05:00"
+   "checked": "2026-12-12T10:20:12-05:00"
   },
   "Temple": {
    "checked": "2026-12-01T16:50:00-05:00",
@@ -411,7 +411,7 @@
    "checked": "2026-12-09T11:41:30-05:00"
   },
   "Gonzaga": {
-   "checked": "2026-12-11T20:20:46-05:00",
+   "checked": "2026-12-12T10:20:12-05:00",
    "watch": [
     {
      "direction": "too_high",
@@ -624,7 +624,7 @@
    "checked": "2026-11-25T17:42:56-05:00"
   },
   "Wisconsin": {
-   "checked": "2026-12-12T01:22:00-05:00",
+   "checked": "2026-12-12T10:20:12-05:00",
    "watch": [
     {
      "direction": "too_high",
@@ -684,7 +684,7 @@
   },
   "Georgetown": {
    "watch": [],
-   "checked": "2026-12-11T20:20:46-05:00"
+   "checked": "2026-12-12T10:20:12-05:00"
   },
   "UCLA": {
    "watch": [],
@@ -838,15 +838,15 @@
   },
   "Boston College": {
    "watch": [],
-   "checked": "2026-12-09T11:41:30-05:00"
+   "checked": "2026-12-12T10:20:12-05:00"
   },
   "George Washington": {
    "watch": [],
-   "checked": "2026-12-11T16:20:00-05:00"
+   "checked": "2026-12-12T10:20:12-05:00"
   },
   "Indiana": {
    "watch": [],
-   "checked": "2026-12-11T20:20:46-05:00"
+   "checked": "2026-12-12T10:20:12-05:00"
   },
   "Iowa": {
    "checked": "2026-12-10T16:46:32-05:00",
@@ -910,7 +910,7 @@
      "date": "2026-12-06"
     }
    ],
-   "checked": "2026-12-11T20:20:46-05:00"
+   "checked": "2026-12-12T10:20:12-05:00"
   },
   "UT Arlington": {
    "watch": [],
@@ -922,7 +922,7 @@
   },
   "Villanova": {
    "watch": [],
-   "checked": "2026-12-12T01:22:00-05:00"
+   "checked": "2026-12-12T10:20:12-05:00"
   },
   "Virginia Tech": {
    "watch": [],
@@ -3268,9 +3268,38 @@
    }
   },
   "401909498": {
-   "checked": "2026-12-10T16:46:32-05:00",
+   "checked": "2026-12-12T10:20:12-05:00",
    "basis": "reported",
-   "story": "Gonzaga guard Isiah Harwell was back for the Dec. 6 UCLA game after a back injury, but guard Javon Bennett (knee sprain) missed his fifth straight game and was expected out at least another week. No injury news turned up for Creighton."
+   "story": "Gonzaga guard Javon Bennett (knee sprain) was out for at least another week as of early December, and we could not find a report that he is back for Saturday. Isiah Harwell returned from his back injury. No injury news turned up for Creighton, who beat Gonzaga 97-89 on Nov. 28.",
+   "verdict": "unexplained",
+   "why": "Nothing new explains why the market has Creighton ahead; Gonzaga's guard Javon Bennett has been out, but our rating already reflects those games.",
+   "numbers": {
+    "gap_left": 4.3
+   },
+   "sources": [
+    {
+     "source": "Spokesman-Review",
+     "url": "https://www.spokesman.com/stories/2026/dec/01/gonzaga-moves-on-to-eastern-oregon-after-taking-va/",
+     "date": "2026-12-01"
+    }
+   ],
+   "reasons": [
+    {
+     "text": "Bennett missed Gonzaga's recent games with a knee sprain and has no confirmed return date; our rating was built without him, so it is not too high because of him.",
+     "source": "Spokesman-Review",
+     "url": "https://www.spokesman.com/stories/2026/dec/01/gonzaga-moves-on-to-eastern-oregon-after-taking-va/",
+     "date": "2026-12-01"
+    }
+   ],
+   "returning": [],
+   "swings": {
+    "Gonzaga": "Nothing found: the market moved on Gonzaga without a clear reason; it lost 89-81 at UCLA on Dec. 6 and then beat Incarnate Word 88-55, and Bennett's absence is already in our rating."
+   },
+   "verified_numbers": [
+    "97-89",
+    "89-81",
+    "88-55"
+   ]
   },
   "401924923": {
    "swings": {
@@ -3363,7 +3392,7 @@
    "swings": {
     "George Washington": "Nothing found: no injury news for George Washington; its rating rose 1.2 points after wins over Long Island University (88-57) and American (88-67)."
    },
-   "checked": "2026-12-11T16:20:00-05:00"
+   "checked": "2026-12-12T10:20:12-05:00"
   },
   "401911402": {
    "basis": "unclear",
@@ -3467,7 +3496,7 @@
    "checked": "2026-12-11T23:20:00-05:00"
   },
   "401920897": {
-   "checked": "2026-12-12T01:22:00-05:00",
+   "checked": "2026-12-12T10:20:12-05:00",
    "verdict": "partly",
    "basis": "reported",
    "why": "Wisconsin has lost four guards for the season, which makes the Badgers weaker than their past results show.",
@@ -3499,6 +3528,21 @@
     "85-52",
     "65-62"
    ]
+  },
+  "401909520": {
+   "swings": {
+    "Georgetown": "Nothing found: no injury news for Georgetown; the market kept Georgetown a favorite after its 119-87 win over Rider on Dec. 9."
+   },
+   "checked": "2026-12-12T10:20:12-05:00"
+  },
+  "401920465": {
+   "swings": {
+    "Butler": "Nothing found: no Butler injury news; the market's move toward Providence after its 93-56 win over Fairfield on Dec. 8 likely explains most of the change."
+   },
+   "checked": "2026-12-12T10:20:12-05:00"
+  },
+  "401916293": {
+   "checked": "2026-12-12T10:20:12-05:00"
   }
  }
 }
