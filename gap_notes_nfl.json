@@ -1,6 +1,6 @@
 {
  "sport": "nfl",
- "generated": "2026-12-11T17:37:10-05:00",
+ "generated": "2026-12-12T10:36:10-05:00",
  "teams": {
   "ATL": {
    "checked": "2026-12-11T10:37:01-05:00",
@@ -16,7 +16,7 @@
    ]
   },
   "BAL": {
-   "checked": "2026-12-11T10:37:01-05:00",
+   "checked": "2026-12-12T10:36:10-05:00",
    "watch": []
   },
   "BUF": {
@@ -46,7 +46,7 @@
    ]
   },
   "CHI": {
-   "checked": "2026-12-10T17:38:43-05:00",
+   "checked": "2026-12-12T10:36:10-05:00",
    "watch": []
   },
   "CIN": {
@@ -179,7 +179,7 @@
    "watch": []
   },
   "MIA": {
-   "checked": "2026-12-11T17:37:10-05:00",
+   "checked": "2026-12-12T10:36:10-05:00",
    "watch": [
     {
      "direction": "unclear",
@@ -300,7 +300,7 @@
    ]
   },
   "TB": {
-   "checked": "2026-12-11T17:37:10-05:00",
+   "checked": "2026-12-12T10:36:10-05:00",
    "watch": [
     {
      "direction": "too_high",
@@ -381,7 +381,7 @@
    }
   },
   "2026_14_TB_BAL": {
-   "checked": "2026-12-11T17:37:10-05:00",
+   "checked": "2026-12-12T10:36:10-05:00",
    "verdict": "unexplained",
    "why": "The news we found does not show why the market has Baltimore ahead. About 2.9 points are still unexplained.",
    "numbers": {
@@ -389,9 +389,14 @@
    },
    "sources": [
     {
-     "source": "NFL injury report",
-     "url": "https://www.nfl.com/injuries/",
-     "date": "2026-12-10"
+     "source": "Buccaneers.com",
+     "url": "https://www.buccaneers.com/news/buccaneers-ravens-injury-report-dec-11-winfield-jr-and-skule-ruled-out",
+     "date": "2026-12-11"
+    },
+    {
+     "source": "Yahoo Sports",
+     "url": "https://sports.yahoo.com/nfl/articles/ravens-vs-buccaneers-final-injury-213856950.html",
+     "date": "2026-12-11"
     }
    ],
    "reasons": [
@@ -402,11 +407,11 @@
      "date": "2026-12-10"
     }
    ],
-   "story": "Buccaneers safety Antoine Winfield Jr. and tackle Justin Skule were ruled out Friday, which hurts Tampa Bay, and receiver Chris Godwin is questionable (may or may not play). Ravens receiver Rashod Bateman (illness) and pass rusher Trey Hendrickson (elbow) missed Wednesday and Thursday practice and are listed doubtful and out in the latest report we could read, which hurts Baltimore.",
-   "basis": "reported",
+   "story": "Buccaneers safety Antoine Winfield Jr. and tackle Justin Skule are out, which hurts Tampa Bay, and receiver Chris Godwin is questionable (may or may not play). Ravens pass rusher Trey Hendrickson (elbow) is out and receiver Rashod Bateman (illness) is doubtful, which hurts Baltimore.",
+   "basis": "official",
    "update": {
-    "text": "Buccaneers safety Antoine Winfield Jr. and tackle Justin Skule were ruled out Friday.",
-    "at": "2026-12-11T17:37:10-05:00"
+    "text": "Ravens pass rusher Trey Hendrickson is out and receiver Rashod Bateman is doubtful.",
+    "at": "2026-12-12T10:36:10-05:00"
    }
   },
   "2026_14_TEN_DET": {
@@ -449,7 +454,7 @@
    }
   },
   "2026_14_CHI_MIA": {
-   "checked": "2026-12-11T17:37:10-05:00",
+   "checked": "2026-12-12T10:36:10-05:00",
    "verdict": "partly",
    "why": "Chicago has won three straight and Miami has lost badly with backup quarterback Kyle McCord; the market weighs that more than we do. About 4 points are still unexplained.",
    "numbers": {
@@ -477,7 +482,7 @@
     }
    ],
    "basis": "official",
-   "story": "Dolphins quarterback Malik Willis (groin) is questionable (may or may not play) and on injured reserve, so Miami must activate him by Saturday. If backup Kyle McCord starts again, that hurts Miami. Dolphins running back Ollie Gordon II, tackle Austin Jackson and linebacker Trey Moore are doubtful. Chicago has no quarterback concern.",
+   "story": "Dolphins quarterback Malik Willis (groin) is questionable (may or may not play) and on injured reserve, so Miami can activate him Saturday; the coach has not said who starts. If backup Kyle McCord starts, that hurts Miami. Dolphins running back Ollie Gordon II, tackle Austin Jackson and linebacker Trey Moore are doubtful. Chicago has no quarterback concern.",
    "update": {
     "text": "Dolphins quarterback Malik Willis is listed questionable on Friday's report.",
     "at": "2026-12-11T17:37:10-05:00"

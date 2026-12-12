@@ -1,6 +1,6 @@
-Date: 2026-12-11 17:37
+Date: 2026-12-12 10:36
 Status: pushed
-Week 14 (also week 15 gaps); inputs built 2026-12-11 17:21 ET. Evening run after Friday reports, full run (morning run was 7h old).
-Injury Wire: movers NO (Shough out), MIA (Willis questionable), DET (Gibbs questionable, Sewell out), WAS (Daniels full), TB (Winfield, Skule out).
-Research Assistant: updated 5 games from Friday reports (NO-CAR, CHI-MIA, TEN-DET, HOU-WAS, TB-BAL); other games and week-15 notes carried from 10:37 AM, not re-checked.
-Warnings: Friday reports for NE, BAL, NYG-SEA etc. not re-checked; Ravens Friday status not confirmed.
+Week 14 (also week 15 gaps); inputs built 2026-12-12 10:24 ET. Daily run, full (previous run 16h old); limited to Saturday news on open QB questions, other notes carried from Friday evening.
+Injury Wire: movers NO (Shough out), MIA (Willis questionable, can activate Sat), DET (Gibbs questionable, Sewell out), WAS (Daniels full), BAL (Hendrickson out, Bateman doubtful), NE (Maye out).
+Research Assistant: updated TB-BAL and CHI-MIA from Friday final reports and Saturday search; other games and week-15 notes carried from Friday, not re-checked.
+Warnings: Saturday activations (Willis) unconfirmed; web search only for 2 games, no full re-check.
