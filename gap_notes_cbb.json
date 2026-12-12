@@ -1,6 +1,6 @@
 {
  "sport": "cbb",
- "generated": "2026-12-12T17:20:11-05:00",
+ "generated": "2026-12-12T18:22:44-05:00",
  "teams": {
   "Dayton": {
    "checked": "2026-12-12T17:20:11-05:00",
@@ -150,7 +150,7 @@
    ]
   },
   "Texas Tech": {
-   "checked": "2026-11-24T18:42:22-05:00",
+   "checked": "2026-12-12T18:22:44-05:00",
    "watch": []
   },
   "Maryland": {
@@ -327,7 +327,7 @@
    "checked": "2026-11-24T14:44:00-05:00"
   },
   "UConn": {
-   "checked": "2026-12-12T16:46:21-05:00",
+   "checked": "2026-12-12T18:22:44-05:00",
    "watch": [
     {
      "direction": "too_high",
@@ -445,21 +445,8 @@
    "watch": []
   },
   "LSU": {
-   "checked": "2026-12-01T19:21:16-05:00",
-   "watch": [
-    {
-     "text": "RJ Luis Jr. joined LSU's roster 11/17 under a court injunction; he scored 11 in 15 minutes vs ULM on 11/19 but did not play vs Queens on 11/21, so his role is unsettled.",
-     "source": "WAFB",
-     "url": "https://www.wafb.com/2026/11/17/lsu-adds-rj-luis-jr-basketball-roster-after-court-battle-with-sec/",
-     "date": "2026-11-17",
-     "verified_numbers": [
-      "11",
-      "15"
-     ],
-     "direction": "unclear",
-     "since": "2026-11-17"
-    }
-   ]
+   "checked": "2026-12-12T18:22:44-05:00",
+   "watch": []
   },
   "Marquette": {
    "watch": [
@@ -589,7 +576,7 @@
   },
   "USC": {
    "watch": [],
-   "checked": "2026-12-08T17:21:41-05:00"
+   "checked": "2026-12-12T18:22:44-05:00"
   },
   "Utah State": {
    "checked": "2026-12-09T20:20:19-05:00",
@@ -926,14 +913,14 @@
   },
   "Virginia Tech": {
    "watch": [],
-   "checked": "2026-12-05T16:50:00-05:00"
+   "checked": "2026-12-12T18:22:44-05:00"
   },
   "Oklahoma State": {
    "watch": [],
    "checked": "2026-12-12T13:21:06-05:00"
   },
   "Texas State": {
-   "checked": "2026-12-08T18:20:43-05:00",
+   "checked": "2026-12-12T18:22:44-05:00",
    "watch": []
   },
   "Louisiana Tech": {
@@ -963,7 +950,7 @@
    ]
   },
   "Utah": {
-   "checked": "2026-12-09T19:30:00-05:00",
+   "checked": "2026-12-12T18:22:44-05:00",
    "watch": []
   },
   "UMass Lowell": {
@@ -1089,7 +1076,7 @@
    "checked": "2026-12-09T11:41:30-05:00"
   },
   "Kansas": {
-   "checked": "2026-12-12T16:46:21-05:00",
+   "checked": "2026-12-12T18:22:44-05:00",
    "watch": [
     {
      "direction": "too_low",
@@ -1123,7 +1110,7 @@
   },
   "Houston": {
    "watch": [],
-   "checked": "2026-12-08T17:21:41-05:00"
+   "checked": "2026-12-12T18:22:44-05:00"
   },
   "UTSA": {
    "checked": "2026-12-08T18:20:43-05:00",
@@ -1227,6 +1214,18 @@
   "Texas A&M-Corpus Christi": {
    "watch": [],
    "checked": "2026-12-12T13:21:06-05:00"
+  },
+  "Abilene Christian": {
+   "watch": [],
+   "checked": "2026-12-12T18:22:44-05:00"
+  },
+  "Radford": {
+   "watch": [],
+   "checked": "2026-12-12T18:22:44-05:00"
+  },
+  "North Texas": {
+   "watch": [],
+   "checked": "2026-12-12T18:22:44-05:00"
   }
  },
  "games": {
@@ -3356,7 +3355,7 @@
    ]
   },
   "401909792": {
-   "checked": "2026-12-12T16:46:21-05:00",
+   "checked": "2026-12-12T18:22:44-05:00",
    "story": "Kansas guards Melvin Council Jr. and Dennis Parker Jr. are out, and freshman Tyran Stokes is questionable (may or may not play) with a sore knee; coach Bill Self said Thursday he is practicing at full speed. UConn is without guard Solo Ball and forward Nik Khamenia, who are both hurt. Stokes' final status before tip is the thing to watch.",
    "basis": "team",
    "sources": [
@@ -3614,6 +3613,34 @@
   },
   "401911191": {
    "checked": "2026-12-12T17:20:11-05:00"
+  },
+  "401921421": {
+   "checked": "2026-12-12T18:22:44-05:00",
+   "verdict": "unexplained",
+   "basis": "unclear",
+   "why": "We found no injuries or lineup news for either team, so nothing explains why our line likes Texas State more than the market does.",
+   "story": "Neither team has reported injuries or lineup changes that we could find. Texas State is 12-1 with its only loss at Houston, while North Texas is 7-3 after a loss to Boise State. Nothing we found explains why our line likes Texas State more than the market.",
+   "numbers": {
+    "gap_left": 6.4
+   },
+   "sources": [
+    {
+     "source": "ESPN",
+     "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401921421",
+     "date": "2026-12-12"
+    }
+   ],
+   "reasons": [
+    {
+     "text": "Texas State is 12-1 and North Texas is 7-3; no injuries or lineup news turned up for either team.",
+     "source": "ESPN",
+     "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401921421",
+     "date": "2026-12-12"
+    }
+   ],
+   "swings": {
+    "North Texas": "Our line on North Texas moved because it now faces 12-1 Texas State after beating weaker teams (Mississippi Valley State, Bradley, Drake); we found no injury news for North Texas."
+   }
   }
  }
 }
