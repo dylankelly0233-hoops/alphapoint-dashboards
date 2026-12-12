@@ -1,6 +1,6 @@
 {
  "sport": "cbb",
- "generated": "2026-12-12T14:21:17-05:00",
+ "generated": "2026-12-12T15:19:56-05:00",
  "teams": {
   "Dayton": {
    "checked": "2026-12-11T18:05:34-05:00",
@@ -32,7 +32,7 @@
      "date": "2026-11-17"
     }
    ],
-   "checked": "2026-12-11T18:05:34-05:00"
+   "checked": "2026-12-12T15:19:56-05:00"
   },
   "North Carolina": {
    "checked": "2026-12-12T10:20:12-05:00",
@@ -93,13 +93,13 @@
     {
      "direction": "too_high",
      "since": "2026-12-05",
-     "text": "Starting center Moustapha Thiam (ankle, hurt Dec. 5 against Louisville) missed the 83-73 loss at Rutgers on Dec. 9. His status for Northwestern is not announced.",
-     "source": "Yahoo Sports",
-     "url": "https://sports.yahoo.com/mens-college-basketball/articles/michigan-center-moustapha-thiam-ruled-223654631.html",
-     "date": "2026-12-09"
+     "text": "Starting center Moustapha Thiam (ankle, hurt Dec. 5 against Louisville) missed the 83-73 loss at Rutgers on Dec. 9. He is questionable for Northwestern.",
+     "source": "SI",
+     "url": "https://www.si.com/college/michigan/basketball/how-to-watch-michigan-basketball-vs-northwestern-tv-channel-storylines-prediction-2026",
+     "date": "2026-12-12"
     }
    ],
-   "checked": "2026-12-11T18:05:34-05:00"
+   "checked": "2026-12-12T15:19:56-05:00"
   },
   "Creighton": {
    "watch": [],
@@ -327,7 +327,7 @@
    "checked": "2026-11-24T14:44:00-05:00"
   },
   "UConn": {
-   "checked": "2026-12-11T16:46:27-05:00",
+   "checked": "2026-12-12T15:19:56-05:00",
    "watch": [
     {
      "direction": "too_high",
@@ -883,15 +883,15 @@
    "checked": "2026-12-06T17:03:01-05:00"
   },
   "Rutgers": {
-   "checked": "2026-12-11T18:05:34-05:00",
+   "checked": "2026-12-12T15:19:56-05:00",
    "watch": [
     {
      "direction": "unclear",
      "since": "2026-12-04",
-     "text": "Starting center Christian Gurdak (broken nose, hurt in practice Dec. 4) missed the 83-73 win over Michigan on Dec. 9. He is expected back for Seton Hall, but the team's trainer and doctor make the call.",
-     "source": "Rutgers Athletics / Yahoo Sports",
-     "url": "https://sports.yahoo.com/mens-college-basketball/articles/rutgers-basketball-makes-statement-stifling-014735400.html",
-     "date": "2026-12-10"
+     "text": "Starting center Christian Gurdak (broken nose, hurt in practice Dec. 4) missed the 83-73 win over Michigan on Dec. 9. He is questionable for Seton Hall, waiting on medical clearance.",
+     "source": "CBS Sports",
+     "url": "https://www.cbssports.com/college-basketball/news/seton-hall-takes-six-game-streak-into-rivalry-clash-at-rutgers/",
+     "date": "2026-12-12"
     }
    ]
   },
@@ -1050,7 +1050,7 @@
   },
   "Seton Hall": {
    "watch": [],
-   "checked": "2026-12-11T18:05:34-05:00"
+   "checked": "2026-12-12T15:19:56-05:00"
   },
   "Florida A&M": {
    "watch": [],
@@ -1089,7 +1089,7 @@
    "checked": "2026-12-09T11:41:30-05:00"
   },
   "Kansas": {
-   "checked": "2026-12-11T16:46:27-05:00",
+   "checked": "2026-12-12T15:19:56-05:00",
    "watch": [
     {
      "direction": "too_low",
@@ -3347,13 +3347,13 @@
    ]
   },
   "401909792": {
-   "checked": "2026-12-11T16:46:27-05:00",
-   "story": "Kansas guard Melvin Council Jr. is out, and freshman Tyran Stokes is questionable with a sore knee (coach Bill Self hopes he plays). UConn will play without Solo Ball and Nik Khamenia, who are both hurt. Watch for Stokes' final status before tip.",
-   "basis": "team",
+   "checked": "2026-12-12T15:19:56-05:00",
+   "story": "Kansas guards Melvin Council Jr. and Dennis Parker Jr. are out, and freshman Tyran Stokes is questionable (may or may not play) with a sore knee. UConn is without guard Solo Ball and forward Nik Khamenia, who are both hurt. Stokes' final status before tip is the thing to watch.",
+   "basis": "unclear",
    "sources": [
     {
-     "source": "Wisevoter",
-     "url": "https://wisevoter.com/world/us/2026/12/11/tyran-stokes-kansas-uconn-injury-update",
+     "source": "SI",
+     "url": "https://www.si.com/college/kansas/basketball/is-tyran-stokes-playing-today-latest-on-kansas-star-vs-uconn",
      "date": "2026-12-11"
     },
     {
@@ -3366,7 +3366,30 @@
    "update": {
     "text": "Kansas forward Tyran Stokes is questionable with a sore knee.",
     "at": "2026-12-11T16:46:27-05:00"
-   }
+   },
+   "verdict": "partly",
+   "why": "Kansas is missing two guards and Tyran Stokes may not play, while UConn is also without two key players. Part of the difference is still unexplained.",
+   "numbers": {
+    "injury_pts": {
+     "UConn": 1.5,
+     "Kansas": 2.1
+    },
+    "gap_left": 3.0
+   },
+   "reasons": [
+    {
+     "text": "Kansas is without Council (broken foot) and Parker (torn ACL); Stokes is questionable, and coach Bill Self said he practiced at full speed.",
+     "source": "SI",
+     "url": "https://www.si.com/college/kansas/basketball/is-tyran-stokes-playing-today-latest-on-kansas-star-vs-uconn",
+     "date": "2026-12-11"
+    },
+    {
+     "text": "UConn is without Ball (hamstring) and Khamenia (foot), which leaves it thinner than its recent results show.",
+     "source": "Through the Phog",
+     "url": "https://throughthephog.com/no-5-kansas-isn-t-the-only-team-dealing-with-injuries-heading-into-matchup-with-no-20-uconn",
+     "date": "2026-12-09"
+    }
+   ]
   },
   "401909803": {
    "checked": "2026-12-11T20:20:46-05:00",
@@ -3413,19 +3436,19 @@
   },
   "401921889": {
    "basis": "reported",
-   "story": "Michigan starting center Moustapha Thiam rolled his ankle against Louisville on Dec. 5 and missed the loss at Rutgers on Dec. 9. His status for Northwestern is not announced, and without him Michigan is weaker. Northwestern has no new injury news.",
+   "story": "Michigan starting center Moustapha Thiam rolled his ankle against Louisville on Dec. 5 and missed the loss at Rutgers on Dec. 9. He is questionable (may or may not play), and backup Oscar Goodman is also questionable. Without Thiam, Michigan is weaker on rebounding. Northwestern has no new injury news.",
    "swings": {
     "Northwestern": "Our Northwestern rating fell 1.9 points after the 34-point loss at BYU on Dec. 5; no new Northwestern injury news was found."
    },
-   "checked": "2026-12-11T18:05:34-05:00"
+   "checked": "2026-12-12T15:19:56-05:00"
   },
   "401920891": {
    "basis": "reported",
-   "story": "Rutgers starting center Christian Gurdak broke his nose in practice on Dec. 4 and missed the win over Michigan on Dec. 9. He is expected back for Seton Hall, but the team's medical staff makes the final call. If he sits, that hurts Rutgers. Seton Hall has no injury news.",
+   "story": "Rutgers starting center Christian Gurdak broke his nose in practice and missed the win over Michigan on Dec. 9. He is listed as questionable (may or may not play) and is waiting on medical clearance, though he says he expects to play. If he sits, that hurts Rutgers. Seton Hall has no injury news.",
    "swings": {
     "Seton Hall": "Nothing found: no Seton Hall injury news; the 70-33 win over NJIT on Dec. 8 moved the market on the Pirates without a clear reason."
    },
-   "checked": "2026-12-11T18:05:34-05:00"
+   "checked": "2026-12-12T15:19:56-05:00"
   },
   "401909766": {
    "verdict": "unexplained",
