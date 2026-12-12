@@ -1,0 +1,1132 @@
+{
+ "sport": "cfb",
+ "generated": "2026-12-12T12:18:11+00:00",
+ "gap_min": 3.0,
+ "swing_min": 7.0,
+ "watch_teams": [
+  "Alabama",
+  "Army",
+  "BYU",
+  "Buffalo",
+  "Cincinnati",
+  "Florida Atlantic",
+  "Fresno State",
+  "Indiana",
+  "Kennesaw State",
+  "Navy",
+  "North Texas",
+  "South Alabama",
+  "Tulsa",
+  "UConn"
+ ],
+ "swings_to_explain": [
+  {
+   "gid": "401874295",
+   "team": "Indiana"
+  },
+  {
+   "gid": "401874403",
+   "team": "Tulsa"
+  },
+  {
+   "gid": "401874406",
+   "team": "Cincinnati"
+  },
+  {
+   "gid": "401874406",
+   "team": "Alabama"
+  },
+  {
+   "gid": "401932016",
+   "team": "Fresno State"
+  }
+ ],
+ "games": [
+  {
+   "gid": "401862844",
+   "home": "Army",
+   "away": "Navy",
+   "home_name": "Army",
+   "away_name": "Navy",
+   "weather": {
+    "temp": 48.0,
+    "wind": 9.20623558418834,
+    "gust": 10.357015032211882,
+    "wet": 0
+   },
+   "kick": "2026-12-12T15:00:00-05:00",
+   "ours": -0.5,
+   "market": -3.0,
+   "opened": 1.0,
+   "gap": 2.5,
+   "gap_flag": false,
+   "we_like": "Army",
+   "ours_text": "Navy −0.5",
+   "market_text": "Navy −3",
+   "unit": "pts",
+   "sources": {
+    "AlphaPoint model": -0.5
+   },
+   "injury_wire": {
+    "Army": [
+     "Army defensive back and co-captain Stephen Nnadozie will miss the Navy game after a right-leg injury against Rice."
+    ],
+    "Navy": []
+   },
+   "history": {
+    "Army": {
+     "n": 2,
+     "higher": 0,
+     "lower": 1,
+     "avg": -0.2,
+     "last": -1.5,
+     "swing": 4.0
+    },
+    "Navy": {
+     "n": 2,
+     "higher": 1,
+     "lower": 1,
+     "avg": -1.3,
+     "last": 1.8,
+     "swing": -4.3
+    }
+   },
+   "recent_games": {
+    "Army": {
+     "games": [
+      {
+       "week": 13,
+       "date": "2026-11-28",
+       "opponent": "Rice",
+       "result": "W 35-17",
+       "qb": "Cale Hellums",
+       "rating_change": 0.9,
+       "where": "away"
+      },
+      {
+       "week": 12,
+       "date": "2026-11-21",
+       "opponent": "East Carolina",
+       "result": "L 6-10",
+       "qb": "Cale Hellums",
+       "where": "home"
+      },
+      {
+       "week": 10,
+       "date": "2026-11-07",
+       "opponent": "Air Force",
+       "result": "L 21-24",
+       "qb": "Cale Hellums",
+       "where": "home"
+      }
+     ]
+    },
+    "Navy": {
+     "games": [
+      {
+       "week": 13,
+       "date": "2026-11-28",
+       "opponent": "Charlotte",
+       "result": "W 28-26",
+       "qb": "Jackson Gutierrez",
+       "rating_change": -0.8,
+       "where": "away",
+       "missing": [
+        "Coleman Cauley"
+       ]
+      },
+      {
+       "week": 12,
+       "date": "2026-11-21",
+       "opponent": "Memphis",
+       "result": "W 38-34",
+       "qb": "Jackson Gutierrez",
+       "where": "home"
+      },
+      {
+       "week": 10,
+       "date": "2026-11-07",
+       "opponent": "Temple",
+       "result": "W 42-35",
+       "qb": "Jackson Gutierrez",
+       "where": "home"
+      }
+     ],
+     "missing_now": {
+      "Coleman Cauley": {
+       "role": "Defense",
+       "status_now": "not on the Injury Wire"
+      }
+     }
+    }
+   },
+   "pinnacle": {
+    "first": {
+     "spread_home": -1.0,
+     "total": 37.5,
+     "seen": "2026-12-03T10:03:31-05:00"
+    },
+    "now": {
+     "spread_home": 3.0,
+     "total": 37.0,
+     "as_of": "2026-12-11T10:17:30-05:00"
+    },
+    "spread_move": -4.0,
+    "toward_us": true,
+    "gap_vs_pinnacle_now": 2.5,
+    "total_move": -0.5,
+    "changes": [
+     {
+      "between": [
+       "2026-12-07T10:17:40-05:00",
+       "2026-12-08T10:17:51-05:00"
+      ],
+      "spread_home": [
+       -1.0,
+       1.0
+      ],
+      "total": [
+       37.5,
+       37.0
+      ]
+     },
+     {
+      "between": [
+       "2026-12-08T10:17:51-05:00",
+       "2026-12-09T10:17:46-05:00"
+      ],
+      "spread_home": [
+       1.0,
+       2.5
+      ]
+     },
+     {
+      "between": [
+       "2026-12-09T10:17:46-05:00",
+       "2026-12-10T10:17:35-05:00"
+      ],
+      "spread_home": [
+       2.5,
+       3.0
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "gid": "401874403",
+   "home": "Tulsa",
+   "away": "Kennesaw State",
+   "home_name": "Tulsa",
+   "away_name": "Kennesaw State",
+   "weather": {
+    "temp": 48.0,
+    "wind": 10.357015032211882,
+    "gust": 20.714030064423763,
+    "wet": 0
+   },
+   "kick": "2026-12-15T17:30:00-05:00",
+   "ours": 16.0,
+   "market": 6.5,
+   "opened": 8.0,
+   "gap": 9.5,
+   "gap_flag": true,
+   "we_like": "Tulsa",
+   "ours_text": "Tulsa −16",
+   "market_text": "Tulsa −6.5",
+   "unit": "pts",
+   "sources": {
+    "AlphaPoint model": 11.6
+   },
+   "injury_wire": {
+    "Tulsa": [
+     "Quarterback Baylor Hayes is out for the bowl and entering the transfer portal; Dexter Williams is expected to start for Tulsa."
+    ],
+    "Kennesaw State": [
+     "Quarterback Rickie Collins is questionable for the bowl; Landon Varnes has started Kennesaw State's recent games in his place."
+    ]
+   },
+   "history": {
+    "Tulsa": {
+     "n": 2,
+     "higher": 1,
+     "lower": 1,
+     "avg": -0.1,
+     "last": -2.7,
+     "swing": 12.1
+    },
+    "Kennesaw State": {
+     "n": 2,
+     "higher": 0,
+     "lower": 1,
+     "avg": -1.2,
+     "last": -2.5,
+     "swing": -6.9
+    }
+   },
+   "recent_games": {
+    "Tulsa": {
+     "games": [
+      {
+       "week": 13,
+       "date": "2026-11-27",
+       "opponent": "UTSA",
+       "result": "L 22-28",
+       "qb": "Baylor Hayes",
+       "rating_change": -0.4,
+       "where": "away"
+      },
+      {
+       "week": 12,
+       "date": "2026-11-21",
+       "opponent": "Charlotte",
+       "result": "W 42-14",
+       "qb": "Baylor Hayes",
+       "where": "home"
+      },
+      {
+       "week": 11,
+       "date": "2026-11-14",
+       "opponent": "Florida Atlantic",
+       "result": "W 38-21",
+       "qb": "Baylor Hayes",
+       "where": "home"
+      }
+     ]
+    },
+    "Kennesaw State": {
+     "games": [
+      {
+       "week": 13,
+       "date": "2026-11-28",
+       "opponent": "Western Kentucky",
+       "result": "W 35-31",
+       "qb": "Landon Varnes",
+       "rating_change": 0.1,
+       "where": "away",
+       "missing": [
+        "Rickie Collins"
+       ]
+      },
+      {
+       "week": 12,
+       "date": "2026-11-21",
+       "opponent": "Florida International",
+       "result": "W 35-24",
+       "qb": "Landon Varnes",
+       "where": "home",
+       "missing": [
+        "Rickie Collins"
+       ]
+      },
+      {
+       "week": 11,
+       "date": "2026-11-14",
+       "opponent": "Sam Houston",
+       "result": "W 26-7",
+       "qb": "Landon Varnes",
+       "where": "away",
+       "missing": [
+        "Rickie Collins"
+       ]
+      }
+     ],
+     "missing_now": {
+      "Rickie Collins": {
+       "role": "QB",
+       "status_now": "Quarterback Rickie Collins is questionable for the bowl; Landon Varnes has started Kennesaw State's recent games in his place."
+      }
+     }
+    }
+   },
+   "pinnacle": {
+    "first": {
+     "spread_home": -7.0,
+     "total": 53.5,
+     "seen": "2026-12-07T10:17:40-05:00"
+    },
+    "now": {
+     "spread_home": -7.0,
+     "total": 53.5,
+     "as_of": "2026-12-11T10:17:30-05:00"
+    },
+    "spread_move": 0.0,
+    "gap_vs_pinnacle_now": 9.0,
+    "total_move": 0.0,
+    "changes": []
+   }
+  },
+  {
+   "gid": "401874404",
+   "home": "North Texas",
+   "away": "Buffalo",
+   "home_name": "North Texas",
+   "away_name": "Buffalo",
+   "weather": null,
+   "kick": "2026-12-15T21:00:00-05:00",
+   "ours": 16.9,
+   "market": 12.0,
+   "opened": 11.5,
+   "gap": 4.9,
+   "gap_flag": true,
+   "we_like": "North Texas",
+   "ours_text": "North Texas −17",
+   "market_text": "North Texas −12",
+   "unit": "pts",
+   "sources": {
+    "AlphaPoint model": 11.3
+   },
+   "injury_wire": {
+    "North Texas": [
+     "Quarterback Tayven Jackson (broken collarbone, hurt Nov. 14) missed the last three games; his bowl status is unconfirmed. James Tyre started in his place."
+    ],
+    "Buffalo": []
+   },
+   "history": {
+    "North Texas": {
+     "n": 3,
+     "higher": 3,
+     "lower": 0,
+     "avg": 4.8,
+     "last": 3.7,
+     "swing": 1.2
+    },
+    "Buffalo": {
+     "n": 3,
+     "higher": 1,
+     "lower": 2,
+     "avg": -0.5,
+     "last": -2.5,
+     "swing": -2.4
+    }
+   },
+   "recent_games": {
+    "North Texas": {
+     "games": [
+      {
+       "week": 14,
+       "date": "2026-12-05",
+       "opponent": "UTSA",
+       "result": "L 38-39",
+       "qb": "James Tyre",
+       "rating_change": -0.0,
+       "where": "away",
+       "missing": [
+        "Tayven Jackson"
+       ]
+      },
+      {
+       "week": 13,
+       "date": "2026-11-28",
+       "opponent": "UAB",
+       "result": "W 23-8",
+       "qb": "James Tyre",
+       "rating_change": 1.0,
+       "where": "home",
+       "missing": [
+        "Tayven Jackson",
+        "Max Reese"
+       ]
+      },
+      {
+       "week": 12,
+       "date": "2026-11-21",
+       "opponent": "Tulane",
+       "result": "L 24-28",
+       "qb": "Chris Jimerson Jr.",
+       "where": "away",
+       "missing": [
+        "Tayven Jackson",
+        "Justin Stevenson"
+       ]
+      }
+     ],
+     "missing_now": {
+      "Tayven Jackson": {
+       "role": "QB",
+       "status_now": "Quarterback Tayven Jackson (broken collarbone, hurt Nov. 14) missed the last three games; his bowl status is unconfirmed. James Tyre started in his place."
+      },
+      "Max Reese": {
+       "role": "WR/TE",
+       "status_now": "not on the Injury Wire"
+      },
+      "Justin Stevenson": {
+       "role": "WR/TE",
+       "status_now": "not on the Injury Wire"
+      }
+     }
+    },
+    "Buffalo": {
+     "games": [
+      {
+       "week": 14,
+       "date": "2026-12-05",
+       "opponent": "Toledo",
+       "result": "L 16-17",
+       "qb": "Jason Wright",
+       "rating_change": 0.2,
+       "where": "home"
+      },
+      {
+       "week": 13,
+       "date": "2026-11-27",
+       "opponent": "Akron",
+       "result": "W 17-9",
+       "qb": "Jason Wright",
+       "rating_change": 0.1,
+       "where": "away"
+      },
+      {
+       "week": 12,
+       "date": "2026-11-18",
+       "opponent": "Central Michigan",
+       "result": "W 40-21",
+       "qb": "Jason Wright",
+       "where": "home"
+      }
+     ]
+    }
+   },
+   "rating_change": {
+    "North Texas": {
+     "from_date": "2026-12-05",
+     "from": 3.8,
+     "to_date": "2026-12-12",
+     "to": 4.6,
+     "change": 0.8
+    }
+   },
+   "pinnacle": {
+    "first": {
+     "spread_home": 11.0,
+     "total": 58.5,
+     "seen": "2026-12-07T10:17:40-05:00"
+    },
+    "now": {
+     "spread_home": 11.0,
+     "total": 58.0,
+     "as_of": "2026-12-11T10:17:30-05:00"
+    },
+    "spread_move": 0.0,
+    "gap_vs_pinnacle_now": 27.9,
+    "total_move": -0.5,
+    "changes": [
+     {
+      "between": [
+       "2026-12-10T10:17:35-05:00",
+       "2026-12-11T10:17:30-05:00"
+      ],
+      "total": [
+       58.5,
+       58.0
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "gid": "401932016",
+   "home": "Fresno State",
+   "away": "South Alabama",
+   "home_name": "Fresno State",
+   "away_name": "South Alabama",
+   "weather": null,
+   "kick": "2026-12-16T19:30:00-05:00",
+   "ours": 9.8,
+   "market": 4.0,
+   "opened": 6.0,
+   "gap": 5.8,
+   "gap_flag": true,
+   "we_like": "Fresno State",
+   "ours_text": "Fresno State −10",
+   "market_text": "Fresno State −4",
+   "unit": "pts",
+   "sources": {
+    "AlphaPoint model": 4.9
+   },
+   "injury_wire": {
+    "Fresno State": [],
+    "South Alabama": []
+   },
+   "history": {
+    "Fresno State": {
+     "n": 2,
+     "higher": 0,
+     "lower": 2,
+     "avg": -3.0,
+     "last": -4.4,
+     "swing": 10.2
+    },
+    "South Alabama": {
+     "n": 2,
+     "higher": 0,
+     "lower": 0,
+     "avg": 0.4,
+     "last": -0.1,
+     "swing": -5.7
+    }
+   },
+   "recent_games": {
+    "Fresno State": {
+     "games": [
+      {
+       "week": 13,
+       "date": "2026-11-28",
+       "opponent": "Oregon State",
+       "result": "L 10-38",
+       "qb": "Jayden Mandal",
+       "rating_change": 0.2,
+       "where": "home"
+      },
+      {
+       "week": 12,
+       "date": "2026-11-21",
+       "opponent": "Colorado State",
+       "result": "W 49-42",
+       "qb": "Jayden Mandal",
+       "where": "home"
+      },
+      {
+       "week": 11,
+       "date": "2026-11-14",
+       "opponent": "Texas State",
+       "result": "L 35-37",
+       "qb": "Jayden Mandal",
+       "where": "away"
+      }
+     ]
+    },
+    "South Alabama": {
+     "games": [
+      {
+       "week": 13,
+       "date": "2026-11-27",
+       "opponent": "App State",
+       "result": "W 20-13",
+       "qb": "Bishop Davenport",
+       "rating_change": 0.1,
+       "where": "home",
+       "missing": [
+        "Jared Hollins"
+       ]
+      },
+      {
+       "week": 12,
+       "date": "2026-11-21",
+       "opponent": "Southern Miss",
+       "result": "W 40-35",
+       "qb": "Bishop Davenport",
+       "where": "away",
+       "missing": [
+        "Jared Hollins"
+       ]
+      },
+      {
+       "week": 11,
+       "date": "2026-11-14",
+       "opponent": "Troy",
+       "result": "W 27-14",
+       "qb": "Bishop Davenport",
+       "where": "home",
+       "missing": [
+        "Jared Hollins",
+        "Anthony Eager"
+       ]
+      }
+     ],
+     "missing_now": {
+      "Jared Hollins": {
+       "role": "QB",
+       "status_now": "not on the Injury Wire"
+      },
+      "Anthony Eager": {
+       "role": "WR/TE",
+       "status_now": "not on the Injury Wire"
+      }
+     }
+    }
+   },
+   "pinnacle": {
+    "first": {
+     "spread_home": -6.5,
+     "total": 55.5,
+     "seen": "2026-12-07T10:17:40-05:00"
+    },
+    "now": {
+     "spread_home": -4.0,
+     "total": 55.5,
+     "as_of": "2026-12-11T10:17:30-05:00"
+    },
+    "spread_move": -2.5,
+    "toward_us": false,
+    "gap_vs_pinnacle_now": 5.8,
+    "total_move": 0.0,
+    "changes": [
+     {
+      "between": [
+       "2026-12-08T10:17:51-05:00",
+       "2026-12-09T10:17:46-05:00"
+      ],
+      "spread_home": [
+       -6.5,
+       -5.5
+      ]
+     },
+     {
+      "between": [
+       "2026-12-09T10:17:46-05:00",
+       "2026-12-10T10:17:35-05:00"
+      ],
+      "spread_home": [
+       -5.5,
+       -4.0
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "gid": "401874405",
+   "home": "Florida Atlantic",
+   "away": "UConn",
+   "home_name": "Florida Atlantic",
+   "away_name": "UConn",
+   "weather": {
+    "temp": 71.0,
+    "wind": 13.809353376282509,
+    "gust": 19.56325061640022,
+    "wet": 14
+   },
+   "kick": "2026-12-18T11:00:00-05:00",
+   "ours": -1.1,
+   "market": -3.0,
+   "opened": -4.0,
+   "gap": 1.9,
+   "gap_flag": false,
+   "we_like": "Florida Atlantic",
+   "ours_text": "UConn −1",
+   "market_text": "UConn −3",
+   "unit": "pts",
+   "sources": {
+    "AlphaPoint model": 3.4
+   },
+   "injury_wire": {
+    "Florida Atlantic": [],
+    "UConn": []
+   },
+   "history": {
+    "Florida Atlantic": {
+     "n": 2,
+     "higher": 0,
+     "lower": 0,
+     "avg": -0.3,
+     "last": -0.8,
+     "swing": 2.7
+    },
+    "UConn": {
+     "n": 3,
+     "higher": 2,
+     "lower": 0,
+     "avg": 1.4,
+     "last": 2.0,
+     "swing": -3.9
+    }
+   },
+   "recent_games": {
+    "Florida Atlantic": {
+     "games": [
+      {
+       "week": 13,
+       "date": "2026-11-28",
+       "opponent": "East Carolina",
+       "result": "W 42-16",
+       "qb": "Caden Veltkamp",
+       "rating_change": 4.0,
+       "where": "away",
+       "missing": [
+        "Leon Hart Jr."
+       ]
+      },
+      {
+       "week": 12,
+       "date": "2026-11-21",
+       "opponent": "South Florida",
+       "result": "W 35-14",
+       "qb": "Caden Veltkamp",
+       "where": "home",
+       "missing": [
+        "Leon Hart Jr."
+       ]
+      },
+      {
+       "week": 11,
+       "date": "2026-11-14",
+       "opponent": "Tulsa",
+       "result": "L 21-38",
+       "qb": "Caden Veltkamp",
+       "where": "away"
+      }
+     ],
+     "missing_now": {
+      "Leon Hart Jr.": {
+       "role": "Defense",
+       "status_now": "not on the Injury Wire"
+      }
+     }
+    },
+    "UConn": {
+     "games": [
+      {
+       "week": 13,
+       "date": "2026-11-28",
+       "opponent": "Wyoming",
+       "result": "W 17-10",
+       "qb": "Kalieb Osborne",
+       "rating_change": 2.1,
+       "where": "away"
+      },
+      {
+       "week": 12,
+       "date": "2026-11-21",
+       "opponent": "Old Dominion",
+       "result": "W 29-21",
+       "qb": "Kalieb Osborne",
+       "where": "home"
+      },
+      {
+       "week": 11,
+       "date": "2026-11-14",
+       "opponent": "James Madison",
+       "result": "W 46-22",
+       "qb": "Kalieb Osborne",
+       "where": "home"
+      }
+     ]
+    }
+   },
+   "pinnacle": {
+    "first": {
+     "spread_home": 3.0,
+     "total": 65.5,
+     "seen": "2026-12-07T10:17:40-05:00"
+    },
+    "now": {
+     "spread_home": 3.0,
+     "total": 65.5,
+     "as_of": "2026-12-11T10:17:30-05:00"
+    },
+    "spread_move": 0.0,
+    "gap_vs_pinnacle_now": 1.9,
+    "total_move": 0.0,
+    "changes": [
+     {
+      "between": [
+       "2026-12-09T10:17:46-05:00",
+       "2026-12-10T10:17:35-05:00"
+      ],
+      "spread_home": [
+       3.0,
+       2.5
+      ]
+     },
+     {
+      "between": [
+       "2026-12-10T10:17:35-05:00",
+       "2026-12-11T10:17:30-05:00"
+      ],
+      "spread_home": [
+       2.5,
+       3.0
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "gid": "401874406",
+   "home": "Alabama",
+   "away": "Cincinnati",
+   "home_name": "Alabama",
+   "away_name": "Cincinnati",
+   "weather": {
+    "temp": 64.0,
+    "wind": 9.20623558418834,
+    "gust": 13.809353376282509,
+    "wet": 4
+   },
+   "kick": "2026-12-18T14:30:00-05:00",
+   "ours": 24.6,
+   "market": 13.5,
+   "opened": 11.0,
+   "gap": 11.1,
+   "gap_flag": true,
+   "we_like": "Alabama",
+   "ours_text": "Alabama −24.5",
+   "market_text": "Alabama −13.5",
+   "unit": "pts",
+   "sources": {
+    "AlphaPoint model": 21.4
+   },
+   "injury_wire": {
+    "Alabama": [],
+    "Cincinnati": []
+   },
+   "history": {
+    "Alabama": {
+     "n": 4,
+     "higher": 2,
+     "lower": 1,
+     "avg": 2.2,
+     "last": 3.3,
+     "swing": 7.9
+    },
+    "Cincinnati": {
+     "n": 4,
+     "higher": 2,
+     "lower": 0,
+     "avg": 1.2,
+     "last": 0.3,
+     "swing": -11.5
+    }
+   },
+   "recent_games": {
+    "Alabama": {
+     "games": [
+      {
+       "week": 13,
+       "date": "2026-11-28",
+       "opponent": "Auburn",
+       "result": "L 23-30",
+       "qb": "Keelon Russell",
+       "rating_change": -0.2,
+       "where": "home"
+      },
+      {
+       "week": 12,
+       "date": "2026-11-21",
+       "opponent": "Chattanooga",
+       "result": "W 47-0",
+       "qb": "Austin Mack",
+       "where": "home",
+       "missing": [
+        "Keelon Russell",
+        "Luke Metz",
+        "Caleb Woodson"
+       ]
+      },
+      {
+       "week": 11,
+       "date": "2026-11-14",
+       "opponent": "Vanderbilt",
+       "result": "W 21-6",
+       "qb": "Keelon Russell",
+       "where": "away"
+      }
+     ],
+     "missing_now": {
+      "Keelon Russell": {
+       "role": "QB",
+       "status_now": "not on the Injury Wire"
+      },
+      "Luke Metz": {
+       "role": "Defense",
+       "status_now": "not on the Injury Wire"
+      },
+      "Caleb Woodson": {
+       "role": "Defense",
+       "status_now": "not on the Injury Wire"
+      }
+     }
+    },
+    "Cincinnati": {
+     "games": [
+      {
+       "week": 13,
+       "date": "2026-11-28",
+       "opponent": "BYU",
+       "result": "L 10-42",
+       "qb": "JC French",
+       "rating_change": -2.5,
+       "where": "away",
+       "missing": [
+        "JaVonnie Gibson"
+       ]
+      },
+      {
+       "week": 12,
+       "date": "2026-11-21",
+       "opponent": "Colorado",
+       "result": "W 35-28",
+       "qb": "JC French",
+       "where": "home"
+      },
+      {
+       "week": 11,
+       "date": "2026-11-14",
+       "opponent": "Iowa State",
+       "result": "L 13-41",
+       "qb": "JC French",
+       "where": "away",
+       "missing": [
+        "JaVonnie Gibson"
+       ]
+      }
+     ],
+     "missing_now": {
+      "JaVonnie Gibson": {
+       "role": "WR/TE",
+       "status_now": "not on the Injury Wire"
+      }
+     }
+    }
+   },
+   "pinnacle": {
+    "first": {
+     "spread_home": -11.0,
+     "total": 54.5,
+     "seen": "2026-12-07T10:17:40-05:00"
+    },
+    "now": {
+     "spread_home": -14.0,
+     "total": 54.5,
+     "as_of": "2026-12-11T10:17:30-05:00"
+    },
+    "spread_move": 3.0,
+    "toward_us": true,
+    "gap_vs_pinnacle_now": 10.6,
+    "total_move": 0.0,
+    "changes": [
+     {
+      "between": [
+       "2026-12-08T10:17:51-05:00",
+       "2026-12-09T10:17:46-05:00"
+      ],
+      "spread_home": [
+       -11.0,
+       -13.0
+      ]
+     },
+     {
+      "between": [
+       "2026-12-09T10:17:46-05:00",
+       "2026-12-10T10:17:35-05:00"
+      ],
+      "spread_home": [
+       -13.0,
+       -14.0
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "gid": "401874295",
+   "home": "BYU",
+   "away": "Indiana",
+   "home_name": "BYU",
+   "away_name": "Indiana",
+   "weather": {
+    "temp": 37.0,
+    "wind": 1.1507794480235425,
+    "gust": 2.301558896047085,
+    "wet": 3
+   },
+   "kick": "2026-12-18T20:00:00-05:00",
+   "ours": -0.4,
+   "market": 1.5,
+   "opened": -1.0,
+   "gap": -1.9,
+   "gap_flag": false,
+   "we_like": "Indiana",
+   "ours_text": "Indiana −0.5",
+   "market_text": "BYU −1.5",
+   "unit": "pts",
+   "sources": {
+    "AlphaPoint model": 1.1
+   },
+   "injury_wire": {
+    "BYU": [],
+    "Indiana": []
+   },
+   "history": {
+    "BYU": {
+     "n": 4,
+     "higher": 1,
+     "lower": 1,
+     "avg": -0.4,
+     "last": -0.3,
+     "swing": -1.6
+    },
+    "Indiana": {
+     "n": 4,
+     "higher": 1,
+     "lower": 2,
+     "avg": -1.0,
+     "last": -7.0,
+     "swing": 8.9
+    }
+   },
+   "recent_games": {
+    "BYU": {
+     "games": [
+      {
+       "week": 13,
+       "date": "2026-11-28",
+       "opponent": "Cincinnati",
+       "result": "W 42-10",
+       "qb": "Bear Bachmeier",
+       "rating_change": 2.7,
+       "where": "home"
+      },
+      {
+       "week": 12,
+       "date": "2026-11-21",
+       "opponent": "Kansas",
+       "result": "W 31-29",
+       "qb": "Bear Bachmeier",
+       "where": "away"
+      },
+      {
+       "week": 11,
+       "date": "2026-11-14",
+       "opponent": "Baylor",
+       "result": "W 28-7",
+       "qb": "Bear Bachmeier",
+       "where": "home"
+      }
+     ]
+    },
+    "Indiana": {
+     "games": [
+      {
+       "week": 14,
+       "date": "2026-12-05",
+       "opponent": "UCLA",
+       "result": "W 31-21",
+       "qb": "Josh Hoover",
+       "rating_change": -0.1,
+       "where": "home"
+      },
+      {
+       "week": 13,
+       "date": "2026-11-28",
+       "opponent": "Purdue",
+       "result": "W 41-14",
+       "qb": "Josh Hoover",
+       "rating_change": -0.1,
+       "where": "home"
+      },
+      {
+       "week": 12,
+       "date": "2026-11-21",
+       "opponent": "Washington",
+       "result": "L 24-27",
+       "qb": "Grant Wilson",
+       "where": "away"
+      }
+     ]
+    }
+   }
+  }
+ ]
+}
