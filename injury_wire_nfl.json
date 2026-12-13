@@ -1,51 +1,41 @@
 {
  "sport": "nfl",
  "week": 14,
- "generated": "2026-12-12T10:36:10-05:00",
+ "generated": "2026-12-13T10:37:18-05:00",
  "movers": [
-  {
-   "team": "NO",
-   "tag": "QB",
-   "text": "QB Tyler Shough (shoulder) did not practice all week and is ruled out on Friday's report; Spencer Rattler starts again. RB Alvin Kamara practiced fully Thursday and Friday.",
-   "source": "Saints injury report",
-   "url": "https://www.neworleanssaints.com/news/injury-report-carolina-panthers-vs-new-orleans-saints-2026-nfl-week-14-friday",
-   "date": "2026-12-11",
-   "qb_status": "uncertain"
-  },
   {
    "team": "MIA",
    "tag": "QB",
-   "text": "QB Malik Willis (groin, on injured reserve) is questionable and was limited all week; Miami can activate him Saturday, and the coach has not said who starts. Doubtful: RB Ollie Gordon II, T Austin Jackson, LB Trey Moore.",
-   "source": "Yahoo Sports (Dolphins final injury report)",
-   "url": "https://sports.yahoo.com/nfl/articles/dolphins-final-injury-report-wont-203032484.html",
-   "date": "2026-12-11",
-   "qb_status": "uncertain"
+   "text": "QB Malik Willis (groin) was not activated from injured reserve by Saturday's deadline, so Kyle McCord starts for a fifth time vs. Chicago. RB Ollie Gordon II and T Austin Jackson are doubtful.",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/malik-willis-injury-kyle-mccord-211655686.html",
+   "date": "2026-12-12",
+   "qb_status": "settled"
   },
   {
    "team": "DET",
    "tag": "KEY",
-   "text": "RB Jahmyr Gibbs (ankle) was limited Friday after two missed practices and is questionable; LT Penei Sewell (knee) and DE Tyler Lacy are out, C Seth McLaughlin questionable.",
-   "source": "Lions injury report",
-   "url": "https://www.detroitlions.com/news/lions-vs-titans-injury-report-dec-11-gibbs-sewell-moore",
-   "date": "2026-12-11"
+   "text": "RB Jahmyr Gibbs (ankle) will be inactive vs. Tennessee, per Tom Pelissero; LT Penei Sewell (knee) and DE Tyler Lacy are out. RB Isiah Pacheco and C Seth McLaughlin are questionable.",
+   "source": "NFL Network via wire.report",
+   "url": "https://wire.report/article/lions-rb-jahmyr-gibbs-will-be-inactive-vs-titans-per-pelissero-2026-12-13",
+   "date": "2026-12-13"
   },
   {
-   "team": "WAS",
+   "team": "NO",
    "tag": "QB",
-   "text": "QB Jayden Daniels (ankle) practiced fully Thursday and Friday with no game designation. WRs Luke McCaffrey and Antonio Williams are out; DE Charles Omenihu is out.",
-   "source": "Commanders injury report",
-   "url": "https://www.commanders.com/news/commanders-vs-texans-week-14-injury-report",
-   "date": "2026-12-11",
-   "qb_status": "settled"
+   "text": "QB Tyler Shough (shoulder) is out on the final report; Spencer Rattler starts again. RB Alvin Kamara practiced fully.",
+   "source": "NFL.com Week 14 injury report",
+   "url": "https://www.nfl.com/news/nfl-week-14-injury-report-2026-season",
+   "date": "2026-12-12",
+   "qb_status": "uncertain"
   },
   {
-   "team": "NE",
-   "tag": "QB",
-   "text": "QB Drake Maye (fractured fibula) is out on Thursday's official report; Tommy DeVito (chest) practiced fully and is expected to start.",
-   "source": "NFL injury report",
-   "url": "https://www.nfl.com/injuries/",
-   "date": "2026-12-10",
-   "qb_status": "settled"
+   "team": "PHI",
+   "tag": "CLUSTER",
+   "text": "TE Dallas Goedert, LB Jeremiah Trotter Jr. and CBs Jonathan Jones, Kelee Ringo and Tariq Woolen are all out vs. Indianapolis on the final report; RB Tank Bigsby is questionable.",
+   "source": "NFL.com Week 14 injury report",
+   "url": "https://www.nfl.com/news/nfl-week-14-injury-report-2026-season",
+   "date": "2026-12-12"
   },
   {
    "team": "BAL",
@@ -91,10 +81,10 @@
    {
     "team": "SF",
     "tag": "CLUSTER",
-    "text": "OL: RG Dominick Puni (knee) is inactive vs. the Giants and RT Colton McKivitz (ankle) is on IR.",
-    "source": "Yahoo Sports Week 13 inactives",
-    "url": "https://sports.yahoo.com/nfl/live/nfl-scores-news-live-updates-week-13-schedule-inactives-highlights-stats-where-to-watch-140614037.html",
-    "date": "2026-12-06"
+    "text": "WRs Mike Evans (Achilles) and Deebo Samuel (shoulder), G Dominick Puni (knee) and CB Upton Stout are all questionable vs. the Rams.",
+    "source": "NFL.com Week 14 injury report",
+    "url": "https://www.nfl.com/news/nfl-week-14-injury-report-2026-season",
+    "date": "2026-12-12"
    }
   ],
   "LAC": [
@@ -111,10 +101,10 @@
    {
     "team": "NO",
     "tag": "QB",
-    "text": "QB Tyler Shough (shoulder) did not practice all week and is ruled out on Friday's report; Spencer Rattler starts again. RB Alvin Kamara practiced fully Thursday and Friday.",
-    "source": "Saints injury report",
-    "url": "https://www.neworleanssaints.com/news/injury-report-carolina-panthers-vs-new-orleans-saints-2026-nfl-week-14-friday",
-    "date": "2026-12-11",
+    "text": "QB Tyler Shough (shoulder) is out on the final report; Spencer Rattler starts again. RB Alvin Kamara practiced fully.",
+    "source": "NFL.com Week 14 injury report",
+    "url": "https://www.nfl.com/news/nfl-week-14-injury-report-2026-season",
+    "date": "2026-12-12",
     "qb_status": "uncertain"
    }
   ],
@@ -224,10 +214,10 @@
    {
     "team": "LA",
     "tag": "KEY",
-    "text": "Pass rusher Myles Garrett (hamstring) and RB Kyren Williams (toe) did not practice Wednesday; Sean McVay expects Garrett to play Sunday vs. San Francisco. QB Matthew Stafford was full.",
-    "source": "Yahoo Sports",
-    "url": "https://sports.yahoo.com/nfl/articles/rams-49ers-injury-report-myles-220839560.html",
-    "date": "2026-12-09"
+    "text": "Pass rusher Myles Garrett (hamstring) is questionable after a limited Friday; Sean McVay says he is trending toward playing. LB Omar Speights is out and CB Josh Wallace is doubtful.",
+    "source": "Rams injury report",
+    "url": "https://www.therams.com/news/rams-injury-report-week-14-2026-at-49ers-myles-garrett-josh-wallace-coleman-shelton",
+    "date": "2026-12-12"
    }
   ],
   "PHI": [
@@ -242,10 +232,10 @@
    {
     "team": "PHI",
     "tag": "CLUSTER",
-    "text": "Secondary and TE: TE Dallas Goedert, CBs Jonathan Jones and Kelee Ringo did not practice Wednesday; DeVonta Smith (limited) and Saquon Barkley (full) practiced.",
-    "source": "NFL.com",
-    "url": "https://nfl.com/news/nfl-news-roundup-latest-league-updates-from-wednesday-dec-9",
-    "date": "2026-12-09"
+    "text": "TE Dallas Goedert, LB Jeremiah Trotter Jr. and CBs Jonathan Jones, Kelee Ringo and Tariq Woolen are all out vs. Indianapolis on the final report; RB Tank Bigsby is questionable.",
+    "source": "NFL.com Week 14 injury report",
+    "url": "https://www.nfl.com/news/nfl-week-14-injury-report-2026-season",
+    "date": "2026-12-12"
    }
   ],
   "NYG": [
@@ -270,30 +260,30 @@
    {
     "team": "SEA",
     "tag": "KEY",
-    "text": "Guard Quenton Nelson (knee), back last week after missing three games, did not practice Thursday after a limited Wednesday; he is not ruled out vs. the Giants. Tackle Abraham Lucas also sat.",
-    "source": "Field Gulls",
-    "url": "https://www.fieldgulls.com/seattle-seahawks-injury-report/181941/seahawks-giants-thursday-injury-report-quenton-nelson-dnp-michael-dickson-absent",
-    "date": "2026-12-10"
+    "text": "G Quenton Nelson (knee) is questionable; T Abraham Lucas is out and DT Jarran Reed is doubtful vs. the Giants.",
+    "source": "NFL.com Week 14 injury report",
+    "url": "https://www.nfl.com/news/nfl-week-14-injury-report-2026-season",
+    "date": "2026-12-12"
    }
   ],
   "MIA": [
    {
     "team": "MIA",
     "tag": "QB",
-    "text": "QB Malik Willis (groin, on injured reserve) is questionable and was limited all week; Miami can activate him Saturday, and the coach has not said who starts. Doubtful: RB Ollie Gordon II, T Austin Jackson, LB Trey Moore.",
-    "source": "Yahoo Sports (Dolphins final injury report)",
-    "url": "https://sports.yahoo.com/nfl/articles/dolphins-final-injury-report-wont-203032484.html",
-    "date": "2026-12-11",
-    "qb_status": "uncertain"
+    "text": "QB Malik Willis (groin) was not activated from injured reserve by Saturday's deadline, so Kyle McCord starts for a fifth time vs. Chicago. RB Ollie Gordon II and T Austin Jackson are doubtful.",
+    "source": "Yahoo Sports",
+    "url": "https://sports.yahoo.com/nfl/articles/malik-willis-injury-kyle-mccord-211655686.html",
+    "date": "2026-12-12",
+    "qb_status": "settled"
    }
   ],
   "TB": [
    {
     "team": "TB",
     "tag": "CLUSTER",
-    "text": "S Antoine Winfield Jr. and OT Justin Skule were ruled out on Friday's report, per the Buccaneers' headline; WR Chris Godwin (shoulder) says it feels good and is questionable.",
-    "source": "Buccaneers.com",
-    "url": "https://www.buccaneers.com/news/buccaneers-ravens-injury-report-dec-9-week-14-2026",
+    "text": "S Antoine Winfield Jr. and OT Justin Skule are out; WR Chris Godwin (shoulder) was full Friday and is questionable; G Cody Mauch is questionable.",
+    "source": "Buccaneers injury report",
+    "url": "https://www.buccaneers.com/news/buccaneers-ravens-injury-report-dec-11-winfield-jr-and-skule-ruled-out",
     "date": "2026-12-11"
    }
   ],
@@ -321,10 +311,10 @@
    {
     "team": "DET",
     "tag": "KEY",
-    "text": "RB Jahmyr Gibbs (ankle) was limited Friday after two missed practices and is questionable; LT Penei Sewell (knee) and DE Tyler Lacy are out, C Seth McLaughlin questionable.",
-    "source": "Lions injury report",
-    "url": "https://www.detroitlions.com/news/lions-vs-titans-injury-report-dec-11-gibbs-sewell-moore",
-    "date": "2026-12-11"
+    "text": "RB Jahmyr Gibbs (ankle) will be inactive vs. Tennessee, per Tom Pelissero; LT Penei Sewell (knee) and DE Tyler Lacy are out. RB Isiah Pacheco and C Seth McLaughlin are questionable.",
+    "source": "NFL Network via wire.report",
+    "url": "https://wire.report/article/lions-rb-jahmyr-gibbs-will-be-inactive-vs-titans-per-pelissero-2026-12-13",
+    "date": "2026-12-13"
    },
    {
     "team": "DET",
@@ -358,20 +348,20 @@
    {
     "team": "BUF",
     "tag": "KEY",
-    "text": "Edge rusher Gregory Rousseau (knee) was the only Bills player who did not practice Thursday; tackle Dion Dawkins moved up to full practice.",
-    "source": "NFL injury report",
-    "url": "https://www.nfl.com/injuries/",
-    "date": "2026-12-10"
+    "text": "Edge rusher Gregory Rousseau (knee) is out vs. Green Bay on the final report; T Dion Dawkins is off the report.",
+    "source": "NFL.com Week 14 injury report",
+    "url": "https://www.nfl.com/news/nfl-week-14-injury-report-2026-season",
+    "date": "2026-12-12"
    }
   ],
   "CIN": [
    {
     "team": "CIN",
     "tag": "RETURNING",
-    "text": "QB Joe Burrow (ankle, ribs) and WR Tee Higgins (hamstring, missed two games) were upgraded to full practice Thursday; both are expected to play vs. Kansas City.",
-    "source": "A to Z Sports",
-    "url": "https://www.yardbarker.com/nfl/articles/kansas_city_chiefs_second_injury_report_for_week_14_vs_cincinnati_bengals_has_the_offensive_line_the_healthiest_it_has_been_for_weeks/s1_17313_44694357",
-    "date": "2026-12-10"
+    "text": "QB Joe Burrow (ankle, ribs) and WR Tee Higgins (hamstring) have no designation on the final report and are expected to play vs. Kansas City.",
+    "source": "NFL.com Week 14 injury report",
+    "url": "https://www.nfl.com/news/nfl-week-14-injury-report-2026-season",
+    "date": "2026-12-12"
    }
   ],
   "BAL": [
