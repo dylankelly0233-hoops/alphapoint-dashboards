@@ -23,6 +23,12 @@ def _the(sport, name, cap=False):
     return f'{"The" if cap else "the"} {name}' if sport in PRO else name
 
 
+def _whose(sport, name, cap=False):
+    """"the Pistons'" / "the Heat's": every player named with his team (Dylan, 2026-12-13)."""
+    t = _the(sport, name, cap)
+    return t + ("'" if t.endswith('s') else "'s")
+
+
 def _num(x, d=1):
     return f'{abs(x):.{d}f}'.rstrip('0').rstrip('.')
 
@@ -133,7 +139,7 @@ def _injuries(sport, gid, team, name, wire, notes_text=''):
         names = [(lambda t: t if t == w else t[0].lower() + t[1:])(gr.plain(w)) for w in who if w]
         names = names[:3] + ([f'{len(names) - 3} more'] if len(names) > 3 else [])
         # pts is only the part the line hasn't caught up with, not all he is worth
-        out = (f'Our line does not fully account for {_list(names)} being out, so {_the(sport, name)} may be about {_pts(pts)} worse than it shows.'
+        out = (f'Our line does not fully account for {_whose(sport, name)} {_list(names)} being out, so {_the(sport, name)} may be about {_pts(pts)} worse than it shows.'
                if names else '')
     if out and sport in gr.LEAN:            # doubtful is not out yet
         st = [str(x.get('status') or '').lower() for x in gr._pf(sport, team).get('out') or []]
@@ -144,14 +150,14 @@ def _injuries(sport, gid, team, name, wire, notes_text=''):
     clauses = re.split(r'(?<=[.;])\s+', str(notes_text or ''))
     unsure = lambda x: bool(_UNSURE.search(str(x.get('status') or ''))) or any(x['player'].split()[-1] in c and _UNSURE.search(c) for c in clauses)
     for x in [x for x in back if unsure(x) and x['pts'] >= 0.5][:2]:
-        out += (f' If {x["player"]} plays, the {name} may be about {_pts(x["pts"])} better than our line shows, because he missed some of the '
+        out += (f' If {_whose(sport, name)} {x["player"]} plays, the {name} may be about {_pts(x["pts"])} better than our line shows, because he missed some of the '
                 f'earlier games it is based on.')
     back = [x for x in back if not unsure(x)]
     if sum(x['pts'] for x in back) >= 0.5:
         # 'back' = playing now but missed some of the games behind our line; he may have returned a while ago (Dylan, 2026-12-08)
         new = all(x.get('status') == 'new to the team' for x in back)
         are = 'is' if len(back) == 1 else 'are'
-        out += (f' {_list([x["player"] for x in back[:3]])} {are} ' + ('new to the team' if new else 'playing now but missed some of the earlier games our line is based on')
+        out += (f' {_whose(sport, name, True)} {_list([x["player"] for x in back[:3]])} {are} ' + ('new to the team' if new else 'playing now but missed some of the earlier games our line is based on')
                 + f', so the {name} may be about {_pts(sum(x["pts"] for x in back))} better than it shows.')
     return out.strip()
 
@@ -161,7 +167,9 @@ def _left(sport, gap, after, verdict, rough=False):
     with 2+ starts), so say which way it points without a number."""
     moved = after is not None and abs(after - gap) >= 0.5 and sport not in ('nhl', 'epl')
     if verdict == 'explained':
-        return 'That news explains most of the difference.'
+        if not moved or abs(after) < 1 or (abs(after) < abs(gap) and after * gap > 0):
+            return 'That news explains most of the difference.'
+        verdict = 'partly'      # the injury numbers say otherwise: counting them widens the gap (2026-12-13 Pistons @ Pacers)
     if rough and moved:
         if abs(after) < abs(gap):
             return 'That could explain part of the difference.' + (' We don\'t have a clear reason for the rest.' if verdict else '')

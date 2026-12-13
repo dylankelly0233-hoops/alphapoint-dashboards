@@ -109,6 +109,9 @@ sense on its own.
   games a year. After one read they should know what happened and which team it helps.
   - Short sentences, about 20 words at most. Lead with the news, then say what it means: "Star quarterback Lamar Jackson
     is out, so the Ravens are weaker than usual." Every `why`, swing and rating-watch item says which team is helped or hurt.
+  - **Always say a player's team (Dylan, 2026-12-13: a reader may not know who plays where).** Every player gets his team,
+    position and full name the first time: "Pistons center Paul Reed", "Ravens quarterback Lamar Jackson", never a bare
+    "Reed is out". Later in the same note, keep the team whenever players from both teams appear ("the Pistons' Reed").
   - Full name and spelled-out position the first time: "left tackle Charles Cross", not "LT Cross". "QB" is fine;
     "injured reserve", not "IR"; "points", not "pts"; "about", not "~" or "≈".
   - Say what a status means when it matters: "questionable (may or may not play)".
@@ -254,6 +257,11 @@ Then pick a verdict:
 - **explained**: what you found plausibly covers most of the gap (about two thirds or more), and it pushes the market's way,
   **and** `gap_left` is 1 pt or less (NFL, CFB, CBB, NBA). More than 1 pt left is **partly**: the build shows any
   'explained' note with `gap_left` over 1 as 'Partly explained' anyway (Dylan, 2026-12-06 audit).
+  **Check the numbers before 'explained' (Dylan, 2026-12-13).** `injury_pts` / `injured_counted` are absences our line
+  does NOT count yet; `gap_after_injuries` is the gap once it does. If `gap_after_injuries` is as big as the gap or
+  bigger (counting them widens or flips the difference), those absences do not explain it: never 'explained' for them,
+  and say which way they point. 2026-12-13 Pistons @ Pacers was called 'explained' by Detroit's absences on a 0.3-point
+  gap that counting them would have made about 2 points the other way.
 - **partly**: it covers some of the gap, or it's real but small.
 - **unexplained**: nothing found that justifies the market's number. A valid, useful answer; don't stretch.
 
