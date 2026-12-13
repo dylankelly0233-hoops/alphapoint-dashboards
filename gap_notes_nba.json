@@ -1,6 +1,6 @@
 {
  "sport": "nba",
- "generated": "2026-12-13T14:21:51-05:00",
+ "generated": "2026-12-13T15:19:39-05:00",
  "teams": {
   "CLE": {
    "checked": "2026-12-12T14:21:17-05:00",
@@ -146,7 +146,7 @@
    "watch": []
   },
   "IND": {
-   "checked": "2026-12-13T14:21:51-05:00",
+   "checked": "2026-12-13T15:19:39-05:00",
    "tonight": {
     "gid": "20261213_DET_IND",
     "text": "Tyrese Haliburton (calf) is a game-time decision; Johnny Furphy (knee) is out.",
@@ -212,7 +212,7 @@
    "watch": []
   },
   "NO": {
-   "checked": "2026-12-13T14:21:51-05:00",
+   "checked": "2026-12-13T15:19:39-05:00",
    "tonight": {
     "gid": "20261213_NO_SAC",
     "text": "Guard Bennedict Mathurin (foot) and center Karlo Matkovic (Achilles) are game-time decisions. Michael Porter Jr. and Terance Mann joined in a trade with Brooklyn this week.",
@@ -221,7 +221,10 @@
     "date": "2026-12-13",
     "new": "Traded Trey Murphy III and Jordan Poole to Brooklyn for Michael Porter Jr. and Terance Mann (Dec. 10-11)."
    },
-   "watch": []
+   "watch": [],
+   "verified_numbers": [
+    "10-11"
+   ]
   },
   "ATL": {
    "checked": "2026-12-12T14:21:17-05:00",
@@ -279,7 +282,7 @@
    "watch": []
   },
   "DET": {
-   "checked": "2026-12-13T14:21:51-05:00",
+   "checked": "2026-12-13T15:19:39-05:00",
    "tonight": {
     "gid": "20261213_DET_IND",
     "text": "Cade Cunningham (knee) is out for at least two more weeks. Jalen Duren (ankle), Paul Reed (ankle) and Javonte Green (groin) are also out.",
@@ -621,7 +624,10 @@
      "date": "2026-12-11"
     }
    ],
-   "checked": "2026-12-13T14:21:51-05:00"
+   "checked": "2026-12-13T15:19:39-05:00",
+   "verified_numbers": [
+    "10-11"
+   ]
   },
   "20261213_DET_IND": {
    "verdict": "explained",
@@ -651,7 +657,7 @@
      "date": "2026-12-13"
     }
    ],
-   "checked": "2026-12-13T14:21:51-05:00"
+   "checked": "2026-12-13T15:19:39-05:00"
   }
  }
 }
