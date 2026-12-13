@@ -655,6 +655,9 @@ def featured_games():
             + html + '</section>')
 
 
+TOP_ROWS = None
+
+
 def best_spots():
     """
     The home page's Best spots, built only on what has held up in testing (2026-11-16):
@@ -779,6 +782,8 @@ def best_spots():
                 f'document.getElementById(\'strat-{keys[0]}\').scrollIntoView(); return false">'
                 f'What is {theme.esc(STRATEGY_SHORT.get(keys[0], "this"))}? →</a></div></details></li>')
 
+    global TOP_ROWS
+    TOP_ROWS = rows             # the private Top Plays start from exactly these rows (top_plays.py)
     log_spots(rows)
     today = datetime.now().astimezone().date()
     main, watch_only = [], []
@@ -1602,6 +1607,12 @@ def main():
             continue
         with open(os.path.join(SITE, page), 'w', encoding='utf-8') as f:
             f.write(html)
+    if TOP_ROWS is not None:        # private Top Plays: encrypted log only, never a page on this site (top_plays.py)
+        try:
+            import top_plays
+            top_plays.run(TOP_ROWS)
+        except Exception as e:
+            print(f'  ! Top Plays skipped: {type(e).__name__}')
     try:
         site_extras()
     except Exception as e:                          # cosmetic: never block publishing

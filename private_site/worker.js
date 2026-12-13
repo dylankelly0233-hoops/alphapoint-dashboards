@@ -129,6 +129,16 @@ export default {
       return go(next, setCookie(`${body}.${hex(await crypto.subtle.sign('HMAC', await key(env), enc.encode(body)))}`, DAYS * 86400));
     }
     const tester = await session(request, env, invites);
+    // Private Top Plays (top_plays.py): only testers named in TOP_PLAYS_VIEWERS (comma list of tester names), in every
+    // ACCESS mode; anyone else, signed in or not, gets a plain 404. Any path mentioning it goes through this gate.
+    let plain = url.pathname;
+    try { plain = decodeURIComponent(plain); } catch { /* malformed: test the raw path */ }
+    if (/top-?plays/i.test(plain.replace(/[^\w\-.\/]/g, ''))) {
+      const names = String(env.TOP_PLAYS_VIEWERS || '').split(',').map((s) => s.trim()).filter(Boolean);
+      if (!tester || !names.includes(invites[tester])) return new Response('Not found', { status: 404, headers: HEADERS });
+      const a = await env.ASSETS.fetch(new Request(new URL('/top-plays.html', url), request));
+      return new Response(a.body, { status: a.status, headers: { ...HEADERS, 'Content-Type': 'text/html; charset=utf-8' } });
+    }
     const clear = `${PREVIEW}=; Path=/; Max-Age=0; HttpOnly; Secure; SameSite=Lax`;
     const to = /^\/preview-(free|account|paid)$/.exec(url.pathname);
     if (tester && to) return go('/', `${PREVIEW}=${to[1]}; Path=/; HttpOnly; Secure; SameSite=Lax`);

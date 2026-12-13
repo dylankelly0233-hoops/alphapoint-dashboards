@@ -220,9 +220,19 @@ def skater_effects(team, txt):
     return sorted(out, key=lambda x: -x[1])
 
 
+SKATER_FX = {}
+
+
 def _effect_html(team, txt):
     """'Rough effect: −4% (Connor Bedard 2.5%, Patrick Kane 1.5%).' Dylan, 2026-12-06: a mental note, not in our number."""
     fx_ = skater_effects(team, txt)
+    SKATER_FX[team] = [list(x) for x in fx_]     # for the private Top Plays news picks (top_plays.py), git-ignored
+    try:
+        with open('news_cache_nhl_skaters.json', 'w', encoding='utf-8') as f:
+            json.dump({'generated': pd.Timestamp.now(tz='UTC').isoformat(), **SKATER_FX}, f,
+                      default=lambda o: o.item() if hasattr(o, 'item') else str(o))
+    except Exception:                            # never costs the card anything
+        pass
     n = lambda v: f'{round(2 * v) / 2:g}%'
     by = lambda k: [f'{a} {n(v)}' for a, v, kind, _ in fx_ if kind == k]
     bits = []

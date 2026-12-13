@@ -575,6 +575,9 @@ def spot(sport, page, kick, away, home, ours, market, tags=(), signals=(), opene
             'open_total': first_total(key, gid, total[1]) if key else None,
             'systems': list(systems or []), 'gid': None if gid is None else str(gid),
             'market_num': None if _nan(market) else float(market),
+            # numbers behind the texts above, for the private Top Plays ranking (top_plays.py)
+            'ours_num': None if _nan(ours) else round(float(ours), 2),
+            'total_ours': None if _nan(total[0]) else round(float(total[0]), 2), 'total_mkt': None if _nan(total[1]) else float(total[1]),
             # featured-game signals (build_site.featured_games): {'key': sport, 'home_key', 'away_key', 'marquee',
             # 'tv', 'held'}: teams keyed as in the Research Assistant notes
             'feat': feat or {}}
