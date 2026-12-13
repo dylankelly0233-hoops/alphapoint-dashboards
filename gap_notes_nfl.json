@@ -1,6 +1,6 @@
 {
  "sport": "nfl",
- "generated": "2026-12-13T09:19:58-05:00",
+ "generated": "2026-12-13T10:22:07-05:00",
  "teams": {
   "ATL": {
    "checked": "2026-12-13T00:20:33-05:00",
@@ -183,7 +183,7 @@
    ]
   },
   "LA": {
-   "checked": "2026-12-13T00:20:33-05:00",
+   "checked": "2026-12-13T10:22:07-05:00",
    "watch": [
     {
      "direction": "too_high",
@@ -277,7 +277,7 @@
    ]
   },
   "NYG": {
-   "checked": "2026-12-13T00:20:33-05:00",
+   "checked": "2026-12-13T10:22:07-05:00",
    "watch": [
     {
      "direction": "too_high",
@@ -328,7 +328,7 @@
    ]
   },
   "SEA": {
-   "checked": "2026-12-13T00:20:33-05:00",
+   "checked": "2026-12-13T10:22:07-05:00",
    "watch": [
     {
      "direction": "unclear",
@@ -341,7 +341,7 @@
    ]
   },
   "SF": {
-   "checked": "2026-12-13T00:20:33-05:00",
+   "checked": "2026-12-13T10:22:07-05:00",
    "watch": [
     {
      "direction": "too_high",
@@ -354,10 +354,10 @@
     {
      "direction": "unclear",
      "since": "2026-12-12",
-     "text": "Guard Dominick Puni (knee) is questionable and receivers Mike Evans and Deebo Samuel are likely to play.",
-     "source": "ESPN injury report",
-     "url": "https://www.espn.com/nfl/injuries",
-     "date": "2026-12-12"
+     "text": "Guard Dominick Puni (knee), receivers Mike Evans and Deebo Samuel and cornerback Upton Stout are questionable (may or may not play).",
+     "source": "49ers injury report",
+     "url": "https://www.49ers.com/team/injury-report/",
+     "date": "2026-12-11"
     }
    ]
   },
@@ -756,17 +756,21 @@
   },
   "2026_14_NYG_SEA": {
    "basis": "official",
-   "story": "Giants running back Cam Skattebo (calf) was limited Thursday after sitting Wednesday, a step toward playing, and edge rusher Abdul Carter and receiver Malik Nabers were limited too. Seattle guard Quenton Nelson (knee) did not practice Thursday after a limited Wednesday, which hurts the Seahawks if he sits. Receiver Jaxon Smith-Njigba and tackle Abraham Lucas also did not practice.",
-   "checked": "2026-12-11T10:37:01-05:00",
+   "story": "Giants running back Cam Skattebo (calf) practiced Friday and has no game designation, so he looks set to play. Seahawks guard Quenton Nelson (knee) is questionable (may or may not play), tackle Abraham Lucas is out and defensive tackle Jarran Reed is doubtful. Receiver Jaxon Smith-Njigba had only a rest day and has no designation. Watch Sunday's inactives for Nelson.",
+   "checked": "2026-12-13T10:22:07-05:00",
    "update": {
-    "text": "Seahawks guard Quenton Nelson did not practice Thursday after a limited Wednesday.",
-    "at": "2026-12-11T10:37:01-05:00"
+    "text": "Giants running back Cam Skattebo has no game designation after Friday's final report.",
+    "at": "2026-12-13T10:22:07-05:00"
    }
   },
   "2026_14_LA_SF": {
    "basis": "official",
-   "story": "Rams running back Kyren Williams and pass rusher Myles Garrett did not practice Wednesday, and center Coleman Shelton was limited; quarterback Matthew Stafford practiced fully. 49ers guard Dominick Puni did not practice, while quarterback Brock Purdy is off the report after playing last week.",
-   "checked": "2026-12-11T10:37:01-05:00"
+   "story": "Rams edge rusher Myles Garrett (hamstring and knee) returned to limited practice Friday and is questionable (may or may not play). Running back Kyren Williams (toe) practiced fully with no designation. Rams linebacker Omar Speights is out and cornerback Josh Wallace is doubtful. 49ers guard Dominick Puni (knee), receivers Mike Evans and Deebo Samuel and cornerback Upton Stout are all questionable, so Sunday's inactives matter.",
+   "checked": "2026-12-13T10:22:07-05:00",
+   "update": {
+    "text": "Rams pass rusher Myles Garrett is questionable after a limited Friday practice; Kyren Williams has no designation.",
+    "at": "2026-12-13T10:22:07-05:00"
+   }
   },
   "2026_15_MIA_GB": {
    "checked": "2026-12-11T10:37:01-05:00",

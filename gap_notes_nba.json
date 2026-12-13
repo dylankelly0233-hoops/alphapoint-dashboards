@@ -1,6 +1,6 @@
 {
  "sport": "nba",
- "generated": "2026-12-12T14:21:17-05:00",
+ "generated": "2026-12-13T10:22:07-05:00",
  "teams": {
   "CLE": {
    "checked": "2026-12-12T14:21:17-05:00",
@@ -179,13 +179,13 @@
    "watch": []
   },
   "BKN": {
-   "checked": "2026-12-10T15:21:20-05:00",
+   "checked": "2026-12-13T10:22:07-05:00",
    "tonight": {
-    "gid": "20261210_NO_BKN",
-    "text": "Moe Wagner (knee) is out; no one else is listed.",
+    "gid": "20261213_BOS_BKN",
+    "text": "Grant Nelson (ankle), Moe Wagner (knee) and Nolan Traore (hamstring) are out.",
     "source": "CBS Sports NBA injuries",
     "url": "https://www.cbssports.com/nba/injuries/",
-    "date": "2026-12-10"
+    "date": "2026-12-12"
    },
    "watch": []
   },
@@ -234,13 +234,13 @@
    "watch": []
   },
   "BOS": {
-   "checked": "2026-12-11T14:20:15-05:00",
+   "checked": "2026-12-13T10:22:07-05:00",
    "tonight": {
-    "gid": "20261211_SA_BOS",
-    "text": "No Celtics players are on the injury report.",
+    "gid": "20261213_BOS_BKN",
+    "text": "Paul George and Neemias Queta (both rest) are game-time decisions (may or may not play).",
     "source": "CBS Sports NBA injuries",
     "url": "https://www.cbssports.com/nba/injuries/",
-    "date": "2026-12-11"
+    "date": "2026-12-12"
    },
    "watch": []
   },
@@ -525,6 +525,31 @@
      "source": "CBS Sports NBA injuries",
      "url": "https://www.cbssports.com/nba/injuries/",
      "date": "2026-12-10"
+    }
+   ]
+  },
+  "20261213_BOS_BKN": {
+   "checked": "2026-12-13T10:22:07-05:00",
+   "verdict": "unexplained",
+   "basis": "reported",
+   "why": "Celtics stars Paul George and Neemias Queta are game-time decisions for rest, but the news does not explain why the market has Brooklyn closer. Most of the difference is still unexplained.",
+   "story": "Celtics forwards Paul George and Neemias Queta are listed as game-time decisions (rest), which would hurt Boston if both sit. Brooklyn is without Grant Nelson, Moe Wagner and Nolan Traore.",
+   "numbers": {
+    "gap_left": 3.0
+   },
+   "sources": [
+    {
+     "source": "CBS Sports NBA injuries",
+     "url": "https://www.cbssports.com/nba/injuries/",
+     "date": "2026-12-12"
+    }
+   ],
+   "reasons": [
+    {
+     "text": "George and Queta are game-time decisions for rest; if both sit, Boston is weaker by about 2.4 points, which only covers part of the difference.",
+     "source": "CBS Sports NBA injuries",
+     "url": "https://www.cbssports.com/nba/injuries/",
+     "date": "2026-12-12"
     }
    ]
   }

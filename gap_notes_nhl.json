@@ -1,6 +1,6 @@
 {
  "sport": "nhl",
- "generated": "2026-12-13T08:20:08-05:00",
+ "generated": "2026-12-13T10:22:07-05:00",
  "teams": {
   "NSH": {
    "checked": "2026-12-12T14:21:17-05:00",
@@ -291,10 +291,10 @@
    }
   },
   "BOS": {
-   "checked": "2026-12-13T08:20:08-05:00",
+   "checked": "2026-12-13T10:22:07-05:00",
    "tonight": {
     "gid": "20261213_BOS_CAR",
-    "text": "Michael DiPietro is expected in goal (unconfirmed).",
+    "text": "Michael DiPietro is expected in goal (unconfirmed); Boston played last night.",
     "source": "Daily Faceoff starting goalies",
     "url": "https://www.dailyfaceoff.com/starting-goalies",
     "date": "2026-12-13"
@@ -302,18 +302,13 @@
    "watch": [],
    "goalie": "Michael DiPietro",
    "goalie_status": "expected",
-   "injuries": "Elias Lindholm, David Pastrnak and Nikita Zadorov are out.",
-   "injuries_source": {
-    "source": "Daily Faceoff",
-    "url": "https://www.dailyfaceoff.com/teams/boston-bruins/line-combinations",
-    "date": "2026-12-13"
-   }
+   "injuries": "David Pastrnak (since Dec 9), Elias Lindholm and Nikita Zadorov are out."
   },
   "CAR": {
-   "checked": "2026-12-13T08:20:08-05:00",
+   "checked": "2026-12-13T10:22:07-05:00",
    "tonight": {
     "gid": "20261213_BOS_CAR",
-    "text": "Pyotr Kochetkov is expected in goal (unconfirmed).",
+    "text": "Pyotr Kochetkov is expected in goal (unconfirmed); Nikolaj Ehlers is day-to-day.",
     "source": "Daily Faceoff starting goalies",
     "url": "https://www.dailyfaceoff.com/starting-goalies",
     "date": "2026-12-13"
@@ -321,12 +316,7 @@
    "watch": [],
    "goalie": "Pyotr Kochetkov",
    "goalie_status": "expected",
-   "injuries": "Nikolaj Ehlers is day-to-day.",
-   "injuries_source": {
-    "source": "Daily Faceoff",
-    "url": "https://www.dailyfaceoff.com/teams/carolina-hurricanes/line-combinations",
-    "date": "2026-12-13"
-   }
+   "injuries": "Nikolaj Ehlers is day-to-day."
   },
   "CGY": {
    "checked": "2026-12-11T18:05:34-05:00",
@@ -746,6 +736,36 @@
      "source": "CBS Sports NHL injuries",
      "url": "https://www.cbssports.com/nhl/injuries/",
      "date": "2026-12-12"
+    }
+   ]
+  },
+  "20261213_BOS_CAR": {
+   "checked": "2026-12-13T10:22:07-05:00",
+   "verdict": "partly",
+   "basis": "reported",
+   "why": "Boston played last night and is expected to start backup Michael DiPietro, which our line does not include; the rest is still unexplained.",
+   "story": "Boston played Saturday night and is expected to start Michael DiPietro in goal (not confirmed). Star winger David Pastrnak is out. Carolina expects Pyotr Kochetkov, with Nikolaj Ehlers day-to-day.",
+   "numbers": {
+    "gap_left": 0.3
+   },
+   "sources": [
+    {
+     "source": "Daily Faceoff starting goalies",
+     "url": "https://www.dailyfaceoff.com/starting-goalies",
+     "date": "2026-12-13"
+    },
+    {
+     "source": "CBS Sports NHL injuries",
+     "url": "https://www.cbssports.com/nhl/injuries/",
+     "date": "2026-12-12"
+    }
+   ],
+   "reasons": [
+    {
+     "text": "Boston is on the second night of back-to-back games and is expected to use DiPietro; our line does not include back-to-backs.",
+     "source": "Daily Faceoff",
+     "url": "https://www.dailyfaceoff.com/starting-goalies",
+     "date": "2026-12-13"
     }
    ]
   }
