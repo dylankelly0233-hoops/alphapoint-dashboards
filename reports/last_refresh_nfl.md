@@ -1,6 +1,5 @@
-Date: 2026-12-13 10:37
+Date: 2026-12-13 12:16
 Status: pushed
-Week 14 (games today, plus week 15 gaps); inputs built 2026-12-13 10:30 ET. Re-check of the laptop's 10:22 notes; Injury Wire was a full refresh (previous 24h old). Searches limited to Willis, Gibbs, Garrett; the rest from NFL.com's final Friday report.
-Injury Wire: movers MIA (Willis not activated, McCord starts), DET (Gibbs expected inactive, Sewell out), NO (Shough out), PHI (5 starters out incl. 3 CBs), BAL (Hendrickson out).
-Research Assistant: 22 games, 30 teams; updated CHI-MIA, TEN-DET, IND-PHI, LA-SF, BUF-GB, KC-CIN, NO-CAR, ATL-CLE, NYG-SEA; week-15 notes carried.
-Warnings: final inactives (90 min before kickoff) not yet posted; Sunday-afternoon status unconfirmed.
+Week 14; inputs built 2026-12-13 11:44 ET; Injury Wire 26 teams, movers: MIN/NE Maye out (DeVito), BAL Hendrickson/Bateman inactive.
+Research Assistant: carried forward 10:37 notes, stamped re-verified, added inactive updates (BAL, CHI); official inactives for 1 PM games only partly posted.
+Re-check style update on the 10:37 ET run; full per-game web re-research not done (time before kickoff).
