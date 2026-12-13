@@ -1,6 +1,6 @@
 {
  "sport": "nhl",
- "generated": "2026-12-12T20:20:15-05:00",
+ "generated": "2026-12-13T08:20:08-05:00",
  "teams": {
   "NSH": {
    "checked": "2026-12-12T14:21:17-05:00",
@@ -291,37 +291,42 @@
    }
   },
   "BOS": {
-   "checked": "2026-12-12T08:21:52-05:00",
+   "checked": "2026-12-13T08:20:08-05:00",
    "tonight": {
-    "gid": "20261212_NJ_BOS",
-    "text": "Jeremy Swayman is the expected starter in goal.",
+    "gid": "20261213_BOS_CAR",
+    "text": "Michael DiPietro is expected in goal (unconfirmed).",
     "source": "Daily Faceoff starting goalies",
     "url": "https://www.dailyfaceoff.com/starting-goalies",
-    "date": "2026-12-12"
+    "date": "2026-12-13"
    },
-   "goalie": "Jeremy Swayman",
-   "goalie_status": "expected",
-   "injuries": "David Pastrnak and Elias Lindholm are out; Tanner Jeannot and Will Borgen are day-to-day.",
    "watch": [],
+   "goalie": "Michael DiPietro",
+   "goalie_status": "expected",
+   "injuries": "Elias Lindholm, David Pastrnak and Nikita Zadorov are out.",
    "injuries_source": {
     "source": "Daily Faceoff",
     "url": "https://www.dailyfaceoff.com/teams/boston-bruins/line-combinations",
-    "date": "2026-12-11"
+    "date": "2026-12-13"
    }
   },
   "CAR": {
-   "checked": "2026-12-11T18:05:34-05:00",
+   "checked": "2026-12-13T08:20:08-05:00",
    "tonight": {
-    "gid": "20261211_NYI_CAR",
-    "text": "Brandon Bussi is likely in goal. Nikolaj Ehlers is out with a lower-body injury.",
-    "source": "Daily Faceoff / CBS Sports NHL injuries",
+    "gid": "20261213_BOS_CAR",
+    "text": "Pyotr Kochetkov is expected in goal (unconfirmed).",
+    "source": "Daily Faceoff starting goalies",
     "url": "https://www.dailyfaceoff.com/starting-goalies",
-    "date": "2026-12-11"
+    "date": "2026-12-13"
    },
    "watch": [],
-   "goalie": "Brandon Bussi",
+   "goalie": "Pyotr Kochetkov",
    "goalie_status": "expected",
-   "injuries": "Nikolaj Ehlers is out with a lower-body injury (expected to miss until at least Dec 13)."
+   "injuries": "Nikolaj Ehlers is day-to-day.",
+   "injuries_source": {
+    "source": "Daily Faceoff",
+    "url": "https://www.dailyfaceoff.com/teams/carolina-hurricanes/line-combinations",
+    "date": "2026-12-13"
+   }
   },
   "CGY": {
    "checked": "2026-12-11T18:05:34-05:00",
