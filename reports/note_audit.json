@@ -1,4 +1,21 @@
 {
- "generated": "2026-12-12T15:06:07+00:00",
- "items": []
+ "generated": "2026-12-13T06:39:05+00:00",
+ "items": [
+  {
+   "sport": "nfl",
+   "where": "teams/NO/watch[0]",
+   "text": "Quarterback Tyler Shough (shoulder) is out and Spencer Rattler, 1-13 as a starter, is the expected starter; cornerback Martin Emerson Jr. is also out.",
+   "issues": [
+    "1-13: not found as a score or record in nflverse results"
+   ]
+  },
+  {
+   "sport": "cbb",
+   "where": "teams/BYU/watch[0]",
+   "text": "Point guard Rob Wright III missed four games from Nov. 19 to Nov. 25 and is back, scoring 14 points with eight assists against Northwestern; our BYU rating still includes those games without him.",
+   "issues": [
+    "games-missed count (\"missed four games\") last verified 3 days ago: re-count it from the game log"
+   ]
+  }
+ ]
 }
