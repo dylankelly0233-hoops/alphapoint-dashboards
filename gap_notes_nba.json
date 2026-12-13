@@ -1,6 +1,6 @@
 {
  "sport": "nba",
- "generated": "2026-12-13T12:19:53-05:00",
+ "generated": "2026-12-13T14:21:51-05:00",
  "teams": {
   "CLE": {
    "checked": "2026-12-12T14:21:17-05:00",
@@ -80,13 +80,13 @@
    "watch": []
   },
   "LAC": {
-   "checked": "2026-12-10T15:21:20-05:00",
+   "checked": "2026-12-13T14:21:51-05:00",
    "tonight": {
-    "gid": "20261210_HOU_LAC",
-    "text": "Bradley Beal (knee) is out; Yanic Konan Niederhauser (toe) is a game-time decision.",
+    "gid": "20261213_LAC_SA",
+    "text": "Center Yanic Konan Niederhauser (toe) is a game-time decision (may or may not play); guard Bradley Beal is out.",
     "source": "CBS Sports NBA injuries",
     "url": "https://www.cbssports.com/nba/injuries/",
-    "date": "2026-12-10"
+    "date": "2026-12-13"
    },
    "watch": []
   },
@@ -113,13 +113,13 @@
    "watch": []
   },
   "SAC": {
-   "checked": "2026-12-10T15:21:20-05:00",
+   "checked": "2026-12-13T14:21:51-05:00",
    "tonight": {
-    "gid": "20261210_MIN_SAC",
-    "text": "Zach LaVine (knee) is out.",
+    "gid": "20261213_NO_SAC",
+    "text": "Forward Keegan Murray (ankle) is a game-time decision; Ben Simmons is out for the season.",
     "source": "CBS Sports NBA injuries",
     "url": "https://www.cbssports.com/nba/injuries/",
-    "date": "2026-12-10"
+    "date": "2026-12-13"
    },
    "watch": []
   },
@@ -146,10 +146,10 @@
    "watch": []
   },
   "IND": {
-   "checked": "2026-12-13T12:19:53-05:00",
+   "checked": "2026-12-13T14:21:51-05:00",
    "tonight": {
     "gid": "20261213_DET_IND",
-    "text": "Johnny Furphy (knee) is out; Tyrese Haliburton (calf) is a game-time decision.",
+    "text": "Tyrese Haliburton (calf) is a game-time decision; Johnny Furphy (knee) is out.",
     "source": "CBS Sports NBA injuries",
     "url": "https://www.cbssports.com/nba/injuries/",
     "date": "2026-12-13"
@@ -179,24 +179,24 @@
    "watch": []
   },
   "BKN": {
-   "checked": "2026-12-13T10:22:07-05:00",
+   "checked": "2026-12-13T14:21:51-05:00",
    "tonight": {
     "gid": "20261213_BOS_BKN",
-    "text": "Grant Nelson (ankle), Moe Wagner (knee) and Nolan Traore (hamstring) are out.",
+    "text": "Grant Nelson (ankle), Moe Wagner (knee) and Nolan Traore (hamstring) are out. Brooklyn added Trey Murphy III and Jordan Poole in a trade with New Orleans.",
     "source": "CBS Sports NBA injuries",
     "url": "https://www.cbssports.com/nba/injuries/",
-    "date": "2026-12-12"
+    "date": "2026-12-13"
    },
    "watch": []
   },
   "CHI": {
-   "checked": "2026-12-10T15:21:20-05:00",
+   "checked": "2026-12-13T14:21:51-05:00",
    "tonight": {
-    "gid": "20261210_CHI_ORL",
-    "text": "Rookie Caleb Wilson (hand) is out.",
+    "gid": "20261213_HOU_CHI",
+    "text": "Norman Powell (hamstring), Leonard Miller (illness) and Caleb Wilson (hand) are out.",
     "source": "CBS Sports NBA injuries",
     "url": "https://www.cbssports.com/nba/injuries/",
-    "date": "2026-12-10"
+    "date": "2026-12-13"
    },
    "watch": []
   },
@@ -212,13 +212,14 @@
    "watch": []
   },
   "NO": {
-   "checked": "2026-12-10T15:21:20-05:00",
+   "checked": "2026-12-13T14:21:51-05:00",
    "tonight": {
-    "gid": "20261210_NO_BKN",
-    "text": "Jordan, Matkovic, Mathurin and Reese are game-time decisions (illness, Achilles, foot, knee).",
+    "gid": "20261213_NO_SAC",
+    "text": "Guard Bennedict Mathurin (foot) and center Karlo Matkovic (Achilles) are game-time decisions. Michael Porter Jr. and Terance Mann joined in a trade with Brooklyn this week.",
     "source": "CBS Sports NBA injuries",
     "url": "https://www.cbssports.com/nba/injuries/",
-    "date": "2026-12-10"
+    "date": "2026-12-13",
+    "new": "Traded Trey Murphy III and Jordan Poole to Brooklyn for Michael Porter Jr. and Terance Mann (Dec. 10-11)."
    },
    "watch": []
   },
@@ -234,13 +235,13 @@
    "watch": []
   },
   "BOS": {
-   "checked": "2026-12-13T10:22:07-05:00",
+   "checked": "2026-12-13T14:21:51-05:00",
    "tonight": {
     "gid": "20261213_BOS_BKN",
-    "text": "Paul George and Neemias Queta (both rest) are game-time decisions (may or may not play).",
+    "text": "Paul George and Neemias Queta (both rest) are game-time decisions, though ESPN lists both out; Payton Pritchard is out (personal).",
     "source": "CBS Sports NBA injuries",
     "url": "https://www.cbssports.com/nba/injuries/",
-    "date": "2026-12-12"
+    "date": "2026-12-13"
    },
    "watch": []
   },
@@ -256,13 +257,13 @@
    "watch": []
   },
   "SA": {
-   "checked": "2026-12-11T14:20:15-05:00",
+   "checked": "2026-12-13T14:21:51-05:00",
    "tonight": {
-    "gid": "20261211_SA_BOS",
-    "text": "Victor Wembanyama (knee) and Dylan Harper (ankle) are game-time decisions; Keldon Johnson, Tobias Harris and Luke Kornet are out.",
+    "gid": "20261213_LAC_SA",
+    "text": "Guard De'Aaron Fox (hamstring) is out. Star center Victor Wembanyama (hip), guard Dylan Harper (ankle) and forward Tobias Harris (calf) are game-time decisions.",
     "source": "CBS Sports NBA injuries",
     "url": "https://www.cbssports.com/nba/injuries/",
-    "date": "2026-12-11"
+    "date": "2026-12-13"
    },
    "watch": []
   },
@@ -278,10 +279,10 @@
    "watch": []
   },
   "DET": {
-   "checked": "2026-12-13T12:19:53-05:00",
+   "checked": "2026-12-13T14:21:51-05:00",
    "tonight": {
     "gid": "20261213_DET_IND",
-    "text": "Jalen Duren (ankle), Javonte Green (groin) and Paul Reed (ankle) are out; Cade Cunningham and Taurean Prince are out long term.",
+    "text": "Cade Cunningham (knee) is out for at least two more weeks. Jalen Duren (ankle), Paul Reed (ankle) and Javonte Green (groin) are also out.",
     "source": "CBS Sports NBA injuries",
     "url": "https://www.cbssports.com/nba/injuries/",
     "date": "2026-12-13"
@@ -289,13 +290,13 @@
    "watch": []
   },
   "HOU": {
-   "checked": "2026-12-10T15:21:20-05:00",
+   "checked": "2026-12-13T14:21:51-05:00",
    "tonight": {
-    "gid": "20261210_HOU_LAC",
-    "text": "No injuries are listed on the report.",
-    "source": "CBS Sports NBA injuries",
-    "url": "https://www.cbssports.com/nba/injuries/",
-    "date": "2026-12-10"
+    "gid": "20261213_HOU_CHI",
+    "text": "No Rockets absences are listed on ESPN's injury page.",
+    "source": "ESPN NBA injuries",
+    "url": "https://www.espn.com/nba/injuries",
+    "date": "2026-12-13"
    },
    "watch": []
   },
@@ -529,11 +530,44 @@
    ]
   },
   "20261213_BOS_BKN": {
-   "checked": "2026-12-13T10:22:07-05:00",
-   "verdict": "unexplained",
+   "checked": "2026-12-13T14:21:51-05:00",
+   "verdict": "partly",
    "basis": "reported",
-   "why": "Celtics stars Paul George and Neemias Queta are game-time decisions for rest, but the news does not explain why the market has Brooklyn closer. Most of the difference is still unexplained.",
-   "story": "Celtics forwards Paul George and Neemias Queta are listed as game-time decisions (rest), which would hurt Boston if both sit. Brooklyn is without Grant Nelson, Moe Wagner and Nolan Traore.",
+   "why": "Brooklyn added Trey Murphy III and Jordan Poole in a trade, and Celtics stars Paul George and Neemias Queta may rest. Part of the difference is still unexplained.",
+   "story": "Brooklyn added forward Trey Murphy III and guard Jordan Poole in a trade with New Orleans, which makes the Nets stronger than the games behind our rating. Celtics forward Paul George and center Neemias Queta (both rest) are game-time decisions, which would hurt Boston if both sit. Brooklyn is without Grant Nelson, Moe Wagner and Nolan Traore.",
+   "numbers": {
+    "gap_left": 1.5
+   },
+   "sources": [
+    {
+     "source": "Associated Press",
+     "url": "https://www.yourvalley.net/stories/murphy-and-poole-to-nets-porter-jr-and-mann-to-pelicans-in-trade-along-with-picks,748773",
+     "date": "2026-12-11"
+    },
+    {
+     "source": "CBS Sports NBA injuries",
+     "url": "https://www.cbssports.com/nba/injuries/",
+     "date": "2026-12-13"
+    }
+   ],
+   "reasons": [
+    {
+     "text": "Brooklyn's roster changed in the Dec. 10-11 trade; George and Queta are rest game-time decisions.",
+     "source": "Associated Press",
+     "url": "https://www.yourvalley.net/stories/murphy-and-poole-to-nets-porter-jr-and-mann-to-pelicans-in-trade-along-with-picks,748773",
+     "date": "2026-12-11"
+    }
+   ],
+   "update": {
+    "text": "Brooklyn added Trey Murphy III and Jordan Poole in a trade with New Orleans.",
+    "at": "2026-12-13T14:21:51-05:00"
+   }
+  },
+  "20261213_LAC_SA": {
+   "verdict": "partly",
+   "basis": "reported",
+   "why": "Spurs guard De'Aaron Fox is out and star Victor Wembanyama is a game-time decision, which weakens San Antonio. Part of the difference is still unexplained.",
+   "story": "Spurs guard De'Aaron Fox is out with a hamstring injury, and Victor Wembanyama (hip), Dylan Harper (ankle) and Tobias Harris (calf) are game-time decisions (may or may not play). That hurts San Antonio if they sit. The Clippers are without Bradley Beal; watch the final report before tip.",
    "numbers": {
     "gap_left": 3.0
    },
@@ -541,17 +575,83 @@
     {
      "source": "CBS Sports NBA injuries",
      "url": "https://www.cbssports.com/nba/injuries/",
-     "date": "2026-12-12"
+     "date": "2026-12-13"
+    },
+    {
+     "source": "ESPN NBA injuries",
+     "url": "https://www.espn.com/nba/injuries",
+     "date": "2026-12-13"
     }
    ],
    "reasons": [
     {
-     "text": "George and Queta are game-time decisions for rest; if both sit, Boston is weaker by about 2.4 points, which only covers part of the difference.",
+     "text": "Fox is out and Wembanyama is a game-time decision; if he sits, San Antonio is weaker by about 4.8 points.",
      "source": "CBS Sports NBA injuries",
      "url": "https://www.cbssports.com/nba/injuries/",
-     "date": "2026-12-12"
+     "date": "2026-12-13"
     }
-   ]
+   ],
+   "checked": "2026-12-13T14:21:51-05:00"
+  },
+  "20261213_NO_SAC": {
+   "verdict": "unexplained",
+   "basis": "reported",
+   "why": "New Orleans traded for Michael Porter Jr. and Terance Mann this week, but the news does not clearly explain the market's higher price on the Pelicans. Most of the difference is still unexplained.",
+   "story": "New Orleans traded Trey Murphy III and Jordan Poole to Brooklyn for Michael Porter Jr. and Terance Mann on Dec. 10-11, so the Pelicans' roster is different from the games behind our rating. Pelicans guards Bennedict Mathurin (foot) and center Karlo Matkovic (Achilles) are game-time decisions. Sacramento forward Keegan Murray (ankle) is also a game-time decision.",
+   "numbers": {
+    "gap_left": 2.9
+   },
+   "sources": [
+    {
+     "source": "Associated Press",
+     "url": "https://www.yourvalley.net/stories/murphy-and-poole-to-nets-porter-jr-and-mann-to-pelicans-in-trade-along-with-picks,748773",
+     "date": "2026-12-11"
+    },
+    {
+     "source": "CBS Sports NBA injuries",
+     "url": "https://www.cbssports.com/nba/injuries/",
+     "date": "2026-12-13"
+    }
+   ],
+   "reasons": [
+    {
+     "text": "The Pelicans' roster changed in a trade after our rating's recent games; the effect on this line is unclear.",
+     "source": "Associated Press",
+     "url": "https://www.yourvalley.net/stories/murphy-and-poole-to-nets-porter-jr-and-mann-to-pelicans-in-trade-along-with-picks,748773",
+     "date": "2026-12-11"
+    }
+   ],
+   "checked": "2026-12-13T14:21:51-05:00"
+  },
+  "20261213_DET_IND": {
+   "verdict": "explained",
+   "basis": "reported",
+   "why": "Detroit is missing Cade Cunningham, Jalen Duren, Paul Reed and Javonte Green, which weakens the Pistons and covers most of the difference.",
+   "story": "Pistons star Cade Cunningham is out at least two more weeks (knee). Centers Jalen Duren and Paul Reed and forward Javonte Green are also out, which hurts Detroit. Pacers guard Tyrese Haliburton (calf) is a game-time decision, which would hurt Indiana if he sits.",
+   "numbers": {
+    "gap_left": 0.6
+   },
+   "sources": [
+    {
+     "source": "CBS Sports NBA injuries",
+     "url": "https://www.cbssports.com/nba/injuries/",
+     "date": "2026-12-13"
+    },
+    {
+     "source": "ESPN NBA injuries",
+     "url": "https://www.espn.com/nba/injuries",
+     "date": "2026-12-13"
+    }
+   ],
+   "reasons": [
+    {
+     "text": "Reed and Green are newly out; with Cunningham and Duren also out, Detroit is short-handed.",
+     "source": "CBS Sports NBA injuries",
+     "url": "https://www.cbssports.com/nba/injuries/",
+     "date": "2026-12-13"
+    }
+   ],
+   "checked": "2026-12-13T14:21:51-05:00"
   }
  }
 }

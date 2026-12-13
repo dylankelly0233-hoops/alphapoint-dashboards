@@ -1,6 +1,6 @@
 {
  "sport": "nhl",
- "generated": "2026-12-13T12:19:53-05:00",
+ "generated": "2026-12-13T14:21:51-05:00",
  "teams": {
   "NSH": {
    "checked": "2026-12-12T14:21:17-05:00",
@@ -17,18 +17,18 @@
    "injuries": "Mavrik Bourque is day-to-day."
   },
   "STL": {
-   "checked": "2026-12-12T14:21:17-05:00",
+   "checked": "2026-12-13T14:21:51-05:00",
    "tonight": {
-    "gid": "20261212_STL_DAL",
-    "text": "Joel Hofer is confirmed in goal.",
+    "gid": "20261213_TB_STL",
+    "text": "Jordan Binnington is expected in goal (unconfirmed); Robert Thomas is day-to-day.",
     "source": "Daily Faceoff starting goalies",
     "url": "https://www.dailyfaceoff.com/starting-goalies",
-    "date": "2026-12-12"
+    "date": "2026-12-13"
    },
    "watch": [],
-   "goalie": "Joel Hofer",
-   "goalie_status": "confirmed",
-   "injuries": "Dillon Dube and Torey Krug are out; Robert Thomas is day-to-day."
+   "goalie": "Jordan Binnington",
+   "goalie_status": "expected",
+   "injuries": "Robert Thomas is day-to-day; Tyler Tucker, Dillon Dube and Torey Krug are out."
   },
   "EDM": {
    "checked": "2026-12-12T14:21:17-05:00",
@@ -111,15 +111,15 @@
    }
   },
   "ANA": {
-   "checked": "2026-12-12T14:21:17-05:00",
+   "checked": "2026-12-13T14:21:51-05:00",
    "tonight": {
-    "gid": "20261212_ANA_BUF",
-    "text": "Ville Husso is expected in goal (unconfirmed).",
+    "gid": "20261213_ANA_TOR",
+    "text": "Lukas Dostal is expected in goal (unconfirmed).",
     "source": "Daily Faceoff starting goalies",
     "url": "https://www.dailyfaceoff.com/starting-goalies",
-    "date": "2026-12-12"
+    "date": "2026-12-13"
    },
-   "goalie": "Ville Husso",
+   "goalie": "Lukas Dostal",
    "goalie_status": "expected",
    "watch": [],
    "injuries": "Troy Terry and Tim Washe are out."
@@ -182,18 +182,18 @@
    "injuries": "Ryan Pulock (since Dec 10), Anthony Duclair, Kyle Palmieri and Alexander Romanov are out."
   },
   "CBJ": {
-   "checked": "2026-12-12T08:21:52-05:00",
+   "checked": "2026-12-13T14:21:51-05:00",
    "tonight": {
-    "gid": "20261212_MTL_CBJ",
-    "text": "Cam Talbot is the expected starter in goal.",
+    "gid": "20261213_CBJ_NYR",
+    "text": "Jet Greaves is expected in goal (unconfirmed); Columbus played last night.",
     "source": "Daily Faceoff starting goalies",
     "url": "https://www.dailyfaceoff.com/starting-goalies",
-    "date": "2026-12-12"
+    "date": "2026-12-13"
    },
    "watch": [],
-   "goalie": "Cam Talbot",
+   "goalie": "Jet Greaves",
    "goalie_status": "expected",
-   "injuries": "Mathieu Olivier is out.",
+   "injuries": "Mathieu Olivier is out on injured reserve.",
    "injuries_source": {
     "source": "Daily Faceoff",
     "url": "https://www.dailyfaceoff.com/teams/columbus-blue-jackets/line-combinations",
@@ -201,18 +201,18 @@
    }
   },
   "TB": {
-   "checked": "2026-12-12T11:46:20-05:00",
+   "checked": "2026-12-13T14:21:51-05:00",
    "tonight": {
-    "gid": "20261212_PIT_TB",
-    "text": "Andrei Vasilevskiy is expected in goal.",
+    "gid": "20261213_TB_STL",
+    "text": "Dennis Hildeby is expected in goal (unconfirmed); Nikita Kucherov and Anthony Cirelli are out.",
     "source": "Daily Faceoff starting goalies",
     "url": "https://www.dailyfaceoff.com/starting-goalies",
-    "date": "2026-12-12"
+    "date": "2026-12-13"
    },
    "watch": [],
-   "goalie": "Andrei Vasilevskiy",
+   "goalie": "Dennis Hildeby",
    "goalie_status": "expected",
-   "injuries": "Brandon Hagel, Emil Lilleberg, Pontus Holmberg and Conor Geekie are out; Nikita Kucherov, Anthony Cirelli and Sam O'Reilly are day-to-day.",
+   "injuries": "Nikita Kucherov, Anthony Cirelli, Brandon Hagel, Sam O'Reilly, Pontus Holmberg, Emil Martinsen Lilleberg and Conor Geekie are out.",
    "injuries_source": {
     "source": "Daily Faceoff",
     "url": "https://www.dailyfaceoff.com/teams/tampa-bay-lightning/line-combinations",
@@ -239,18 +239,18 @@
    }
   },
   "NYR": {
-   "checked": "2026-12-11T14:20:15-05:00",
+   "checked": "2026-12-13T14:21:51-05:00",
    "tonight": {
-    "gid": "20261211_NYR_DET",
-    "text": "Joonas Korpisalo is likely in goal with Igor Shesterkin out.",
-    "source": "Daily Faceoff / CBS Sports NHL injuries",
+    "gid": "20261213_CBJ_NYR",
+    "text": "Dylan Garand is confirmed in goal.",
+    "source": "Daily Faceoff starting goalies",
     "url": "https://www.dailyfaceoff.com/starting-goalies",
-    "date": "2026-12-11"
+    "date": "2026-12-13"
    },
    "watch": [],
-   "goalie": "Joonas Korpisalo",
-   "goalie_status": "expected",
-   "injuries": "Igor Shesterkin, Eeli Tolvanen, Alberts Smits, Oliver Bjorkstrand and Pavel Dorofeyev are out."
+   "goalie": "Dylan Garand",
+   "goalie_status": "confirmed",
+   "injuries": "Eeli Tolvanen, Pavel Dorofeyev, Aidan Thompson, Gabe Perreault, Alberts Smits, Oliver Bjorkstrand, Joseph Veleno and Adam Sykora are out on injured reserve."
   },
   "WSH": {
    "checked": "2026-12-12T14:21:17-05:00",
@@ -455,18 +455,18 @@
    "injuries": "Kyle Capobianco, Lian Bichsel, Matt Duchene and Radek Faksa are out."
   },
   "TOR": {
-   "checked": "2026-12-12T14:21:17-05:00",
+   "checked": "2026-12-13T14:21:51-05:00",
    "tonight": {
-    "gid": "20261212_VGK_TOR",
-    "text": "Anthony Stolarz is confirmed in goal.",
+    "gid": "20261213_ANA_TOR",
+    "text": "Sergei Bobrovsky is expected in goal (unconfirmed).",
     "source": "Daily Faceoff starting goalies",
     "url": "https://www.dailyfaceoff.com/starting-goalies",
-    "date": "2026-12-12"
+    "date": "2026-12-13"
    },
    "watch": [],
-   "goalie": "Anthony Stolarz",
-   "goalie_status": "confirmed",
-   "injuries": "Marshall Rifai, Miles Wood, Christopher Tanev and Elvis Merzlikins are out; Oliver Ekman-Larsson is day-to-day."
+   "goalie": "Sergei Bobrovsky",
+   "goalie_status": "expected",
+   "injuries": "Oliver Ekman-Larsson and Marshall Rifai are out on injured reserve."
   },
   "LA": {
    "checked": "2026-12-12T20:20:15-05:00",
@@ -772,6 +772,36 @@
     "text": "Both goalies are now confirmed: DiPietro for Boston, Kochetkov for Carolina.",
     "at": "2026-12-13T12:19:53-05:00"
    }
+  },
+  "20261213_CBJ_NYR": {
+   "checked": "2026-12-13T14:21:51-05:00",
+   "verdict": "partly",
+   "basis": "reported",
+   "why": "Columbus plays its second game in two nights, which our line does not count, while New York's Dylan Garand is confirmed in goal. Part of the difference is still unexplained.",
+   "story": "Rangers goalie Dylan Garand is confirmed to start. Blue Jackets goalie Jet Greaves is expected to start (unconfirmed) after Columbus lost 5-2 at home to Montreal last night, so the Blue Jackets are on a back-to-back. Both teams' long-term injuries are already in recent results.",
+   "numbers": {
+    "gap_left": 0.3
+   },
+   "sources": [
+    {
+     "source": "Daily Faceoff starting goalies",
+     "url": "https://www.dailyfaceoff.com/starting-goalies",
+     "date": "2026-12-13"
+    },
+    {
+     "source": "CBS Sports NHL injuries",
+     "url": "https://www.cbssports.com/nhl/injuries/",
+     "date": "2026-12-13"
+    }
+   ],
+   "reasons": [
+    {
+     "text": "Columbus played Saturday night; tired teams usually play a bit worse, which our line does not include.",
+     "source": "Daily Faceoff starting goalies",
+     "url": "https://www.dailyfaceoff.com/starting-goalies",
+     "date": "2026-12-13"
+    }
+   ]
   }
  }
 }
