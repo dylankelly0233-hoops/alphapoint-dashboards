@@ -1,6 +1,6 @@
 {
  "sport": "nhl",
- "generated": "2026-12-13T14:21:51-05:00",
+ "generated": "2026-12-13T17:20:04-05:00",
  "teams": {
   "NSH": {
    "checked": "2026-12-12T14:21:17-05:00",
@@ -17,7 +17,7 @@
    "injuries": "Mavrik Bourque is day-to-day."
   },
   "STL": {
-   "checked": "2026-12-13T14:21:51-05:00",
+   "checked": "2026-12-13T17:20:04-05:00",
    "tonight": {
     "gid": "20261213_TB_STL",
     "text": "Jordan Binnington is expected in goal (unconfirmed); Robert Thomas is day-to-day.",
@@ -182,17 +182,17 @@
    "injuries": "Ryan Pulock (since Dec 10), Anthony Duclair, Kyle Palmieri and Alexander Romanov are out."
   },
   "CBJ": {
-   "checked": "2026-12-13T14:21:51-05:00",
+   "checked": "2026-12-13T17:20:04-05:00",
    "tonight": {
     "gid": "20261213_CBJ_NYR",
-    "text": "Jet Greaves is expected in goal (unconfirmed); Columbus played last night.",
+    "text": "Jet Greaves is confirmed in goal; Columbus played last night.",
     "source": "Daily Faceoff starting goalies",
     "url": "https://www.dailyfaceoff.com/starting-goalies",
     "date": "2026-12-13"
    },
    "watch": [],
    "goalie": "Jet Greaves",
-   "goalie_status": "expected",
+   "goalie_status": "confirmed",
    "injuries": "Mathieu Olivier is out on injured reserve.",
    "injuries_source": {
     "source": "Daily Faceoff",
@@ -201,7 +201,7 @@
    }
   },
   "TB": {
-   "checked": "2026-12-13T14:21:51-05:00",
+   "checked": "2026-12-13T17:20:04-05:00",
    "tonight": {
     "gid": "20261213_TB_STL",
     "text": "Dennis Hildeby is expected in goal (unconfirmed); Nikita Kucherov and Anthony Cirelli are out.",
@@ -239,7 +239,7 @@
    }
   },
   "NYR": {
-   "checked": "2026-12-13T14:21:51-05:00",
+   "checked": "2026-12-13T17:20:04-05:00",
    "tonight": {
     "gid": "20261213_CBJ_NYR",
     "text": "Dylan Garand is confirmed in goal.",
@@ -774,11 +774,11 @@
    }
   },
   "20261213_CBJ_NYR": {
-   "checked": "2026-12-13T14:21:51-05:00",
+   "checked": "2026-12-13T17:20:04-05:00",
    "verdict": "partly",
    "basis": "reported",
    "why": "Columbus plays its second game in two nights, which our line does not count, while New York's Dylan Garand is confirmed in goal. Part of the difference is still unexplained.",
-   "story": "Rangers goalie Dylan Garand is confirmed to start. Blue Jackets goalie Jet Greaves is expected to start (unconfirmed) after Columbus lost 5-2 at home to Montreal last night, so the Blue Jackets are on a back-to-back. Both teams' long-term injuries are already in recent results.",
+   "story": "Rangers goalie Dylan Garand is confirmed to start. Blue Jackets goalie Jet Greaves is now confirmed to start after Columbus lost 5-2 at home to Montreal last night, so the Blue Jackets are on a back-to-back. Both teams' long-term injuries are already in recent results.",
    "numbers": {
     "gap_left": 0.3
    },
@@ -797,6 +797,40 @@
    "reasons": [
     {
      "text": "Columbus played Saturday night; tired teams usually play a bit worse, which our line does not include.",
+     "source": "Daily Faceoff starting goalies",
+     "url": "https://www.dailyfaceoff.com/starting-goalies",
+     "date": "2026-12-13"
+    }
+   ],
+   "update": {
+    "text": "Greaves is now confirmed in goal for Columbus.",
+    "at": "2026-12-13T17:20:04-05:00"
+   }
+  },
+  "20261213_TB_STL": {
+   "checked": "2026-12-13T17:20:04-05:00",
+   "verdict": "partly",
+   "basis": "reported",
+   "why": "Tampa Bay is missing Nikita Kucherov, Anthony Cirelli and Brandon Hagel, and both teams played last night, which our line does not count. Part of the small gap is still unexplained.",
+   "story": "Tampa Bay is without Nikita Kucherov, Anthony Cirelli, Brandon Hagel and several other forwards, and Dennis Hildeby is listed to start (unconfirmed). St. Louis expects Jordan Binnington (unconfirmed) and has Robert Thomas day-to-day. Both teams played last night, Tampa Bay losing 2-1 in a shootout to Pittsburgh and St. Louis losing 8-4 at Dallas.",
+   "numbers": {
+    "gap_left": 0.2
+   },
+   "sources": [
+    {
+     "source": "Daily Faceoff starting goalies",
+     "url": "https://www.dailyfaceoff.com/starting-goalies",
+     "date": "2026-12-13"
+    },
+    {
+     "source": "Daily Faceoff Lightning lines",
+     "url": "https://www.dailyfaceoff.com/teams/tampa-bay-lightning/line-combinations",
+     "date": "2026-12-12"
+    }
+   ],
+   "reasons": [
+    {
+     "text": "Tampa Bay has several forwards out, and both teams played last night, which our line does not count; the market still favors the Lightning, so part of the gap remains unexplained.",
      "source": "Daily Faceoff starting goalies",
      "url": "https://www.dailyfaceoff.com/starting-goalies",
      "date": "2026-12-13"
