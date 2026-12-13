@@ -1,6 +1,6 @@
 {
  "sport": "cbb",
- "generated": "2026-12-13T16:46:54-05:00",
+ "generated": "2026-12-13T18:21:49-05:00",
  "teams": {
   "Dayton": {
    "checked": "2026-12-12T17:20:11-05:00",
@@ -69,7 +69,7 @@
    ]
   },
   "Oregon State": {
-   "checked": "2026-12-13T11:42:13-05:00",
+   "checked": "2026-12-13T18:21:49-05:00",
    "watch": []
   },
   "Tulsa": {
@@ -230,7 +230,7 @@
    ]
   },
   "Washington": {
-   "checked": "2026-12-13T16:46:54-05:00",
+   "checked": "2026-12-13T18:21:49-05:00",
    "watch": []
   },
   "West Georgia": {
@@ -366,7 +366,7 @@
   },
   "Arizona State": {
    "watch": [],
-   "checked": "2026-12-13T11:42:13-05:00"
+   "checked": "2026-12-13T18:21:49-05:00"
   },
   "Baylor": {
    "watch": [],
@@ -675,7 +675,7 @@
   },
   "UCLA": {
    "watch": [],
-   "checked": "2026-12-13T16:46:54-05:00"
+   "checked": "2026-12-13T18:21:49-05:00"
   },
   "Saint Mary's": {
    "watch": [],
@@ -3733,9 +3733,41 @@
    }
   },
   "401921890": {
-   "checked": "2026-12-13T16:46:54-05:00",
-   "story": "Washington center Mady Traore has not played this season and will miss at least 4-6 more weeks after a knee procedure, so he is not a change from the lineup our results reflect. We found no other injury news for either team.",
-   "basis": "team"
+   "checked": "2026-12-13T18:21:49-05:00",
+   "story": "Washington center Mady Traore has not played this season and will miss at least 4-6 more weeks after a knee procedure, so he is not a change from the lineup our results reflect. Sources disagree on tonight: one preview lists Washington's Wesley Yates III as questionable with a calf injury and UCLA's Eric Freeny and Javonte Floyd as out, while another lists no one. Check the lineups near tip-off.",
+   "basis": "unclear",
+   "update": {
+    "text": "A preview lists Washington's Wesley Yates III questionable and UCLA's Freeny and Floyd out.",
+    "at": "2026-12-13T18:21:49-05:00"
+   }
+  },
+  "401921737": {
+   "checked": "2026-12-13T18:21:49-05:00",
+   "verdict": "unexplained",
+   "basis": "reported",
+   "why": "The news we found does not show why the market has Arizona State ahead. Part of the difference is still unexplained.",
+   "story": "No injuries are listed for either Oregon State or Arizona State in the preview we found, and the market line has not moved since it opened. Oregon State plays at home.",
+   "numbers": {
+    "gap_left": 4.4
+   },
+   "sources": [
+    {
+     "source": "Tony's Picks preview",
+     "url": "https://www.tonyspicks.com/2026/12/12/arizona-state-vs-oregon-state-prediction-picks-12-14-26/",
+     "date": "2026-12-12"
+    }
+   ],
+   "reasons": [
+    {
+     "text": "A Dec. 12 preview lists no injuries for either team.",
+     "source": "Tony's Picks",
+     "url": "https://www.tonyspicks.com/2026/12/12/arizona-state-vs-oregon-state-prediction-picks-12-14-26/",
+     "date": "2026-12-12"
+    }
+   ],
+   "swings": {
+    "Oregon State": "Nothing found: the market line has not moved since it opened and no injuries are listed; our rating of Oregon State rose after its Dec. 12 home win over Lamar."
+   }
   }
  }
 }

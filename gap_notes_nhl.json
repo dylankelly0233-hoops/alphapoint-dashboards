@@ -1,6 +1,6 @@
 {
  "sport": "nhl",
- "generated": "2026-12-13T17:20:04-05:00",
+ "generated": "2026-12-13T18:21:49-05:00",
  "teams": {
   "NSH": {
    "checked": "2026-12-12T14:21:17-05:00",
@@ -17,7 +17,7 @@
    "injuries": "Mavrik Bourque is day-to-day."
   },
   "STL": {
-   "checked": "2026-12-13T17:20:04-05:00",
+   "checked": "2026-12-13T18:21:49-05:00",
    "tonight": {
     "gid": "20261213_TB_STL",
     "text": "Jordan Binnington is expected in goal (unconfirmed); Robert Thomas is day-to-day.",
@@ -201,7 +201,7 @@
    }
   },
   "TB": {
-   "checked": "2026-12-13T17:20:04-05:00",
+   "checked": "2026-12-13T18:21:49-05:00",
    "tonight": {
     "gid": "20261213_TB_STL",
     "text": "Dennis Hildeby is expected in goal (unconfirmed); Nikita Kucherov and Anthony Cirelli are out.",
@@ -808,7 +808,7 @@
    }
   },
   "20261213_TB_STL": {
-   "checked": "2026-12-13T17:20:04-05:00",
+   "checked": "2026-12-13T18:21:49-05:00",
    "verdict": "partly",
    "basis": "reported",
    "why": "Tampa Bay is missing Nikita Kucherov, Anthony Cirelli and Brandon Hagel, and both teams played last night, which our line does not count. Part of the small gap is still unexplained.",
@@ -835,7 +835,11 @@
      "url": "https://www.dailyfaceoff.com/starting-goalies",
      "date": "2026-12-13"
     }
-   ]
+   ],
+   "update": {
+    "text": "NHL.com projects Hildeby and Binnington to start; neither is confirmed.",
+    "at": "2026-12-13T18:21:49-05:00"
+   }
   }
  }
 }

@@ -1,6 +1,6 @@
 {
  "sport": "nfl",
- "generated": "2026-12-13T14:21:51-05:00",
+ "generated": "2026-12-13T18:21:49-05:00",
  "teams": {
   "ATL": {
    "checked": "2026-12-13T12:16:25-05:00",
@@ -153,8 +153,17 @@
    ]
   },
   "IND": {
-   "checked": "2026-12-13T12:16:25-05:00",
-   "watch": []
+   "checked": "2026-12-13T18:21:49-05:00",
+   "watch": [
+    {
+     "direction": "too_high",
+     "since": "2026-12-06",
+     "text": "Quarterback Daniel Jones started earlier games and was waived; Anthony Richardson has started the last two, so earlier results reflect a different quarterback.",
+     "source": "Fox Sports (AP)",
+     "url": "https://www.foxsports.com/articles/nfl/anthony-richardson-throws-3-td-passes-and-colts-hand-eagles-their-first-shutout-in-9-years-270",
+     "date": "2026-12-13"
+    }
+   ]
   },
   "JAX": {
    "checked": "2026-12-13T12:16:25-05:00",
@@ -261,7 +270,7 @@
    ]
   },
   "NO": {
-   "checked": "2026-12-13T12:16:25-05:00",
+   "checked": "2026-12-13T18:21:49-05:00",
    "watch": [
     {
      "direction": "too_high",
@@ -290,7 +299,7 @@
    ]
   },
   "NYJ": {
-   "checked": "2026-12-13T12:16:25-05:00",
+   "checked": "2026-12-13T18:21:49-05:00",
    "watch": []
   },
   "PHI": {
@@ -362,20 +371,20 @@
    ]
   },
   "TB": {
-   "checked": "2026-12-13T12:16:25-05:00",
+   "checked": "2026-12-13T18:21:49-05:00",
    "watch": [
     {
      "direction": "too_high",
-     "since": "2026-12-11",
-     "text": "Safety Antoine Winfield Jr. (ankle) is out again Sunday, and receiver Chris Godwin Jr. is questionable.",
-     "source": "ESPN injury report",
-     "url": "https://www.espn.com/nfl/injuries",
+     "since": "2026-11-09",
+     "text": "Buccaneers safety Antoine Winfield Jr. (ankle) has missed several games, and coach Todd Bowles gave no return date.",
+     "source": "BVM Sports",
+     "url": "https://bvmsports.com/2026/12/11/buccaneers-ravens-week-14-injury-report-winfield-skule-out/",
      "date": "2026-12-11"
     }
    ]
   },
   "TEN": {
-   "checked": "2026-12-13T12:16:25-05:00",
+   "checked": "2026-12-13T18:21:49-05:00",
    "watch": [
     {
      "direction": "too_high",
@@ -388,15 +397,19 @@
    ]
   },
   "WAS": {
-   "checked": "2026-12-13T12:16:25-05:00",
+   "checked": "2026-12-13T18:21:49-05:00",
+   "watch": []
+  },
+  "ARI": {
+   "checked": "2026-12-13T18:21:49-05:00",
    "watch": [
     {
-     "direction": "unclear",
+     "direction": "too_high",
      "since": "2026-12-06",
-     "text": "Quarterback Jayden Daniels (ankle) practiced fully Thursday after a limited Wednesday and is expected to play; if he sits, Washington is weaker than our rating.",
-     "source": "Commanders injury report",
-     "url": "https://www.commanders.com/news/commanders-vs-texans-week-14-injury-report",
-     "date": "2026-12-10"
+     "text": "Quarterback Jacoby Brissett was traded to the Ravens; Kedon Slovis or rookie Carson Beck starts, so Arizona's earlier results reflect a different quarterback.",
+     "source": "Yahoo Sports",
+     "url": "https://sports.yahoo.com/nfl/articles/kedon-slovis-deserves-another-start-123615267.html",
+     "date": "2026-12-11"
     }
    ]
   }
@@ -841,10 +854,10 @@
    ]
   },
   "2026_15_ATL_WAS": {
-   "checked": "2026-12-13T12:16:25-05:00",
+   "checked": "2026-12-13T18:21:49-05:00",
    "verdict": "partly",
-   "why": "Falcons quarterback Michael Penix Jr. is on injured reserve and Andy Dalton starts this week, which hurts Atlanta. Part of the difference is still unexplained.",
-   "story": "Falcons quarterback Michael Penix Jr. (shoulder) is on injured reserve and Andy Dalton starts at Cleveland this week, which hurts Atlanta. Commanders quarterback Jayden Daniels (ankle) practiced fully Thursday and is expected to play, which helps Washington.",
+   "why": "Falcons quarterback Michael Penix Jr. is on injured reserve, which hurts Atlanta. Part of the difference is still unexplained.",
+   "story": "Falcons quarterback Michael Penix Jr. (shoulder) is on injured reserve, which hurts Atlanta. This game is a week away, so the news may change.",
    "basis": "official",
    "numbers": {
     "gap_left": 2.4
@@ -875,38 +888,72 @@
    ]
   },
   "2026_15_IND_TEN": {
-   "checked": "2026-12-13T12:16:25-05:00",
-   "verdict": "unexplained",
-   "why": "The news we found does not show why the market has Tennessee ahead. Part of the difference is still unexplained.",
-   "story": "Our data shows Colts backup Anthony Richardson starting in place of Daniel Jones, which would hurt Indianapolis, but we have not confirmed it. Tennessee tackle Dan Moore Jr. did not practice Thursday. This game is a week away, so the news may change.",
-   "basis": "unclear",
+   "checked": "2026-12-13T18:21:49-05:00",
+   "verdict": "explained",
+   "why": "Colts quarterback Anthony Richardson is starting because Daniel Jones was waived, which makes Indianapolis weaker than the quarterback we rate it with.",
+   "story": "Colts quarterback Anthony Richardson has started the last two games after Daniel Jones was waived, which hurts Indianapolis. Titans tackle Dan Moore Jr. (biceps) was out last week, and his status for this game is the thing to watch.",
+   "basis": "reported",
    "numbers": {
-    "gap_left": 2.9
+    "injury_pts": {
+     "Indianapolis Colts": 2.5
+    },
+    "gap_left": 0.5
    },
    "sources": [
     {
-     "source": "NFL injury report",
-     "url": "https://www.nfl.com/injuries/",
-     "date": "2026-12-10"
+     "source": "Fox Sports (AP)",
+     "url": "https://www.foxsports.com/articles/nfl/anthony-richardson-throws-3-td-passes-and-colts-hand-eagles-their-first-shutout-in-9-years-270",
+     "date": "2026-12-13"
+    }
+   ],
+   "update": {
+    "text": "Colts quarterback Daniel Jones was waived; Anthony Richardson starts again.",
+    "at": "2026-12-13T18:21:49-05:00"
+   },
+   "reasons": [
+    {
+     "text": "Colts quarterback Anthony Richardson made his second straight start on Dec. 13; Daniel Jones was waived and is now with Atlanta.",
+     "source": "Fox Sports (AP)",
+     "url": "https://www.foxsports.com/articles/nfl/anthony-richardson-throws-3-td-passes-and-colts-hand-eagles-their-first-shutout-in-9-years-270",
+     "date": "2026-12-13"
     }
    ]
   },
   "2026_15_NYJ_ARI": {
-   "checked": "2026-12-13T12:16:25-05:00",
-   "verdict": "unexplained",
-   "why": "The news we found does not show why the market has the Jets ahead. Part of the difference is still unexplained.",
-   "story": "Our data shows Cardinals backup Kedon Slovis starting in place of Jacoby Brissett, which would hurt Arizona, but we have not confirmed it. The Jets' report shows no major absence. This game is a week away, so the news may change.",
+   "checked": "2026-12-13T18:21:49-05:00",
+   "verdict": "partly",
+   "why": "Cardinals quarterback Jacoby Brissett was traded to the Ravens, so Arizona starts Kedon Slovis or Carson Beck, which hurts the Cardinals. Part of the difference is still unexplained.",
+   "story": "Cardinals quarterback Jacoby Brissett was traded to the Ravens. Arizona has not named a starter: Kedon Slovis won his first start, and rookie Carson Beck is expected to be healthy after back spasms. That hurts the Cardinals. This game is a week away, so the news may change.",
    "basis": "unclear",
    "numbers": {
-    "gap_left": 3.2
+    "injury_pts": {
+     "Arizona Cardinals": 2.5
+    },
+    "gap_left": 1.0
    },
    "sources": [
     {
-     "source": "NFL injury report",
-     "url": "https://www.nfl.com/injuries/",
-     "date": "2026-12-10"
+     "source": "Yahoo Sports",
+     "url": "https://sports.yahoo.com/nfl/articles/kedon-slovis-deserves-another-start-123615267.html",
+     "date": "2026-12-11"
+    }
+   ],
+   "reasons": [
+    {
+     "text": "Arizona has not named a starter between Kedon Slovis and Carson Beck; Jacoby Brissett was traded to the Ravens.",
+     "source": "Yahoo Sports",
+     "url": "https://sports.yahoo.com/nfl/articles/kedon-slovis-deserves-another-start-123615267.html",
+     "date": "2026-12-11"
     }
    ]
+  },
+  "2026_15_NO_TB": {
+   "checked": "2026-12-13T18:21:49-05:00",
+   "story": "Saints quarterback Tyler Shough is out with a shoulder injury, so Spencer Rattler starts again, which hurts New Orleans. Buccaneers safety Antoine Winfield Jr. (ankle) has missed several games, which hurts Tampa Bay. This game is a week away, so the news may change.",
+   "basis": "reported",
+   "swings": {
+    "TB": "Saints quarterback Tyler Shough is out with a shoulder injury and Spencer Rattler starts, so the market moved toward Tampa Bay after the line opened."
+   }
   }
  }
 }
