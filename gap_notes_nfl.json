@@ -1,6 +1,6 @@
 {
  "sport": "nfl",
- "generated": "2026-12-13T02:21:46-05:00",
+ "generated": "2026-12-13T09:19:58-05:00",
  "teams": {
   "ATL": {
    "checked": "2026-12-13T00:20:33-05:00",
@@ -196,7 +196,7 @@
    ]
   },
   "LAC": {
-   "checked": "2026-12-13T00:20:33-05:00",
+   "checked": "2026-12-13T09:19:58-05:00",
    "watch": [
     {
      "direction": "too_low",
@@ -209,15 +209,15 @@
    ]
   },
   "LV": {
-   "checked": "2026-12-13T00:20:33-05:00",
+   "checked": "2026-12-13T09:19:58-05:00",
    "watch": [
     {
      "direction": "unclear",
      "since": "2026-12-11",
-     "text": "Tight end Brock Bowers (ankle) is questionable Sunday, and defensive tackle JJ Pegues and cornerback Darrell Luter Jr. are out.",
+     "text": "Tight end Brock Bowers (ankle) is questionable Sunday but coach Klint Kubiak expects him to play; defensive tackle JJ Pegues and cornerback Darrell Luter Jr. are out.",
      "source": "ESPN injury report",
      "url": "https://www.espn.com/nfl/injuries",
-     "date": "2026-12-12"
+     "date": "2026-12-13"
     }
    ]
   },
@@ -261,7 +261,7 @@
    ]
   },
   "NO": {
-   "checked": "2026-12-13T02:21:46-05:00",
+   "checked": "2026-12-13T09:19:58-05:00",
    "watch": [
     {
      "direction": "too_high",
@@ -271,6 +271,9 @@
      "url": "https://www.espn.com/nfl/injuries",
      "date": "2026-12-11"
     }
+   ],
+   "verified_numbers": [
+    "1-14"
    ]
   },
   "NYG": {
@@ -589,7 +592,7 @@
    }
   },
   "2026_14_LAC_LV": {
-   "checked": "2026-12-11T10:37:01-05:00",
+   "checked": "2026-12-13T09:19:58-05:00",
    "verdict": "partly",
    "why": "Chargers QB Justin Herbert is back from his concussion, and Las Vegas starts rookie Fernando Mendoza instead of Kirk Cousins. About 0.4 points are still unexplained.",
    "numbers": {
@@ -614,7 +617,11 @@
     }
    ],
    "basis": "official",
-   "story": "Chargers quarterback Justin Herbert is healthy and off the injury report, while Las Vegas rookie Fernando Mendoza starts in place of Kirk Cousins. The Raiders have center Jackson Powers-Johnson on injured reserve, and the Chargers still have tackle Rashawn Slater and safety Derwin James on injured reserve."
+   "story": "Chargers quarterback Justin Herbert is healthy and off the injury report, while Las Vegas rookie Fernando Mendoza starts in place of Kirk Cousins. The Raiders have center Jackson Powers-Johnson on injured reserve, and the Chargers still have tackle Rashawn Slater and safety Derwin James on injured reserve.",
+   "update": {
+    "text": "Bowers is expected to play; Herbert is healthy. Final inactives come about 90 minutes before kickoff.",
+    "at": "2026-12-13T09:19:58-05:00"
+   }
   },
   "2026_14_BUF_GB": {
    "checked": "2026-12-11T10:37:01-05:00",
