@@ -1,6 +1,6 @@
 {
  "sport": "nfl",
- "generated": "2026-12-13T22:21:31-05:00",
+ "generated": "2026-12-14T01:30:00-05:00",
  "teams": {
   "ATL": {
    "checked": "2026-12-13T12:16:25-05:00",
@@ -55,15 +55,15 @@
    ]
   },
   "CHI": {
-   "checked": "2026-12-13T12:16:25-05:00",
+   "checked": "2026-12-14T01:30:00-05:00",
    "watch": [
     {
      "direction": "unclear",
-     "since": "2026-12-11",
-     "text": "Tight end Colston Loveland (knee) is out Sunday and running back D'Andre Swift (knee) is questionable.",
-     "source": "ESPN injury report",
-     "url": "https://www.espn.com/nfl/injuries",
-     "date": "2026-12-11"
+     "since": "2026-12-06",
+     "text": "Tight end Colston Loveland (sprained MCL) has missed the last two games and is expected out about four games in all; running back D'Andre Swift (knee) missed Dec 13 and is expected back.",
+     "source": "Sports Illustrated Bears On SI",
+     "url": "https://www.si.com/nfl/bears/onsi/when-colston-loveland-d-andre-swift-coming-back-injury-updates-bears-stars",
+     "date": "2026-12-14"
     }
    ]
   },
@@ -119,17 +119,8 @@
    ]
   },
   "GB": {
-   "checked": "2026-12-13T14:21:51-05:00",
-   "watch": [
-    {
-     "direction": "unclear",
-     "since": "2026-12-12",
-     "text": "Right guard Aaron Banks (elbow) and guard Sean Rhyan (ankle) are questionable Sunday, and running back Josh Jacobs (finger/ankle) is questionable.",
-     "source": "ESPN injury report",
-     "url": "https://www.espn.com/nfl/injuries",
-     "date": "2026-12-12"
-    }
-   ]
+   "checked": "2026-12-14T01:30:00-05:00",
+   "watch": []
   },
   "HOU": {
    "checked": "2026-12-13T12:16:25-05:00",
@@ -231,14 +222,14 @@
    ]
   },
   "MIA": {
-   "checked": "2026-12-13T12:16:25-05:00",
+   "checked": "2026-12-14T01:30:00-05:00",
    "watch": [
     {
-     "direction": "too_high",
+     "direction": "unclear",
      "since": "2026-12-12",
-     "text": "Quarterback Malik Willis (groin) was not activated from injured reserve, so Kyle McCord starts again; tackle Austin Jackson is doubtful.",
+     "text": "Quarterback Malik Willis (groin) was not activated from injured reserve before the Bears game, so Kyle McCord started; coach Jeff Hafley hopes Willis can return against Green Bay.",
      "source": "Yahoo Sports",
-     "url": "https://sports.yahoo.com/nfl/articles/malik-willis-injury-kyle-mccord-211655686.html",
+     "url": "https://sports.yahoo.com/nfl/articles/dolphins-official-kyle-mccord-decision-223540237.html",
      "date": "2026-12-12"
     }
    ]
@@ -786,13 +777,13 @@
    ]
   },
   "2026_15_MIA_GB": {
-   "checked": "2026-12-13T12:16:25-05:00",
+   "checked": "2026-12-14T01:30:00-05:00",
    "verdict": "unexplained",
-   "why": "The news we found does not show why the market is so far from us on this game. Part of the difference is still unexplained.",
-   "story": "Dolphins quarterback Malik Willis (groin) is on injured reserve and was limited Thursday; Miami must activate him by Saturday for him to play this week. Packers guard Aaron Banks (elbow) is listed as limited. This game is a week away, so the news may change.",
+   "why": "We found nothing that explains why the market has Green Bay 4 points further ahead than we do.",
+   "story": "Miami's Kyle McCord started last week and Malik Willis (groin) may return from injured reserve against Green Bay; our line already uses McCord, so a Willis return would shrink the gap further. Nothing on either team's report accounts for the 4 points. The game is six days away, so news may change.",
    "basis": "unclear",
    "numbers": {
-    "gap_left": 4.7
+    "gap_left": 4.0
    },
    "sources": [
     {
@@ -1033,6 +1024,12 @@
    "swings": {
     "LV": "Nothing found: the market moved on the Raiders without a clear reason; our rating of Las Vegas fell 1.7 points after the Dec. 13 loss to the Chargers."
    }
+  },
+  "2026_15_CHI_BUF": {
+   "swings": {
+    "CHI": "Our line went from 4.8 points below the market on Chicago to level with it; our rating fell 0.5 after the Dec 13 win at Miami, and nothing found explains the market's move."
+   },
+   "checked": "2026-12-14T01:30:00-05:00"
   }
  }
 }
