@@ -1,6 +1,6 @@
 {
  "sport": "nfl",
- "generated": "2026-12-13T20:21:16-05:00",
+ "generated": "2026-12-13T22:21:31-05:00",
  "teams": {
   "ATL": {
    "checked": "2026-12-13T12:16:25-05:00",
@@ -106,7 +106,7 @@
    "watch": []
   },
   "DET": {
-   "checked": "2026-12-13T12:16:25-05:00",
+   "checked": "2026-12-13T22:21:31-05:00",
    "watch": [
     {
      "direction": "too_high",
@@ -244,7 +244,7 @@
    ]
   },
   "MIN": {
-   "checked": "2026-12-13T12:16:25-05:00",
+   "checked": "2026-12-13T22:21:31-05:00",
    "watch": [
     {
      "direction": "too_high",
@@ -854,21 +854,25 @@
    ]
   },
   "2026_15_DET_MIN": {
-   "checked": "2026-12-13T12:16:25-05:00",
+   "checked": "2026-12-13T22:21:31-05:00",
    "verdict": "unexplained",
-   "why": "The news we found does not show why the market has Minnesota ahead. Part of the difference is still unexplained.",
-   "story": "Lions left tackle Penei Sewell (knee) is expected to miss about six weeks and running back Jahmyr Gibbs (ankle) missed practice Wednesday and Thursday, which hurts Detroit. Vikings pass rusher Andrew Van Ginkel is out for the season, which hurts Minnesota.",
+   "why": "Detroit is missing left tackle Penei Sewell and may be without running back Jahmyr Gibbs; Minnesota is without pass rusher Andrew Van Ginkel. Part of the difference is still unexplained.",
+   "story": "Lions left tackle Penei Sewell (knee) is out, which hurts Detroit. Running back Jahmyr Gibbs (ankle) was inactive last game, so his status for this one is the thing to watch. Vikings pass rusher Andrew Van Ginkel is out for the season with a shoulder injury, which hurts Minnesota.",
    "basis": "reported",
    "numbers": {
     "gap_left": 2.3
    },
    "sources": [
     {
-     "source": "NFL injury report",
-     "url": "https://www.nfl.com/injuries/",
-     "date": "2026-12-10"
+     "source": "Vikings.com injury report",
+     "url": "https://www.vikings.com/team/injury-report/",
+     "date": "2026-12-14"
     }
-   ]
+   ],
+   "update": {
+    "text": "Van Ginkel is listed out again on the Vikings' latest injury report.",
+    "at": "2026-12-13T22:21:31-05:00"
+   }
   },
   "2026_15_IND_TEN": {
    "checked": "2026-12-13T18:21:49-05:00",
