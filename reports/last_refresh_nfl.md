@@ -1,5 +1,6 @@
-Date: 2026-12-14 10:37
+Date: 2026-12-14 17:36
 Status: pushed
-Week 14 (Monday night PIT @ JAX; Week 15 slate in the notes); inputs built 2026-12-14 10:27 ET; Injury Wire refreshed (26 teams), top movers: GB Kraft knee, KC Mahomes hamstring, DET Miller/Sewell tackles.
-Research Assistant: 7 games re-researched (PIT@JAX, NE@KC, MIA@GB, DET@MIN, NYJ@ARI, IND@TEN) plus GB/KC/DET watch items; other gap games (CLE@NYG, BAL@PIT, ATL@WAS, SEA@PHI, DEN@LV) carried forward unchanged and not re-stamped.
-Full run (notes were 9 hours old). Warning: limited searching, Week 15 official reports not out until Wednesday.
+Week 14/15 (Monday night PIT @ JAX; Week 15 reports start Wednesday). Inputs built 2026-12-14 17:22 ET.
+Injury Wire: 36 items, 5 movers (Kraft, Mahomes, Miller/Sewell, MIA QB, Gardner), unchanged except PIT: CB Donte Kent (knee) added as out for Monday night.
+Research Assistant: full run, but searches returned little new (no Monday updates found for Kraft, Miller, Gardner, Bush, Willis); only PIT @ JAX re-checked and re-stamped, other notes keep their earlier stamps.
+  ! web search returned mostly old-season stories; re-check Wed/Thu after the Week 15 reports.
