@@ -119,6 +119,11 @@ export default {
     }
     const url = new URL(request.url);
     if (url.pathname === '/health') return health(env, url.origin);
+    // Own domain (Dylan, 2026-12-14): once CANONICAL_HOST is set (e.g. alphapointsports.com), every other address
+    // (the workers.dev one, www.) forwards there with the same path; /health above still answers on any address.
+    if (env.CANONICAL_HOST && url.hostname !== env.CANONICAL_HOST) {
+      return new Response(null, { status: 301, headers: { Location: `https://${env.CANONICAL_HOST}${url.pathname}${url.search}` } });
+    }
     if (url.pathname === '/logout') return go('/', setCookie('', 0));
     if (url.pathname === '/login' && request.method === 'POST') {
       const form = await request.formData().catch(() => new FormData());
