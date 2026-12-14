@@ -93,6 +93,28 @@ async function freePage(url, request, env) {
 const BAR = '<div style="position:fixed;left:0;right:0;bottom:0;z-index:99999;background:#0f766e;color:#fff;padding:10px;text-align:center;font:14px system-ui">'
   + 'This is the free version. <a style="color:#fff;font-weight:700" href="/preview-full">Back to the full site</a></div>';
 
+/** The join nudge for visitors browsing in account mode (Dylan, 2026-12-14): after 4 pages or 3 minutes on the site,
+ * a small box they can close. Closed: back in 3 days; after 3 closes, not for 30 days. Counts live in their browser. */
+const NUDGE = `<div id="apjoin" role="dialog" aria-label="Join AlphaPoint" hidden style="position:fixed;right:16px;bottom:16px;z-index:99998;
+max-width:min(360px,calc(100vw - 32px));box-sizing:border-box;background:#fff;color:#0f172a;border-radius:12px;padding:18px 18px 14px;
+box-shadow:0 10px 30px rgba(0,0,0,.35);font:15px/1.45 system-ui,sans-serif">
+<button type="button" aria-label="Close" style="position:absolute;top:6px;right:8px;border:0;background:none;font-size:22px;line-height:1;
+color:#475569;cursor:pointer;padding:6px">&times;</button>
+<b style="display:block;font-size:17px;margin:0 22px 6px 0">Enjoying the research?</b>
+Create a free account to unlock the Research Assistant and strategies on every game, and get our free newsletter every week
+or two: how the models are doing, new strategies we are testing, and site updates.
+<a href="/login" style="display:block;text-align:center;margin-top:12px;padding:10px;border-radius:8px;background:#0f766e;color:#fff;
+font-weight:600;text-decoration:none">Join free</a></div>
+<script>(function(){try{var L=localStorage,k='apjoin',d=JSON.parse(L.getItem(k)||'{}'),now=Date.now();
+d.pages=(d.pages||0)+1;d.start=d.start||now;if(!d.t)d.t=0;L.setItem(k,JSON.stringify(d));
+if(now<(d.until||0))return;var box=document.getElementById(k),shown=false;
+function show(){if(shown)return;shown=true;box.hidden=false;}
+box.querySelector('button').onclick=function(){box.hidden=true;var e=JSON.parse(L.getItem(k)||'{}');e.closed=(e.closed||0)+1;
+e.until=Date.now()+(e.closed>=3?30:3)*864e5;if(e.closed>=3)e.closed=0;e.pages=0;e.t=0;L.setItem(k,JSON.stringify(e));};
+var seen=d.t,tick=setInterval(function(){var e=JSON.parse(L.getItem(k)||'{}');if(document.hidden)return;e.t=(e.t||0)+5;
+L.setItem(k,JSON.stringify(e));if(e.t>=180){clearInterval(tick);show();}},5000);
+if(d.pages>=4||seen>=180)setTimeout(show,1500);}catch(e){}})();</script>`;
+
 const LEVEL = { paid: 'a paid member', free: 'a free member', none: 'signed in, not joined' };
 const trialBar = (mode, level) => BAR.replace('This is the free version.', () => `Trial${mode ? (mode === 'paid' ? ' (after you start charging)' : ' (free accounts)') : ''}: you are ${LEVEL[level] || 'a visitor'}.`);
 
@@ -189,7 +211,8 @@ async function serve(request, env, url, { mode, member, whop, level, email, tria
     if (!page) return ask(safe(url.pathname));      // no free copy of this: never fall back to the full one
     // the free copy's boxes carry both wordings (free_copy.box): 'join free' while accounts are free, 'members only' after
     const say = `<style>${mode === 'account' ? '.mo-paid' : '.mo-acct'}{display:none}</style>`;
-    return finish(page, url, say + top + (preview ? BAR : trial ? trialBar(mode, level) : ''), preview || trial);
+    const nudge = browse && !full && !level ? NUDGE : '';      // visitors only: not free members, not signed-in-not-joined
+    return finish(page, url, say + top + nudge + (preview ? BAR : trial ? trialBar(mode, level) : ''), preview || trial);
   }
   if (url.pathname === '/') url.pathname = '/index.html';
   return finish(await env.ASSETS.fetch(new Request(url, request)), url, top + (trial ? trialBar(mode, level) : ''), member || level || trial);

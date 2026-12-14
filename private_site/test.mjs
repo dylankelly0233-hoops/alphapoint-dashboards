@@ -104,6 +104,7 @@ owns = { prod_free: 1 };
 const inFree = await whopIn(live);
 const free = jar(inFree);
 check('Whop sign-in returns to the page', inFree.status === 303 && inFree.headers.get('location') === '/nfl.html' && asked.every((h) => h === 'api.whop.com'));
+check('account: visitors get the join pop-up, members do not', (await text('/nfl.html', live)).includes('id="apjoin"') && !(await text('/nfl.html', live, free)).includes('id="apjoin"') && !(await text('/nfl.html', wenv('paid', 'yes'))).includes('id="apjoin"'));
 check('account: free member gets the full site', (await text('/nfl.html', live, free)).includes(FULL));
 const freeView = await call('/nfl.html', wenv('paid', 'yes'), free);
 check('paid: free member gets the free copy', freeView.status === 200 && !(await freeView.text()).includes(FULL));
