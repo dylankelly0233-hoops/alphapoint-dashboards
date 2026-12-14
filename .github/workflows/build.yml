@@ -18,6 +18,7 @@ permissions:
   contents: write      # commit the line history and rating history back to the repo
   pages: write
   id-token: write
+  actions: read        # fetch the last good site (site-full artifact) for pages that fail to build
 
 concurrency:
   group: build
@@ -97,6 +98,16 @@ jobs:
             [ -f odds_api_$f.json ] || (git show origin/data:odds_api_$f.json.enc 2>/dev/null | openssl enc -d -aes-256-cbc -pbkdf2 -pass env:ODDS_API_KEY > odds_api_$f.json 2>/dev/null && echo "restored odds_api_$f.json from data branch") || rm -f odds_api_$f.json
           done
 
+      # The last good build's full site, so a page that fails this time can keep its last copy (build_site.keep_live_copy).
+      # Since 2026-12-13 the public GitHub address only forwards to Cloudflare, so it can no longer be the fallback.
+      - name: Fetch the last good site
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          id=$(gh run list -R "${{ github.repository }}" -w build.yml -s success -L 1 --json databaseId -q '.[0].databaseId')
+          [ -n "$id" ] && gh run download "$id" -R "${{ github.repository }}" -n site-full -D /tmp/last && mkdir -p site_last && tar -xf /tmp/last/artifact.tar -C site_last && echo "last good site from run $id" || echo "no last good site"
+
       - name: Build dashboards
         env:
           TOP_PLAYS_KEY: ${{ secrets.TOP_PLAYS_KEY }}   # private Top Plays log (top_plays.py); prints counts only
@@ -159,9 +170,18 @@ jobs:
           git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" data:data
 
       - uses: actions/configure-pages@v5
+      # The full site goes only to the Cloudflare copy (private_copy below) and to the next build's fallback.
       - uses: actions/upload-pages-artifact@v3
         with:
           path: site
+          name: site-full
+          retention-days: 3
+      # GitHub Pages can't check a login, so since 2026-12-13 (free accounts, Dylan) it publishes only pages that
+      # forward every old link to the same page on Cloudflare (pages_redirect.py).
+      - run: python pages_redirect.py site /tmp/redirect
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: /tmp/redirect
       # GitHub sometimes can't see a just-uploaded artifact yet ("No artifacts named github-pages", 2026-11-20): wait a bit
       - run: sleep 20
       - id: deploy
@@ -190,7 +210,7 @@ jobs:
       - if: steps.on.outputs.go
         uses: actions/download-artifact@v4
         with:
-          name: github-pages
+          name: site-full
           path: /tmp/pages
       - if: steps.on.outputs.go
         working-directory: private_site

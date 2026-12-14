@@ -30,7 +30,10 @@ import perf_page
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 SITE = os.path.join(HERE, 'site')
-LIVE_SITE = 'https://dylankelly0233-hoops.github.io/alphapoint-dashboards/'   # fallback source for a page that fails to build
+# The site's address (sitemap, robots, 404, share images). Since 2026-12-13 the Cloudflare copy is the site; the old
+# GitHub Pages address only forwards there (pages_redirect.py).
+LIVE_SITE = 'https://site-test.dylankelly0233.workers.dev/'
+LAST_SITE = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'site_last')   # last good build (build.yml)
 DASHBOARDS = [
     # (page, script, local output, short name, full name, coverage)
     ('cfb.html', 'cfb_p4_dashboard.py', 'cfb_p4_dashboard.html', 'CFB', 'College Football', 'All FBS teams'),
@@ -1438,24 +1441,28 @@ def externalize(page):
 
 def keep_live_copy(page):
     """
-    A dashboard failed and this build has no copy of its page (GitHub starts each build with an empty site/):
-    re-publish the version that's live now, so the site shows the last good page instead of a 404.
+    A page failed and this build has no copy of it (GitHub starts each build with an empty site/): re-publish the copy
+    from the last good build, which build.yml unpacks into site_last/, so the site shows the last good page instead
+    of a 404. (Until 2026-12-13 this fetched the public GitHub page; that address now only forwards to the gated site.)
     """
     try:
-        r = requests.get(LIVE_SITE + page, timeout=30)
-        if r.ok and 'AlphaPoint' in r.text:
-            with open(os.path.join(SITE, page), 'w', encoding='utf-8') as f:
-                f.write(r.text)
-            for dep in set(re.findall(r'data-src="([A-Za-z0-9_.-]+)(?:\?[^"]*)?"', r.text)):   # its on-demand data files
-                d = requests.get(LIVE_SITE + dep, timeout=30)
-                if d.ok:
-                    with open(os.path.join(SITE, dep), 'w', encoding='utf-8') as f:
-                        f.write(d.text)
-            print(f'  Kept the live copy of {page}.')
+        src = os.path.join(LAST_SITE, page)
+        if not os.path.exists(src):
+            print(f'  ! No last good copy of {page} to keep.')
             return
-        print(f'  ! No live copy of {page} to keep (HTTP {r.status_code}).')
+        with open(src, encoding='utf-8') as f:
+            text = f.read()
+        if 'AlphaPoint' not in text:
+            print(f'  ! The last copy of {page} looks wrong; not kept.')
+            return
+        with open(os.path.join(SITE, page), 'w', encoding='utf-8') as f:
+            f.write(text)
+        for dep in set(re.findall(r'data-src="([A-Za-z0-9_.-]+)(?:\?[^"]*)?"', text)):   # its on-demand data files
+            if os.path.exists(os.path.join(LAST_SITE, dep)):
+                shutil.copyfile(os.path.join(LAST_SITE, dep), os.path.join(SITE, dep))
+        print(f'  Kept the last good copy of {page}.')
     except Exception as e:
-        print(f'  ! Could not fetch the live copy of {page}: {e}')
+        print(f'  ! Could not keep the last copy of {page}: {e}')
 
 
 def perf_tab():

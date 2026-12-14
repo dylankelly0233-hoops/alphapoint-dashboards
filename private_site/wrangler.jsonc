@@ -13,7 +13,9 @@
     "WHOP_FREE": "prod_ye2CrXKbELSdy",
     "WHOP_PAID": "prod_v4VxbUoou9Kgf",
     "WHOP_JOIN": "https://whop.com/checkout/plan_feHG2Ld7Yiu9P",
-    "WHOP_LIVE": "yes"
+    "WHOP_LIVE": "yes",
+    // who can see what: test = invite codes only, open, account = free Whop account (since 2026-12-13), paid
+    "ACCESS": "account"
   },
   "assets": {
     "directory": "./public",
