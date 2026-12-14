@@ -75,7 +75,7 @@ def power_missed(games, teams, notes, now):
     CBB (Dylan, 2026-12-07: the bigger games must get notes; 2026-12-11: earlier, especially Saturdays): teams of a
     Power 4 / Big East game, from POWER_EVE_HOUR ET the evening before its tip-off day (or within POWER_H hours), when
     nobody has looked at it since its teams' last games. Games with no line yet are included (news only). 20+ point
-    games are not candidates, so never here.
+    games are not candidates, so never here, except NCAA tournament games: every one is 'power' (Dylan, 2026-12-14).
     """
     out, tz = [], ZoneInfo('America/New_York')
     for gid, g in games.items():

@@ -355,6 +355,7 @@ def slate(back=6):
                     'tbd': bool(g.get('startTimeTbd')), 'home': home, 'away': away,
                     'neutral': bool(g.get('neutralSite')), 'market': market, 'opened': opened, 'total': total,
                     'tv': tv, 'final': final, 'score': f'{as_}-{hs}' if final else '',
+                    'ncaa': g.get('tournament') == 'NCAA',                       # NCAA tournament (First Four on)
                     'city': g.get('city'), 'state': g.get('state')})      # venue: schedule facts (travel)
     _SLATE['games'] = out
     return out
@@ -782,11 +783,16 @@ def generate_html(power, metrics, days, info):
     top_ra = set(sorted(rating, key=lambda t: -rating[t] if rating[t] == rating[t] else 0)[:RA_TOP])
     fx.college_game_of_the_day(days, info['featured'], rating, p4set)
     ra_scope = set()
+    # Dylan, 2026-12-14: 20+ point games are skipped all season EXCEPT the NCAA tournament, where every game is
+    # researched (and gets the Power 4 'must have notes' treatment in gap_todo.power_missed)
+    ncaa_ids = set()
     for day, games in days:
         cards = ''
         for g in games:
-            if {g['home'], g['away']} & (p4set | top_ra) or g.get('tv'):
+            if {g['home'], g['away']} & (p4set | top_ra) or g.get('tv') or g.get('ncaa'):
                 ra_scope.add(g['game_id'])
+            if g.get('ncaa'):
+                ncaa_ids.add(g['game_id'])
             h_r, a_r = rating.get(g['home'], np.nan), rating.get(g['away'], np.nan)
             margin = g.get('proj', SCALE * (h_r - a_r) + (g.get('hfa', 0.0 if g['neutral'] else HFA_POINTS)))   # blended per-source line
             pre = ex.pregame_line('cbb', g['game_id'], g['home'], g['away']) if g['score'] else None
@@ -846,15 +852,15 @@ def generate_html(power, metrics, days, info):
                                margin, g['market'], g['home'], g['away'], lead=pr,
                                note='' if g['score'] else ex.LOPSIDED_NOTE if big else ex.NO_EDGE)
             ra_html = odds_html = blurb = ''
-            if not big:
+            if not big or g.get('ncaa'):
                 ra_html = gr.card_row('cbb', g['game_id'], margin, g['market'], g['home'], g['away'], g['home'], g['away'],
                                       bool(g['score']), sharp=(info.get('sharp') or {}).get(frozenset((g['home'], g['away']))),
                                       wire_items=info['wire'].get('items'), opened=info['opened'].get(g['game_id']))
                 blurb = gr.blurb('cbb', g['game_id'], margin, g['market'], bool(g['score']), kick=g['kick'],
                                  teams=((g['away'], g['away']), (g['home'], g['home'])) if g['game_id'] in ra_scope else (),
-                                 power=bool({g['home'], g['away']} & p4set))
+                                 power=bool({g['home'], g['away']} & p4set) or bool(g.get('ncaa')))
             if not blurb and not g['score'] and not g.get('tbd') and g['kick'] > pd.Timestamp.now(tz='America/New_York'):
-                blurb = gr.no_notes('We skip games where one team is favored by 20 or more points.' if big else
+                blurb = gr.no_notes('We skip games where one team is favored by 20 or more points.' if big and not g.get('ncaa') else
                                     'We cover power-conference teams, our top 100 teams and national TV games.'
                                     if g['game_id'] not in ra_scope else '')
             if not g['score']:
@@ -929,9 +935,10 @@ def generate_html(power, metrics, days, info):
                                           for t in (p['home'], p['away'])}), info['wire'].get('items'))
     gr.write_candidates('cbb', [{'gid': str(p['game_id']), 'kick': p['kickoff'], 'home': p['home'], 'away': p['away'],
                                  'home_name': p['home'], 'away_name': p['away'], 'ours': p['ours'], 'market': p['market'],
-                                 'opened': p.get('opened'), 'power': bool({p['home'], p['away']} & p4set),
+                                 'opened': p.get('opened'), 'power': bool({p['home'], p['away']} & p4set) or p['game_id'] in ncaa_ids,
                                  'sources': {k: v for k, v in (p.get('sources') or {}).items() if '(shadow)' not in k}}
-                                for p in plog if pd.Timestamp(p['kickoff']) > now and 'lopsided' not in p['flags']
+                                for p in plog if pd.Timestamp(p['kickoff']) > now
+                                and ('lopsided' not in p['flags'] or p['game_id'] in ncaa_ids)
                                 and p['game_id'] in ra_scope],   # Research Assistant coverage: see ra_scope above
                       wire=info['wire'].get('items'), sharp=info.get('sharp'))          # with player values attached (injuries in points)
     featured_html = fx.tab(''.join(features), ('Featured games', 'Top 25 clashes, upset watch and the Game of the Day, next three game days'),
