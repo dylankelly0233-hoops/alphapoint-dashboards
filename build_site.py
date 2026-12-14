@@ -129,6 +129,10 @@ LANDING_CSS = """
       border-radius: 4px; color: #fff; margin-right: 6px; vertical-align: 1px; }
 .tm.early { background: #b45309; } .tm.kick { background: #15803d; } .tm.late { background: #1d4ed8; }
 .tm.range { background: #6d4bd8; } .tm.timing { background: #64748b; }
+.whyap { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; margin: 0 0 18px; }
+.whyap div { background: #fff; border: 1px solid #e2e8f0; border-radius: 10px; padding: 12px 14px; font-size: 14px; line-height: 1.45; color: #334155; }
+.whyap b { display: block; color: #0f172a; font-size: 15px; margin-bottom: 3px; }
+@media (max-width: 760px) { .whyap { grid-template-columns: 1fr; gap: 8px; } }
 .newhere { margin: 0 0 14px; font-size: 15px; line-height: 1.45; } .newhere a { font-weight: 700; white-space: nowrap; }
 .syslist li { margin-bottom: 6px; }
 .stratsh { margin: 8px 0 0; font: 700 20px/1.1 var(--display); text-transform: uppercase; letter-spacing: .6px; }
@@ -1266,6 +1270,17 @@ def spots_guide():
 SPORT_LABEL = {'nfl': 'NFL', 'cfb': 'College football', 'cbb': 'College basketball', 'nba': 'NBA', 'nhl': 'NHL', 'epl': 'Premier League'}
 
 
+# Why the site exists (Dylan, 2026-12-13): research and education first; it saves regular bettors the hours of piecing
+# research together from many sites. Home page only, under the sport tiles. Never promise winnings.
+WHY_STRIP = ('<div class="whyap">'
+             '<div><b>Everything in one place</b>Our line, the market, line moves, injuries and matchups on a single '
+             'card, instead of a dozen sites and an hour of digging.</div>'
+             '<div><b>Explained in plain English</b>The Research Assistant tells you why our number and the market '
+             'disagree, and what could be different about this game.</div>'
+             '<div><b>Honest about results</b>Tested strategies with their real records and the break-even mark, and '
+             '&ldquo;too few games to judge&rdquo; where that is true. No locks, no promises.</div></div>')
+
+
 def landing(results):
     tiles = ''
     for page, _, _, abbr, name, coverage in sorted(DASHBOARDS, key=lambda d: d[0] not in ACTIVE):
@@ -1283,7 +1298,7 @@ def landing(results):
             'betting market. The Research Assistant then looks for why they differ. '
             '<a href="index.html#guide" onclick="var t=document.querySelector(&#39;[data-page=guide]&#39;);if(t){t.click();scrollTo(0,0);return false}">'
             'How it works →</a></p>'
-            f'<div class="tiles">{tiles}</div>{featured_games()}'
+            f'<div class="tiles">{tiles}</div>{WHY_STRIP}{featured_games()}'
             f'<a class="spotsbtn" href="#spots" onclick="showTab(&#39;spots&#39;); window.scrollTo(0, 0); return false"><span>Best spots: '
             f'{"nothing right now" if not n_proven else "1 game" if n_proven == 1 else f"{n_proven} games"}</span><span>See why →</span></a>'
             f'<p class="hint updated">Updated {updated} ET · updates every hour, 7 AM to 1 AM</p>')

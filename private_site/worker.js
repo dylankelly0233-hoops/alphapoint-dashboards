@@ -65,7 +65,7 @@ const WHY = {
 
 /** Sign in or sign up with Whop. level: '', 'none', 'free' or 'failed'. */
 function joinPage(next, env, level, trial, why = '') {
-  const [title, text] = WHY[level] || ['Sign in to keep reading', 'A free account opens more of the site. All you need is an email.'];
+  const [title, text] = WHY[level] || ['Get the full research on every game, free', 'Ratings, line moves, injuries and the Research Assistant for every game, in one place. Make smarter decisions without spending hours piecing it together. All you need is an email.'];
   const button = 'style="display:block;box-sizing:border-box;text-align:center;text-decoration:none;font-weight:600;padding:10px 12px;border-radius:8px;margin-top:10px;';
   return new Response(`<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>${title}</title><style>${CSS}</style></head><body><form method="post" action="/login"><h1>${title}</h1><p>${text}</p>${trial && why ? `<p>Trial note: ${why.replace(/[<>&]/g, ' ')}</p>` : ''}
