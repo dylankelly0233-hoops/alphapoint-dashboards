@@ -272,6 +272,12 @@ def main():
                     if 'Sharp market (Pinnacle)' in line and 'fetched never' in line)
         if never:
             bl.insert(0, f'! {never} sport(s) with no Pinnacle fetch yet (normal only on the day a sport is added)')
+        gone = [m.group(0) for line in open(_arg('--log'), encoding='utf-8', errors='replace')
+                for m in [re.search(r'Sharp market \(Pinnacle\): 0 of (\d+) games matched, fetched (?!never)\S+', line)]
+                if m and int(m.group(1)) >= 5]
+        if gone:      # 2026-12-14: Pinnacle dropped out of a whole fetch and nothing flagged it
+            bl.insert(0, f'! Pinnacle missing from a whole fetch in {len(gone)} sport(s) (source change? cards lose the '
+                         f'Sharp market row and the Research Assistant loses line moves): {gone[0]}')
     if bl:
         print(f'  BUILD LOG: {len(bl)} source warnings')
         for x in bl[:12]:

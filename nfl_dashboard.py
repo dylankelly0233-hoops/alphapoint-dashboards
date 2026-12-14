@@ -808,7 +808,8 @@ def main():
     full_to_abbr = {full: ab for ab, full in vm.NFL_TEAMS.items()}
     odds_lines = oa.game_lines(odds, full_to_abbr.get) if oa.SHOW_BEST else {}
     sharp = oa.sharp_lines(odds, full_to_abbr.get)
-    print(f"  Sharp market (Pinnacle): {len(sharp)} games, fetched {odds.get('fetched') or 'never'}")
+    print(f"  Sharp market (Pinnacle): {len(sharp)} of {len(odds.get('events') or [])} games matched, "
+          f"fetched {odds.get('fetched') or 'never'}")
     # Next week's lines are tracked too, so the switch can show movement since we first saw them
     next_opened = mk.record_history('nfl', [{'game_id': r.game_id, 'market': r.market if r.market == r.market else None,
                                              'kalshi': None} for r in next_sched.itertuples()], flip_guard=True) if not next_sched.empty else {}

@@ -158,7 +158,17 @@ def load(sport, kicks=()):
            'first': _first_seen(saved, events, now), 'moves': _moves(saved, events, now)}
     json.dump(out, open(path, 'w', encoding='utf-8'))
     print(f'  Odds API: {len(events)} {sport.upper()} games ({slot}), {out["remaining"]} credits left this month')
+    books = book_counts(events)
+    print(f'  Odds API books: ' + (', '.join(f'{b} {n}/{len(events)}' for b, n in books.most_common()) or 'none'))
+    if len(events) >= 5 and not books.get(SHARP):          # 2026-12-14: Pinnacle vanished from a whole fetch unnoticed
+        print(f'  ! Odds API: Pinnacle missing from all {len(events)} {sport.upper()} games in this fetch')
     return out
+
+
+def book_counts(events):
+    """Counter {bookmaker key: games it has any line for} in one fetch's events."""
+    from collections import Counter
+    return Counter(b.get('key') for ev in events for b in ev.get('bookmakers') or [] if b.get('markets'))
 
 
 def slate(sport):
