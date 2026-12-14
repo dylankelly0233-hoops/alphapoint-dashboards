@@ -31,8 +31,9 @@ import perf_page
 HERE = os.path.dirname(os.path.abspath(__file__))
 SITE = os.path.join(HERE, 'site')
 # The site's address (sitemap, robots, 404, share images). Since 2026-12-13 the Cloudflare copy is the site; the old
-# GitHub Pages address only forwards there (pages_redirect.py).
-LIVE_SITE = 'https://site-test.dylankelly0233.workers.dev/'
+# GitHub Pages address only forwards there (pages_redirect.py). Own domain since 2026-12-14 (Dylan); the workers.dev
+# address forwards to it (CANONICAL_HOST in private_site/wrangler.jsonc).
+LIVE_SITE = 'https://alphapointsports.com/'
 LAST_SITE = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'site_last')   # last good build (build.yml)
 DASHBOARDS = [
     # (page, script, local output, short name, full name, coverage)
