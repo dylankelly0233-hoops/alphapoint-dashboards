@@ -49,7 +49,9 @@ FETCH_COST = 2            # credits per fetch: Pinnacle only, spreads + totals
 SHARP = 'pinnacle'
 # College fetches also ask for these (Dylan, 2026-12-07): the card's market when neither our usual source nor Pinnacle
 # has the game (36 bowls). Up to 10 named books cost the same as one, so no extra credits.
-BACKUP = {'cfb': ('draftkings', 'fanduel'), 'cbb': ('draftkings', 'fanduel')}
+BACKUP = {'cfb': ('draftkings', 'fanduel'), 'cbb': ('draftkings', 'fanduel'),
+          # NBA / NHL too (Dylan, 2026-12-14, after Pinnacle vanished from the feed): card market only, labeled; ratings stay Pinnacle
+          'nba': ('draftkings', 'fanduel'), 'nhl': ('draftkings', 'fanduel')}
 PRICE_RANGE = (-200, 170)   # 'best' ignores prices outside this: misquotes or alternate numbers, not main lines
 US_BOOKS = {'betonlineag': 'BetOnline', 'betmgm': 'BetMGM', 'betrivers': 'BetRivers', 'betus': 'BetUS',
             'bovada': 'Bovada', 'williamhill_us': 'Caesars', 'draftkings': 'DraftKings', 'fanatics': 'Fanatics',

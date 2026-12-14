@@ -231,7 +231,8 @@ def generate_html(power, metrics, days, info):
             pm = theme.round_half(margin)
             proj = '—' if pd.isna(pm) else _line_text(short[g['home']] if pm >= 0 else short[g['away']], abs(pm))
             mkt = ((mr.no_line(g) if not g['score'] else '—') if pd.isna(g['market'])
-                   else _line_text(short[g['home']] if g['market'] >= 0 else short[g['away']], abs(g['market'])))
+                   else _line_text(short[g['home']] if g['market'] >= 0 else short[g['away']], abs(g['market']))
+                   + (f" ({g['market_book']})" if g.get('market_book') else ''))
             side = lambda t, rt: {'name': full.get(t, t), 'logo': logo(t), 'rating': rt, 'sd': sd, 'key': t,
                                   'signal': _pill(comp.get(t), gp.get(t, 0)), 'color': color.get(t, '')}
             when = mr.when(g)

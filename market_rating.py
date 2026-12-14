@@ -63,10 +63,11 @@ def _read(sport):
         return {}
 
 
-def event_line(sport, ev):
-    """Pinnacle's line for one Odds API game as a home margin (points; NHL: goals from the no-vig moneyline), or None."""
+def event_line(sport, ev, book=None):
+    """Pinnacle's (or book's) line for one Odds API game as a home margin (points; NHL: goals from the no-vig moneyline), or None."""
+    book = book or oa.SHARP
     mk = {m['key']: {o['name']: o for o in m.get('outcomes') or []}
-          for b in ev.get('bookmakers') or [] if b.get('key') == oa.SHARP for m in b.get('markets') or []}
+          for b in ev.get('bookmakers') or [] if b.get('key') == book for m in b.get('markets') or []}
     home, away = ev.get('home_team'), ev.get('away_team')
     if sport == 'nba':
         pt = (mk.get('spreads') or {}).get(home, {}).get('point')
@@ -157,11 +158,25 @@ def add_markets(sport, days):
         v = event_line(sport, ev)
         if v is not None and pd.Timestamp(ev['commence_time']) > fetched:
             lines[k_(ev['commence_time'], _abbr(sport, ev['home_team']), _abbr(sport, ev['away_team']))] = v
+    # Backup (2026-12-14): when Pinnacle has no line for an upcoming game, a BACKUP book's, shown with its name on the
+    # card. Display only: collect() (the ratings' line history) still reads Pinnacle alone.
+    backup = {}
+    for ev in (data.get('events') or []) if fetched is not None else []:
+        if pd.Timestamp(ev['commence_time']) <= fetched:
+            continue
+        for book in oa.BACKUP.get(sport, ()):
+            v = event_line(sport, ev, book)
+            if v is not None:
+                backup[k_(ev['commence_time'], _abbr(sport, ev['home_team']), _abbr(sport, ev['away_team']))] = (v, oa.US_BOOKS.get(book, book))
+                break
     for d, gs in days:
         for g in gs:
-            v = lines.get((d.strftime('%Y-%m-%d'), g['home'], g['away']))
-            if v is None and (d.strftime('%Y-%m-%d'), g['away'], g['home']) in lines:      # neutral site, listed the other way
-                v = -lines[(d.strftime('%Y-%m-%d'), g['away'], g['home'])]
+            key, rev = (d.strftime('%Y-%m-%d'), g['home'], g['away']), (d.strftime('%Y-%m-%d'), g['away'], g['home'])
+            v, g['market_book'] = lines.get(key), None
+            if v is None and rev in lines:      # neutral site, listed the other way
+                v = -lines[rev]
+            if v is None and not g.get('score') and (key in backup or rev in backup):
+                v, g['market_book'] = backup[key] if key in backup else (-backup[rev][0], backup[rev][1])
             g['market'] = np.nan if v is None else v
     return ('Lines', 'Pinnacle, not fetched yet' if fetched is None else
             'Pinnacle, ' + fetched.tz_convert(ET).strftime('%b %d, %I:%M %p').replace(' 0', ' '),
