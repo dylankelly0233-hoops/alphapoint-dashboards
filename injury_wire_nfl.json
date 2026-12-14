@@ -1,8 +1,33 @@
 {
  "sport": "nfl",
  "week": 14,
- "generated": "2026-12-13T12:16:25-05:00",
+ "generated": "2026-12-14T10:37:16-05:00",
  "movers": [
+  {
+   "team": "GB",
+   "tag": "KEY",
+   "text": "TE Tucker Kraft was carted off with a left knee injury Sunday night; Matt LaFleur says it is not an ACL tear or 'long term', but a source says he could miss the rest of the season.",
+   "source": "CBS Sports",
+   "url": "https://www.cbssports.com/fantasy/football/news/packers-tucker-kraft-avoids-serious-knee-injury/",
+   "date": "2026-12-14"
+  },
+  {
+   "team": "KC",
+   "tag": "QB",
+   "text": "QB Patrick Mahomes tweaked his left hamstring on a scramble in the loss at Cincinnati and says he expects to be ready for Week 15 (Monday, Dec. 21).",
+   "source": "Washington Post",
+   "url": "https://www.kctv5.com/2026/12/14/chiefs-mahomes-has-3-turnovers-deals-with-hamstring-injury-30-20-loss/",
+   "date": "2026-12-14",
+   "qb_status": "uncertain"
+  },
+  {
+   "team": "DET",
+   "tag": "KEY",
+   "text": "RT Blake Miller (knee) left early Sunday and was downgraded to out, with more tests Monday; LT Penei Sewell (knee) is on IR. RB Jahmyr Gibbs (ankle) returned to practice Friday.",
+   "source": "SI Lions On SI",
+   "url": "https://www.si.com/nfl/lions/onsi/lions-injury-updates-blake-miller-sione-vaki",
+   "date": "2026-12-14"
+  },
   {
    "team": "MIA",
    "tag": "QB",
@@ -13,37 +38,12 @@
    "qb_status": "settled"
   },
   {
-   "team": "DET",
+   "team": "IND",
    "tag": "KEY",
-   "text": "RB Jahmyr Gibbs (ankle) will be inactive vs. Tennessee, per Tom Pelissero; LT Penei Sewell (knee) and DE Tyler Lacy are out. RB Isiah Pacheco and C Seth McLaughlin are questionable.",
-   "source": "NFL Network via wire.report",
-   "url": "https://wire.report/article/lions-rb-jahmyr-gibbs-will-be-inactive-vs-titans-per-pelissero-2026-12-13",
-   "date": "2026-12-13"
-  },
-  {
-   "team": "NO",
-   "tag": "QB",
-   "text": "QB Tyler Shough (shoulder) is out on the final report; Spencer Rattler starts again. RB Alvin Kamara practiced fully.",
-   "source": "NFL.com Week 14 injury report",
-   "url": "https://www.nfl.com/news/nfl-week-14-injury-report-2026-season",
-   "date": "2026-12-12",
-   "qb_status": "uncertain"
-  },
-  {
-   "team": "PHI",
-   "tag": "CLUSTER",
-   "text": "TE Dallas Goedert, LB Jeremiah Trotter Jr. and CBs Jonathan Jones, Kelee Ringo and Tariq Woolen are all out vs. Indianapolis on the final report; RB Tank Bigsby is questionable.",
-   "source": "NFL.com Week 14 injury report",
-   "url": "https://www.nfl.com/news/nfl-week-14-injury-report-2026-season",
-   "date": "2026-12-12"
-  },
-  {
-   "team": "BAL",
-   "tag": "KEY",
-   "text": "Pass rusher Trey Hendrickson (elbow) is out for Sunday and receiver Rashod Bateman (illness) is doubtful after missing every practice; guard Vega Ioane (hand) is questionable.",
-   "source": "Ravens final injury report (Yahoo Sports)",
-   "url": "https://sports.yahoo.com/nfl/articles/ravens-vs-buccaneers-final-injury-213856950.html",
-   "date": "2026-12-11"
+   "text": "CB Sauce Gardner (neck) left the win at Philadelphia and was ruled out for the game; his status for Tennessee is not yet known.",
+   "source": "NBC Sports",
+   "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-13/gardners-injury-woes-continue-with-neck-issue",
+   "date": "2026-12-14"
   }
  ],
  "teams": {
@@ -61,12 +61,11 @@
   "PIT": [
    {
     "team": "PIT",
-    "tag": "QB",
-    "text": "Pittsburgh benched and then released Aaron Rodgers last week; Mason Rudolph started the 27-5 Black Friday win over Denver and is the starter for Houston.",
-    "source": "CBS Sports",
-    "url": "https://www.cbssports.com/nfl/news/steelers-vs-broncos-live-updates-score-highlights/live/",
-    "date": "2026-11-27",
-    "qb_status": "new_starter"
+    "tag": "KEY",
+    "text": "Monday night: LB Jack Sawyer (knee) and CB Brandin Echols (quad) are out; RB Rico Dowdle (concussion/illness) is questionable. Mason Rudolph starts at QB.",
+    "source": "Steelers.com injury report",
+    "url": "https://www.steelers.com/news/week-14-injury-report-jaguars",
+    "date": "2026-12-14"
    },
    {
     "team": "PIT",
@@ -140,11 +139,11 @@
   "JAX": [
    {
     "team": "JAX",
-    "tag": "CLUSTER",
-    "text": "Liam Coen confirmed LT Walker Little and CB Jarrian Jones (knees) are out for the season; TE Brenton Strange and OL Wyatt Milum are in the concussion protocol.",
-    "source": "ESPN",
-    "url": "https://www.espn.com/nfl/story/_/id/50644007/sources-walker-little-feared-season-ending-injury",
-    "date": "2026-11-30"
+    "tag": "KEY",
+    "text": "Monday night: WR Parker Washington (shoulder) is out and RB Bhayshul Tuten (foot) is questionable; TE Brenton Strange and OL Wyatt Milum cleared concussion protocol. LT Walker Little is out for the season.",
+    "source": "Steelers.com injury report",
+    "url": "https://www.steelers.com/news/week-14-injury-report-jaguars",
+    "date": "2026-12-14"
    }
   ],
   "WAS": [
@@ -178,6 +177,14 @@
    {
     "team": "GB",
     "tag": "KEY",
+    "text": "TE Tucker Kraft was carted off with a left knee injury Sunday night; Matt LaFleur says it is not an ACL tear or 'long term', but a source says he could miss the rest of the season.",
+    "source": "CBS Sports",
+    "url": "https://www.cbssports.com/fantasy/football/news/packers-tucker-kraft-avoids-serious-knee-injury/",
+    "date": "2026-12-14"
+   },
+   {
+    "team": "GB",
+    "tag": "KEY",
     "text": "RG Aaron Banks left the win over New Orleans with an elbow injury; Matt LaFleur says it is short-term. G Kevin Zeitler, T Mekhi Becton and CB Benjamin St-Juste were inactive Sunday.",
     "source": "Yahoo Sports",
     "url": "https://sports.yahoo.com/nfl/articles/bills-vs-packers-injury-buffalo-124004267.html",
@@ -187,11 +194,12 @@
   "KC": [
    {
     "team": "KC",
-    "tag": "RETURNING",
-    "text": "G Joshua Ezeudu and T Jaylon Moore had full practices Thursday and G Trey Smith was full Wednesday, all trending to play at Cincinnati; CB L'Jarius Sneed (knee) is still limited.",
-    "source": "A to Z Sports",
-    "url": "https://www.yardbarker.com/nfl/articles/kansas_city_chiefs_second_injury_report_for_week_14_vs_cincinnati_bengals_has_the_offensive_line_the_healthiest_it_has_been_for_weeks/s1_17313_44694357",
-    "date": "2026-12-10"
+    "tag": "QB",
+    "text": "QB Patrick Mahomes tweaked his left hamstring on a scramble in the loss at Cincinnati and says he expects to be ready for Week 15 (Monday, Dec. 21).",
+    "source": "Washington Post",
+    "url": "https://www.kctv5.com/2026/12/14/chiefs-mahomes-has-3-turnovers-deals-with-hamstring-injury-30-20-loss/",
+    "date": "2026-12-14",
+    "qb_status": "uncertain"
    }
   ],
   "LA": [
@@ -290,11 +298,11 @@
   "CAR": [
    {
     "team": "CAR",
-    "tag": "CLUSTER",
-    "text": "LB Patrick Jones II (ankle) missed Monday's 38-20 win at Tampa Bay; CBs Jaycee Horn and Akayleb Evans are on IR.",
-    "source": "NFL injury report",
-    "url": "https://www.nfl.com/injuries/",
-    "date": "2026-12-01"
+    "tag": "KEY",
+    "text": "LB Devin Lloyd (groin) was ruled out in the second quarter against New Orleans; CBs Jaycee Horn and Akayleb Evans are on injured reserve.",
+    "source": "UPI",
+    "url": "https://www.upi.com/Sports_News/NFL/2026/12/14/NFL-injuries-Week14-Patrick-Mahomes-Tucker-Kraft/2611797254359",
+    "date": "2026-12-14"
    }
   ],
   "MIN": [
@@ -311,10 +319,10 @@
    {
     "team": "DET",
     "tag": "KEY",
-    "text": "RB Jahmyr Gibbs (ankle) will be inactive vs. Tennessee, per Tom Pelissero; LT Penei Sewell (knee) and DE Tyler Lacy are out. RB Isiah Pacheco and C Seth McLaughlin are questionable.",
-    "source": "NFL Network via wire.report",
-    "url": "https://wire.report/article/lions-rb-jahmyr-gibbs-will-be-inactive-vs-titans-per-pelissero-2026-12-13",
-    "date": "2026-12-13"
+    "text": "RT Blake Miller (knee) left early Sunday and was downgraded to out, with more tests Monday; LT Penei Sewell (knee) is on IR. RB Jahmyr Gibbs (ankle) returned to practice Friday.",
+    "source": "SI Lions On SI",
+    "url": "https://www.si.com/nfl/lions/onsi/lions-injury-updates-blake-miller-sione-vaki",
+    "date": "2026-12-14"
    },
    {
     "team": "DET",
@@ -368,10 +376,10 @@
    {
     "team": "BAL",
     "tag": "KEY",
-    "text": "Pass rusher Trey Hendrickson (elbow) and receiver Rashod Bateman (illness) are on the early inactive list for Sunday's game vs. Tampa Bay.",
-    "source": "FantasyAlarm inactives (early, unofficial)",
-    "url": "https://www.fantasyalarm.com/nfl/inactives?season=42&week=14",
-    "date": "2026-12-13"
+    "text": "CB Nate Wiggins and CB Keyon Martin were evaluated for concussions Sunday; pass rusher Trey Hendrickson (elbow) and WR Rashod Bateman (illness) were inactive vs. Tampa Bay.",
+    "source": "UPI",
+    "url": "https://www.upi.com/Sports_News/NFL/2026/12/14/NFL-injuries-Week14-Patrick-Mahomes-Tucker-Kraft/2611797254359",
+    "date": "2026-12-14"
    }
   ],
   "LV": [
@@ -388,10 +396,20 @@
    {
     "team": "CHI",
     "tag": "KEY",
-    "text": "Running back D'Andre Swift and tight end Colston Loveland are on the early inactive list for the Miami game.",
-    "source": "FantasyAlarm inactives (early, unofficial)",
-    "url": "https://www.fantasyalarm.com/nfl/inactives?season=42&week=14",
-    "date": "2026-12-13"
+    "text": "LB Devin Bush Jr. was carted off with a knee injury Sunday (sources say at least an MCL sprain, ACL also feared); RB D'Andre Swift and TE Colston Loveland were inactive vs. Miami.",
+    "source": "UPI",
+    "url": "https://www.upi.com/Sports_News/NFL/2026/12/14/NFL-injuries-Week14-Patrick-Mahomes-Tucker-Kraft/2611797254359",
+    "date": "2026-12-14"
+   }
+  ],
+  "IND": [
+   {
+    "team": "IND",
+    "tag": "KEY",
+    "text": "CB Sauce Gardner (neck) left the win at Philadelphia and was ruled out for the game; his status for Tennessee is not yet known.",
+    "source": "NBC Sports",
+    "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-13/gardners-injury-woes-continue-with-neck-issue",
+    "date": "2026-12-14"
    }
   ]
  }
