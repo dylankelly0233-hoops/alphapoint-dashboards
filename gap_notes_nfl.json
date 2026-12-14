@@ -1,6 +1,6 @@
 {
  "sport": "nfl",
- "generated": "2026-12-13T18:21:49-05:00",
+ "generated": "2026-12-13T20:21:16-05:00",
  "teams": {
   "ATL": {
    "checked": "2026-12-13T12:16:25-05:00",
@@ -81,7 +81,7 @@
    ]
   },
   "CLE": {
-   "checked": "2026-12-13T12:16:25-05:00",
+   "checked": "2026-12-13T20:21:16-05:00",
    "watch": [
     {
      "direction": "too_high",
@@ -102,7 +102,7 @@
    ]
   },
   "DEN": {
-   "checked": "2026-12-13T12:16:25-05:00",
+   "checked": "2026-12-13T20:21:16-05:00",
    "watch": []
   },
   "DET": {
@@ -218,7 +218,7 @@
    ]
   },
   "LV": {
-   "checked": "2026-12-13T12:16:25-05:00",
+   "checked": "2026-12-13T20:21:16-05:00",
    "watch": [
     {
      "direction": "unclear",
@@ -286,15 +286,15 @@
    ]
   },
   "NYG": {
-   "checked": "2026-12-13T12:16:25-05:00",
+   "checked": "2026-12-13T20:21:16-05:00",
    "watch": [
     {
      "direction": "too_high",
      "since": "2026-12-11",
-     "text": "Quarterback Jaxson Dart (knee) is on injured reserve and coach John Harbaugh said a return would be 'a stretch'; running back Tyrone Tracy Jr. was activated but is questionable.",
-     "source": "ESPN injury report",
-     "url": "https://www.espn.com/nfl/injuries",
-     "date": "2026-12-12"
+     "text": "Quarterback Jaxson Dart (knee) is on injured reserve and unlikely to return this season, according to ESPN.",
+     "source": "Yahoo Sports",
+     "url": "https://sports.yahoo.com/nfl/articles/giants-john-harbaugh-stretch-jaxson-115545831.html",
+     "date": "2026-12-11"
     }
    ]
   },
@@ -303,7 +303,7 @@
    "watch": []
   },
   "PHI": {
-   "checked": "2026-12-13T12:16:25-05:00",
+   "checked": "2026-12-13T20:21:16-05:00",
    "watch": [
     {
      "direction": "too_high",
@@ -337,20 +337,11 @@
    ]
   },
   "SEA": {
-   "checked": "2026-12-13T12:16:25-05:00",
-   "watch": [
-    {
-     "direction": "unclear",
-     "since": "2026-12-12",
-     "text": "Guard Quenton Nelson (knee) is questionable, tackle Abraham Lucas is out and defensive tackle Jarran Reed is doubtful.",
-     "source": "ESPN injury report",
-     "url": "https://www.espn.com/nfl/injuries",
-     "date": "2026-12-12"
-    }
-   ]
+   "checked": "2026-12-13T20:21:16-05:00",
+   "watch": []
   },
   "SF": {
-   "checked": "2026-12-13T12:16:25-05:00",
+   "checked": "2026-12-13T20:21:16-05:00",
    "watch": [
     {
      "direction": "too_high",
@@ -359,14 +350,6 @@
      "source": "Yahoo Sports Week 13 inactives",
      "url": "https://sports.yahoo.com/nfl/live/nfl-scores-news-live-updates-week-13-schedule-inactives-highlights-stats-where-to-watch-140614037.html",
      "date": "2026-12-06"
-    },
-    {
-     "direction": "unclear",
-     "since": "2026-12-12",
-     "text": "Guard Dominick Puni (knee), receivers Mike Evans and Deebo Samuel and cornerback Upton Stout are questionable (may or may not play).",
-     "source": "49ers injury report",
-     "url": "https://www.49ers.com/team/injury-report/",
-     "date": "2026-12-11"
     }
    ]
   },
@@ -953,6 +936,98 @@
    "basis": "reported",
    "swings": {
     "TB": "Saints quarterback Tyler Shough is out with a shoulder injury and Spencer Rattler starts, so the market moved toward Tampa Bay after the line opened."
+   }
+  },
+  "2026_15_SEA_PHI": {
+   "checked": "2026-12-13T20:21:16-05:00",
+   "verdict": "unexplained",
+   "basis": "reported",
+   "why": "Eagles tight end Dallas Goedert is out, but the news we found does not clearly explain the market's lower price on Seattle. Most of the difference is still unexplained.",
+   "story": "Eagles quarterback Joe Milton III is the starter, and tight end Dallas Goedert (shoulder) is out on the latest report. Seahawks tackle Abraham Lucas (ankle) is out and guard Quenton Nelson (knee) is questionable (may or may not play) on the Week 14 report. The Week 15 reports come out Wednesday, so these statuses can change.",
+   "numbers": {
+    "gap_left": 2.5
+   },
+   "sources": [
+    {
+     "source": "NFL.com injury report",
+     "url": "https://www.nfl.com/injuries/",
+     "date": "2026-12-13"
+    }
+   ],
+   "reasons": [
+    {
+     "text": "Eagles tight end Dallas Goedert (shoulder) is out; Seahawks tackle Abraham Lucas (ankle) is out and guard Quenton Nelson (knee) is questionable, on the Week 14 report.",
+     "source": "NFL.com injury report",
+     "url": "https://www.nfl.com/injuries/",
+     "date": "2026-12-13"
+    }
+   ],
+   "swings": {
+    "SEA": "Nothing found: the market moved on the Seahawks without a clear reason; our rating of Seattle rose 1.3 points after the 36-10 win over Dallas on Dec. 7."
+   }
+  },
+  "2026_15_CLE_NYG": {
+   "checked": "2026-12-13T20:21:16-05:00",
+   "verdict": "partly",
+   "basis": "reported",
+   "why": "Browns quarterback Shedeur Sanders starts for the injured Deshaun Watson, and Giants quarterback Jaxson Dart is out. Part of the difference is still unexplained.",
+   "story": "Browns quarterback Deshaun Watson is out for the season, so Shedeur Sanders starts again, which hurts Cleveland. Giants quarterback Jaxson Dart is on injured reserve and is unlikely to return this season, according to ESPN. Browns running back Quinshon Judkins (concussion) was out on the Week 14 report, so check Wednesday's Week 15 reports.",
+   "numbers": {
+    "injury_pts": {
+     "Cleveland Browns": 2.5
+    },
+    "gap_left": 2.7
+   },
+   "sources": [
+    {
+     "source": "Yahoo Sports",
+     "url": "https://sports.yahoo.com/nfl/articles/giants-john-harbaugh-stretch-jaxson-115545831.html",
+     "date": "2026-12-11"
+    },
+    {
+     "source": "NFL.com injury report",
+     "url": "https://www.nfl.com/injuries/",
+     "date": "2026-12-13"
+    }
+   ],
+   "reasons": [
+    {
+     "text": "Browns starter Deshaun Watson is out for the season and Shedeur Sanders starts; Giants quarterback Jaxson Dart is on injured reserve.",
+     "source": "Yahoo Sports",
+     "url": "https://sports.yahoo.com/nfl/articles/giants-john-harbaugh-stretch-jaxson-115545831.html",
+     "date": "2026-12-11"
+    }
+   ],
+   "swings": {
+    "NYG": "Nothing found: the market moved on the Giants without a clear reason; Giants quarterback Jaxson Dart is on injured reserve and unlikely to return, per ESPN on Dec. 11."
+   }
+  },
+  "2026_15_DEN_LV": {
+   "checked": "2026-12-13T20:21:16-05:00",
+   "verdict": "unexplained",
+   "basis": "reported",
+   "why": "Raiders tight end Brock Bowers (ankle) is questionable, but the news does not clearly explain the market's lower price on Denver. Most of the difference is still unexplained.",
+   "story": "Raiders tight end Brock Bowers (ankle) was questionable on the Week 14 report, and cornerback Darrell Luter Jr. and defensive tackle JJ Pegues were out. Broncos quarterback Bo Nix has no injury listed. The Week 15 reports come out Wednesday, so watch Bowers.",
+   "numbers": {
+    "gap_left": 2.4
+   },
+   "sources": [
+    {
+     "source": "NFL.com injury report",
+     "url": "https://www.nfl.com/injuries/",
+     "date": "2026-12-13"
+    }
+   ],
+   "reasons": [
+    {
+     "text": "Raiders tight end Brock Bowers (ankle) is questionable; defensive tackle JJ Pegues and cornerback Darrell Luter Jr. are out, on the Week 14 report.",
+     "source": "NFL.com injury report",
+     "url": "https://www.nfl.com/injuries/",
+     "date": "2026-12-13"
+    }
+   ],
+   "swings": {
+    "LV": "Nothing found: the market moved on the Raiders without a clear reason; our rating of Las Vegas fell 1.7 points after the Dec. 13 loss to the Chargers."
    }
   }
  }

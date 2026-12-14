@@ -1,6 +1,6 @@
 {
  "sport": "nba",
- "generated": "2026-12-13T17:20:04-05:00",
+ "generated": "2026-12-13T20:20:18-05:00",
  "teams": {
   "CLE": {
    "checked": "2026-12-12T14:21:17-05:00",
@@ -113,10 +113,10 @@
    "watch": []
   },
   "SAC": {
-   "checked": "2026-12-13T14:21:51-05:00",
+   "checked": "2026-12-13T20:20:18-05:00",
    "tonight": {
     "gid": "20261213_NO_SAC",
-    "text": "Forward Keegan Murray (ankle) is a game-time decision; Ben Simmons is out for the season.",
+    "text": "Forward Keegan Murray (ankle) is out tonight; Ben Simmons is out for the season.",
     "source": "CBS Sports NBA injuries",
     "url": "https://www.cbssports.com/nba/injuries/",
     "date": "2026-12-13"
@@ -212,7 +212,7 @@
    "watch": []
   },
   "NO": {
-   "checked": "2026-12-13T15:19:39-05:00",
+   "checked": "2026-12-13T20:20:18-05:00",
    "tonight": {
     "gid": "20261213_NO_SAC",
     "text": "Guard Bennedict Mathurin (foot) and center Karlo Matkovic (Achilles) are game-time decisions. Michael Porter Jr. and Terance Mann joined in a trade with Brooklyn this week.",
@@ -601,12 +601,15 @@
    }
   },
   "20261213_NO_SAC": {
-   "verdict": "unexplained",
+   "verdict": "partly",
    "basis": "reported",
-   "why": "New Orleans traded for Michael Porter Jr. and Terance Mann this week, but the news does not clearly explain the market's higher price on the Pelicans. Most of the difference is still unexplained.",
-   "story": "New Orleans traded Trey Murphy III and Jordan Poole to Brooklyn for Michael Porter Jr. and Terance Mann on Dec. 10-11, so the Pelicans' roster is different from the games behind our rating. Pelicans guards Bennedict Mathurin (foot) and center Karlo Matkovic (Achilles) are game-time decisions. Sacramento forward Keegan Murray (ankle) is also a game-time decision.",
+   "why": "Kings forward Keegan Murray is out with an ankle injury, and the Pelicans just added Michael Porter Jr. in a trade. Most of the difference is still unexplained.",
+   "story": "Kings forward Keegan Murray is out tonight with an ankle injury, which hurts Sacramento. The Pelicans traded Trey Murphy III and Jordan Poole to Brooklyn for Michael Porter Jr. and Terance Mann on Dec. 10-11, so New Orleans is not the team behind our rating. Pelicans guard Bennedict Mathurin (foot) and center Karlo Matkovic (Achilles) are game-time decisions (may or may not play).",
    "numbers": {
-    "gap_left": 2.9
+    "injury_pts": {
+     "Kings": 1.5
+    },
+    "gap_left": 2.0
    },
    "sources": [
     {
@@ -622,16 +625,26 @@
    ],
    "reasons": [
     {
+     "text": "Kings forward Keegan Murray is out with an ankle injury; the Pelicans traded for Michael Porter Jr. and Terance Mann this week.",
+     "source": "CBS Sports NBA injuries",
+     "url": "https://www.cbssports.com/nba/injuries/",
+     "date": "2026-12-13"
+    },
+    {
      "text": "The Pelicans' roster changed in a trade after our rating's recent games; the effect on this line is unclear.",
      "source": "Associated Press",
      "url": "https://www.yourvalley.net/stories/murphy-and-poole-to-nets-porter-jr-and-mann-to-pelicans-in-trade-along-with-picks,748773",
      "date": "2026-12-11"
     }
    ],
-   "checked": "2026-12-13T15:19:39-05:00",
+   "checked": "2026-12-13T20:20:18-05:00",
    "verified_numbers": [
     "10-11"
-   ]
+   ],
+   "update": {
+    "text": "Kings forward Keegan Murray is now out for tonight's game.",
+    "at": "2026-12-13T20:20:18-05:00"
+   }
   },
   "20261213_DET_IND": {
    "verdict": "explained",
