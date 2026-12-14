@@ -1,6 +1,6 @@
 {
  "sport": "cbb",
- "generated": "2026-12-14T15:22:15-05:00",
+ "generated": "2026-12-14T16:46:31-05:00",
  "teams": {
   "Dayton": {
    "checked": "2026-12-12T17:20:11-05:00",
@@ -69,7 +69,7 @@
    ]
   },
   "Oregon State": {
-   "checked": "2026-12-13T18:21:49-05:00",
+   "checked": "2026-12-14T16:46:31-05:00",
    "watch": []
   },
   "Tulsa": {
@@ -357,7 +357,7 @@
   },
   "Arizona State": {
    "watch": [],
-   "checked": "2026-12-13T18:21:49-05:00"
+   "checked": "2026-12-14T16:46:31-05:00"
   },
   "Baylor": {
    "watch": [],
@@ -542,7 +542,7 @@
   },
   "Santa Clara": {
    "watch": [],
-   "checked": "2026-12-14T09:23:11-05:00"
+   "checked": "2026-12-14T16:46:31-05:00"
   },
   "South Carolina": {
    "watch": [],
@@ -1266,7 +1266,7 @@
    "checked": "2026-12-13T11:42:13-05:00"
   },
   "McNeese": {
-   "checked": "2026-12-14T09:23:11-05:00",
+   "checked": "2026-12-14T16:46:31-05:00",
    "watch": []
   }
  },
@@ -3740,31 +3740,44 @@
    }
   },
   "401921737": {
-   "checked": "2026-12-13T18:21:49-05:00",
-   "verdict": "unexplained",
+   "checked": "2026-12-14T16:46:31-05:00",
+   "verdict": "partly",
    "basis": "reported",
-   "why": "The news we found does not show why the market has Arizona State ahead. Part of the difference is still unexplained.",
-   "story": "No injuries are listed for either Oregon State or Arizona State in the preview we found, and the market line has not moved since it opened. Oregon State plays at home.",
+   "why": "Oregon State's top scorer, Daniel Freitag, is questionable, which could explain part of the difference. Part of the difference is still unexplained.",
+   "story": "Oregon State's leading scorer, Daniel Freitag, is listed as questionable (may or may not play) with an undisclosed injury, according to a Monday preview. If he sits, that hurts the Beavers. No injuries are listed for Arizona State.",
    "numbers": {
-    "gap_left": 4.4
+    "gap_left": 3.0
    },
    "sources": [
     {
-     "source": "Tony's Picks preview",
-     "url": "https://www.tonyspicks.com/2026/12/12/arizona-state-vs-oregon-state-prediction-picks-12-14-26/",
-     "date": "2026-12-12"
+     "source": "BetMGM preview",
+     "url": "http://sports.betmgm.com/en/blog/ncaab/arizona-state-vs-oregon-state-prediction-win-probability-score-dec-14-bm31/",
+     "date": "2026-12-14"
     }
    ],
    "reasons": [
     {
-     "text": "A Dec. 12 preview lists no injuries for either team.",
-     "source": "Tony's Picks",
-     "url": "https://www.tonyspicks.com/2026/12/12/arizona-state-vs-oregon-state-prediction-picks-12-14-26/",
-     "date": "2026-12-12"
+     "text": "A Dec. 14 preview lists Oregon State guard Daniel Freitag as questionable with an undisclosed injury; another preview lists no injuries.",
+     "source": "BetMGM",
+     "url": "http://sports.betmgm.com/en/blog/ncaab/arizona-state-vs-oregon-state-prediction-win-probability-score-dec-14-bm31/",
+     "date": "2026-12-14"
     }
    ],
    "swings": {
-    "Oregon State": "Nothing found: the market line has not moved since it opened and no injuries are listed; our rating of Oregon State rose after its Dec. 12 home win over Lamar."
+    "Oregon State": "Our rating of Oregon State rose slightly after its Dec. 11 home win over Lamar; the market has not moved since it opened."
+   },
+   "update": {
+    "text": "Oregon State's Daniel Freitag is listed as questionable for Monday night.",
+    "at": "2026-12-14T16:46:31-05:00"
+   }
+  },
+  "401917573": {
+   "checked": "2026-12-14T16:46:31-05:00",
+   "basis": "reported",
+   "story": "Santa Clara point guard Sash Gavalyugov has missed the last four games and still has no return timetable, according to a Monday preview. That hurts the Broncos. McNeese has no injury news listed.",
+   "update": {
+    "text": "Santa Clara's Sash Gavalyugov is still out, with no timetable.",
+    "at": "2026-12-14T16:46:31-05:00"
    }
   }
  }

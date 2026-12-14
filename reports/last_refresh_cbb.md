@@ -1,6 +1,6 @@
-Date: 2026-12-14 11:45
+Date: 2026-12-14 16:46
 Status: pushed
-Week 20261214; inputs built 2026-12-14 11:19 ET. Full run (laptop notes 2h+ old), but web search returned mostly 2025 stories, so research was thin.
-Injury Wire: 6 items; dropped UConn Solo Ball and West Virginia Finley Bizjack (their game dates passed); NC State Kyle Evans (out at UNC) remains the top mover.
-Research Assistant: 22 watch teams, 0 flagged gap games; removed a stale Alabama watch item; only 5 teams re-stamped; others not re-verified.
-Warnings: CBS injuries page returned no data; no new items confirmed.
+Week 20261214; inputs built 2026-12-14 16:32 ET. Late check (re-check of the 3:22 PM notes).
+Injury Wire: 7 items; new: Oregon State Daniel Freitag questionable for tonight (BetMGM preview), top mover with NC State Kyle Evans (out at UNC).
+Research Assistant: 22 watch teams, 1 flagged gap game (0 explained, 1 partly, 0 unexplained); Arizona State @ Oregon State updated for Freitag; Santa Clara @ McNeese story added (Gavalyugov out).
+Warnings: CBS injuries page returned no data; Freitag status from a single preview, conflicting with another.
