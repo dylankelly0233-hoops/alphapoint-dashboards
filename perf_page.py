@@ -9,7 +9,7 @@ import dashboard_theme as theme
 PERF_CSS = """
 .perf-intro { margin: 0 0 14px; }
 .perf details { margin: 10px 0; }
-.perf summary { cursor: pointer; font: 700 15px/1.3 var(--display); text-transform: uppercase; letter-spacing: .5px; padding: 6px 0; }
+.perf summary { cursor: pointer; font: 700 17px/1.3 var(--display); letter-spacing: .2px; padding: 6px 0; }
 .perf .ci { color: var(--muted); font-size: 12px; }
 .perf .good { color: var(--pos, #1a7f37); font-weight: 600; } .perf .bad { color: var(--neg, #c62828); font-weight: 600; }
 .perf dl.defs { display: grid; grid-template-columns: minmax(150px, 220px) 1fr; gap: 8px 16px; margin: 6px 0 0; }

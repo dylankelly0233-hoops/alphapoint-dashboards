@@ -456,7 +456,7 @@ CSS = """
   color-scheme: dark;
 }
 * { box-sizing: border-box; }
-body { margin: 0; background: var(--bg); color: var(--ink); font: 15px/1.45 var(--body); }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 16px/1.55 var(--body); }   /* 16 px body (theme review 2026-12-14) */
 .wrap { max-width: 1280px; margin: 0 auto; padding-left: max(16px, env(safe-area-inset-left, 0px));
         padding-right: max(16px, env(safe-area-inset-right, 0px)); }
 
@@ -466,6 +466,7 @@ body { margin: 0; background: var(--bg); color: var(--ink); font: 15px/1.45 var(
 .brandrow { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px 20px; }
 .brand { display: flex; align-items: baseline; gap: 10px; }
 .brand .mark { font: 800 26px/1 var(--display); letter-spacing: .5px; text-transform: uppercase; color: inherit; text-decoration: none; }
+.brand .mark .logo-mk { width: 1.2em; height: 1.2em; margin-right: .32em; vertical-align: -.24em; }
 a.mark:hover { opacity: .85; }
 a.mark:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 2px; }
 .brand .mark span { color: var(--accent); }
@@ -614,8 +615,8 @@ td.pos { color: var(--pos); font-weight: 600; } td.neg { color: var(--neg); font
 .gtags { display: flex; flex-wrap: wrap; gap: 6px; padding: 8px 14px 0; }
 .gtag { font: 700 11px/1 var(--display); letter-spacing: .9px; text-transform: uppercase; padding: 5px 8px; border-radius: 5px;
         color: var(--chip-ink); background: var(--accent); cursor: help; }
-.gtag.bounce { background: var(--pos); }
-.gtag.teaser { background: #6d4bd8; } .gtag.teaser.max { background: #4a2fb0; }
+.gtag.bounce { background: #0f766e; }
+.gtag.teaser { background: #0f766e; } .gtag.teaser.max { background: #115e59; }
 .gtag.system { background: #0f766e; } .gtag.watch { background: #64748b; }
 .strats .sgrp { margin-top: 6px; padding-left: 10px; border-left: 3px solid #0f766e; }
 .strats .sgrp.trk { border-left-color: #94a3b8; }
@@ -637,7 +638,7 @@ td.pos { color: var(--pos); font-weight: 600; } td.neg { color: var(--neg); font
                 display: inline-block; margin-top: 6px; }
 .gverdict { font: 700 11px/1 var(--display); letter-spacing: .6px; text-transform: uppercase; padding: 3px 6px;
             border-radius: 4px; color: #fff; background: #64748b; }
-.gverdict.explained { background: #15803d; } .gverdict.partly { background: #b45309; } .gverdict.unexplained { background: #1d4ed8; }
+.gverdict.explained { background: #64748b; } .gverdict.partly { background: #b45309; } .gverdict.unexplained { background: #1d4ed8; }
 .lmove { padding: 8px 14px 10px; font-size: 13px; color: var(--muted); border-top: 1px solid var(--line); }
 .injlist { display: block; margin-top: 2px; } .inj { display: block; color: var(--ink); line-height: 1.45; }
 .injasof { display: block; margin-top: 3px; font-size: 11.5px; }
@@ -953,6 +954,12 @@ article.card.game.favgame { box-shadow: inset 4px 0 0 #e3a008; }
 .favnote { font-size: 12.5px; color: var(--muted); margin: -6px 0 12px; }
 .sharetoast { position: fixed; left: 50%; bottom: 22px; transform: translateX(-50%); z-index: 50; padding: 10px 14px;
               border-radius: 8px; background: var(--ink); color: var(--surface); font-size: 13.5px; box-shadow: 0 6px 20px rgba(0,0,0,.25); }
+
+/* Theme review (Dylan, 2026-12-14): 16 px body text; data tables stay compact; long headings in sentence case
+   (capitals stay for short labels and the brand); tag colours have four jobs: blue = our numbers, teal = tested
+   strategies, amber = timing and caution, slate = tracking only. Green and red are only for up / down numbers. */
+table.data { font-size: 15px; line-height: 1.45; }
+.fx-text h3, .thead h2, .mu-head h2 { text-transform: none; letter-spacing: 0; }
 
 /* Phone polish (2026-12-14): phones only, the desktop look is unchanged */
 @media (max-width: 560px) {
@@ -1658,6 +1665,13 @@ def _clock(v):
     return v if v.endswith(' ET') else v + ' ET'
 
 
+# Logo B, "Peak point" (Dylan, 2026-12-14): the same drawing as make_brand.icon(), on a 160-unit grid
+LOGO_SVG = ('<svg class="logo-mk" viewBox="0 0 160 160" aria-hidden="true"><rect x="4" y="4" width="152" height="152" rx="32" '
+            'fill="#0b1a2e" stroke="#2a3d57" stroke-width="6"/><polyline points="40,124 80,58 120,124" fill="none" '
+            'stroke="#fff" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"/>'
+            '<circle cx="80" cy="34" r="14" fill="#4b8dff"/></svg>')
+
+
 def render_page(*, title, league, headline, meta_items, tabs, footer, extra='', subtitle=''):
     """
     tabs: list of (id, label, html). The first tab opens by default (or the one in the link's #hash).
@@ -1682,7 +1696,7 @@ def render_page(*, title, league, headline, meta_items, tabs, footer, extra='', 
 <style>{logo_css}</style>
 <header class="mast"><div class="wrap">
   <div class="brandrow">
-    <div class="brand"><a class="mark" href="index.html" title="AlphaPoint Sports home">Alpha<span>Point</span> Sports</a><span class="league">{esc(league)}</span></div>
+    <div class="brand"><a class="mark" href="index.html" title="AlphaPoint Sports home">{LOGO_SVG}Alpha<span>Point</span> Sports</a><span class="league">{esc(league)}</span></div>
     <div class="meta">{meta}</div>
   </div>
   <h1 class="title{' has-sub' if subtitle else ''}">{esc(headline)}</h1>{f'<p class="subtitle">{esc(subtitle)}</p>' if subtitle else ''}

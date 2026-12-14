@@ -39,19 +39,24 @@ def font(size, style='Bold Condensed'):
     return f
 
 
+DOT = '#4b8dff'      # the logo's blue point (lighter blue reads better on navy)
+
+
 def icon(size):
-    """Navy rounded square with 'AP': A white, P blue (the logo's colors)."""
+    """Logo B, "Peak point" (Dylan, 2026-12-14): navy rounded square, a white peak shaped like an A, a blue point on top.
+    Drawn on a 160-unit grid, the same as brand/logo.svg."""
     s = size * 4                                   # draw large, shrink for smooth edges
+    k = s / 160
     im = Image.new('RGBA', (s, s), (0, 0, 0, 0))
     d = ImageDraw.Draw(im)
-    d.rounded_rectangle([0, 0, s - 1, s - 1], radius=int(s * .2), fill=NAVY)
-    f = font(int(s * .62))
-    wa, wp = d.textlength('A', font=f), d.textlength('P', font=f)
-    x = (s - wa - wp) / 2
-    top = f.getbbox('AP')
-    y = (s - (top[3] - top[1])) / 2 - top[1]
-    d.text((x, y), 'A', font=f, fill=WHITE)
-    d.text((x + wa, y), 'P', font=f, fill=BLUE)
+    d.rounded_rectangle([4 * k, 4 * k, 156 * k, 156 * k], radius=32 * k, fill=NAVY)
+    w = (22 if size <= 48 else 20) * k              # a touch bolder at tab-icon size
+    pts = [(40 * k, 124 * k), (80 * k, 58 * k), (120 * k, 124 * k)]
+    d.line(pts, fill=WHITE, width=round(w), joint='curve')
+    for x, y in pts:                               # round caps
+        d.ellipse([x - w / 2, y - w / 2, x + w / 2, y + w / 2], fill=WHITE)
+    r = (16 if size <= 48 else 14) * k
+    d.ellipse([80 * k - r, 34 * k - r, 80 * k + r, 34 * k + r], fill=DOT)
     return im.resize((size, size), Image.LANCZOS)
 
 

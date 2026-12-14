@@ -1219,5 +1219,5 @@ CSS = """
 .gapwhy details summary { cursor: pointer; color: var(--muted, #64748b); font-size: 12.5px; }
 .gverdict { font: 700 11px/1 var(--display); letter-spacing: .6px; text-transform: uppercase; padding: 3px 6px;
             border-radius: 4px; color: #fff; background: #64748b; }
-.gverdict.explained { background: #15803d; } .gverdict.partly { background: #b45309; } .gverdict.unexplained { background: #1d4ed8; }
+.gverdict.explained { background: #64748b; } .gverdict.partly { background: #b45309; } .gverdict.unexplained { background: #1d4ed8; }
 """

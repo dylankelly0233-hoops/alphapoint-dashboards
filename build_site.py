@@ -71,7 +71,7 @@ LANDING_CSS = """
 .fwhy { display: flex; flex-wrap: wrap; gap: 5px; }
 .fchip { font-size: 11.5px; padding: 3px 7px; border-radius: 10px; background: rgba(100, 116, 139, .14); }
 .fchip.marquee { background: rgba(37, 99, 235, .14); } .fchip.proven { background: rgba(15, 118, 110, .16); }
-.fchip.story { background: rgba(180, 83, 9, .14); } .fchip.tv { background: rgba(124, 58, 237, .13); }
+.fchip.story { background: rgba(180, 83, 9, .14); } .fchip.tv { background: rgba(100, 116, 139, .14); }
 .fgo { font-size: 12.5px; color: var(--accent); font-weight: 600; margin-top: auto; }
 .spotsbtn { display: flex; justify-content: space-between; gap: 12px; margin: 0 0 16px; padding: 13px 16px; border-radius: 10px; background: var(--accent);
             color: #fff; font-weight: 700; text-decoration: none; } .spotsbtn:hover { filter: brightness(1.08); }
@@ -102,7 +102,7 @@ LANDING_CSS = """
 .info { display: grid; gap: 16px; }
 .info section { padding: 18px 20px 6px; }
 .info section > p { margin: 0 0 12px; line-height: 1.55; max-width: 760px; }
-.info h3 { font: 700 18px/1.1 var(--display); text-transform: uppercase; letter-spacing: .8px; margin: 0 0 10px; }
+.info h3 { font: 700 20px/1.15 var(--display); letter-spacing: .2px; margin: 0 0 10px; }
 .info dl { margin: 0; display: grid; grid-template-columns: minmax(120px, 160px) 1fr; gap: 8px 16px; }
 .info dt { font: 700 13px/1.4 var(--display); letter-spacing: .8px; text-transform: uppercase; color: var(--muted); }
 .info dd { margin: 0 0 8px; max-width: 75ch; }
@@ -110,7 +110,7 @@ LANDING_CSS = """
 @media (prefers-reduced-motion: reduce) { .tile { transition: none; } .tile:hover { transform: none; } }
 .spots { padding: 16px 18px 8px; margin-bottom: 18px; }
 .spots-head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 4px 16px; margin-bottom: 6px; }
-.spots-head h2 { margin: 0; font: 700 20px/1.1 var(--display); text-transform: uppercase; letter-spacing: .6px; }
+.spots-head h2 { margin: 0; font: 700 22px/1.1 var(--display); letter-spacing: .2px; }
 .spotlist { list-style: none; margin: 0; padding: 0; }
 .spotlist a { display: grid; grid-template-columns: 84px 44px minmax(0, 1fr) auto; align-items: center; gap: 4px 12px;
               padding: 10px 6px; border-top: 1px solid var(--line); color: var(--ink); text-decoration: none; border-radius: 6px; }
@@ -121,14 +121,14 @@ LANDING_CSS = """
 .spotday span { font: 500 12px/1 var(--body, inherit); text-transform: none; letter-spacing: 0; color: var(--muted); margin-left: 6px; }
 .spotnone { margin: 10px 6px 0; }
 .spotsec { margin-top: 16px; } .spotsec:first-of-type { margin-top: 6px; }
-.spothead { margin: 0; font: 700 16px/1.2 var(--display); text-transform: uppercase; letter-spacing: .6px; }
+.spothead { margin: 0; font: 700 18px/1.2 var(--display); letter-spacing: .2px; }
 .spothint { margin: 2px 0 4px; font-size: 13px; }
 /* Best spots: every reason = when-to-bet badge + pick + what it is based on + its record */
 .sr { display: block; margin: 3px 0 5px; }
 .tm { display: inline-block; font: 700 10px/1 var(--display); letter-spacing: .6px; text-transform: uppercase; padding: 3px 6px;
       border-radius: 4px; color: #fff; margin-right: 6px; vertical-align: 1px; }
-.tm.early { background: #b45309; } .tm.kick { background: #15803d; } .tm.late { background: #1d4ed8; }
-.tm.range { background: #6d4bd8; } .tm.timing { background: #64748b; }
+.tm.early { background: #b45309; } .tm.kick { background: #92400e; } .tm.late { background: #a16207; }   /* amber family: timing */
+.tm.range { background: #9a3412; } .tm.timing { background: #64748b; }
 .whyap { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; margin: 0 0 18px; }
 .whyap div { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; font-size: 14px; line-height: 1.45;
              color: color-mix(in srgb, var(--ink) 82%, var(--surface)); }   /* theme colors so dark mode is not a white box */
@@ -136,7 +136,7 @@ LANDING_CSS = """
 @media (max-width: 760px) { .whyap { grid-template-columns: 1fr; gap: 8px; } }
 .newhere { margin: 0 0 14px; font-size: 15px; line-height: 1.45; } .newhere a { font-weight: 700; white-space: nowrap; }
 .syslist li { margin-bottom: 6px; }
-.stratsh { margin: 8px 0 0; font: 700 20px/1.1 var(--display); text-transform: uppercase; letter-spacing: .6px; }
+.stratsh { margin: 8px 0 0; font: 700 22px/1.1 var(--display); letter-spacing: .2px; }
 .stratgrid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 16px; }
 .strat { scroll-margin-top: 12px; } .strat p { margin: 0 0 10px; }
 .stratmeta { display: flex; align-items: center; gap: 8px; font-size: 13px; color: var(--muted); }
@@ -205,13 +205,13 @@ LANDING_CSS = """
                             .sday { grid-column: 1 / -1; } }
 .guide { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: 18px; align-items: start; }
 .guide-intro { grid-column: 1 / -1; padding: 18px 20px; }
-.guide-intro h2 { margin: 0 0 6px; font: 700 22px/1.1 var(--display); text-transform: uppercase; letter-spacing: .6px; }
+.guide-intro h2 { margin: 0 0 6px; font: 700 24px/1.1 var(--display); letter-spacing: .2px; }
 .guide-intro p { margin: 0; max-width: 80ch; color: var(--muted); }
 .steps { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; counter-reset: step; }
 .steps li { position: relative; padding: 14px 16px 12px 58px; counter-increment: step; }
 .steps li::before { content: counter(step); position: absolute; left: 16px; top: 14px; width: 28px; height: 28px; border-radius: 50%;
                     display: grid; place-items: center; background: var(--accent); color: var(--accent-ink); font: 700 15px/1 var(--display); }
-.steps h3 { margin: 2px 0 4px; font: 700 16px/1.2 var(--display); text-transform: uppercase; letter-spacing: .5px; }
+.steps h3 { margin: 2px 0 4px; font: 700 18px/1.2 var(--display); letter-spacing: .2px; }
 .steps p { margin: 0; font-size: 14.5px; line-height: 1.5; }
 .steps .where { display: block; margin-top: 6px; font-size: 12.5px; color: var(--muted); }
 .example { position: sticky; top: 12px; display: grid; gap: 10px; }
