@@ -1657,7 +1657,8 @@ LEGAL = ('Research and education only: not betting, financial or legal advice, a
          'team names and logos belong to their owners. <a href="legal.html">Disclaimer &amp; responsible gaming</a><br>'
          f'© {date.today().year} AlphaPoint Sports. All rights reserved. Our ratings, projections, '
          'fair lines and research may not be copied, scraped, republished or resold without our written permission. '
-         '<a href="legal.html#copyright">Copyright &amp; use</a>')
+         '<a href="legal.html#copyright">Copyright &amp; use</a> · '
+         'Contact: <a href="mailto:hello@alphapointsports.com">hello@alphapointsports.com</a>')
 
 
 def _clock(v):
