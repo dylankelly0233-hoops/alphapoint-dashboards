@@ -1,6 +1,6 @@
 {
  "sport": "cfb",
- "generated": "2026-12-14T15:22:10-05:00",
+ "generated": "2026-12-14T17:20:15-05:00",
  "teams": {
   "San José State": {
    "checked": "2026-11-26T09:42:42-05:00",
@@ -121,7 +121,7 @@
    "verified_numbers": []
   },
   "App State": {
-   "checked": "2026-11-25T09:48:54-05:00",
+   "checked": "2026-12-14T17:20:15-05:00",
    "watch": []
   },
   "Ball State": {
@@ -163,8 +163,17 @@
    ]
   },
   "Middle Tennessee": {
-   "checked": "2026-11-25T09:48:54-05:00",
-   "watch": []
+   "checked": "2026-12-14T17:20:15-05:00",
+   "watch": [
+    {
+     "direction": "too_high",
+     "since": "2026-12-14",
+     "text": "Middle Tennessee quarterback Roman Gagliano, who started its last three games, entered the transfer portal and will not play in the Myrtle Beach Bowl, so our rating is too high for this game.",
+     "source": "Rutherford Source",
+     "url": "https://rutherfordsource.com/roman-gagliano-enters-transfer-portal-before-myrtle-beach-bowl/",
+     "date": "2026-12-14"
+    }
+   ]
   },
   "New Mexico State": {
    "checked": "2026-11-25T09:48:54-05:00",
@@ -3104,6 +3113,35 @@
      "source": "The Daily Record",
      "url": "https://thedailyrecord.com/2026/12/02/umd-hires-lance-taylor-western-michigan-football-coach/",
      "date": "2026-12-02"
+    }
+   ]
+  },
+  "401874407": {
+   "checked": "2026-12-14T17:20:15-05:00",
+   "verdict": "partly",
+   "basis": "reported",
+   "why": "Middle Tennessee's starting quarterback Roman Gagliano is skipping the bowl for the transfer portal, which hurts the Blue Raiders. Part of the difference is still unexplained.",
+   "story": "Middle Tennessee quarterback Roman Gagliano is entering the transfer portal and will not play in the Myrtle Beach Bowl, according to a Dec. 14 report. That hurts the Blue Raiders. App State has reports of players missing, but trackers disagree on who sits. Watch for confirmed opt-outs closer to kickoff.",
+   "update": {
+    "text": "Middle Tennessee quarterback Roman Gagliano is skipping the bowl for the transfer portal.",
+    "at": "2026-12-14T17:20:15-05:00"
+   },
+   "numbers": {
+    "gap_left": 2.0
+   },
+   "sources": [
+    {
+     "source": "Rutherford Source",
+     "url": "https://rutherfordsource.com/roman-gagliano-enters-transfer-portal-before-myrtle-beach-bowl/",
+     "date": "2026-12-14"
+    }
+   ],
+   "reasons": [
+    {
+     "text": "Middle Tennessee quarterback Roman Gagliano announced he is entering the transfer portal and will not play against App State on Dec. 21.",
+     "source": "Rutherford Source",
+     "url": "https://rutherfordsource.com/roman-gagliano-enters-transfer-portal-before-myrtle-beach-bowl/",
+     "date": "2026-12-14"
     }
    ]
   }
