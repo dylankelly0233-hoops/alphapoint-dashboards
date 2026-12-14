@@ -1,8 +1,17 @@
 {
  "sport": "cfb",
  "week": 15,
- "generated": "2026-12-12T09:37:06-05:00",
+ "generated": "2026-12-14T09:31:49-05:00",
  "movers": [
+  {
+   "team": "Tennessee",
+   "tag": "QB",
+   "qb_status": "new_starter",
+   "text": "Quarterback Faizon Brandon is out for the season with a knee injury and will have surgery, so he misses the playoff. George MacIntyre, who has started games this year, is the expected starter.",
+   "source": "ESPN",
+   "url": "https://www.espn.com/college-football/story/_/id/50645372/sources-vols-qb-brandon-season-ending-knee-surgery",
+   "date": "2026-11-30"
+  },
   {
    "team": "Tulsa",
    "tag": "QB",
@@ -31,23 +40,26 @@
    "date": "2026-12-08"
   },
   {
-   "team": "Alabama",
-   "tag": "KEY",
-   "text": "Wide receiver Ryan Coleman-Williams is not expected to play in the Gasparilla Bowl and is preparing for the NFL draft, per On3.",
-   "source": "ClutchPoints (On3)",
-   "url": "https://clutchpoints.com/ncaa-football/alabama-football-news-ryan-coleman-williams-makes-gasparilla-bowl-decision-nfl-draft-looms",
-   "date": "2026-12-07"
-  },
-  {
-   "team": "Cincinnati",
-   "tag": "KEY",
-   "text": "Wide receiver Malachi Henry is out for the season; Nic Cardwell is interim head coach for the bowl.",
-   "source": "Sports Betting Dime opt-out tracker",
-   "url": "https://www.sportsbettingdime.com/news/college-football/2026-bowl-opt-out-tracker-players-injuries/",
+   "team": "Texas",
+   "tag": "RETURNING",
+   "text": "Running back Hollywood Smothers (knee, out since Oct. 31) could return for the playoff game; he has no official clearance yet. Left tackle Trevor Goosby is out (knee).",
+   "source": "Athlon Sports",
+   "url": "https://athlonsports.com/college-football/texas-hollywood-smothers-injury-update-college-football-playoff-boise-state",
    "date": "2026-12-12"
   }
  ],
  "teams": {
+  "Tennessee": [
+   {
+    "team": "Tennessee",
+    "tag": "QB",
+    "qb_status": "new_starter",
+    "text": "Quarterback Faizon Brandon is out for the season with a knee injury and will have surgery, so he misses the playoff. George MacIntyre, who has started games this year, is the expected starter.",
+    "source": "ESPN",
+    "url": "https://www.espn.com/college-football/story/_/id/50645372/sources-vols-qb-brandon-season-ending-knee-surgery",
+    "date": "2026-11-30"
+   }
+  ],
   "Tulsa": [
    {
     "team": "Tulsa",
@@ -81,32 +93,34 @@
     "date": "2026-12-08"
    }
   ],
-  "Army": [
+  "Texas": [
    {
-    "team": "Army",
-    "tag": "KEY",
-    "text": "Army defensive back and co-captain Stephen Nnadozie will miss the Navy game after a right-leg injury against Rice.",
-    "source": "CBS Sports",
-    "url": "https://www.cbssports.com/college-football/news/army-and-navy-clash-for-pride-and-tradition-in-127th-rivalry-game/",
-    "date": "2026-12-09"
+    "team": "Texas",
+    "tag": "RETURNING",
+    "text": "Running back Hollywood Smothers (knee, out since Oct. 31) could return for the playoff game; he has no official clearance yet. Left tackle Trevor Goosby is out (knee).",
+    "source": "Athlon Sports",
+    "url": "https://athlonsports.com/college-football/texas-hollywood-smothers-injury-update-college-football-playoff-boise-state",
+    "date": "2026-12-12"
+   }
+  ],
+  "Indiana": [
+   {
+    "team": "Indiana",
+    "tag": "CLUSTER",
+    "text": "Indiana is still missing several offensive and defensive linemen for the BYU game, per a postseason tracker; defensive back Stephen Daley is back from his knee injury.",
+    "source": "BVM Sports",
+    "url": "https://bvmsports.com/2026/12/10/indiana-football-notebook-daley-returns-hoosiers-improve-before-byu/",
+    "date": "2026-12-10"
    }
   ],
   "Alabama": [
    {
     "team": "Alabama",
     "tag": "KEY",
-    "text": "Wide receiver Ryan Coleman-Williams is not expected to play in the Gasparilla Bowl and is preparing for the NFL draft, per On3.",
+    "text": "Wide receiver Ryan Coleman-Williams is not expected to play in the Gasparilla Bowl and is preparing for the NFL draft, per On3. Offensive coordinator Ryan Grubb has left; tight end Josh Ford is out for the season.",
     "source": "ClutchPoints (On3)",
     "url": "https://clutchpoints.com/ncaa-football/alabama-football-news-ryan-coleman-williams-makes-gasparilla-bowl-decision-nfl-draft-looms",
-    "date": "2026-12-07"
-   },
-   {
-    "team": "Alabama",
-    "tag": "KEY",
-    "text": "Offensive coordinator Ryan Grubb has left Alabama; tight end Josh Ford is out for the season with an injury.",
-    "source": "Sports Betting Dime opt-out tracker",
-    "url": "https://www.sportsbettingdime.com/news/college-football/2026-bowl-opt-out-tracker-players-injuries/",
-    "date": "2026-12-12"
+    "date": "2026-12-14"
    }
   ],
   "Cincinnati": [
@@ -116,7 +130,7 @@
     "text": "Wide receiver Malachi Henry is out for the season; Nic Cardwell is interim head coach for the bowl.",
     "source": "Sports Betting Dime opt-out tracker",
     "url": "https://www.sportsbettingdime.com/news/college-football/2026-bowl-opt-out-tracker-players-injuries/",
-    "date": "2026-12-12"
+    "date": "2026-12-14"
    }
   ],
   "Florida Atlantic": [
@@ -126,7 +140,27 @@
     "text": "Brett Dewhurst is interim head coach for the bowl after Zach Kittley left for UTSA.",
     "source": "Sports Betting Dime opt-out tracker",
     "url": "https://www.sportsbettingdime.com/news/college-football/2026-bowl-opt-out-tracker-players-injuries/",
-    "date": "2026-12-12"
+    "date": "2026-12-14"
+   }
+  ],
+  "Buffalo": [
+   {
+    "team": "Buffalo",
+    "tag": "KEY",
+    "text": "Running back Messiah Burch is questionable (ankle) and center Nino Francavilla is out (knee) for the Frisco Football Classic.",
+    "source": "Sports Betting Dime opt-out tracker",
+    "url": "https://www.sportsbettingdime.com/news/college-football/2026-bowl-opt-out-tracker-players-injuries/",
+    "date": "2026-12-14"
+   }
+  ],
+  "Iowa": [
+   {
+    "team": "Iowa",
+    "tag": "KEY",
+    "text": "Defensive back Tyler Brown's status is uncertain and running back Kamari Moulton is out for the season for the playoff game at Tennessee.",
+    "source": "Sports Betting Dime opt-out tracker",
+    "url": "https://www.sportsbettingdime.com/news/college-football/2026-bowl-opt-out-tracker-players-injuries/",
+    "date": "2026-12-14"
    }
   ]
  }

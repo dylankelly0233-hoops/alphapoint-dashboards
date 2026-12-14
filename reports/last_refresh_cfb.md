@@ -1,6 +1,5 @@
-Date: 2026-12-12 09:37
+Date: 2026-12-14 09:35
 Status: pushed
-Week 15 (bowl season); inputs built 2026-12-12 09:19 ET. Full run (previous wire Dec 10).
-Injury Wire: 3 teams updated (Alabama WR Coleman-Williams not expected to play + OC Grubb left; Cincinnati interim coach; FAU interim coach), plus existing Tulsa / North Texas / Kennesaw State QB items.
-Research Assistant: 14 teams checked; 5 gap games (all partly/unexplained); Army-Navy and BYU-Indiana no new news.
-Warning: searches thin on bowl injury news; Army-Navy lineups not confirmed.
+Week 15 (bowl season); inputs built 2026-12-14 09:25 ET. Full run (previous wire was Dec 12).
+Injury Wire: 11 items; movers: Tennessee QB Faizon Brandon out for season (MacIntyre expected), Tulsa QB Hayes out, North Texas / Kennesaw State QBs unconfirmed. Texas RB Smothers possible return.
+Research Assistant: 0 teams with rating-watch items; 0 gap games (no game had a market line / gap candidates in the input; notes left unchanged)
