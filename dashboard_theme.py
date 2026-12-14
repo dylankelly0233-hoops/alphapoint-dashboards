@@ -202,8 +202,8 @@ def signal_pill(c, spot, strong, unit='games'):
         return ''
     word, cls, amount = ('Unlucky', 'buy', 'fewer') if c < 0 else ('Lucky', 'sell', 'more')
     did = f'won about {abs(c):.1f} {amount} games' if unit == 'games' else f'earned about {abs(c):.1f} {amount} standings points'
-    tip = (f'{word}: this team has {did} than its play supports. It describes the season so far and is not a pick: in our '
-           f'football and college basketball tests, betting on these tags won about half the time.')
+    tip = (f'{word}: this team has {did} than its play supports. Luck like this is largely priced into the line already, '
+           f'so it is not a reason to bet on its own, but it helps you judge how good the team really has been so far.')
     return (f'<span class="pill {cls}{" strong" if abs(c) > strong else ""}" role="button" tabindex="0" aria-expanded="false" '
             f'data-tip="{esc(tip)}">{word}</span>')
 
