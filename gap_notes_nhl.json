@@ -1,6 +1,6 @@
 {
  "sport": "nhl",
- "generated": "2026-12-13T18:21:49-05:00",
+ "generated": "2026-12-14T09:23:11-05:00",
  "teams": {
   "NSH": {
    "checked": "2026-12-12T14:21:17-05:00",
@@ -59,18 +59,18 @@
    "injuries": "Connor Bedard, Bowen Byram, Patrick Kane and Kevin Korchinski are out; Tyler Bertuzzi is day-to-day."
   },
   "OTT": {
-   "checked": "2026-12-12T14:21:17-05:00",
+   "checked": "2026-12-14T09:23:11-05:00",
    "tonight": {
-    "gid": "20261212_EDM_OTT",
-    "text": "Linus Ullmark is confirmed in goal.",
+    "gid": "20261214_BUF_OTT",
+    "text": "Linus Ullmark is expected in goal (unconfirmed).",
     "source": "Daily Faceoff starting goalies",
     "url": "https://www.dailyfaceoff.com/starting-goalies",
-    "date": "2026-12-12"
+    "date": "2026-12-14"
    },
    "watch": [],
    "goalie": "Linus Ullmark",
-   "goalie_status": "confirmed",
-   "injuries": "Warren Foegele and William Eklund are out."
+   "goalie_status": "expected",
+   "injuries": "Warren Foegele and William Eklund are out (injured reserve)."
   },
   "MTL": {
    "checked": "2026-12-12T08:21:52-05:00",
@@ -125,18 +125,18 @@
    "injuries": "Troy Terry and Tim Washe are out."
   },
   "BUF": {
-   "checked": "2026-12-12T14:21:17-05:00",
+   "checked": "2026-12-14T09:23:11-05:00",
    "tonight": {
-    "gid": "20261212_ANA_BUF",
-    "text": "Ukko-Pekka Luukkonen is expected in goal (unconfirmed).",
+    "gid": "20261214_BUF_OTT",
+    "text": "Colten Ellis is expected in goal (unconfirmed).",
     "source": "Daily Faceoff starting goalies",
     "url": "https://www.dailyfaceoff.com/starting-goalies",
-    "date": "2026-12-12"
+    "date": "2026-12-14"
    },
-   "goalie": "Ukko-Pekka Luukkonen",
+   "goalie": "Colten Ellis",
    "goalie_status": "expected",
    "watch": [],
-   "injuries": "Matt Grzelcyk, Mattias Samuelsson and Noah Ostlund are out; Josh Norris is day-to-day."
+   "injuries": "Matt Grzelcyk, Mattias Samuelsson and Noah Ostlund are out (injured reserve)."
   },
   "SEA": {
    "checked": "2026-12-12T14:21:17-05:00",
