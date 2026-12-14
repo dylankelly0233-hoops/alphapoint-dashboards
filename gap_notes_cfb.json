@@ -1,6 +1,6 @@
 {
  "sport": "cfb",
- "generated": "2026-12-13T22:21:31-05:00",
+ "generated": "2026-12-14T15:22:10-05:00",
  "teams": {
   "San José State": {
    "checked": "2026-11-26T09:42:42-05:00",
@@ -1414,7 +1414,7 @@
    "watch": []
   },
   "Texas State": {
-   "checked": "2026-11-25T09:44:43-05:00",
+   "checked": "2026-12-14T15:22:10-05:00",
    "watch": []
   },
   "Fresno State": {
@@ -1444,6 +1444,19 @@
    ],
    "verified_numbers": [
     "1-1"
+   ]
+  },
+  "Western Michigan": {
+   "checked": "2026-12-14T15:22:10-05:00",
+   "watch": [
+    {
+     "direction": "too_high",
+     "since": "2026-12-02",
+     "text": "Head coach Lance Taylor left for Maryland, and offensive coordinator Walt Bell is the interim coach for the bowl.",
+     "source": "The Daily Record",
+     "url": "https://thedailyrecord.com/2026/12/02/umd-hires-lance-taylor-western-michigan-football-coach/",
+     "date": "2026-12-02"
+    }
    ]
   }
  },
@@ -3063,6 +3076,36 @@
     }
    ],
    "returning": []
+  },
+  "401874408": {
+   "checked": "2026-12-14T15:22:10-05:00",
+   "verdict": "partly",
+   "why": "Western Michigan head coach Lance Taylor left for Maryland, so offensive coordinator Walt Bell coaches the bowl, which hurts the Broncos. Part of the difference is still unexplained.",
+   "story": "Western Michigan head coach Lance Taylor took the Maryland job on Dec. 2, so offensive coordinator Walt Bell is the interim coach for the Dec. 21 bowl, which hurts the Broncos. No opt-outs, injuries or transfers are listed yet for either team, and that is the thing to watch before kickoff.",
+   "basis": "reported",
+   "numbers": {
+    "gap_left": 4.0
+   },
+   "sources": [
+    {
+     "source": "The Daily Record",
+     "url": "https://thedailyrecord.com/2026/12/02/umd-hires-lance-taylor-western-michigan-football-coach/",
+     "date": "2026-12-02"
+    },
+    {
+     "source": "SportsBettingDime bowl tracker",
+     "url": "https://www.sportsbettingdime.com/news/college-football/2026-bowl-opt-out-tracker-players-injuries/",
+     "date": "2026-12-14"
+    }
+   ],
+   "reasons": [
+    {
+     "text": "Lance Taylor was hired by Maryland on Dec. 2; Walt Bell is Western Michigan's interim coach.",
+     "source": "The Daily Record",
+     "url": "https://thedailyrecord.com/2026/12/02/umd-hires-lance-taylor-western-michigan-football-coach/",
+     "date": "2026-12-02"
+    }
+   ]
   }
  }
 }

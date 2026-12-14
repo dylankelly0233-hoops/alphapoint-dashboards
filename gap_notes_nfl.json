@@ -1,6 +1,6 @@
 {
  "sport": "nfl",
- "generated": "2026-12-14T13:20:31-05:00",
+ "generated": "2026-12-14T15:22:10-05:00",
  "teams": {
   "ATL": {
    "checked": "2026-12-13T12:16:25-05:00",
@@ -179,7 +179,7 @@
    ]
   },
   "KC": {
-   "checked": "2026-12-14T10:37:16-05:00",
+   "checked": "2026-12-14T15:22:10-05:00",
    "watch": [
     {
      "direction": "unclear",
@@ -205,7 +205,7 @@
    ]
   },
   "LAC": {
-   "checked": "2026-12-13T12:16:25-05:00",
+   "checked": "2026-12-14T15:22:10-05:00",
    "watch": [
     {
      "direction": "too_low",
@@ -341,7 +341,7 @@
    "watch": []
   },
   "SF": {
-   "checked": "2026-12-13T20:21:16-05:00",
+   "checked": "2026-12-14T15:22:10-05:00",
    "watch": [
     {
      "direction": "too_high",
@@ -828,7 +828,7 @@
    ]
   },
   "2026_15_NE_KC": {
-   "checked": "2026-12-14T10:37:16-05:00",
+   "checked": "2026-12-14T15:22:10-05:00",
    "verdict": "partly",
    "why": "Patriots star quarterback Drake Maye is out with a broken leg and backup Tommy DeVito starts, which hurts New England. Part of the difference is still unexplained.",
    "story": "Patriots quarterback Drake Maye (broken leg) is out, so backup Tommy DeVito is expected to start, which hurts New England. Chiefs quarterback Patrick Mahomes tweaked his left hamstring Sunday and says he will be ready, so his status is the thing to watch. The game is Monday, Dec. 21.",
@@ -846,6 +846,9 @@
    "update": {
     "text": "Chiefs quarterback Patrick Mahomes tweaked his hamstring Sunday and expects to play.",
     "at": "2026-12-14T10:37:16-05:00"
+   },
+   "swings": {
+    "KC": "Our Chiefs rating fell 1.0 point after Sunday's 30-20 loss at Cincinnati, while the market still has them as a big favorite over a Patriots team starting backup Tommy DeVito; Mahomes says his hamstring tweak is minor (KCTV5, Dec. 14)."
    }
   },
   "2026_15_ATL_WAS": {
@@ -1051,6 +1054,31 @@
     "CHI": "Our line went from 4.8 points below the market on Chicago to level with it; our rating fell 0.5 after the Dec 13 win at Miami, and nothing found explains the market's move."
    },
    "checked": "2026-12-14T01:30:00-05:00"
+  },
+  "2026_15_SF_LAC": {
+   "checked": "2026-12-14T15:22:10-05:00",
+   "verdict": "unexplained",
+   "why": "Chargers quarterback Justin Herbert starred in a 41-18 win over the Raiders, and the 49ers beat the Rams; the news doesn't show a clear reason for the difference.",
+   "story": "Chargers quarterback Justin Herbert had his best game of the season in a 41-18 win at Las Vegas on Sunday, so he looks healthy after his earlier concussion. 49ers quarterback Brock Purdy played in their 27-12 win over the Rams. Thursday's official injury reports are the thing to watch.",
+   "basis": "reported",
+   "numbers": {
+    "gap_left": 2.2
+   },
+   "sources": [
+    {
+     "source": "BVM Sports",
+     "url": "https://bvmsports.com/2026/12/13/chargers-beat-raiders-41-18-as-herbert-has-best-game-of-2026/",
+     "date": "2026-12-13"
+    }
+   ],
+   "reasons": [
+    {
+     "text": "Herbert and Purdy both played Sunday; no new absence for either team turned up before Thursday's first reports.",
+     "source": "BVM Sports",
+     "url": "https://bvmsports.com/2026/12/13/chargers-beat-raiders-41-18-as-herbert-has-best-game-of-2026/",
+     "date": "2026-12-13"
+    }
+   ]
   }
  }
 }
