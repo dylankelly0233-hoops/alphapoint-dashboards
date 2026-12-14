@@ -86,11 +86,11 @@ FBS_CACHE      = f'cfbv_fbs_teams_{YEAR}.csv'
 # ==========================================
 # 2. API UTILITIES
 # ==========================================
-def cfbd_get(endpoint, params=None):
+def cfbd_get(endpoint, params=None, timeout=20):
     try:
         r = requests.get(
             f'{CFBD_BASE}{endpoint}', headers=CFBD_HEADERS,
-            params=params, timeout=20
+            params=params, timeout=timeout
         )
         r.raise_for_status()
         return r.json()

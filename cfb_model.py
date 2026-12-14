@@ -37,6 +37,7 @@ EXTRA_STATS = ['ppd', 'power', 'second', 'openf', 'sack', 'rsr', 'psr']      # v
 EARLY_WEEKS = 4                  # v3: games in regular-season weeks 1-4 use params['stage2_early']
 SYMMETRIC = {'to_margin', 'pen_net'}
 CACHE_HOURS = 12
+ADV_TIMEOUT = 120          # seconds for /stats/game/advanced (2026-12-14: 20 s timed out every build)
 MIN_WEEK = 5                     # the Best spots rule was tested from week 5 on
 
 
@@ -122,6 +123,8 @@ def fit_stat(g, adv, teams, asof, stat, prior, pw, s):
     idx, n = {t: i for i, t in enumerate(teams)}, len(teams)
     gi = g[g.date < asof][['id', 'date', 'homeTeam', 'neutral']]
     x = adv[adv.team.isin(idx) & adv.opponent.isin(idx)].merge(gi, left_on='game_id', right_on='id').dropna(subset=[stat])
+    if len(x) == 0:            # before building X: an empty str column breaks the index math on pandas 3.1
+        return np.zeros(n), np.zeros(n)
     side = np.where(x['neutral'], 0, np.where(x.team == x.homeTeam, 1, -1))
     sym = stat in SYMMETRIC
     k = n if sym else 2 * n
@@ -224,10 +227,33 @@ def _stale(path, hours=CACHE_HOURS):
     return fr.stale(path, hours, 'cfb')
 
 
+def _save_merged(path, new, keys):
+    """Write a fresh fetch, keeping saved rows the fetch didn't return. cfbd_get returns [] on a timeout, so one failed call
+    must not wipe the season (2026-12-14: the regular-season advanced stats timed out, the 2 postseason rows replaced the
+    whole file, and the model failed on every build until the cache went stale)."""
+    if os.path.exists(path):
+        try:
+            old = pd.read_csv(path)
+        except (OSError, ValueError):
+            old = pd.DataFrame()
+        if len(old) and set(keys) <= set(old.columns):
+            new = pd.concat([new, old], ignore_index=True).drop_duplicates(keys)
+    new.to_csv(path, index=False)
+
+
+def _short(pa, pg):
+    """The advanced-stats file holds far fewer rows than finished games: a broken earlier fetch. (Normal: the games file
+    has every division, ~3,700 rows at season end, and advanced stats ~3,200; the broken file of 2026-12-14 had 2.)"""
+    try:
+        return os.path.exists(pg) and len(pd.read_csv(pa) if os.path.exists(pa) else []) < len(pd.read_csv(pg)) // 2
+    except (OSError, ValueError):
+        return True
+
+
 def fetch_live(get, year):
     """games, advanced stats and box scores this season. get = cfb_value_metrics.cfbd_get."""
     pg, pa, pb = f'cfbv_v2games_{year}.csv', f'cfbv_v2adv_{year}.csv', f'cfbv_v2box_{year}.csv'
-    if _stale(pg) or _stale(pa):
+    if _stale(pg) or _stale(pa) or (get is not None and _short(pa, pg)):
         games, adv = [], []
         for st in ('regular', 'postseason'):
             for x in get('/games', params={'year': year, 'seasonType': st}) or []:
@@ -235,11 +261,13 @@ def fetch_live(get, year):
                     games.append({k: x.get(k) for k in ('id', 'startDate', 'week', 'neutralSite', 'homeTeam', 'awayTeam',
                                                         'homePoints', 'awayPoints', 'homeClassification', 'awayClassification')}
                                  | {'season_type': st})
-            adv += get('/stats/game/advanced', params={'year': year, 'seasonType': st, 'excludeGarbageTime': 'true'}) or []
+            # the whole season in one call: ~24 s by mid-December 2026, past cfbd_get's usual 20 s
+            adv += get('/stats/game/advanced', params={'year': year, 'seasonType': st, 'excludeGarbageTime': 'true'},
+                       timeout=ADV_TIMEOUT) or []
         if games:
-            pd.DataFrame(games).to_csv(pg, index=False)
+            _save_merged(pg, pd.DataFrame(games), ['id'])
         if adv:
-            parse_adv(adv).to_csv(pa, index=False)
+            _save_merged(pa, parse_adv(adv), ['game_id', 'team'])
     g = pd.read_csv(pg) if os.path.exists(pg) else pd.DataFrame()
     have = pd.read_csv(pb) if os.path.exists(pb) else pd.DataFrame(columns=['game_id', 'week_key'])
     if not g.empty and _stale(pb):

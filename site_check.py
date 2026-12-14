@@ -4,7 +4,7 @@ CBB, NFL and CFB pages are working flawlessly" before adding NBA and NHL.)
 
 Reads the built pages (no browser, no API calls, no Claude usage) and checks, per page:
   FAIL  page missing or tiny · not updated in UPDATED_MAX_H hours · a game card without our line, the market or the
-        edge · a pop-up card whose Full details is missing or empty · broken text on a card (nan, undefined, null,
+        edge · more than half the upcoming games show no number for our line (WARN when fewer) · a pop-up card whose Full details is missing or empty · broken text on a card (nan, undefined, null,
         Traceback, a {placeholder}) · the same game twice
   WARN  flagged gaps the Research Assistant owes but hasn't researched · researched games with no one-line why
   info  games with no market or no Pinnacle line yet (normal at some hours) · '!' source warnings in the build log
@@ -145,6 +145,15 @@ def check_page(sport, path):
         bad = BROKEN.search(_text(c))
         if bad:
             broken.append(f'{gid} ("{bad.group(0)}")')
+    # our line shown as a dash: the card exists but our model gave no number (2026-12-14: the CFB model failed on every
+    # build and all 40 bowl cards showed no line of ours, while the check above passed them)
+    # ('PICK' is a line; CBB games against non-Division I teams have no rating on purpose)
+    no_ours = [(re.search(r'data-gid="([^"]+)"', c) or [None, '?'])[1] for c in up
+               if 'Non-D1' not in c[:300] and not re.search(r'\d|PICK', _foot(c, 'AlphaPoint') or _foot(c, 'Projected') or '')]
+    if no_ours and len(no_ours) * 2 > len(up):
+        fails.append(f'{len(no_ours)} of {len(up)} upcoming games have no line of ours (model failed? e.g. {no_ours[0]})')
+    elif no_ours:
+        warns.append(f'{len(no_ours)} upcoming games have no line of ours (e.g. {no_ours[0]})')
     for c in up:
         gid = (re.search(r'data-gid="([^"]+)"', c) or [None, '?'])[1]
         mkt = _foot(c, 'Market') or ''
