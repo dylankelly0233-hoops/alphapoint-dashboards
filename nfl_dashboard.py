@@ -516,7 +516,8 @@ def generate_html(power, vals, sched, week, info):
         proj = '—' if pd.isna(pm) else _line_text(home if pm >= 0 else away, abs(pm))
         mkt = ('Not posted yet' if not r.score else '—') if pd.isna(r.market) else _line_text(home if r.market >= 0 else away, abs(r.market))
         side = lambda ab, nm, v: {'name': nm, 'logo': _logo(ab, meta), 'rating': rating.get(ab), 'sd': sd, 'key': ab,
-                                  'signal': theme.signal_pill(v, spot, strong), 'color': meta.get(ab, ('', ''))[1]}
+                                  'signal': theme.signal_pill(v, spot, strong), 'color': meta.get(ab, ('', ''))[1],
+                                  'short': nick(nm)}
         tag_html, tag_label = teaser_tag(r)
         held = {nick(vm.full_name(t)): d for t, d in (info.get('held') or {}).items() if t in (r.home, r.away)} if not r.score else {}
         if held:                                     # a team's latest game isn't in the play-by-play yet: no strategies

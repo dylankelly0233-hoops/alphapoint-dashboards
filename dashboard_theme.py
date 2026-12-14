@@ -320,6 +320,15 @@ def game_card(when, venue, away, home, projected, market, final='', edge='', tag
         toggle = ('<div class="gchips">' + ''.join(chips)
                   + '<button type="button" class="gmore" onclick="this.closest(\'.card\').classList.toggle(\'open\')">'
                     'Details</button></div>') if move else ''
+    # Phones (Dylan, 2026-12-14): the line row shows the short name ("Jaguars -5.5"); the full name is on the card just
+    # above. The city is wrapped in <i class="fcity">, hidden on phones only, so the text itself stays the full name.
+    def short_names(s):
+        for t in sorted((away, home), key=lambda t: -len(t['name'])):
+            sh, full = t.get('short') or '', t['name']
+            if sh and full != sh and full.endswith(' ' + sh):
+                s = (s or '').replace(esc(full), f'<i class="fcity">{esc(full[:-len(sh)])}</i>{esc(sh)}', 1)
+        return s
+    projected, market = short_names(projected), short_names(market)
     gattr = f' data-gid="{esc(str(gid))}"' if gid is not None else ''      # Best spots links open this card
     gattr += f' data-group="{esc(group)}"' if group else ''                    # conference filter ('P4 SEC|G5 Sun Belt')
     return (f'<article class="card game{" final" if final else ""}"{gattr}><header><span>{esc(when)}</span><span>{esc(venue)}</span></header>'
@@ -548,6 +557,7 @@ td.pos { color: var(--pos); font-weight: 600; } td.neg { color: var(--neg); font
                background: var(--surface-2); border-top: 1px solid var(--line); border-radius: 0 0 var(--radius) var(--radius); }
 .game footer .k { display: block; font: 700 11px/1 var(--display); letter-spacing: 1px; text-transform: uppercase; color: var(--muted); margin-bottom: 4px; }
 .game footer b { font: 700 17px/1.1 var(--display); letter-spacing: .3px; }
+.fcity { font-style: inherit; }
 .edge { font: 700 15px/1.1 var(--display); letter-spacing: .3px; color: var(--accent); }
 .edge.strong { display: inline-block; padding: 3px 7px; border-radius: 6px; background: var(--accent); color: var(--accent-ink); }
 .edge.none { color: var(--muted); font-weight: 600; }
@@ -952,6 +962,7 @@ article.card.game.favgame { box-shadow: inset 4px 0 0 #e3a008; }
   .game footer b { font-size: 15.5px; line-height: 1.15; }
   .game footer > div > span:not(.k):not(.tip) { font-size: 14px; line-height: 1.25; }
   .game footer .edge { font-size: 14px; }
+  .game footer .fcity { display: none; }      /* short team names in the line row */
   /* card header: a long venue or rest note wraps under the time instead of squeezing it */
   .game header { flex-wrap: wrap; row-gap: 4px; line-height: 1.25; }
   /* Full details and Share sit side by side, with thumb-sized buttons */
