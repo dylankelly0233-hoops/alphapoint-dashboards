@@ -130,8 +130,9 @@ LANDING_CSS = """
 .tm.early { background: #b45309; } .tm.kick { background: #15803d; } .tm.late { background: #1d4ed8; }
 .tm.range { background: #6d4bd8; } .tm.timing { background: #64748b; }
 .whyap { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; margin: 0 0 18px; }
-.whyap div { background: #fff; border: 1px solid #e2e8f0; border-radius: 10px; padding: 12px 14px; font-size: 14px; line-height: 1.45; color: #334155; }
-.whyap b { display: block; color: #0f172a; font-size: 15px; margin-bottom: 3px; }
+.whyap div { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; font-size: 14px; line-height: 1.45;
+             color: color-mix(in srgb, var(--ink) 82%, var(--surface)); }   /* theme colors so dark mode is not a white box */
+.whyap b { display: block; color: var(--ink); font-size: 15px; margin-bottom: 3px; }
 @media (max-width: 760px) { .whyap { grid-template-columns: 1fr; gap: 8px; } }
 .newhere { margin: 0 0 14px; font-size: 15px; line-height: 1.45; } .newhere a { font-weight: 700; white-space: nowrap; }
 .syslist li { margin-bottom: 6px; }
@@ -170,7 +171,11 @@ LANDING_CSS = """
                             .spot .sday { display: none; } .stime { display: inline; } .sdetail { padding-left: 8px; }
                             .spot .slogo .logo { width: 28px; height: 28px; }
                             .sfilters { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; margin-right: -18px; padding-right: 18px; }
-                            .schip { flex: none; } } .spotsguide dl.plain dt .tm { margin: 0; }
+                            .schip { flex: none; min-height: 36px; padding: 0 13px; }
+                            /* the strategy badge goes under the pick, so the pick gets the full width */
+                            .spot > summary { grid-template-columns: 36px minmax(0, 1fr); }
+                            .spot .sedge { grid-column: 2; flex-direction: row; flex-wrap: wrap; align-items: center; gap: 6px; text-align: left; }
+                            .spotday { padding-block: 10px 8px; } .spots { padding-inline: 14px; } } .spotsguide dl.plain dt .tm { margin: 0; }
 .whys { display: flex; flex-wrap: wrap; gap: 4px; margin: 2px 0 3px; }
 .why { font: 700 10px/1 var(--display); letter-spacing: .6px; text-transform: uppercase; padding: 3px 6px; border-radius: 4px;
        background: var(--surface-2); color: var(--muted); border: 1px solid var(--line); }

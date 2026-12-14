@@ -943,6 +943,41 @@ article.card.game.favgame { box-shadow: inset 4px 0 0 #e3a008; }
 .favnote { font-size: 12.5px; color: var(--muted); margin: -6px 0 12px; }
 .sharetoast { position: fixed; left: 50%; bottom: 22px; transform: translateX(-50%); z-index: 50; padding: 10px 14px;
               border-radius: 8px; background: var(--ink); color: var(--surface); font-size: 13.5px; box-shadow: 0 6px 20px rgba(0,0,0,.25); }
+
+/* Phone polish (2026-12-14): phones only, the desktop look is unchanged */
+@media (max-width: 560px) {
+  /* card line row: a little smaller so long team names wrap less; a final score drops to its own row */
+  .game footer { grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr) auto; gap: 6px 10px; }
+  .game footer .edge { white-space: nowrap; }
+  .game footer b { font-size: 15.5px; line-height: 1.15; }
+  .game footer > div > span:not(.k):not(.tip) { font-size: 14px; line-height: 1.25; }
+  .game footer .edge { font-size: 14px; }
+  /* card header: a long venue or rest note wraps under the time instead of squeezing it */
+  .game header { flex-wrap: wrap; row-gap: 4px; line-height: 1.25; }
+  /* Full details and Share sit side by side, with thumb-sized buttons */
+  .card.game > .gpop { display: inline-block; min-height: 38px; padding: 0 16px; margin-right: 4px; }
+  .card.game > .gpop ~ .gchips { display: inline-flex; vertical-align: top; border-top: 0; padding: 0; margin: 10px 0 12px; }
+  .gshare, .gmore { min-height: 36px; padding: 0 14px; }
+  /* pop-ups use nearly the whole screen */
+  dialog.tmodal { width: calc(100vw - 16px); max-height: calc(100dvh - 24px); border-radius: 12px; }
+  .tbody { padding: 16px 14px 14px; }
+  dialog.gmodal .gmhead { font-size: 18px; margin-right: 44px; }
+  dialog.gmodal .gmhead span { display: block; margin: 4px 0 0; }
+  .tclose { width: 38px; height: 38px; top: 8px; right: 8px; }
+  /* filters: the note goes under the menu instead of squeezing beside it */
+  .toolbar { flex-wrap: wrap; row-gap: 4px; }
+  .toolbar .hint { flex-basis: 100%; }
+  .toolbar select { min-height: 38px; padding: 6px 10px; }
+  .colbtn { min-height: 36px; padding: 0 12px; }
+  /* tables: a pill alone in its cell needs no left gap, and the last header's ? tap area stays inside the table,
+     so tables like NHL Value metrics fit a 375 px screen without a sideways nudge */
+  table.data td:not(.l) > .pill:first-child { margin-left: 0; }
+  table.data .pill { padding: 4px; }
+  table.data th:last-child .tip::after { right: 0; }
+  /* header links: bigger tap area, same look */
+  .navlink { position: relative; } .navlink::after { content: ''; position: absolute; inset: -9px -4px; }
+  .wk { padding: 8px 14px; }
+}
 """
 
 JS = """
