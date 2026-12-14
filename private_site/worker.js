@@ -179,12 +179,16 @@ async function serve(request, env, url, { mode, member, whop, level, email, tria
   if (url.pathname === '/login') return full ? go('/') : ask('/');
   if (!full && mode === 'test') return loginPage(safe(url.pathname), false);
   if (preview || !full) {
-    // without an account: the home page only, once there are accounts to sign up for
-    if (!full && level !== 'free' && (whop || mode === 'account') && !HOME.test(url.pathname)) return ask(safe(url.pathname));
+    // without an account: the home page only, once there are accounts to sign up for. Except in account mode with Whop
+    // (Dylan, 2026-12-14): visitors browse the whole free copy, and a free account unlocks the members-only parts.
+    const browse = mode === 'account' && whop;
+    if (!full && level !== 'free' && (whop || mode === 'account') && !browse && !HOME.test(url.pathname)) return ask(safe(url.pathname));
     const page = await freePage(url, request, env);
     if (!page && preview) return new Response('Not in the free version. Go to /preview-full for the full site.', { status: 404, headers: HEADERS });
     if (!page) return ask(safe(url.pathname));      // no free copy of this: never fall back to the full one
-    return finish(page, url, top + (preview ? BAR : trial ? trialBar(mode, level) : ''), preview || trial);
+    // the free copy's boxes carry both wordings (free_copy.box): 'join free' while accounts are free, 'members only' after
+    const say = `<style>${mode === 'account' ? '.mo-paid' : '.mo-acct'}{display:none}</style>`;
+    return finish(page, url, say + top + (preview ? BAR : trial ? trialBar(mode, level) : ''), preview || trial);
   }
   if (url.pathname === '/') url.pathname = '/index.html';
   return finish(await env.ASSETS.fetch(new Request(url, request)), url, top + (trial ? trialBar(mode, level) : ''), member || level || trial);

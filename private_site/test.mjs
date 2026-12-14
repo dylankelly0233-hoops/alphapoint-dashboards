@@ -84,8 +84,18 @@ const text = async (p, e, c) => (await call(p, e, c)).text();
 const live = wenv('account', 'yes');
 for (const e of [live, wenv('paid', 'yes')]) {
   check(`${e.ACCESS}: visitor gets the home page, free copy`, (await call('/', e)).status === 200 && !(await text('/', e)).includes('class="card strat"'));
-  for (const p of ['/nfl.html', '/nfl_teams.json', '/nfl_mu.html', '/_free/nfl.html', '/brand/../nfl.html', '/brand/..%2fnfl.html', '/index.html/', '/preview-account', '/nope']) if ((await call(p, e)).status !== 401) check(`${e.ACCESS}: visitor locked out of ${p}`, false);
+  for (const p of ['/_free/nfl.html', '/brand/../nfl.html', '/brand/..%2fnfl.html', '/index.html/', '/preview-account', '/nope']) {
+    const r = await call(p, e);      // account mode: a free page or a sign-in page, never the full one
+    if (e.ACCESS === 'account' ? r.status === 200 && (await r.text()).includes(FULL) : r.status !== 401) check(`${e.ACCESS}: visitor locked out of ${p}`, false);
+  }
 }
+// account mode (2026-12-14): visitors browse the free copy of every page; paid mode still asks them to sign in
+for (const p of ['/nfl.html', '/nfl_teams.json', '/nfl_mu.html']) {
+  const r = await call(p, live);
+  check(`account: visitor gets the free copy of ${p}`, r.status === 200 && !(await r.text()).includes(FULL));
+  if ((await call(p, wenv('paid', 'yes'))).status !== 401) check(`paid: visitor locked out of ${p}`, false);
+}
+check('account: locked parts say join free', (await text('/nfl.html', live)).includes('.mo-paid{display:none}'));
 check('account mode without Whop: still locked', (await call('/nfl.html', env('account'))).status === 401);
 check('practice accounts cannot open the real site', (await call('/whop/start', wenv('account'))).status === 404);
 check('no Whop routes in test mode', (await call('/whop/start', wenv('test', 'yes'))).status === 404);
@@ -96,7 +106,7 @@ check('Whop sign-in returns to the page', inFree.status === 303 && inFree.header
 check('account: free member gets the full site', (await text('/nfl.html', live, free)).includes(FULL));
 const freeView = await call('/nfl.html', wenv('paid', 'yes'), free);
 check('paid: free member gets the free copy', freeView.status === 200 && !(await freeView.text()).includes(FULL));
-check('a changed cookie is refused', (await call('/nfl.html', live, free.replace('~free~', '~paid~'))).status === 401);
+check('a changed cookie is refused', !(await text('/nfl.html', live, free.replace('~free~', '~paid~'))).includes(FULL));
 check('a Whop cookie does nothing in test mode', (await call('/nfl.html', wenv('test', 'yes'), free)).status === 401);
 check('wrong state or code gets no session', !jar(await whopIn(live, '', 'good', 'x')) && !jar(await whopIn(live, '', 'bad')));
 owns = { prod_paid: 1 };
@@ -115,11 +125,11 @@ check('signed in but not joined: asked to join', none.status === 401 && (await n
 owns = { prod_free: 1 };
 check('joining opens the site right away', (await text('/nfl.html', live, jar(none))).includes(FULL));
 const trial = `${member}; ${jar(await call('/preview-account', wenv(), member))}`;
-check('trial: a tester is treated as a visitor', (await call('/nfl.html', wenv(), trial)).status === 401 && (await text('/', wenv(), trial)).includes('you are a visitor'));
+check('trial: a tester is treated as a visitor', !(await text('/nfl.html', wenv(), trial)).includes(FULL) && (await text('/', wenv(), trial)).includes('you are a visitor'));
 asked.length = 0;
 const practice = jar(await whopIn(wenv(), trial));
 check('trial: practice sign-in works, on the practice site only', (await text('/nfl.html', wenv(), `${trial}; ${practice}`)).includes('you are a free member') && asked.every((h) => h === 'sandbox-api.whop.com'));
-check('a practice login is no good on the real site', (await call('/nfl.html', live, practice)).status === 401);
+check('a practice login is no good on the real site', !(await text('/nfl.html', live, practice)).includes(FULL));
 const strip = async (p, e, c) => (/aria-label="Account".*?<\/div>/s.exec(await text(p, e, c)) || [''])[0];
 check('strip: visitor can sign in or join', /Sign in.*Join free/s.test(await strip('/', live)));
 check('strip: member sees who they are and can sign out', /Free member.*whop\/logout/s.test(await strip('/nfl.html', live, free)) && /Full member/.test(await strip('/nfl.html', wenv('paid', 'yes'), paid)));

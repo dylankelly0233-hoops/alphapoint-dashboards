@@ -70,7 +70,9 @@ def box(label):
     if label.startswith('='):
         return html.escape(label[1:])
     return (f'<div class="members" style="margin:8px 14px;padding:9px 12px;border:1px dashed #64748b;border-radius:8px;'
-            f'font-size:13px">{html.escape(label)}: members only. <a href="/login">Sign in</a></div>') if label else ''
+            f'font-size:13px">{html.escape(label)}: <span class="mo-acct">free with an account. '
+            f'<a href="/login">Join free or sign in</a></span><span class="mo-paid">members only. <a href="/login">Sign in</a>'
+            f'</span></div>') if label else ''
 
 
 def strip(s):
