@@ -95,6 +95,7 @@ for (const p of ['/nfl.html', '/nfl_teams.json', '/nfl_mu.html']) {
   check(`account: visitor gets the free copy of ${p}`, r.status === 200 && !(await r.text()).includes(FULL));
   if ((await call(p, wenv('paid', 'yes'))).status !== 401) check(`paid: visitor locked out of ${p}`, false);
 }
+check('sign-up page mentions the newsletter', (await text('/login', live)).includes('email newsletter'));
 check('account: locked parts say join free', (await text('/nfl.html', live)).includes('.mo-paid{display:none}'));
 check('account mode without Whop: still locked', (await call('/nfl.html', env('account'))).status === 401);
 check('practice accounts cannot open the real site', (await call('/whop/start', wenv('account'))).status === 404);

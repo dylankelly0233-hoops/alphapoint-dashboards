@@ -71,6 +71,7 @@ function joinPage(next, env, level, trial, why = '') {
 <title>${title}</title><style>${CSS}</style></head><body><form method="post" action="/login"><h1>${title}</h1><p>${text}</p>${trial && why ? `<p>Trial note: ${why.replace(/[<>&]/g, ' ')}</p>` : ''}
 ${level === 'free' ? '' : `<a ${button}background:#0f766e;color:#fff" href="${env.WHOP_JOIN.replace(/&/g, '&amp;')}">Create a free account</a>
 <a ${button}border:1px solid #0f766e;color:#0f766e" href="/whop/start?next=${next}">Sign in with Whop</a>`}
+${level === 'free' ? '' : '<p style="margin:14px 0 0;font-size:14px">Joining also signs you up for our free email newsletter every week or two: how the models are doing, new strategies we are testing, and site updates. Unsubscribe anytime.</p>'}
 <a ${button}color:#475569" href="/">Back to the home page</a>
 ${trial ? '' : `<details style="margin-top:12px;font-size:14px"><summary>Have an invite code?</summary>
 <input name="code" aria-label="Invite code" autocomplete="off" autocapitalize="none" spellcheck="false" required><input type="hidden" name="next" value="${next}"><button>Use code</button></details>`}
