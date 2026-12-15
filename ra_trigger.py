@@ -31,6 +31,10 @@ ROUTINE = 'trig_01RAxqixH9CGZZQYvjWnv6YB'      # 'AlphaPoint Research Assistant 
 FIRE_URL = f'https://api.anthropic.com/v1/claude_code/routines/{ROUTINE}/fire'
 MIN_GAP_MIN = 110
 REFIRE_H = 6
+# Deadline (Dylan, 2026-12-14): an item for a game starting within SOON_H hours fires right away, not after the spacing.
+# On Dec 14 four NBA gaps appeared at 5:36 PM (late lines) and waited for the 110-minute spacing until after tip-off.
+SOON_H = 4
+KICKS = {}          # item key -> kickoff (UTC), filled by items()
 
 
 def _arg(name, default=None):
@@ -48,8 +52,19 @@ def _t(s):
 def items(cand_dir='.'):
     """{key: kind} for everything the Research Assistant owes right now."""
     out = {}
+    KICKS.clear()
     for sp in gap_todo.SPORTS:
         t = gap_todo.todo(sp, cand_dir)
+        games = {str(g.get('gid')): g for g in (gap_todo._load(os.path.join(cand_dir, f'gap_candidates_{sp}.json')) or {}).get('games') or []}
+        now_ = datetime.now(timezone.utc)
+        team_kick = {}
+        for g in games.values():
+            k = gap_todo._kick(g)
+            if k is not None and k > now_:
+                for tm in (g.get('home'), g.get('away'), g.get('home_name'), g.get('away_name')):
+                    if tm and (tm not in team_kick or k < team_kick[tm]):
+                        team_kick[tm] = k
+        kick = lambda gid: gap_todo._kick(games.get(str(gid)) or {})
         for g in t['gaps']:
             out[f"gap:{sp}:{g['gid']}"] = 'gap'
         for s in t['swings']:
@@ -65,6 +80,14 @@ def items(cand_dir='.'):
             out[f"injuries:{sp}:{x['gid']}:{x['team']}"] = 'injuries'
         for g in t.get('nowhy') or []:
             out[f"nowhy:{sp}:{g['gid']}"] = 'nowhy'
+        for key in out:
+            kind, ksp, rest = (key.split(':', 2) + ['', ''])[:3]
+            if ksp != sp or key in KICKS:
+                continue
+            ref = rest.split(':')[0]
+            k = team_kick.get(ref) if kind == 'stale' else kick(ref) or team_kick.get(rest.split(':')[-1])
+            if k is not None:
+                KICKS[key] = k
     return out
 
 
@@ -77,6 +100,8 @@ def decide(now, todo_items, prev):
     last = _t(prev.get('last_fire'))
     if any(todo_items[k] == 'final' for k in due):
         return True, 'pre-game check due', due
+    if any(KICKS.get(k) is not None and KICKS[k] <= now + timedelta(hours=SOON_H) for k in due):
+        return True, f'{len(due)} due, a game starts within {SOON_H} h', due
     if last and now - last < timedelta(minutes=MIN_GAP_MIN):
         return False, f'{len(due)} due, but last fire was {int((now - last).total_seconds() // 60)} min ago', due
     return True, f'{len(due)} due', due
