@@ -1,6 +1,6 @@
 {
  "sport": "nfl",
- "generated": "2026-12-14T17:36:19-05:00",
+ "generated": "2026-12-15T00:35:00-05:00",
  "teams": {
   "ATL": {
    "checked": "2026-12-13T12:16:25-05:00",
@@ -16,15 +16,15 @@
    ]
   },
   "BAL": {
-   "checked": "2026-12-13T12:16:25-05:00",
+   "checked": "2026-12-15T00:35:00-05:00",
    "watch": [
     {
      "direction": "too_high",
      "since": "2026-12-12",
-     "text": "Quarterback Lamar Jackson (thumb) remains on injured reserve after the Ravens did not activate him Saturday, and pass rusher Trey Hendrickson (elbow) is out Sunday.",
-     "source": "ESPN injury report",
-     "url": "https://www.espn.com/nfl/injuries",
-     "date": "2026-12-12"
+     "text": "Ravens quarterback Lamar Jackson (thumb) remains on injured reserve, and pass rusher Trey Hendrickson (elbow) missed Sunday and is uncertain for this game.",
+     "source": "Rotowire",
+     "url": "https://www.rotowire.com/football/headlines/trey-hendrickson-injury-status-for-week-15-uncertain-653286",
+     "date": "2026-12-14"
     }
    ]
   },
@@ -324,15 +324,15 @@
    ]
   },
   "PIT": {
-   "checked": "2026-12-14T17:36:19-05:00",
+   "checked": "2026-12-15T00:35:00-05:00",
    "watch": [
     {
      "direction": "too_high",
      "since": "2026-11-27",
-     "text": "Mason Rudolph replaced the released Aaron Rodgers at QB; safety DeShon Elliott is likely done for the season.",
-     "source": "CBS Sports",
-     "url": "https://www.cbssports.com/nfl/news/steelers-vs-broncos-live-updates-score-highlights/live/",
-     "date": "2026-11-27"
+     "text": "Steelers quarterback Mason Rudolph replaced the released Aaron Rodgers and had 231 yards, no touchdowns and an interception in Monday's 27-9 loss; safety DeShon Elliott is likely done for the season.",
+     "source": "NBC Sports",
+     "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-14/mason-rudolph-overwhelmed-in-convincing-loss",
+     "date": "2026-12-14"
     }
    ]
   },
@@ -811,19 +811,47 @@
    }
   },
   "2026_15_BAL_PIT": {
-   "checked": "2026-12-13T12:16:25-05:00",
+   "checked": "2026-12-15T00:35:00-05:00",
    "verdict": "partly",
-   "why": "Steelers quarterback Mason Rudolph replaces the released Aaron Rodgers, and safety DeShon Elliott is likely done for the season, which hurts Pittsburgh. Part of the difference is still unexplained.",
-   "story": "Steelers quarterback Mason Rudolph replaced the released Aaron Rodgers, and safety DeShon Elliott is likely out for the season, which hurts Pittsburgh. Ravens receiver Rashod Bateman and pass rusher Trey Hendrickson did not practice Thursday, which hurts Baltimore if they miss time.",
+   "why": "Steelers quarterback Mason Rudolph is starting in place of Aaron Rodgers and struggled in Monday's 27-9 loss. Ravens receiver Rashod Bateman is expected back, and pass rusher Trey Hendrickson is uncertain. Part of the difference is still unexplained.",
+   "story": "Steelers quarterback Mason Rudolph is starting in place of Aaron Rodgers and was overwhelmed in Monday's 27-9 loss to Jacksonville, which hurts Pittsburgh. Ravens receiver Rashod Bateman is expected back from illness, which helps Baltimore. Ravens pass rusher Trey Hendrickson (elbow) missed Sunday and is uncertain, and that is the thing to watch.",
    "basis": "reported",
    "numbers": {
     "gap_left": 2.5
    },
    "sources": [
     {
-     "source": "NFL injury report",
-     "url": "https://www.nfl.com/injuries/",
-     "date": "2026-12-10"
+     "source": "Rotowire",
+     "url": "https://www.rotowire.com/football/headlines/rashod-bateman-injury-expected-back-for-week-15-653264",
+     "date": "2026-12-14"
+    },
+    {
+     "source": "Rotowire",
+     "url": "https://www.rotowire.com/football/headlines/trey-hendrickson-injury-status-for-week-15-uncertain-653286",
+     "date": "2026-12-14"
+    },
+    {
+     "source": "NBC Sports",
+     "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-14/mason-rudolph-overwhelmed-in-convincing-loss",
+     "date": "2026-12-14"
+    }
+   ],
+   "update": {
+    "text": "Ravens receiver Rashod Bateman is expected to play after missing Sunday with an illness.",
+    "at": "2026-12-15T00:35:00-05:00"
+   },
+   "reasons": [
+    {
+     "text": "Ravens receiver Rashod Bateman missed Sunday with an illness and is expected back for this game, per coach Jesse Minter.",
+     "source": "Rotowire",
+     "url": "https://www.rotowire.com/football/headlines/rashod-bateman-injury-expected-back-for-week-15-653264",
+     "date": "2026-12-14"
+    },
+    {
+     "text": "Ravens pass rusher Trey Hendrickson (elbow) missed Sunday and may not practice Wednesday, so his status is uncertain.",
+     "source": "Rotowire",
+     "url": "https://www.rotowire.com/football/headlines/trey-hendrickson-injury-status-for-week-15-uncertain-653286",
+     "date": "2026-12-14"
     }
    ]
   },
