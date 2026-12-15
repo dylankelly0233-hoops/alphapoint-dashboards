@@ -416,7 +416,8 @@ def _short_card(when, venue, away, home, projected, market, final, edge, tags, m
     """The popup=True card (see game_card). The footer's labels and order are read by the page script and site_check.py."""
     city = lambda t: t['name'][:-len(t['short'])] if t.get('short') and t['name'] != t['short'] and t['name'].endswith(' ' + t['short']) else ''
     cut = lambda t, s: (s or '').replace(esc(t['name']), f'<i class="fcity">{esc(city(t))}</i>{esc(t["short"])}') if city(t) else s
-    both = lambda s: cut(home, cut(away, s))
+    # a fair price or the sportsbook's name, '(−161)' or '(DraftKings)', goes on its own small line under the number
+    both = lambda s: re.sub(r' (\([^()]+\)(?: \([^()]+\))*)$', r' <small>\1</small>', cut(home, cut(away, s)) or '')
 
     def side(t):
         stripe = f' style="--team:{t["color"]}"' if t.get('color') else ''
@@ -1122,6 +1123,7 @@ table.data { font-size: 15px; line-height: 1.45; }
   border-radius: 0; background: none; }
 .card.game.gx footer .k { margin: 0 0 2px; font: 500 14px/1.3 var(--body); letter-spacing: 0; text-transform: none; }
 .card.game.gx footer b, .card.game.gx footer .gmkt > span:not(.k) { font: 700 20px/1.15 var(--display); letter-spacing: 0; }
+.card.game.gx footer small { display: block; font: 500 14px/1.3 var(--body); color: var(--muted); } .gx footer > div { min-width: 0; }
 .gx .gours, .card.game.gx .gours .k { color: var(--accent); } .gx .gmkt { text-align: right; } .gx footer .fcity { display: none; }
 .gx .axis { flex: 1 0 100%; display: flex; align-items: center; gap: 10px; margin: 8px 0 4px; } .gx .axis .logo { width: 22px; height: 22px; }
 .track { position: relative; flex: 1; height: 20px; } .track::before { content: ""; position: absolute; inset: 9px 0; background: var(--line); border-radius: 1px; }

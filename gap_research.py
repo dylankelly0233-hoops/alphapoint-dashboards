@@ -875,6 +875,7 @@ def plain(text):
     t = re.sub(r'[~≈]\s*(?=\d)', 'about ', t)
     t = re.sub(r'\bthe gap\b', 'the difference', t)
     t = _POS_RX.sub(lambda m: (lambda w: w[0].upper() + w[1:] if m.start() == 0 or t[:m.start()].rstrip()[-1:] in '.!?' else w)(_POS.get(m.group(1)) or _ONE[m.group(2)]), t)
+    t = re.sub(r'\b[Gg]uard[ -](League|Leaguers?)\b', r'G \1', t)        # the NBA's G League, not a guard
     return re.sub(r'\.{2,}', '.', t)
 
 
