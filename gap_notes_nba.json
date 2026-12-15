@@ -1,15 +1,15 @@
 {
  "sport": "nba",
- "generated": "2026-12-14T20:05:46-05:00",
+ "generated": "2026-12-15T14:25:00-05:00",
  "teams": {
   "CLE": {
-   "checked": "2026-12-12T14:21:17-05:00",
+   "checked": "2026-12-15T14:25:00-05:00",
    "tonight": {
-    "gid": "20261212_GS_CLE",
-    "text": "Meleek Thomas and Craig Porter Jr. (both illness) are game-time decisions; Norchad Omier (foot) and Nae'Qwan Tomlin (back) are out.",
-    "source": "CBS Sports NBA injuries",
-    "url": "https://www.cbssports.com/nba/injuries/",
-    "date": "2026-12-12"
+    "gid": "20261215_SA_CLE",
+    "text": "Evan Mobley is questionable (illness); Nae'Qwan Tomlin is out (back).",
+    "source": "iHeart Spurs vs. Cavaliers injury report",
+    "url": "https://sports.iheart.com/content/2026-12-15-spurs-vs-cavaliers-injury-report-dec-15/",
+    "date": "2026-12-15"
    },
    "watch": []
   },
@@ -102,13 +102,13 @@
    "watch": []
   },
   "DEN": {
-   "checked": "2026-12-12T14:21:17-05:00",
+   "checked": "2026-12-15T14:25:00-05:00",
    "tonight": {
-    "gid": "20261212_DEN_UTAH",
-    "text": "Spencer Jones (thumb) is out.",
-    "source": "CBS Sports NBA injuries",
-    "url": "https://www.cbssports.com/nba/injuries/",
-    "date": "2026-12-12"
+    "gid": "20261215_DEN_POR",
+    "text": "Spencer Jones is out (thumb); DaRon Holmes II, Bryce Hopkins and Cam Whitmore are out on G League or two-way assignments.",
+    "source": "Nuggets on NBA.com",
+    "url": "https://www.nba.com/nuggets/news/nuggets-play-trail-blazers-on-tuesday",
+    "date": "2026-12-15"
    },
    "watch": []
   },
@@ -259,13 +259,13 @@
    "watch": []
   },
   "SA": {
-   "checked": "2026-12-13T17:20:04-05:00",
+   "checked": "2026-12-15T14:25:00-05:00",
    "tonight": {
-    "gid": "20261213_LAC_SA",
-    "text": "Guard De'Aaron Fox (hamstring) is out. Star center Victor Wembanyama (hip), guard Dylan Harper (ankle) and forward Tobias Harris (calf) are game-time decisions.",
-    "source": "CBS Sports NBA injuries",
-    "url": "https://www.cbssports.com/nba/injuries/",
-    "date": "2026-12-13"
+    "gid": "20261215_SA_CLE",
+    "text": "Dylan Harper is questionable (ankle). De'Aaron Fox is out with a hamstring strain; Keldon Johnson and Jayden Quaintance are out; Luke Kornet is out for personal reasons.",
+    "source": "iHeart Spurs vs. Cavaliers injury report",
+    "url": "https://sports.iheart.com/content/2026-12-15-spurs-vs-cavaliers-injury-report-dec-15/",
+    "date": "2026-12-15"
    },
    "watch": []
   },
@@ -325,13 +325,13 @@
    "watch": []
   },
   "POR": {
-   "checked": "2026-12-12T14:21:17-05:00",
+   "checked": "2026-12-15T14:25:00-05:00",
    "tonight": {
-    "gid": "20261212_ATL_POR",
-    "text": "Jrue Holiday (shoulder) is out; Damian Lillard (calf) is a game-time decision.",
-    "source": "CBS Sports NBA injuries",
-    "url": "https://www.cbssports.com/nba/injuries/",
-    "date": "2026-12-12"
+    "gid": "20261215_DEN_POR",
+    "text": "Damian Lillard is doubtful (calf, 7 straight games missed); Jrue Holiday, Vit Krejci, Shaedon Sharpe and Hansen Yang are out; Toumani Camara is questionable (illness).",
+    "source": "ClutchPoints Blazers vs. Nuggets injury report",
+    "url": "https://clutchpoints.com/nba/portland-trail-blazers/is-damian-lillard-playing-tonight-blazers-vs-nuggets-injury-report",
+    "date": "2026-12-15"
    },
    "watch": []
   }
@@ -757,6 +757,31 @@
      "source": "CBS Sports NBA injuries",
      "url": "https://www.cbssports.com/nba/injuries/",
      "date": "2026-12-14"
+    }
+   ]
+  },
+  "20261215_SA_CLE": {
+   "checked": "2026-12-15T14:25:00-05:00",
+   "verdict": "partly",
+   "why": "Spurs guard De'Aaron Fox is out for several weeks and Dylan Harper is questionable, which could explain part of why the market is lower on San Antonio.",
+   "story": "Spurs guard De'Aaron Fox is out with a hamstring strain, and guard Dylan Harper is questionable with an ankle problem. Both missed San Antonio's last game, a win over the Clippers. Cleveland's Evan Mobley is questionable with an illness and Nae'Qwan Tomlin is out. Check the final injury report before tip-off.",
+   "basis": "reported",
+   "numbers": {
+    "gap_left": 2.5
+   },
+   "sources": [
+    {
+     "source": "iHeart Spurs vs. Cavaliers injury report",
+     "url": "https://sports.iheart.com/content/2026-12-15-spurs-vs-cavaliers-injury-report-dec-15/",
+     "date": "2026-12-15"
+    }
+   ],
+   "reasons": [
+    {
+     "text": "De'Aaron Fox is out and Dylan Harper is questionable for San Antonio; Evan Mobley is questionable for Cleveland.",
+     "source": "iHeart injury report",
+     "url": "https://sports.iheart.com/content/2026-12-15-spurs-vs-cavaliers-injury-report-dec-15/",
+     "date": "2026-12-15"
     }
    ]
   }

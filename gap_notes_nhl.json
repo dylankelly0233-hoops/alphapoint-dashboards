@@ -1,34 +1,34 @@
 {
  "sport": "nhl",
- "generated": "2026-12-14T15:22:10-05:00",
+ "generated": "2026-12-15T14:25:00-05:00",
  "teams": {
   "NSH": {
-   "checked": "2026-12-12T14:21:17-05:00",
+   "checked": "2026-12-15T14:25:00-05:00",
    "tonight": {
-    "gid": "20261212_NSH_SEA",
-    "text": "Juuse Saros is expected in goal (unconfirmed).",
+    "gid": "20261215_SEA_NSH",
+    "text": "Juuse Saros is confirmed to start in goal.",
     "source": "Daily Faceoff starting goalies",
     "url": "https://www.dailyfaceoff.com/starting-goalies",
-    "date": "2026-12-12"
+    "date": "2026-12-15"
    },
    "watch": [],
    "goalie": "Juuse Saros",
-   "goalie_status": "expected",
-   "injuries": "Mavrik Bourque is day-to-day."
+   "goalie_status": "confirmed",
+   "injuries": "None reported."
   },
   "STL": {
-   "checked": "2026-12-13T18:21:49-05:00",
+   "checked": "2026-12-15T14:25:00-05:00",
    "tonight": {
-    "gid": "20261213_TB_STL",
-    "text": "Jordan Binnington is expected in goal (unconfirmed); Robert Thomas is day-to-day.",
+    "gid": "20261215_WPG_STL",
+    "text": "Joel Hofer is confirmed to start in goal.",
     "source": "Daily Faceoff starting goalies",
     "url": "https://www.dailyfaceoff.com/starting-goalies",
-    "date": "2026-12-13"
+    "date": "2026-12-15"
    },
    "watch": [],
-   "goalie": "Jordan Binnington",
-   "goalie_status": "expected",
-   "injuries": "Robert Thomas is day-to-day; Tyler Tucker, Dillon Dube and Torey Krug are out."
+   "goalie": "Joel Hofer",
+   "goalie_status": "confirmed",
+   "injuries": "Robert Thomas (lower body), Tyler Tucker (knee), Dillon Dube (neck) and Torey Krug (ankle) are out."
   },
   "EDM": {
    "checked": "2026-12-14T15:22:10-05:00",
@@ -92,18 +92,17 @@
    }
   },
   "WPG": {
-   "checked": "2026-12-12T11:46:20-05:00",
+   "checked": "2026-12-15T14:25:00-05:00",
    "tonight": {
-    "gid": "20261212_WPG_MIN",
-    "text": "Nico Daws is expected in goal.",
+    "gid": "20261215_WPG_STL",
+    "text": "Stuart Skinner is expected to start in goal.",
     "source": "Daily Faceoff starting goalies",
     "url": "https://www.dailyfaceoff.com/starting-goalies",
-    "date": "2026-12-12"
+    "date": "2026-12-15"
    },
-   "goalie": "Nico Daws",
+   "goalie": "Stuart Skinner",
    "goalie_status": "expected",
    "watch": [],
-   "injuries": "Nick Bjugstad and Dylan DeMelo are out; Alex Iafallo is day-to-day.",
    "injuries_source": {
     "source": "Daily Faceoff",
     "url": "https://www.dailyfaceoff.com/teams/winnipeg-jets/line-combinations",
@@ -125,32 +124,32 @@
    "injuries": "Troy Terry and Tim Washe are out."
   },
   "BUF": {
-   "checked": "2026-12-14T09:23:11-05:00",
+   "checked": "2026-12-15T14:25:00-05:00",
    "tonight": {
-    "gid": "20261214_BUF_OTT",
-    "text": "Colten Ellis is expected in goal (unconfirmed).",
+    "gid": "20261215_CGY_BUF",
+    "text": "Ukko-Pekka Luukkonen is expected to start in goal.",
     "source": "Daily Faceoff starting goalies",
     "url": "https://www.dailyfaceoff.com/starting-goalies",
-    "date": "2026-12-14"
+    "date": "2026-12-15"
    },
-   "goalie": "Colten Ellis",
+   "goalie": "Ukko-Pekka Luukkonen",
    "goalie_status": "expected",
    "watch": [],
-   "injuries": "Matt Grzelcyk, Mattias Samuelsson and Noah Ostlund are out (injured reserve)."
+   "injuries": "Noah Ostlund, Matt Grzelcyk and Mattias Samuelsson (all lower body) are out."
   },
   "SEA": {
-   "checked": "2026-12-12T14:21:17-05:00",
+   "checked": "2026-12-15T14:25:00-05:00",
    "tonight": {
-    "gid": "20261212_NSH_SEA",
-    "text": "Philipp Grubauer is expected in goal (unconfirmed).",
+    "gid": "20261215_SEA_NSH",
+    "text": "Philipp Grubauer is expected to start in goal.",
     "source": "Daily Faceoff starting goalies",
     "url": "https://www.dailyfaceoff.com/starting-goalies",
-    "date": "2026-12-12"
+    "date": "2026-12-15"
    },
    "goalie": "Philipp Grubauer",
    "goalie_status": "expected",
    "watch": [],
-   "injuries": "Mackie Samoskevich, Berkly Catton and Jared McCann are out."
+   "injuries": "Mackie Samoskevich (upper body), Berkly Catton (knee) and Jared McCann (lower body) are out."
   },
   "COL": {
    "checked": "2026-12-14T15:22:10-05:00",
@@ -167,33 +166,32 @@
    "goalie_status": "confirmed"
   },
   "NYI": {
-   "checked": "2026-12-11T18:05:34-05:00",
+   "checked": "2026-12-15T14:25:00-05:00",
    "tonight": {
-    "gid": "20261211_NYI_CAR",
-    "text": "Semyon Varlamov is confirmed in goal a night after Ilya Sorokin played. Ryan Pulock is out.",
-    "source": "Daily Faceoff / CBS Sports NHL injuries",
-    "url": "https://www.dailyfaceoff.com/starting-goalies",
-    "date": "2026-12-11",
-    "new": "Ryan Pulock (shoulder) was added to the injury list Dec 10."
-   },
-   "watch": [],
-   "goalie": "Semyon Varlamov",
-   "goalie_status": "confirmed",
-   "injuries": "Ryan Pulock (since Dec 10), Anthony Duclair, Kyle Palmieri and Alexander Romanov are out."
-  },
-  "CBJ": {
-   "checked": "2026-12-13T17:20:04-05:00",
-   "tonight": {
-    "gid": "20261213_CBJ_NYR",
-    "text": "Jet Greaves is confirmed in goal; Columbus played last night.",
+    "gid": "20261215_NYI_UTAH",
+    "text": "Ilya Sorokin is confirmed to start in goal.",
     "source": "Daily Faceoff starting goalies",
     "url": "https://www.dailyfaceoff.com/starting-goalies",
-    "date": "2026-12-13"
+    "date": "2026-12-15"
+   },
+   "watch": [],
+   "goalie": "Ilya Sorokin",
+   "goalie_status": "confirmed",
+   "injuries": "Ryan Pulock (shoulder), Kyle Palmieri (knee), Anthony Duclair (lower body) and Alexander Romanov (knee) are out."
+  },
+  "CBJ": {
+   "checked": "2026-12-15T14:25:00-05:00",
+   "tonight": {
+    "gid": "20261215_CAR_CBJ",
+    "text": "Jet Greaves is confirmed to start in goal.",
+    "source": "Daily Faceoff starting goalies",
+    "url": "https://www.dailyfaceoff.com/starting-goalies",
+    "date": "2026-12-15"
    },
    "watch": [],
    "goalie": "Jet Greaves",
    "goalie_status": "confirmed",
-   "injuries": "Mathieu Olivier is out on injured reserve.",
+   "injuries": "Mathieu Olivier (upper body) is out.",
    "injuries_source": {
     "source": "Daily Faceoff",
     "url": "https://www.dailyfaceoff.com/teams/columbus-blue-jackets/line-combinations",
@@ -201,18 +199,18 @@
    }
   },
   "TB": {
-   "checked": "2026-12-13T18:21:49-05:00",
+   "checked": "2026-12-15T14:25:00-05:00",
    "tonight": {
-    "gid": "20261213_TB_STL",
-    "text": "Dennis Hildeby is expected in goal (unconfirmed); Nikita Kucherov and Anthony Cirelli are out.",
+    "gid": "20261215_TB_PIT",
+    "text": "Andrei Vasilevskiy is expected to start in goal.",
     "source": "Daily Faceoff starting goalies",
     "url": "https://www.dailyfaceoff.com/starting-goalies",
-    "date": "2026-12-13"
+    "date": "2026-12-15"
    },
    "watch": [],
-   "goalie": "Dennis Hildeby",
+   "goalie": "Andrei Vasilevskiy",
    "goalie_status": "expected",
-   "injuries": "Nikita Kucherov, Anthony Cirelli, Brandon Hagel, Sam O'Reilly, Pontus Holmberg, Emil Martinsen Lilleberg and Conor Geekie are out.",
+   "injuries": "Nikita Kucherov (upper body), Brandon Hagel and Pontus Holmberg (lower body) are out; Anthony Cirelli (lower body) is day-to-day.",
    "injuries_source": {
     "source": "Daily Faceoff",
     "url": "https://www.dailyfaceoff.com/teams/tampa-bay-lightning/line-combinations",
@@ -220,18 +218,18 @@
    }
   },
   "NJ": {
-   "checked": "2026-12-12T08:21:52-05:00",
+   "checked": "2026-12-15T14:25:00-05:00",
    "tonight": {
-    "gid": "20261212_NJ_BOS",
-    "text": "Connor Hellebuyck is the expected starter in goal.",
+    "gid": "20261215_NYR_NJ",
+    "text": "Connor Hellebuyck is expected to start in goal.",
     "source": "Daily Faceoff starting goalies",
     "url": "https://www.dailyfaceoff.com/starting-goalies",
-    "date": "2026-12-12"
+    "date": "2026-12-15"
    },
    "watch": [],
    "goalie": "Connor Hellebuyck",
    "goalie_status": "expected",
-   "injuries": "Jesper Bratt, Brett Pesce, Johnathan Kovacevic and Cody Glass are out; Evan Rodrigues is day-to-day.",
+   "injuries": "Cody Glass (lower body), Brett Pesce (neck) and Johnathan Kovacevic (ankle) are out.",
    "injuries_source": {
     "source": "Daily Faceoff",
     "url": "https://www.dailyfaceoff.com/teams/new-jersey-devils/line-combinations",
@@ -239,32 +237,31 @@
    }
   },
   "NYR": {
-   "checked": "2026-12-13T17:20:04-05:00",
+   "checked": "2026-12-15T14:25:00-05:00",
    "tonight": {
-    "gid": "20261213_CBJ_NYR",
-    "text": "Dylan Garand is confirmed in goal.",
+    "gid": "20261215_NYR_NJ",
+    "text": "Joonas Korpisalo is confirmed to start in goal.",
     "source": "Daily Faceoff starting goalies",
     "url": "https://www.dailyfaceoff.com/starting-goalies",
-    "date": "2026-12-13"
+    "date": "2026-12-15"
    },
    "watch": [],
-   "goalie": "Dylan Garand",
+   "goalie": "Joonas Korpisalo",
    "goalie_status": "confirmed",
-   "injuries": "Eeli Tolvanen, Pavel Dorofeyev, Aidan Thompson, Gabe Perreault, Alberts Smits, Oliver Bjorkstrand, Joseph Veleno and Adam Sykora are out on injured reserve."
+   "injuries": "Igor Shesterkin (knee), Pavel Dorofeyev, Gabe Perreault, Joseph Veleno, Eeli Tolvanen and Adam Sykora (all lower body), Aidan Thompson (undisclosed), Alberts Smits and Oliver Bjorkstrand (upper body) are out."
   },
   "WSH": {
-   "checked": "2026-12-12T14:21:17-05:00",
+   "checked": "2026-12-15T14:25:00-05:00",
    "tonight": {
-    "gid": "20261212_WSH_COL",
-    "text": "Logan Thompson is expected in goal (unconfirmed).",
+    "gid": "20261215_WSH_DAL",
+    "text": "Logan Thompson is expected to start in goal.",
     "source": "Daily Faceoff starting goalies",
     "url": "https://www.dailyfaceoff.com/starting-goalies",
-    "date": "2026-12-12"
+    "date": "2026-12-15"
    },
    "watch": [],
    "goalie": "Logan Thompson",
    "goalie_status": "expected",
-   "injuries": "Jakob Chychrun is out.",
    "injuries_source": {
     "source": "Daily Faceoff",
     "url": "https://www.dailyfaceoff.com/teams/washington-capitals/line-combinations",
@@ -291,73 +288,73 @@
    }
   },
   "BOS": {
-   "checked": "2026-12-13T12:19:53-05:00",
+   "checked": "2026-12-15T14:25:00-05:00",
    "tonight": {
-    "gid": "20261213_BOS_CAR",
-    "text": "Michael DiPietro is confirmed in goal; Boston played last night.",
+    "gid": "20261215_FLA_BOS",
+    "text": "Jeremy Swayman is confirmed to start in goal.",
     "source": "Daily Faceoff starting goalies",
     "url": "https://www.dailyfaceoff.com/starting-goalies",
-    "date": "2026-12-13"
+    "date": "2026-12-15"
    },
    "watch": [],
-   "goalie": "Michael DiPietro",
+   "goalie": "Jeremy Swayman",
    "goalie_status": "confirmed",
-   "injuries": "David Pastrnak (since Dec 9), Elias Lindholm and Nikita Zadorov are out."
+   "injuries": "Hampus Lindholm (upper body), Nikita Zadorov (forearm), David Pastrnak (lower body) and Elias Lindholm (wrist) are out."
   },
   "CAR": {
-   "checked": "2026-12-13T12:19:53-05:00",
+   "checked": "2026-12-15T14:25:00-05:00",
    "tonight": {
-    "gid": "20261213_BOS_CAR",
-    "text": "Pyotr Kochetkov is confirmed in goal; Nikolaj Ehlers is day-to-day.",
+    "gid": "20261215_CAR_CBJ",
+    "text": "Pyotr Kochetkov is expected to start in goal.",
     "source": "Daily Faceoff starting goalies",
     "url": "https://www.dailyfaceoff.com/starting-goalies",
-    "date": "2026-12-13"
+    "date": "2026-12-15"
    },
    "watch": [],
    "goalie": "Pyotr Kochetkov",
-   "goalie_status": "confirmed",
-   "injuries": "Nikolaj Ehlers is day-to-day."
+   "goalie_status": "expected",
+   "injuries": "None reported."
   },
   "CGY": {
-   "checked": "2026-12-11T18:05:34-05:00",
+   "checked": "2026-12-15T14:25:00-05:00",
    "tonight": {
-    "gid": "20261211_CGY_PHI",
-    "text": "Devin Cooley is confirmed in goal a night after Dustin Wolf played.",
-    "source": "Daily Faceoff / CBS Sports NHL injuries",
-    "url": "https://www.dailyfaceoff.com/starting-goalies",
-    "date": "2026-12-11"
-   },
-   "watch": [],
-   "goalie": "Devin Cooley",
-   "goalie_status": "confirmed",
-   "injuries": "Brennan Othmann, Jonathan Huberdeau and Kevin Bahl are out."
-  },
-  "FLA": {
-   "checked": "2026-12-14T15:22:10-05:00",
-   "tonight": {
-    "gid": "20261214_FLA_PHI",
-    "text": "Akira Schmid is confirmed in goal. Forward Matthew Tkachuk is out.",
+    "gid": "20261215_CGY_BUF",
+    "text": "Dustin Wolf is confirmed to start in goal.",
     "source": "Daily Faceoff starting goalies",
     "url": "https://www.dailyfaceoff.com/starting-goalies",
-    "date": "2026-12-14"
+    "date": "2026-12-15"
    },
-   "goalie": "Akira Schmid",
+   "watch": [],
+   "goalie": "Dustin Wolf",
    "goalie_status": "confirmed",
-   "injuries": "Matthew Tkachuk (upper body) is out; Jonah Gadjovich (neck) is on injured reserve.",
+   "injuries": "Brennan Othmann (upper body) and Kevin Bahl (Achilles) are out."
+  },
+  "FLA": {
+   "checked": "2026-12-15T14:25:00-05:00",
+   "tonight": {
+    "gid": "20261215_FLA_BOS",
+    "text": "Jacob Markstrom is confirmed to start in goal.",
+    "source": "Daily Faceoff starting goalies",
+    "url": "https://www.dailyfaceoff.com/starting-goalies",
+    "date": "2026-12-15"
+   },
+   "goalie": "Jacob Markstrom",
+   "goalie_status": "confirmed",
+   "injuries": "Matthew Tkachuk (upper body) is out; Jonah Gadjovich (neck) is out.",
    "watch": []
   },
   "MIN": {
-   "checked": "2026-12-12T11:46:20-05:00",
+   "checked": "2026-12-15T14:25:00-05:00",
    "tonight": {
-    "gid": "20261212_WPG_MIN",
-    "text": "Jesper Wallstedt is confirmed in goal.",
+    "gid": "20261215_TOR_MIN",
+    "text": "Jesper Wallstedt is confirmed to start in goal.",
     "source": "Daily Faceoff starting goalies",
     "url": "https://www.dailyfaceoff.com/starting-goalies",
-    "date": "2026-12-12"
+    "date": "2026-12-15"
    },
    "goalie": "Jesper Wallstedt",
    "goalie_status": "confirmed",
-   "injuries": "Olli Maatta and Yakov Trenin are out; Jonas Brodin and Nick Foligno are day-to-day.",
+   "injuries": "Kirill Kaprizov and Yakov Trenin (both lower body) are out.",
    "watch": [],
    "injuries_source": {
     "source": "Daily Faceoff",
@@ -380,17 +377,17 @@
    "injuries": "Porter Martone (illness) is out; goalie Dan Vladar and Nikita Grebenkin are on injured reserve."
   },
   "PIT": {
-   "checked": "2026-12-12T11:46:20-05:00",
+   "checked": "2026-12-15T14:25:00-05:00",
    "tonight": {
-    "gid": "20261212_PIT_TB",
-    "text": "Arturs Silovs is expected in goal.",
+    "gid": "20261215_TB_PIT",
+    "text": "Arturs Silovs is confirmed to start in goal.",
     "source": "Daily Faceoff starting goalies",
     "url": "https://www.dailyfaceoff.com/starting-goalies",
-    "date": "2026-12-12"
+    "date": "2026-12-15"
    },
    "goalie": "Arturs Silovs",
-   "goalie_status": "expected",
-   "injuries": "Ryan Graves, Egor Chinakhov and Elmer Soderblom are out; Trevor van Riemsdyk is day-to-day.",
+   "goalie_status": "confirmed",
+   "injuries": "Egor Chinakhov (lower body), Elmer Soderblom (upper body), Trevor van Riemsdyk (upper body) and Ryan Graves (knee) are out.",
    "watch": [],
    "injuries_source": {
     "source": "Daily Faceoff",
@@ -427,74 +424,73 @@
    "watch": []
   },
   "DET": {
-   "checked": "2026-12-12T17:20:11-05:00",
+   "checked": "2026-12-15T14:25:00-05:00",
    "tonight": {
-    "gid": "20261212_FLA_DET",
-    "text": "John Gibson is expected in goal (unconfirmed).",
+    "gid": "20261215_LA_DET",
+    "text": "Michal Postava is confirmed to start in goal.",
     "source": "Daily Faceoff starting goalies",
     "url": "https://www.dailyfaceoff.com/starting-goalies",
-    "date": "2026-12-12"
+    "date": "2026-12-15"
    },
    "watch": [],
-   "goalie": "John Gibson",
-   "goalie_status": "expected",
-   "injuries": "Sam Montembeault, Mason Appleton and Michael Rasmussen are out."
+   "goalie": "Michal Postava",
+   "goalie_status": "confirmed",
+   "injuries": "Goalies Sam Montembeault (lower body) and John Gibson (undisclosed) are out; Mason Appleton (undisclosed) and Michael Rasmussen (lower body) are out."
   },
   "DAL": {
-   "checked": "2026-12-12T14:21:17-05:00",
+   "checked": "2026-12-15T14:25:00-05:00",
    "tonight": {
-    "gid": "20261212_STL_DAL",
-    "text": "Jake Oettinger is confirmed in goal.",
+    "gid": "20261215_WSH_DAL",
+    "text": "Jake Oettinger is confirmed to start in goal.",
     "source": "Daily Faceoff starting goalies",
     "url": "https://www.dailyfaceoff.com/starting-goalies",
-    "date": "2026-12-12"
+    "date": "2026-12-15"
    },
    "watch": [],
    "goalie": "Jake Oettinger",
    "goalie_status": "confirmed",
-   "injuries": "Kyle Capobianco, Lian Bichsel, Matt Duchene and Radek Faksa are out."
+   "injuries": "Tyler Myers, Lian Bichsel, Radek Faksa (all lower body) and Matt Duchene (abdomen) are out."
   },
   "TOR": {
-   "checked": "2026-12-13T14:21:51-05:00",
+   "checked": "2026-12-15T14:25:00-05:00",
    "tonight": {
-    "gid": "20261213_ANA_TOR",
-    "text": "Sergei Bobrovsky is expected in goal (unconfirmed).",
+    "gid": "20261215_TOR_MIN",
+    "text": "Anthony Stolarz is confirmed to start in goal.",
     "source": "Daily Faceoff starting goalies",
     "url": "https://www.dailyfaceoff.com/starting-goalies",
-    "date": "2026-12-13"
+    "date": "2026-12-15"
    },
    "watch": [],
-   "goalie": "Sergei Bobrovsky",
-   "goalie_status": "expected",
-   "injuries": "Oliver Ekman-Larsson and Marshall Rifai are out on injured reserve."
+   "goalie": "Anthony Stolarz",
+   "goalie_status": "confirmed",
+   "injuries": "Marshall Rifai, Christopher Tanev (lower body), Miles Wood (undisclosed), William Villeneuve (knee), Cade Webber (elbow), Max Domi (back) and Elvis Merzlikins (shoulder) are out."
   },
   "LA": {
-   "checked": "2026-12-12T20:20:15-05:00",
+   "checked": "2026-12-15T14:25:00-05:00",
    "tonight": {
-    "gid": "20261212_VAN_LA",
-    "text": "Anton Forsberg is expected in goal (unconfirmed).",
+    "gid": "20261215_LA_DET",
+    "text": "Darcy Kuemper is expected to start in goal.",
     "source": "Daily Faceoff starting goalies",
     "url": "https://www.dailyfaceoff.com/starting-goalies",
-    "date": "2026-12-12"
+    "date": "2026-12-15"
    },
    "watch": [],
-   "goalie": "Anton Forsberg",
-   "goalie_status": "expected",
-   "injuries": "Quinton Byfield is day-to-day."
+   "goalie": "Darcy Kuemper",
+   "goalie_status": "expected"
   },
   "UTAH": {
-   "checked": "2026-12-14T15:22:10-05:00",
+   "checked": "2026-12-15T14:25:00-05:00",
    "tonight": {
-    "gid": "20261214_UTAH_COL",
-    "text": "Karel Vejmelka is expected in goal (unconfirmed).",
+    "gid": "20261215_NYI_UTAH",
+    "text": "Sebastian Cossa is expected to start in goal.",
     "source": "Daily Faceoff starting goalies",
     "url": "https://www.dailyfaceoff.com/starting-goalies",
-    "date": "2026-12-14"
+    "date": "2026-12-15"
    },
    "watch": [],
-   "goalie": "Karel Vejmelka",
+   "goalie": "Sebastian Cossa",
    "goalie_status": "expected",
-   "injuries": "Mikhail Sergachev, Michael Carcone and Maveric Lamoureux are on injured reserve."
+   "injuries": "Mikhail Sergachev (lower body), Michael Carcone (upper body) and Maveric Lamoureux (shoulder) are out."
   }
  },
  "games": {
@@ -840,6 +836,31 @@
     "text": "NHL.com projects Hildeby and Binnington to start; neither is confirmed.",
     "at": "2026-12-13T18:21:49-05:00"
    }
+  },
+  "20261215_CGY_BUF": {
+   "checked": "2026-12-15T14:25:00-05:00",
+   "verdict": "partly",
+   "why": "Buffalo played last night in overtime, which our line does not include and could explain part of the difference; both usual goalies are in line to start.",
+   "story": "Buffalo is on the second night of a back-to-back after a 4-3 overtime win at Ottawa, which our line does not include. Calgary's Dustin Wolf is confirmed in goal and Buffalo's Ukko-Pekka Luukkonen is expected. Neither team has a new key absence.",
+   "basis": "reported",
+   "numbers": {
+    "gap_left": 0.2
+   },
+   "sources": [
+    {
+     "source": "Daily Faceoff starting goalies",
+     "url": "https://www.dailyfaceoff.com/starting-goalies",
+     "date": "2026-12-15"
+    }
+   ],
+   "reasons": [
+    {
+     "text": "Buffalo played Ottawa last night; Wolf (confirmed) and Luukkonen (expected) are the usual starters.",
+     "source": "Daily Faceoff",
+     "url": "https://www.dailyfaceoff.com/starting-goalies",
+     "date": "2026-12-15"
+    }
+   ]
   }
  }
 }

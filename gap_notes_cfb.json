@@ -1,6 +1,6 @@
 {
  "sport": "cfb",
- "generated": "2026-12-15T09:32:48-05:00",
+ "generated": "2026-12-15T14:25:00-05:00",
  "teams": {
   "San José State": {
    "checked": "2026-11-26T09:42:42-05:00",
@@ -40,7 +40,7 @@
    "watch": []
   },
   "Delaware": {
-   "checked": "2026-11-25T09:48:54-05:00",
+   "checked": "2026-12-15T14:25:00-05:00",
    "watch": []
   },
   "Jacksonville State": {
@@ -1470,6 +1470,10 @@
      "date": "2026-12-02"
     }
    ]
+  },
+  "Miami (OH)": {
+   "checked": "2026-12-15T14:25:00-05:00",
+   "watch": []
   }
  },
  "games": {
@@ -3198,6 +3202,34 @@
      "date": "2026-12-14"
     }
    ]
+  },
+  "401874409": {
+   "checked": "2026-12-15T14:25:00-05:00",
+   "verdict": "partly",
+   "why": "The market flipped to Delaware after opening with Miami (OH) as the favorite, and coverage ties it to uncertainty at Miami's quarterback.",
+   "story": "The line opened with Miami (OH) as a small favorite and moved to Delaware before Dec. 10. One preview ties that to injuries to Miami's top three quarterbacks, with true freshman Drew Bellisari starting its last three games, and names no starter for the bowl. Delaware has quarterback Nick Minicucci healthy. Watch Miami's quarterback news before kickoff.",
+   "basis": "unclear",
+   "numbers": {
+    "gap_left": 5.0
+   },
+   "sources": [
+    {
+     "source": "VegasOdds Puerto Rico Bowl preview",
+     "url": "https://www.vegasodds.com/ncaaf/picks/puerto-rico-bowl/",
+     "date": "2026-12-10"
+    }
+   ],
+   "reasons": [
+    {
+     "text": "A bowl preview says the favorite flipped from Miami (OH) to Delaware because of uncertainty at Miami's quarterback after injuries to its top three; no starter was named.",
+     "source": "VegasOdds",
+     "url": "https://www.vegasodds.com/ncaaf/picks/puerto-rico-bowl/",
+     "date": "2026-12-10"
+    }
+   ],
+   "swings": {
+    "Miami (OH)": "The market moved from Miami (OH) as the favorite to Delaware, which a preview ties to Miami's unsettled quarterback spot; Bellisari started its last three games."
+   }
   }
  }
 }
