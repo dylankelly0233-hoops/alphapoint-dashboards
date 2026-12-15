@@ -1,6 +1,6 @@
 {
  "sport": "nhl",
- "generated": "2026-12-15T14:25:00-05:00",
+ "generated": "2026-12-15T16:21:00-05:00",
  "teams": {
   "NSH": {
    "checked": "2026-12-15T14:25:00-05:00",
@@ -92,7 +92,7 @@
    }
   },
   "WPG": {
-   "checked": "2026-12-15T14:25:00-05:00",
+   "checked": "2026-12-15T16:21:00-05:00",
    "tonight": {
     "gid": "20261215_WPG_STL",
     "text": "Stuart Skinner is expected to start in goal.",
@@ -106,8 +106,9 @@
    "injuries_source": {
     "source": "Daily Faceoff",
     "url": "https://www.dailyfaceoff.com/teams/winnipeg-jets/line-combinations",
-    "date": "2026-12-12"
-   }
+    "date": "2026-12-15"
+   },
+   "injuries": "Nick Bjugstad and Dylan DeMelo are on injured reserve; Alex Iafallo is day-to-day."
   },
   "ANA": {
    "checked": "2026-12-13T14:21:51-05:00",
@@ -251,7 +252,7 @@
    "injuries": "Igor Shesterkin (knee), Pavel Dorofeyev, Gabe Perreault, Joseph Veleno, Eeli Tolvanen and Adam Sykora (all lower body), Aidan Thompson (undisclosed), Alberts Smits and Oliver Bjorkstrand (upper body) are out."
   },
   "WSH": {
-   "checked": "2026-12-15T14:25:00-05:00",
+   "checked": "2026-12-15T16:21:00-05:00",
    "tonight": {
     "gid": "20261215_WSH_DAL",
     "text": "Logan Thompson is expected to start in goal.",
@@ -265,8 +266,9 @@
    "injuries_source": {
     "source": "Daily Faceoff",
     "url": "https://www.dailyfaceoff.com/teams/washington-capitals/line-combinations",
-    "date": "2026-12-07"
-   }
+    "date": "2026-12-14"
+   },
+   "injuries": "Jakob Chychrun is on injured reserve; Jordan Kyrou is out."
   },
   "VAN": {
    "checked": "2026-12-14T15:22:10-05:00",
@@ -466,7 +468,7 @@
    "injuries": "Marshall Rifai, Christopher Tanev (lower body), Miles Wood (undisclosed), William Villeneuve (knee), Cade Webber (elbow), Max Domi (back) and Elvis Merzlikins (shoulder) are out."
   },
   "LA": {
-   "checked": "2026-12-15T14:25:00-05:00",
+   "checked": "2026-12-15T16:21:00-05:00",
    "tonight": {
     "gid": "20261215_LA_DET",
     "text": "Darcy Kuemper is expected to start in goal.",
@@ -476,7 +478,13 @@
    },
    "watch": [],
    "goalie": "Darcy Kuemper",
-   "goalie_status": "expected"
+   "goalie_status": "expected",
+   "injuries": "None reported.",
+   "injuries_source": {
+    "source": "Daily Faceoff",
+    "url": "https://www.dailyfaceoff.com/teams/los-angeles-kings/line-combinations",
+    "date": "2026-12-15"
+   }
   },
   "UTAH": {
    "checked": "2026-12-15T14:25:00-05:00",

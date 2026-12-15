@@ -1,6 +1,6 @@
 {
  "sport": "cbb",
- "generated": "2026-12-15T10:45:00-05:00",
+ "generated": "2026-12-15T16:21:00-05:00",
  "teams": {
   "Dayton": {
    "checked": "2026-12-12T17:20:11-05:00",
@@ -206,7 +206,7 @@
   },
   "San Francisco": {
    "watch": [],
-   "checked": "2026-11-24T12:43:54-05:00"
+   "checked": "2026-12-15T16:21:00-05:00"
   },
   "Maryland Eastern Shore": {
    "watch": [],
@@ -920,7 +920,7 @@
    "checked": "2026-12-12T13:21:06-05:00"
   },
   "Texas State": {
-   "checked": "2026-12-13T15:19:39-05:00",
+   "checked": "2026-12-15T16:21:00-05:00",
    "watch": []
   },
   "Louisiana Tech": {
@@ -1268,6 +1268,10 @@
   "McNeese": {
    "checked": "2026-12-14T19:14:23-05:00",
    "watch": []
+  },
+  "Florida International": {
+   "watch": [],
+   "checked": "2026-12-15T16:21:00-05:00"
   }
  },
  "games": {
@@ -3779,6 +3783,37 @@
     "text": "Santa Clara's Sash Gavalyugov is still out, with no timetable.",
     "at": "2026-12-14T16:46:31-05:00"
    }
+  },
+  "401921069": {
+   "checked": "2026-12-15T16:21:00-05:00",
+   "verdict": "unexplained",
+   "why": "The injury reports show no new absence that explains the market's number for either team.",
+   "story": "Texas State guard Kaden Gumbs is questionable (may or may not play) with an undisclosed injury, and he sat out the last game. San Francisco has no injuries listed.",
+   "basis": "reported",
+   "numbers": {
+    "gap_left": 4.3
+   },
+   "sources": [
+    {
+     "source": "Boyd's Bets injury report",
+     "url": "https://www.boydsbets.com/ncaa-basketball-injuries/",
+     "date": "2026-12-15"
+    }
+   ],
+   "reasons": [
+    {
+     "text": "Texas State's Kaden Gumbs is the only player listed, as questionable; San Francisco's report is empty.",
+     "source": "Boyd's Bets injury report",
+     "url": "https://www.boydsbets.com/ncaa-basketball-injuries/",
+     "date": "2026-12-15"
+    }
+   ]
+  },
+  "401921758": {
+   "swings": {
+    "Florida International": "Nothing found: the market moved on Florida International without a clear reason; no injuries are listed for the Panthers."
+   },
+   "checked": "2026-12-15T16:21:00-05:00"
   }
  }
 }
