@@ -1,6 +1,6 @@
 {
  "sport": "nfl",
- "generated": "2026-12-15T00:35:00-05:00",
+ "generated": "2026-12-15T02:30:00-05:00",
  "teams": {
   "ATL": {
    "checked": "2026-12-13T12:16:25-05:00",
@@ -132,7 +132,7 @@
    ]
   },
   "HOU": {
-   "checked": "2026-12-13T12:16:25-05:00",
+   "checked": "2026-12-15T02:30:00-05:00",
    "watch": [
     {
      "direction": "too_high",
@@ -166,8 +166,16 @@
    ]
   },
   "JAX": {
-   "checked": "2026-12-14T17:36:19-05:00",
+   "checked": "2026-12-15T02:30:00-05:00",
    "watch": [
+    {
+     "direction": "too_high",
+     "since": "2026-12-14",
+     "text": "Quarterback Trevor Lawrence is in concussion protocol; if he can't play, backup Quinn Ewers starts at Houston.",
+     "source": "CBS Sports",
+     "url": "https://www.cbssports.com/nfl/news/jaguars-vs-steelers-live-updates-score-highlights/live/",
+     "date": "2026-12-14"
+    },
     {
      "direction": "too_high",
      "since": "2026-11-30",
@@ -1107,6 +1115,49 @@
      "date": "2026-12-13"
     }
    ]
+  },
+  "2026_15_JAX_HOU": {
+   "checked": "2026-12-15T02:30:00-05:00",
+   "verdict": "partly",
+   "why": "Jaguars quarterback Trevor Lawrence is in concussion protocol, and backup Quinn Ewers starts if he can't clear it. Part of the difference is still unexplained.",
+   "numbers": {
+    "gap_left": 2.5
+   },
+   "sources": [
+    {
+     "source": "CBS Sports",
+     "url": "https://www.cbssports.com/nfl/news/jaguars-vs-steelers-live-updates-score-highlights/live/",
+     "date": "2026-12-14"
+    },
+    {
+     "source": "SI Jaguar Report",
+     "url": "https://www.si.com/nfl/jaguars/onsi/trevor-lawrence-s-concussion-vs-steelers-puts-jacksonville-in-challenging-week-15-position",
+     "date": "2026-12-15"
+    }
+   ],
+   "reasons": [
+    {
+     "text": "Lawrence entered concussion protocol after Monday's 27-9 win over Pittsburgh; if he doesn't clear it, Quinn Ewers makes his first start since last season.",
+     "source": "CBS Sports",
+     "url": "https://www.cbssports.com/nfl/news/jaguars-vs-steelers-live-updates-score-highlights/live/",
+     "date": "2026-12-14"
+    },
+    {
+     "text": "Our Jaguars rating rose 1.0 point after that win, which was played with Lawrence, so it may be too high if he sits.",
+     "source": "CBS Sports",
+     "url": "https://www.cbssports.com/nfl/news/jaguars-vs-steelers-live-updates-score-highlights/live/",
+     "date": "2026-12-14"
+    }
+   ],
+   "basis": "team",
+   "story": "Jaguars quarterback Trevor Lawrence entered concussion protocol after Monday night's win, and whether he clears it is the key question. If he doesn't, backup Quinn Ewers starts, which hurts Jacksonville. Texans pass rusher Danielle Hunter is out with a hamstring injury, and Will Anderson Jr. (eye) is expected to play. Watch the practice reports this week.",
+   "update": {
+    "text": "Jaguars quarterback Trevor Lawrence entered concussion protocol after Monday's win.",
+    "at": "2026-12-15T02:30:00-05:00"
+   },
+   "swings": {
+    "JAX": "Our Jaguars rating rose 1.0 point after the 27-9 win over Pittsburgh, but quarterback Trevor Lawrence is now in concussion protocol, so that rise may not carry over if he sits."
+   }
   }
  }
 }
