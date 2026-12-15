@@ -1,6 +1,6 @@
 {
  "sport": "nba",
- "generated": "2026-12-14T15:22:15-05:00",
+ "generated": "2026-12-14T19:14:23-05:00",
  "teams": {
   "CLE": {
    "checked": "2026-12-12T14:21:17-05:00",
@@ -674,6 +674,91 @@
     }
    ],
    "checked": "2026-12-13T15:19:39-05:00"
+  },
+  "20261214_WSH_BOS": {
+   "checked": "2026-12-14T19:14:23-05:00",
+   "verdict": "explained",
+   "basis": "reported",
+   "why": "Boston is without Jayson Tatum (rest on the second night of a back-to-back) and Mitchell Robinson, which covers most of the difference.",
+   "story": "Celtics star Jayson Tatum is sitting for rest on the second night of a back-to-back, and center Mitchell Robinson is also out. Guard Payton Pritchard is out for personal reasons. Those absences make Boston weaker than our rating, which explains most of the difference.",
+   "numbers": {
+    "injury_pts": {
+     "Celtics": 3.6
+    },
+    "gap_left": 1.0
+   },
+   "sources": [
+    {
+     "source": "CBS Sports NBA injuries",
+     "url": "https://www.cbssports.com/nba/injuries/",
+     "date": "2026-12-14"
+    }
+   ],
+   "reasons": [
+    {
+     "text": "Tatum (rest) and Robinson (rest) are out for Monday; both are listed out through at least Dec 16.",
+     "source": "CBS Sports NBA injuries",
+     "url": "https://www.cbssports.com/nba/injuries/",
+     "date": "2026-12-14"
+    }
+   ]
+  },
+  "20261214_NO_LAL": {
+   "checked": "2026-12-14T19:14:23-05:00",
+   "verdict": "partly",
+   "basis": "reported",
+   "why": "Luka Doncic (calf) is out for a second straight game, which weakens the Lakers; part of the difference is still unexplained.",
+   "story": "Lakers star Luka Doncic is out with a calf contusion for a second straight game, and guard Bronny James is out ill. Pelicans guards Bennedict Mathurin (foot) and center Karlo Matkovic (Achilles) are also out. Doncic explains much of the difference, but not all of it.",
+   "numbers": {
+    "injury_pts": {
+     "Lakers": 2.6,
+     "Pelicans": 0.8
+    },
+    "gap_left": 1.1
+   },
+   "sources": [
+    {
+     "source": "CBS Sports NBA injuries",
+     "url": "https://www.cbssports.com/nba/injuries/",
+     "date": "2026-12-14"
+    }
+   ],
+   "reasons": [
+    {
+     "text": "Doncic is out through at least Dec 16; Mathurin and Matkovic are out for New Orleans.",
+     "source": "CBS Sports NBA injuries",
+     "url": "https://www.cbssports.com/nba/injuries/",
+     "date": "2026-12-14"
+    }
+   ]
+  },
+  "20261214_MIL_DAL": {
+   "checked": "2026-12-14T19:14:23-05:00",
+   "verdict": "unexplained",
+   "basis": "reported",
+   "why": "Kyrie Irving (thumb) is out for Dallas and Milwaukee is missing three rotation players, yet the news does not explain the market being lower on Dallas.",
+   "story": "Mavericks guard Kyrie Irving is out with a thumb injury. That hurts Dallas, but our line already moves the opposite way from the market. Bucks forwards Kyle Kuzma and Jaime Jaquez Jr. are out, and center Myles Turner remains out until at least Jan 12. Nothing found makes Dallas weaker enough to justify the market.",
+   "numbers": {
+    "injury_pts": {
+     "Bucks": 0.4
+    },
+    "gap_left": 3.0
+   },
+   "sources": [
+    {
+     "source": "CBS Sports NBA injuries",
+     "url": "https://www.cbssports.com/nba/injuries/",
+     "date": "2026-12-14"
+    }
+   ],
+   "reasons": [
+    {
+     "text": "Irving is out through at least Dec 16; Kuzma and Jaquez are out, Turner out until at least Jan 12.",
+     "source": "CBS Sports NBA injuries",
+     "url": "https://www.cbssports.com/nba/injuries/",
+     "date": "2026-12-14"
+    }
+   ]
   }
  }
 }
