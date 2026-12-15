@@ -1,6 +1,5 @@
-Date: 2026-12-14 17:36
+Date: 2026-12-15 10:45
 Status: pushed
-Week 14/15 (Monday night PIT @ JAX; Week 15 reports start Wednesday). Inputs built 2026-12-14 17:22 ET.
-Injury Wire: 36 items, 5 movers (Kraft, Mahomes, Miller/Sewell, MIA QB, Gardner), unchanged except PIT: CB Donte Kent (knee) added as out for Monday night.
-Research Assistant: full run, but searches returned little new (no Monday updates found for Kraft, Miller, Gardner, Bush, Willis); only PIT @ JAX re-checked and re-stamped, other notes keep their earlier stamps.
-  ! web search returned mostly old-season stories; re-check Wed/Thu after the Week 15 reports.
+Week 15; inputs built 2026-12-15 10:30 ET. Injury Wire: 23 teams; top movers: Mahomes hamstring (KC, uncertain), DeVito ribs/Maye out (NE), Lions tackles out and Gibbs hopeful (DET).
+Research Assistant: 32 teams with rating-watch checked; 16 games (catch-up run at 10:28 ET kept; filled Bears swing, Cowboys watch, NE-KC story update).
+Wire was a full refresh (old, week 14 label); notes were a re-check of the earlier run.

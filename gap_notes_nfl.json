@@ -1,6 +1,6 @@
 {
  "sport": "nfl",
- "generated": "2026-12-15T10:45:00-05:00",
+ "generated": "2026-12-15T10:36:44-05:00",
  "teams": {
   "ATL": {
    "checked": "2026-12-13T12:16:25-05:00",
@@ -403,6 +403,10 @@
      "date": "2026-12-11"
     }
    ]
+  },
+  "DAL": {
+   "checked": "2026-12-15T10:36:44-05:00",
+   "watch": []
   }
  },
  "games": {
@@ -864,10 +868,10 @@
    ]
   },
   "2026_15_NE_KC": {
-   "checked": "2026-12-14T15:22:10-05:00",
+   "checked": "2026-12-15T10:36:44-05:00",
    "verdict": "partly",
    "why": "Patriots star quarterback Drake Maye is out with a broken leg and backup Tommy DeVito starts, which hurts New England. Part of the difference is still unexplained.",
-   "story": "Patriots quarterback Drake Maye (broken leg) is out, so backup Tommy DeVito is expected to start, which hurts New England. Chiefs quarterback Patrick Mahomes tweaked his left hamstring Sunday and says he will be ready, so his status is the thing to watch. The game is Monday, Dec. 21.",
+   "story": "Patriots quarterback Drake Maye (broken leg) is out. Backup Tommy DeVito has rib pain but says he is all clear and coach Mike Vrabel expects him to play, which would hurt New England; Behren Morton is next. Chiefs quarterback Patrick Mahomes (left hamstring) expects to play Monday, Dec. 21, so Thursday's practice is the thing to watch.",
    "basis": "reported",
    "numbers": {
     "gap_left": 1.5
@@ -880,8 +884,8 @@
     }
    ],
    "update": {
-    "text": "Chiefs quarterback Patrick Mahomes tweaked his hamstring Sunday and expects to play.",
-    "at": "2026-12-14T10:37:16-05:00"
+    "text": "Patriots quarterback Tommy DeVito says his rib injury is no problem and expects to play.",
+    "at": "2026-12-15T10:36:44-05:00"
    },
    "swings": {
     "KC": "Our Chiefs rating fell 1.0 point after Sunday's 30-20 loss at Cincinnati, while the market still has them as a big favorite over a Patriots team starting backup Tommy DeVito; Mahomes says his hamstring tweak is minor (KCTV5, Dec. 14)."
@@ -1087,9 +1091,11 @@
   },
   "2026_15_CHI_BUF": {
    "swings": {
-    "CHI": "Our line went from 4.8 points below the market on Chicago to level with it; our rating fell 0.5 after the Dec 13 win at Miami, and nothing found explains the market's move."
+    "CHI": "Our Bears rating dipped 0.4 points after the 29-23 win at Miami, and linebacker Devin Bush Jr. left that game with a knee injury (Sports Illustrated, Dec. 14)."
    },
-   "checked": "2026-12-14T01:30:00-05:00"
+   "checked": "2026-12-15T10:36:44-05:00",
+   "story": "Bears linebacker Devin Bush Jr. was carted off with a knee injury Sunday, which hurts Chicago's defense. Bears tight end Colston Loveland (sprained MCL) is expected out about four games. Bills pass rusher Gregory Rousseau (knee) missed Sunday's game, so check his status this week.",
+   "basis": "reported"
   },
   "2026_15_SF_LAC": {
    "checked": "2026-12-14T15:22:10-05:00",

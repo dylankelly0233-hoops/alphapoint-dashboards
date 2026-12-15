@@ -1,48 +1,48 @@
 {
  "sport": "nfl",
- "week": 14,
- "generated": "2026-12-14T17:36:19-05:00",
+ "week": 15,
+ "generated": "2026-12-15T10:36:26-05:00",
  "movers": [
+  {
+   "team": "KC",
+   "tag": "QB",
+   "text": "QB Patrick Mahomes (left hamstring) says he expects to play Monday vs. New England; some outlets list him questionable. Thursday's practice participation is the next signal.",
+   "source": "NBC Sports",
+   "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-14/mahomes-hamstring-expects-to-play-vs-patriots",
+   "date": "2026-12-14",
+   "qb_status": "uncertain"
+  },
+  {
+   "team": "NE",
+   "tag": "QB",
+   "text": "QB Drake Maye (fractured fibula) is out. Backup Tommy DeVito (ribs) was in doubt but says he is all clear and coach Mike Vrabel expects him to play; Behren Morton is next.",
+   "source": "Patriots Pulpit",
+   "url": "https://www.patspulpit.com/new-england-patriots-injuries/147397/tommy-devito-injury-latest-update-on-patriots-vs-chiefs",
+   "date": "2026-12-14",
+   "qb_status": "uncertain"
+  },
+  {
+   "team": "DET",
+   "tag": "CLUSTER",
+   "text": "RT Blake Miller (knee) is out at least six weeks; LT Penei Sewell is on injured reserve and Devin Cochran is likely out too, so Larry Borom starts at left tackle vs. Minnesota.",
+   "source": "ClickOnDetroit",
+   "url": "https://www.clickondetroit.com/sports/2026/12/14/what-detroit-lions-hc-dan-campbell-said-about-blake-miller-sione-vaki-injuries-ahead-of-vikings-game/",
+   "date": "2026-12-14"
+  },
+  {
+   "team": "DET",
+   "tag": "RETURNING",
+   "text": "RB Jahmyr Gibbs (ankle) missed the Titans game; the Lions are hopeful he plays vs. Minnesota. RB Sione Vaki is back in concussion protocol. Practice reports this week will settle it.",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/detroit-lions-hopeful-jahmyr-gibbs-135227497.html",
+   "date": "2026-12-15"
+  },
   {
    "team": "GB",
    "tag": "KEY",
    "text": "TE Tucker Kraft was carted off with a left knee injury Sunday night; Matt LaFleur says it is not an ACL tear or 'long term', but a source says he could miss the rest of the season.",
    "source": "CBS Sports",
    "url": "https://www.cbssports.com/fantasy/football/news/packers-tucker-kraft-avoids-serious-knee-injury/",
-   "date": "2026-12-14"
-  },
-  {
-   "team": "KC",
-   "tag": "QB",
-   "text": "QB Patrick Mahomes tweaked his left hamstring on a scramble in the loss at Cincinnati and says he expects to be ready for Week 15 (Monday, Dec. 21).",
-   "source": "Washington Post",
-   "url": "https://www.kctv5.com/2026/12/14/chiefs-mahomes-has-3-turnovers-deals-with-hamstring-injury-30-20-loss/",
-   "date": "2026-12-14",
-   "qb_status": "uncertain"
-  },
-  {
-   "team": "DET",
-   "tag": "KEY",
-   "text": "RT Blake Miller (knee) left early Sunday and was downgraded to out, with more tests Monday; LT Penei Sewell (knee) is on IR. RB Jahmyr Gibbs (ankle) returned to practice Friday.",
-   "source": "SI Lions On SI",
-   "url": "https://www.si.com/nfl/lions/onsi/lions-injury-updates-blake-miller-sione-vaki",
-   "date": "2026-12-14"
-  },
-  {
-   "team": "MIA",
-   "tag": "QB",
-   "text": "QB Malik Willis (groin) was not activated from injured reserve by Saturday's deadline, so Kyle McCord starts for a fifth time vs. Chicago. RB Ollie Gordon II and T Austin Jackson are doubtful.",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/articles/malik-willis-injury-kyle-mccord-211655686.html",
-   "date": "2026-12-12",
-   "qb_status": "settled"
-  },
-  {
-   "team": "IND",
-   "tag": "KEY",
-   "text": "CB Sauce Gardner (neck) left the win at Philadelphia and was ruled out for the game; his status for Tennessee is not yet known.",
-   "source": "NBC Sports",
-   "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-13/gardners-injury-woes-continue-with-neck-issue",
    "date": "2026-12-14"
   }
  ],
@@ -56,24 +56,6 @@
     "url": "https://www.clevelandbrowns.com/news/deshaun-watson-to-undergo-season-ending-surgery-to-repair-fracture-and-lateral-ligaments",
     "date": "2026-11-30",
     "qb_status": "new_starter"
-   }
-  ],
-  "PIT": [
-   {
-    "team": "PIT",
-    "tag": "KEY",
-    "text": "Monday night: LB Jack Sawyer (knee), CB Brandin Echols (quad) and CB Donte Kent (knee) are out; RB Rico Dowdle (concussion/illness) is questionable. Mason Rudolph starts at QB.",
-    "source": "Yahoo Sports Steelers final report",
-    "url": "https://sports.yahoo.com/nfl/articles/steelers-rule-3-players-1-121805796.html",
-    "date": "2026-12-14"
-   },
-   {
-    "team": "PIT",
-    "tag": "KEY",
-    "text": "S DeShon Elliott is going back on IR and needs another surgery on the same knee, likely ending his season, per ESPN's Brooke Pryor.",
-    "source": "Behind the Steel Curtain",
-    "url": "https://behindthesteelcurtain.com/pittsburgh-steelers-news/178923/steelers-safety-deshon-elliott-going-back-on-ir",
-    "date": "2026-12-02"
    }
   ],
   "SF": [
@@ -111,39 +93,11 @@
    {
     "team": "NE",
     "tag": "QB",
-    "text": "QB Drake Maye (fractured fibula) is out on Thursday's official report; Tommy DeVito (chest) practiced fully and is expected to start.",
-    "source": "NFL injury report",
-    "url": "https://www.nfl.com/injuries/",
-    "date": "2026-12-10",
-    "qb_status": "settled"
-   }
-  ],
-  "HOU": [
-   {
-    "team": "HOU",
-    "tag": "KEY",
-    "text": "DE Will Anderson Jr. (eye) returned to practice Wednesday and is expected to play; DE Danielle Hunter (hamstring, out three games) did not practice.",
-    "source": "Heavy (KPRC report)",
-    "url": "https://heavy.com/sports/nfl/houston-texans/anderson-practice-injury-update-roster-steelers/",
-    "date": "2026-12-02"
-   },
-   {
-    "team": "HOU",
-    "tag": "CLUSTER",
-    "text": "Front seven: LB Azeez Al-Shaair is on IR and DE Chris Braswell is out for the season; G Keylan Rutledge (neck) was out in Week 12.",
-    "source": "NFL injury report",
-    "url": "https://www.nfl.com/injuries/",
-    "date": "2026-11-30"
-   }
-  ],
-  "JAX": [
-   {
-    "team": "JAX",
-    "tag": "KEY",
-    "text": "Monday night: WR Parker Washington (shoulder) is out and RB Bhayshul Tuten (foot) is questionable; TE Brenton Strange and OL Wyatt Milum cleared concussion protocol. LT Walker Little is out for the season.",
-    "source": "Steelers.com injury report",
-    "url": "https://www.steelers.com/news/week-14-injury-report-jaguars",
-    "date": "2026-12-14"
+    "text": "QB Drake Maye (fractured fibula) is out. Backup Tommy DeVito (ribs) was in doubt but says he is all clear and coach Mike Vrabel expects him to play; Behren Morton is next.",
+    "source": "Patriots Pulpit",
+    "url": "https://www.patspulpit.com/new-england-patriots-injuries/147397/tommy-devito-injury-latest-update-on-patriots-vs-chiefs",
+    "date": "2026-12-14",
+    "qb_status": "uncertain"
    }
   ],
   "WAS": [
@@ -163,14 +117,6 @@
     "source": "Commanders injury report",
     "url": "https://www.commanders.com/news/commanders-vs-texans-week-14-injury-report",
     "date": "2026-12-10"
-   },
-   {
-    "team": "WAS",
-    "tag": "KEY",
-    "text": "WRs Luke McCaffrey (neck) and Antonio Williams (knee) and CB Amik Robertson are inactive vs. Tennessee; WR Terry McLaurin is on IR.",
-    "source": "Yahoo Sports Week 13 inactives",
-    "url": "https://sports.yahoo.com/nfl/live/nfl-scores-news-live-updates-week-13-schedule-inactives-highlights-stats-where-to-watch-140614037.html",
-    "date": "2026-12-06"
    }
   ],
   "GB": [
@@ -181,23 +127,15 @@
     "source": "CBS Sports",
     "url": "https://www.cbssports.com/fantasy/football/news/packers-tucker-kraft-avoids-serious-knee-injury/",
     "date": "2026-12-14"
-   },
-   {
-    "team": "GB",
-    "tag": "KEY",
-    "text": "RG Aaron Banks left the win over New Orleans with an elbow injury; Matt LaFleur says it is short-term. G Kevin Zeitler, T Mekhi Becton and CB Benjamin St-Juste were inactive Sunday.",
-    "source": "Yahoo Sports",
-    "url": "https://sports.yahoo.com/nfl/articles/bills-vs-packers-injury-buffalo-124004267.html",
-    "date": "2026-12-07"
    }
   ],
   "KC": [
    {
     "team": "KC",
     "tag": "QB",
-    "text": "QB Patrick Mahomes tweaked his left hamstring on a scramble in the loss at Cincinnati and says he expects to be ready for Week 15 (Monday, Dec. 21).",
-    "source": "Washington Post",
-    "url": "https://www.kctv5.com/2026/12/14/chiefs-mahomes-has-3-turnovers-deals-with-hamstring-injury-30-20-loss/",
+    "text": "QB Patrick Mahomes (left hamstring) says he expects to play Monday vs. New England; some outlets list him questionable. Thursday's practice participation is the next signal.",
+    "source": "NBC Sports",
+    "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-14/mahomes-hamstring-expects-to-play-vs-patriots",
     "date": "2026-12-14",
     "qb_status": "uncertain"
    }
@@ -229,14 +167,6 @@
    }
   ],
   "PHI": [
-   {
-    "team": "PHI",
-    "tag": "KEY",
-    "text": "TE Dallas Goedert (shoulder) is out for Arizona and week-to-week, per NBC Sports Philadelphia; RB Saquon Barkley (stinger) was back at practice Wednesday.",
-    "source": "NBC Sports Philadelphia",
-    "url": "https://nbcsportsphiladelphia.com/nfl/philadelphia-eagles/eagles-injury-update-dallas-goedert-out-week-13-cardinals/771352",
-    "date": "2026-12-02"
-   },
    {
     "team": "PHI",
     "tag": "CLUSTER",
@@ -318,11 +248,19 @@
   "DET": [
    {
     "team": "DET",
-    "tag": "KEY",
-    "text": "RT Blake Miller (knee) left early Sunday and was downgraded to out, with more tests Monday; LT Penei Sewell (knee) is on IR. RB Jahmyr Gibbs (ankle) returned to practice Friday.",
-    "source": "SI Lions On SI",
-    "url": "https://www.si.com/nfl/lions/onsi/lions-injury-updates-blake-miller-sione-vaki",
+    "tag": "CLUSTER",
+    "text": "RT Blake Miller (knee) is out at least six weeks; LT Penei Sewell is on injured reserve and Devin Cochran is likely out too, so Larry Borom starts at left tackle vs. Minnesota.",
+    "source": "ClickOnDetroit",
+    "url": "https://www.clickondetroit.com/sports/2026/12/14/what-detroit-lions-hc-dan-campbell-said-about-blake-miller-sione-vaki-injuries-ahead-of-vikings-game/",
     "date": "2026-12-14"
+   },
+   {
+    "team": "DET",
+    "tag": "RETURNING",
+    "text": "RB Jahmyr Gibbs (ankle) missed the Titans game; the Lions are hopeful he plays vs. Minnesota. RB Sione Vaki is back in concussion protocol. Practice reports this week will settle it.",
+    "source": "Yahoo Sports",
+    "url": "https://sports.yahoo.com/nfl/articles/detroit-lions-hopeful-jahmyr-gibbs-135227497.html",
+    "date": "2026-12-15"
    },
    {
     "team": "DET",
@@ -342,14 +280,6 @@
     "url": "https://www.nfl.com/injuries/",
     "date": "2026-12-10",
     "qb_status": "new_starter"
-   },
-   {
-    "team": "ATL",
-    "tag": "KEY",
-    "text": "QB Michael Penix Jr. (back) is active and not on the inactive list vs. Detroit; Jahan Dotson and DB Billy Bowman Jr. are inactive.",
-    "source": "CBS Sports Week 13 inactives",
-    "url": "https://www.cbssports.com/nfl/news/nfl-week-13-inactives-injury-tracker-latest-news-updates/live/",
-    "date": "2026-12-06"
    }
   ],
   "BUF": [
@@ -382,16 +312,6 @@
     "date": "2026-12-14"
    }
   ],
-  "LV": [
-   {
-    "team": "LV",
-    "tag": "KEY",
-    "text": "Edge rusher Maxx Crosby (back soreness) missed Wednesday's practice; Klint Kubiak expected him back Thursday. TE Brock Bowers (ankle) was limited and is expected to play vs. the Chargers.",
-    "source": "Yahoo Sports",
-    "url": "https://sports.yahoo.com/nfl/articles/raiders-week-14-injury-report-001423133.html",
-    "date": "2026-12-09"
-   }
-  ],
   "CHI": [
    {
     "team": "CHI",
@@ -406,10 +326,10 @@
    {
     "team": "IND",
     "tag": "KEY",
-    "text": "CB Sauce Gardner (neck) left the win at Philadelphia and was ruled out for the game; his status for Tennessee is not yet known.",
+    "text": "CB Sauce Gardner (neck) left the win at Philadelphia; ESPN and Reuters report the neck injury ends his season.",
     "source": "NBC Sports",
     "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-13/gardners-injury-woes-continue-with-neck-issue",
-    "date": "2026-12-14"
+    "date": "2026-12-15"
    }
   ]
  }
