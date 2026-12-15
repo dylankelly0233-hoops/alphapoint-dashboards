@@ -1,6 +1,6 @@
 {
  "sport": "cbb",
- "generated": "2026-12-15T16:46:37-05:00",
+ "generated": "2026-12-15T17:20:49-05:00",
  "teams": {
   "Dayton": {
    "checked": "2026-12-12T17:20:11-05:00",
@@ -30,12 +30,20 @@
      "source": "The Daily Northwestern",
      "url": "https://dailynorthwestern.com/2026/11/17/sports/mens-basketball-northwestern-falls-to-columbia-75-53-in-second-straight-loss/",
      "date": "2026-11-17"
+    },
+    {
+     "direction": "too_high",
+     "since": "2026-11-30",
+     "text": "Guard Jayden Hodge is listed out with an undisclosed injury, after three straight double-digit losses.",
+     "source": "Covers",
+     "url": "https://www.covers.com/sport/basketball/ncaab/injuries",
+     "date": "2026-12-15"
     }
    ],
-   "checked": "2026-12-12T15:19:56-05:00"
+   "checked": "2026-12-15T17:20:49-05:00"
   },
   "North Carolina": {
-   "checked": "2026-12-15T10:45:00-05:00",
+   "checked": "2026-12-15T17:20:49-05:00",
    "watch": [
     {
      "direction": "too_high",
@@ -876,7 +884,7 @@
      "date": "2026-12-13"
     }
    ],
-   "checked": "2026-12-15T10:45:00-05:00"
+   "checked": "2026-12-15T17:20:49-05:00"
   },
   "Rutgers": {
    "checked": "2026-12-12T15:19:56-05:00",
@@ -1281,6 +1289,10 @@
   "Florida International": {
    "watch": [],
    "checked": "2026-12-15T16:21:00-05:00"
+  },
+  "Mercyhurst": {
+   "watch": [],
+   "checked": "2026-12-15T17:20:49-05:00"
   }
  },
  "games": {
@@ -3732,7 +3744,7 @@
    }
   },
   "401912713": {
-   "checked": "2026-12-14T15:22:10-05:00",
+   "checked": "2026-12-15T17:20:49-05:00",
    "story": "NC State center Kyle Evans is out with a rib injury, according to coach Justin Gainey, which hurts the Wolfpack up front. North Carolina guard Neo Avdalas is still out with a broken wrist since Nov. 13, with no return date from coach Michael Malone.",
    "basis": "reported",
    "update": {
@@ -3823,6 +3835,43 @@
     "Florida International": "Nothing found: the market moved on Florida International without a clear reason; no injuries are listed for the Panthers."
    },
    "checked": "2026-12-15T16:21:00-05:00"
+  },
+  "401919834": {
+   "checked": "2026-12-15T17:20:49-05:00",
+   "verdict": "partly",
+   "why": "Northwestern has lost three straight by double digits and is thin up front without Ryan Soulis and Luke McEldon, which could explain part of the difference.",
+   "story": "Northwestern has lost three straight: 73-82 to Wisconsin, 57-91 at BYU and 74-90 at Michigan. It is thin up front without forward Ryan Soulis (out for the season with a foot injury) and forward Luke McEldon (out). Covers also lists guard Jayden Hodge out with an undisclosed injury. Mercyhurst lost 51-91 at Syracuse, then beat Mount Aloysius 87-51.",
+   "basis": "reported",
+   "numbers": {
+    "gap_left": 3.5
+   },
+   "sources": [
+    {
+     "source": "Covers injury report",
+     "url": "https://www.covers.com/sport/basketball/ncaab/injuries",
+     "date": "2026-12-15"
+    },
+    {
+     "source": "The Daily Northwestern",
+     "url": "https://dailynorthwestern.com/2026/11/17/sports/mens-basketball-northwestern-falls-to-columbia-75-53-in-second-straight-loss/",
+     "date": "2026-11-17"
+    }
+   ],
+   "reasons": [
+    {
+     "text": "Northwestern forward Ryan Soulis is out for the season and forward Luke McEldon is out, which thins the frontcourt.",
+     "source": "The Daily Northwestern",
+     "url": "https://dailynorthwestern.com/2026/11/17/sports/mens-basketball-northwestern-falls-to-columbia-75-53-in-second-straight-loss/",
+     "date": "2026-11-17"
+    }
+   ],
+   "swings": {
+    "Northwestern": "The market is lower on Northwestern than before the 57-91 loss at BYU and 74-90 loss at Michigan; Soulis and McEldon are still out and guard Jayden Hodge is listed out."
+   },
+   "update": {
+    "text": "Covers lists Northwestern guard Jayden Hodge out with an undisclosed injury.",
+    "at": "2026-12-15T17:20:49-05:00"
+   }
   }
  }
 }

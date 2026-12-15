@@ -1,6 +1,6 @@
 {
  "sport": "cfb",
- "generated": "2026-12-15T16:21:00-05:00",
+ "generated": "2026-12-15T17:20:49-05:00",
  "teams": {
   "San José State": {
    "checked": "2026-11-26T09:42:42-05:00",
@@ -662,8 +662,17 @@
    "watch": []
   },
   "Toledo": {
-   "checked": "2026-12-05T10:20:14-05:00",
-   "watch": []
+   "checked": "2026-12-15T17:20:49-05:00",
+   "watch": [
+    {
+     "direction": "too_high",
+     "since": "2026-12-05",
+     "text": "Running back CJ Miller (1,021 rushing yards) hurt his leg in the MAC title game and is questionable for the Cure Bowl; backup Connor Walendzak would take most carries.",
+     "source": "Rotowire",
+     "url": "https://www.rotowire.com/cfootball/headlines/cj-miller-injury-suffers-leg-injury-saturday-242718",
+     "date": "2026-12-05"
+    }
+   ]
   },
   "UNLV": {
    "checked": "2026-11-25T09:47:29-05:00",
@@ -1248,7 +1257,7 @@
    "watch": []
   },
   "Georgia Southern": {
-   "checked": "2026-12-04T18:50:00-05:00",
+   "checked": "2026-12-15T17:20:49-05:00",
    "watch": [
     {
      "direction": "too_high",
@@ -3229,6 +3238,43 @@
    ],
    "swings": {
     "Miami (OH)": "The market moved from Miami (OH) as the favorite to Delaware, which a preview ties to Miami's unsettled quarterback spot; Bellisari started its last three games."
+   }
+  },
+  "401874410": {
+   "checked": "2026-12-15T17:20:49-05:00",
+   "verdict": "unexplained",
+   "why": "Toledo's running back CJ Miller is questionable, but that points our way, so the news doesn't show why the market is lower on Georgia Southern.",
+   "story": "Toledo running back CJ Miller hurt his leg in the MAC title game and is listed as questionable for the Cure Bowl, which would hurt the Rockets. Georgia Southern receiver Jeremiah Ware broke his collarbone on Nov. 21 and was out for the Sun Belt title game, so he is the thing to watch for the Eagles. One report says neither team has opt-outs.",
+   "basis": "reported",
+   "numbers": {
+    "gap_left": 4.5
+   },
+   "sources": [
+    {
+     "source": "Rotowire",
+     "url": "https://www.rotowire.com/cfootball/headlines/cj-miller-injury-suffers-leg-injury-saturday-242718",
+     "date": "2026-12-05"
+    },
+    {
+     "source": "Toledo Athletics",
+     "url": "https://news.utoledo.edu/index.php/12_07_2026/champions-rockets-win-mac-title-head-to-staffdna-cure-bowl-on-dec-22",
+     "date": "2026-12-07"
+    }
+   ],
+   "reasons": [
+    {
+     "text": "Toledo running back CJ Miller left the Dec. 5 MAC title game with a leg injury and is questionable for the bowl; that hurts Toledo, the opposite of what the market is doing.",
+     "source": "Rotowire",
+     "url": "https://www.rotowire.com/cfootball/headlines/cj-miller-injury-suffers-leg-injury-saturday-242718",
+     "date": "2026-12-05"
+    }
+   ],
+   "swings": {
+    "Toledo": "Toledo won the MAC title 17-16 on Dec. 5 but lost running back CJ Miller to a leg injury in that game; nothing found explains why the market moved toward Toledo since."
+   },
+   "update": {
+    "text": "Toledo running back CJ Miller is questionable for the Cure Bowl.",
+    "at": "2026-12-15T17:20:49-05:00"
    }
   }
  }

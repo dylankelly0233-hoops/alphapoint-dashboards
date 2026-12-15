@@ -1,6 +1,6 @@
 {
  "sport": "nhl",
- "generated": "2026-12-15T16:21:00-05:00",
+ "generated": "2026-12-15T17:20:49-05:00",
  "teams": {
   "NSH": {
    "checked": "2026-12-15T14:25:00-05:00",
@@ -125,18 +125,18 @@
    "injuries": "Troy Terry and Tim Washe are out."
   },
   "BUF": {
-   "checked": "2026-12-15T14:25:00-05:00",
+   "checked": "2026-12-15T17:20:49-05:00",
    "tonight": {
     "gid": "20261215_CGY_BUF",
-    "text": "Ukko-Pekka Luukkonen is expected to start in goal.",
+    "text": "Ukko-Pekka Luukkonen is likely to start in goal; Buffalo is on the second night of a back-to-back.",
     "source": "Daily Faceoff starting goalies",
-    "url": "https://www.dailyfaceoff.com/starting-goalies",
+    "url": "https://www.dailyfaceoff.com/starting-goalies/2026-12-15",
     "date": "2026-12-15"
    },
    "goalie": "Ukko-Pekka Luukkonen",
    "goalie_status": "expected",
    "watch": [],
-   "injuries": "Noah Ostlund, Matt Grzelcyk and Mattias Samuelsson (all lower body) are out."
+   "injuries": "Noah Ostlund (since Nov. 27), Matt Grzelcyk (since Oct. 13) and Mattias Samuelsson (since Dec. 6) are out."
   },
   "SEA": {
    "checked": "2026-12-15T14:25:00-05:00",
@@ -318,18 +318,19 @@
    "injuries": "None reported."
   },
   "CGY": {
-   "checked": "2026-12-15T14:25:00-05:00",
+   "checked": "2026-12-15T17:20:49-05:00",
    "tonight": {
     "gid": "20261215_CGY_BUF",
-    "text": "Dustin Wolf is confirmed to start in goal.",
+    "text": "Dustin Wolf is confirmed to start in goal; Jonathan Huberdeau returns for his first game of the season.",
     "source": "Daily Faceoff starting goalies",
-    "url": "https://www.dailyfaceoff.com/starting-goalies",
+    "url": "https://www.dailyfaceoff.com/starting-goalies/2026-12-15",
     "date": "2026-12-15"
    },
    "watch": [],
    "goalie": "Dustin Wolf",
    "goalie_status": "confirmed",
-   "injuries": "Brennan Othmann (upper body) and Kevin Bahl (Achilles) are out."
+   "injuries": "Brennan Othmann (upper body) and Kevin Bahl (Achilles) are out.",
+   "new": "Jonathan Huberdeau makes his season debut after hip surgery."
   },
   "FLA": {
    "checked": "2026-12-15T14:25:00-05:00",
@@ -846,29 +847,44 @@
    }
   },
   "20261215_CGY_BUF": {
-   "checked": "2026-12-15T14:25:00-05:00",
+   "checked": "2026-12-15T17:20:49-05:00",
    "verdict": "partly",
-   "why": "Buffalo played last night in overtime, which our line does not include and could explain part of the difference; both usual goalies are in line to start.",
-   "story": "Buffalo is on the second night of a back-to-back after a 4-3 overtime win at Ottawa, which our line does not include. Calgary's Dustin Wolf is confirmed in goal and Buffalo's Ukko-Pekka Luukkonen is expected. Neither team has a new key absence.",
+   "why": "Buffalo played last night in overtime, which our line does not include, and Calgary's Jonathan Huberdeau returns tonight; both could explain part of the difference.",
+   "story": "Buffalo is on the second night of a back-to-back after a 4-3 overtime win at Ottawa, which our line does not include. Calgary forward Jonathan Huberdeau makes his season debut after hip surgery, which helps the Flames. Calgary's Dustin Wolf is confirmed in goal and Buffalo's Ukko-Pekka Luukkonen is likely.",
    "basis": "reported",
    "numbers": {
     "gap_left": 0.2
    },
    "sources": [
     {
+     "source": "NHL.com",
+     "url": "https://www.nhl.com/news/calgary-flames-jonathan-huberdeau-playing-status-update-december-15-2026",
+     "date": "2026-12-15"
+    },
+    {
      "source": "Daily Faceoff starting goalies",
-     "url": "https://www.dailyfaceoff.com/starting-goalies",
+     "url": "https://www.dailyfaceoff.com/starting-goalies/2026-12-15",
      "date": "2026-12-15"
     }
    ],
    "reasons": [
     {
-     "text": "Buffalo played Ottawa last night; Wolf (confirmed) and Luukkonen (expected) are the usual starters.",
+     "text": "Buffalo played Ottawa last night; Wolf is confirmed and Luukkonen is likely, the usual starters.",
      "source": "Daily Faceoff",
-     "url": "https://www.dailyfaceoff.com/starting-goalies",
+     "url": "https://www.dailyfaceoff.com/starting-goalies/2026-12-15",
+     "date": "2026-12-15"
+    },
+    {
+     "text": "Flames forward Jonathan Huberdeau returns tonight, his first game this season, after hip resurfacing surgery.",
+     "source": "NHL.com",
+     "url": "https://www.nhl.com/news/calgary-flames-jonathan-huberdeau-playing-status-update-december-15-2026",
      "date": "2026-12-15"
     }
-   ]
+   ],
+   "update": {
+    "text": "Flames forward Jonathan Huberdeau makes his season debut tonight after hip surgery.",
+    "at": "2026-12-15T17:20:49-05:00"
+   }
   }
  }
 }
