@@ -242,9 +242,9 @@ GUIDE_STEPS = [
      "the weather on outdoor football games (wind of 15+ mph hurts passing and scoring), and any situational tags.",
      'Matchup panel · Injury Wire · Weather row · tags'),
     ('Check for luck',
-     "Value Metrics compare each team's record with what its play supports. An Unlucky team has won fewer games than it "
-     "should, so the market may still be pricing its record; a Lucky team has been winning more than it should. Click a "
-     "team name for its rating trend and results against the spread.",
+     "Value Metrics compare each team's record with what its play supports. An Unlucky team has won fewer games than its play "
+     "supports; a Lucky team has won more. The line largely prices luck in already, but it tells you how good a team "
+     "really has been so far. Click a team name for its rating trend and results against the spread.",
      'Value Metrics · Luck · team pages'),
     ("Decide what you still don't know",
      "If the edge holds up after these checks, it is worth your own deeper read and shopping for the best number. If "
