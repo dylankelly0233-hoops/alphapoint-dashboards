@@ -1,6 +1,6 @@
 {
  "sport": "cfb",
- "generated": "2026-12-15T06:20:06-05:00",
+ "generated": "2026-12-15T09:32:48-05:00",
  "teams": {
   "San José State": {
    "checked": "2026-11-26T09:42:42-05:00",
@@ -52,7 +52,7 @@
    "watch": []
   },
   "Boise State": {
-   "checked": "2026-12-12T16:21:18-05:00",
+   "checked": "2026-12-15T09:32:48-05:00",
    "watch": []
   },
   "Hawai'i": {
@@ -73,7 +73,7 @@
    "watch": []
   },
   "Texas Tech": {
-   "checked": "2026-12-04T18:50:00-05:00",
+   "checked": "2026-12-15T09:32:48-05:00",
    "watch": [
     {
      "direction": "too_high",
@@ -107,7 +107,7 @@
    ]
   },
   "South Alabama": {
-   "checked": "2026-12-12T09:37:06-05:00",
+   "checked": "2026-12-15T09:32:48-05:00",
    "watch": [
     {
      "direction": "too_low",
@@ -121,7 +121,7 @@
    "verified_numbers": []
   },
   "App State": {
-   "checked": "2026-12-14T17:20:15-05:00",
+   "checked": "2026-12-15T09:32:48-05:00",
    "watch": []
   },
   "Ball State": {
@@ -163,7 +163,7 @@
    ]
   },
   "Middle Tennessee": {
-   "checked": "2026-12-14T17:20:15-05:00",
+   "checked": "2026-12-15T09:32:48-05:00",
    "watch": [
     {
      "direction": "too_high",
@@ -218,7 +218,7 @@
    "watch": []
   },
   "Alabama": {
-   "checked": "2026-12-12T09:37:06-05:00",
+   "checked": "2026-12-15T09:32:48-05:00",
    "watch": [
     {
      "direction": "too_high",
@@ -260,7 +260,7 @@
    "watch": []
   },
   "Florida Atlantic": {
-   "checked": "2026-12-12T09:37:06-05:00",
+   "checked": "2026-12-15T09:32:48-05:00",
    "watch": [
     {
      "direction": "unclear",
@@ -341,8 +341,17 @@
    "watch": []
   },
   "Iowa": {
-   "checked": "2026-11-26T09:41:56-05:00",
-   "watch": []
+   "checked": "2026-12-15T09:32:48-05:00",
+   "watch": [
+    {
+     "direction": "too_high",
+     "since": "2026-12-14",
+     "text": "Running back Kamari Moulton is out for the season and safety Tyler Brown will not be available, so Iowa is a bit weaker than its results.",
+     "source": "Yahoo Sports",
+     "url": "https://sports.yahoo.com/college-football/articles/iowa-football-updates-injury-front-001036298.html",
+     "date": "2026-12-14"
+    }
+   ]
   },
   "James Madison": {
    "checked": "2026-11-25T09:47:48-05:00",
@@ -353,18 +362,15 @@
    "watch": []
   },
   "Miami": {
-   "checked": "2026-12-05T10:20:14-05:00",
+   "checked": "2026-12-15T09:32:48-05:00",
    "watch": [
     {
      "direction": "too_low",
-     "since": "2026-11-08",
-     "text": "WR Malachi Toney missed Miami's last four games after ankle surgery and was cleared; Rotowire lists him probable on the ACC report (sources conflict), so our rating likely understates Miami if he plays.",
-     "source": "Rotowire",
-     "url": "https://www.rotowire.com/cfootball/headlines/malachi-toney-injury-officially-listed-as-probable-242591",
-     "date": "2026-12-03",
-     "verified_numbers": [
-      "four"
-     ]
+     "since": "2026-12-14",
+     "text": "Tight end Luka Gilbert, out all regular season, is a full go for Texas Tech, so Miami is a bit stronger than its results.",
+     "source": "Yahoo Sports",
+     "url": "https://sports.yahoo.com/college-football/articles/miami-hurricanes-luka-gilbert-full-213327949.html",
+     "date": "2026-12-14"
     }
    ]
   },
@@ -499,15 +505,15 @@
    "watch": []
   },
   "Tennessee": {
-   "checked": "2026-11-26T09:41:56-05:00",
+   "checked": "2026-12-15T09:32:48-05:00",
    "watch": [
     {
      "direction": "too_high",
-     "since": "2026-11-19",
-     "text": "WR Mike Matthews (knee) is out for the season; RB DeSean Bishop (left the LSU game) 'looked good' Nov. 23 and Heupel will decide through the week.",
-     "source": "Knoxville News Sentinel (Yahoo)",
-     "url": "https://sports.yahoo.com/articles/josh-heupel-updates-desean-bishop-174120578.html",
-     "date": "2026-11-23"
+     "since": "2026-11-30",
+     "text": "Backup quarterback Faizon Brandon is out after knee surgery, and starter George MacIntyre says his knee feels much better; 12 Tennessee players are out for the season.",
+     "source": "Heavy",
+     "url": "https://heavy.com/sports/college-football/tennessee-volunteers/george-macintyre-drops-huge-knee-injury-update-ahead-of-tennessees-cfp-clash-with-iowa/",
+     "date": "2026-12-15"
     }
    ]
   },
@@ -619,7 +625,7 @@
    ]
   },
   "UConn": {
-   "checked": "2026-12-12T09:37:06-05:00",
+   "checked": "2026-12-15T09:32:48-05:00",
    "watch": []
   },
   "New Mexico": {
@@ -681,15 +687,15 @@
    ]
   },
   "Tulsa": {
-   "checked": "2026-12-15T06:20:06-05:00",
+   "checked": "2026-12-15T09:32:48-05:00",
    "watch": [
     {
      "direction": "too_high",
      "since": "2026-12-07",
-     "text": "Starting quarterback Baylor Hayes is out for the bowl and entering the transfer portal, so Dexter Williams is expected to start; our rating was built with Hayes, so it likely overstates Tulsa.",
-     "source": "RotoWire",
-     "url": "https://www.rotowire.com/cfootball/headlines/baylor-hayes-news-wont-play-in-bowl-game-242772",
-     "date": "2026-12-07"
+     "text": "Starting quarterback Baylor Hayes is out for the bowl and entering the transfer portal, so Dexter Williams II starts; our rating was built with Hayes, so it likely overstates Tulsa.",
+     "source": "Sports Betting Dime bowl tracker",
+     "url": "https://www.sportsbettingdime.com/news/college-football/2026-bowl-opt-out-tracker-players-injuries/",
+     "date": "2026-12-15"
     }
    ]
   },
@@ -723,7 +729,7 @@
    ]
   },
   "Texas": {
-   "checked": "2026-12-12T16:21:18-05:00",
+   "checked": "2026-12-15T09:32:48-05:00",
    "watch": [
     {
      "direction": "too_high",
@@ -736,10 +742,10 @@
     {
      "direction": "too_high",
      "since": "2026-12-05",
-     "text": "Right guard Brandon Baker left the Georgia game with a lower-leg injury but practiced Thursday, working at right tackle; the offensive line is being reshuffled for Boise State.",
-     "source": "Dallas Sports Journal",
-     "url": "https://dallassportsjournal.com/texas-offensive-line-brandon-baker-cole-hutson-boise-state/",
-     "date": "2026-12-11"
+     "text": "Left tackle Trevor Goosby and safety Kobe Black are out; running back Hollywood Smothers could return but is not cleared.",
+     "source": "Sports Betting Dime bowl tracker",
+     "url": "https://www.sportsbettingdime.com/news/college-football/2026-bowl-opt-out-tracker-players-injuries/",
+     "date": "2026-12-15"
     }
    ]
   },
@@ -923,7 +929,7 @@
    "watch": []
   },
   "Indiana": {
-   "checked": "2026-12-12T09:37:06-05:00",
+   "checked": "2026-12-15T09:32:48-05:00",
    "watch": [
     {
      "direction": "too_low",
@@ -949,11 +955,11 @@
     },
     {
      "direction": "too_high",
-     "since": "2026-11-21",
-     "text": "G Joe Brunner is out for the year (knee), per coach Curt Cignetti.",
-     "source": "The Bloomingtonian",
-     "url": "https://bloomingtonian.com/2026/11/23/cignetti-leaves-quarterback-decision-open-as-indiana-prepares-for-purdue/",
-     "date": "2026-11-23"
+     "since": "2026-12-14",
+     "text": "Offensive linemen Bray Lynch (out for the year) and Joe Brunner are out for BYU, and cornerback A.J. Harris is doubtful, so Indiana is weaker than its results.",
+     "source": "Hoosier Huddle",
+     "url": "https://hoosierhuddle.com/2026/12/14/cignetti-announces-bray-lynch-out-for-the-year-aj-harris-doubtful-to-be-back/",
+     "date": "2026-12-14"
     }
    ]
   },
@@ -1057,18 +1063,15 @@
    "watch": []
   },
   "Kennesaw State": {
-   "checked": "2026-12-15T06:20:06-05:00",
+   "checked": "2026-12-15T09:32:48-05:00",
    "watch": [
     {
      "direction": "unclear",
      "since": "2026-11-07",
-     "text": "Landon Varnes started Kennesaw State's last three games while Rickie Collins was out; Collins is questionable for the bowl, so the quarterback is not settled.",
-     "source": "The Game Haus",
-     "url": "https://thegamehaus.com/college-football/2026-is4s-salute-to-veterans-bowl-preview/2026/12/08/",
-     "date": "2026-12-08",
-     "verified_numbers": [
-      "three"
-     ]
+     "text": "Landon Varnes, 4-0 as a starter, has played in place of Rickie Collins, who missed the last three games; no new status for Collins is reported.",
+     "source": "Yahoo Sports",
+     "url": "https://sports.yahoo.com/college-football/articles/2026-salute-veterans-bowl-preview-120000948.html",
+     "date": "2026-12-15"
     }
    ]
   },
@@ -1241,7 +1244,7 @@
    "watch": []
   },
   "Buffalo": {
-   "checked": "2026-12-12T09:37:06-05:00",
+   "checked": "2026-12-15T09:32:48-05:00",
    "watch": []
   },
   "Georgia Southern": {
@@ -1365,7 +1368,7 @@
    ]
   },
   "BYU": {
-   "checked": "2026-12-12T09:37:06-05:00",
+   "checked": "2026-12-15T09:32:48-05:00",
    "watch": [
     {
      "direction": "too_low",
@@ -1378,7 +1381,7 @@
    ]
   },
   "Cincinnati": {
-   "checked": "2026-12-12T09:37:06-05:00",
+   "checked": "2026-12-15T09:32:48-05:00",
    "watch": [
     {
      "direction": "unclear",
@@ -1391,15 +1394,15 @@
    ]
   },
   "North Texas": {
-   "checked": "2026-12-12T09:37:06-05:00",
+   "checked": "2026-12-15T09:32:48-05:00",
    "watch": [
     {
      "direction": "too_high",
      "since": "2026-11-14",
-     "text": "Quarterback Tayven Jackson (broken collarbone, hurt Nov. 14) missed the last three games; his bowl status is unconfirmed, so we may be too high on North Texas if he sits.",
-     "source": "ESPN",
-     "url": "https://www.espn.com/college-football/story/_/id/50628522/emergency-qb-james-tyre-propels-north-texas-american-title-game",
-     "date": "2026-12-06",
+     "text": "Quarterback Tayven Jackson (broken collarbone, hurt Nov. 14) missed three games and is a game-time decision, so we may be too high on North Texas if he sits.",
+     "source": "The Sports Leader",
+     "url": "https://www.thesportsleader.com/2026/12/14/north-texas-buffalo-hope-to-move-past-brutal-losses-in-frisco-football-classic/",
+     "date": "2026-12-14",
      "verified_numbers": [
       "three"
      ]
@@ -1423,11 +1426,11 @@
    "watch": []
   },
   "Texas State": {
-   "checked": "2026-12-14T15:22:10-05:00",
+   "checked": "2026-12-15T09:32:48-05:00",
    "watch": []
   },
   "Fresno State": {
-   "checked": "2026-12-12T09:37:06-05:00",
+   "checked": "2026-12-15T09:32:48-05:00",
    "watch": [
     {
      "direction": "unclear",
@@ -1456,7 +1459,7 @@
    ]
   },
   "Western Michigan": {
-   "checked": "2026-12-14T15:22:10-05:00",
+   "checked": "2026-12-15T09:32:48-05:00",
    "watch": [
     {
      "direction": "too_high",
@@ -2895,73 +2898,77 @@
    }
   },
   "401874403": {
-   "checked": "2026-12-13T22:21:31-05:00",
+   "checked": "2026-12-15T09:32:48-05:00",
    "verdict": "partly",
-   "why": "Tulsa's starting quarterback, Baylor Hayes, is leaving for the transfer portal and will skip the bowl game, which hurts the Golden Hurricane.",
+   "why": "Tulsa's starting quarterback Baylor Hayes is out and backup Dexter Williams II starts, which hurts the Golden Hurricane. Part of the difference is still unexplained.",
    "numbers": {
     "gap_left": 2.0
    },
    "sources": [
     {
-     "source": "RotoWire",
-     "url": "https://www.rotowire.com/cfootball/headlines/baylor-hayes-news-wont-play-in-bowl-game-242772",
-     "date": "2026-12-07"
+     "source": "Yahoo Sports",
+     "url": "https://sports.yahoo.com/college-football/articles/2026-salute-veterans-bowl-preview-120000948.html",
+     "date": "2026-12-15"
     },
     {
-     "source": "NewsOn6",
-     "url": "https://www.newson6.com/university-of-tulsa/tulsa-kennesaw-state-salute-to-veterans-bowl-2026-kickoff-time-how-to-watch",
-     "date": "2026-12-08"
+     "source": "Sports Betting Dime bowl tracker",
+     "url": "https://www.sportsbettingdime.com/news/college-football/2026-bowl-opt-out-tracker-players-injuries/",
+     "date": "2026-12-15"
     }
    ],
    "reasons": [
     {
-     "text": "Hayes will not play in the bowl, and Dexter Williams is likely to start in his place, so Tulsa is weaker than the team that earned our rating.",
-     "source": "RotoWire",
-     "url": "https://www.rotowire.com/cfootball/headlines/baylor-hayes-news-wont-play-in-bowl-game-242772",
-     "date": "2026-12-07"
+     "text": "Hayes is out for the bowl and Williams II starts, so Tulsa is weaker than the team that earned our rating.",
+     "source": "Sports Betting Dime bowl tracker",
+     "url": "https://www.sportsbettingdime.com/news/college-football/2026-bowl-opt-out-tracker-players-injuries/",
+     "date": "2026-12-15"
     }
    ],
    "swings": {
     "Tulsa": "Our line moved toward Tulsa since its last game, but Hayes, its starting quarterback, is now out for the bowl, so that jump looks too high.",
-    "Kennesaw State": "Our line moved against Kennesaw State since its last game because Landon Varnes has started at quarterback for three straight wins while Rickie Collins (questionable, may or may not play) is hurt."
+    "Kennesaw State": "Our line moved against Kennesaw State because Landon Varnes has started its recent wins in place of Rickie Collins; no new status for Collins is reported."
    },
-   "story": "Tulsa quarterback Baylor Hayes is out for the bowl and entering the transfer portal, so Dexter Williams is expected to start. That hurts Tulsa. Kennesaw State's Rickie Collins is questionable (may or may not play); Landon Varnes has been starting. Watch who starts at quarterback for each team.",
+   "story": "Tulsa quarterback Baylor Hayes is out for the bowl and entering the transfer portal, so seventh-year senior Dexter Williams II starts. That hurts Tulsa. Kennesaw State quarterback Landon Varnes, 4-0 as a starter this year, is expected to play, with no new injuries reported.",
    "basis": "reported",
    "update": {
-    "text": "Kennesaw State's Rickie Collins is listed questionable for the bowl.",
-    "at": "2026-12-10T09:36:58-05:00"
+    "text": "Tulsa's coach confirmed quarterback Baylor Hayes is out; Dexter Williams II starts.",
+    "at": "2026-12-15T09:32:48-05:00"
    }
   },
   "401874404": {
-   "checked": "2026-12-12T09:37:06-05:00",
+   "checked": "2026-12-15T09:32:48-05:00",
    "verdict": "unexplained",
-   "basis": "unclear",
+   "basis": "reported",
    "why": "North Texas quarterback Tayven Jackson has been out with a broken collarbone and his bowl status is unconfirmed, which could explain part of the difference. Part of the difference is still unexplained.",
-   "story": "North Texas quarterback Tayven Jackson, who broke his collarbone Nov. 14, missed the last three games, and his bowl status is not confirmed. If he sits, James Tyre starts again, which would hurt North Texas. No opt-outs have been reported for either team yet.",
+   "story": "North Texas quarterback Tayven Jackson, who broke his collarbone Nov. 14, missed three games and is a game-time decision for tonight. If he sits, James Tyre starts again, which would hurt North Texas. Buffalo running back Messiah Burch is questionable (ankle) and center Nino Francavilla is out.",
    "numbers": {
     "gap_left": 2.0
    },
    "sources": [
     {
-     "source": "ESPN",
-     "url": "https://www.espn.com/college-football/story/_/id/50628522/emergency-qb-james-tyre-propels-north-texas-american-title-game",
-     "date": "2026-12-06"
+     "source": "The Sports Leader",
+     "url": "https://www.thesportsleader.com/2026/12/14/north-texas-buffalo-hope-to-move-past-brutal-losses-in-frisco-football-classic/",
+     "date": "2026-12-14"
     }
    ],
    "reasons": [
     {
-     "text": "Quarterback Tayven Jackson (broken collarbone) missed the last three games and his bowl status is unconfirmed; if he sits, North Texas is weaker than our line assumes.",
-     "source": "ESPN",
-     "url": "https://www.espn.com/college-football/story/_/id/50628522/emergency-qb-james-tyre-propels-north-texas-american-title-game",
-     "date": "2026-12-06"
+     "text": "Quarterback Tayven Jackson (broken collarbone) is a game-time decision after missing three games; if he sits, North Texas is weaker than our line assumes.",
+     "source": "The Sports Leader",
+     "url": "https://www.thesportsleader.com/2026/12/14/north-texas-buffalo-hope-to-move-past-brutal-losses-in-frisco-football-classic/",
+     "date": "2026-12-14"
     }
-   ]
+   ],
+   "update": {
+    "text": "North Texas quarterback Tayven Jackson is a game-time decision for tonight.",
+    "at": "2026-12-15T09:32:48-05:00"
+   }
   },
   "401932016": {
-   "checked": "2026-12-12T09:37:06-05:00",
+   "checked": "2026-12-15T09:32:48-05:00",
    "verdict": "partly",
    "why": "South Alabama's starting quarterback Bishop Davenport is back, which helps the Jaguars, and Fresno State is in a coaching shake-up. Part of the difference is still unexplained.",
-   "story": "South Alabama quarterback Bishop Davenport has started the last three games after missing time earlier, so the Jaguars may be better than their results suggest. Fresno State lost its last game 38-10 and is moving on from its offensive coordinator. Check that neither team loses players to opt-outs or the transfer portal before the San Juan Bowl.",
+   "story": "South Alabama quarterback Bishop Davenport has started the last three games after missing time earlier, so the Jaguars may be better than their results suggest. Fresno State lost its last game 38-10 and let its offensive coordinator go. No opt-outs are confirmed for either team yet.",
    "basis": "reported",
    "numbers": {
     "gap_left": 3.0
@@ -2971,6 +2978,11 @@
      "source": "ABC News (AP)",
      "url": "https://abcnews.com/Sports/wireStory/san-juan-bowl-pits-fresno-state-south-alabama-138723025",
      "date": "2026-12-06"
+    },
+    {
+     "source": "Sports Betting Dime bowl tracker",
+     "url": "https://www.sportsbettingdime.com/news/college-football/2026-bowl-opt-out-tracker-players-injuries/",
+     "date": "2026-12-15"
     }
    ],
    "reasons": [
@@ -3001,10 +3013,10 @@
    "story": "Army co-captain and defensive back Stephen Nnadozie is out with a right-leg injury suffered against Rice, which hurts Army. No quarterback injuries are reported for either team. Final availability comes with game-day reports."
   },
   "401874406": {
-   "checked": "2026-12-12T09:37:06-05:00",
+   "checked": "2026-12-15T09:32:48-05:00",
    "verdict": "partly",
    "why": "Alabama is missing receiver Ryan Coleman-Williams and has lost its offensive coordinator, which hurts the Crimson Tide. Part of the difference is still unexplained.",
-   "story": "Alabama wide receiver Ryan Coleman-Williams is not expected to play and is preparing for the NFL draft. Offensive coordinator Ryan Grubb has left, and tight end Josh Ford is out for the season. That hurts Alabama. Cincinnati has an interim coach, and wide receiver Malachi Henry is out for the season.",
+   "story": "Alabama wide receiver Ryan Coleman-Williams is not expected to play and is preparing for the NFL draft. Offensive coordinator Ryan Grubb has left, and tight end Josh Ford is out for the season. That hurts Alabama. Cincinnati has interim coach Nic Cardwell, and wide receiver Malachi Henry is out for the season.",
    "basis": "reported",
    "numbers": {
     "gap_left": 9.0
@@ -3045,35 +3057,48 @@
    }
   },
   "401874295": {
-   "checked": "2026-12-12T09:37:06-05:00",
+   "checked": "2026-12-15T09:32:48-05:00",
    "swings": {
     "Indiana": "Nothing found: no new Indiana injury report was posted yet, though Indiana's offensive line has been reshuffled by injuries, per SI on Dec. 10."
+   },
+   "story": "Indiana offensive linemen Bray Lynch (out for the year) and Joe Brunner (knee) are out against BYU, and cornerback A.J. Harris is doubtful, coach Curt Cignetti said Monday. That hurts Indiana. BYU has no confirmed absences, and quarterback Bear Bachmeier is healthy.",
+   "basis": "team",
+   "sources": [
+    {
+     "source": "Hoosier Huddle",
+     "url": "https://hoosierhuddle.com/2026/12/14/cignetti-announces-bray-lynch-out-for-the-year-aj-harris-doubtful-to-be-back/",
+     "date": "2026-12-14"
+    }
+   ],
+   "update": {
+    "text": "Indiana's Cignetti ruled out linemen Bray Lynch and Joe Brunner and called A.J. Harris doubtful.",
+    "at": "2026-12-15T09:32:48-05:00"
    }
   },
   "401874405": {
-   "checked": "2026-12-12T09:37:06-05:00",
+   "checked": "2026-12-15T09:32:48-05:00",
    "story": "Florida Atlantic plays the bowl with interim head coach Brett Dewhurst after Zach Kittley left for UTSA. No injuries or opt-outs are confirmed for either team yet.",
    "basis": "reported"
   },
   "401874297": {
-   "checked": "2026-12-12T16:21:18-05:00",
+   "checked": "2026-12-15T09:32:48-05:00",
    "verdict": "partly",
    "basis": "reported",
    "why": "Texas lost to Georgia and has injuries on its offensive line and pass rush, but that does not explain why the market still makes Texas such a big favorite. Part of the difference is still unexplained.",
-   "story": "Texas is nursing injuries to edge rusher Colin Simmons (sprained ankle) and its offensive line, which is being reshuffled after right guard Brandon Baker left the Georgia loss. Boise State has no notable injury news. Check the Texas lineup before kickoff.",
+   "story": "Texas left tackle Trevor Goosby and safety Kobe Black are out, and running back Hollywood Smothers could return but has no official clearance. That is a mixed picture for Texas. Boise State has no confirmed absences. Check the Texas lineup before kickoff.",
    "numbers": {
     "gap_left": 2.5
    },
    "sources": [
     {
-     "source": "Dallas Sports Journal",
-     "url": "https://dallassportsjournal.com/texas-offensive-line-brandon-baker-cole-hutson-boise-state/",
-     "date": "2026-12-11"
+     "source": "Sports Betting Dime bowl tracker",
+     "url": "https://www.sportsbettingdime.com/news/college-football/2026-bowl-opt-out-tracker-players-injuries/",
+     "date": "2026-12-15"
     },
     {
-     "source": "Wisevoter",
-     "url": "https://wisevoter.com/world/us/tx/austin/2026/12/09/texas-rests-injured-players-boise-state",
-     "date": "2026-12-09"
+     "source": "Yahoo Sports",
+     "url": "https://sports.yahoo.com/college-football/articles/texas-receives-encouraging-injury-ahead-060500700.html",
+     "date": "2026-12-12"
     }
    ],
    "reasons": [
@@ -3087,7 +3112,7 @@
    "returning": []
   },
   "401874408": {
-   "checked": "2026-12-14T15:22:10-05:00",
+   "checked": "2026-12-15T09:32:48-05:00",
    "verdict": "partly",
    "why": "Western Michigan head coach Lance Taylor left for Maryland, so offensive coordinator Walt Bell coaches the bowl, which hurts the Broncos. Part of the difference is still unexplained.",
    "story": "Western Michigan head coach Lance Taylor took the Maryland job on Dec. 2, so offensive coordinator Walt Bell is the interim coach for the Dec. 21 bowl, which hurts the Broncos. No opt-outs, injuries or transfers are listed yet for either team, and that is the thing to watch before kickoff.",
@@ -3117,7 +3142,7 @@
    ]
   },
   "401874407": {
-   "checked": "2026-12-14T17:20:15-05:00",
+   "checked": "2026-12-15T09:32:48-05:00",
    "verdict": "partly",
    "basis": "reported",
    "why": "Middle Tennessee's starting quarterback Roman Gagliano is skipping the bowl for the transfer portal, which hurts the Blue Raiders. Part of the difference is still unexplained.",
@@ -3141,6 +3166,35 @@
      "text": "Middle Tennessee quarterback Roman Gagliano announced he is entering the transfer portal and will not play against App State on Dec. 21.",
      "source": "Rutherford Source",
      "url": "https://rutherfordsource.com/roman-gagliano-enters-transfer-portal-before-myrtle-beach-bowl/",
+     "date": "2026-12-14"
+    }
+   ]
+  },
+  "401874296": {
+   "checked": "2026-12-15T09:32:48-05:00",
+   "story": "Tennessee quarterback George MacIntyre says his knee feels much better after the break and is expected to start; backup Faizon Brandon is out after knee surgery. Iowa running back Kamari Moulton is out for the season and safety Tyler Brown will not be available, which hurts Iowa.",
+   "basis": "team",
+   "sources": [
+    {
+     "source": "Heavy",
+     "url": "https://heavy.com/sports/college-football/tennessee-volunteers/george-macintyre-drops-huge-knee-injury-update-ahead-of-tennessees-cfp-clash-with-iowa/",
+     "date": "2026-12-15"
+    },
+    {
+     "source": "Yahoo Sports",
+     "url": "https://sports.yahoo.com/college-football/articles/iowa-football-updates-injury-front-001036298.html",
+     "date": "2026-12-14"
+    }
+   ]
+  },
+  "401874298": {
+   "checked": "2026-12-15T09:32:48-05:00",
+   "story": "Miami tight end Luka Gilbert, who missed the whole regular season, is a full go for the playoff game, coach Mario Cristobal said Monday, which helps Miami. Texas Tech has no confirmed absences yet, and no opt-outs are reported.",
+   "basis": "team",
+   "sources": [
+    {
+     "source": "Yahoo Sports",
+     "url": "https://sports.yahoo.com/college-football/articles/miami-hurricanes-luka-gilbert-full-213327949.html",
      "date": "2026-12-14"
     }
    ]

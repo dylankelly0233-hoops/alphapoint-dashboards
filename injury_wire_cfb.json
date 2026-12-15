@@ -1,51 +1,51 @@
 {
  "sport": "cfb",
  "week": 15,
- "generated": "2026-12-14T09:31:49-05:00",
+ "generated": "2026-12-15T09:32:48-05:00",
  "movers": [
-  {
-   "team": "Tennessee",
-   "tag": "QB",
-   "qb_status": "new_starter",
-   "text": "Quarterback Faizon Brandon is out for the season with a knee injury and will have surgery, so he misses the playoff. George MacIntyre, who has started games this year, is the expected starter.",
-   "source": "ESPN",
-   "url": "https://www.espn.com/college-football/story/_/id/50645372/sources-vols-qb-brandon-season-ending-knee-surgery",
-   "date": "2026-11-30"
-  },
   {
    "team": "Tulsa",
    "tag": "QB",
    "qb_status": "new_starter",
-   "text": "Quarterback Baylor Hayes is out for the bowl and entering the transfer portal; Dexter Williams is expected to start for Tulsa.",
-   "source": "RotoWire",
-   "url": "https://www.rotowire.com/cfootball/headlines/baylor-hayes-news-wont-play-in-bowl-game-242772",
-   "date": "2026-12-07"
+   "text": "Quarterback Baylor Hayes is out for the bowl and entering the transfer portal, per coach Tre Lamb; Dexter Williams II is the starter.",
+   "source": "Sports Betting Dime bowl tracker",
+   "url": "https://www.sportsbettingdime.com/news/college-football/2026-bowl-opt-out-tracker-players-injuries/",
+   "date": "2026-12-15"
   },
   {
    "team": "North Texas",
    "tag": "QB",
    "qb_status": "uncertain",
-   "text": "Quarterback Tayven Jackson (broken collarbone, hurt Nov. 14) missed the last three games; his bowl status is unconfirmed. James Tyre started in his place.",
-   "source": "ESPN",
-   "url": "https://www.espn.com/college-football/story/_/id/50628522/emergency-qb-james-tyre-propels-north-texas-american-title-game",
-   "date": "2026-12-06"
+   "text": "Quarterback Tayven Jackson (broken collarbone, hurt Nov. 14) is a game-time decision after missing three games; James Tyre started in his place.",
+   "source": "The Sports Leader",
+   "url": "https://www.thesportsleader.com/2026/12/14/north-texas-buffalo-hope-to-move-past-brutal-losses-in-frisco-football-classic/",
+   "date": "2026-12-14"
   },
   {
-   "team": "Kennesaw State",
+   "team": "Tennessee",
    "tag": "QB",
-   "qb_status": "uncertain",
-   "text": "Quarterback Rickie Collins is questionable for the bowl; Landon Varnes has started Kennesaw State's recent games in his place.",
-   "source": "The Game Haus",
-   "url": "https://thegamehaus.com/college-football/2026-is4s-salute-to-veterans-bowl-preview/2026/12/08/",
-   "date": "2026-12-08"
+   "qb_status": "settled",
+   "text": "Quarterback Faizon Brandon is out for the playoff after knee surgery; George MacIntyre, who has started the last games, says his own knee feels much better and is expected to start.",
+   "source": "Heavy",
+   "url": "https://heavy.com/sports/college-football/tennessee-volunteers/george-macintyre-drops-huge-knee-injury-update-ahead-of-tennessees-cfp-clash-with-iowa/",
+   "date": "2026-12-15"
   },
   {
-   "team": "Texas",
-   "tag": "RETURNING",
-   "text": "Running back Hollywood Smothers (knee, out since Oct. 31) could return for the playoff game; he has no official clearance yet. Left tackle Trevor Goosby is out (knee).",
-   "source": "Athlon Sports",
-   "url": "https://athlonsports.com/college-football/texas-hollywood-smothers-injury-update-college-football-playoff-boise-state",
-   "date": "2026-12-12"
+   "team": "Middle Tennessee",
+   "tag": "QB",
+   "qb_status": "new_starter",
+   "text": "Quarterback Roman Gagliano, who started the last games, opted out of the Myrtle Beach Bowl and is entering the transfer portal.",
+   "source": "Sports Betting Dime bowl tracker",
+   "url": "https://www.sportsbettingdime.com/news/college-football/2026-bowl-opt-out-tracker-players-injuries/",
+   "date": "2026-12-15"
+  },
+  {
+   "team": "Indiana",
+   "tag": "CLUSTER",
+   "text": "Indiana offensive linemen Bray Lynch (out for the year) and Joe Brunner (ACL) are out for BYU, and cornerback A.J. Harris is doubtful, coach Curt Cignetti said Monday.",
+   "source": "Hoosier Huddle",
+   "url": "https://hoosierhuddle.com/2026/12/14/cignetti-announces-bray-lynch-out-for-the-year-aj-harris-doubtful-to-be-back/",
+   "date": "2026-12-14"
   }
  ],
  "teams": {
@@ -53,11 +53,11 @@
    {
     "team": "Tennessee",
     "tag": "QB",
-    "qb_status": "new_starter",
-    "text": "Quarterback Faizon Brandon is out for the season with a knee injury and will have surgery, so he misses the playoff. George MacIntyre, who has started games this year, is the expected starter.",
-    "source": "ESPN",
-    "url": "https://www.espn.com/college-football/story/_/id/50645372/sources-vols-qb-brandon-season-ending-knee-surgery",
-    "date": "2026-11-30"
+    "qb_status": "settled",
+    "text": "Quarterback Faizon Brandon is out for the playoff after knee surgery; George MacIntyre, who has started the last games, says his own knee feels much better and is expected to start.",
+    "source": "Heavy",
+    "url": "https://heavy.com/sports/college-football/tennessee-volunteers/george-macintyre-drops-huge-knee-injury-update-ahead-of-tennessees-cfp-clash-with-iowa/",
+    "date": "2026-12-15"
    }
   ],
   "Tulsa": [
@@ -65,10 +65,10 @@
     "team": "Tulsa",
     "tag": "QB",
     "qb_status": "new_starter",
-    "text": "Quarterback Baylor Hayes is out for the bowl and entering the transfer portal; Dexter Williams is expected to start for Tulsa.",
-    "source": "RotoWire",
-    "url": "https://www.rotowire.com/cfootball/headlines/baylor-hayes-news-wont-play-in-bowl-game-242772",
-    "date": "2026-12-07"
+    "text": "Quarterback Baylor Hayes is out for the bowl and entering the transfer portal, per coach Tre Lamb; Dexter Williams II is the starter.",
+    "source": "Sports Betting Dime bowl tracker",
+    "url": "https://www.sportsbettingdime.com/news/college-football/2026-bowl-opt-out-tracker-players-injuries/",
+    "date": "2026-12-15"
    }
   ],
   "North Texas": [
@@ -76,41 +76,41 @@
     "team": "North Texas",
     "tag": "QB",
     "qb_status": "uncertain",
-    "text": "Quarterback Tayven Jackson (broken collarbone, hurt Nov. 14) missed the last three games; his bowl status is unconfirmed. James Tyre started in his place.",
-    "source": "ESPN",
-    "url": "https://www.espn.com/college-football/story/_/id/50628522/emergency-qb-james-tyre-propels-north-texas-american-title-game",
-    "date": "2026-12-06"
+    "text": "Quarterback Tayven Jackson (broken collarbone, hurt Nov. 14) is a game-time decision after missing three games; James Tyre started in his place.",
+    "source": "The Sports Leader",
+    "url": "https://www.thesportsleader.com/2026/12/14/north-texas-buffalo-hope-to-move-past-brutal-losses-in-frisco-football-classic/",
+    "date": "2026-12-14"
    }
   ],
   "Kennesaw State": [
    {
     "team": "Kennesaw State",
     "tag": "QB",
-    "qb_status": "uncertain",
-    "text": "Quarterback Rickie Collins is questionable for the bowl; Landon Varnes has started Kennesaw State's recent games in his place.",
-    "source": "The Game Haus",
-    "url": "https://thegamehaus.com/college-football/2026-is4s-salute-to-veterans-bowl-preview/2026/12/08/",
-    "date": "2026-12-08"
+    "qb_status": "settled",
+    "text": "Landon Varnes, 4-0 as a starter this year, is the quarterback; Rickie Collins has missed his last three games and no new status is reported.",
+    "source": "Yahoo Sports",
+    "url": "https://sports.yahoo.com/college-football/articles/2026-salute-veterans-bowl-preview-120000948.html",
+    "date": "2026-12-15"
    }
   ],
   "Texas": [
    {
     "team": "Texas",
     "tag": "RETURNING",
-    "text": "Running back Hollywood Smothers (knee, out since Oct. 31) could return for the playoff game; he has no official clearance yet. Left tackle Trevor Goosby is out (knee).",
-    "source": "Athlon Sports",
-    "url": "https://athlonsports.com/college-football/texas-hollywood-smothers-injury-update-college-football-playoff-boise-state",
-    "date": "2026-12-12"
+    "text": "Running back Hollywood Smothers (knee, out since Oct. 31) could return for Boise State but has no official clearance; left tackle Trevor Goosby and safety Kobe Black are out.",
+    "source": "Sports Betting Dime bowl tracker",
+    "url": "https://www.sportsbettingdime.com/news/college-football/2026-bowl-opt-out-tracker-players-injuries/",
+    "date": "2026-12-15"
    }
   ],
   "Indiana": [
    {
     "team": "Indiana",
     "tag": "CLUSTER",
-    "text": "Indiana is still missing several offensive and defensive linemen for the BYU game, per a postseason tracker; defensive back Stephen Daley is back from his knee injury.",
-    "source": "BVM Sports",
-    "url": "https://bvmsports.com/2026/12/10/indiana-football-notebook-daley-returns-hoosiers-improve-before-byu/",
-    "date": "2026-12-10"
+    "text": "Indiana offensive linemen Bray Lynch (out for the year) and Joe Brunner (ACL) are out for BYU, and cornerback A.J. Harris is doubtful, coach Curt Cignetti said Monday.",
+    "source": "Hoosier Huddle",
+    "url": "https://hoosierhuddle.com/2026/12/14/cignetti-announces-bray-lynch-out-for-the-year-aj-harris-doubtful-to-be-back/",
+    "date": "2026-12-14"
    }
   ],
   "Alabama": [
@@ -147,9 +147,9 @@
    {
     "team": "Buffalo",
     "tag": "KEY",
-    "text": "Running back Messiah Burch is questionable (ankle) and center Nino Francavilla is out (knee) for the Frisco Football Classic.",
-    "source": "Sports Betting Dime opt-out tracker",
-    "url": "https://www.sportsbettingdime.com/news/college-football/2026-bowl-opt-out-tracker-players-injuries/",
+    "text": "Running back Messiah Burch is questionable (ankle, hurt Dec. 5) and center Nino Francavilla is out (knee).",
+    "source": "The Sports Leader",
+    "url": "https://www.thesportsleader.com/2026/12/14/north-texas-buffalo-hope-to-move-past-brutal-losses-in-frisco-football-classic/",
     "date": "2026-12-14"
    }
   ],
@@ -157,10 +157,41 @@
    {
     "team": "Iowa",
     "tag": "KEY",
-    "text": "Defensive back Tyler Brown's status is uncertain and running back Kamari Moulton is out for the season for the playoff game at Tennessee.",
-    "source": "Sports Betting Dime opt-out tracker",
-    "url": "https://www.sportsbettingdime.com/news/college-football/2026-bowl-opt-out-tracker-players-injuries/",
+    "text": "Running back Kamari Moulton is out for the season (surgery) and safety Tyler Brown will not be available, coach Kirk Ferentz said Monday.",
+    "source": "Yahoo Sports",
+    "url": "https://sports.yahoo.com/college-football/articles/iowa-football-updates-injury-front-001036298.html",
     "date": "2026-12-14"
+   }
+  ],
+  "Miami": [
+   {
+    "team": "Miami",
+    "tag": "RETURNING",
+    "text": "Tight end Luka Gilbert, who missed the whole regular season, is a 'full go' for Texas Tech, coach Mario Cristobal said Monday.",
+    "source": "Yahoo Sports",
+    "url": "https://sports.yahoo.com/college-football/articles/miami-hurricanes-luka-gilbert-full-213327949.html",
+    "date": "2026-12-14"
+   }
+  ],
+  "Middle Tennessee": [
+   {
+    "team": "Middle Tennessee",
+    "tag": "QB",
+    "qb_status": "new_starter",
+    "text": "Quarterback Roman Gagliano, who started the last games, opted out of the Myrtle Beach Bowl and is entering the transfer portal.",
+    "source": "Sports Betting Dime bowl tracker",
+    "url": "https://www.sportsbettingdime.com/news/college-football/2026-bowl-opt-out-tracker-players-injuries/",
+    "date": "2026-12-15"
+   }
+  ],
+  "Western Michigan": [
+   {
+    "team": "Western Michigan",
+    "tag": "KEY",
+    "text": "Walt Bell, the offensive coordinator, is interim head coach for the bowl after Lance Taylor left for Maryland.",
+    "source": "Sports Betting Dime bowl tracker",
+    "url": "https://www.sportsbettingdime.com/news/college-football/2026-bowl-opt-out-tracker-players-injuries/",
+    "date": "2026-12-15"
    }
   ]
  }
