@@ -1,7 +1,7 @@
 {
  "sport": "cbb",
  "week": 20261215,
- "generated": "2026-12-15T11:41:37-05:00",
+ "generated": "2026-12-15T16:46:37-05:00",
  "movers": [
   {
    "tag": "KEY",
@@ -22,6 +22,16 @@
    "source": "Pack Insider",
    "url": "https://packinsider.com/2026/12/13/gainey-rules-out-kyle-evans-for-unc-and-ole-miss-heres-what-the-numbers-say-that-costs-nc-state/",
    "date": "2026-12-13"
+  },
+  {
+   "team": "Alabama",
+   "tag": "CLUSTER",
+   "player": "Jamarion Davis-Fleming",
+   "status": "out",
+   "text": "Alabama forward Jamarion Davis-Fleming (15.3 mpg) is out for Wednesday's game at South Florida with a leg injury, week to week, coach Nate Oats said Tuesday.",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/mens-college-basketball/articles/alabama-basketball-miss-least-three-173317636.html",
+   "date": "2026-12-15"
   }
  ],
  "teams": {
@@ -71,6 +81,40 @@
     "source": "Daily Progress",
     "url": "https://dailyprogress.com/sports/college/basketball/virginia-cavaliers/article_d466c475-3d42-4f0f-95fe-d70a33f70a0e.html",
     "date": "2026-12-13"
+   }
+  ],
+  "Alabama": [
+   {
+    "team": "Alabama",
+    "tag": "CLUSTER",
+    "player": "Jamarion Davis-Fleming",
+    "status": "out",
+    "text": "Alabama forward Jamarion Davis-Fleming (15.3 mpg) is out for Wednesday's game at South Florida with a leg injury, week to week, coach Nate Oats said Tuesday.",
+    "source": "Yahoo Sports",
+    "url": "https://sports.yahoo.com/mens-college-basketball/articles/alabama-basketball-miss-least-three-173317636.html",
+    "date": "2026-12-15"
+   },
+   {
+    "team": "Alabama",
+    "tag": "CLUSTER",
+    "player": "Keitenn Bristow",
+    "status": "out",
+    "text": "Alabama's Keitenn Bristow (16.9 mpg) is also out at South Florida, week to week; freshman Tarris Bouie is out too. Oats confirmed it Tuesday.",
+    "source": "Yahoo Sports",
+    "url": "https://sports.yahoo.com/mens-college-basketball/articles/alabama-basketball-miss-least-three-173317636.html",
+    "date": "2026-12-15"
+   }
+  ],
+  "Memphis": [
+   {
+    "team": "Memphis",
+    "tag": "KEY",
+    "player": "Nemanja Popovic",
+    "status": "out",
+    "text": "Memphis starting center Nemanja Popovic (17.2 mpg) hurt his Achilles at Baylor Dec. 5 and is expected to miss 2-3 weeks, coach Penny Hardaway said.",
+    "source": "Yahoo Sports",
+    "url": "https://sports.yahoo.com/mens-college-basketball/articles/memphis-basketball-nemanja-popovi-injury-200210109.html",
+    "date": "2026-12-14"
    }
   ]
  }

@@ -1,6 +1,6 @@
-Date: 2026-12-15 11:55
+Date: 2026-12-15 16:46
 Status: pushed
-Week 20261215; inputs built 2026-12-15 11:21 ET. Re-check of the laptop's 10:45 AM Research Assistant notes; Injury Wire refreshed (full, it was a day old).
-Injury Wire: 5 items (BYU Chandler out 4-6 wks, NC State Evans out at UNC, UNC Avdalas out, Virginia Mallory questionable, mover order kept); dropped Oregon State Freitag (Monday game over) and Houston East/Weaver (no update since Dec 9).
-Research Assistant: notes left as the laptop wrote them (0 flagged gap games today; swing NC State @ UNC already explained); no stamps changed.
-Warnings: web search and CBS injuries page returned nothing new for Memphis, Louisville, West Virginia, Alabama; no new items added.
+Week 20261215; inputs built 2026-12-15 16:22 ET. Late check (re-check of the 4:21 PM notes; wire was from 11:41 AM).
+Injury Wire: 7 items; added Alabama Davis-Fleming + Bristow out (Bouie too) at South Florida, Memphis Popovic out 2-3 wks; kept BYU Chandler, NC State Evans, UNC Avdalas, Virginia Mallory.
+Research Assistant: Alabama rating watch added; Alabama, South Florida, Memphis, Texas re-stamped; 1 flagged gap game (San Francisco @ Texas State, unexplained, unchanged).
+Warnings: Memphis Logue's final status (Dec 15 call) not confirmed.
