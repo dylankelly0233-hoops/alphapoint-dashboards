@@ -1,6 +1,6 @@
 {
  "sport": "cbb",
- "generated": "2026-12-15T17:20:49-05:00",
+ "generated": "2026-12-15T18:21:29-05:00",
  "teams": {
   "Dayton": {
    "checked": "2026-12-12T17:20:11-05:00",
@@ -131,7 +131,7 @@
   },
   "UT Martin": {
    "watch": [],
-   "checked": "2026-11-23T16:05:00-05:00"
+   "checked": "2026-12-15T18:21:29-05:00"
   },
   "Utah Valley": {
    "watch": [],
@@ -521,7 +521,7 @@
    "checked": "2026-12-12T14:21:17-05:00"
   },
   "Penn State": {
-   "checked": "2026-12-14T11:41:36-05:00",
+   "checked": "2026-12-15T18:21:29-05:00",
    "watch": [
     {
      "direction": "too_high",
@@ -711,7 +711,7 @@
    "checked": "2026-12-05T18:19:57-05:00"
   },
   "Portland": {
-   "checked": "2026-11-29T14:55:00-05:00",
+   "checked": "2026-12-15T18:21:29-05:00",
    "watch": [
     {
      "direction": "too_high",
@@ -967,7 +967,7 @@
    ]
   },
   "Utah": {
-   "checked": "2026-12-13T11:42:13-05:00",
+   "checked": "2026-12-15T18:21:29-05:00",
    "watch": []
   },
   "UMass Lowell": {
@@ -3834,7 +3834,29 @@
    "swings": {
     "Florida International": "Nothing found: the market moved on Florida International without a clear reason; no injuries are listed for the Panthers."
    },
-   "checked": "2026-12-15T16:21:00-05:00"
+   "checked": "2026-12-15T18:21:29-05:00",
+   "verdict": "unexplained",
+   "why": "Nothing found that explains why the market has UCF about 4 points lower than our rating.",
+   "story": "UCF forward Isaiah Malone is out for the season with a torn ACL, which hurts the Knights, though that news is more than two weeks old. Florida International has no injuries listed. No newer news turned up for this game.",
+   "basis": "reported",
+   "numbers": {
+    "gap_left": 4.3
+   },
+   "sources": [
+    {
+     "source": "Southern Sports Today",
+     "url": "https://www.southernsportstoday.com/2026/12/06/churchill-abass-stepping-up-for-ucf-with-american-up-next/",
+     "date": "2026-12-06"
+    }
+   ],
+   "reasons": [
+    {
+     "text": "UCF forward Isaiah Malone is out for the season (torn ACL), but this is old news and our ratings should already show most of it.",
+     "source": "Southern Sports Today",
+     "url": "https://www.southernsportstoday.com/2026/12/06/churchill-abass-stepping-up-for-ucf-with-american-up-next/",
+     "date": "2026-12-06"
+    }
+   ]
   },
   "401919834": {
    "checked": "2026-12-15T17:20:49-05:00",

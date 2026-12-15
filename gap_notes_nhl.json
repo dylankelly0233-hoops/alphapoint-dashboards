@@ -1,6 +1,6 @@
 {
  "sport": "nhl",
- "generated": "2026-12-15T17:20:49-05:00",
+ "generated": "2026-12-15T18:21:29-05:00",
  "teams": {
   "NSH": {
    "checked": "2026-12-15T14:25:00-05:00",
@@ -885,6 +885,36 @@
     "text": "Flames forward Jonathan Huberdeau makes his season debut tonight after hip surgery.",
     "at": "2026-12-15T17:20:49-05:00"
    }
+  },
+  "20261215_NYI_UTAH": {
+   "checked": "2026-12-15T18:21:29-05:00",
+   "verdict": "partly",
+   "why": "Utah is without defenseman Mikhail Sergachev and the Islanders have Ilya Sorokin in goal, which explains part of the gap.",
+   "story": "Utah defenseman Mikhail Sergachev is out with a lower-body injury. Islanders goalie Ilya Sorokin is confirmed to start. Utah's goalie, Sebastian Cossa, is expected but not yet confirmed.",
+   "basis": "reported",
+   "numbers": {
+    "gap_left": 0.2
+   },
+   "sources": [
+    {
+     "source": "Daily Faceoff starting goalies",
+     "url": "https://www.dailyfaceoff.com/starting-goalies",
+     "date": "2026-12-15"
+    },
+    {
+     "source": "CBS Sports NHL injuries",
+     "url": "https://www.cbssports.com/nhl/injuries/",
+     "date": "2026-12-14"
+    }
+   ],
+   "reasons": [
+    {
+     "text": "Mikhail Sergachev is out for Utah (lower body, since Dec 14); Ilya Sorokin is confirmed in goal for the Islanders.",
+     "source": "CBS Sports",
+     "url": "https://www.cbssports.com/nhl/injuries/",
+     "date": "2026-12-14"
+    }
+   ]
   }
  }
 }
