@@ -884,14 +884,14 @@ def generate_html(power, metrics, days, info):
             card = theme.game_card(when, venue,
                                    side(g['away'], a_r, g['away_espn']), side(g['home'], h_r, g['home_espn']),
                                    proj, mkt, g['score'], theme.edge_text(pm, g['market'], g['home'], g['away']),
-                                   move=move, gid=g['game_id'], popup=True, blurb=blurb, facts=facts,
+                                   move=move, gid=g['game_id'], popup=True, blurb=blurb, facts=facts, nums=(pm, g['market']),
                                    group=f'{group_of.get(g["home"], "MM Non-D1")}|{group_of.get(g["away"], "MM Non-D1")}')
             cards += card
             reasons = info['featured'].get(g['game_id'])
             if reasons:
                 has_mu = g['home'] in mprof and g['away'] in mprof
                 head = mu.headline(mprof, mu.BASKETBALL_CATS, g['away'], g['home'], str) if has_mu else None
-                d = {'game_id': g['game_id'], 'away': g['away'], 'home': g['home'], 'neutral': g['neutral'],
+                d = {'sport': 'cbb', 'kick': g['kick'], 'game_id': g['game_id'], 'away': g['away'], 'home': g['home'], 'neutral': g['neutral'],
                      'reasons': reasons, 'away_rank': info['ranks'].get(g['away']), 'home_rank': info['ranks'].get(g['home']),
                      'when': _when(g), 'ours': margin, 'market': g['market'], 'opened': info['opened'].get(g['game_id']),
                      'confidence': ex.confidence_level(by_src.get(g['home'], {}), by_src.get(g['away'], {}),

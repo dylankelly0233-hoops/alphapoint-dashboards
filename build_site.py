@@ -51,8 +51,8 @@ DASHBOARDS = [
 ACTIVE = {'nfl.html', 'cfb.html', 'cbb.html', 'nba.html', 'nhl.html'}     # NBA + NHL back 2026-12-06 (Dylan), on licensed feeds
 
 LANDING_CSS = """
-.feat { padding: 16px 18px; margin: 0 0 16px; }
-.feathead h2 { margin: 0 0 4px; } .feathead .hint { display: block; margin-bottom: 6px; }
+.homefx { margin: 0 0 16px; } .feathead { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 4px 16px; margin: 0 0 10px; }
+.feathead h2 { margin: 0; } .feathead a { color: var(--accent); font-weight: 600; }
 .featday { font: 700 12px/1 var(--display); letter-spacing: 1px; text-transform: uppercase; color: var(--muted); margin: 14px 0 8px; }
 .featgrid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
 .ftext p { margin: 6px 0 0; font-size: 14px; line-height: 1.5; } .ftext .fx-bottom { border-left: 3px solid var(--accent);
@@ -264,7 +264,7 @@ def guide():
             + wx.weather_row({'temp': 38, 'wind': 18, 'gust': 29, 'wet': 30}))
     card = theme.game_card('Sun 11/08 · 1:00 PM ET', '', team('Baltimore Ravens', 0.6),
                            team('Buffalo Bills', 2.9, theme.signal_pill(-1.2, 0.75, 1.5)), 'Bills −4.5', 'Bills −3',
-                           edge=theme.edge_text(4.5, 3.0, 'Bills', 'Ravens'), move=rows, popup=True, facts=rows)
+                           edge=theme.edge_text(4.5, 3.0, 'Bills', 'Ravens'), move=rows, popup=True, facts=rows, nums=(4.5, 3.0))
     read = ("<p><b>Gap:</b> we have Bills −4.5 against a market of −3, a 1.5-point edge toward Buffalo.</p>"
             "<p><b>Line:</b> the market has moved from −3.5 to −3, away from our number. Ask what it knows before "
             "trusting the edge.</p>"
@@ -540,6 +540,134 @@ def _proven_names(s):
     return list(dict.fromkeys(names))
 
 
+FX = {}        # game id -> its featured card's HTML, with its sport's pop-up files named on it (collect_featured)
+
+
+def collect_featured(page):
+    """
+    Move a built league page's featured games to the Featured page (Dylan, 2026-12-15: one page for every sport): keep
+    each card in FX and take the tab off the league page. A page kept from the last good build has none left, so its
+    games come from the last Featured page.
+    """
+    stem, path = page[:-5], os.path.join(SITE, page)
+    with open(path, encoding='utf-8') as f:
+        s = f.read()
+    sec = re.search(r'<section class="page" id="featured">(.*?)</section>(?=<section class="page"|</div></main>)', s, re.S)
+    if sec:
+        html = sec.group(1)
+        attr = lambda el: (re.search(rf'id="{el}"[^>]*data-src="([^"]+)"', s) or [None, ''])[1]
+        games = (re.search(r'<section class="page" id="(sched|games|week)"', s) or [None, 'games'])[1]
+        tag = f'data-teams="{attr("team-data")}" data-mu="{attr("mu-src")}" data-href="{page}#{games}" '
+        s = s.replace(sec.group(0), '', 1)
+        s = re.sub(r'<button data-page="featured" role="tab">.*?</button>', '', s, count=1)
+    else:
+        old = os.path.join(LAST_SITE, 'featured.html')
+        if not os.path.exists(old):
+            return
+        with open(old, encoding='utf-8') as f:
+            s0 = f.read()
+        html, tag = s0, ''
+    for part in html.split('<article class="card fx" ')[1:]:
+        part = part[:part.rindex('</article>') + 10]
+        if f'data-sport="{stem}"' not in part[:200 + len(tag) + 300]:
+            continue
+        gid = re.search(r'data-gid="([^"]+)"', part)
+        if gid:
+            FX[gid.group(1)] = f'<article class="card fx" {tag}{part}'
+    if sec:
+        with open(path, 'w', encoding='utf-8') as f:
+            f.write(s)
+
+
+def fx_css(cards):
+    """The team badge rules these cards use, from the league pages (each league page only carries its own teams)."""
+    want, rules = set(re.findall(r'\btb-[\w-]+', cards)), {}
+    for page in sorted(ACTIVE):
+        path = os.path.join(SITE, page)
+        if os.path.exists(path):
+            with open(path, encoding='utf-8') as f:
+                for m in re.finditer(r'(?:\.logo)?\.(tb-[\w-]+)(?:::before|::after)?\{[^}]*\}', f.read()):
+                    if m.group(1) in want:
+                        rules[m.group(0)] = 1
+    return '\n'.join(rules)
+
+
+def fx_extra():
+    """The team and matchup pop-up shells; each card says which sport's data they load."""
+    import extras as ex
+    import matchups as mu
+    return ex.team_modal({}) + mu.templates({})
+
+
+FX_SCRIPT = """<script>
+(function () {
+  const bs = Array.from(document.querySelectorAll('.fxfilter button'));
+  const pick = v => {
+    if (!bs.some(b => b.dataset.v === v)) v = '';
+    bs.forEach(b => b.setAttribute('aria-pressed', b.dataset.v === v ? 'true' : 'false'));
+    document.querySelectorAll('#featured .fx').forEach(c => { c.hidden = !!v && c.dataset.sport !== v; });
+    document.querySelectorAll('#featured .fxgrid').forEach(g => {
+      const none = !Array.from(g.children).some(c => !c.hidden); g.hidden = none; g.previousElementSibling.hidden = none; g.style.display = none ? 'none' : '';
+    });
+  };
+  bs.forEach(b => b.addEventListener('click', () => { pick(b.dataset.v); try { history.replaceState(null, '', b.dataset.v ? '#' + b.dataset.v : location.pathname); } catch (e) {} }));
+  const h = location.hash.slice(1);
+  if (bs.some(b => b.dataset.v === h)) pick(h);
+})();
+</script>"""
+
+
+def featured_page():
+    """featured.html: every sport's featured games on one page, soonest first."""
+    now = datetime.now().astimezone()
+    tv = {}
+    for sport in BEST_SPORTS:
+        try:
+            with open(os.path.join(HERE, f'spots_{sport}.json'), encoding='utf-8') as f:
+                tv.update({str(x.get('gid')): (x.get('feat') or {}).get('tv') for x in json.load(f)})
+        except (OSError, ValueError):
+            continue
+    rows = []
+    for gid, card in FX.items():
+        m = re.search(r'data-kick="([^"]+)"', card)
+        if not m or 'class="card game gx final' in card:
+            continue
+        t = datetime.fromisoformat(m.group(1))
+        t = t.astimezone() if t.tzinfo else t.replace(tzinfo=now.tzinfo)
+        if (now - t).total_seconds() > 5 * 3600:
+            continue
+        if tv.get(gid) and theme.esc(tv[gid]) not in card[:card.index('<header>')]:
+            card = card.replace('</span><span></span></header>', f'</span><span>{theme.esc(tv[gid])}</span></header>', 1)
+        rows.append((t, gid, card, re.search(r'data-sport="([^"]+)"', card).group(1)))
+    rows.sort(key=lambda r: r[0])
+
+    def day(t):
+        n = (t.date() - now.date()).days
+        return 'Today' if n <= 0 else 'Tomorrow' if n == 1 else 'This week' if n < 7 else 'Later'
+    groups = {}
+    for r in rows:
+        groups.setdefault(day(r[0]), []).append(r[2])
+    have = {r[3] for r in rows}
+    order = [p[:-5] for p, _ in theme.SITE_NAV if p[:-5] in have]
+    chips = ''.join(f'<button type="button" data-v="{v}" aria-pressed="{"false" if v else "true"}">{lbl}</button>'
+                    for v, lbl in [('', 'All')] + [(x, x.upper()) for x in order])
+    cards = ''.join(f'<h3 class="fxday">{d}</h3><div class="fxgrid">{"".join(g)}</div>' for d, g in groups.items())
+    body = ((f'<div class="fxfilter" role="group" aria-label="Sport">{chips}</div>' if len(order) > 1 else '') + cards if rows else
+            '<p class="hint">No featured games right now. Every game is on its sport\'s page.</p>')
+    body += theme.method_note(
+        'The blue dot is our line, the open circle is the market, and the bar between them is the gap. The scale is the same '
+        'for every spread. Featured games: prime time and showcase games in the NFL, ranked matchups and upset watches in '
+        'college, and a Game of the Day in the NBA and NHL. Research, not picks.')
+    updated = now.strftime('%b %d, %I:%M %p').replace(' 0', ' ')
+    page = theme.render_page(title='Featured games · AlphaPoint Sports', league='Featured', headline='Featured games',
+                             meta_items=[('Updated', updated)], tabs=[('featured', 'Featured games', body)],
+                             extra=fx_extra() + FX_SCRIPT, footer='AlphaPoint Sports · Not financial or gambling advice')
+    page = page.replace('</style>', fx_css(body) + '</style>', 1)
+    return ('<!DOCTYPE html>\n<html lang="en">\n<head>\n<meta charset="utf-8">\n'
+            '<meta name="viewport" content="width=device-width, initial-scale=1">\n'
+            f'</head>\n<body>\n{page}\n</body>\n</html>')
+
+
 def featured_games():
     """
     The home page's 2-3 featured games per day (Dylan, 2026-11-20: easier to take in than a long list; 'mostly
@@ -618,54 +746,16 @@ def featured_games():
         if len(picked) < FEAT_PER_DAY and sum(1 for x in picked if x[3]['sport'] == c[3]['sport']) < FEAT_PER_SPORT:
             picked.append(c)
     if not days:
-        return ('<section class="card feat"><h2>Featured games</h2><p class="hint">Nothing stands out in the next two '
-                'days. Every game is in its sport\'s tab.</p></section>')
+        return ('<section class="homefx"><div class="feathead"><h2>Featured games</h2><a href="featured.html">See all featured games →</a></div>'
+                '<p class="hint">Nothing stands out in the next two days. Every game is on its sport\'s page.</p></section>')
     html = ''
     for d in sorted(days):
         nice = d.strftime('%a %b %d').replace(' 0', ' ')
-        html += f'<h3 class="featday">{"Today" if d == today else "Tomorrow"} · {theme.esc(nice)}</h3><div class="featgrid">'
-        for score, edge, dt, s, chips in sorted(days[d], key=lambda c: c[2]):
-            pv = s['feat']['preview']
-            t = dt.astimezone().strftime('%a %I:%M %p').replace(' 0', ' ')
-            chip = lambda c: (f'<span class="fchip {c[0]}"' + (f' title="{theme.esc(c[2])}"' if len(c) > 2 else '')
-                              + f'>{theme.esc(c[1])}</span>')
-            # the sport's preview, shortened: its opening paragraph and its bottom line
-            paras = re.findall(r'<p>.*?</p>', pv['html'], re.S)
-            bottom = re.findall(r'<p class="fx-bottom">.*?</p>', pv['html'], re.S)
-            base = s['page'].split('#')[0]
-            # numbers strip: our line, the market, where it opened
-            nums = (f'<div class="fnums"><span><em>AlphaPoint</em>{theme.esc(s["ours"])}</span>'
-                    f'<span><em>Market</em>{theme.esc(s["market"])}</span>'
-                    + (f'<span><em>Opened</em>{theme.esc(s["open_spread"])}</span>' if s.get('open_spread') else '')
-                    + '</div>')
-            # worth knowing: Research Assistant news (one item per team, at most two) and proven strategies with the pick
-            f = s.get('feat') or {}
-            key = f.get('key') or s['sport'].lower()
-            know = []
-            for tk, tn in ((f.get('away_key'), s['away']), (f.get('home_key'), s['home'])):
-                w = gr.team_note(key, s.get('gid'), tk).get('watch') or []
-                if not w and key in gr.LEAN:
-                    w = [x for x in (gr._tonight(key, s.get('gid'), tk, tn),) if x.get('text')]
-                if w and len(know) < 2:
-                    know.append(f'<b>{theme.esc(tn)}:</b> {theme.esc(gr.plain(w[0].get("text", "")))}')
-            gn = gr.game_note(key, s.get('gid'))
-            if (gn.get('why') or gn.get('summary')) and len(know) < 2:
-                know.append(f'<b>Why our line and the market disagree:</b> {theme.esc(gr.reword(gn.get("why") or gn["summary"]))}')
-            for x in s.get('systems') or []:
-                if not x.get('tracking') and not s.get('hold'):
-                    know.append(f'<li class="fstrat"><b>{theme.esc(sy.NAMES.get(x.get("key"), "Strategy"))}:</b> {theme.esc(x.get("pick", ""))}</li>')
-            know_html = ('<ul class="fknow">' + ''.join(k if k.startswith('<li') else f'<li>{k}</li>' for k in know) + '</ul>') if know else ''
-            html += (f'<article class="card featcard">'
-                     f'<span class="fmeta"><span class="fsport">{theme.esc(s["sport"])}</span>{theme.esc(t)} ET</span>'
-                     f'<h3 class="fmatch">{theme.esc(pv.get("title") or s["away"] + " @ " + s["home"])}</h3>'
-                     f'<span class="fwhy">{"".join(chip(c) for c in chips)}</span>{nums}'
-                     f'<div class="ftext">{"".join(paras[:2])}{"".join(bottom[:1])}</div>{know_html}'
-                     f'<span class="flinks"><a href="{theme.esc(base)}#featured">Full preview →</a>'
-                     f'<a href="{theme.esc(s["page"])}">Game card →</a></span></article>')
-        html += '</div>'
-    return ('<section class="card feat"><div class="feathead"><h2>Featured games</h2><span class="hint">The game or two '
-            'worth knowing about each day, from each sport’s Featured tab. Research, not picks.</span></div>'
-            + html + '</section>')
+        cards = ''.join(FX.get(str(c[3].get('gid')), '') for c in sorted(days[d], key=lambda c: c[2]))
+        if cards:
+            html += f'<h3 class="fxday">{"Today" if d == today else "Tomorrow"} · {theme.esc(nice)}</h3><div class="fxgrid">{cards}</div>'
+    return ('<section class="homefx"><div class="feathead"><h2>Featured games</h2><a href="featured.html">See all featured games →</a></div>'
+            + (html or '<p class="hint">Nothing stands out in the next two days.</p>') + '</section>')
 
 
 TOP_ROWS = None
@@ -1198,13 +1288,13 @@ def league_strategies(sport):
 
 
 def add_strategies(page):
-    """Put the Strategies tab into a built league page, after Featured (replacing the one in a kept copy of the live page)."""
+    """Put the Strategies tab into a built league page, after Power Ratings (replacing the one in a kept copy of the live page)."""
     path = os.path.join(SITE, page)
     with open(path, encoding='utf-8') as f:
         s = f.read()
     s = re.sub(r'<button data-page="strategies" role="tab">.*?</button>', '', s)
     s = re.sub(r'<section class="page" id="strategies">.*?<i class="stratend" hidden></i></section>', '', s, flags=re.S)
-    btn = re.search(r'<button data-page="featured" role="tab">.*?</button>', s)
+    btn = re.search(r'<button data-page="power" role="tab">.*?</button>', s)
     if not btn or s.count('</div></main>') != 1:
         raise ValueError('no place for the tab')
     body = league_strategies(page[:-5])
@@ -1323,8 +1413,8 @@ def landing(results):
                                    # Model performance is private since 2026-11-23 (Dylan: 'track it here, not publicly'):
                                    # performance.json still feeds the daily digest and weekly email; perf_tab() is kept
                                    ('guide', 'How to use', guide()), ('info', 'Info', info)],
-                             footer='AlphaPoint Sports · Not financial or gambling advice')
-    page = page.replace('</style>', LANDING_CSS + perf_page.PERF_CSS + '</style>', 1)
+                             extra=fx_extra(), footer='AlphaPoint Sports · Not financial or gambling advice')
+    page = page.replace('</style>', fx_css(home) + LANDING_CSS + perf_page.PERF_CSS + '</style>', 1)
     return ('<!DOCTYPE html>\n<html lang="en">\n<head>\n<meta charset="utf-8">\n'
             '<meta name="viewport" content="width=device-width, initial-scale=1">\n'
             f'</head>\n<body>\n{page}\n</body>\n</html>')
@@ -1387,7 +1477,7 @@ def site_extras():
     asks AI crawlers to stay out (the copyright notice forbids scraping); search engines stay welcome. Crawlers only read
     robots.txt at the root of a domain, so it takes effect once the site has its own domain.
     """
-    pages = ['index.html'] + [p for p, *_ in DASHBOARDS if p in ACTIVE] + ['legal.html']
+    pages = ['index.html', 'featured.html'] + [p for p, *_ in DASHBOARDS if p in ACTIVE] + ['legal.html']
     day = datetime.now().strftime('%Y-%m-%d')
     urls = ''.join(f'<url><loc>{LIVE_SITE}{"" if p == "index.html" else p}</loc><lastmod>{day}</lastmod></url>'
                    for p in pages if os.path.exists(os.path.join(SITE, p)))
@@ -1510,6 +1600,7 @@ def perf_tab():
 
 
 DESCRIPTIONS = {   # <meta name="description"> and the link-preview text (Dylan, 2026-11-23: cosmetic pass)
+    'featured.html': 'The games worth a closer look in every sport: our line next to the market, the gap, and the news behind it. Research, not picks.',
     'index.html': 'Power ratings, fair lines, market data and daily injury and line research for the NFL, college '
                   'football, college basketball, the NBA, NHL, MLB, Premier League and golf. Research, not picks.',
     'cfb.html': 'College football power ratings, fair lines and research for every FBS game: line moves, injuries and '
@@ -1624,7 +1715,12 @@ def main():
             print(f'  ! {page}: no Strategies tab: {e}')
     # Render before opening the file: a crash used to leave an empty home page live (2026-11-29). On failure the
     # last published copy is kept instead.
-    for page, render in (('index.html', lambda: landing(results)), ('legal.html', legal_page)):
+    for page in sorted(ACTIVE):
+        try:
+            collect_featured(page)
+        except Exception as e:                      # never block publishing: the league page keeps its own Featured tab
+            print(f'  ! {page}: featured games not moved: {e}')
+    for page, render in (('featured.html', featured_page), ('index.html', lambda: landing(results)), ('legal.html', legal_page)):
         try:
             html = render()
         except Exception:
@@ -1645,7 +1741,7 @@ def main():
         site_extras()
     except Exception as e:                          # cosmetic: never block publishing
         print(f'  ! 404 / sitemap / robots: {e}')
-    for page in [p for p, *_ in DASHBOARDS] + ['index.html', 'legal.html', '404.html']:
+    for page in [p for p, *_ in DASHBOARDS] + ['index.html', 'featured.html', 'legal.html', '404.html']:
         if os.path.exists(os.path.join(SITE, page)):
             try:
                 head_tags(page)

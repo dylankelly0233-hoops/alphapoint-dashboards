@@ -966,7 +966,7 @@ def check_text(sport, gid, kick, teams, start=None, has_line=True, power=False):
     more = watch or bool(n.get('verdict') or n.get('swings'))
     nxt = '' if sport in LEAN else next_run(sport, kick, now, start)
     nxt = nxt or ('in the last 2 hours before the game' if more and kick - now > pd.Timedelta(hours=2) else '')
-    news = ('' if n.get('verdict') else ': team news is in Full details' if watch or sport in LEAN else ': no big news')
+    news = ('' if n.get('verdict') or watch or sport in LEAN else ': no big news')
     return False, f"Updated {'{} {} ET'.format(*_clock(max(stamps), now))}{news}." + (f' Next update {nxt}.' if nxt else '')
 
 
@@ -1107,24 +1107,38 @@ def blurb(sport, gid, ours, market, completed=False, names={}, kick=None, teams=
         if why:
             break
     big = market is not None and market == market and abs(ours - market) >= GAP_MIN[sport]
-    # no verdict badge on the card front (Dylan, 2026-11-30: 'Partly' means little to a new reader; the sentence says
-    # it). The verdict stays in Full details, spelled out ('Partly explained').
-    if not (v in VERDICT_LABEL and why):
-        known = not_in_line(sport, gid, names)
-        look = ''
-        if sport in LEAN and waiting:
-            import ra_summary
-            look = ra_summary.early(sport, gid, teams, kick)[0]
-        if look:            # our own feeds' first read, until the research is in (Dylan, 2026-12-11)
-            far = ' Our line and the market are far apart here, and the research will look into why.' if big else ''
-            return (f'<div class="gra"><div class="grh">{theme.k("Research Assistant")}</div><span class="ranum"><b>Early look:</b> {theme.esc(look + far)} '
-                    f'<b>{theme.esc(when_.replace("Research Assistant notes arrive", "Full research arrives").replace("Research Assistant notes", "Full research"))}</b></span></div>')
-        if not big:
-            return (f'<div class="gra"><div class="grh">{theme.k("Research Assistant")}</div>{soon}{theme.esc(known)}</div>' if known else
-                    f'<div class="gsoon">{soon}{theme.esc(covers)}</div>' if soon else '') + when
-        why = ('Our line and the market are far apart here, and the notes will look into why.' if soon else
-               'Not researched yet. Our line and the market are far apart here.') + (f' {known}' if known else '')
-    return (f'<div class="gra"><div class="grh">{theme.k("Research Assistant")}</div>{soon}{theme.esc(why)}</div>' + when)
+    # The front is one short line (Dylan, 2026-12-15: the site is wordy); no verdict badge (2026-11-30: 'Partly'
+    # means little to a new reader). Whatever is cut follows as a second, longer block, which game_card puts in Full details.
+    def line(label, text, words=26):
+        short = theme.short_text(text, words)
+        lead = f'<b>{theme.esc(label)}:</b> ' if label else ''
+        # named on every card (Dylan, 2026-12-15): it is what signed-out visitors are asked to join for
+        return (f'<div class="gra"><b class="grh">Research Assistant</b>{soon}{lead}{theme.esc(short)}</div>'
+                + (f'<div class="gra grafull">{theme.k("Research Assistant")}{theme.esc(text)}</div>' if short != text else ''))
+    if v in VERDICT_LABEL and why:
+        return line('', why) + when
+    known = not_in_line(sport, gid, names)
+    may = known.replace('Our line may not include this news. ', '', 1)
+    look = ''
+    if sport in LEAN and waiting:
+        import ra_summary
+        look = ra_summary.early(sport, gid, teams, kick)[0]
+    if look:            # our own feeds' first read, until the research is in (Dylan, 2026-12-11)
+        soon = ''
+        return line('Early look', look) + (f'<div class="gwhen">{theme.esc(when_)}</div>' if when_ else '')
+    if known:
+        return line('Our line may miss', may, 30) + when
+    if not waiting and teams:       # no gap to explain: the latest team news it found, so every covered game shows it (Dylan, 2026-12-15)
+        for key, name in teams:
+            items = [_tonight(sport, gid, key, name) or {}] if sport in LEAN else team_note(sport, gid, key).get('watch') or []
+            got = [plain(x['text']) for x in items if x.get('text')]
+            if got:
+                return line('', got[0] if name in theme.short_text(got[0]) else f'{name}: {got[0]}') + when
+    if 'no big news' in when_ and not big:
+        return '<div class="gsoon"><b class="grh">Research Assistant</b>Checked: no big news for this game.</div>' + when
+    if big:
+        return (f'<div class="gsoon"><b class="grh">Research Assistant</b>{soon.strip()}</div>' if soon else line('', 'Not researched yet. Our line and the market are far apart here.')) + when
+    return (f'<div class="gsoon"><b class="grh">Research Assistant</b>{soon}{theme.esc(covers)}</div>' if soon else '') + when
 
 
 QB_SPORTS = {'nfl', 'cfb'}

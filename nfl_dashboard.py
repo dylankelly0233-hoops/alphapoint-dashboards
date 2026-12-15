@@ -614,14 +614,14 @@ def generate_html(power, vals, sched, week, info):
                                side(r.away, away, r.away_value), side(r.home, home, r.home_value),
                                proj, mkt, r.score,
                                theme.edge_text(pm, r.market, nick(home), nick(away)),   # spread_line is already the home margin
-                               tag_html, move, gid=r.game_id, popup=True, blurb=blurb, facts=facts)
+                               tag_html, move, gid=r.game_id, popup=True, blurb=blurb, facts=facts, nums=(pm, r.market))
         reasons = info['featured'].get(r.game_id)
         if reasons:
             hfa = 0.0 if r.neutral else HFA_POINTS
             nm = lambda ab: nick(vm.full_name(ab))
             has_mu = r.home in prof and r.away in prof
             head = mu.headline(prof, MU_CATS, r.away, r.home, nm) if has_mu else None
-            d = {'game_id': r.game_id, 'away': nick(away), 'home': nick(home), 'neutral': r.neutral, 'reasons': reasons,
+            d = {'sport': 'nfl', 'kick': r.kick, 'game_id': r.game_id, 'away': nick(away), 'home': nick(home), 'neutral': r.neutral, 'reasons': reasons,
                  'plural': True,
                  'when': theme.kick_text(r.kick), 'lead': f'{away} at {home} gets the {reasons[0].split(" · ")[0]} spotlight.',
                  'ours': r.margin, 'market': r.market, 'opened': info['opened'].get(str(r.game_id)),

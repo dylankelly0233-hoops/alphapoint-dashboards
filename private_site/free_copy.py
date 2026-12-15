@@ -28,7 +28,7 @@ PAID = {
     'stratgrid': 'The strategies and their records',  # Strategies page (how we test stays free)
 }
 # Featured games are the teaser (Dylan, 2026-12-06): write-up and full Research Assistant are free on the home page and
-# in each Featured tab. Strategies and pricing stay members-only there too.
+# on the Featured page (featured.html). Strategies and pricing stay members-only there too.
 FEATURED_FREE = {'gra', 'gapwhy'}
 # Row labels that must be gone. They catch a paid row whose class was renamed without updating PAID.
 LABELS = {'Research Assistant': 'gra', 'Strategies': 'strats', 'Our pricing': 'pricing'}
@@ -122,7 +122,7 @@ def secrets_in(cut, teaser=''):
         names = re.findall(r'id="strat-[^"]*"><h3>(.*?)</h3>', c, re.S)
         lines = re.findall(r'class="(?:sname|swhy|sbet[^"]*|smatch)"[^>]*>([^<]+)<', c)
         if c.startswith('<div class="gra"'):
-            read = c.rsplit('</div>', 2)[-2] if c.count('</div>') > 1 else ''
+            read = re.sub(r'^<div class="gra[^>]*>|</div>$|<b\b.*?</b>|<span class="k">.*?</span>', '', c, flags=re.S)
             lines += [read] if plain(read).strip() not in teaser else []
         found |= {plain(x).strip() for x in names}
         found |= {t for t in (plain(x).strip() for x in lines) if len(t) >= 25}

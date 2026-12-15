@@ -426,15 +426,16 @@ def generate_html(power, metrics, days, info):
             blurb = gr.blurb('nhl', g['game_id'], g['margin'], g['mkt_margin'], bool(g['score']), names=short_map, kick=g['kick'],
                              teams=tuple((t, short_map.get(t, t)) for t in (g['away'], g['home'])))
             texts[g['game_id']] = (proj, mkt)
-            side = lambda t: {'name': full.get(t, t), 'logo': logo(t), 'rating': info['rating'].get(t, np.nan), 'sd': sd,
+            side = lambda t: {'name': full.get(t, t), 'short': short(t), 'logo': logo(t), 'rating': info['rating'].get(t, np.nan), 'sd': sd,
                               'key': t, 'signal': pill(t), 'color': color.get(t, ''), 'fmt': G2}
             card = theme.game_card(mr.when(g), 'Neutral site' if g['neutral'] else '',
                                    side(g['away']), side(g['home']), proj, mkt, g['score'], mr.gap_html('nhl', _gap(g)), move=move, edge_label='Gap',
-                                   gid=g['game_id'], popup=True, blurb=blurb, facts=inj_html + line_html + goalie_html)
+                                   gid=g['game_id'], popup=True, blurb=blurb, facts=inj_html + line_html + goalie_html,
+                                   nums=(100 * p, 100 * pm) if p == p and pm else None)
             cards += card
             reasons = info['featured'].get(g['game_id'])
             if reasons:
-                d = {'game_id': g['game_id'], 'away': short(g['away']), 'home': short(g['home']), 'when': _when(g),
+                d = {'sport': 'nhl', 'kick': g['kick'], 'plural': True, 'game_id': g['game_id'], 'away': short(g['away']), 'home': short(g['home']), 'when': _when(g),
                      'reasons': reasons, 'value_unit': 'points',
                      'preview_html': mr.preview('nhl', short(g['away']), short(g['home']), proj, mkt, _gap(g), [
                          'Check before the game: the starting goalies and the morning injury news.']),

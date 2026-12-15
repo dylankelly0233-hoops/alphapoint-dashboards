@@ -97,7 +97,7 @@ def esc(s):
 TIPS = {
     'Rating': 'Points above or below an average team. The gap between two teams is the projected margin on a neutral field.',
     'Projected': 'Our line: the rating gap plus home field, rounded to the half point.',
-    'AlphaPoint': 'Our line: the rating gap plus home field, rounded to the half point.',
+    'Our line': 'Our line: the rating gap plus home field, rounded to the half point.',
     'Market': 'The posted spread right now.',
     'Kalshi liquidity': "Dollars resting in Kalshi's spread market near the current price, at the number closest to the posted spread. On Kalshi every resting order is a bet on one side that anyone can take from the other, so 'available to bet' a team is the money resting on its opponent. When one side has 3x the other (and $5K+), it's flagged: that often means a market maker is taking a position on the side with the big resting money.",
     'Who might be out': "College basketball has no official injury list. This shows players our Injury Wire has news on, plus regulars (20+ minutes a game) with no minutes in the team's last game. Missing a game doesn't mean he is out for this one.",
@@ -279,15 +279,107 @@ def edge_text(proj_margin, market_margin, home, away):
     return f'<span class="{cls}">{esc(home if e > 0 else away)} {spread_num(abs(e))}</span>'
 
 
+def short_text(text, words=26):
+    """The first whole sentences of a note, up to about this many words (always at least one): the card front's one-liner."""
+    out = []
+    for p in re.split(r'(?<!\bSt\.)(?<!\bNo\.)(?<!\bJr\.)(?<!\bSr\.)(?<!\bvs\.)(?<!\b[A-Z]\.)(?<!\b(?:Jan|Feb|Mar|Apr|Aug|Sep|Oct|Nov|Dec|Mon|Tue|Wed|Thu|Fri|Sat|Sun)\.)(?<!\bSept\.)(?<=[.!?])\s+(?=[A-Z0-9])', str(text or '').strip()):
+        if out and len(' '.join(out + [p]).split()) > words:
+            break
+        out.append(p)
+    return ' '.join(out)
+
+
+def _rows(h):
+    """The top-level <div>s of a piece of card HTML, one string each."""
+    out, depth, start = [], 0, 0
+    for m in re.finditer(r'<(/?)div\b[^>]*>', h or ''):
+        if m.group(1):
+            depth -= 1
+            if depth == 0:
+                out.append(h[start:m.end()])
+        else:
+            start = m.start() if depth == 0 else start
+            depth += 1
+    return out
+
+
+def _words(h):
+    h = re.sub(r'<button.*?</button>|<span class="(?:k|newsflag)">.*?</span>', ' ', re.sub(r'(<button[^>]*class="tip".*?</button>)', '', h, flags=re.S), flags=re.S)
+    return re.sub(r'\s+', ' ', html.unescape(re.sub(r'<[^>]+>', ' ', h))).strip()
+
+
+def why_line(label, text):
+    return f'<div class="gwhy"><b>{esc(label)}:</b> {esc(text)}</div>'
+
+
+def _front_rows(facts, researched):
+    """Short card-front lines from the fact rows: a line move, and (when no research note covers it) who might be missing."""
+    out = []
+    for row in _rows(facts):
+        t = _words(row)
+        m = re.match(r'(?:Opened |First seen )?(.+?) → (?:now )?(.+?)(?: · (.*))?$', t) if '>Line<' in row else None
+        if m:
+            note = f', {m.group(3)}' if 'our number' in (m.group(3) or '') else ''
+            out.append(why_line('Line', f'{m.group(1)} to {m.group(2)}{note}'))
+        elif researched:
+            continue
+        elif 'bowlnews' in row and 'No opt-out' not in row:
+            n = row.count('<div><b>')
+            out.append(why_line('News', f'{n} bowl {"update" if n == 1 else "updates"} on opt-outs, transfers or coaches'))
+        elif 'qbrow' in row:
+            out.append(why_line('News', 'A change or question at quarterback'))
+        elif 'whorow' in row or 'injrow' in row:
+            n = len(re.findall(r'<span class="inj[ "]', row))
+            if n:
+                out.append(why_line('Injuries', f'{n} {"player" if n == 1 else "players"} out or in question'))
+    return ''.join(out)
+
+
+AXIS_PER = 8        # % of the number line per point (or per 1% win chance): the same on every card
+
+
+def _number_line(nums, away, home):
+    """Our line (blue dot) and the market (open circle) between the two badges. nums = (ours, market), home margins."""
+    if not nums or any(_isnan(v) for v in nums):
+        return ''
+    mid = sum(nums) / 2
+    a, b = (max(5.0, min(95.0, 50 + (v - mid) * AXIS_PER)) for v in nums)
+    return (f'<span class="axis" aria-hidden="true">{logo_img(away["name"], away["logo"], "sm")}<span class="track">'
+            f'<i class="seg" style="left:{min(a, b):.1f}%;width:{abs(a - b):.1f}%"></i><i class="mdot" style="left:{b:.1f}%"></i>'
+            f'<i class="odot" style="left:{a:.1f}%"></i></span>{logo_img(home["name"], home["logo"], "sm")}</span>')
+
+
+def _gap_words(edge):
+    """The gap spelled out: 'Patriots 5' -> '5 points toward Patriots'. NBA / NHL gaps give no side (market_rating.gap_html)."""
+    m = re.fullmatch(r'<span class="([^"]*)">(.*)</span>', edge or '', re.S)
+    if not m:
+        return '<span class="edge none">—</span>'
+    cls, t = m.groups()
+    pts = lambda n: f'<b>{n} {"point" if n == "1" else "points"}</b>'
+    if t == 'Even':
+        return f'<span class="{cls}">In line with the market</span>'
+    if (x := re.fullmatch(r'([\d.]+)%', t)):
+        return f'<span class="{cls}"><b>{x.group(1)}%</b> apart</span>'
+    if (x := re.fullmatch(r'([\d.]+) pts?', t)):
+        return f'<span class="{cls}">{pts(x.group(1))} apart</span>'
+    if (x := re.fullmatch(r'(.+) ([\d.]+)', t)):
+        return f'<span class="{cls}">{pts(x.group(2))} toward {x.group(1)}</span>'
+    return edge
+
+
 def game_card(when, venue, away, home, projected, market, final='', edge='', tags='', move='', labels=('A', 'H'), gid=None,
-              group=None, popup=False, blurb='', facts='', edge_label='Edge'):
+              group=None, popup=False, blurb='', facts='', edge_label='Edge', nums=None):
     """
     away / home: dict(name, logo, rating, sd, signal, color, key). key makes the name open the team page.
     projected / market / edge: already-formatted strings. tags: situational tag pills (extras.tag);
     move: line-movement row (extras.line_move).
-    popup (Dylan, 2026-11-30: cards too full): the card shows the essentials (blurb = the Research Assistant's one-line
-    answer, facts = a few short rows) and 'Full details' opens everything in `move` in a pop-up, like Matchup analysis.
+    popup (Dylan, 2026-11-30: cards too full; 2026-12-15: still too wordy): the front shows the teams, our line and the
+    market on a number line (nums = both as home margins) and one or two short reasons. 'Full details' opens everything
+    else in a pop-up: ratings, luck, facts, notes and all of `move`.
     """
+    if popup:
+        return _short_card(when, venue, away, home, projected, market, final, edge, tags, move, labels, gid, group, blurb, facts,
+                           edge_label, nums)
     def side(t, label):
         stripe = f' style="--team:{t["color"]}"' if t.get('color') else ''
         return (f'<div class="side"{stripe}><span class="ha">{label}</span>{logo_img(t["name"], t["logo"])}'
@@ -308,35 +400,59 @@ def game_card(when, venue, away, home, projected, market, final='', edge='', tag
         chips.append('<span class="gchip warnc">Lopsided liquidity</span>')
     if 'BIG ADVANTAGE' in (move or '').upper() and 'Matchup' in (move or ''):
         chips.append('<span class="gchip">Matchup advantage</span>')
-    if popup:
-        title = f'{esc(away["name"])} {"vs" if (venue or "").startswith("Neutral") else "at"} {esc(home["name"])}'
-        toggle = ''
-        move = ((blurb or '') + (f'<div class="gfacts">{facts}</div>' if facts else '')
-                + ('<button type="button" class="gpop" onclick="this.nextElementSibling.showModal()">Full details</button>'
-                   f'<dialog class="tmodal gmodal" aria-label="{title}" onclick="if (event.target === this) this.close()">'
-                   '<button type="button" class="tclose" aria-label="Close" onclick="this.closest(\'dialog\').close()">×</button>'
-                   f'<div class="tbody"><div class="gmhead">{title}<span>{esc(when)}</span></div>{move}</div></dialog>'
-                   if move else ''))
-    else:
-        toggle = ('<div class="gchips">' + ''.join(chips)
-                  + '<button type="button" class="gmore" onclick="this.closest(\'.card\').classList.toggle(\'open\')">'
-                    'Details</button></div>') if move else ''
-    # Phones (Dylan, 2026-12-14): the line row shows the short name ("Jaguars -5.5"); the full name is on the card just
-    # above. The city is wrapped in <i class="fcity">, hidden on phones only, so the text itself stays the full name.
-    def short_names(s):
-        for t in sorted((away, home), key=lambda t: -len(t['name'])):
-            sh, full = t.get('short') or '', t['name']
-            if sh and full != sh and full.endswith(' ' + sh):
-                s = (s or '').replace(esc(full), f'<i class="fcity">{esc(full[:-len(sh)])}</i>{esc(sh)}', 1)
-        return s
-    projected, market = short_names(projected), short_names(market)
+    toggle = ('<div class="gchips">' + ''.join(chips)
+              + '<button type="button" class="gmore" onclick="this.closest(\'.card\').classList.toggle(\'open\')">'
+                'Details</button></div>') if move else ''
     gattr = f' data-gid="{esc(str(gid))}"' if gid is not None else ''      # Best spots links open this card
     gattr += f' data-group="{esc(group)}"' if group else ''                    # conference filter ('P4 SEC|G5 Sun Belt')
     return (f'<article class="card game{" final" if final else ""}"{gattr}><header><span>{esc(when)}</span><span>{esc(venue)}</span></header>'
             f'{tags_html}{side(away, labels[0])}{side(home, labels[1])}'
-            f'<footer><div>{k("AlphaPoint" if popup else "Projected")}<b>{projected}</b></div>'
+            f'<footer><div>{k("Projected")}<b>{projected}</b></div>'
             f'<div>{k("Market")}<span>{market}</span></div>'
             f'<div>{k(edge_label)}{edge or "—"}</div>{final_html}</footer>{toggle}{move}</article>')
+
+
+def _short_card(when, venue, away, home, projected, market, final, edge, tags, move, labels, gid, group, blurb, facts, edge_label, nums):
+    """The popup=True card (see game_card). The footer's labels and order are read by the page script and site_check.py."""
+    city = lambda t: t['name'][:-len(t['short'])] if t.get('short') and t['name'] != t['short'] and t['name'].endswith(' ' + t['short']) else ''
+    cut = lambda t, s: (s or '').replace(esc(t['name']), f'<i class="fcity">{esc(city(t))}</i>{esc(t["short"])}') if city(t) else s
+    both = lambda s: cut(home, cut(away, s))
+
+    def side(t):
+        stripe = f' style="--team:{t["color"]}"' if t.get('color') else ''
+        return f'<div class="side"{stripe}>{logo_img(t["name"], t["logo"])}<span class="gname">{cut(t, team_name(t["name"], t.get("key")))}</span></div>'
+
+    def full(t, label):
+        return (f'<div><span class="ha">{label}</span>{logo_img(t["name"], t["logo"], "sm")}<span class="gfull">{team_name(t["name"], t.get("key"))}'
+                f'{t.get("signal", "")}</span>{rating_chip(t["rating"], t["sd"], t.get("fmt", "{:+.1f}"))}</div>')
+
+    notes = _rows(blurb)
+    front = [r for r in notes if r.startswith(('<div class="gra">', '<div class="gsoon"'))]
+    if any('No Research Assistant notes' in r for r in notes) and not front:
+        front = ['<div class="gwhen"><b>Research Assistant:</b> no notes for this game.</div>']
+    later = ''.join(r for r in notes if r not in front)
+    researched = any(r.startswith('<div class="gra">') for r in front)
+    title = f'{esc(away["name"])} {"vs" if (venue or "").startswith("Neutral") else "at"} {esc(home["name"])}'
+    extra = ''.join(r for r in _rows(facts) if r not in (move or ''))
+    spot = [x for x in (venue or '').split(' · ') if x]          # crowd and travel notes go to Full details
+    later = ''.join(f'<div class="gwhen">{esc(x)}</div>' for x in [' · '.join(x for x in spot if not x.startswith('Neutral'))] if x) + later
+    venue_front = ' · '.join(x for x in spot if x.startswith('Neutral'))
+    gattr = f' data-gid="{esc(str(gid))}"' if gid is not None else ''      # Best spots links open this card
+    gattr += f' data-group="{esc(group)}"' if group else ''                    # conference filter ('P4 SEC|G5 Sun Belt')
+    tags_html = f'<div class="gtags">{tags}</div>' if tags else ''
+    has_gap = bool(edge) and edge != '—' and not edge.startswith('—')
+    final_html = f'<div class="gfin"><span class="k">Final</span><b>{esc(final)}</b></div>' if final else ''
+    return (f'<article class="card game gx{" final" if final else ""}"{gattr}><header><span>{esc(when)}</span><span>{esc(venue_front)}</span></header>'
+            f'{tags_html}{side(away)}{side(home)}'
+            f'<footer><div class="gours">{k("Our line")}<b>{both(projected)}</b></div><div class="gmkt">{k("Market")}<span>{both(market)}</span></div>'
+            f'{_number_line(nums, away, home)}<div class="ggap{"" if has_gap else " none"}"><span class="k">{esc(edge_label)}{tip(edge_label)}</span>'
+            f'{_gap_words(edge)}</div>{final_html}</footer>'
+            f'<div class="gfront">{"".join(front)}{"" if final else _front_rows(facts, researched)}</div>'
+            '<div class="gacts"><button type="button" class="gpop" onclick="apDetails(this.closest(\'.card\').querySelector(\'dialog.gmodal\'))">Full details</button></div>'
+            f'<dialog class="tmodal gmodal" aria-label="{title}" onclick="if (event.target === this) this.close()">'
+            '<button type="button" class="tclose" aria-label="Close" onclick="this.closest(\'dialog\').close()">×</button>'
+            f'<div class="tbody"><div class="gmhead">{title}<span>{esc(when)}</span></div>'
+            f'<div class="gteams">{full(away, labels[0])}{full(home, labels[1])}</div>{later}{extra}{move}</div></dialog></article>')
 
 
 WIRE_TAGS  = {'QB': ('qb', 'QB'), 'CLUSTER': ('cluster', 'Cluster'), 'RETURNING': ('ret', 'Returning'),
@@ -997,6 +1113,59 @@ table.data { font-size: 15px; line-height: 1.45; }
   .navlink { position: relative; } .navlink::after { content: ''; position: absolute; inset: -9px -4px; }
   .wk { padding: 8px 14px; }
 }
+/* Short game cards (Dylan, 2026-12-15: readers said the site is wordy) */
+.gx { display: flex; flex-direction: column; align-items: stretch; }
+.card.game.gx header { border-bottom: 0; padding-bottom: 4px; }
+.gx .side { border: 0 !important; padding: 5px 14px; } .gx .gname { font-size: 17px; } .gx .side .fcity { display: none; }
+.gx .favbtn { margin: 0; font-size: 18px; }
+.card.game.gx footer { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0 12px; margin: 4px 14px 0; padding: 8px 0 10px; border: 0; border-bottom: 1px solid var(--line);
+  border-radius: 0; background: none; }
+.card.game.gx footer .k { margin: 0 0 2px; font: 500 14px/1.3 var(--body); letter-spacing: 0; text-transform: none; }
+.card.game.gx footer b, .card.game.gx footer .gmkt > span:not(.k) { font: 700 20px/1.15 var(--display); letter-spacing: 0; }
+.gx .gours, .card.game.gx .gours .k { color: var(--accent); } .gx .gmkt { text-align: right; } .gx footer .fcity { display: none; }
+.gx .axis { flex: 1 0 100%; display: flex; align-items: center; gap: 10px; margin: 8px 0 4px; } .gx .axis .logo { width: 22px; height: 22px; }
+.track { position: relative; flex: 1; height: 20px; } .track::before { content: ""; position: absolute; inset: 9px 0; background: var(--line); border-radius: 1px; }
+.track i { position: absolute; top: 50%; transform: translateY(-50%); } .track .seg { height: 8px; background: color-mix(in srgb, var(--accent) 38%, var(--surface)); }
+.track .mdot, .track .odot { border-radius: 50%; translate: -50% 0; } .track .mdot { box-sizing: border-box; width: 18px; height: 18px; background: var(--surface); border: 2.5px solid var(--ink); }
+.track .odot { width: 11px; height: 11px; background: var(--accent); }
+.gx .ggap { flex: 1 0 100%; display: flex; flex-direction: row-reverse; justify-content: center; align-items: center; gap: 2px; } .gx .ggap.none { display: none; }
+.card.game.gx .ggap .k { font-size: 0; margin: 0; } .card.game.gx .ggap .edge, .card.game.gx .ggap .edge b { font: 400 15px/1.3 var(--body); letter-spacing: 0; }
+.gx .ggap .edge { color: var(--ink); } .card.game.gx .ggap .edge b { font-weight: 700; }
+.card.game.gx .ggap .edge.strong { padding: 2px 8px; background: color-mix(in srgb, var(--accent) 14%, var(--surface)); color: var(--ink); }
+.gx .gfin { flex: 1 0 100%; display: flex; justify-content: center; align-items: baseline; gap: 8px; margin-top: 4px; }
+.gfront { flex: 1; padding: 10px 14px 0; font-size: 15px; line-height: 1.45; } .gfront:empty { padding: 0; }
+.card.game .gfront > div { margin: 0 0 6px; padding: 0; border: 0; background: none; font-size: 15px; line-height: 1.45; } .card.game .gfront > .gwhen { font-size: 14px; }
+.card.game .gfront > .gra, .card.game .gfront > .gsoon { margin: 0 0 9px; padding: 8px 11px 9px; border-left: 3px solid var(--accent); border-radius: 0 7px 7px 0;
+  background: color-mix(in srgb, var(--accent) 8%, var(--surface)); }
+.gfront .members { margin: 0 0 9px !important; padding: 9px 11px !important; border: 1px solid color-mix(in srgb, var(--accent) 45%, var(--surface)) !important;
+  background: color-mix(in srgb, var(--accent) 8%, var(--surface)); font-size: 15px !important; } .gfront .members a { color: var(--accent); font-weight: 600; }
+.gfront .grh { display: block; margin: 0 0 1px; font: 600 14px/1.35 var(--body); color: var(--accent); }
+.gacts { display: flex; gap: 8px; padding: 6px 14px 14px; }
+.card.game .gacts .gpop, .card.game .gacts .gshare { margin: 0; box-sizing: border-box; height: 40px; min-height: 40px; padding: 0 14px; font: 600 15px/1 var(--body); letter-spacing: 0; text-transform: none; border-radius: 7px; }
+.gteams { margin: 0 0 10px; border: 1px solid var(--line); border-radius: 8px; } .gteams > div { display: flex; align-items: center; gap: 10px; padding: 8px 12px; }
+.gteams > div + div { border-top: 1px solid var(--line); } .gteams .gfull { flex: 1; min-width: 0; font-weight: 600; } .gteams .ha { font: 700 11px/1 var(--display); color: var(--muted); width: 10px; }
+dialog.gmodal .gra, dialog.gmodal .gwhen { margin: 0 0 8px !important; }
+dialog.gmodal { padding-bottom: 0; } .gstep { position: sticky; bottom: 0; display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 10px 16px;
+  border-top: 1px solid var(--line); background: var(--surface); font-size: 14px; color: var(--muted); }
+.gstep button { min-height: 40px; padding: 0 16px; font: 600 15px/1 var(--body); color: var(--accent); background: none; border: 1px solid var(--line); border-radius: 7px; cursor: pointer; }
+.gstep button:disabled { opacity: .4; cursor: default; }
+/* Sport links on every page */
+nav.sports { display: flex; gap: 4px; margin: 8px -10px 0; overflow-x: auto; scrollbar-width: none; } nav.sports::-webkit-scrollbar { display: none; }
+nav.sports a { padding: 9px 10px; border-radius: 7px; font: 600 16px/1 var(--display); letter-spacing: .4px; color: var(--mast-muted); text-decoration: none; white-space: nowrap; }
+nav.sports a:hover { color: var(--mast-ink); } nav.sports a[aria-current] { color: var(--mast-ink); background: rgba(255, 255, 255, .13); }
+nav.tabs button:only-child { display: none; }
+/* Featured page */
+.fxgrid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 330px), 1fr)); gap: 14px; margin-bottom: 20px; }
+.card.fx { display: flex; flex-direction: column; margin: 0; padding: 0; border: 0; background: none; overflow: visible; } .card.fx[hidden] { display: none; }
+.fx .card.game { flex: 1; border-top-left-radius: 0; border-top-right-radius: 0; border-top: 0; margin: 0; }
+.fx .fx-top { align-items: center; padding: 12px 14px 0; background: var(--surface); border: 1px solid var(--line); border-bottom: 0; border-radius: var(--radius) var(--radius) 0 0; }
+.fx .fx-top .fsport { font: 700 13px/1 var(--display); letter-spacing: .4px; padding: 4px 7px; margin: 0; border-radius: 4px; background: var(--mast); color: #fff; }
+.fx .fx-reason { padding: 0; background: none; color: var(--ink); font: 600 15px/1.3 var(--body); letter-spacing: 0; text-transform: none; }
+h3.fxday { margin: 0 0 10px; font: 600 18px/1.2 var(--body); } .fxfilter { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 18px; }
+.fxfilter button { min-height: 40px; padding: 0 16px; border-radius: 20px; border: 1px solid var(--line); background: var(--surface); color: var(--ink); font: 600 15px/1 var(--body); cursor: pointer; }
+.fxfilter button[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); }
+.lmove.fx-words p { margin: 6px 0 0; font-size: 15px; line-height: 1.55; }
+
 """
 
 JS = """
@@ -1039,6 +1208,8 @@ document.querySelectorAll('nav.tabs button').forEach(b => b.onclick = () => {
 // spots) also opens that game's card: switches to its week if needed, scrolls to it, expands it and highlights it.
 (function () {
   const [tab, card] = location.hash.slice(1).split('~');
+  // Featured moved to its own page (2026-12-15): old links to a sport's Featured tab still work
+  if (tab === 'featured' && !document.getElementById('featured')) { location.replace('featured.html#' + (location.pathname.split('/').pop() || '').replace('.html', '')); return; }
   if (!showTab(tab)) showTab(document.querySelector('nav.tabs button').dataset.page);
   if (!card || !card.startsWith('g-')) return;
   const page = document.getElementById(tab);
@@ -1058,7 +1229,7 @@ document.querySelectorAll('nav.tabs button').forEach(b => b.onclick = () => {
     }
     el.classList.add('open', 'flash');
     const dlg = el.querySelector('dialog.gmodal');          // pop-up cards: open the full details too
-    if (dlg) setTimeout(() => { try { dlg.showModal(); } catch (e) {} }, 700);
+    if (dlg) setTimeout(() => { try { apDetails(dlg); } catch (e) {} }, 700);
     try { history.scrollRestoration = 'manual'; } catch (e) {}
     // once quickly, then keep it in place while late layout (logos loading above it, phone column tweaks) settles:
     // re-anchor for a few seconds unless the reader starts scrolling or tapping
@@ -1071,6 +1242,25 @@ document.querySelectorAll('nav.tabs button').forEach(b => b.onclick = () => {
     setTimeout(() => el.classList.remove('flash'), 3000);
   });
 })();
+// Full details with Previous / Next (2026-12-15: less clicking): steps through the games showing on the page, in order
+function apDetails(dlg) {
+  const here = dlg.closest('section.page') || document;
+  const all = Array.from(here.querySelectorAll('article.card.game dialog.gmodal')).filter(d => d.parentNode.offsetParent);
+  const i = all.indexOf(dlg), go = n => { dlg.close(); apDetails(all[n]); all[n].parentNode.scrollIntoView({block: 'center'}); };
+  let bar = dlg.querySelector('.gstep');
+  if (bar) bar.remove();
+  if (all.length > 1 && i >= 0) {
+    bar = document.createElement('div'); bar.className = 'gstep';
+    const mk = (t, n) => { const b = document.createElement('button'); b.type = 'button'; b.textContent = t; b.disabled = n < 0 || n >= all.length; b.onclick = () => go(n); return b; };
+    const at = document.createElement('span'); at.textContent = (i + 1) + ' of ' + all.length;
+    bar.append(mk('‹ Previous', i - 1), at, mk('Next ›', i + 1));
+    dlg.appendChild(bar);
+    dlg.onkeydown = e => { if (e.target.matches('input, select, textarea')) return;
+      if (e.key === 'ArrowRight' && i + 1 < all.length) go(i + 1); else if (e.key === 'ArrowLeft' && i > 0) go(i - 1); };
+  }
+  if (!dlg.open) dlg.showModal();
+  const body = dlg.querySelector('.tbody'); if (body) body.scrollTop = 0;
+}
 function stickCols() {
   if (window.innerWidth > 560) return;
   document.querySelectorAll('table.data').forEach(t => {
@@ -1129,8 +1319,9 @@ document.querySelectorAll('select.filter').forEach(sel => { if (sel.value) sel.o
   const dlg = document.getElementById('team-modal'), blob = document.getElementById('team-data');
   if (!dlg || !blob || !dlg.showModal) return;
   let data = blob.dataset.src ? null : JSON.parse(blob.textContent);
+  const own = data, cache = {};                          // a card on the Featured page names its sport's own file
   const body = dlg.querySelector('.tbody');
-  const load = () => data ? Promise.resolve(data) : fetch(blob.dataset.src).then(r => r.json()).then(d => (data = d));
+  const load = src => cache[src] ? Promise.resolve(data = cache[src]) : src ? fetch(src).then(r => r.json()).then(d => (data = cache[src] = d)) : Promise.resolve(data = own);
   const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls;
                                    if (text != null) e.textContent = text; return e; };
   const sign = v => (v > 0 ? '+' : v < 0 ? '−' : '') + Math.abs(v).toFixed(2);
@@ -1167,7 +1358,7 @@ document.querySelectorAll('select.filter').forEach(sel => { if (sel.value) sel.o
     box.append(el('div', 'tt v', 'Rating'), ty, svg, tx, el('div', 'tt h', /^[0-9]{4}-/.test(hist[last][0]) ? 'Date' : 'Week'));
     return box;
   }
-  function open(key) { load().then(() => show(key)).catch(() => {}); }
+  function open(key, src) { load(src || blob.dataset.src).then(() => show(key)).catch(() => {}); }
   function show(key) {
     const t = data[key]; if (!t) return;
     body.replaceChildren();
@@ -1207,7 +1398,7 @@ document.querySelectorAll('select.filter').forEach(sel => { if (sel.value) sel.o
     } else lg.append(el('p', 'tnote', 'No completed games yet.'));
     dlg.showModal(); dlg.querySelector('.tclose').focus();
   }
-  document.addEventListener('click', e => { const b = e.target.closest('[data-team]'); if (b) open(b.dataset.team); });
+  document.addEventListener('click', e => { const b = e.target.closest('[data-team]'); const fx = b && b.closest('article.fx'); if (b) open(b.dataset.team, fx && fx.dataset.teams); });
   dlg.querySelector('.tclose').onclick = () => dlg.close();
   dlg.addEventListener('click', e => { if (e.target === dlg) dlg.close(); });
 })();
@@ -1258,12 +1449,13 @@ document.querySelectorAll('select.filter').forEach(sel => { if (sel.value) sel.o
   const dlg = document.getElementById('mu-modal');
   if (!dlg || !dlg.showModal) return;
   const body = dlg.querySelector('.tbody'), src = document.getElementById('mu-src');
-  let ready = src ? null : Promise.resolve();
-  const load = () => ready || (ready = fetch(src.dataset.src).then(r => r.text())
-                                         .then(h => src.insertAdjacentHTML('afterend', h)).catch(() => { ready = null; }));
+  const got = {};
+  const load = url => !url ? Promise.resolve() : got[url] || (got[url] = fetch(url).then(r => { if (!r.ok) throw r.status; return r.text(); })
+                                         .then(h => dlg.insertAdjacentHTML('beforebegin', h)).catch(() => { delete got[url]; }));
   document.addEventListener('click', e => {
     const b = e.target.closest('[data-matchup]'); if (!b) return;
-    load().then(() => {
+    const fx = b.closest('article.fx');
+    load(fx ? fx.dataset.mu : src && src.dataset.src).then(() => {
       const t = document.getElementById('mu-' + b.dataset.matchup); if (!t) return;
       body.replaceChildren(t.content.cloneNode(true)); dlg.showModal(); dlg.querySelector('.tclose').focus();
     });
@@ -1305,6 +1497,7 @@ document.querySelectorAll('table.sortable').forEach(t => {
 // for the rest of the session, so reloading doesn't wipe it.
 (function () {
   const page = location.pathname.split('/').pop() || 'index.html';
+  if (page === 'index.html') return;                     // home shows copies of a few cards
   const KEY = 'ap_seen_' + page, SKEY = 'ap_base_' + page;
   const cards = Array.from(document.querySelectorAll('article.card.game[data-gid]:not(.final)'));
   if (!cards.length) return;
@@ -1318,7 +1511,7 @@ document.querySelectorAll('table.sortable').forEach(t => {
     const ra = c.querySelector('.gapwhy');
     if (ra) { const cl = ra.cloneNode(true); cl.querySelectorAll('.hint, .ranum').forEach(h => h.remove()); r = hash(clean(cl.textContent)); }
     const inj = c.querySelector('.injrow .injlist'), qb = c.querySelector('.qbrow');
-    return { m: line(foot(c, 'Market')), p: (foot(c, 'Projected') || foot(c, 'AlphaPoint')), i: hash(clean(inj ? inj.textContent : '')), r: r,
+    return { m: line(foot(c, 'Market')), p: (foot(c, 'Projected') || foot(c, 'Our line')), i: hash(clean(inj ? inj.textContent : '')), r: r,
              q: hash(clean(qb ? qb.textContent : '')) };
   };
   let base = null;
@@ -1378,7 +1571,7 @@ document.querySelectorAll('table.sortable').forEach(t => {
   if (!cards.length || !document.createElement('canvas').getContext) return;
   const css = getComputedStyle(document.documentElement);
   const DISPLAY = (css.getPropertyValue('--display') || 'sans-serif').trim();
-  const SPORT = (document.title.match(/AlphaPoint (.+?) Dashboard/) || [, ''])[1];
+  const SPORT = (document.title.match(/AlphaPoint (.+?) Dashboard/) || [, ''])[1], fxOf = c => c.closest('article.fx[data-sport]');
   const clean = s => (s || '').replace(/\\s+/g, ' ').trim();
   const foot = (c, label) => { const d = Array.from(c.querySelectorAll('footer > div')).find(x => x.textContent.indexOf(label) === 0);
                                return d ? clean(d.textContent.slice(label.length)).replace(/^[?] */, '') : ''; };
@@ -1393,8 +1586,8 @@ document.querySelectorAll('table.sortable').forEach(t => {
       if (!abbr || abbr === 'none' || abbr === 'normal') abbr = clean(lg.textContent);
       fill = st.backgroundColor || fill; ring = bf.borderTopColor || ring; ink = af.color || st.color || ink;
     }
-    return { abbr: abbr, fill: fill, ring: ring, ink: ink, name: clean((side.querySelector('.gname button, .gname') || side).childNodes[0]
-             ? (side.querySelector('.gname button') || side.querySelector('.gname')).firstChild.textContent : side.textContent) };
+    const tl = side.querySelector('.gname .tlink'), gn = side.querySelector('.gname');
+    return { abbr: abbr, fill: fill, ring: ring, ink: ink, name: clean(tl ? tl.textContent : gn && gn.firstChild ? gn.firstChild.textContent : side.textContent) };
   };
   const fit = (ctx, text, max, size, weight) => {
     let s = size;
@@ -1414,7 +1607,8 @@ document.querySelectorAll('table.sortable').forEach(t => {
     x.fillStyle = '#4b8dff'; x.fillText(' SPORTS', 60 + aw, 78);
     const when = clean((c.querySelector('header span') || {}).textContent);
     x.fillStyle = '#93a0b2'; x.font = '600 26px ' + DISPLAY; x.textAlign = 'right';
-    x.fillText((SPORT ? SPORT.toUpperCase() + '  ·  ' : '') + when.toUpperCase(), W - 60, 78); x.textAlign = 'left';
+    const sp = fxOf(c) ? fxOf(c).dataset.sport : SPORT;
+    x.fillText((sp ? sp.toUpperCase() + '  ·  ' : '') + when.toUpperCase(), W - 60, 78); x.textAlign = 'left';
     const sides = Array.from(c.querySelectorAll(':scope > .side')).map(badge);
     sides.forEach((t, i) => {
       const cy = 170 + i * 104, cx = 104, r = 40;
@@ -1425,15 +1619,16 @@ document.querySelectorAll('table.sortable').forEach(t => {
       x.fillText(t.name, 168, cy + 17);
       x.fillStyle = '#93a0b2'; x.font = '600 22px ' + DISPLAY; x.fillText(i === 0 ? 'AWAY' : 'HOME', 168, cy - 30);
     });
-    const edge = foot(c, 'Edge') || foot(c, 'Gap'), em = edge.match(/^(.*) ([0-9.]+)$/);
+    const edge = foot(c, 'Edge') || foot(c, 'Gap'), gm = edge.match(/^([0-9.]+) points? toward (.+)$/), em = gm ? [0, gm[2], gm[1]] : null;
     const lm = Array.from(c.querySelectorAll('.lmove')).find(d => { const k = d.querySelector('.k'); return k && clean(k.textContent).indexOf('Line') === 0; });
     if (lm) {
-      const t = clean(lm.textContent).replace(/^Line[?]? */, '');
+      const lc = lm.cloneNode(true); lc.querySelectorAll('.newsflag').forEach(n => n.remove());
+      const t = clean(lc.textContent).replace(/^Line[?]? */, '');
       x.fillStyle = '#93a0b2'; x.font = '700 22px ' + DISPLAY; x.fillText('LINE', 60, 352);
       x.fillStyle = '#e6ebf2'; x.font = fit(x, t, W - 190, 30, '600'); x.fillText(t, 130, 352);
     }
-    const boxes = [['OUR NUMBER', (foot(c, 'Projected') || foot(c, 'AlphaPoint')), '#4b8dff'], ['MARKET', foot(c, 'Market'), '#e6ebf2'],
-                   ['GAP', em ? em[2] + ' pts · ' + em[1] : (edge || '—'), '#f5b942']];
+    const boxes = [['OUR NUMBER', (foot(c, 'Projected') || foot(c, 'Our line')), '#4b8dff'], ['MARKET', foot(c, 'Market'), '#e6ebf2'],
+                   ['GAP', em ? em[2] + (em[2] === '1' ? ' pt · ' : ' pts · ') + em[1] : (edge || '—'), '#f5b942']];
     const bw = (W - 120 - 2 * 24) / 3;
     boxes.forEach((b, i) => {
       const bx = 60 + i * (bw + 24), by = 405;
@@ -1450,7 +1645,8 @@ document.querySelectorAll('table.sortable').forEach(t => {
     return cv;
   }
   function link(c) {
-    const sec = c.closest('section.page');
+    const sec = c.closest('section.page'), fx = fxOf(c);
+    if (fx && fx.dataset.href) return new URL(fx.dataset.href + '~g-' + c.dataset.gid, location.href).href;    // Featured: link to its sport's page
     return location.origin + location.pathname + '#' + (sec ? sec.id : 'games') + '~g-' + c.dataset.gid;
   }
   async function share(c) {
@@ -1474,8 +1670,9 @@ document.querySelectorAll('table.sortable').forEach(t => {
     const b = document.createElement('button');
     b.type = 'button'; b.className = 'gshare'; b.textContent = 'Share';
     b.addEventListener('click', e => { e.stopPropagation(); share(c); });
-    const chips = c.querySelector('.gchips');
-    if (chips) chips.insertBefore(b, chips.querySelector('.gmore'));
+    const chips = c.querySelector('.gchips'), acts = c.querySelector('.gacts');
+    if (acts) acts.appendChild(b);
+    else if (chips) chips.insertBefore(b, chips.querySelector('.gmore'));
     else { const d = document.createElement('div'); d.className = 'gchips'; d.appendChild(b); c.appendChild(d); }
   });
   window.apShareDraw = draw;            // for testing
@@ -1485,20 +1682,21 @@ document.querySelectorAll('table.sortable').forEach(t => {
 // the top of each day / week list. Saved per sport in this browser only.
 (function () {
   const page = location.pathname.split('/').pop() || 'index.html';
-  const KEY = 'ap_fav_' + page;
   const cards = Array.from(document.querySelectorAll('article.card.game'));
   if (!cards.length) return;
-  let fav = [];
-  try { fav = JSON.parse(localStorage.getItem(KEY) || '[]'); } catch (e) { fav = []; }
-  const save = () => { try { localStorage.setItem(KEY, JSON.stringify(fav)); } catch (e) {} };
+  // saved per sport page; the Featured page and the home page show cards from several sports
+  const keyOf = c => { const fx = c.closest('article.fx[data-sport]'); return 'ap_fav_' + (fx ? fx.dataset.sport + '.html' : page); };
+  const favs = {};
+  cards.forEach(c => { const k = keyOf(c); if (!favs[k]) { try { favs[k] = JSON.parse(localStorage.getItem(k) || '[]'); } catch (e) { favs[k] = []; } } });
+  const isFav = (k, t) => (favs[k] || []).indexOf(t) >= 0;
   const nameOf = side => { const n = side.querySelector('.gname'); if (!n) return '';
                            const b = n.querySelector('button'); return (b ? b.textContent : n.firstChild ? n.firstChild.textContent : '').trim(); };
   const order = new Map(cards.map((c, i) => [c, i]));
   function apply() {
-    document.querySelectorAll('.favbtn').forEach(b => { const on = fav.indexOf(b.dataset.team) >= 0;
+    document.querySelectorAll('.favbtn').forEach(b => { const on = isFav(b.dataset.fav, b.dataset.favteam);
       b.classList.toggle('on', on); b.textContent = on ? '★' : '☆';
-      b.title = on ? 'Unpin ' + b.dataset.team : 'Pin ' + b.dataset.team + ': their games go first'; });
-    cards.forEach(c => c.classList.toggle('favgame', Array.from(c.querySelectorAll(':scope > .side')).some(s => fav.indexOf(nameOf(s)) >= 0)));
+      b.title = on ? 'Unpin ' + b.dataset.favteam : 'Pin ' + b.dataset.favteam + ': their games go first'; b.setAttribute('aria-label', b.title); });
+    cards.forEach(c => c.classList.toggle('favgame', Array.from(c.querySelectorAll(':scope > .side')).some(s => isFav(keyOf(c), nameOf(s)))));
     document.querySelectorAll('.games').forEach(box => {
       const kids = Array.from(box.querySelectorAll(':scope > article.card.game'));
       const rank = c => (c.classList.contains('final') ? 2 : c.classList.contains('favgame') ? 0 : 1);
@@ -1509,10 +1707,11 @@ document.querySelectorAll('table.sortable').forEach(t => {
     const t = nameOf(s), n = s.querySelector('.gname');
     if (!t || !n) return;
     const b = document.createElement('button');
-    b.type = 'button'; b.className = 'favbtn'; b.dataset.team = t;
+    b.type = 'button'; b.className = 'favbtn'; b.dataset.favteam = t; b.dataset.fav = keyOf(c);
     b.addEventListener('click', e => { e.stopPropagation();
-      fav = fav.indexOf(t) >= 0 ? fav.filter(x => x !== t) : fav.concat([t]); save(); apply(); });
-    n.appendChild(b);
+      const k = keyOf(c), v = favs[k]; favs[k] = v.indexOf(t) >= 0 ? v.filter(x => x !== t) : v.concat([t]);
+      try { localStorage.setItem(k, JSON.stringify(favs[k])); } catch (e) {} apply(); });
+    s.appendChild(b);
   }));
   apply();
 })();
@@ -1601,7 +1800,7 @@ document.querySelectorAll('table.sortable').forEach(t => {
   const show = () => {
     clear();
     const s = steps[stepNo];
-    if (s.modal) { const d = card.querySelector('dialog'); if (d && !d.open) d.showModal(); }
+    if (s.modal) { const d = card.querySelector('dialog'); if (d && !d.open) apDetails(d); }
     on = s.el(); if (on) { on.classList.add('tour-on'); on.scrollIntoView({ block: 'center', behavior: 'smooth' }); }
     pop.innerHTML = '<div class="tourh">' + (stepNo + 1) + ' of ' + steps.length + ' · ' + s.t + '</div><p>' + s.b + '</p>' +
       '<div class="tourb"><button type="button" data-a="skip">Skip</button>' + (stepNo ? '<button type="button" data-a="back">Back</button>' : '') +
@@ -1617,14 +1816,14 @@ document.querySelectorAll('table.sortable').forEach(t => {
     const dlg = card.querySelector('dialog');
     const sharp = dlg && Array.from(dlg.querySelectorAll('.lmove')).find(x => x.textContent.indexOf('Sharp market') >= 0);
     steps = [
-      { t: 'Our line', b: 'AlphaPoint is the number our ratings project for this game: the favorite and by how many points.', el: () => f[0] },
-      { t: 'The market', b: 'Market is the posted line from the sportsbooks. Same format as ours, so you can compare them at a glance.', el: () => f[1] },
-      { t: 'The gap', b: 'Edge is how far apart the two numbers are, and which side our number likes. 3+ points is highlighted. It is a reason to look closer, not a bet.', el: () => f[2] }
+      { t: 'Our line', b: 'This is the number our ratings project for this game: the favorite and by how many points.', el: () => f[0] },
+      { t: 'The market', b: 'The posted line from the sportsbooks. On the line below, the blue dot is ours and the open circle is the market.', el: () => f[1] },
+      { t: 'The gap', b: 'How far apart the two numbers are, and which side our number likes. 3+ points is highlighted. It is a reason to look closer, not a bet.', el: () => f[2] }
     ];
     if (f[2] && f[2].textContent.indexOf('Gap') === 0) {      // NBA / NHL: market-based ratings, a gap is not an edge
       const pct = f[0].textContent.indexOf('%') >= 0;
-      steps[0].b = 'AlphaPoint is where the line would be going by how the market has rated these teams lately' + (pct ? ': the favorite, its chance to win and the fair price.' : ': the favorite and by how many points.');
-      steps[2].b = 'Gap is how far apart the two numbers are. ' + (pct ? '5%' : '3 points') + ' or more is highlighted. It usually means something changed, like an injury' + (pct ? ' or the goalie' : '') + '. It is something to explain, not a bet.';
+      steps[0].b = 'This is where the line would be going by how the market has rated these teams lately' + (pct ? ': the favorite, its chance to win and the fair price.' : ': the favorite and by how many points.');
+      steps[2].b = 'How far apart the two numbers are. ' + (pct ? '5%' : '3 points') + ' or more is highlighted. It usually means something changed, like an injury' + (pct ? ' or the goalie' : '') + '. It is something to explain, not a bet.';
     }
     const ra = card.querySelector('.gra');
     if (ra) steps.push({ t: 'Research Assistant', b: 'A one-line read on why the gap exists: news, injuries, matchup or a stale number. Researched only when a gap is big enough to matter.', el: () => ra });
@@ -1674,6 +1873,15 @@ LOGO_SVG = ('<svg class="logo-mk" viewBox="0 0 160 160" aria-hidden="true"><rect
             '<circle cx="80" cy="34" r="14" fill="#4b8dff"/></svg>')
 
 
+# One row of sport links on every page (2026-12-15: move between sports without going back to the home page)
+SITE_NAV = [('featured.html', 'Featured'), ('nfl.html', 'NFL'), ('cfb.html', 'CFB'), ('cbb.html', 'CBB'), ('nba.html', 'NBA'), ('nhl.html', 'NHL')]
+
+
+def site_nav(league):
+    return '<nav class="sports" aria-label="Sports">' + ''.join(
+        f'<a href="{p}"{" aria-current=page" if n.lower() == str(league).lower() else ""}>{n}</a>' for p, n in SITE_NAV) + '</nav>'
+
+
 def render_page(*, title, league, headline, meta_items, tabs, footer, extra='', subtitle=''):
     """
     tabs: list of (id, label, html). The first tab opens by default (or the one in the link's #hash).
@@ -1701,6 +1909,7 @@ def render_page(*, title, league, headline, meta_items, tabs, footer, extra='', 
     <div class="brand"><a class="mark" href="index.html" title="AlphaPoint Sports home">{LOGO_SVG}Alpha<span>Point</span> Sports</a><span class="league">{esc(league)}</span></div>
     <div class="meta">{meta}</div>
   </div>
+  {site_nav(league)}
   <h1 class="title{' has-sub' if subtitle else ''}">{esc(headline)}</h1>{f'<p class="subtitle">{esc(subtitle)}</p>' if subtitle else ''}
   <nav class="tabs" role="tablist">{nav}</nav>
   <button type="button" class="tabmore" aria-label="More tabs" tabindex="-1">&rsaquo;</button>

@@ -135,7 +135,7 @@ def check_page(sport, path):
     owed = _owed(sport)       # gaps the Research Assistant owes now (gap_todo)
     for c in cards:
         gid = (re.search(r'data-gid="([^"]+)"', c) or [None, '?'])[1]
-        ours = _foot(c, 'AlphaPoint') or _foot(c, 'Projected')
+        ours = _foot(c, 'Our line') or _foot(c, 'AlphaPoint') or _foot(c, 'Projected')
         mkt, edge = _foot(c, 'Market'), _foot(c, 'Edge') or _foot(c, 'Gap')      # NBA / NHL say Gap
         if not ours or mkt is None or edge is None:
             no_line.append(gid)
@@ -149,7 +149,7 @@ def check_page(sport, path):
     # build and all 40 bowl cards showed no line of ours, while the check above passed them)
     # ('PICK' is a line; CBB games against non-Division I teams have no rating on purpose)
     no_ours = [(re.search(r'data-gid="([^"]+)"', c) or [None, '?'])[1] for c in up
-               if 'Non-D1' not in c[:300] and not re.search(r'\d|PICK', _foot(c, 'AlphaPoint') or _foot(c, 'Projected') or '')]
+               if 'Non-D1' not in c[:300] and not re.search(r'\d|PICK', _foot(c, 'Our line') or _foot(c, 'AlphaPoint') or _foot(c, 'Projected') or '')]
     if no_ours and len(no_ours) * 2 > len(up):
         fails.append(f'{len(no_ours)} of {len(up)} upcoming games have no line of ours (model failed? e.g. {no_ours[0]})')
     elif no_ours:
@@ -219,8 +219,13 @@ def check_home(path):
     page = open(path, encoding='utf-8').read()
     if '>News: ' in page:
         fails.append("'News:' chips are back on the home page")
-    if not re.search(r'Full preview|Game card', page):
-        warns.append('no featured game previews on the home page')
+    if 'class="card fx"' not in page:
+        warns.append('no featured games on the home page')
+    feat = os.path.join(os.path.dirname(path), 'featured.html')
+    if not os.path.exists(feat):
+        fails.append('Featured page missing')
+    elif 'class="card fx"' not in open(feat, encoding='utf-8').read():
+        warns.append('no games on the Featured page')
     return fails, warns
 
 

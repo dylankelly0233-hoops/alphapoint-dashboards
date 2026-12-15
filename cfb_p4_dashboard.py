@@ -1039,12 +1039,12 @@ def generate_html(p4, vals, sched, week, season_type, info):
         card = theme.game_card(when, venue, side(r.away, r.away_rating, r.away_value),
                                side(r.home, r.home_rating, r.home_value), proj, mkt, r.score, edge, tag_html, move,
                                gid=r.game_id, group=f'{group_of.get(r.home, "FCS")}|{group_of.get(r.away, "FCS")}',
-                               popup=True, blurb=blurb, facts=facts)
+                               popup=True, blurb=blurb, facts=facts, nums=(pm, mkt_margin))
         reasons = info['featured'].get(r.game_id)
         if reasons:
             hfa = _hfa(r)
             head = mu.headline(prof, MU_CATS, r.away, r.home, str) if r.home in prof and r.away in prof else None
-            d = {'game_id': r.game_id, 'away': r.away, 'home': r.home, 'neutral': r.neutral, 'reasons': reasons,
+            d = {'sport': 'cfb', 'kick': r.kick, 'game_id': r.game_id, 'away': r.away, 'home': r.home, 'neutral': r.neutral, 'reasons': reasons,
                  'away_rank': info['ranks'].get(r.away), 'home_rank': info['ranks'].get(r.home), 'when': when,
                  'ours': r.margin, 'market': mkt_margin, 'opened': info['opened'].get(str(r.game_id)),
                  'confidence': ex.confidence_level(info['by_source'].get(r.home, {}), info['by_source'].get(r.away, {}), hfa, big),

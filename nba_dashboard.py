@@ -233,7 +233,7 @@ def generate_html(power, metrics, days, info):
             mkt = ((mr.no_line(g) if not g['score'] else '—') if pd.isna(g['market'])
                    else _line_text(short[g['home']] if g['market'] >= 0 else short[g['away']], abs(g['market']))
                    + (f" ({g['market_book']})" if g.get('market_book') else ''))
-            side = lambda t, rt: {'name': full.get(t, t), 'logo': logo(t), 'rating': rt, 'sd': sd, 'key': t,
+            side = lambda t, rt: {'name': full.get(t, t), 'short': short.get(t, ''), 'logo': logo(t), 'rating': rt, 'sd': sd, 'key': t,
                                   'signal': _pill(comp.get(t), gp.get(t, 0)), 'color': color.get(t, '')}
             when = mr.when(g)
             line_html = ex.line_move(info['opened'].get(g['game_id']), g['market'], pm, short[g['home']], short[g['away']],
@@ -269,14 +269,14 @@ def generate_html(power, metrics, days, info):
             card = theme.game_card(when, venue, side(g['away'], a_r), side(g['home'], h_r),
                                    proj, mkt, g['score'],
                                    mr.gap_html('nba', pm - g['market']), move=move, edge_label='Gap',
-                                   gid=g['game_id'], popup=True, blurb=blurb, facts=who_html + line_html)
+                                   gid=g['game_id'], popup=True, blurb=blurb, facts=who_html + line_html, nums=(pm, g['market']))
             cards += card
             reasons = info['featured'].get(g['game_id'])
             if reasons:
                 nm = lambda t: short.get(t, t)
                 has_mu = g['home'] in mprof and g['away'] in mprof
                 head = mu.headline(mprof, mu.BASKETBALL_CATS, g['away'], g['home'], nm) if has_mu else None
-                d = {'game_id': g['game_id'], 'away': nm(g['away']), 'home': nm(g['home']), 'neutral': g['neutral'],
+                d = {'sport': 'nba', 'kick': g['kick'], 'game_id': g['game_id'], 'away': nm(g['away']), 'home': nm(g['home']), 'neutral': g['neutral'],
                      'reasons': reasons, 'when': _when(g), 'plural': True,
                      'lead': (f"Our Game of the Day: the {full.get(g['away'])} (#{int(power.set_index('abbr').at[g['away'], 'rank'])} "
                               f"in our power ratings) visit the {full.get(g['home'])} "

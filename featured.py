@@ -4,9 +4,8 @@ AlphaPoint Sports — Featured games (Game of the Day for NBA)
 Dylan Kelly
 
 Each sport picks its marquee games (ranked vs ranked and upset watch in college, primetime in the NFL,
-the best matchup of the day in the NBA). Every featured game gets one large card:
-  why it's featured · an analyst-style preview · the regular game card · value signals and injuries
-  for both teams · the full matchup grid (open, not behind a button)
+the best matchup of the day in the NBA). Every featured game gets the regular short card with why it is featured and up
+to three reasons; the written preview, value signals and injuries for both teams are in its Full details.
 
 The preview is written automatically from the same numbers on the page, so it's always current.
 It says where our numbers lean and why, the case against, and what to check — a lean, never a pick.
@@ -177,17 +176,52 @@ def preview(d):
 PREVIEWS = {}     # game id -> this build's preview, so the home page can show a shortened copy (extras.write_spots)
 
 
+def _luck(d):
+    """'BYU has won 1.4 more games than its play supports' for the luckier or unluckier of the two teams; '' if neither."""
+    sig = [(abs(w), t, w) for t, (s, w) in (d.get('signals') or {}).items() if s and not _nan(w)]
+    if not sig:
+        return ''
+    n, team, w = max(sig)
+    has, its = ('have', 'their') if d.get('plural') else ('has', 'its')
+    way = 'more' if w > 0 else 'fewer'
+    what = f'{n:.1f} {way} standings points' if d.get('value_unit') == 'points' else f'won {n:.1f} {way} games'
+    return f'{team} {has} {what} than {its} play supports'
+
+
 def card(d, game_card_html, panel_html='', side_notes=''):
-    """One featured game: reasons, preview, the regular game card, notes, and the open matchup grid."""
-    reasons = ''.join(f'<span class="fx-reason">{theme.esc(r)}</span>' for r in d.get('reasons', []))
+    """
+    One featured game (Dylan, 2026-12-15: one short page for every sport): the sport, why it's featured, and the regular
+    short card with up to three reasons (news, line move, matchup, luck). The written preview and the team notes are in
+    Full details; the matchup grid (panel_html) is behind the card's Matchup button, so it isn't repeated here.
+    build_site.featured_page() collects these from every league page.
+    """
     pv = d.get('preview_html') or preview(d)
     PREVIEWS[str(d.get('game_id'))] = {'html': pv, 'reasons': list(d.get('reasons', [])), 'when': d.get('when', ''),
                                        'title': f'{_named(d["away"], d.get("away_rank"))} @ {_named(d["home"], d.get("home_rank"))}'}
-    grid = f'<div class="fx-matchup">{panel_html}</div>' if panel_html else ''
-    return (f'<article class="card fx"><div class="fx-top">{reasons}</div>'
-            f'<div class="fx-body"><div class="fx-text"><h3>{theme.esc(_named(d["away"], d.get("away_rank")))} @ '
-            f'{theme.esc(_named(d["home"], d.get("home_rank")))}</h3><p class="fx-when">{theme.esc(d.get("when", ""))}</p>'
-            f'<div class="fx-words">{pv}</div></div><div class="fx-side">{game_card_html}{side_notes}</div></div>{grid}</article>')
+    m = re.search(r'<div class="gfront">(.*?)</div><div class="gacts">', game_card_html, re.S)
+    if m:
+        front = theme._rows(m.group(1))
+        if not any(r.startswith('<div class="gra">') for r in front):       # no research note: the top injury note
+            inj = next(((t, x[0]) for t, x in (d.get('injuries') or {}).items() if x), None)
+            if inj:
+                front = [r for r in front if '<b>News:</b>' not in r and '<b>Injuries:</b>' not in r]
+                front.insert(0, theme.why_line('News', theme.short_text(_plain(inj[1]) if inj[0] in theme.short_text(_plain(inj[1]), 22) else f'{inj[0]}: {_plain(inj[1])}', 22)))
+        if d.get('mismatch'):
+            front.append(theme.why_line('Matchup', d['mismatch']))
+        if _luck(d):
+            front.append(theme.why_line('Luck', _luck(d)))
+        status = [r for r in front if 'class="gwhen"' in r or 'class="gsoon"' in r]
+        front = [r for r in front if r not in status][:3] + status[:1]
+        game_card_html = game_card_html[:m.start(1)] + ''.join(front) + game_card_html[m.end(1):]
+        more = f'<div class="lmove fx-words">{theme.k("Preview")}{pv}</div>{side_notes}'
+        end = game_card_html.rindex('</div></dialog>')
+        game_card_html = game_card_html[:end] + more + game_card_html[end:]
+    kick = d.get('kick')
+    kick = kick.isoformat() if hasattr(kick, 'isoformat') and kick == kick else ''
+    sport = d.get('sport', '')
+    reasons = (d.get('reasons') or [''])[0]
+    return (f'<article class="card fx" data-sport="{sport}" data-kick="{kick}"><div class="fx-top"><span class="fsport">{sport.upper()}</span>'
+            f'<span class="fx-reason">{theme.esc(reasons)}</span></div>{game_card_html}</article>')
 
 
 def notes(d):
@@ -207,13 +241,9 @@ def notes(d):
 
 
 def tab(cards, intro, empty, gaps=False):
+    """A sport's featured cards. On the website build_site moves them to the Featured page (one page, every sport)."""
     return (f'<div class="sechead"><h2>{theme.esc(intro[0])}</h2><span class="hint">{theme.esc(intro[1])}</span></div>'
-            + (cards or f'<p class="hint">{theme.esc(empty)}</p>')
-            + theme.method_note('Previews are written automatically from the numbers on this page and refresh with every '
-                                'update. ' + ('They compare our line with the market and say what to check. ' if gaps else
-                                              'They state where our ratings lean and why, the case against, and what to check; '
-                                              'a lean is research, not a pick. ') + 'The matchup grid is the same one behind each game\'s '
-                                'Matchup button.'))
+            + (f'<div class="fxgrid">{cards}</div>' if cards else f'<p class="hint">{theme.esc(empty)}</p>'))
 
 
 def injuries(wire, team, n=2):
