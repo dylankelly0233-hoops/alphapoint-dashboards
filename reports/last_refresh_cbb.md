@@ -1,6 +1,6 @@
-Date: 2026-12-16 11:50
+Date: 2026-12-16 16:46
 Status: pushed
-Week 20261216; inputs built 2026-12-16 11:19 ET. Full run (previous notes were hours old).
-Injury Wire: 8 items; movers: Duke's Patrick Ngongba II (suspected high ankle sprain, imaging pending), Florida's Boogie Fland (shoulder, reevaluated before Grand Canyon).
-Research Assistant: 2 new team watches (Duke, Florida); 14 slate games, 1 flagged gap game re-used from earlier notes (unexplained); Alabama @ South Florida and Memphis @ Texas stories added.
-Warnings: limited re-research this run (CBS injury page returned no data); most older team entries keep their earlier checked times.
+Week 20261216; inputs built 2026-12-16 16:23 ET. Late check (re-check of the 4:20 PM notes; wire carried from the morning).
+Injury Wire: 8 items, unchanged; Duke's Patrick Ngongba II imaging result still not public (Duke plays Thursday); Florida's Boogie Fland has no new update (plays Friday).
+Research Assistant: Alabama @ South Florida updated (Richardson expected to play, three forwards out); Memphis @ Texas and team watches re-verified (Logue still unconfirmed); no flagged-game verdicts changed.
+Warnings: CBS injury page returned no data; limited searches.
