@@ -1,6 +1,6 @@
 {
  "sport": "cbb",
- "generated": "2026-12-16T03:20:30-05:00",
+ "generated": "2026-12-16T11:41:33-05:00",
  "teams": {
   "Dayton": {
    "checked": "2026-12-16T03:20:30-05:00",
@@ -315,7 +315,7 @@
    "checked": "2026-12-14T11:41:36-05:00"
   },
   "South Florida": {
-   "checked": "2026-12-15T16:46:37-05:00",
+   "checked": "2026-12-16T11:41:33-05:00",
    "watch": []
   },
   "Stetson": {
@@ -356,7 +356,7 @@
    ]
   },
   "Alabama": {
-   "checked": "2026-12-15T16:46:37-05:00",
+   "checked": "2026-12-16T11:41:33-05:00",
    "watch": [
     {
      "direction": "too_high",
@@ -407,15 +407,15 @@
    "checked": "2026-12-11T18:05:34-05:00"
   },
   "Duke": {
-   "checked": "2026-12-08T19:19:44-05:00",
+   "checked": "2026-12-16T11:41:33-05:00",
    "watch": [
     {
      "direction": "too_high",
-     "since": "2026-11-25",
-     "text": "Starter Dame Sarr (24.9 mpg) hurt his left leg late in the Nov. 25 UConn win; no MRI result has been reported and his status for Florida is up in the air. If he sits, our Duke rating is a bit high.",
-     "source": "Ball Durham",
-     "url": "https://balldurham.com/duke-vs-florida-how-to-watch-odds-injuries-more-for-top-15-matchup-in-gainesville",
-     "date": "2026-11-30"
+     "since": "2026-12-15",
+     "text": "Duke center Patrick Ngongba II, the team leader at 14.9 points a game, left Tuesday's win over Campbell with a suspected high ankle sprain; his status is unknown until imaging results, which could make Duke weaker.",
+     "source": "ESPN",
+     "url": "https://www.espn.com/mens-college-basketball/story/_/id/50795299/duke-patrick-ngongba-ii-hurts-ankle-win-vs-campbell",
+     "date": "2026-12-16"
     }
    ]
   },
@@ -441,16 +441,7 @@
    ]
   },
   "Grand Canyon": {
-   "watch": [
-    {
-     "direction": "too_high",
-     "since": "2026-12-01",
-     "text": "Starting guard Makaih Williams (11.1 points a game) and forward Omaha Biliew have been out in recent games; their status for Memphis is not confirmed.",
-     "source": "Grand Canyon Athletics (preview)",
-     "url": "https://gculopes.com/news/2026/12/10/mens-basketball-grand-canyon-lopes-memphis-tigers-preview",
-     "date": "2026-12-10"
-    }
-   ],
+   "watch": [],
    "checked": "2026-12-11T18:05:34-05:00"
   },
   "High Point": {
@@ -479,7 +470,7 @@
    "checked": "2026-12-12T16:49:17-05:00"
   },
   "Memphis": {
-   "checked": "2026-12-15T16:46:37-05:00",
+   "checked": "2026-12-16T11:41:33-05:00",
    "watch": [
     {
      "direction": "too_high",
@@ -802,15 +793,15 @@
    "watch": []
   },
   "Florida": {
-   "checked": "2026-12-01T20:19:43-05:00",
+   "checked": "2026-12-16T11:41:33-05:00",
    "watch": [
     {
-     "direction": "too_low",
+     "direction": "too_high",
      "since": "2026-11-10",
-     "text": "Guard Boogie Fland (25.2 mpg, shoulder) has missed Florida's last games since re-injuring it; he is a game-time decision vs Duke. If he plays, Florida is a bit stronger than its recent results.",
-     "source": "Ball Durham",
-     "url": "https://balldurham.com/duke-vs-florida-how-to-watch-odds-injuries-more-for-top-15-matchup-in-gainesville",
-     "date": "2026-11-30"
+     "text": "Florida guard Boogie Fland has missed four straight games with a shoulder injury and is being reevaluated before the Grand Canyon game; the Gators are thinner in the backcourt without him.",
+     "source": "Yahoo Sports",
+     "url": "https://sports.yahoo.com/mens-college-basketball/articles/floridas-todd-golden-reveals-latest-010032662.html",
+     "date": "2026-12-15"
     }
    ]
   },
@@ -841,7 +832,7 @@
   },
   "Indiana": {
    "watch": [],
-   "checked": "2026-12-12T10:20:12-05:00"
+   "checked": "2026-12-16T11:41:33-05:00"
   },
   "Iowa": {
    "checked": "2026-12-10T16:46:32-05:00",
@@ -1285,6 +1276,12 @@
   "Mercyhurst": {
    "watch": [],
    "checked": "2026-12-15T17:20:49-05:00"
+  },
+  "Georgia State": {
+   "watch": []
+  },
+  "Little Rock": {
+   "watch": []
   }
  },
  "games": {
@@ -2851,14 +2848,30 @@
    },
    "checked": "2026-12-06T10:01:56-05:00"
   },
-  "401920384": {},
-  "401909508": {},
-  "401929280": {},
-  "401909557": {},
-  "401911350": {},
-  "401929193": {},
-  "401911474": {},
-  "401909765": {},
+  "401920384": {
+   "checked": null
+  },
+  "401909508": {
+   "checked": null
+  },
+  "401929280": {
+   "checked": null
+  },
+  "401909557": {
+   "checked": null
+  },
+  "401911350": {
+   "checked": null
+  },
+  "401929193": {
+   "checked": null
+  },
+  "401911474": {
+   "checked": null
+  },
+  "401909765": {
+   "checked": null
+  },
   "401926138": {
    "checked": "2026-12-05T22:19:59-05:00"
   },
@@ -3886,6 +3899,30 @@
     "text": "Covers lists Northwestern guard Jayden Hodge out with an undisclosed injury.",
     "at": "2026-12-15T17:20:49-05:00"
    }
+  },
+  "401906766": {
+   "checked": "2026-12-16T11:41:33-05:00",
+   "basis": "team",
+   "story": "Alabama will play at South Florida without forwards Jamarion Davis-Fleming and Keitenn Bristow, both out week to week with leg and hip injuries. Freshman Tarris Bouie is out too, and freshman Jaxon Richardson (finger) is questionable (may or may not play). That makes Alabama thinner than its recent results.",
+   "sources": [
+    {
+     "source": "Yahoo Sports",
+     "url": "https://sports.yahoo.com/mens-college-basketball/articles/alabama-basketball-miss-least-three-173317636.html",
+     "date": "2026-12-15"
+    }
+   ]
+  },
+  "401906873": {
+   "checked": "2026-12-16T11:41:33-05:00",
+   "basis": "reported",
+   "story": "Memphis center Nemanja Popovic is out with an Achilles injury, which hurts the Tigers up front. Big man Maxim Logue missed three games with a concussion, and coach Penny Hardaway expects him to play at Texas, but that is not confirmed.",
+   "sources": [
+    {
+     "source": "Yahoo Sports",
+     "url": "https://sports.yahoo.com/mens-college-basketball/articles/memphis-basketball-coach-penny-hardaway-015903687.html",
+     "date": "2026-12-15"
+    }
+   ]
   }
  }
 }

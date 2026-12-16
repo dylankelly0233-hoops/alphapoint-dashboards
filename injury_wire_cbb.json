@@ -1,8 +1,28 @@
 {
  "sport": "cbb",
- "week": 20261215,
- "generated": "2026-12-15T16:46:37-05:00",
+ "week": 20261216,
+ "generated": "2026-12-16T11:41:33-05:00",
  "movers": [
+  {
+   "tag": "KEY",
+   "player": "Patrick Ngongba II",
+   "status": "questionable",
+   "text": "Duke center Patrick Ngongba II (14.9 points a game) left Tuesday's win over Campbell with a suspected high ankle sprain; coach Jon Scheyer said imaging was due Wednesday.",
+   "source": "ESPN",
+   "url": "https://www.espn.com/mens-college-basketball/story/_/id/50795299/duke-patrick-ngongba-ii-hurts-ankle-win-vs-campbell",
+   "date": "2026-12-16",
+   "team": "Duke"
+  },
+  {
+   "tag": "KEY",
+   "player": "Boogie Fland",
+   "status": "questionable",
+   "text": "Florida guard Boogie Fland (shoulder) has missed four straight games; coach Todd Golden said he will be reevaluated before the Grand Canyon game.",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/mens-college-basketball/articles/floridas-todd-golden-reveals-latest-010032662.html",
+   "date": "2026-12-15",
+   "team": "Florida"
+  },
   {
    "tag": "KEY",
    "player": "Collin Chandler",
@@ -12,16 +32,6 @@
    "url": "https://www.deseret.com/sports/2026/12/09/collin-chandler-missing-extended-time-with-wrist-injury/",
    "date": "2026-12-09",
    "team": "BYU"
-  },
-  {
-   "team": "NC State",
-   "tag": "KEY",
-   "player": "Kyle Evans",
-   "status": "out",
-   "text": "NC State C Kyle Evans (16.4 mpg) has a rib-cartilage injury; coach Justin Gainey ruled him out for the Dec. 15 game at UNC and for Ole Miss, about a week from practicing.",
-   "source": "Pack Insider",
-   "url": "https://packinsider.com/2026/12/13/gainey-rules-out-kyle-evans-for-unc-and-ole-miss-heres-what-the-numbers-say-that-costs-nc-state/",
-   "date": "2026-12-13"
   },
   {
    "team": "Alabama",
@@ -115,6 +125,30 @@
     "source": "Yahoo Sports",
     "url": "https://sports.yahoo.com/mens-college-basketball/articles/memphis-basketball-nemanja-popovi-injury-200210109.html",
     "date": "2026-12-14"
+   }
+  ],
+  "Duke": [
+   {
+    "tag": "KEY",
+    "player": "Patrick Ngongba II",
+    "status": "questionable",
+    "text": "Duke center Patrick Ngongba II (14.9 points a game) left Tuesday's win over Campbell with a suspected high ankle sprain; coach Jon Scheyer said imaging was due Wednesday.",
+    "source": "ESPN",
+    "url": "https://www.espn.com/mens-college-basketball/story/_/id/50795299/duke-patrick-ngongba-ii-hurts-ankle-win-vs-campbell",
+    "date": "2026-12-16",
+    "team": "Duke"
+   }
+  ],
+  "Florida": [
+   {
+    "tag": "KEY",
+    "player": "Boogie Fland",
+    "status": "questionable",
+    "text": "Florida guard Boogie Fland (shoulder) has missed four straight games; coach Todd Golden said he will be reevaluated before the Grand Canyon game.",
+    "source": "Yahoo Sports",
+    "url": "https://sports.yahoo.com/mens-college-basketball/articles/floridas-todd-golden-reveals-latest-010032662.html",
+    "date": "2026-12-15",
+    "team": "Florida"
    }
   ]
  }

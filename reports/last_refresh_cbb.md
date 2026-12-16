@@ -1,6 +1,6 @@
-Date: 2026-12-15 16:46
+Date: 2026-12-16 11:50
 Status: pushed
-Week 20261215; inputs built 2026-12-15 16:22 ET. Late check (re-check of the 4:21 PM notes; wire was from 11:41 AM).
-Injury Wire: 7 items; added Alabama Davis-Fleming + Bristow out (Bouie too) at South Florida, Memphis Popovic out 2-3 wks; kept BYU Chandler, NC State Evans, UNC Avdalas, Virginia Mallory.
-Research Assistant: Alabama rating watch added; Alabama, South Florida, Memphis, Texas re-stamped; 1 flagged gap game (San Francisco @ Texas State, unexplained, unchanged).
-Warnings: Memphis Logue's final status (Dec 15 call) not confirmed.
+Week 20261216; inputs built 2026-12-16 11:19 ET. Full run (previous notes were hours old).
+Injury Wire: 8 items; movers: Duke's Patrick Ngongba II (suspected high ankle sprain, imaging pending), Florida's Boogie Fland (shoulder, reevaluated before Grand Canyon).
+Research Assistant: 2 new team watches (Duke, Florida); 14 slate games, 1 flagged gap game re-used from earlier notes (unexplained); Alabama @ South Florida and Memphis @ Texas stories added.
+Warnings: limited re-research this run (CBS injury page returned no data); most older team entries keep their earlier checked times.
