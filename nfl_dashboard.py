@@ -614,7 +614,7 @@ def generate_html(power, vals, sched, week, info):
                                side(r.away, away, r.away_value), side(r.home, home, r.home_value),
                                proj, mkt, r.score,
                                theme.edge_text(pm, r.market, nick(home), nick(away)),   # spread_line is already the home margin
-                               tag_html, move, gid=r.game_id, popup=True, blurb=blurb, facts=facts, nums=(pm, r.market))
+                               tag_html, move, gid=r.game_id, popup=True, blurb=blurb, facts=facts)
         reasons = info['featured'].get(r.game_id)
         if reasons:
             hfa = 0.0 if r.neutral else HFA_POINTS

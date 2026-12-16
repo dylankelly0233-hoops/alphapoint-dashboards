@@ -269,7 +269,7 @@ def generate_html(power, metrics, days, info):
             card = theme.game_card(when, venue, side(g['away'], a_r), side(g['home'], h_r),
                                    proj, mkt, g['score'],
                                    mr.gap_html('nba', pm - g['market']), move=move, edge_label='Gap',
-                                   gid=g['game_id'], popup=True, blurb=blurb, facts=who_html + line_html, nums=(pm, g['market']))
+                                   gid=g['game_id'], popup=True, blurb=blurb, facts=who_html + line_html)
             cards += card
             reasons = info['featured'].get(g['game_id'])
             if reasons:

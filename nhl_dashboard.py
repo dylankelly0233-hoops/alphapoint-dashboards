@@ -430,8 +430,7 @@ def generate_html(power, metrics, days, info):
                               'key': t, 'signal': pill(t), 'color': color.get(t, ''), 'fmt': G2}
             card = theme.game_card(mr.when(g), 'Neutral site' if g['neutral'] else '',
                                    side(g['away']), side(g['home']), proj, mkt, g['score'], mr.gap_html('nhl', _gap(g)), move=move, edge_label='Gap',
-                                   gid=g['game_id'], popup=True, blurb=blurb, facts=inj_html + line_html + goalie_html,
-                                   nums=(100 * p, 100 * pm) if p == p and pm else None)
+                                   gid=g['game_id'], popup=True, blurb=blurb, facts=inj_html + line_html + goalie_html)
             cards += card
             reasons = info['featured'].get(g['game_id'])
             if reasons:

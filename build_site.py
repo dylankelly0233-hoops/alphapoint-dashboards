@@ -264,7 +264,7 @@ def guide():
             + wx.weather_row({'temp': 38, 'wind': 18, 'gust': 29, 'wet': 30}))
     card = theme.game_card('Sun 11/08 · 1:00 PM ET', '', team('Baltimore Ravens', 0.6),
                            team('Buffalo Bills', 2.9, theme.signal_pill(-1.2, 0.75, 1.5)), 'Bills −4.5', 'Bills −3',
-                           edge=theme.edge_text(4.5, 3.0, 'Bills', 'Ravens'), move=rows, popup=True, facts=rows, nums=(4.5, 3.0))
+                           edge=theme.edge_text(4.5, 3.0, 'Bills', 'Ravens'), move=rows, popup=True, facts=rows)
     read = ("<p><b>Gap:</b> we have Bills −4.5 against a market of −3, a 1.5-point edge toward Buffalo.</p>"
             "<p><b>Line:</b> the market has moved from −3.5 to −3, away from our number. Ask what it knows before "
             "trusting the edge.</p>"
@@ -655,8 +655,7 @@ def featured_page():
     body = ((f'<div class="fxfilter" role="group" aria-label="Sport">{chips}</div>' if len(order) > 1 else '') + cards if rows else
             '<p class="hint">No featured games right now. Every game is on its sport\'s page.</p>')
     body += theme.method_note(
-        'The blue dot is our line, the open circle is the market, and the bar between them is the gap. The scale is the same '
-        'for every spread. Featured games: prime time and showcase games in the NFL, ranked matchups and upset watches in '
+        'The gap is how far apart our line and the market are. Featured games: prime time and showcase games in the NFL, ranked matchups and upset watches in '
         'college, and a Game of the Day in the NBA and NHL. Research, not picks.')
     updated = now.strftime('%b %d, %I:%M %p').replace(' 0', ' ')
     page = theme.render_page(title='Featured games · AlphaPoint Sports', league='Featured', headline='Featured games',

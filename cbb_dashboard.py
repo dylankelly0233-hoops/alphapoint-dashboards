@@ -884,7 +884,7 @@ def generate_html(power, metrics, days, info):
             card = theme.game_card(when, venue,
                                    side(g['away'], a_r, g['away_espn']), side(g['home'], h_r, g['home_espn']),
                                    proj, mkt, g['score'], theme.edge_text(pm, g['market'], g['home'], g['away']),
-                                   move=move, gid=g['game_id'], popup=True, blurb=blurb, facts=facts, nums=(pm, g['market']),
+                                   move=move, gid=g['game_id'], popup=True, blurb=blurb, facts=facts,
                                    group=f'{group_of.get(g["home"], "MM Non-D1")}|{group_of.get(g["away"], "MM Non-D1")}')
             cards += card
             reasons = info['featured'].get(g['game_id'])

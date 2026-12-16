@@ -335,51 +335,19 @@ def _front_rows(facts, researched):
     return ''.join(out)
 
 
-AXIS_PER = 8        # % of the number line per point (or per 1% win chance): the same on every card
-
-
-def _number_line(nums, away, home):
-    """Our line (blue dot) and the market (open circle) between the two badges. nums = (ours, market), home margins."""
-    if not nums or any(_isnan(v) for v in nums):
-        return ''
-    mid = sum(nums) / 2
-    a, b = (max(5.0, min(95.0, 50 + (v - mid) * AXIS_PER)) for v in nums)
-    return (f'<span class="axis" aria-hidden="true">{logo_img(away["name"], away["logo"], "sm")}<span class="track">'
-            f'<i class="seg" style="left:{min(a, b):.1f}%;width:{abs(a - b):.1f}%"></i><i class="mdot" style="left:{b:.1f}%"></i>'
-            f'<i class="odot" style="left:{a:.1f}%"></i></span>{logo_img(home["name"], home["logo"], "sm")}</span>')
-
-
-def _gap_words(edge):
-    """The gap spelled out: 'Patriots 5' -> '5 points toward Patriots'. NBA / NHL gaps give no side (market_rating.gap_html)."""
-    m = re.fullmatch(r'<span class="([^"]*)">(.*)</span>', edge or '', re.S)
-    if not m:
-        return '<span class="edge none">—</span>'
-    cls, t = m.groups()
-    pts = lambda n: f'<b>{n} {"point" if n == "1" else "points"}</b>'
-    if t == 'Even':
-        return f'<span class="{cls}">In line with the market</span>'
-    if (x := re.fullmatch(r'([\d.]+)%', t)):
-        return f'<span class="{cls}"><b>{x.group(1)}%</b> apart</span>'
-    if (x := re.fullmatch(r'([\d.]+) pts?', t)):
-        return f'<span class="{cls}">{pts(x.group(1))} apart</span>'
-    if (x := re.fullmatch(r'(.+) ([\d.]+)', t)):
-        return f'<span class="{cls}">{pts(x.group(2))} toward {x.group(1)}</span>'
-    return edge
-
-
 def game_card(when, venue, away, home, projected, market, final='', edge='', tags='', move='', labels=('A', 'H'), gid=None,
-              group=None, popup=False, blurb='', facts='', edge_label='Edge', nums=None):
+              group=None, popup=False, blurb='', facts='', edge_label='Edge'):
     """
     away / home: dict(name, logo, rating, sd, signal, color, key). key makes the name open the team page.
     projected / market / edge: already-formatted strings. tags: situational tag pills (extras.tag);
     move: line-movement row (extras.line_move).
-    popup (Dylan, 2026-11-30: cards too full; 2026-12-15: still too wordy): the front shows the teams, our line and the
-    market on a number line (nums = both as home margins) and one or two short reasons. 'Full details' opens everything
+    popup (Dylan, 2026-11-30: cards too full; 2026-12-15: still too wordy): the front shows the teams, one strip (our
+    line, the market, the gap) and one or two short reasons. 'Full details' opens everything
     else in a pop-up: ratings, luck, facts, notes and all of `move`.
     """
     if popup:
         return _short_card(when, venue, away, home, projected, market, final, edge, tags, move, labels, gid, group, blurb, facts,
-                           edge_label, nums)
+                           edge_label)
     def side(t, label):
         stripe = f' style="--team:{t["color"]}"' if t.get('color') else ''
         return (f'<div class="side"{stripe}><span class="ha">{label}</span>{logo_img(t["name"], t["logo"])}'
@@ -412,11 +380,11 @@ def game_card(when, venue, away, home, projected, market, final='', edge='', tag
             f'<div>{k(edge_label)}{edge or "—"}</div>{final_html}</footer>{toggle}{move}</article>')
 
 
-def _short_card(when, venue, away, home, projected, market, final, edge, tags, move, labels, gid, group, blurb, facts, edge_label, nums):
+def _short_card(when, venue, away, home, projected, market, final, edge, tags, move, labels, gid, group, blurb, facts, edge_label):
     """The popup=True card (see game_card). The footer's labels and order are read by the page script and site_check.py."""
     city = lambda t: t['name'][:-len(t['short'])] if t.get('short') and t['name'] != t['short'] and t['name'].endswith(' ' + t['short']) else ''
     cut = lambda t, s: (s or '').replace(esc(t['name']), f'<i class="fcity">{esc(city(t))}</i>{esc(t["short"])}') if city(t) else s
-    # a fair price or the sportsbook's name, '(−161)' or '(DraftKings)', goes on its own small line under the number
+    # a fair price or the sportsbook's name, '(−161)' or '(DraftKings)', is smaller than the number
     both = lambda s: re.sub(r' (\([^()]+\)(?: \([^()]+\))*)$', r' <small>\1</small>', cut(home, cut(away, s)) or '')
 
     def side(t):
@@ -446,8 +414,8 @@ def _short_card(when, venue, away, home, projected, market, final, edge, tags, m
     return (f'<article class="card game gx{" final" if final else ""}"{gattr}><header><span>{esc(when)}</span><span>{esc(venue_front)}</span></header>'
             f'{tags_html}{side(away)}{side(home)}'
             f'<footer><div class="gours">{k("Our line")}<b>{both(projected)}</b></div><div class="gmkt">{k("Market")}<span>{both(market)}</span></div>'
-            f'{_number_line(nums, away, home)}<div class="ggap{"" if has_gap else " none"}"><span class="k">{esc(edge_label)}{tip(edge_label)}</span>'
-            f'{_gap_words(edge)}</div>{final_html}</footer>'
+            f'<div class="ggap{"" if has_gap else " none"}{" pro" if edge_label == "Gap" else ""}"><span class="k">Gap{tip(edge_label)}</span>'
+            f'{edge or "—"}</div>{final_html}</footer>'
             f'<div class="gfront">{"".join(front)}{"" if final else _front_rows(facts, researched)}</div>'
             '<div class="gacts"><button type="button" class="gpop" onclick="apDetails(this.closest(\'.card\').querySelector(\'dialog.gmodal\'))">Full details</button></div>'
             f'<dialog class="tmodal gmodal" aria-label="{title}" onclick="if (event.target === this) this.close()">'
@@ -1119,22 +1087,14 @@ table.data { font-size: 15px; line-height: 1.45; }
 .card.game.gx header { border-bottom: 0; padding-bottom: 4px; }
 .gx .side { border: 0 !important; padding: 5px 14px; } .gx .gname { font-size: 17px; } .gx .side .fcity { display: none; }
 .gx .favbtn { margin: 0; font-size: 18px; }
-.card.game.gx footer { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0 12px; margin: 4px 14px 0; padding: 8px 0 10px; border: 0; border-bottom: 1px solid var(--line);
-  border-radius: 0; background: none; }
-.card.game.gx footer .k { margin: 0 0 2px; font: 500 14px/1.3 var(--body); letter-spacing: 0; text-transform: none; }
-.card.game.gx footer b, .card.game.gx footer .gmkt > span:not(.k) { font: 700 20px/1.15 var(--display); letter-spacing: 0; }
-.card.game.gx footer small { display: block; font: 500 14px/1.3 var(--body); color: var(--muted); } .gx footer > div { min-width: 0; }
-.gx .gours, .card.game.gx .gours .k { color: var(--accent); } .gx .gmkt { text-align: right; } .gx footer .fcity { display: none; }
-.gx .axis { flex: 1 0 100%; display: flex; align-items: center; gap: 10px; margin: 8px 0 4px; } .gx .axis .logo { width: 22px; height: 22px; }
-.track { position: relative; flex: 1; height: 20px; } .track::before { content: ""; position: absolute; inset: 9px 0; background: var(--line); border-radius: 1px; }
-.track i { position: absolute; top: 50%; transform: translateY(-50%); } .track .seg { height: 8px; background: color-mix(in srgb, var(--accent) 38%, var(--surface)); }
-.track .mdot, .track .odot { border-radius: 50%; translate: -50% 0; } .track .mdot { box-sizing: border-box; width: 18px; height: 18px; background: var(--surface); border: 2.5px solid var(--ink); }
-.track .odot { width: 11px; height: 11px; background: var(--accent); }
-.gx .ggap { flex: 1 0 100%; display: flex; flex-direction: row-reverse; justify-content: center; align-items: center; gap: 2px; } .gx .ggap.none { display: none; }
-.card.game.gx .ggap .k { font-size: 0; margin: 0; } .card.game.gx .ggap .edge, .card.game.gx .ggap .edge b { font: 400 15px/1.3 var(--body); letter-spacing: 0; }
-.gx .ggap .edge { color: var(--ink); } .card.game.gx .ggap .edge b { font-weight: 700; }
-.card.game.gx .ggap .edge.strong { padding: 2px 8px; background: color-mix(in srgb, var(--accent) 14%, var(--surface)); color: var(--ink); }
-.gx .gfin { flex: 1 0 100%; display: flex; justify-content: center; align-items: baseline; gap: 8px; margin-top: 4px; }
+.card.game.gx footer { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1.15fr) minmax(0, 1fr); gap: 8px 10px; margin: 8px 0 0; padding: 10px 14px 12px;
+  border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); border-radius: 0; background: var(--surface-2); }
+.card.game.gx footer .k { display: block; margin: 0 0 3px; font: 500 14px/1.3 var(--body); letter-spacing: 0; text-transform: none; white-space: nowrap; }
+.card.game.gx footer > div > b, .card.game.gx footer > div > span:not(.k) { font: 700 17px/1.2 var(--display); letter-spacing: 0; }
+.card.game.gx .gours b { color: var(--accent); } .gx footer .fcity { display: none; } .card.game.gx .ggap .edge { color: var(--ink); white-space: normal; }
+.card.game.gx .ggap .edge.strong { margin: -2px 0 0 -7px; padding: 2px 7px; background: color-mix(in srgb, var(--accent) 16%, var(--surface)); } .card.game.gx .ggap .edge.none { color: var(--muted); }
+.card.game.gx footer small { display: block; font: 500 14px/1.3 var(--body); color: var(--muted); }
+.gx .gfin { grid-column: 1 / -1; display: flex; align-items: baseline; gap: 8px; }
 .gfront { flex: 1; padding: 10px 14px 0; font-size: 15px; line-height: 1.45; } .gfront:empty { padding: 0; }
 .card.game .gfront > div { margin: 0 0 6px; padding: 0; border: 0; background: none; font-size: 15px; line-height: 1.45; } .card.game .gfront > .gwhen { font-size: 14px; }
 .card.game .gfront > .gra, .card.game .gfront > .gsoon { margin: 0 0 9px; padding: 8px 11px 9px; border-left: 3px solid var(--accent); border-radius: 0 7px 7px 0;
@@ -1621,7 +1581,7 @@ document.querySelectorAll('table.sortable').forEach(t => {
       x.fillText(t.name, 168, cy + 17);
       x.fillStyle = '#93a0b2'; x.font = '600 22px ' + DISPLAY; x.fillText(i === 0 ? 'AWAY' : 'HOME', 168, cy - 30);
     });
-    const edge = foot(c, 'Edge') || foot(c, 'Gap'), gm = edge.match(/^([0-9.]+) points? toward (.+)$/), em = gm ? [0, gm[2], gm[1]] : null;
+    const edge = foot(c, 'Edge') || foot(c, 'Gap'), em = edge.match(/^(.*) ([0-9.]+)$/);
     const lm = Array.from(c.querySelectorAll('.lmove')).find(d => { const k = d.querySelector('.k'); return k && clean(k.textContent).indexOf('Line') === 0; });
     if (lm) {
       const lc = lm.cloneNode(true); lc.querySelectorAll('.newsflag').forEach(n => n.remove());
@@ -1819,10 +1779,10 @@ document.querySelectorAll('table.sortable').forEach(t => {
     const sharp = dlg && Array.from(dlg.querySelectorAll('.lmove')).find(x => x.textContent.indexOf('Sharp market') >= 0);
     steps = [
       { t: 'Our line', b: 'This is the number our ratings project for this game: the favorite and by how many points.', el: () => f[0] },
-      { t: 'The market', b: 'The posted line from the sportsbooks. On the line below, the blue dot is ours and the open circle is the market.', el: () => f[1] },
+      { t: 'The market', b: 'The posted line from the sportsbooks. Same format as ours, so you can compare them at a glance.', el: () => f[1] },
       { t: 'The gap', b: 'How far apart the two numbers are, and which side our number likes. 3+ points is highlighted. It is a reason to look closer, not a bet.', el: () => f[2] }
     ];
-    if (f[2] && f[2].textContent.indexOf('Gap') === 0) {      // NBA / NHL: market-based ratings, a gap is not an edge
+    if (f[2] && f[2].classList.contains('pro')) {      // NBA / NHL: market-based ratings, a gap is not an edge
       const pct = f[0].textContent.indexOf('%') >= 0;
       steps[0].b = 'This is where the line would be going by how the market has rated these teams lately' + (pct ? ': the favorite, its chance to win and the fair price.' : ': the favorite and by how many points.');
       steps[2].b = 'How far apart the two numbers are. ' + (pct ? '5%' : '3 points') + ' or more is highlighted. It usually means something changed, like an injury' + (pct ? ' or the goalie' : '') + '. It is something to explain, not a bet.';
