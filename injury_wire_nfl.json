@@ -1,335 +1,238 @@
 {
  "sport": "nfl",
  "week": 15,
- "generated": "2026-12-15T10:36:26-05:00",
+ "generated": "2026-12-16T10:36:46-05:00",
  "movers": [
-  {
-   "team": "KC",
-   "tag": "QB",
-   "text": "QB Patrick Mahomes (left hamstring) says he expects to play Monday vs. New England; some outlets list him questionable. Thursday's practice participation is the next signal.",
-   "source": "NBC Sports",
-   "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-14/mahomes-hamstring-expects-to-play-vs-patriots",
-   "date": "2026-12-14",
-   "qb_status": "uncertain"
-  },
   {
    "team": "NE",
    "tag": "QB",
-   "text": "QB Drake Maye (fractured fibula) is out. Backup Tommy DeVito (ribs) was in doubt but says he is all clear and coach Mike Vrabel expects him to play; Behren Morton is next.",
-   "source": "Patriots Pulpit",
-   "url": "https://www.patspulpit.com/new-england-patriots-injuries/147397/tommy-devito-injury-latest-update-on-patriots-vs-chiefs",
-   "date": "2026-12-14",
+   "text": "Patriots quarterback Tommy DeVito (ribs) did not practice Tuesday and is questionable (may or may not play); coach Mike Vrabel said he expects him to be out there.",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/patriots-tommy-devito-doubt-play-163057576.html",
+   "date": "2026-12-16",
+   "qb_status": "uncertain"
+  },
+  {
+   "team": "JAX",
+   "tag": "QB",
+   "text": "Jaguars quarterback Trevor Lawrence is in the concussion protocol after Monday's game; backup Quinn Ewers starts if he cannot clear it.",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/texans-could-face-jaguars-without-133757394.html",
+   "date": "2026-12-15",
+   "qb_status": "uncertain"
+  },
+  {
+   "team": "KC",
+   "tag": "QB",
+   "text": "Chiefs quarterback Patrick Mahomes hurt his left hamstring Sunday; he is questionable (may or may not play) and says he expects to play.",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/chiefs-qb-patrick-mahomes-nursing-100000905.html",
+   "date": "2026-12-16",
+   "qb_status": "uncertain"
+  },
+  {
+   "team": "ARI",
+   "tag": "QB",
+   "text": "Cardinals starter is not settled: coach Mike LaFleur has not chosen between Kedon Slovis and Carson Beck (back spasms, per one report).",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/general/videos/cardinals-quarterback-debate-really-mike-214309823.html",
+   "date": "2026-12-15",
    "qb_status": "uncertain"
   },
   {
    "team": "DET",
    "tag": "CLUSTER",
-   "text": "RT Blake Miller (knee) is out at least six weeks; LT Penei Sewell is on injured reserve and Devin Cochran is likely out too, so Larry Borom starts at left tackle vs. Minnesota.",
-   "source": "ClickOnDetroit",
-   "url": "https://www.clickondetroit.com/sports/2026/12/14/what-detroit-lions-hc-dan-campbell-said-about-blake-miller-sione-vaki-injuries-ahead-of-vikings-game/",
-   "date": "2026-12-14"
-  },
-  {
-   "team": "DET",
-   "tag": "RETURNING",
-   "text": "RB Jahmyr Gibbs (ankle) missed the Titans game; the Lions are hopeful he plays vs. Minnesota. RB Sione Vaki is back in concussion protocol. Practice reports this week will settle it.",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/articles/detroit-lions-hopeful-jahmyr-gibbs-135227497.html",
+   "text": "Lions offensive line is thin: Penei Sewell, Ben Bartch and Cade Mays are on injured reserve and Devin Cochran will likely miss Sunday, per Dan Campbell.",
+   "source": "SI",
+   "url": "https://www.si.com/nfl/lions/onsi/detroit-lions-injury-updates-gibbs-manu-cochran-mays",
    "date": "2026-12-15"
-  },
-  {
-   "team": "GB",
-   "tag": "KEY",
-   "text": "TE Tucker Kraft was carted off with a left knee injury Sunday night; Matt LaFleur says it is not an ACL tear or 'long term', but a source says he could miss the rest of the season.",
-   "source": "CBS Sports",
-   "url": "https://www.cbssports.com/fantasy/football/news/packers-tucker-kraft-avoids-serious-knee-injury/",
-   "date": "2026-12-14"
   }
  ],
  "teams": {
-  "CLE": [
-   {
-    "team": "CLE",
-    "tag": "QB",
-    "text": "QB Deshaun Watson will have season-ending surgery for a fractured left tibial plateau and lateral ligament damage from the Raiders loss; Shedeur Sanders starts vs. Cincinnati.",
-    "source": "Cleveland Browns",
-    "url": "https://www.clevelandbrowns.com/news/deshaun-watson-to-undergo-season-ending-surgery-to-repair-fracture-and-lateral-ligaments",
-    "date": "2026-11-30",
-    "qb_status": "new_starter"
-   }
-  ],
-  "SF": [
-   {
-    "team": "SF",
-    "tag": "CLUSTER",
-    "text": "WRs Mike Evans (Achilles) and Deebo Samuel (shoulder), G Dominick Puni (knee) and CB Upton Stout are all questionable vs. the Rams.",
-    "source": "NFL.com Week 14 injury report",
-    "url": "https://www.nfl.com/news/nfl-week-14-injury-report-2026-season",
-    "date": "2026-12-12"
-   }
-  ],
-  "LAC": [
-   {
-    "team": "LAC",
-    "tag": "RETURNING",
-    "text": "QB Justin Herbert returned from his concussion and started at Tampa Bay (12-20 loss); he missed the Week 12 game vs. New England.",
-    "source": "Chargers inactives report",
-    "url": "https://www.nfl.com/injuries/",
-    "date": "2026-12-06"
-   }
-  ],
-  "NO": [
-   {
-    "team": "NO",
-    "tag": "QB",
-    "text": "QB Tyler Shough (shoulder) is out on the final report; Spencer Rattler starts again. RB Alvin Kamara practiced fully.",
-    "source": "NFL.com Week 14 injury report",
-    "url": "https://www.nfl.com/news/nfl-week-14-injury-report-2026-season",
-    "date": "2026-12-12",
-    "qb_status": "uncertain"
-   }
-  ],
   "NE": [
    {
     "team": "NE",
     "tag": "QB",
-    "text": "QB Drake Maye (fractured fibula) is out. Backup Tommy DeVito (ribs) was in doubt but says he is all clear and coach Mike Vrabel expects him to play; Behren Morton is next.",
-    "source": "Patriots Pulpit",
-    "url": "https://www.patspulpit.com/new-england-patriots-injuries/147397/tommy-devito-injury-latest-update-on-patriots-vs-chiefs",
-    "date": "2026-12-14",
+    "text": "Patriots quarterback Tommy DeVito (ribs) did not practice Tuesday and is questionable (may or may not play); coach Mike Vrabel said he expects him to be out there.",
+    "source": "Yahoo Sports",
+    "url": "https://sports.yahoo.com/nfl/articles/patriots-tommy-devito-doubt-play-163057576.html",
+    "date": "2026-12-16",
     "qb_status": "uncertain"
    }
   ],
-  "WAS": [
+  "JAX": [
    {
-    "team": "WAS",
+    "team": "JAX",
     "tag": "QB",
-    "text": "QB Jayden Daniels (ankle) practiced fully Thursday and Friday with no game designation. WRs Luke McCaffrey and Antonio Williams are out; DE Charles Omenihu is out.",
-    "source": "Commanders injury report",
-    "url": "https://www.commanders.com/news/commanders-vs-texans-week-14-injury-report",
-    "date": "2026-12-11",
-    "qb_status": "settled"
-   },
-   {
-    "team": "WAS",
-    "tag": "CLUSTER",
-    "text": "OL: G Sam Cosmi (knee) and C Lucas Patrick (back) upgraded to full Thursday; WRs Luke McCaffrey and Antonio Williams did not practice either day; CB Amik Robertson was limited.",
-    "source": "Commanders injury report",
-    "url": "https://www.commanders.com/news/commanders-vs-texans-week-14-injury-report",
-    "date": "2026-12-10"
-   }
-  ],
-  "GB": [
-   {
-    "team": "GB",
-    "tag": "KEY",
-    "text": "TE Tucker Kraft was carted off with a left knee injury Sunday night; Matt LaFleur says it is not an ACL tear or 'long term', but a source says he could miss the rest of the season.",
-    "source": "CBS Sports",
-    "url": "https://www.cbssports.com/fantasy/football/news/packers-tucker-kraft-avoids-serious-knee-injury/",
-    "date": "2026-12-14"
+    "text": "Jaguars quarterback Trevor Lawrence is in the concussion protocol after Monday's game; backup Quinn Ewers starts if he cannot clear it.",
+    "source": "Yahoo Sports",
+    "url": "https://sports.yahoo.com/nfl/articles/texans-could-face-jaguars-without-133757394.html",
+    "date": "2026-12-15",
+    "qb_status": "uncertain"
    }
   ],
   "KC": [
    {
     "team": "KC",
     "tag": "QB",
-    "text": "QB Patrick Mahomes (left hamstring) says he expects to play Monday vs. New England; some outlets list him questionable. Thursday's practice participation is the next signal.",
-    "source": "NBC Sports",
-    "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-14/mahomes-hamstring-expects-to-play-vs-patriots",
-    "date": "2026-12-14",
+    "text": "Chiefs quarterback Patrick Mahomes hurt his left hamstring Sunday; he is questionable (may or may not play) and says he expects to play.",
+    "source": "Yahoo Sports",
+    "url": "https://sports.yahoo.com/nfl/articles/chiefs-qb-patrick-mahomes-nursing-100000905.html",
+    "date": "2026-12-16",
     "qb_status": "uncertain"
    }
   ],
-  "LA": [
+  "PIT": [
    {
-    "team": "LA",
-    "tag": "CLUSTER",
-    "text": "WR Davante Adams stays on IR; Sean McVay says the Rams won't open his practice window for the 49ers game, his seventh straight miss. WR Puka Nacua is out for the season.",
-    "source": "Yahoo Sports",
-    "url": "https://sports.yahoo.com/nfl/articles/rams-davante-adams-week-14-181500268.html",
-    "date": "2026-12-07"
-   },
-   {
-    "team": "LA",
-    "tag": "RETURNING",
-    "text": "LG Steve Avila (hamstring, out two games) has no game status and is set to return; RB Kyren Williams is off the report. C Coleman Shelton (hamstring) is ruled out for the Chiefs game.",
-    "source": "Rams injury report",
-    "url": "https://www.therams.com/news/rams-injury-report-week-13-2026-vs-chiefs-coleman-shelton-ruled-out-steve-avila-good-to-go-for-thursday-night-football",
-    "date": "2026-12-02"
-   },
-   {
-    "team": "LA",
-    "tag": "KEY",
-    "text": "Pass rusher Myles Garrett (hamstring) is questionable after a limited Friday; Sean McVay says he is trending toward playing. LB Omar Speights is out and CB Josh Wallace is doubtful.",
-    "source": "Rams injury report",
-    "url": "https://www.therams.com/news/rams-injury-report-week-14-2026-at-49ers-myles-garrett-josh-wallace-coleman-shelton",
-    "date": "2026-12-12"
-   }
-  ],
-  "PHI": [
-   {
-    "team": "PHI",
-    "tag": "CLUSTER",
-    "text": "TE Dallas Goedert, LB Jeremiah Trotter Jr. and CBs Jonathan Jones, Kelee Ringo and Tariq Woolen are all out vs. Indianapolis on the final report; RB Tank Bigsby is questionable.",
-    "source": "NFL.com Week 14 injury report",
-    "url": "https://www.nfl.com/news/nfl-week-14-injury-report-2026-season",
-    "date": "2026-12-12"
-   }
-  ],
-  "NYG": [
-   {
-    "team": "NYG",
-    "tag": "RETURNING",
-    "text": "RB Cam Skattebo (calf) upgraded to limited Thursday after sitting Wednesday; RB Tyrone Tracy Jr. (hamstring), edge Abdul Carter (neck) and WR Malik Nabers (heel) were also limited.",
-    "source": "Giants.com injury report",
-    "url": "https://www.giants.com/news/injury-report-statuses-for-giants-vs-seahawks-week-14",
-    "date": "2026-12-10"
-   },
-   {
-    "team": "NYG",
-    "tag": "CLUSTER",
-    "text": "Front seven: LBs Brian Burns and Tremaine Edmunds are on IR; CB Greg Newsome II is on IR and CB Dru Phillips (neck) was inactive in Week 12.",
-    "source": "NFL injury report",
-    "url": "https://www.nfl.com/injuries/",
-    "date": "2026-11-30"
-   }
-  ],
-  "SEA": [
-   {
-    "team": "SEA",
-    "tag": "KEY",
-    "text": "G Quenton Nelson (knee) is questionable; T Abraham Lucas is out and DT Jarran Reed is doubtful vs. the Giants.",
-    "source": "NFL.com Week 14 injury report",
-    "url": "https://www.nfl.com/news/nfl-week-14-injury-report-2026-season",
-    "date": "2026-12-12"
-   }
-  ],
-  "MIA": [
-   {
-    "team": "MIA",
+    "team": "PIT",
     "tag": "QB",
-    "text": "QB Malik Willis (groin) was not activated from injured reserve by Saturday's deadline, so Kyle McCord starts for a fifth time vs. Chicago. RB Ollie Gordon II and T Austin Jackson are doubtful.",
-    "source": "Yahoo Sports",
-    "url": "https://sports.yahoo.com/nfl/articles/malik-willis-injury-kyle-mccord-211655686.html",
-    "date": "2026-12-12",
+    "text": "Steelers coach Mike McCarthy said Mason Rudolph starts against the Ravens; Aaron Rodgers is no longer with the team.",
+    "source": "SI",
+    "url": "https://www.si.com/nfl/steelers/onsi/mike-mccarthy-shuts-down-pittsburgh-steelers-quarterback-changes",
+    "date": "2026-12-16",
     "qb_status": "settled"
    }
   ],
-  "TB": [
+  "ARI": [
    {
-    "team": "TB",
-    "tag": "CLUSTER",
-    "text": "S Antoine Winfield Jr. and OT Justin Skule are out; WR Chris Godwin (shoulder) was full Friday and is questionable; G Cody Mauch is questionable.",
-    "source": "Buccaneers injury report",
-    "url": "https://www.buccaneers.com/news/buccaneers-ravens-injury-report-dec-11-winfield-jr-and-skule-ruled-out",
-    "date": "2026-12-11"
-   }
-  ],
-  "CAR": [
-   {
-    "team": "CAR",
-    "tag": "KEY",
-    "text": "LB Devin Lloyd (groin) was ruled out in the second quarter against New Orleans; CBs Jaycee Horn and Akayleb Evans are on injured reserve.",
-    "source": "UPI",
-    "url": "https://www.upi.com/Sports_News/NFL/2026/12/14/NFL-injuries-Week14-Patrick-Mahomes-Tucker-Kraft/2611797254359",
-    "date": "2026-12-14"
-   }
-  ],
-  "MIN": [
-   {
-    "team": "MIN",
-    "tag": "KEY",
-    "text": "Andrew Van Ginkel (shoulder, out for the season), CB Isaiah Rodgers and WR Myles Price are out Thursday; LB Blake Cashman (back) is questionable.",
-    "source": "NFL injury report",
-    "url": "https://www.nfl.com/injuries/",
-    "date": "2026-12-10"
-   }
-  ],
-  "DET": [
-   {
-    "team": "DET",
-    "tag": "CLUSTER",
-    "text": "RT Blake Miller (knee) is out at least six weeks; LT Penei Sewell is on injured reserve and Devin Cochran is likely out too, so Larry Borom starts at left tackle vs. Minnesota.",
-    "source": "ClickOnDetroit",
-    "url": "https://www.clickondetroit.com/sports/2026/12/14/what-detroit-lions-hc-dan-campbell-said-about-blake-miller-sione-vaki-injuries-ahead-of-vikings-game/",
-    "date": "2026-12-14"
-   },
-   {
-    "team": "DET",
-    "tag": "RETURNING",
-    "text": "RB Jahmyr Gibbs (ankle) missed the Titans game; the Lions are hopeful he plays vs. Minnesota. RB Sione Vaki is back in concussion protocol. Practice reports this week will settle it.",
-    "source": "Yahoo Sports",
-    "url": "https://sports.yahoo.com/nfl/articles/detroit-lions-hopeful-jahmyr-gibbs-135227497.html",
-    "date": "2026-12-15"
-   },
-   {
-    "team": "DET",
-    "tag": "CLUSTER",
-    "text": "Front seven: DE Aidan Hutchinson (ACL) and LB Jack Campbell are on IR; OL Ben Bartch and Cade Mays are on IR too.",
-    "source": "NFL injury report",
-    "url": "https://www.nfl.com/injuries/",
-    "date": "2026-11-30"
-   }
-  ],
-  "ATL": [
-   {
-    "team": "ATL",
+    "team": "ARI",
     "tag": "QB",
-    "text": "QB Michael Penix Jr. (left shoulder) is on injured reserve and out for Week 14; Andy Dalton starts at Cleveland.",
-    "source": "NFL injury report",
-    "url": "https://www.nfl.com/injuries/",
-    "date": "2026-12-10",
-    "qb_status": "new_starter"
+    "text": "Cardinals starter is not settled: coach Mike LaFleur has not chosen between Kedon Slovis and Carson Beck (back spasms, per one report).",
+    "source": "Yahoo Sports",
+    "url": "https://sports.yahoo.com/general/videos/cardinals-quarterback-debate-really-mike-214309823.html",
+    "date": "2026-12-15",
+    "qb_status": "uncertain"
    }
   ],
-  "BUF": [
+  "SF": [
    {
-    "team": "BUF",
+    "team": "SF",
     "tag": "KEY",
-    "text": "Edge rusher Gregory Rousseau (knee) is out vs. Green Bay on the final report; T Dion Dawkins is off the report.",
-    "source": "NFL.com Week 14 injury report",
-    "url": "https://www.nfl.com/news/nfl-week-14-injury-report-2026-season",
-    "date": "2026-12-12"
+    "text": "49ers cornerback Deommodore Lenoir (knee sprain) missed Tuesday's practice and his Thursday status looks bad; receiver Mike Evans (Achilles) was limited Tuesday.",
+    "source": "49ers Webzone",
+    "url": "https://www.49erswebzone.com/articles/206218-chargers-injury-deommodore-tuesdays-practice/",
+    "date": "2026-12-16"
    }
   ],
-  "CIN": [
+  "LAC": [
    {
-    "team": "CIN",
-    "tag": "RETURNING",
-    "text": "QB Joe Burrow (ankle, ribs) and WR Tee Higgins (hamstring) have no designation on the final report and are expected to play vs. Kansas City.",
-    "source": "NFL.com Week 14 injury report",
-    "url": "https://www.nfl.com/news/nfl-week-14-injury-report-2026-season",
-    "date": "2026-12-12"
-   }
-  ],
-  "BAL": [
-   {
-    "team": "BAL",
+    "team": "LAC",
     "tag": "KEY",
-    "text": "CB Nate Wiggins and CB Keyon Martin were evaluated for concussions Sunday; pass rusher Trey Hendrickson (elbow) and WR Rashod Bateman (illness) were inactive vs. Tampa Bay.",
-    "source": "UPI",
-    "url": "https://www.upi.com/Sports_News/NFL/2026/12/14/NFL-injuries-Week14-Patrick-Mahomes-Tucker-Kraft/2611797254359",
-    "date": "2026-12-14"
+    "text": "Chargers safety Derwin James (hamstring) was limited and linebacker Daiyan Henley (knee) is questionable (may or may not play) for Thursday.",
+    "source": "49ers Webzone",
+    "url": "https://www.49erswebzone.com/articles/206218-chargers-injury-deommodore-tuesdays-practice/",
+    "date": "2026-12-16"
    }
   ],
-  "CHI": [
+  "GB": [
    {
-    "team": "CHI",
+    "team": "GB",
     "tag": "KEY",
-    "text": "LB Devin Bush Jr. was carted off with a knee injury Sunday (sources say at least an MCL sprain, ACL also feared); RB D'Andre Swift and TE Colston Loveland were inactive vs. Miami.",
-    "source": "UPI",
-    "url": "https://www.upi.com/Sports_News/NFL/2026/12/14/NFL-injuries-Week14-Patrick-Mahomes-Tucker-Kraft/2611797254359",
-    "date": "2026-12-14"
+    "text": "Packers tight end Tucker Kraft has a torn MCL (left knee) and is on injured reserve; coach Matt LaFleur expects season-ending surgery.",
+    "source": "NBC Sports",
+    "url": "https://www.nbcsports.com/fantasy/football/news/nfl-week-15-injury-report-tucker-kraft-tears-mcl-judkins-still-in-protocol-trevor-lawrence-concussed",
+    "date": "2026-12-15"
    }
   ],
   "IND": [
    {
     "team": "IND",
     "tag": "KEY",
-    "text": "CB Sauce Gardner (neck) left the win at Philadelphia; ESPN and Reuters report the neck injury ends his season.",
-    "source": "NBC Sports",
-    "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-13/gardners-injury-woes-continue-with-neck-issue",
+    "text": "Colts cornerback Sauce Gardner is out for the rest of the season, per NFL Network's Ian Rapoport (neck; one outlet says calf).",
+    "source": "DraftKings Network",
+    "url": "https://dknetwork.draftkings.com/2026/12/15/nfl-injury-report-week-15/",
     "date": "2026-12-15"
+   }
+  ],
+  "DET": [
+   {
+    "team": "DET",
+    "tag": "CLUSTER",
+    "text": "Lions offensive line is thin: Penei Sewell, Ben Bartch and Cade Mays are on injured reserve and Devin Cochran will likely miss Sunday, per Dan Campbell.",
+    "source": "SI",
+    "url": "https://www.si.com/nfl/lions/onsi/detroit-lions-injury-updates-gibbs-manu-cochran-mays",
+    "date": "2026-12-15"
+   },
+   {
+    "team": "DET",
+    "tag": "RETURNING",
+    "text": "Lions running back Jahmyr Gibbs (ankle) missed Week 14; Campbell says the goal is to have him ready for Sunday night at Minnesota.",
+    "source": "Athlon Sports",
+    "url": "https://athlonsports.com/nfl/detroit-lions/lions-share-jahmyr-gibbs-injury-plan-ahead-of-vikings-game",
+    "date": "2026-12-16"
+   }
+  ],
+  "MIN": [
+   {
+    "team": "MIN",
+    "tag": "KEY",
+    "text": "Vikings pass rusher Andrew Van Ginkel and tight end Gavin Bartholomew were placed on injured reserve Tuesday.",
+    "source": "Vikings.com",
+    "url": "https://www.vikings.com/news/andrew-van-ginkel-outside-linebacker-injured-reserve-2026-nfl-season",
+    "date": "2026-12-15"
+   }
+  ],
+  "BAL": [
+   {
+    "team": "BAL",
+    "tag": "QB",
+    "text": "Ravens quarterback Lamar Jackson (thumb) is on injured reserve and Tyler Huntley is out for the season; Jacoby Brissett starts, and a Jackson return later is not ruled out.",
+    "source": "SI",
+    "url": "https://www.si.com/betting/ravens-vs-steelers-prediction-odds-spread-injuries-trends-for-nfl-week-15-2026",
+    "date": "2026-12-15",
+    "qb_status": "settled"
+   }
+  ],
+  "CHI": [
+   {
+    "team": "CHI",
+    "tag": "RETURNING",
+    "text": "Bears running back D'Andre Swift practiced fully Tuesday; tight end Colston Loveland did not practice.",
+    "source": "NFL injury report",
+    "url": "https://www.nfl.com/injuries/",
+    "date": "2026-12-16"
+   }
+  ],
+  "PHI": [
+   {
+    "team": "PHI",
+    "tag": "RETURNING",
+    "text": "Eagles cornerback Riq Woolen did not practice Tuesday; tight end Dallas Goedert was limited.",
+    "source": "NFL injury report",
+    "url": "https://www.nfl.com/injuries/",
+    "date": "2026-12-16"
+   }
+  ],
+  "SEA": [
+   {
+    "team": "SEA",
+    "tag": "KEY",
+    "text": "Seahawks receiver Jaxon Smith-Njigba, guard Quenton Nelson and pass rusher DeMarcus Lawrence did not practice Tuesday (estimated report).",
+    "source": "NFL injury report",
+    "url": "https://www.nfl.com/injuries/",
+    "date": "2026-12-16"
+   }
+  ],
+  "CLE": [
+   {
+    "team": "CLE",
+    "tag": "QB",
+    "text": "Browns quarterback Deshaun Watson is on injured reserve; Shedeur Sanders starts.",
+    "source": "NFL injury report",
+    "url": "https://www.nfl.com/injuries/",
+    "date": "2026-12-16",
+    "qb_status": "new_starter"
+   }
+  ],
+  "ATL": [
+   {
+    "team": "ATL",
+    "tag": "QB",
+    "text": "Falcons quarterback Michael Penix Jr. is on injured reserve; Andy Dalton starts.",
+    "source": "NFL injury report",
+    "url": "https://www.nfl.com/injuries/",
+    "date": "2026-12-16",
+    "qb_status": "new_starter"
    }
   ]
  }
