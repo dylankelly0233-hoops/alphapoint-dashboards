@@ -1,6 +1,6 @@
 {
  "sport": "nhl",
- "generated": "2026-12-16T14:30:00-05:00",
+ "generated": "2026-12-16T18:20:14-05:00",
  "teams": {
   "NSH": {
    "checked": "2026-12-15T14:25:00-05:00",
@@ -238,18 +238,18 @@
    }
   },
   "NYR": {
-   "checked": "2026-12-16T14:30:00-05:00",
+   "checked": "2026-12-16T18:20:14-05:00",
    "tonight": {
     "gid": "20261216_NYR_PHI",
-    "text": "Garand is expected in goal.",
+    "text": "Dylan Garand is confirmed in goal; the Rangers played last night.",
     "source": "Daily Faceoff starting goalies",
     "url": "https://www.dailyfaceoff.com/starting-goalies",
     "date": "2026-12-16"
    },
    "watch": [],
    "goalie": "Dylan Garand",
-   "goalie_status": "expected",
-   "injuries": "Oliver Bjorkstrand, Pavel Dorofeyev, Gabe Perreault, Igor Shesterkin, Alberts Smits, Adam Sykora, Aidan Thompson, Eeli Tolvanen and Joe Veleno are on injured reserve."
+   "goalie_status": "confirmed",
+   "injuries": "Evgeny Tolvanen, Pavel Dorofeyev, Gabriel Perreault, Ondrej Bjorkstrand, Adam Smits, Jimmy Veleno and Igor Shesterkin are out."
   },
   "WSH": {
    "checked": "2026-12-15T16:21:00-05:00",
@@ -366,10 +366,10 @@
    }
   },
   "PHI": {
-   "checked": "2026-12-16T14:30:00-05:00",
+   "checked": "2026-12-16T18:20:14-05:00",
    "tonight": {
     "gid": "20261216_NYR_PHI",
-    "text": "Joseph Woll is confirmed in goal.",
+    "text": "Joseph Woll is confirmed in goal; Porter Martone is a game-time decision.",
     "source": "Daily Faceoff starting goalies",
     "url": "https://www.dailyfaceoff.com/starting-goalies",
     "date": "2026-12-16"
@@ -377,7 +377,7 @@
    "watch": [],
    "goalie": "Joseph Woll",
    "goalie_status": "confirmed",
-   "injuries": "Porter Martone is day-to-day; Nikita Grebenkin and goalie Dan Vladar are on injured reserve."
+   "injuries": "Dan Vladar and Nikita Grebenkin are out; Porter Martone is day-to-day with an illness."
   },
   "PIT": {
    "checked": "2026-12-15T14:25:00-05:00",
@@ -942,6 +942,42 @@
      "text": "Varlamov starts for the Islanders; Nabokov starts for Colorado with Blackwood out.",
      "source": "RotoWire",
      "url": "https://www.rotowire.com/hockey/nhl-lineups.php",
+     "date": "2026-12-16"
+    }
+   ]
+  },
+  "20261216_NYR_PHI": {
+   "checked": "2026-12-16T18:20:14-05:00",
+   "verdict": "partly",
+   "basis": "reported",
+   "why": "The Rangers are on the second night of a back-to-back and are missing several forwards; both usual goalies are confirmed. Part of the difference is still unexplained.",
+   "story": "The Rangers beat the Devils last night, so they play the second night of a back-to-back. Dylan Garand starts in goal for New York and Joseph Woll for Philadelphia, both confirmed. New York is missing forwards Evgeny Tolvanen, Gabriel Perreault and Ondrej Bjorkstrand, plus defenseman Adam Smits. Philadelphia forward Porter Martone is a game-time decision with an illness.",
+   "numbers": {
+    "gap_left": 0.2
+   },
+   "sources": [
+    {
+     "source": "Daily Faceoff starting goalies",
+     "url": "https://www.dailyfaceoff.com/starting-goalies",
+     "date": "2026-12-16"
+    },
+    {
+     "source": "Covers NHL injuries",
+     "url": "https://www.covers.com/sport/hockey/nhl/injuries",
+     "date": "2026-12-16"
+    }
+   ],
+   "reasons": [
+    {
+     "text": "Rangers played last night, which our line does not include; both usual goalies are confirmed.",
+     "source": "Daily Faceoff starting goalies",
+     "url": "https://www.dailyfaceoff.com/starting-goalies",
+     "date": "2026-12-16"
+    },
+    {
+     "text": "Several Rangers forwards and a defenseman are out long term.",
+     "source": "Covers NHL injuries",
+     "url": "https://www.covers.com/sport/hockey/nhl/injuries",
      "date": "2026-12-16"
     }
    ]
