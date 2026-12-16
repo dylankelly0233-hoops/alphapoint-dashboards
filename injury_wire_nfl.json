@@ -1,8 +1,35 @@
 {
  "sport": "nfl",
  "week": 15,
- "generated": "2026-12-16T10:36:46-05:00",
+ "generated": "2026-12-16T17:37:29-05:00",
  "movers": [
+  {
+   "team": "ARI",
+   "tag": "QB",
+   "text": "Cardinals coach Mike LaFleur named Kedon Slovis the starting quarterback for Sunday; Carson Beck (back spasms) is the backup. The choice is for this week only.",
+   "source": "ESPN",
+   "url": "https://www.espn.com/nfl/story/_/id/50801827/cardinals-again-start-kedon-slovis-qb",
+   "date": "2026-12-16",
+   "qb_status": "new_starter"
+  },
+  {
+   "team": "JAX",
+   "tag": "QB",
+   "text": "Jaguars quarterback Trevor Lawrence is still in the concussion protocol Wednesday and is \"getting better each day,\" per coach Liam Coen; backup Quinn Ewers starts if he cannot clear it.",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/fantasy/article/nfl-injury-report-week-15-latest-news-updates-for-jahmyr-gibbs-patrick-mahomes-trevor-lawrence-and-more-for-fantasy-football-playoffs-133818976.html",
+   "date": "2026-12-16",
+   "qb_status": "uncertain"
+  },
+  {
+   "team": "KC",
+   "tag": "QB",
+   "text": "Chiefs quarterback Patrick Mahomes (left hamstring) is expected to play, per NFL Network's Ian Rapoport; he says he will be ready, but his official status is still questionable (may or may not play).",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/fantasy/article/nfl-injury-report-week-15-latest-news-updates-for-jahmyr-gibbs-patrick-mahomes-trevor-lawrence-and-more-for-fantasy-football-playoffs-133818976.html",
+   "date": "2026-12-16",
+   "qb_status": "uncertain"
+  },
   {
    "team": "NE",
    "tag": "QB",
@@ -13,39 +40,12 @@
    "qb_status": "uncertain"
   },
   {
-   "team": "JAX",
-   "tag": "QB",
-   "text": "Jaguars quarterback Trevor Lawrence is in the concussion protocol after Monday's game; backup Quinn Ewers starts if he cannot clear it.",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/articles/texans-could-face-jaguars-without-133757394.html",
-   "date": "2026-12-15",
-   "qb_status": "uncertain"
-  },
-  {
-   "team": "KC",
-   "tag": "QB",
-   "text": "Chiefs quarterback Patrick Mahomes hurt his left hamstring Sunday; he is questionable (may or may not play) and says he expects to play.",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/articles/chiefs-qb-patrick-mahomes-nursing-100000905.html",
-   "date": "2026-12-16",
-   "qb_status": "uncertain"
-  },
-  {
-   "team": "ARI",
-   "tag": "QB",
-   "text": "Cardinals starter is not settled: coach Mike LaFleur has not chosen between Kedon Slovis and Carson Beck (back spasms, per one report).",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/general/videos/cardinals-quarterback-debate-really-mike-214309823.html",
-   "date": "2026-12-15",
-   "qb_status": "uncertain"
-  },
-  {
    "team": "DET",
-   "tag": "CLUSTER",
-   "text": "Lions offensive line is thin: Penei Sewell, Ben Bartch and Cade Mays are on injured reserve and Devin Cochran will likely miss Sunday, per Dan Campbell.",
+   "tag": "RETURNING",
+   "text": "Lions running back Jahmyr Gibbs (ankle) returned to practice as a limited participant Wednesday after missing Week 14; the plan is for him to play at Minnesota.",
    "source": "SI",
-   "url": "https://www.si.com/nfl/lions/onsi/detroit-lions-injury-updates-gibbs-manu-cochran-mays",
-   "date": "2026-12-15"
+   "url": "https://si.com/nfl/lions/onsi/detroit-lions-2026-week-15-estimated-wednesday-injury-report",
+   "date": "2026-12-16"
   }
  ],
  "teams": {
@@ -64,10 +64,10 @@
    {
     "team": "JAX",
     "tag": "QB",
-    "text": "Jaguars quarterback Trevor Lawrence is in the concussion protocol after Monday's game; backup Quinn Ewers starts if he cannot clear it.",
+    "text": "Jaguars quarterback Trevor Lawrence is still in the concussion protocol Wednesday and is \"getting better each day,\" per coach Liam Coen; backup Quinn Ewers starts if he cannot clear it.",
     "source": "Yahoo Sports",
-    "url": "https://sports.yahoo.com/nfl/articles/texans-could-face-jaguars-without-133757394.html",
-    "date": "2026-12-15",
+    "url": "https://sports.yahoo.com/fantasy/article/nfl-injury-report-week-15-latest-news-updates-for-jahmyr-gibbs-patrick-mahomes-trevor-lawrence-and-more-for-fantasy-football-playoffs-133818976.html",
+    "date": "2026-12-16",
     "qb_status": "uncertain"
    }
   ],
@@ -75,9 +75,9 @@
    {
     "team": "KC",
     "tag": "QB",
-    "text": "Chiefs quarterback Patrick Mahomes hurt his left hamstring Sunday; he is questionable (may or may not play) and says he expects to play.",
+    "text": "Chiefs quarterback Patrick Mahomes (left hamstring) is expected to play, per NFL Network's Ian Rapoport; he says he will be ready, but his official status is still questionable (may or may not play).",
     "source": "Yahoo Sports",
-    "url": "https://sports.yahoo.com/nfl/articles/chiefs-qb-patrick-mahomes-nursing-100000905.html",
+    "url": "https://sports.yahoo.com/fantasy/article/nfl-injury-report-week-15-latest-news-updates-for-jahmyr-gibbs-patrick-mahomes-trevor-lawrence-and-more-for-fantasy-football-playoffs-133818976.html",
     "date": "2026-12-16",
     "qb_status": "uncertain"
    }
@@ -97,20 +97,20 @@
    {
     "team": "ARI",
     "tag": "QB",
-    "text": "Cardinals starter is not settled: coach Mike LaFleur has not chosen between Kedon Slovis and Carson Beck (back spasms, per one report).",
-    "source": "Yahoo Sports",
-    "url": "https://sports.yahoo.com/general/videos/cardinals-quarterback-debate-really-mike-214309823.html",
-    "date": "2026-12-15",
-    "qb_status": "uncertain"
+    "text": "Cardinals coach Mike LaFleur named Kedon Slovis the starting quarterback for Sunday; Carson Beck (back spasms) is the backup. The choice is for this week only.",
+    "source": "ESPN",
+    "url": "https://www.espn.com/nfl/story/_/id/50801827/cardinals-again-start-kedon-slovis-qb",
+    "date": "2026-12-16",
+    "qb_status": "new_starter"
    }
   ],
   "SF": [
    {
     "team": "SF",
     "tag": "KEY",
-    "text": "49ers cornerback Deommodore Lenoir (knee sprain) missed Tuesday's practice and his Thursday status looks bad; receiver Mike Evans (Achilles) was limited Tuesday.",
-    "source": "49ers Webzone",
-    "url": "https://www.49erswebzone.com/articles/206218-chargers-injury-deommodore-tuesdays-practice/",
+    "text": "49ers cornerback Deommodore Lenoir (knee sprain) did not practice Wednesday and is unlikely for Thursday; receiver Mike Evans (Achilles) and Deebo Samuel were limited.",
+    "source": "NFL.com injury report",
+    "url": "https://www.nfl.com/injuries/",
     "date": "2026-12-16"
    }
   ],
@@ -118,9 +118,9 @@
    {
     "team": "LAC",
     "tag": "KEY",
-    "text": "Chargers safety Derwin James (hamstring) was limited and linebacker Daiyan Henley (knee) is questionable (may or may not play) for Thursday.",
-    "source": "49ers Webzone",
-    "url": "https://www.49erswebzone.com/articles/206218-chargers-injury-deommodore-tuesdays-practice/",
+    "text": "Chargers linebacker Daiyan Henley (knee) and running back Kimani Vidal (knee) did not practice Wednesday; safety Derwin James (hamstring) and receiver Tre Harris were limited.",
+    "source": "NFL.com injury report",
+    "url": "https://www.nfl.com/injuries/",
     "date": "2026-12-16"
    }
   ],
@@ -138,27 +138,27 @@
    {
     "team": "IND",
     "tag": "KEY",
-    "text": "Colts cornerback Sauce Gardner is out for the rest of the season, per NFL Network's Ian Rapoport (neck; one outlet says calf).",
-    "source": "DraftKings Network",
-    "url": "https://dknetwork.draftkings.com/2026/12/15/nfl-injury-report-week-15/",
-    "date": "2026-12-15"
+    "text": "Colts cornerback Sauce Gardner (fractured neck vertebra) is on injured reserve for the rest of the season, per coach Shane Steichen; cornerback Charvarius Ward sat out Wednesday (rest).",
+    "source": "SI",
+    "url": "https://www.si.com/nfl/colts/onsi/week-15-injury-report-sauce-gardner-out-for-the-year-as-cluster-of-colts-veterans-miss-practice",
+    "date": "2026-12-16"
    }
   ],
   "DET": [
    {
     "team": "DET",
-    "tag": "CLUSTER",
-    "text": "Lions offensive line is thin: Penei Sewell, Ben Bartch and Cade Mays are on injured reserve and Devin Cochran will likely miss Sunday, per Dan Campbell.",
+    "tag": "RETURNING",
+    "text": "Lions running back Jahmyr Gibbs (ankle) returned to practice as a limited participant Wednesday after missing Week 14; the plan is for him to play at Minnesota.",
     "source": "SI",
-    "url": "https://www.si.com/nfl/lions/onsi/detroit-lions-injury-updates-gibbs-manu-cochran-mays",
-    "date": "2026-12-15"
+    "url": "https://si.com/nfl/lions/onsi/detroit-lions-2026-week-15-estimated-wednesday-injury-report",
+    "date": "2026-12-16"
    },
    {
     "team": "DET",
-    "tag": "RETURNING",
-    "text": "Lions running back Jahmyr Gibbs (ankle) missed Week 14; Campbell says the goal is to have him ready for Sunday night at Minnesota.",
-    "source": "Athlon Sports",
-    "url": "https://athlonsports.com/nfl/detroit-lions/lions-share-jahmyr-gibbs-injury-plan-ahead-of-vikings-game",
+    "tag": "CLUSTER",
+    "text": "Lions offensive line is thin: Penei Sewell, Ben Bartch and Cade Mays are on injured reserve, and Devin Cochran (torn MCL) is out for the season, per coach Dan Campbell.",
+    "source": "SI",
+    "url": "https://si.com/nfl/lions/onsi/detroit-lions-2026-week-15-estimated-wednesday-injury-report",
     "date": "2026-12-16"
    }
   ],
@@ -233,6 +233,26 @@
     "url": "https://www.nfl.com/injuries/",
     "date": "2026-12-16",
     "qb_status": "new_starter"
+   }
+  ],
+  "TB": [
+   {
+    "team": "TB",
+    "tag": "KEY",
+    "text": "Buccaneers running back Bucky Irving (ankle) did not practice Wednesday; coach Todd Bowles is unsure he plays Sunday, and Sean Tucker would take over.",
+    "source": "Yahoo Sports",
+    "url": "https://sports.yahoo.com/fantasy/article/nfl-injury-report-week-15-latest-news-updates-for-jahmyr-gibbs-patrick-mahomes-trevor-lawrence-and-more-for-fantasy-football-playoffs-133818976.html",
+    "date": "2026-12-16"
+   }
+  ],
+  "CAR": [
+   {
+    "team": "CAR",
+    "tag": "KEY",
+    "text": "Panthers linebacker Devin Lloyd (groin) is out Sunday with a Grade 2 adductor strain; six Panthers did not practice Wednesday.",
+    "source": "Panthers.com",
+    "url": "https://www.panthers.com/news/week-15-wednesday-injury-report-a-number-of-big-names-held-out-of-practice",
+    "date": "2026-12-16"
    }
   ]
  }
