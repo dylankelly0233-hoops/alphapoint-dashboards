@@ -1,8 +1,17 @@
 {
  "sport": "cfb",
  "week": 15,
- "generated": "2026-12-15T09:32:48-05:00",
+ "generated": "2026-12-16T09:31:59-05:00",
  "movers": [
+  {
+   "team": "Texas Tech",
+   "tag": "QB",
+   "qb_status": "uncertain",
+   "text": "Quarterback Thomas Castellanos was ruled ineligible Tuesday after an appeals court ended his fifth-year injunction; Texas Tech is fighting it and Will Hammond is the fallback for Saturday.",
+   "source": "CBS Sports",
+   "url": "https://www.cbssports.com/college-football/news/texas-tech-qb-thomas-castellanos-ineligible-cfp-miami/",
+   "date": "2026-12-15"
+  },
   {
    "team": "Tulsa",
    "tag": "QB",
@@ -38,14 +47,6 @@
    "source": "Sports Betting Dime bowl tracker",
    "url": "https://www.sportsbettingdime.com/news/college-football/2026-bowl-opt-out-tracker-players-injuries/",
    "date": "2026-12-15"
-  },
-  {
-   "team": "Indiana",
-   "tag": "CLUSTER",
-   "text": "Indiana offensive linemen Bray Lynch (out for the year) and Joe Brunner (ACL) are out for BYU, and cornerback A.J. Harris is doubtful, coach Curt Cignetti said Monday.",
-   "source": "Hoosier Huddle",
-   "url": "https://hoosierhuddle.com/2026/12/14/cignetti-announces-bray-lynch-out-for-the-year-aj-harris-doubtful-to-be-back/",
-   "date": "2026-12-14"
   }
  ],
  "teams": {
@@ -57,6 +58,14 @@
     "text": "Quarterback Faizon Brandon is out for the playoff after knee surgery; George MacIntyre, who has started the last games, says his own knee feels much better and is expected to start.",
     "source": "Heavy",
     "url": "https://heavy.com/sports/college-football/tennessee-volunteers/george-macintyre-drops-huge-knee-injury-update-ahead-of-tennessees-cfp-clash-with-iowa/",
+    "date": "2026-12-15"
+   },
+   {
+    "team": "Tennessee",
+    "tag": "RETURNING",
+    "text": "Safety Dylan Lewis, out all season, is back at full speed in playoff practice for Iowa.",
+    "source": "Knoxville News Sentinel (Yahoo Sports)",
+    "url": "https://sports.yahoo.com/college-football/articles/tennessee-gets-dylan-lewis-back-161151926.html",
     "date": "2026-12-15"
    }
   ],
@@ -107,10 +116,10 @@
    {
     "team": "Indiana",
     "tag": "CLUSTER",
-    "text": "Indiana offensive linemen Bray Lynch (out for the year) and Joe Brunner (ACL) are out for BYU, and cornerback A.J. Harris is doubtful, coach Curt Cignetti said Monday.",
-    "source": "Hoosier Huddle",
-    "url": "https://hoosierhuddle.com/2026/12/14/cignetti-announces-bray-lynch-out-for-the-year-aj-harris-doubtful-to-be-back/",
-    "date": "2026-12-14"
+    "text": "Indiana offensive linemen Bray Lynch (out for the year) and Joe Brunner (knee, out) are out for BYU; cornerback A.J. Harris is not expected back, coach Curt Cignetti said.",
+    "source": "247Sports",
+    "url": "https://247sports.com/college/indiana/article/indiana-vs-byu-injury-report-availability-report-aj-harris-bodie-schoonover-bray-lynch-college-football-playoff-cfb-first-round-294446765/",
+    "date": "2026-12-15"
    }
   ],
   "Alabama": [
@@ -191,6 +200,38 @@
     "text": "Walt Bell, the offensive coordinator, is interim head coach for the bowl after Lance Taylor left for Maryland.",
     "source": "Sports Betting Dime bowl tracker",
     "url": "https://www.sportsbettingdime.com/news/college-football/2026-bowl-opt-out-tracker-players-injuries/",
+    "date": "2026-12-15"
+   }
+  ],
+  "Texas Tech": [
+   {
+    "team": "Texas Tech",
+    "tag": "QB",
+    "qb_status": "uncertain",
+    "text": "Quarterback Thomas Castellanos was ruled ineligible Tuesday after an appeals court ended his fifth-year injunction; Texas Tech is fighting it and Will Hammond is the fallback for Saturday.",
+    "source": "CBS Sports",
+    "url": "https://www.cbssports.com/college-football/news/texas-tech-qb-thomas-castellanos-ineligible-cfp-miami/",
+    "date": "2026-12-15"
+   }
+  ],
+  "BYU": [
+   {
+    "team": "BYU",
+    "tag": "KEY",
+    "text": "BYU defensive end Bodie Schoonover is out for Indiana; running back LJ Martin and linebacker Isaiah Glasker are back.",
+    "source": "On3 (availability report)",
+    "url": "https://www.on3.com/teams/indiana-hoosiers/news/initial-availability-report-released-for-indianas-first-round-cfp-matchup-vs-byu/",
+    "date": "2026-12-15"
+   }
+  ],
+  "Fresno State": [
+   {
+    "team": "Fresno State",
+    "tag": "QB",
+    "qb_status": "uncertain",
+    "text": "Quarterback Jayden Mandal hurt his ankle in the regular-season finale and says he will play; cornerback Loyall Mouzon missed the finale.",
+    "source": "Field Level Media",
+    "url": "https://www.thesportsleader.com/2026/12/15/south-alabama-fresno-state-test-mettle-in-san-juan-bowl/",
     "date": "2026-12-15"
    }
   ]

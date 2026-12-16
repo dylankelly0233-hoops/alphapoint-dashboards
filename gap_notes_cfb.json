@@ -1,6 +1,6 @@
 {
  "sport": "cfb",
- "generated": "2026-12-16T08:22:21-05:00",
+ "generated": "2026-12-16T09:31:59-05:00",
  "teams": {
   "San José State": {
    "checked": "2026-11-26T09:42:42-05:00",
@@ -73,8 +73,16 @@
    "watch": []
   },
   "Texas Tech": {
-   "checked": "2026-12-15T09:32:48-05:00",
+   "checked": "2026-12-16T09:31:59-05:00",
    "watch": [
+    {
+     "direction": "too_high",
+     "since": "2026-12-15",
+     "text": "Quarterback Thomas Castellanos was ruled ineligible Tuesday; if he can't play, Will Hammond starts.",
+     "source": "CBS Sports",
+     "url": "https://www.cbssports.com/college-football/news/texas-tech-qb-thomas-castellanos-ineligible-cfp-miami/",
+     "date": "2026-12-15"
+    },
     {
      "direction": "too_high",
      "since": "2026-12-02",
@@ -362,7 +370,7 @@
    "watch": []
   },
   "Miami": {
-   "checked": "2026-12-15T09:32:48-05:00",
+   "checked": "2026-12-16T09:31:59-05:00",
    "watch": [
     {
      "direction": "too_low",
@@ -505,7 +513,7 @@
    "watch": []
   },
   "Tennessee": {
-   "checked": "2026-12-15T09:32:48-05:00",
+   "checked": "2026-12-16T09:31:59-05:00",
    "watch": [
     {
      "direction": "too_high",
@@ -738,7 +746,7 @@
    ]
   },
   "Texas": {
-   "checked": "2026-12-15T09:32:48-05:00",
+   "checked": "2026-12-16T09:31:59-05:00",
    "watch": [
     {
      "direction": "too_high",
@@ -938,7 +946,7 @@
    "watch": []
   },
   "Indiana": {
-   "checked": "2026-12-15T09:32:48-05:00",
+   "checked": "2026-12-16T09:31:59-05:00",
    "watch": [
     {
      "direction": "too_low",
@@ -1377,7 +1385,7 @@
    ]
   },
   "BYU": {
-   "checked": "2026-12-15T09:32:48-05:00",
+   "checked": "2026-12-16T09:31:59-05:00",
    "watch": [
     {
      "direction": "too_low",
@@ -3070,13 +3078,18 @@
    }
   },
   "401874295": {
-   "checked": "2026-12-15T09:32:48-05:00",
+   "checked": "2026-12-16T09:31:59-05:00",
    "swings": {
     "Indiana": "Nothing found: no new Indiana injury report was posted yet, though Indiana's offensive line has been reshuffled by injuries, per SI on Dec. 10."
    },
-   "story": "Indiana offensive linemen Bray Lynch (out for the year) and Joe Brunner (knee) are out against BYU, and cornerback A.J. Harris is doubtful, coach Curt Cignetti said Monday. That hurts Indiana. BYU has no confirmed absences, and quarterback Bear Bachmeier is healthy.",
+   "story": "Indiana offensive linemen Bray Lynch and Joe Brunner are out for the season, and cornerback A.J. Harris is not expected back, which hurts Indiana. BYU defensive end Bodie Schoonover is out, while running back LJ Martin and linebacker Isaiah Glasker are back.",
    "basis": "team",
    "sources": [
+    {
+     "source": "247Sports",
+     "url": "https://247sports.com/college/indiana/article/indiana-vs-byu-injury-report-availability-report-aj-harris-bodie-schoonover-bray-lynch-college-football-playoff-cfb-first-round-294446765/",
+     "date": "2026-12-15"
+    },
     {
      "source": "Hoosier Huddle",
      "url": "https://hoosierhuddle.com/2026/12/14/cignetti-announces-bray-lynch-out-for-the-year-aj-harris-doubtful-to-be-back/",
@@ -3084,8 +3097,8 @@
     }
    ],
    "update": {
-    "text": "Indiana's Cignetti ruled out linemen Bray Lynch and Joe Brunner and called A.J. Harris doubtful.",
-    "at": "2026-12-15T09:32:48-05:00"
+    "text": "Indiana's A.J. Harris is not expected back; BYU's Bodie Schoonover is out.",
+    "at": "2026-12-16T09:31:59-05:00"
    }
   },
   "401874405": {
@@ -3184,8 +3197,8 @@
    ]
   },
   "401874296": {
-   "checked": "2026-12-15T09:32:48-05:00",
-   "story": "Tennessee quarterback George MacIntyre says his knee feels much better after the break and is expected to start; backup Faizon Brandon is out after knee surgery. Iowa running back Kamari Moulton is out for the season and safety Tyler Brown will not be available, which hurts Iowa.",
+   "checked": "2026-12-16T09:31:59-05:00",
+   "story": "Tennessee quarterback George MacIntyre says his knee feels much better after the break and is expected to start; Faizon Brandon is out after knee surgery. Iowa running back Kamari Moulton is out for the season and safety Tyler Brown will not be available, which hurts Iowa. Tennessee safety Dylan Lewis is back at full speed after missing the season, which helps Tennessee.",
    "basis": "team",
    "sources": [
     {
@@ -3201,16 +3214,25 @@
    ]
   },
   "401874298": {
-   "checked": "2026-12-15T09:32:48-05:00",
-   "story": "Miami tight end Luka Gilbert, who missed the whole regular season, is a full go for the playoff game, coach Mario Cristobal said Monday, which helps Miami. Texas Tech has no confirmed absences yet, and no opt-outs are reported.",
-   "basis": "team",
+   "checked": "2026-12-16T09:31:59-05:00",
+   "story": "Texas Tech quarterback Thomas Castellanos was ruled ineligible Tuesday after an appeals court ended his fifth-year injunction, and Texas Tech is fighting to get him cleared by Saturday. If he cannot play, Will Hammond is expected to start, which hurts Texas Tech. Miami tight end Luka Gilbert, who missed the regular season, is a full go, which helps Miami.",
+   "basis": "reported",
    "sources": [
+    {
+     "source": "CBS Sports",
+     "url": "https://www.cbssports.com/college-football/news/texas-tech-qb-thomas-castellanos-ineligible-cfp-miami/",
+     "date": "2026-12-15"
+    },
     {
      "source": "Yahoo Sports",
      "url": "https://sports.yahoo.com/college-football/articles/miami-hurricanes-luka-gilbert-full-213327949.html",
      "date": "2026-12-14"
     }
-   ]
+   ],
+   "update": {
+    "text": "Texas Tech QB Thomas Castellanos was ruled ineligible Tuesday; Will Hammond is the fallback.",
+    "at": "2026-12-16T09:31:59-05:00"
+   }
   },
   "401874409": {
    "checked": "2026-12-15T14:25:00-05:00",
