@@ -1,6 +1,6 @@
 {
  "sport": "cbb",
- "generated": "2026-12-16T11:41:33-05:00",
+ "generated": "2026-12-16T16:20:21-05:00",
  "teams": {
   "Dayton": {
    "checked": "2026-12-16T03:20:30-05:00",
@@ -332,7 +332,7 @@
   },
   "Illinois State": {
    "watch": [],
-   "checked": "2026-11-24T14:44:00-05:00"
+   "checked": "2026-12-16T16:20:21-05:00"
   },
   "UConn": {
    "checked": "2026-12-12T18:22:44-05:00",
@@ -769,7 +769,7 @@
   },
   "Murray State": {
    "watch": [],
-   "checked": "2026-12-12T22:20:02-05:00"
+   "checked": "2026-12-16T16:20:21-05:00"
   },
   "Washington State": {
    "watch": [],
@@ -3923,6 +3923,33 @@
      "date": "2026-12-15"
     }
    ]
+  },
+  "401922513": {
+   "checked": "2026-12-16T16:20:21-05:00",
+   "verdict": "unexplained",
+   "why": "Illinois State has been missing guard Malik Messina-Moore and Demarion Burch, which hurts the Redbirds. Most of the difference is still unexplained.",
+   "story": "Illinois State guard Malik Messina-Moore, the team's leading scorer, sat out a recent game and his status for Thursday is unclear. Redbirds guard Demarion Burch is out indefinitely with a broken jaw. Murray State has no injury news; our line has been lower than the market on the Racers in each of their last 6 games.",
+   "basis": "unclear",
+   "numbers": {
+    "gap_left": 3.5
+   },
+   "sources": [
+    {
+     "source": "Illinois State Athletics",
+     "url": "https://goredbirds.com/news/2026/12/12/mens-basketball-redbirds-close-non-conference-play-on-sunday-in-rematch-with-bison.aspx",
+     "date": "2026-12-12"
+    }
+   ],
+   "reasons": [
+    {
+     "text": "Illinois State leading scorer Malik Messina-Moore was ruled out shortly before a recent game and no return date is given; guard Demarion Burch is out indefinitely with a broken jaw.",
+     "source": "Pantagraph",
+     "url": "https://pantagraph.com/sports/college/illinois-state/article_00c0703e-9f21-4f3d-b57c-6d1834289d92.html",
+     "date": "2026-12-10"
+    }
+   ],
+   "returning": [],
+   "swings": {}
   }
  }
 }
