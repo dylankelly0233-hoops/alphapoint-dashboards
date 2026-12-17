@@ -840,7 +840,8 @@ def generate_html(p4, vals, sched, week, season_type, info):
     group = lambda t, c: f'{"P4" if t in p4n else "G5"} {c or "Independent"}'
     tiers = sorted({(group(t, c).split(' ', 1)[0], c or 'Independent') for t, c in zip(p4['team'], p4['conference'])},
                    key=lambda x: (x[0] != 'P4', x[1]))
-    conf_opts = [('P4', 'Power 4 + Notre Dame'), ('G5', 'Group of 5 + independents')] + [(f'{tr} {c}', c) for tr, c in tiers]
+    conf_opts = [('P4', 'Power 4 + Notre Dame'), ('G5', 'Group of 5 + independents')] + [(f'{tr} {c}', ' & '.join(sorted(P4_EXTRA_TEAMS)) if (tr, c) == ('P4', 'Independent') else c)
+                                                                                                       for tr, c in tiers]   # 'Notre Dame', not a second 'Independent'
     group_of = {t: group(t, c) for t, c in zip(p4['team'], p4['conference'])}
 
     # --- Power tab ---

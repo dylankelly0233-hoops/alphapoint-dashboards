@@ -542,6 +542,7 @@ CSS = """
   color-scheme: dark;
 }
 * { box-sizing: border-box; }
+[hidden] { display: none !important; }   /* filters hide cards with it; .card.game's display:flex had overridden it (2026-12-17) */
 body { margin: 0; background: var(--bg); color: var(--ink); font: 16px/1.55 var(--body); }   /* 16 px body (theme review 2026-12-14) */
 .wrap { max-width: 1280px; margin: 0 auto; padding-left: max(16px, env(safe-area-inset-left, 0px));
         padding-right: max(16px, env(safe-area-inset-right, 0px)); }
@@ -1272,6 +1273,11 @@ document.querySelectorAll('select.filter').forEach(sel => sel.onchange = () => {
     const head = box.previousElementSibling;
     if (head && head.classList.contains('sechead')) head.hidden = !any;
   });
+  // nothing left: say so instead of a blank tab
+  const items = root.querySelectorAll('tbody tr, .card.game[data-group]');
+  let none = root.querySelector(':scope > .fnone');
+  if (!none && items.length) { none = document.createElement('p'); none.className = 'fnone muted'; none.textContent = 'No games for this conference right now.'; root.prepend(none); }
+  if (none) none.hidden = !items.length || [...items].some(el => !el.hidden);
 });
 document.querySelectorAll('select.filter').forEach(sel => { if (sel.value) sel.onchange(); });   // apply defaults
 
