@@ -162,7 +162,7 @@ Our ratings (our own models) are built from **past results**. Since 2026-11-24 o
   report's status changes (out → questionable → active) and box scores (a starter's minutes back to normal).
 - **A key player is newly out or limited** for this game or recently (`too_high`). QB first, then other key starters, clusters (several linemen, several guards).
 - **Played well or badly with a player who is now gone** (trade, season-ending injury, suspension).
-- **Coaching or system change**: a firing, interim coach, coordinator change, a new starting QB (`unclear` unless the direction is obvious).
+- **Coaching or system change**: a firing, interim coach, coordinator change, a new starting QB (`unclear` unless the direction is obvious). Coaches: see "Coaching changes" below, a required check.
 - **Results that flatter or hurt the rating**: a run of games against backups, garbage-time blowouts, a stretch played without its starting goalie / point guard / QB.
 - For basketball: a star resting on back-to-backs, minutes restrictions, a rotation change.
 
@@ -234,6 +234,23 @@ question: **what changed since these teams' last few games?** Keep usage low:
 - Every note still needs a source link. Cite the page you opened, never our data feeds.
 - Never call the gap an edge or suggest a side. If you find nothing, the verdict is `unexplained` and `why` says the
   news doesn't show a reason.
+
+## Coaching changes (required, every sport; Dylan, 2026-12-17: "coaching changes are important in any game")
+The 2026-12-17 49ers @ Chargers note left out that the Chargers had fired their offensive coordinator ten days earlier.
+`coaching_changes.json` is the shared list, so a change found once is never missed again.
+- **Keep the list current.** If your sport's `checked` there is empty or more than 2 days old, do one search for changes in
+  the last 5 weeks (season and month in the query; one page read if needed), add what is missing, and stamp `checked`.
+  Also add any change you come across while researching a game. Count: head coach or interim; in football also the
+  offensive or defensive coordinator and who calls the plays. Not position coaches, not rumors, not next year's hires
+  unless the coach has already left the team.
+- Each row: `team` (the key used in `gap_notes_{sport}.json`), `date` it happened, `role`, `out`, `in`, `text` (one plain
+  sentence: who left, who runs it now), `source` and `url`. Check which team made the move: the coach's old team is often in the headline too.
+- **Say it on every game that team plays for 5 weeks**: a `watch` item (team, what changed, the date, how many games under
+  the new coach), and a short sentence in the game's `story`, even when the gap is small or other news is bigger. `why`
+  names it only when it helps explain the difference.
+- `direction` is `unclear` unless the games since show it. Give results since the change only from `reports/scores_{sport}.csv`.
+  Never claim points for a coaching change, and one good or bad game doesn't prove it worked.
+- `note_check.py` lists a game that leaves it out.
 
 ## 2. Why the market differs (every game with `gap_flag` true)
 Check for both teams: who is out; **who is coming back** (especially when a team's `swing` is 4+ or its `history` shows we've been lower on it lately; list returns in `returning`); coaching changes; schedule spots (short week, long travel, a bye, three road games in a row, back-to-backs); weather (`weather`: wind 15+ mph, heavy rain or snow, outdoors); motivation (rivalry, playoff or bowl spot, eliminated team, lookahead); line movement from the opener and what likely moved it.

@@ -59,12 +59,13 @@ Follow `refresh_injury_curation.md` for each sport, writing `injury_wire_{sport}
 
 ## 3. Research Assistant
 Follow `refresh_gap_research.md` for each sport, writing `gap_notes_{sport}.json`. Read the Injury Wire you just
-wrote: it is newer than the `injury_wire` items inside the candidates file.
+wrote: it is newer than the `injury_wire` items inside the candidates file. Coaching changes are a required check: read and
+update `coaching_changes.json` ("Coaching changes" in that runbook).
 
 ## 4. Check, then push
 Run `python3 note_check.py --since 3` and fix what it lists until it says `ALL CLEAR` (see refresh_gap_research.md).
 ```
-git add injury_wire_SPORT.json gap_notes_SPORT.json reports/last_refresh_SPORT.md
+git add injury_wire_SPORT.json gap_notes_SPORT.json coaching_changes.json reports/last_refresh_SPORT.md
 git commit -m "SPORT MODE refresh (cloud)"
 git pull --rebase && git push origin main
 ```

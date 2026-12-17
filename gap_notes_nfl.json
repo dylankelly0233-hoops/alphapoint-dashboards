@@ -1,6 +1,6 @@
 {
  "sport": "nfl",
- "generated": "2026-12-17T13:19:54-05:00",
+ "generated": "2026-12-17T16:57:28-05:00",
  "teams": {
   "JAX": {
    "checked": "2026-12-16T17:37:29-05:00",
@@ -85,7 +85,16 @@
   },
   "LAC": {
    "checked": "2026-12-17T13:19:54-05:00",
-   "watch": []
+   "watch": [
+    {
+     "direction": "unclear",
+     "since": "2026-12-07",
+     "text": "New play-caller: the Chargers fired offensive coordinator Mike McDaniel on December 7 and Shane Day took over. Most of their results came under McDaniel; they won 41-18 at Las Vegas in Day's only game.",
+     "source": "Yahoo Sports",
+     "url": "https://sports.yahoo.com/nfl/articles/shane-day-set-call-offensive-191719621.html",
+     "date": "2026-12-07"
+    }
+   ]
   },
   "SF": {
    "checked": "2026-12-17T13:19:54-05:00",
@@ -261,8 +270,8 @@
   "2026_15_SF_LAC": {
    "checked": "2026-12-17T13:19:54-05:00",
    "verdict": "partly",
-   "why": "49ers cornerback Deommodore Lenoir is out and Chargers safety Derwin James is questionable. Part of the difference is still unexplained.",
-   "story": "49ers cornerback Deommodore Lenoir (knee sprain) has been ruled out for Thursday. Receiver Mike Evans (Achilles), Deebo Samuel, Dre Greenlaw and Dominick Puni are questionable. Chargers linebacker Daiyan Henley and running back Kimani Vidal (both knee) are out, and safety Derwin James (hamstring) is questionable.",
+   "why": "49ers cornerback Deommodore Lenoir is out, and the Chargers have a new offensive play-caller, Shane Day. Part of the difference is still unexplained.",
+   "story": "The Chargers fired offensive coordinator Mike McDaniel on December 7, and Shane Day now calls the plays; they won 41-18 at Las Vegas in his first game. 49ers cornerback Deommodore Lenoir (knee sprain) is out. Receiver Mike Evans (Achilles), Deebo Samuel, Dre Greenlaw and Dominick Puni are questionable. Chargers linebacker Daiyan Henley and running back Kimani Vidal (both knee) are out, and safety Derwin James (hamstring) is questionable.",
    "basis": "team",
    "numbers": {
     "gap_left": 1.8
@@ -272,6 +281,11 @@
      "source": "Yahoo Sports",
      "url": "https://sports.yahoo.com/nfl/articles/49ers-injury-report-vs-chargers-164141539.html",
      "date": "2026-12-17"
+    },
+    {
+     "source": "Yahoo Sports",
+     "url": "https://sports.yahoo.com/nfl/articles/shane-day-set-call-offensive-191719621.html",
+     "date": "2026-12-07"
     },
     {
      "source": "NFL.com injury report",

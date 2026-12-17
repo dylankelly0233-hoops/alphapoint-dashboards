@@ -38,6 +38,18 @@ SINCE = re.compile(r'\b(?:out|sidelined|on (?:injured reserve|IR))\b[^.;]{0,20}?
 DEBUT = re.compile(r"\b(?:debut|(?:has|had|have)(?:n't| not| yet to) play(?:ed)? (?:yet |a (?:game|minute) )?(?:this|all) (?:season|year)|yet to play)\b", re.I)
 DEBUTED = re.compile(r'\b(?:made|since|after|in) (?:his|her|the|a) (?:\w+ )?debut\b', re.I)
 _QB, _PLAYED = None, {}
+COACH = re.compile(r'\b(?:coach(?:es|ed|ing)?|coordinator|play-?call(?:er|ing|s)?|calls? (?:the )?plays)\b', re.I)
+COACH_DAYS = 35                                                # about five NFL games: after that the ratings have caught up
+
+
+def coach_changes(sport, now):
+    """{team: change} from coaching_changes.json, for changes in the last COACH_DAYS days (Dylan, 2026-12-17)."""
+    try:
+        rows = (json.load(open(os.path.join(HERE, 'coaching_changes.json'), encoding='utf-8')).get(sport) or {}).get('changes') or []
+    except (OSError, ValueError, AttributeError):
+        return {}
+    first = (now - timedelta(days=COACH_DAYS)).date().isoformat()
+    return {r['team']: r for r in sorted(rows, key=lambda r: str(r.get('date'))) if r.get('team') and str(r.get('date')) >= first}
 
 
 def _qb_starts():
@@ -156,6 +168,13 @@ def check(sport, n, now, since=None, games=None):
         if k > now:
             upcoming[h] = upcoming[a] = gid                    # each team's next game
     add = lambda where, text, tm, most: (lambda b: res.extend([(where, 'block', b)] if b else []) or res.extend((where, 'fix', x) for x in _style(text, most)))(blocks(sport, tm, text))
+    for t, c in coach_changes(sport, now).items():
+        e, g = teams.get(t) or {}, (n.get('games') or {}).get(upcoming.get(t)) or {}
+        if not recent(e) and not recent(g):
+            continue
+        said = ' '.join(str(x or '') for x in [g.get('story'), g.get('why'), (e.get('tonight') or {}).get('text')] + [w.get('text') for w in e.get('watch') or []])
+        if not COACH.search(said):
+            res.append((f'teams/{t}', 'fix', f"coaching change not mentioned: {c.get('text')} Add a watch item, and put it in the game's story"))
     for t, e in teams.items():
         if not recent(e) or (sport in note_fresh.SPORTS and t not in upcoming):
             continue

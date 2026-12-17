@@ -1,0 +1,17 @@
+{
+ "about": "Coaching changes the Research Assistant must mention (Dylan, 2026-12-17). Rules: refresh_gap_research.md, 'Coaching changes'. team = the key used in gap_notes_{sport}.json; date = the day it happened; checked = when the sport was last searched.",
+ "nfl": {"checked": "2026-12-17", "changes": [
+  {"team": "CAR", "date": "2026-10-30", "role": "defensive coordinator", "out": "Ejiro Evero", "in": "Todd Wash",
+   "text": "The Panthers fired defensive coordinator Ejiro Evero on October 30; line coach Todd Wash took over.",
+   "source": "107.5 The Fan", "url": "https://1075thefan.com/playlist/list-of-nfl-coaches-coordinators-gms-fired/"},
+  {"team": "ARI", "date": "2026-11-23", "role": "defensive coordinator", "out": "Nick Rallis", "in": "Teryl Austin",
+   "text": "The Cardinals fired defensive coordinator Nick Rallis on November 23; assistant Teryl Austin took over.",
+   "source": "107.5 The Fan", "url": "https://1075thefan.com/playlist/list-of-nfl-coaches-coordinators-gms-fired/"},
+  {"team": "LAC", "date": "2026-12-07", "role": "offensive coordinator", "out": "Mike McDaniel", "in": "Shane Day",
+   "text": "The Chargers fired offensive coordinator Mike McDaniel on December 7; quarterbacks coach Shane Day now calls the plays.",
+   "source": "Yahoo Sports", "url": "https://sports.yahoo.com/nfl/articles/shane-day-set-call-offensive-191719621.html"}]},
+ "cfb": {"checked": null, "changes": []},
+ "cbb": {"checked": null, "changes": []},
+ "nba": {"checked": null, "changes": []},
+ "nhl": {"checked": null, "changes": []}
+}

@@ -51,6 +51,9 @@ sport's current `injury_wire_{sport}.json`, then use `/tmp/in/gap_candidates_{sp
   verdict: change it if the news changed. Then stamp `checked` on the game entry and both team entries, even when
   nothing changed.
 
+**Coaching changes:** before you write about a team, look in `coaching_changes.json` and follow "Coaching changes" in
+refresh_gap_research.md (NBA and NHL depend on this run to keep their part of the list current).
+
 **Stories:** after any change to a game or team entry, re-read that game's `story` and update it so it still matches.
 
 Every entry you touch gets `"checked": "<now>"` (see refresh_gap_research.md): that stamp is the "Last verified" time
@@ -70,7 +73,7 @@ settle after that goes in the report.
 
 ## 3. Push
 ```
-git add gap_notes_*.json
+git add gap_notes_*.json coaching_changes.json
 git commit -m "Research Assistant catch-up (cloud)"
 git pull --rebase && git push origin main
 ```
