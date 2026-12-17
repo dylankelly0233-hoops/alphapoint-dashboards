@@ -1,6 +1,6 @@
 {
  "sport": "cbb",
- "generated": "2026-12-17T07:35:00-05:00",
+ "generated": "2026-12-17T11:41:46-05:00",
  "teams": {
   "Dayton": {
    "checked": "2026-12-16T03:20:30-05:00",
@@ -331,7 +331,7 @@
    "checked": "2026-12-11T18:05:34-05:00"
   },
   "Illinois State": {
-   "checked": "2026-12-17T07:35:00-05:00",
+   "checked": "2026-12-17T11:41:46-05:00",
    "watch": []
   },
   "UConn": {
@@ -407,12 +407,12 @@
    "checked": "2026-12-11T18:05:34-05:00"
   },
   "Duke": {
-   "checked": "2026-12-16T11:41:33-05:00",
+   "checked": "2026-12-17T11:41:46-05:00",
    "watch": [
     {
      "direction": "too_high",
      "since": "2026-12-15",
-     "text": "Duke center Patrick Ngongba II, the team leader at 14.9 points a game, left Tuesday's win over Campbell with a suspected high ankle sprain; his status is unknown until imaging results, which could make Duke weaker.",
+     "text": "Duke center Patrick Ngongba II, the team leader at 14.9 points a game, left Tuesday's win over Campbell with a suspected high ankle sprain; no imaging result was public by Thursday morning, so his availability is unclear.",
      "source": "ESPN",
      "url": "https://www.espn.com/mens-college-basketball/story/_/id/50795299/duke-patrick-ngongba-ii-hurts-ankle-win-vs-campbell",
      "date": "2026-12-16"
@@ -610,7 +610,7 @@
    "checked": "2026-11-25T17:42:56-05:00"
   },
   "Wisconsin": {
-   "checked": "2026-12-12T10:20:12-05:00",
+   "checked": "2026-12-17T11:41:46-05:00",
    "watch": [
     {
      "direction": "too_high",
@@ -619,6 +619,14 @@
      "source": "The Daily Cardinal",
      "url": "https://www.dailycardinal.com/article/2026/12/wisconsin-basketball-decimated-by-injuries-adds-reclassified-freshman-to-squad",
      "date": "2026-12-11"
+    },
+    {
+     "direction": "too_high",
+     "since": "2026-12-12",
+     "text": "Guard Braeden Carrington (about 29 minutes a game) hurt his left leg Dec. 12; coach Greg Gard says he may miss little or no time but he is not fully cleared for Auburn.",
+     "source": "Ball Exclusives",
+     "url": "https://ballexclusives.com/wisconsins-braeden-carrington-may-miss-little-time-greg-gard-says/",
+     "date": "2026-12-15"
     }
    ]
   },
@@ -759,7 +767,7 @@
    "watch": []
   },
   "Murray State": {
-   "checked": "2026-12-17T07:35:00-05:00",
+   "checked": "2026-12-17T11:41:46-05:00",
    "watch": []
   },
   "Washington State": {
@@ -784,7 +792,7 @@
    "watch": []
   },
   "Florida": {
-   "checked": "2026-12-16T11:41:33-05:00",
+   "checked": "2026-12-17T11:41:46-05:00",
    "watch": [
     {
      "direction": "too_high",
@@ -981,8 +989,17 @@
    "checked": "2026-12-02T16:48:00-05:00"
   },
   "Kentucky": {
-   "watch": [],
-   "checked": "2026-12-12T14:21:17-05:00"
+   "checked": "2026-12-17T11:41:46-05:00",
+   "watch": [
+    {
+     "direction": "too_high",
+     "since": "2026-12-12",
+     "text": "Forward Ousmane N'Diaye (about 17 minutes a game) tweaked his ankle in practice and is day to day for Saturday's North Carolina game; Kentucky is thinner up front if he sits.",
+     "source": "247Sports",
+     "url": "https://247sports.com/college/kentucky/article/kentucky-basketball-ousmane-ndiaye-day-to-day-ankle-294477529/",
+     "date": "2026-12-16"
+    }
+   ]
   },
   "Minnesota": {
    "watch": [],
@@ -1071,8 +1088,8 @@
    "checked": "2026-12-05T16:50:00-05:00"
   },
   "West Virginia": {
-   "watch": [],
-   "checked": "2026-12-09T11:41:30-05:00"
+   "checked": "2026-12-17T11:41:46-05:00",
+   "watch": []
   },
   "Kansas": {
    "checked": "2026-12-16T03:20:30-05:00",
@@ -3921,7 +3938,7 @@
    ]
   },
   "401922513": {
-   "checked": "2026-12-17T07:35:00-05:00",
+   "checked": "2026-12-17T11:41:46-05:00",
    "verdict": "unexplained",
    "why": "Illinois State is thin: Messina-Moore and Burch are out or unclear, Cleveland likely back. Murray State's top rebounder is questionable. Most of the gap is unexplained.",
    "story": "Illinois State guard Malik Messina-Moore, the leading scorer, missed a recent game and his status for Thursday is unclear. Guard Demarion Burch is out with a jaw injury, and forward Noah Cleveland, who missed Sunday with a head injury, will likely return. Murray State forward Brigham Rogers, the leading rebounder, is questionable.",

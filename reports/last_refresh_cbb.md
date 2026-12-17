@@ -1,6 +1,5 @@
-Date: 2026-12-16 16:46
+Date: 2026-12-17 11:42
 Status: pushed
-Week 20261216; inputs built 2026-12-16 16:23 ET. Late check (re-check of the 4:20 PM notes; wire carried from the morning).
-Injury Wire: 8 items, unchanged; Duke's Patrick Ngongba II imaging result still not public (Duke plays Thursday); Florida's Boogie Fland has no new update (plays Friday).
-Research Assistant: Alabama @ South Florida updated (Richardson expected to play, three forwards out); Memphis @ Texas and team watches re-verified (Logue still unconfirmed); no flagged-game verdicts changed.
-Warnings: CBS injury page returned no data; limited searches.
+Week 20261217; inputs built 2026-12-17 11:19 ET. Injury Wire: 7 items (movers: Duke Ngongba, Florida Fland, BYU Chandler, Wisconsin Carrington, Kentucky N'Diaye).
+Research Assistant: 5 teams re-checked with rating-watch updates (Kentucky, Wisconsin, Duke, Florida, West Virginia cleared); 1 gap game (Murray State vs Illinois State: unexplained, re-checked); other 29 games have no market line yet.
+Full run (laptop notes were older than 90 min). Warning: WVU Bizjack status for Saturday not confirmed, left off.

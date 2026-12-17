@@ -1,7 +1,7 @@
 {
  "sport": "cbb",
- "week": 20261216,
- "generated": "2026-12-16T16:46:41-05:00",
+ "week": 20261217,
+ "generated": "2026-12-17T11:41:46-05:00",
  "movers": [
   {
    "tag": "KEY",
@@ -24,6 +24,16 @@
    "team": "Florida"
   },
   {
+   "team": "Wisconsin",
+   "tag": "KEY",
+   "player": "Braeden Carrington",
+   "status": "questionable",
+   "text": "Wisconsin guard Braeden Carrington (29.0 mpg) hurt his left leg Dec. 12; coach Greg Gard said Dec. 15 he may miss little or no time. Not yet cleared for Auburn.",
+   "source": "Ball Exclusives",
+   "url": "https://ballexclusives.com/wisconsins-braeden-carrington-may-miss-little-time-greg-gard-says/",
+   "date": "2026-12-15"
+  },
+  {
    "tag": "KEY",
    "player": "Collin Chandler",
    "status": "out",
@@ -32,16 +42,6 @@
    "url": "https://www.deseret.com/sports/2026/12/09/collin-chandler-missing-extended-time-with-wrist-injury/",
    "date": "2026-12-09",
    "team": "BYU"
-  },
-  {
-   "team": "Alabama",
-   "tag": "CLUSTER",
-   "player": "Jamarion Davis-Fleming",
-   "status": "out",
-   "text": "Alabama forward Jamarion Davis-Fleming (15.3 mpg) is out for Wednesday's game at South Florida with a leg injury, week to week, coach Nate Oats said Tuesday.",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/mens-college-basketball/articles/alabama-basketball-miss-least-three-173317636.html",
-   "date": "2026-12-15"
   }
  ],
  "teams": {
@@ -81,52 +81,6 @@
     "date": "2026-12-12"
    }
   ],
-  "Virginia": [
-   {
-    "team": "Virginia",
-    "tag": "KEY",
-    "player": "Chance Mallory",
-    "status": "questionable",
-    "text": "Virginia point guard Chance Mallory (28.4 mpg) sat out Sunday's win over Western Carolina with an ankle injury from practice; no timeline for his return was given.",
-    "source": "Daily Progress",
-    "url": "https://dailyprogress.com/sports/college/basketball/virginia-cavaliers/article_d466c475-3d42-4f0f-95fe-d70a33f70a0e.html",
-    "date": "2026-12-13"
-   }
-  ],
-  "Alabama": [
-   {
-    "team": "Alabama",
-    "tag": "CLUSTER",
-    "player": "Jamarion Davis-Fleming",
-    "status": "out",
-    "text": "Alabama forward Jamarion Davis-Fleming (15.3 mpg) is out for Wednesday's game at South Florida with a leg injury, week to week, coach Nate Oats said Tuesday.",
-    "source": "Yahoo Sports",
-    "url": "https://sports.yahoo.com/mens-college-basketball/articles/alabama-basketball-miss-least-three-173317636.html",
-    "date": "2026-12-15"
-   },
-   {
-    "team": "Alabama",
-    "tag": "CLUSTER",
-    "player": "Keitenn Bristow",
-    "status": "out",
-    "text": "Alabama's Keitenn Bristow (16.9 mpg) is also out at South Florida, week to week; freshman Tarris Bouie is out too. Oats confirmed it Tuesday.",
-    "source": "Yahoo Sports",
-    "url": "https://sports.yahoo.com/mens-college-basketball/articles/alabama-basketball-miss-least-three-173317636.html",
-    "date": "2026-12-15"
-   }
-  ],
-  "Memphis": [
-   {
-    "team": "Memphis",
-    "tag": "KEY",
-    "player": "Nemanja Popovic",
-    "status": "out",
-    "text": "Memphis starting center Nemanja Popovic (17.2 mpg) hurt his Achilles at Baylor Dec. 5 and is expected to miss 2-3 weeks, coach Penny Hardaway said.",
-    "source": "Yahoo Sports",
-    "url": "https://sports.yahoo.com/mens-college-basketball/articles/memphis-basketball-nemanja-popovi-injury-200210109.html",
-    "date": "2026-12-14"
-   }
-  ],
   "Duke": [
    {
     "tag": "KEY",
@@ -149,6 +103,30 @@
     "url": "https://sports.yahoo.com/mens-college-basketball/articles/floridas-todd-golden-reveals-latest-010032662.html",
     "date": "2026-12-15",
     "team": "Florida"
+   }
+  ],
+  "Kentucky": [
+   {
+    "team": "Kentucky",
+    "tag": "KEY",
+    "player": "Ousmane N'Diaye",
+    "status": "questionable",
+    "text": "Kentucky forward Ousmane N'Diaye (16.8 mpg) is day to day with an ankle injury; coach Mark Pope has not ruled him out for Saturday's game against North Carolina.",
+    "source": "247Sports",
+    "url": "https://247sports.com/college/kentucky/article/kentucky-basketball-ousmane-ndiaye-day-to-day-ankle-294477529/",
+    "date": "2026-12-16"
+   }
+  ],
+  "Wisconsin": [
+   {
+    "team": "Wisconsin",
+    "tag": "KEY",
+    "player": "Braeden Carrington",
+    "status": "questionable",
+    "text": "Wisconsin guard Braeden Carrington (29.0 mpg) hurt his left leg Dec. 12; coach Greg Gard said Dec. 15 he may miss little or no time. Not yet cleared for Auburn.",
+    "source": "Ball Exclusives",
+    "url": "https://ballexclusives.com/wisconsins-braeden-carrington-may-miss-little-time-greg-gard-says/",
+    "date": "2026-12-15"
    }
   ]
  }
