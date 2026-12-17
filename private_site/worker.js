@@ -133,6 +133,9 @@ function accountStrip(env, member, level, email) {
 // What anyone can open without an account: home (from the free copy), the legal page, icons
 const HOME = /^\/(index\.html|legal\.html|robots\.txt|sitemap\.xml|brand\/[\w\-.]+)?$/;
 
+// Short addresses people type (Dylan, 2026-12-17): /nfl, /NFL or /nfl/ forwards to /nfl.html, which decides who sees what
+const SHORT = /^\/(nfl|cfb|cbb|nba|nhl|golf|mlb|featured|legal)\/?$/i;
+
 export default {
   async fetch(request, env) {
     let invites;
@@ -147,6 +150,8 @@ export default {
     if (env.CANONICAL_HOST && url.hostname !== env.CANONICAL_HOST) {
       return new Response(null, { status: 301, headers: { Location: `https://${env.CANONICAL_HOST}${url.pathname}${url.search}` } });
     }
+    const short = SHORT.exec(url.pathname);
+    if (short) return new Response(null, { status: 302, headers: { ...HEADERS, Location: `/${short[1].toLowerCase()}.html${url.search}` } });
     if (url.pathname === '/logout') return go('/', setCookie('', 0));
     if (url.pathname === '/login' && request.method === 'POST') {
       const form = await request.formData().catch(() => new FormData());
