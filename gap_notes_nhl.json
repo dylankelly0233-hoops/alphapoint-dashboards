@@ -1,6 +1,6 @@
 {
  "sport": "nhl",
- "generated": "2026-12-17T15:21:22-05:00",
+ "generated": "2026-12-17T17:41:09-05:00",
  "teams": {
   "NSH": {
    "checked": "2026-12-15T14:25:00-05:00",
@@ -284,17 +284,17 @@
    "injuries": "Hampus Lindholm, Nikita Zadorov and Elias Lindholm are out."
   },
   "CAR": {
-   "checked": "2026-12-17T15:21:22-05:00",
+   "checked": "2026-12-17T17:41:09-05:00",
    "tonight": {
     "gid": "20261217_CAR_UTAH",
-    "text": "Brandon Bussi",
+    "text": "Brandon Bussi expected in goal, no injuries reported.",
     "source": "Daily Faceoff starting goalies",
     "url": "https://www.dailyfaceoff.com/starting-goalies",
     "date": "2026-12-17"
    },
    "watch": [],
-   "goalie": "confirmed",
-   "goalie_status": "Brandon Bussi is confirmed to start in goal per Rotowire.",
+   "goalie": "expected",
+   "goalie_status": "Brandon Bussi is expected to start in goal; not yet confirmed.",
    "injuries": "None reported."
   },
   "CGY": {
@@ -457,10 +457,10 @@
    "injuries": "None reported."
   },
   "UTAH": {
-   "checked": "2026-12-17T15:21:22-05:00",
+   "checked": "2026-12-17T17:41:09-05:00",
    "tonight": {
     "gid": "20261217_CAR_UTAH",
-    "text": "Karel Vejmelka",
+    "text": "Karel Vejmelka expected in goal; Sergachev, Carcone and Lamoureux remain out.",
     "source": "Daily Faceoff starting goalies",
     "url": "https://www.dailyfaceoff.com/starting-goalies",
     "date": "2026-12-17"
@@ -948,6 +948,42 @@
      "source": "Covers NHL injuries",
      "url": "https://www.covers.com/sport/hockey/nhl/injuries",
      "date": "2026-12-16"
+    }
+   ]
+  },
+  "20261217_CAR_UTAH": {
+   "checked": "2026-12-17T17:41:09-05:00",
+   "verdict": "unexplained",
+   "basis": "reported",
+   "why": "Nothing found that explains the market's number: both usual goalies are expected to start and Carolina has no injuries reported.",
+   "story": "Brandon Bussi is expected to start in goal for Carolina and Karel Vejmelka for Utah, both listed as likely and first off the ice at morning skate. Carolina has no injuries reported. Utah is missing defensemen Mikhail Sergachev and Maveric Lamoureux and forward Michael Carcone, all long-term injured reserve cases already in the recent games.",
+   "numbers": {
+    "gap_left": 0.3
+   },
+   "sources": [
+    {
+     "source": "Daily Faceoff starting goalies",
+     "url": "https://www.dailyfaceoff.com/starting-goalies",
+     "date": "2026-12-17"
+    },
+    {
+     "source": "Covers NHL injuries",
+     "url": "https://www.covers.com/sport/hockey/nhl/injuries",
+     "date": "2026-12-17"
+    }
+   ],
+   "reasons": [
+    {
+     "text": "Both teams' usual goalies are expected to start, and Utah's three absences are long-term.",
+     "source": "Daily Faceoff starting goalies",
+     "url": "https://www.dailyfaceoff.com/starting-goalies",
+     "date": "2026-12-17"
+    },
+    {
+     "text": "Carolina has no injuries reported.",
+     "source": "Covers NHL injuries",
+     "url": "https://www.covers.com/sport/hockey/nhl/injuries",
+     "date": "2026-12-17"
     }
    ]
   }
