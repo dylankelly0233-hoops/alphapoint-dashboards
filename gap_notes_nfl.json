@@ -1,6 +1,6 @@
 {
  "sport": "nfl",
- "generated": "2026-12-17T05:22:02-05:00",
+ "generated": "2026-12-17T10:36:26-05:00",
  "teams": {
   "JAX": {
    "checked": "2026-12-16T17:37:29-05:00",
@@ -20,7 +20,7 @@
    "watch": []
   },
   "ARI": {
-   "checked": "2026-12-16T17:37:29-05:00",
+   "checked": "2026-12-17T10:36:26-05:00",
    "watch": [
     {
      "direction": "too_high",
@@ -29,6 +29,14 @@
      "source": "ESPN",
      "url": "https://www.espn.com/nfl/story/_/id/50801827/cardinals-again-start-kedon-slovis-qb",
      "date": "2026-12-16"
+    },
+    {
+     "direction": "unclear",
+     "since": "2026-12-17",
+     "text": "Cardinals running back Jeremiyah Love (ankle) is being handled carefully; coach Mike LaFleur says the team will be smart about it this week.",
+     "source": "The Big Lead",
+     "url": "https://www.thebiglead.com/trevor-lawrence-jeremiyah-love-injury-updates-thursday-nfl-week-15/",
+     "date": "2026-12-17"
     }
    ]
   },
@@ -80,15 +88,15 @@
    "watch": []
   },
   "SF": {
-   "checked": "2026-12-16T17:37:29-05:00",
+   "checked": "2026-12-17T10:36:26-05:00",
    "watch": [
     {
      "direction": "too_high",
      "since": "2026-12-15",
-     "text": "49ers cornerback Deommodore Lenoir has a knee sprain, did not practice Wednesday and looks unlikely for Thursday.",
-     "source": "NFL.com injury report",
-     "url": "https://www.nfl.com/injuries/",
-     "date": "2026-12-16"
+     "text": "49ers cornerback Deommodore Lenoir has a knee sprain and missed practice Tuesday; coach Kyle Shanahan says he has a chance to play Thursday.",
+     "source": "NBC Sports Bay Area",
+     "url": "https://www.nbcsportsbayarea.com/nfl/san-francisco-49ers/deommodore-lenoir-knee-injury-update/1988877/",
+     "date": "2026-12-15"
     }
    ]
   },
@@ -157,7 +165,7 @@
    ]
   },
   "IND": {
-   "checked": "2026-12-16T17:37:29-05:00",
+   "checked": "2026-12-17T10:36:26-05:00",
    "watch": [
     {
      "direction": "too_high",
@@ -166,6 +174,14 @@
      "source": "SI",
      "url": "https://www.si.com/nfl/colts/onsi/week-15-injury-report-sauce-gardner-out-for-the-year-as-cluster-of-colts-veterans-miss-practice",
      "date": "2026-12-16"
+    },
+    {
+     "direction": "too_high",
+     "since": "2026-12-17",
+     "text": "Colts receiver Alec Pierce (heel) will not practice this week, per coach Shane Steichen.",
+     "source": "The Big Lead",
+     "url": "https://www.thebiglead.com/trevor-lawrence-jeremiyah-love-injury-updates-thursday-nfl-week-15/",
+     "date": "2026-12-17"
     }
    ]
   },
@@ -243,11 +259,11 @@
    }
   },
   "2026_15_SF_LAC": {
-   "checked": "2026-12-16T17:37:29-05:00",
+   "checked": "2026-12-17T10:36:26-05:00",
    "verdict": "partly",
-   "why": "49ers cornerback Deommodore Lenoir and receiver Mike Evans are banged up, and Chargers safety Derwin James is limited. Part of the difference is still unexplained.",
-   "story": "49ers cornerback Deommodore Lenoir (knee sprain) did not practice Wednesday and looks unlikely for Thursday. Receiver Mike Evans (Achilles) and Deebo Samuel were limited. Chargers linebacker Daiyan Henley (knee) and running back Kimani Vidal did not practice, and safety Derwin James (hamstring) was limited.",
-   "basis": "reported",
+   "why": "49ers cornerback Deommodore Lenoir may miss the game and Chargers safety Derwin James is limited. Part of the difference is still unexplained.",
+   "story": "49ers cornerback Deommodore Lenoir (knee sprain) missed practice Tuesday, but coach Kyle Shanahan says he has a chance to play Thursday. Receiver Mike Evans (Achilles) was limited. Chargers linebacker Daiyan Henley (knee) and running back Kimani Vidal did not practice, and safety Derwin James (hamstring) was limited.",
+   "basis": "team",
    "numbers": {
     "gap_left": 1.8
    },
@@ -261,8 +277,17 @@
      "source": "49ers Webzone",
      "url": "https://www.49erswebzone.com/articles/206218-chargers-injury-deommodore-tuesdays-practice/",
      "date": "2026-12-16"
+    },
+    {
+     "source": "NBC Sports Bay Area",
+     "url": "https://www.nbcsportsbayarea.com/nfl/san-francisco-49ers/deommodore-lenoir-knee-injury-update/1988877/",
+     "date": "2026-12-15"
     }
-   ]
+   ],
+   "update": {
+    "text": "Coach Kyle Shanahan says 49ers cornerback Deommodore Lenoir has a chance to play Thursday.",
+    "at": "2026-12-17T10:36:26-05:00"
+   }
   },
   "2026_15_BAL_PIT": {
    "checked": "2026-12-16T17:37:29-05:00",
