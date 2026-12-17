@@ -1,6 +1,6 @@
 {
  "sport": "nfl",
- "generated": "2026-12-17T10:36:26-05:00",
+ "generated": "2026-12-17T13:19:54-05:00",
  "teams": {
   "JAX": {
    "checked": "2026-12-16T17:37:29-05:00",
@@ -84,19 +84,19 @@
    ]
   },
   "LAC": {
-   "checked": "2026-12-16T17:37:29-05:00",
+   "checked": "2026-12-17T13:19:54-05:00",
    "watch": []
   },
   "SF": {
-   "checked": "2026-12-17T10:36:26-05:00",
+   "checked": "2026-12-17T13:19:54-05:00",
    "watch": [
     {
      "direction": "too_high",
      "since": "2026-12-15",
-     "text": "49ers cornerback Deommodore Lenoir has a knee sprain and missed practice Tuesday; coach Kyle Shanahan says he has a chance to play Thursday.",
-     "source": "NBC Sports Bay Area",
-     "url": "https://www.nbcsportsbayarea.com/nfl/san-francisco-49ers/deommodore-lenoir-knee-injury-update/1988877/",
-     "date": "2026-12-15"
+     "text": "49ers cornerback Deommodore Lenoir (knee sprain) has been ruled out for Thursday night.",
+     "source": "Yahoo Sports",
+     "url": "https://sports.yahoo.com/nfl/articles/49ers-injury-report-vs-chargers-164141539.html",
+     "date": "2026-12-17"
     }
    ]
   },
@@ -259,15 +259,20 @@
    }
   },
   "2026_15_SF_LAC": {
-   "checked": "2026-12-17T10:36:26-05:00",
+   "checked": "2026-12-17T13:19:54-05:00",
    "verdict": "partly",
-   "why": "49ers cornerback Deommodore Lenoir may miss the game and Chargers safety Derwin James is limited. Part of the difference is still unexplained.",
-   "story": "49ers cornerback Deommodore Lenoir (knee sprain) missed practice Tuesday, but coach Kyle Shanahan says he has a chance to play Thursday. Receiver Mike Evans (Achilles) was limited. Chargers linebacker Daiyan Henley (knee) and running back Kimani Vidal did not practice, and safety Derwin James (hamstring) was limited.",
+   "why": "49ers cornerback Deommodore Lenoir is out and Chargers safety Derwin James is questionable. Part of the difference is still unexplained.",
+   "story": "49ers cornerback Deommodore Lenoir (knee sprain) has been ruled out for Thursday. Receiver Mike Evans (Achilles), Deebo Samuel, Dre Greenlaw and Dominick Puni are questionable. Chargers linebacker Daiyan Henley and running back Kimani Vidal (both knee) are out, and safety Derwin James (hamstring) is questionable.",
    "basis": "team",
    "numbers": {
     "gap_left": 1.8
    },
    "sources": [
+    {
+     "source": "Yahoo Sports",
+     "url": "https://sports.yahoo.com/nfl/articles/49ers-injury-report-vs-chargers-164141539.html",
+     "date": "2026-12-17"
+    },
     {
      "source": "NFL.com injury report",
      "url": "https://www.nfl.com/injuries/",
@@ -277,16 +282,11 @@
      "source": "49ers Webzone",
      "url": "https://www.49erswebzone.com/articles/206218-chargers-injury-deommodore-tuesdays-practice/",
      "date": "2026-12-16"
-    },
-    {
-     "source": "NBC Sports Bay Area",
-     "url": "https://www.nbcsportsbayarea.com/nfl/san-francisco-49ers/deommodore-lenoir-knee-injury-update/1988877/",
-     "date": "2026-12-15"
     }
    ],
    "update": {
-    "text": "Coach Kyle Shanahan says 49ers cornerback Deommodore Lenoir has a chance to play Thursday.",
-    "at": "2026-12-17T10:36:26-05:00"
+    "text": "49ers cornerback Deommodore Lenoir has been ruled out for Thursday night.",
+    "at": "2026-12-17T13:19:54-05:00"
    }
   },
   "2026_15_BAL_PIT": {
