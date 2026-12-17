@@ -1,43 +1,25 @@
 {
  "sport": "cfb",
  "week": 15,
- "generated": "2026-12-16T09:31:59-05:00",
+ "generated": "2026-12-17T09:33:06-05:00",
  "movers": [
   {
    "team": "Texas Tech",
    "tag": "QB",
    "qb_status": "uncertain",
-   "text": "Quarterback Thomas Castellanos was ruled ineligible Tuesday after an appeals court ended his fifth-year injunction; Texas Tech is fighting it and Will Hammond is the fallback for Saturday.",
-   "source": "CBS Sports",
-   "url": "https://www.cbssports.com/college-football/news/texas-tech-qb-thomas-castellanos-ineligible-cfp-miami/",
+   "text": "Quarterback Thomas Castellanos is ruled ineligible after an appeals ruling; Texas Tech is fighting it and he was at practice taking first-team reps. Will Hammond is the fallback.",
+   "source": "Bleacher Report",
+   "url": "https://bleacherreport.com/articles/25545661-thomas-castellanos-status-texas-techs-cfp-opener-risk-after-court-ruling",
    "date": "2026-12-15"
   },
   {
-   "team": "Tulsa",
-   "tag": "QB",
-   "qb_status": "new_starter",
-   "text": "Quarterback Baylor Hayes is out for the bowl and entering the transfer portal, per coach Tre Lamb; Dexter Williams II is the starter.",
-   "source": "Sports Betting Dime bowl tracker",
-   "url": "https://www.sportsbettingdime.com/news/college-football/2026-bowl-opt-out-tracker-players-injuries/",
-   "date": "2026-12-15"
-  },
-  {
-   "team": "North Texas",
+   "team": "New Mexico",
    "tag": "QB",
    "qb_status": "uncertain",
-   "text": "Quarterback Tayven Jackson (broken collarbone, hurt Nov. 14) is a game-time decision after missing three games; James Tyre started in his place.",
-   "source": "The Sports Leader",
-   "url": "https://www.thesportsleader.com/2026/12/14/north-texas-buffalo-hope-to-move-past-brutal-losses-in-frisco-football-classic/",
-   "date": "2026-12-14"
-  },
-  {
-   "team": "Tennessee",
-   "tag": "QB",
-   "qb_status": "settled",
-   "text": "Quarterback Faizon Brandon is out for the playoff after knee surgery; George MacIntyre, who has started the last games, says his own knee feels much better and is expected to start.",
-   "source": "Heavy",
-   "url": "https://heavy.com/sports/college-football/tennessee-volunteers/george-macintyre-drops-huge-knee-injury-update-ahead-of-tennessees-cfp-clash-with-iowa/",
-   "date": "2026-12-15"
+   "text": "Quarterback Toa Fa'avae plans to enter the transfer portal and it is unclear if he plays in the Frisco Bowl; Luke Moga is expected to start.",
+   "source": "Albuquerque Journal",
+   "url": "https://www.abqjournal.com/sports/lobos-qb-faavae-plans-to-enter-transfer-portal/3179892",
+   "date": "2026-12-12"
   },
   {
    "team": "Middle Tennessee",
@@ -47,6 +29,23 @@
    "source": "Sports Betting Dime bowl tracker",
    "url": "https://www.sportsbettingdime.com/news/college-football/2026-bowl-opt-out-tracker-players-injuries/",
    "date": "2026-12-15"
+  },
+  {
+   "team": "Tennessee",
+   "tag": "QB",
+   "qb_status": "settled",
+   "text": "Quarterback Faizon Brandon is out after knee surgery on Wednesday's CFP report; George MacIntyre, who started the last games, says his knee feels much better and is expected to start. Seven Vols are out.",
+   "source": "Rocky Top Insider (CFP reports)",
+   "url": "https://www.rockytopinsider.com/2026/12/16/tennessee-football-vs-iowa-wednesday-cfp-availability-report/",
+   "date": "2026-12-16"
+  },
+  {
+   "team": "Texas",
+   "tag": "KEY",
+   "text": "Running back Hollywood Smothers, left tackle Trevor Goosby, safety Kobe Black and defensive tackle Hero Kanu are among six Longhorns out on Wednesday's CFP report; none are listed questionable.",
+   "source": "Burnt Orange Nation (CFP report)",
+   "url": "https://www.burntorangenation.com/general/109050/texas-longhorns-injury-report-boise-state-broncos",
+   "date": "2026-12-17"
   }
  ],
  "teams": {
@@ -55,18 +54,10 @@
     "team": "Tennessee",
     "tag": "QB",
     "qb_status": "settled",
-    "text": "Quarterback Faizon Brandon is out for the playoff after knee surgery; George MacIntyre, who has started the last games, says his own knee feels much better and is expected to start.",
-    "source": "Heavy",
-    "url": "https://heavy.com/sports/college-football/tennessee-volunteers/george-macintyre-drops-huge-knee-injury-update-ahead-of-tennessees-cfp-clash-with-iowa/",
-    "date": "2026-12-15"
-   },
-   {
-    "team": "Tennessee",
-    "tag": "RETURNING",
-    "text": "Safety Dylan Lewis, out all season, is back at full speed in playoff practice for Iowa.",
-    "source": "Knoxville News Sentinel (Yahoo Sports)",
-    "url": "https://sports.yahoo.com/college-football/articles/tennessee-gets-dylan-lewis-back-161151926.html",
-    "date": "2026-12-15"
+    "text": "Quarterback Faizon Brandon is out after knee surgery on Wednesday's CFP report; George MacIntyre, who started the last games, says his knee feels much better and is expected to start. Seven Vols are out.",
+    "source": "Rocky Top Insider (CFP reports)",
+    "url": "https://www.rockytopinsider.com/2026/12/16/tennessee-football-vs-iowa-wednesday-cfp-availability-report/",
+    "date": "2026-12-16"
    }
   ],
   "Tulsa": [
@@ -105,20 +96,20 @@
   "Texas": [
    {
     "team": "Texas",
-    "tag": "RETURNING",
-    "text": "Running back Hollywood Smothers (knee, out since Oct. 31) could return for Boise State but has no official clearance; left tackle Trevor Goosby and safety Kobe Black are out.",
-    "source": "Sports Betting Dime bowl tracker",
-    "url": "https://www.sportsbettingdime.com/news/college-football/2026-bowl-opt-out-tracker-players-injuries/",
-    "date": "2026-12-15"
+    "tag": "KEY",
+    "text": "Running back Hollywood Smothers, left tackle Trevor Goosby, safety Kobe Black and defensive tackle Hero Kanu are among six Longhorns out on Wednesday's CFP report; none are listed questionable.",
+    "source": "Burnt Orange Nation (CFP report)",
+    "url": "https://www.burntorangenation.com/general/109050/texas-longhorns-injury-report-boise-state-broncos",
+    "date": "2026-12-17"
    }
   ],
   "Indiana": [
    {
     "team": "Indiana",
     "tag": "CLUSTER",
-    "text": "Indiana offensive linemen Bray Lynch (out for the year) and Joe Brunner (knee, out) are out for BYU; cornerback A.J. Harris is not expected back, coach Curt Cignetti said.",
-    "source": "247Sports",
-    "url": "https://247sports.com/college/indiana/article/indiana-vs-byu-injury-report-availability-report-aj-harris-bodie-schoonover-bray-lynch-college-football-playoff-cfb-first-round-294446765/",
+    "text": "Defensive end Stephen Daley (knee) and center Bray Lynch are out for the playoff, and cornerback A.J. Harris is not expected back, per coach Curt Cignetti.",
+    "source": "CBS Sports",
+    "url": "https://www.cbssports.com/college-football/news/stephen-daley-indiana-injury-likely-to-miss-college-football-playoff-postgame-incident/",
     "date": "2026-12-15"
    }
   ],
@@ -166,10 +157,10 @@
    {
     "team": "Iowa",
     "tag": "KEY",
-    "text": "Running back Kamari Moulton is out for the season (surgery) and safety Tyler Brown will not be available, coach Kirk Ferentz said Monday.",
-    "source": "Yahoo Sports",
-    "url": "https://sports.yahoo.com/college-football/articles/iowa-football-updates-injury-front-001036298.html",
-    "date": "2026-12-14"
+    "text": "Running back Kamari Moulton (surgery), receiver KJ Parker and defensive back Tyler Brown are out on Wednesday's CFP report; receiver Brody Schaffer is questionable.",
+    "source": "Rocky Top Insider (CFP reports)",
+    "url": "https://www.rockytopinsider.com/2026/12/16/tennessee-football-vs-iowa-wednesday-cfp-availability-report/",
+    "date": "2026-12-16"
    }
   ],
   "Miami": [
@@ -208,9 +199,9 @@
     "team": "Texas Tech",
     "tag": "QB",
     "qb_status": "uncertain",
-    "text": "Quarterback Thomas Castellanos was ruled ineligible Tuesday after an appeals court ended his fifth-year injunction; Texas Tech is fighting it and Will Hammond is the fallback for Saturday.",
-    "source": "CBS Sports",
-    "url": "https://www.cbssports.com/college-football/news/texas-tech-qb-thomas-castellanos-ineligible-cfp-miami/",
+    "text": "Quarterback Thomas Castellanos is ruled ineligible after an appeals ruling; Texas Tech is fighting it and he was at practice taking first-team reps. Will Hammond is the fallback.",
+    "source": "Bleacher Report",
+    "url": "https://bleacherreport.com/articles/25545661-thomas-castellanos-status-texas-techs-cfp-opener-risk-after-court-ruling",
     "date": "2026-12-15"
    }
   ],
@@ -233,6 +224,27 @@
     "source": "Field Level Media",
     "url": "https://www.thesportsleader.com/2026/12/15/south-alabama-fresno-state-test-mettle-in-san-juan-bowl/",
     "date": "2026-12-15"
+   }
+  ],
+  "Boise State": [
+   {
+    "team": "Boise State",
+    "tag": "KEY",
+    "text": "Defensive tackle Mikaio Edward, guard Carson Rasmussen (started four games) and defensive back Josiah Alanis are out on Wednesday's report; defensive back Demetrius Freeney Jr. is questionable.",
+    "source": "Here Rock Hill",
+    "url": "https://www.hererockhill.com/2026/12/17/boise-state-loses-dt-mikaio-edward-for-playoff-at-texas/",
+    "date": "2026-12-17"
+   }
+  ],
+  "New Mexico": [
+   {
+    "team": "New Mexico",
+    "tag": "QB",
+    "qb_status": "uncertain",
+    "text": "Quarterback Toa Fa'avae plans to enter the transfer portal and it is unclear if he plays in the Frisco Bowl; Luke Moga is expected to start.",
+    "source": "Albuquerque Journal",
+    "url": "https://www.abqjournal.com/sports/lobos-qb-faavae-plans-to-enter-transfer-portal/3179892",
+    "date": "2026-12-12"
    }
   ]
  }

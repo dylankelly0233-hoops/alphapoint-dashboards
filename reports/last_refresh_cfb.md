@@ -1,4 +1,6 @@
-Date: 2026-12-16 09:32
+Date: 2026-12-17 09:33
 Status: pushed
-Week 15 (bowl season); inputs built 2026-12-16 09:20 ET. Injury Wire: full run, 17 items on 14 teams; top movers: Texas Tech QB Castellanos ruled ineligible (fighting it, Hammond fallback), Tulsa / Middle Tennessee QB opt-outs, North Texas QB game-time decision.
-Research Assistant: re-check of the 8:22 run; updated Texas Tech-Miami, Indiana-BYU, Tennessee-Iowa; 5 teams re-stamped; note_check ALL CLEAR.
+Week 15 (bowls/CFP); inputs built 2026-12-17 09:22 ET. Full run (laptop's last update was ~24h old).
+Injury Wire: 19 items; movers Texas Tech QB Castellanos eligibility, New Mexico QB Fa'avae portal.
+Research Assistant: updated Texas-Boise State, Iowa-Tennessee, Texas Tech-Miami, Indiana-BYU from Wednesday CFP reports; other bowls re-checked, little new.
+Warnings: Jacksonville State QB item left out (no citable source); several searches returned old-season stories.
