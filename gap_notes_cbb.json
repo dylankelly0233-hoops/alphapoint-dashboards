@@ -1,6 +1,6 @@
 {
  "sport": "cbb",
- "generated": "2026-12-17T11:41:46-05:00",
+ "generated": "2026-12-17T16:21:00-05:00",
  "teams": {
   "Dayton": {
    "checked": "2026-12-16T03:20:30-05:00",
@@ -331,7 +331,7 @@
    "checked": "2026-12-11T18:05:34-05:00"
   },
   "Illinois State": {
-   "checked": "2026-12-17T11:41:46-05:00",
+   "checked": "2026-12-17T16:21:00-05:00",
    "watch": []
   },
   "UConn": {
@@ -767,7 +767,7 @@
    "watch": []
   },
   "Murray State": {
-   "checked": "2026-12-17T11:41:46-05:00",
+   "checked": "2026-12-17T16:21:00-05:00",
    "watch": []
   },
   "Washington State": {
@@ -1290,6 +1290,14 @@
   },
   "Little Rock": {
    "watch": []
+  },
+  "Loyola Chicago": {
+   "watch": [],
+   "checked": "2026-12-17T16:21:00-05:00"
+  },
+  "Florida Atlantic": {
+   "watch": [],
+   "checked": "2026-12-17T16:21:00-05:00"
   }
  },
  "games": {
@@ -3938,19 +3946,19 @@
    ]
   },
   "401922513": {
-   "checked": "2026-12-17T11:41:46-05:00",
+   "checked": "2026-12-17T16:21:00-05:00",
    "verdict": "unexplained",
-   "why": "Illinois State is thin: Messina-Moore and Burch are out or unclear, Cleveland likely back. Murray State's top rebounder is questionable. Most of the gap is unexplained.",
-   "story": "Illinois State guard Malik Messina-Moore, the leading scorer, missed a recent game and his status for Thursday is unclear. Guard Demarion Burch is out with a jaw injury, and forward Noah Cleveland, who missed Sunday with a head injury, will likely return. Murray State forward Brigham Rogers, the leading rebounder, is questionable.",
-   "basis": "unclear",
+   "why": "Illinois State is missing guard Demarion Burch, and forward Noah Cleveland is a game-time call. Murray State's top rebounder is questionable. Most of the gap is unexplained.",
+   "story": "Illinois State guard Demarion Burch is out with a broken jaw. Forward Noah Cleveland missed Sunday with a head injury, and the Redbirds will likely get him back. Guard Malik Messina-Moore, the leading scorer, returned Sunday after one missed game. Murray State forward Brigham Rogers, the leading rebounder, is questionable (may or may not play).",
+   "basis": "reported",
    "numbers": {
     "gap_left": 3.5
    },
    "sources": [
     {
-     "source": "Illinois State Athletics",
-     "url": "https://goredbirds.com/news/2026/12/12/mens-basketball-redbirds-close-non-conference-play-on-sunday-in-rematch-with-bison.aspx",
-     "date": "2026-12-12"
+     "source": "Athlon Sports",
+     "url": "https://athlonsports.com/college-basketball/illinois-state-redbirds-at-murray-state-racers-ncaab-prediction-picks-odds-dec17-2026",
+     "date": "2026-12-17"
     },
     {
      "source": "Predictem",
@@ -3960,10 +3968,10 @@
    ],
    "reasons": [
     {
-     "text": "Illinois State leading scorer Malik Messina-Moore was ruled out shortly before a recent game and no return date is given; guard Demarion Burch is out indefinitely with a broken jaw.",
-     "source": "Pantagraph",
-     "url": "https://pantagraph.com/sports/college/illinois-state/article_00c0703e-9f21-4f3d-b57c-6d1834289d92.html",
-     "date": "2026-12-10"
+     "text": "Illinois State guard Demarion Burch has been out since mid-November with a broken jaw; leading scorer Malik Messina-Moore returned Sunday after missing one game.",
+     "source": "Athlon Sports",
+     "url": "https://athlonsports.com/college-basketball/illinois-state-redbirds-at-murray-state-racers-ncaab-prediction-picks-odds-dec17-2026",
+     "date": "2026-12-17"
     },
     {
      "text": "Murray State's leading rebounder Brigham Rogers is questionable on the initial injury report; Illinois State's Noah Cleveland (head injury) will likely return.",
@@ -3975,12 +3983,39 @@
    "returning": [],
    "swings": {},
    "update": {
-    "text": "Murray State's Brigham Rogers is questionable; Illinois State's Noah Cleveland likely returns.",
-    "at": "2026-12-17T07:35:00-05:00"
+    "text": "Illinois State's Malik Messina-Moore is back; Noah Cleveland is likely back too.",
+    "at": "2026-12-17T16:21:00-05:00"
    }
   },
   "401917180": {
    "checked": "2026-12-16T16:49:54-05:00"
+  },
+  "401911235": {
+   "checked": "2026-12-17T16:21:00-05:00",
+   "verdict": "unexplained",
+   "why": "No injury or lineup news found for either team. The difference is unexplained.",
+   "story": "No injuries or lineup changes were found for Loyola Chicago or Florida Atlantic ahead of Friday's game. Florida Atlantic lost to VCU by 11 last time out, and Loyola Chicago won its last three, two of them by 3 or fewer points against weaker teams.",
+   "basis": "unclear",
+   "numbers": {
+    "gap_left": 4.2
+   },
+   "sources": [
+    {
+     "source": "Action Network",
+     "url": "https://www.actionnetwork.com/ncaab/odds/florida-atlantic-owls",
+     "date": "2026-12-17"
+    }
+   ],
+   "reasons": [
+    {
+     "text": "Action Network lists no injuries for Florida Atlantic, and no reliable injury report turned up for Loyola Chicago.",
+     "source": "Action Network",
+     "url": "https://www.actionnetwork.com/ncaab/odds/florida-atlantic-owls",
+     "date": "2026-12-17"
+    }
+   ],
+   "returning": [],
+   "swings": {}
   }
  }
 }
