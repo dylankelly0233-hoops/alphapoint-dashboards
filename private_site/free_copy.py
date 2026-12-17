@@ -123,7 +123,9 @@ def secrets_in(cut, teaser=''):
         lines = re.findall(r'class="(?:sname|swhy|sbet[^"]*|smatch)"[^>]*>([^<]+)<', c)
         if c.startswith('<div class="gra"'):
             read = re.sub(r'^<div class="gra[^>]*>|</div>$|<b\b.*?</b>|<span class="k">.*?</span>', '', c, flags=re.S)
-            lines += [read] if plain(read).strip() not in teaser else []
+            # a read of a few words is a bare fact the free rows show too ('Maple Leafs: Anthony Stolarz', 2026-12-17);
+            # its box is cut from the page either way
+            lines += [read] if plain(read).strip() not in teaser and len(plain(read).split()) >= 6 else []
         found |= {plain(x).strip() for x in names}
         found |= {t for t in (plain(x).strip() for x in lines) if len(t) >= 25}
     return {f for f in found if len(f) >= 6} - NAME_OK
@@ -165,6 +167,13 @@ def copy_site(src, dst):
     if not any('stratgrid' in c[:60] for c in cut) or not secrets:
         raise ValueError('found no strategies to remove: did the Strategies page change?')
     bad = check(free, secrets)
+    # A problem on one page leaves out that page only (visitors get its sign-up page), not the whole free site: on
+    # 2026-12-17 a false alarm on the NHL page closed the home page to visitors for over two hours. Home must be clean.
+    drop = {b.split(':')[0] for b in bad} - {'index.html'}
+    if bad and len(drop) <= 2:
+        print(('::error::Left out of the free copy: ' + ', '.join(sorted(drop)) + '\n  ' + '\n  '.join(bad[:20])).replace('\n', '%0A'))
+        free = {f: s for f, s in free.items() if f not in drop}
+        bad = check(free, secrets)
     if bad:
         raise ValueError('paid content in the free copy:\n  ' + '\n  '.join(bad[:20]))
     shutil.rmtree(dst, ignore_errors=True)
