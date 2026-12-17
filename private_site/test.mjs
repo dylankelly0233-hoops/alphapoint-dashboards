@@ -156,6 +156,13 @@ check('health: late evening counts', await hc('2026-12-06T22:20-05:00', '2026-12
 check('health: summer time', await hc('2026-07-07T00:20-04:00', '2026-07-07T07:30-04:00') === 200 && await hc('2026-07-07T00:20-04:00', '2026-07-07T08:00-04:00') === 503);
 check('health: page check failed', await hc('2026-12-07T10:20-05:00', '2026-12-07T10:30-05:00', false) === 503);
 check('health: no file', await hc(null, '2026-12-07T10:30-05:00') === 503);
+const site = (paths) => ({ ACCESS: 'account', ASSETS: { fetch: async (r) => { const p = new URL(r.url).pathname; return p === '/health.json' ? Response.json({ built: at('2026-12-17T16:20-05:00') / 1000, ok: true }) : new Response('', { status: paths.includes(p) ? 200 : 404 }); } } });
+const all = ['index', 'featured', 'nfl', 'cfb', 'cbb', 'nba', 'nhl'].flatMap((p) => [`/${p}.html`, `/_free/${p}.html`]);
+const hv = async (paths, mode = 'account') => { const r = await health({ ...site(paths), ACCESS: mode }, 'https://test.example', at('2026-12-17T16:30-05:00')); return [r.status, await r.text()]; };
+check('health: free pages all there', (await hv(all))[0] === 200);
+check('health: no free copy at all', (await hv(all.filter((p) => !p.startsWith('/_free'))))[1] === 'PROBLEM: visitors get the sign-up page instead of the free home, featured, nfl, cfb, cbb, nba, nhl pages');
+check('health: one free page missing', (await hv(all.filter((p) => p !== '/_free/nhl.html')))[1] === 'PROBLEM: visitors get the sign-up page instead of the free nhl page');
+check('health: test mode needs no free copy', (await hv(all.filter((p) => !p.startsWith('/_free')), 'test'))[0] === 200);
 check('health: no sign-in needed, shows nothing else', /^(OK|PROBLEM): [^<]*$/.test(await (await call('/health', env())).text()));
 console.log(bad ? `${bad} FAILED` : 'all passed');
 process.exitCode = bad ? 1 : 0;
