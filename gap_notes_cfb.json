@@ -1,6 +1,6 @@
 {
  "sport": "cfb",
- "generated": "2026-12-16T18:20:06-05:00",
+ "generated": "2026-12-16T21:20:42-05:00",
  "teams": {
   "San José State": {
    "checked": "2026-11-26T09:42:42-05:00",
@@ -637,27 +637,23 @@
    "watch": []
   },
   "New Mexico": {
-   "checked": "2026-12-04T19:19:50-05:00",
+   "checked": "2026-12-16T21:20:42-05:00",
    "watch": [
     {
-     "direction": "unclear",
-     "since": "2026-11-20",
-     "text": "Luke Moga replaced benched QB Toa Fa'avae and has started the last two games, both wins (24-17 at Wyoming, 42-19 over Air Force).",
-     "source": "KRQE",
-     "url": "https://www.krqe.com/sports/local-sports/luke-moga-shines-in-first-career-start-as-lobos-secure-second-straight-9-win-season/",
-     "date": "2026-11-22",
-     "verified_numbers": [
-      "24-17",
-      "42-19"
-     ]
+     "direction": "too_high",
+     "since": "2026-12-06",
+     "text": "Head coach Jason Eck left for the TCU job, and defensive coordinator Spence Nowinsky is interim coach for the bowl. Offensive coordinator Luke Schleusner left for Minnesota.",
+     "source": "Yahoo Sports",
+     "url": "https://sports.yahoo.com/college-football/articles/2026-college-football-bowl-news-170047705.html",
+     "date": "2026-12-16"
     },
     {
      "direction": "too_high",
      "since": "2026-11-20",
-     "text": "Leading rusher Scottre Humphrey (ankle) left the Wyoming game early and missed the Air Force game; no status yet for the title game.",
-     "source": "InForum",
-     "url": "https://inforum.com/sports/bison-media-zone/mens-sports/its-official-bison-new-mexico-to-vie-for-mwc-title",
-     "date": "2026-11-29"
+     "text": "Running back Scottre Humphrey dealt with an injury late in the season; his bowl status is not reported.",
+     "source": "Yahoo Sports",
+     "url": "https://sports.yahoo.com/college-football/articles/2026-college-football-bowl-news-170047705.html",
+     "date": "2026-12-16"
     }
    ]
   },
@@ -1114,24 +1110,30 @@
    "watch": []
   },
   "Liberty": {
-   "checked": "2026-12-04T16:22:04-05:00",
+   "checked": "2026-12-16T21:20:42-05:00",
    "watch": [
     {
-     "direction": "too_high",
+     "direction": "unclear",
      "since": "2026-11-28",
-     "text": "Top WR Makai Jackson (850 yards, 8 TDs) sat out the 52-29 win at Missouri State with an undisclosed injury; he was named first-team All-CUSA, and no report as of Dec. 3 lists him out for the title game.",
-     "source": "Rotowire",
-     "url": "https://www.rotowire.com/cfootball/headlines/makai-jackson-injury-misses-blowout-win-242083",
-     "date": "2026-11-29",
-     "verified_numbers": [
-      "52-29"
-     ]
+     "text": "Receiver Makai Jackson's status for the Frisco Bowl is not reported. Running back Kam Davis is a possible transfer-portal exit; coach Jamey Chadwell hopes everyone plays.",
+     "source": "Yahoo Sports",
+     "url": "https://sports.yahoo.com/college-football/articles/2026-college-football-bowl-news-170047705.html",
+     "date": "2026-12-16"
     }
    ]
   },
   "Stanford": {
-   "checked": "2026-11-26T09:41:56-05:00",
-   "watch": []
+   "checked": "2026-12-16T21:20:42-05:00",
+   "watch": [
+    {
+     "direction": "unclear",
+     "since": "2026-12-10",
+     "text": "Stanford fired defensive coordinator Kris Richard; two position coaches share the job for the bowl. Tackle Niki Prongos and running back Micah Ford are possible opt-outs.",
+     "source": "Yahoo Sports",
+     "url": "https://sports.yahoo.com/college-football/articles/2026-college-football-bowl-news-170047705.html",
+     "date": "2026-12-16"
+    }
+   ]
   },
   "SMU": {
    "checked": "2026-11-26T09:41:56-05:00",
@@ -1469,19 +1471,16 @@
    ]
   },
   "Oregon State": {
-   "checked": "2026-11-26T09:42:42-05:00",
+   "checked": "2026-12-16T21:20:42-05:00",
    "watch": [
     {
-     "direction": "too_high",
+     "direction": "unclear",
      "since": "2026-11-08",
-     "text": "QB Braden Atkinson (right hand, hurt vs Texas State Nov. 8) is out at Fresno State, his third straight missed game; Maalik Murphy starts again (OSU 1-1 in his starts).",
+     "text": "Oregon State quarterback Braden Atkinson (hand) has started throwing again after a month away and could play in the Poinsettia Bowl; if not, Maalik Murphy starts a fourth straight game.",
      "source": "Yahoo Sports",
-     "url": "https://sports.yahoo.com/articles/oregon-state-qb-braden-atkinson-193332418.html",
-     "date": "2026-11-23"
+     "url": "https://sports.yahoo.com/college-football/articles/2026-college-football-bowl-news-170047705.html",
+     "date": "2026-12-16"
     }
-   ],
-   "verified_numbers": [
-    "1-1"
    ]
   },
   "Western Michigan": {
@@ -3350,6 +3349,73 @@
    "verified_numbers": [
     "15-16"
    ]
+  },
+  "401915245": {
+   "checked": "2026-12-16T21:20:42-05:00",
+   "verdict": "unexplained",
+   "basis": "reported",
+   "why": "The news shows no clear reason for the market's number. Oregon State's quarterback could return, and Stanford lost its defensive coordinator.",
+   "story": "Oregon State quarterback Braden Atkinson has started throwing again after a month out and could play; if not, Maalik Murphy starts a fourth straight game. Stanford fired defensive coordinator Kris Richard, and two position coaches will share his job. Tackle Niki Prongos and running back Micah Ford are possible Stanford opt-outs.",
+   "numbers": {
+    "gap_left": 9
+   },
+   "sources": [
+    {
+     "source": "Yahoo Sports",
+     "url": "https://sports.yahoo.com/college-football/articles/2026-college-football-bowl-news-170047705.html",
+     "date": "2026-12-16"
+    }
+   ],
+   "reasons": [
+    {
+     "text": "Oregon State quarterback Braden Atkinson could return from a hand injury; otherwise Maalik Murphy starts again.",
+     "source": "Yahoo Sports",
+     "url": "https://sports.yahoo.com/college-football/articles/2026-college-football-bowl-news-170047705.html",
+     "date": "2026-12-16"
+    },
+    {
+     "text": "Stanford fired defensive coordinator Kris Richard; two position coaches share the job for the bowl.",
+     "source": "Yahoo Sports",
+     "url": "https://sports.yahoo.com/college-football/articles/2026-college-football-bowl-news-170047705.html",
+     "date": "2026-12-16"
+    }
+   ],
+   "swings": {
+    "Stanford": "Stanford's gap against the market moved after its 35-34 win over SMU; the news shows only a defensive coordinator firing, not a clear cause."
+   }
+  },
+  "401874414": {
+   "checked": "2026-12-16T21:20:42-05:00",
+   "verdict": "partly",
+   "basis": "reported",
+   "why": "New Mexico lost its head coach to TCU and its offensive coordinator to Minnesota, which could explain part of the difference.",
+   "story": "New Mexico head coach Jason Eck left for TCU, so defensive coordinator Spence Nowinsky is interim coach. Offensive coordinator Luke Schleusner also left for Minnesota. Quarterback Luke Moga should start with Toa Fa'avae in the transfer portal. Liberty coach Jamey Chadwell hopes everyone plays, but receiver Makai Jackson's status is not reported.",
+   "numbers": {
+    "gap_left": 2.5
+   },
+   "sources": [
+    {
+     "source": "Yahoo Sports",
+     "url": "https://sports.yahoo.com/college-football/articles/2026-college-football-bowl-news-170047705.html",
+     "date": "2026-12-16"
+    },
+    {
+     "source": "Liberty Athletics",
+     "url": "https://www.liberty.edu/news/2026/12/06/flames-selected-to-face-new-mexico-in-frisco-bowl-on-dec-23/",
+     "date": "2026-12-06"
+    }
+   ],
+   "reasons": [
+    {
+     "text": "New Mexico's head coach and offensive coordinator both left before the bowl; the defensive coordinator is interim coach.",
+     "source": "Yahoo Sports",
+     "url": "https://sports.yahoo.com/college-football/articles/2026-college-football-bowl-news-170047705.html",
+     "date": "2026-12-16"
+    }
+   ],
+   "swings": {
+    "Liberty": "Liberty's gap against the market moved after its 20-17 loss to Jacksonville State in the title game; no new injury or lineup news explains it."
+   }
   }
  }
 }
