@@ -1,6 +1,6 @@
 {
  "sport": "cbb",
- "generated": "2026-12-18T15:22:27-05:00",
+ "generated": "2026-12-18T16:30:00-05:00",
  "teams": {
   "Dayton": {
    "checked": "2026-12-16T03:20:30-05:00",
@@ -432,8 +432,17 @@
    ]
   },
   "Grand Canyon": {
-   "watch": [],
-   "checked": "2026-12-11T18:05:34-05:00"
+   "watch": [
+    {
+     "direction": "too_high",
+     "since": "2026-12-02",
+     "text": "Grand Canyon starting guard Makaih Williams has worn a protective boot since the Dec. 2 loss at Oklahoma State, and Omaha Biliew has been out since Nov. 25; neither has a return date.",
+     "source": "Hail Florida Hail",
+     "url": "https://hailfloridahail.com/florida-vs-grand-canyon-basketball-how-to-watch-injuries-odds-announcers-and-more",
+     "date": "2026-12-18"
+    }
+   ],
+   "checked": "2026-12-18T16:30:00-05:00"
   },
   "High Point": {
    "watch": [],
@@ -765,15 +774,15 @@
    "watch": []
   },
   "Florida": {
-   "checked": "2026-12-18T11:42:00-05:00",
+   "checked": "2026-12-18T16:30:00-05:00",
    "watch": [
     {
      "direction": "too_high",
      "since": "2026-11-10",
-     "text": "Florida guard Boogie Fland has missed four straight games with a shoulder injury and is being reevaluated before the Grand Canyon game; the Gators are thinner in the backcourt without him.",
-     "source": "Yahoo Sports",
-     "url": "https://sports.yahoo.com/mens-college-basketball/articles/floridas-todd-golden-reveals-latest-010032662.html",
-     "date": "2026-12-15"
+     "text": "Florida guard Boogie Fland is out tonight with a shoulder injury, his sixth straight missed game; coach Todd Golden says he is 'pretty on track' to return around the start of SEC play on Jan. 2.",
+     "source": "Hail Florida Hail",
+     "url": "https://hailfloridahail.com/florida-vs-grand-canyon-basketball-how-to-watch-injuries-odds-announcers-and-more",
+     "date": "2026-12-18"
     }
    ]
   },
@@ -4026,6 +4035,9 @@
   },
   "401911463": {
    "checked": "2026-12-18T15:22:27-05:00"
+  },
+  "401911353": {
+   "checked": "2026-12-18T16:30:00-05:00"
   }
  }
 }
