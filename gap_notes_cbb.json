@@ -1,6 +1,6 @@
 {
  "sport": "cbb",
- "generated": "2026-12-18T17:16:20-05:00",
+ "generated": "2026-12-18T18:23:08-05:00",
  "teams": {
   "Dayton": {
    "checked": "2026-12-16T03:20:30-05:00",
@@ -81,7 +81,7 @@
    "watch": []
   },
   "Tulsa": {
-   "checked": "2026-11-29T12:44:20-05:00",
+   "checked": "2026-12-18T18:23:08-05:00",
    "watch": []
   },
   "Monmouth": {
@@ -89,7 +89,7 @@
    "watch": []
   },
   "San Diego State": {
-   "checked": "2026-12-11T20:20:46-05:00",
+   "checked": "2026-12-18T18:23:08-05:00",
    "watch": []
   },
   "Iowa State": {
@@ -111,7 +111,7 @@
   },
   "Creighton": {
    "watch": [],
-   "checked": "2026-12-12T20:20:15-05:00"
+   "checked": "2026-12-18T18:23:08-05:00"
   },
   "Temple": {
    "checked": "2026-12-01T16:50:00-05:00",
@@ -163,7 +163,7 @@
   },
   "Maryland": {
    "watch": [],
-   "checked": "2026-12-09T19:30:00-05:00"
+   "checked": "2026-12-18T18:23:08-05:00"
   },
   "Wright State": {
    "checked": "2026-11-25T10:43:06-05:00",
@@ -225,7 +225,7 @@
    "checked": "2026-12-11T20:20:46-05:00"
   },
   "BYU": {
-   "checked": "2026-12-16T03:20:30-05:00",
+   "checked": "2026-12-18T18:23:08-05:00",
    "watch": [
     {
      "direction": "too_low",
@@ -238,8 +238,17 @@
    ]
   },
   "Washington": {
-   "checked": "2026-12-13T18:21:49-05:00",
-   "watch": []
+   "checked": "2026-12-18T18:23:08-05:00",
+   "watch": [
+    {
+     "direction": "too_high",
+     "since": "2026-11-28",
+     "text": "Washington guard Wesley Yates III (calf) has missed eight straight games with no return date, and forward Mamadou Traore is out 4-6 weeks; our rating carries games without them.",
+     "source": "Covers injury report",
+     "url": "https://www.covers.com/sport/basketball/ncaab/injuries",
+     "date": "2026-12-18"
+    }
+   ]
   },
   "West Georgia": {
    "watch": [],
@@ -275,7 +284,7 @@
   },
   "Colorado": {
    "watch": [],
-   "checked": "2026-12-15T10:45:00-05:00"
+   "checked": "2026-12-18T18:23:08-05:00"
   },
   "Stanford": {
    "checked": "2026-12-17T19:22:23-05:00",
@@ -324,11 +333,11 @@
   },
   "DePaul": {
    "watch": [],
-   "checked": "2026-12-11T20:20:46-05:00"
+   "checked": "2026-12-18T18:23:08-05:00"
   },
   "Purdue": {
    "watch": [],
-   "checked": "2026-12-11T18:05:34-05:00"
+   "checked": "2026-12-18T18:23:08-05:00"
   },
   "Illinois State": {
    "checked": "2026-12-17T16:21:00-05:00",
@@ -370,7 +379,7 @@
   },
   "Arizona": {
    "watch": [],
-   "checked": "2026-11-24T16:50:54-05:00"
+   "checked": "2026-12-18T18:23:08-05:00"
   },
   "Arizona State": {
    "watch": [],
@@ -378,18 +387,18 @@
   },
   "Baylor": {
    "watch": [],
-   "checked": "2026-12-05T11:20:27-05:00"
+   "checked": "2026-12-18T18:23:08-05:00"
   },
   "Clemson": {
-   "checked": "2026-12-15T19:20:15-05:00",
+   "checked": "2026-12-18T18:23:08-05:00",
    "watch": [
     {
      "direction": "too_high",
      "since": "2026-12-15",
-     "text": "Clemson's transfer guard Honor Huff is still sidelined by an unresolved eligibility case and did not debut, and guard Dillon Hunter lost his bid for an extra year, so Clemson's backcourt is thin.",
-     "source": "Yahoo Sports",
-     "url": "https://sports.yahoo.com/mens-college-basketball/articles/clemson-south-carolina-mens-basketball-104600830.html",
-     "date": "2026-12-15"
+     "text": "Clemson is without center Carter Welling (knee), guards Zac Foster (torn ACL) and Harris Reynolds, and transfer guard Honor Huff is still waiting on an eligibility ruling, so its backcourt is thin.",
+     "source": "Covers injury report",
+     "url": "https://www.covers.com/sport/basketball/ncaab/injuries",
+     "date": "2026-12-18"
     }
    ]
   },
@@ -416,7 +425,7 @@
   },
   "Georgia Tech": {
    "watch": [],
-   "checked": "2026-12-09T11:41:30-05:00"
+   "checked": "2026-12-18T18:23:08-05:00"
   },
   "Gonzaga": {
    "checked": "2026-12-12T20:20:15-05:00",
@@ -446,15 +455,24 @@
   },
   "High Point": {
    "watch": [],
-   "checked": "2026-12-18T05:22:33-05:00"
+   "checked": "2026-12-18T18:23:08-05:00"
   },
   "Kansas State": {
    "checked": "2026-12-17T19:22:23-05:00",
    "watch": []
   },
   "LSU": {
-   "watch": [],
-   "checked": "2026-12-18T05:22:33-05:00"
+   "watch": [
+    {
+     "direction": "too_high",
+     "since": "2026-12-18",
+     "text": "LSU guard Skyy Clark is reported out after a court ruling left him ineligible, and guard Austin Nunez is out after foot surgery; LSU's line fell about a point after the Clark news.",
+     "source": "Predictem",
+     "url": "https://www.predictem.com/college-basketball/high-point-vs-lsu-odds-picks-preview-dec-18-2026/",
+     "date": "2026-12-18"
+    }
+   ],
+   "checked": "2026-12-18T18:23:08-05:00"
   },
   "Marquette": {
    "checked": "2026-12-18T08:20:45-05:00",
@@ -492,7 +510,7 @@
   },
   "Mississippi State": {
    "watch": [],
-   "checked": "2026-12-12T16:49:17-05:00"
+   "checked": "2026-12-18T18:23:08-05:00"
   },
   "Ohio State": {
    "watch": [],
@@ -512,7 +530,7 @@
    "checked": "2026-12-12T14:21:17-05:00"
   },
   "Penn State": {
-   "checked": "2026-12-16T16:49:54-05:00",
+   "checked": "2026-12-18T18:23:08-05:00",
    "watch": []
   },
   "Providence": {
@@ -545,11 +563,11 @@
   },
   "South Carolina": {
    "watch": [],
-   "checked": "2026-12-15T19:20:15-05:00"
+   "checked": "2026-12-18T18:23:08-05:00"
   },
   "St. John's": {
    "watch": [],
-   "checked": "2026-12-12T14:21:17-05:00"
+   "checked": "2026-12-18T18:23:08-05:00"
   },
   "Texas A&M": {
    "watch": [
@@ -569,12 +587,21 @@
    "checked": "2026-12-13T11:42:13-05:00"
   },
   "Utah State": {
-   "checked": "2026-12-09T20:20:19-05:00",
-   "watch": []
+   "checked": "2026-12-18T18:23:08-05:00",
+   "watch": [
+    {
+     "direction": "unclear",
+     "since": "2026-12-12",
+     "text": "Utah State guard Solomon Callaghan (28.9 minutes a game) missed the Dec. 12 Winthrop game and is listed questionable; forward Collin Mulholland is also questionable. Reports on Callaghan for Saturday conflict.",
+     "source": "Covers injury report",
+     "url": "https://www.covers.com/sport/basketball/ncaab/injuries",
+     "date": "2026-12-18"
+    }
+   ]
   },
   "VCU": {
    "watch": [],
-   "checked": "2026-11-24T16:50:54-05:00"
+   "checked": "2026-12-18T18:23:08-05:00"
   },
   "Vanderbilt": {
    "watch": [],
@@ -586,7 +613,7 @@
   },
   "Wake Forest": {
    "watch": [],
-   "checked": "2026-12-01T19:21:16-05:00"
+   "checked": "2026-12-18T18:23:08-05:00"
   },
   "Xavier": {
    "watch": [],
@@ -642,7 +669,7 @@
    "checked": "2026-12-05T12:19:52-05:00"
   },
   "Arkansas": {
-   "checked": "2026-12-01T18:30:00-05:00",
+   "checked": "2026-12-18T18:23:08-05:00",
    "watch": [
     {
      "direction": "too_low",
@@ -680,7 +707,7 @@
   },
   "Cincinnati": {
    "watch": [],
-   "checked": "2026-12-05T18:19:57-05:00"
+   "checked": "2026-12-18T18:23:08-05:00"
   },
   "Portland": {
    "checked": "2026-12-16T19:20:32-05:00",
@@ -753,8 +780,17 @@
    "watch": []
   },
   "Washington State": {
-   "watch": [],
-   "checked": "2026-12-03T18:19:53-05:00"
+   "watch": [
+    {
+     "direction": "too_high",
+     "since": "2026-12-08",
+     "text": "Washington State forward Dominik Robinson is listed questionable and guard Sebastian Akins played only five minutes at UNLV with an ankle injury.",
+     "source": "247Sports",
+     "url": "https://247sports.com/college/washington-state/article/washington-state-basketball-this-week-wsu-hoops-cougs-better-be-ready-to-scrap-against-rugged-in-state-foe-294370987/",
+     "date": "2026-12-14"
+    }
+   ],
+   "checked": "2026-12-18T18:23:08-05:00"
   },
   "Syracuse": {
    "checked": "2026-12-18T17:16:20-05:00",
@@ -886,7 +922,7 @@
      "date": "2026-12-06"
     }
    ],
-   "checked": "2026-12-16T17:30:00-05:00"
+   "checked": "2026-12-18T18:23:08-05:00"
   },
   "UT Arlington": {
    "watch": [],
@@ -898,11 +934,11 @@
   },
   "Villanova": {
    "watch": [],
-   "checked": "2026-12-12T10:20:12-05:00"
+   "checked": "2026-12-18T18:23:08-05:00"
   },
   "Virginia Tech": {
    "watch": [],
-   "checked": "2026-12-13T11:42:13-05:00"
+   "checked": "2026-12-18T18:23:08-05:00"
   },
   "Oklahoma State": {
    "watch": [],
@@ -956,7 +992,7 @@
   },
   "Butler": {
    "watch": [],
-   "checked": "2026-12-12T12:19:44-05:00"
+   "checked": "2026-12-18T18:23:08-05:00"
   },
   "Dartmouth": {
    "watch": [],
@@ -1068,7 +1104,7 @@
   },
   "Seattle U": {
    "watch": [],
-   "checked": "2026-12-15T10:45:00-05:00"
+   "checked": "2026-12-18T18:23:08-05:00"
   },
   "Southern Miss": {
    "watch": [],
@@ -1079,7 +1115,7 @@
    "checked": "2026-12-05T16:50:00-05:00"
   },
   "West Virginia": {
-   "checked": "2026-12-17T11:41:46-05:00",
+   "checked": "2026-12-18T18:23:08-05:00",
    "watch": []
   },
   "Kansas": {
@@ -1299,6 +1335,10 @@
   "Florida Atlantic": {
    "watch": [],
    "checked": "2026-12-18T12:20:05-05:00"
+  },
+  "Lafayette": {
+   "watch": [],
+   "checked": "2026-12-18T18:23:08-05:00"
   }
  },
  "games": {
@@ -4019,37 +4059,51 @@
    "swings": {}
   },
   "401920419": {
-   "checked": "2026-12-18T05:22:33-05:00",
-   "verdict": "unexplained",
-   "why": "No injury or lineup news found for either team. The difference is unexplained.",
-   "story": "No injuries or lineup changes were found for LSU or High Point ahead of Friday night's game. Both teams are 6-0. Our rating of LSU rose after its 76-63 win at Houston on Dec. 13.",
-   "basis": "unclear",
+   "checked": "2026-12-18T18:23:08-05:00",
+   "verdict": "partly",
+   "why": "LSU guard Skyy Clark is reported out after a court ruling made him ineligible, which helps explain why the market is lower on LSU.",
+   "story": "LSU guard Skyy Clark is reported out after a court ruling left him ineligible, and guard Austin Nunez is out after foot surgery, which hurts LSU. Our rating of LSU rose after the win at Houston on Dec. 13 and does not include those absences. We found no news on High Point.",
+   "basis": "reported",
    "numbers": {
-    "gap_left": 4.1
+    "gap_left": 2.0
    },
    "sources": [
     {
-     "source": "SportBusy",
-     "url": "https://www.sportbusy.com/games/ncaam/14478757-high-point-panthers-at-lsu-tigers-2026-12-18/",
+     "source": "Predictem",
+     "url": "https://www.predictem.com/college-basketball/high-point-vs-lsu-odds-picks-preview-dec-18-2026/",
+     "date": "2026-12-18"
+    },
+    {
+     "source": "SI",
+     "url": "https://www.si.com/college/lsu/basketball/how-to-watch-no-5-lsu-vs-high-point-injuries-odds-more",
      "date": "2026-12-18"
     }
    ],
    "reasons": [
     {
-     "text": "No injury report or preview turned up for either team; both are listed at 6-0 for Friday's 8 PM ET tip at LSU.",
-     "source": "SportBusy",
-     "url": "https://www.sportbusy.com/games/ncaam/14478757-high-point-panthers-at-lsu-tigers-2026-12-18/",
+     "text": "LSU guard Skyy Clark is reported out after a court ruling left him ineligible.",
+     "source": "Predictem",
+     "url": "https://www.predictem.com/college-basketball/high-point-vs-lsu-odds-picks-preview-dec-18-2026/",
+     "date": "2026-12-18"
+    },
+    {
+     "text": "LSU guard Austin Nunez is out after offseason foot surgery.",
+     "source": "SI",
+     "url": "https://www.si.com/college/lsu/basketball/how-to-watch-no-5-lsu-vs-high-point-injuries-odds-more",
      "date": "2026-12-18"
     }
    ],
    "returning": [],
    "swings": {
-    "LSU": "Nothing found: our LSU rating rose after the 76-63 win at Houston, and we found no injury or lineup news that explains the market's view."
+    "LSU": "Our LSU rating rose after the 76-63 win at Houston on Dec. 13, while the market cut LSU's line after guard Skyy Clark was reported out."
    },
    "verified_numbers": [
-    "6-0",
     "76-63"
-   ]
+   ],
+   "update": {
+    "text": "LSU guard Skyy Clark is reported out; the line fell after the news.",
+    "at": "2026-12-18T18:23:08-05:00"
+   }
   },
   "401911463": {
    "checked": "2026-12-18T15:22:27-05:00"
@@ -4166,6 +4220,129 @@
    },
    "story": "Wisconsin guard Braeden Carrington, its leading scorer, hurt his left leg Dec. 12 and is still not fully cleared, though reports lean toward him playing. Wisconsin has also lost four other guards for the season, which hurts the Badgers. Auburn has no injuries reported.",
    "basis": "reported"
+  },
+  "401918081": {
+   "checked": "2026-12-18T18:23:08-05:00",
+   "verdict": "unexplained",
+   "why": "Clemson is missing several guards and its center, but those absences would make Cincinnati stronger, not weaker. We found nothing that explains the market's lower line.",
+   "story": "Clemson is without center Carter Welling and guards Zac Foster and Harris Reynolds, and transfer guard Honor Huff is still waiting on an eligibility ruling, which hurts Clemson. Cincinnati guard Tylen Riley missed one game on Dec. 2 and we found no current news on him.",
+   "basis": "reported",
+   "numbers": {
+    "gap_left": 6.1
+   },
+   "sources": [
+    {
+     "source": "Covers injury report",
+     "url": "https://www.covers.com/sport/basketball/ncaab/injuries",
+     "date": "2026-12-18"
+    },
+    {
+     "source": "Yahoo Sports",
+     "url": "https://sports.yahoo.com/mens-college-basketball/articles/clemson-cincinnati-basketball-preview-210259702.html",
+     "date": "2026-12-18"
+    }
+   ],
+   "reasons": [
+    {
+     "text": "Clemson is without center Carter Welling and three guards; those absences point the same way as our line, not the market's.",
+     "source": "Covers injury report",
+     "url": "https://www.covers.com/sport/basketball/ncaab/injuries",
+     "date": "2026-12-18"
+    }
+   ],
+   "returning": []
+  },
+  "401917579": {
+   "checked": "2026-12-18T18:23:08-05:00",
+   "verdict": "partly",
+   "why": "Washington State has a forward questionable and a guard hurt, and Seattle U has been winning, but these do not clearly explain the market's pick of Seattle U.",
+   "story": "Washington State forward Dominik Robinson is listed questionable and guard Sebastian Akins played only five minutes at UNLV with an ankle injury, which hurts Washington State. Seattle U has won three straight, though several regulars missed those games.",
+   "basis": "reported",
+   "numbers": {
+    "gap_left": 3.5
+   },
+   "sources": [
+    {
+     "source": "247Sports",
+     "url": "https://247sports.com/college/washington-state/article/washington-state-basketball-this-week-wsu-hoops-cougs-better-be-ready-to-scrap-against-rugged-in-state-foe-294370987/",
+     "date": "2026-12-14"
+    },
+    {
+     "source": "Covers injury report",
+     "url": "https://www.covers.com/sport/basketball/ncaab/injuries",
+     "date": "2026-12-18"
+    }
+   ],
+   "reasons": [
+    {
+     "text": "Washington State forward Dominik Robinson is questionable and guard Sebastian Akins was limited at UNLV with an ankle injury.",
+     "source": "247Sports",
+     "url": "https://247sports.com/college/washington-state/article/washington-state-basketball-this-week-wsu-hoops-cougs-better-be-ready-to-scrap-against-rugged-in-state-foe-294370987/",
+     "date": "2026-12-14"
+    }
+   ],
+   "returning": [],
+   "swings": {
+    "Seattle U": "Our Seattle U rating barely moved, while the market became more positive on it; several Seattle U regulars missed its last three wins and we found no clear reason for the market's move."
+   }
+  },
+  "401925870": {
+   "checked": "2026-12-18T18:23:08-05:00",
+   "verdict": "partly",
+   "why": "Utah State guard Solomon Callaghan is questionable, and his absence would narrow the gap, but reports on him conflict.",
+   "story": "Utah State guard Solomon Callaghan and forward Collin Mulholland are listed questionable, which would hurt Utah State if they sit. Reports on Callaghan for Saturday disagree. Tulsa has no injuries listed.",
+   "basis": "unclear",
+   "numbers": {
+    "gap_left": 3.0
+   },
+   "sources": [
+    {
+     "source": "Covers injury report",
+     "url": "https://www.covers.com/sport/basketball/ncaab/injuries",
+     "date": "2026-12-18"
+    }
+   ],
+   "reasons": [
+    {
+     "text": "Utah State guard Solomon Callaghan missed the Dec. 12 Winthrop game and is questionable; reports on Saturday conflict.",
+     "source": "Covers injury report",
+     "url": "https://www.covers.com/sport/basketball/ncaab/injuries",
+     "date": "2026-12-18"
+    }
+   ],
+   "returning": [],
+   "swings": {
+    "Tulsa": "Nothing found: the market moved on Tulsa without a clear reason; no Tulsa injuries are listed."
+   }
+  },
+  "401909756": {
+   "checked": "2026-12-18T18:23:08-05:00",
+   "verdict": "unexplained",
+   "why": "Washington has been without guard Wesley Yates III for eight games, which our rating already reflects, so we found nothing new that explains the market's view.",
+   "story": "Washington guard Wesley Yates III (calf) has missed eight straight games with no return date, and forward Mamadou Traore is out 4-6 weeks, which hurts Washington. Baylor has no injuries listed.",
+   "basis": "reported",
+   "numbers": {
+    "gap_left": 4.7
+   },
+   "sources": [
+    {
+     "source": "Covers injury report",
+     "url": "https://www.covers.com/sport/basketball/ncaab/injuries",
+     "date": "2026-12-18"
+    }
+   ],
+   "reasons": [
+    {
+     "text": "Washington guard Wesley Yates III has missed eight straight games and Mamadou Traore is out 4-6 weeks; those games are already in our rating.",
+     "source": "Covers injury report",
+     "url": "https://www.covers.com/sport/basketball/ncaab/injuries",
+     "date": "2026-12-18"
+    }
+   ],
+   "returning": [],
+   "swings": {
+    "Baylor": "Nothing found: the market moved on Baylor without a clear reason; no Baylor injuries are listed."
+   }
   }
  }
 }
