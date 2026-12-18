@@ -1,6 +1,6 @@
 {
  "sport": "cfb",
- "generated": "2026-12-18T09:20:04-05:00",
+ "generated": "2026-12-18T09:33:08-05:00",
  "teams": {
   "San José State": {
    "checked": "2026-11-26T09:42:42-05:00",
@@ -44,15 +44,24 @@
    "watch": []
   },
   "Jacksonville State": {
-   "watch": [],
-   "checked": "2026-12-16T14:30:00-05:00"
+   "watch": [
+    {
+     "direction": "too_high",
+     "since": "2026-12-15",
+     "text": "Quarterback Caden Creel, who led the team in passing and rushing, is out for the bowl after entering the transfer portal; Jack Moran starts.",
+     "source": "Yahoo Sports",
+     "url": "https://sports.yahoo.com/college-football/articles/jacksonville-state-football-qb-caden-182004524.html",
+     "date": "2026-12-15"
+    }
+   ],
+   "checked": "2026-12-18T09:33:08-05:00"
   },
   "Colorado State": {
    "checked": "2026-11-26T09:42:42-05:00",
    "watch": []
   },
   "Boise State": {
-   "checked": "2026-12-17T09:33:06-05:00",
+   "checked": "2026-12-18T09:33:08-05:00",
    "watch": [
     {
      "direction": "too_high",
@@ -82,15 +91,15 @@
    "watch": []
   },
   "Texas Tech": {
-   "checked": "2026-12-17T09:33:06-05:00",
+   "checked": "2026-12-18T09:33:08-05:00",
    "watch": [
     {
-     "direction": "too_high",
+     "direction": "unclear",
      "since": "2026-12-15",
-     "text": "Quarterback Thomas Castellanos was ruled ineligible, but Texas Tech is fighting it; if he can't play, Will Hammond starts, so Texas Tech is weaker.",
-     "source": "Bleacher Report",
-     "url": "https://bleacherreport.com/articles/25545661-thomas-castellanos-status-texas-techs-cfp-opener-risk-after-court-ruling",
-     "date": "2026-12-15"
+     "text": "Quarterback Thomas Castellanos was ruled ineligible Tuesday, then a judge granted a restraining order Thursday so he can play; the NCAA could still challenge it, and Will Hammond is the fallback.",
+     "source": "ESPN",
+     "url": "https://www.espn.com/college-football/story/_/id/50814996/judge-grants-tro-texas-tech-qb-thomas-castellanos",
+     "date": "2026-12-17"
     },
     {
      "direction": "too_high",
@@ -227,7 +236,7 @@
    ]
   },
   "Washington": {
-   "checked": "2026-11-26T09:41:56-05:00",
+   "checked": "2026-12-18T09:33:08-05:00",
    "watch": []
   },
   "San Diego State": {
@@ -235,7 +244,7 @@
    "watch": []
   },
   "Alabama": {
-   "checked": "2026-12-17T09:33:06-05:00",
+   "checked": "2026-12-18T09:33:08-05:00",
    "watch": [
     {
      "direction": "too_high",
@@ -366,7 +375,7 @@
    "watch": []
   },
   "Iowa": {
-   "checked": "2026-12-17T09:33:06-05:00",
+   "checked": "2026-12-18T09:33:08-05:00",
    "watch": [
     {
      "direction": "too_high",
@@ -530,7 +539,7 @@
    "watch": []
   },
   "Tennessee": {
-   "checked": "2026-12-17T09:33:06-05:00",
+   "checked": "2026-12-18T09:33:08-05:00",
    "watch": [
     {
      "direction": "too_high",
@@ -581,7 +590,7 @@
    "watch": []
   },
   "Tulane": {
-   "checked": "2026-11-26T09:41:56-05:00",
+   "checked": "2026-12-18T09:33:08-05:00",
    "watch": []
   },
   "South Florida": {
@@ -632,7 +641,7 @@
    ]
   },
   "Wyoming": {
-   "checked": "2026-12-11T12:19:49-05:00",
+   "checked": "2026-12-18T09:33:08-05:00",
    "watch": [
     {
      "direction": "too_low",
@@ -777,7 +786,7 @@
    ]
   },
   "Texas": {
-   "checked": "2026-12-17T09:33:06-05:00",
+   "checked": "2026-12-18T09:33:08-05:00",
    "watch": [
     {
      "direction": "too_high",
@@ -977,7 +986,7 @@
    "watch": []
   },
   "Indiana": {
-   "checked": "2026-12-17T09:33:06-05:00",
+   "checked": "2026-12-18T09:33:08-05:00",
    "watch": [
     {
      "direction": "too_low",
@@ -1020,7 +1029,7 @@
    "watch": []
   },
   "Arizona State": {
-   "checked": "2026-11-26T09:41:56-05:00",
+   "checked": "2026-12-18T09:33:08-05:00",
    "watch": []
   },
   "Ole Miss": {
@@ -1128,7 +1137,7 @@
    "watch": []
   },
   "Louisiana": {
-   "checked": "2026-11-25T09:46:00-05:00",
+   "checked": "2026-12-18T09:33:08-05:00",
    "watch": []
   },
   "Missouri State": {
@@ -1422,7 +1431,7 @@
    ]
   },
   "BYU": {
-   "checked": "2026-12-17T09:33:06-05:00",
+   "checked": "2026-12-18T09:33:08-05:00",
    "watch": [
     {
      "direction": "too_low",
@@ -1435,7 +1444,7 @@
    ]
   },
   "Cincinnati": {
-   "checked": "2026-12-17T09:33:06-05:00",
+   "checked": "2026-12-18T09:33:08-05:00",
    "watch": [
     {
      "direction": "unclear",
@@ -3068,24 +3077,19 @@
    "story": "Army co-captain and defensive back Stephen Nnadozie is out with a right-leg injury suffered against Rice, which hurts Army. No quarterback injuries are reported for either team. Final availability comes with game-day reports."
   },
   "401874406": {
-   "checked": "2026-12-17T09:33:06-05:00",
+   "checked": "2026-12-18T09:33:08-05:00",
    "verdict": "partly",
    "why": "Alabama is missing receiver Ryan Coleman-Williams and has lost its offensive coordinator, which hurts the Crimson Tide. Part of the difference is still unexplained.",
-   "story": "Alabama wide receiver Ryan Coleman-Williams is not expected to play and is preparing for the NFL draft. Offensive coordinator Ryan Grubb has left, and tight end Josh Ford is out for the season. That hurts Alabama. Cincinnati has interim coach Nic Cardwell, and wide receiver Malachi Henry is out for the season.",
+   "story": "Alabama coach Kalen DeBoer says the Crimson Tide will be without about 10 to 12 starter-type players. Receiver Ryan Coleman-Williams and cornerback Zabien Brown opted out, and tight end Josh Ford is out for the season, which hurts Alabama. Offensive coordinator Ryan Grubb has left. Cincinnati has interim coach Nic Cardwell and no confirmed opt-outs; receiver Malachi Henry is out for the season.",
    "basis": "reported",
    "numbers": {
     "gap_left": 9.0
    },
    "sources": [
     {
-     "source": "ClutchPoints (On3)",
-     "url": "https://clutchpoints.com/ncaa-football/alabama-football-news-ryan-coleman-williams-makes-gasparilla-bowl-decision-nfl-draft-looms",
-     "date": "2026-12-07"
-    },
-    {
-     "source": "Sports Betting Dime opt-out tracker",
-     "url": "https://www.sportsbettingdime.com/news/college-football/2026-bowl-opt-out-tracker-players-injuries/",
-     "date": "2026-12-12"
+     "source": "Yahoo Sports",
+     "url": "https://sports.yahoo.com/college-football/articles/alabama-down-10-12-players-131523366.html",
+     "date": "2026-12-17"
     }
    ],
    "reasons": [
@@ -3107,27 +3111,22 @@
     "Cincinnati": "Cincinnati's 42-10 loss at BYU cut our rating by 2.5 points; no opt-outs or injuries are confirmed for the bowl yet."
    },
    "update": {
-    "text": "Alabama receiver Ryan Coleman-Williams is reported not to play in the bowl.",
-    "at": "2026-12-12T09:37:06-05:00"
+    "text": "Alabama says 10 to 12 starter-type players will miss the bowl.",
+    "at": "2026-12-18T09:33:08-05:00"
    }
   },
   "401874295": {
-   "checked": "2026-12-17T09:33:06-05:00",
+   "checked": "2026-12-18T09:33:08-05:00",
    "swings": {
     "Indiana": "Nothing found: no new Indiana injury report was posted yet, though Indiana's offensive line has been reshuffled by injuries, per SI on Dec. 10."
    },
-   "story": "Indiana defensive end Stephen Daley (knee) and center Bray Lynch are out, and cornerback A.J. Harris is not expected back, which hurts Indiana. BYU defensive end Bodie Schoonover is out, while running back LJ Martin and linebacker Isaiah Glasker are back.",
-   "basis": "team",
+   "story": "Indiana center Bray Lynch, right guard Joe Brunner and cornerback A.J. Harris are out, which hurts Indiana; quarterback Josh Hoover is near full health. BYU defensive end Bodie Schoonover, its sack leader, is expected to miss the game, which hurts BYU, and running back LJ Martin is back. Both teams must file a final report 90 minutes before kickoff.",
+   "basis": "official",
    "sources": [
     {
-     "source": "247Sports",
-     "url": "https://247sports.com/college/indiana/article/indiana-vs-byu-injury-report-availability-report-aj-harris-bodie-schoonover-bray-lynch-college-football-playoff-cfb-first-round-294446765/",
-     "date": "2026-12-15"
-    },
-    {
-     "source": "Hoosier Huddle",
-     "url": "https://hoosierhuddle.com/2026/12/14/cignetti-announces-bray-lynch-out-for-the-year-aj-harris-doubtful-to-be-back/",
-     "date": "2026-12-14"
+     "source": "EssentiallySports",
+     "url": "https://www.essentiallysports.com/ncaa-college-football-news-cfp-injury-report-indiana-byu-miami-texas-tennessee-others-without-key-stars-indiana-texas-tech-iowa/",
+     "date": "2026-12-17"
     }
    ],
    "update": {
@@ -3141,9 +3140,9 @@
    "basis": "reported"
   },
   "401874297": {
-   "checked": "2026-12-17T09:33:06-05:00",
+   "checked": "2026-12-18T09:33:08-05:00",
    "verdict": "partly",
-   "basis": "reported",
+   "basis": "official",
    "why": "Texas has six players out, including running back Hollywood Smothers and left tackle Trevor Goosby, but that does not fully explain why the market makes Texas such a big favorite.",
    "story": "Texas ruled out six players on Wednesday's playoff report, including running back Hollywood Smothers (knee), left tackle Trevor Goosby and safety Kobe Black, and listed no one as questionable. That hurts Texas. Boise State will be without defensive tackle Mikaio Edward and guard Carson Rasmussen, and defensive back Demetrius Freeney Jr. is questionable. Quarterback Arch Manning is not listed.",
    "numbers": {
@@ -3241,19 +3240,14 @@
    ]
   },
   "401874296": {
-   "checked": "2026-12-17T09:33:06-05:00",
+   "checked": "2026-12-18T09:33:08-05:00",
    "story": "Tennessee quarterback Faizon Brandon is out after knee surgery, and George MacIntyre is expected to start. Seven Volunteers are out on Wednesday's playoff report, which hurts Tennessee. Iowa will be without running back Kamari Moulton, receiver KJ Parker and defensive back Tyler Brown, and receiver Brody Schaffer is questionable, which hurts Iowa.",
-   "basis": "reported",
+   "basis": "official",
    "sources": [
     {
-     "source": "Rocky Top Insider",
-     "url": "https://www.rockytopinsider.com/2026/12/16/tennessee-football-vs-iowa-wednesday-cfp-availability-report/",
-     "date": "2026-12-16"
-    },
-    {
-     "source": "Heavy",
-     "url": "https://heavy.com/sports/college-football/tennessee-volunteers/george-macintyre-drops-huge-knee-injury-update-ahead-of-tennessees-cfp-clash-with-iowa/",
-     "date": "2026-12-15"
+     "source": "EssentiallySports",
+     "url": "https://www.essentiallysports.com/ncaa-college-football-news-cfp-injury-report-indiana-byu-miami-texas-tennessee-others-without-key-stars-indiana-texas-tech-iowa/",
+     "date": "2026-12-17"
     }
    ],
    "update": {
@@ -3262,24 +3256,24 @@
    }
   },
   "401874298": {
-   "checked": "2026-12-17T09:33:06-05:00",
-   "story": "Texas Tech quarterback Thomas Castellanos was ruled ineligible after an appeals ruling, but Texas Tech is fighting it and he was at practice taking first-team reps. If he cannot play, Will Hammond starts, which hurts Texas Tech. Miami tight end Luka Gilbert, who missed the regular season, is a full go, which helps Miami.",
+   "checked": "2026-12-18T09:33:08-05:00",
+   "story": "Texas Tech quarterback Thomas Castellanos was ruled ineligible, but a Lubbock County judge granted a restraining order Thursday, so he is expected to start against Miami. That helps Texas Tech, though the NCAA could still challenge it and backup Will Hammond is the fallback. Miami tight end Luka Gilbert is probable, which helps Miami, and wide receiver Joshua Moore is out.",
    "basis": "reported",
    "sources": [
     {
-     "source": "Bleacher Report",
-     "url": "https://bleacherreport.com/articles/25545661-thomas-castellanos-status-texas-techs-cfp-opener-risk-after-court-ruling",
-     "date": "2026-12-15"
+     "source": "ESPN",
+     "url": "https://www.espn.com/college-football/story/_/id/50814996/judge-grants-tro-texas-tech-qb-thomas-castellanos",
+     "date": "2026-12-17"
     },
     {
-     "source": "CBS Sports",
-     "url": "https://www.cbssports.com/college-football/news/texas-tech-qb-thomas-castellanos-ineligible-cfp-miami/",
-     "date": "2026-12-15"
+     "source": "EssentiallySports",
+     "url": "https://www.essentiallysports.com/ncaa-college-football-news-cfp-injury-report-indiana-byu-miami-texas-tennessee-others-without-key-stars-indiana-texas-tech-iowa/",
+     "date": "2026-12-17"
     }
    ],
    "update": {
-    "text": "Texas Tech says it will fight the ruling; Castellanos practiced with the first team.",
-    "at": "2026-12-17T09:33:06-05:00"
+    "text": "A judge cleared Thomas Castellanos to play Saturday with a restraining order.",
+    "at": "2026-12-18T09:33:08-05:00"
    }
   },
   "401874409": {
@@ -3351,7 +3345,20 @@
    "swings": {
     "Jacksonville State": "No injury, opt-out or coaching news found for Jacksonville State; the swing comes from the last game (a 20-17 win at Liberty) being replaced by a bowl matchup the market prices differently."
    },
-   "checked": "2026-12-17T09:33:06-05:00"
+   "checked": "2026-12-18T09:33:08-05:00",
+   "story": "Jacksonville State quarterback Caden Creel, the conference's offensive player of the year, is out for the New Orleans Bowl after entering the transfer portal. Jack Moran, who has thrown only four passes this season, starts instead, which hurts Jacksonville State. No Louisiana opt-outs turned up in the sources checked.",
+   "basis": "team",
+   "sources": [
+    {
+     "source": "Yahoo Sports",
+     "url": "https://sports.yahoo.com/college-football/articles/jacksonville-state-football-qb-caden-182004524.html",
+     "date": "2026-12-15"
+    }
+   ],
+   "update": {
+    "text": "Jacksonville State quarterback Caden Creel is out; Jack Moran starts.",
+    "at": "2026-12-18T09:33:08-05:00"
+   }
   },
   "401874413": {
    "checked": "2026-12-17T09:33:06-05:00",
@@ -3456,6 +3463,30 @@
    "swings": {
     "Liberty": "Liberty's gap against the market moved after its 20-17 loss to Jacksonville State in the title game; no new injury or lineup news explains it."
    }
+  },
+  "401874411": {
+   "checked": "2026-12-18T09:33:08-05:00",
+   "story": "Arizona State receiver Omarion Miller opted out of the Independence Bowl, which hurts Arizona State, and other opt-outs are only possible. Washington coach Jedd Fisch does not expect any opt-outs, and quarterback Demond Williams is returning next season.",
+   "basis": "reported",
+   "sources": [
+    {
+     "source": "Arizona Sports",
+     "url": "https://arizonasports.com/ncaa/arizona-state/asu-football/independence-bowl-jake-fette-demond-williams-washington",
+     "date": "2026-12-17"
+    }
+   ]
+  },
+  "401874415": {
+   "checked": "2026-12-18T09:33:08-05:00",
+   "story": "Wyoming quarterback Tyler Hughes, who missed the last three regular-season games with a forearm fracture, is expected to be available, which would help Wyoming. Trackers disagree on Tulane's injuries and on who from either team is transferring, so check the final reports.",
+   "basis": "unclear",
+   "sources": [
+    {
+     "source": "RotoWire",
+     "url": "https://www.rotowire.com/cfootball/headlines/tyler-hughes-injury-expected-to-play-in-bowl-game-242562",
+     "date": "2026-12-11"
+    }
+   ]
   }
  }
 }

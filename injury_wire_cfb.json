@@ -1,15 +1,24 @@
 {
  "sport": "cfb",
  "week": 15,
- "generated": "2026-12-17T09:33:06-05:00",
+ "generated": "2026-12-18T09:33:08-05:00",
  "movers": [
   {
    "team": "Texas Tech",
    "tag": "QB",
    "qb_status": "uncertain",
-   "text": "Quarterback Thomas Castellanos is ruled ineligible after an appeals ruling; Texas Tech is fighting it and he was at practice taking first-team reps. Will Hammond is the fallback.",
-   "source": "Bleacher Report",
-   "url": "https://bleacherreport.com/articles/25545661-thomas-castellanos-status-texas-techs-cfp-opener-risk-after-court-ruling",
+   "text": "A Lubbock County judge granted Quarterback Thomas Castellanos a restraining order Thursday, so he can play against Miami; the NCAA may still challenge it. Will Hammond is the fallback.",
+   "source": "ESPN",
+   "url": "https://www.espn.com/college-football/story/_/id/50814996/judge-grants-tro-texas-tech-qb-thomas-castellanos",
+   "date": "2026-12-17"
+  },
+  {
+   "team": "Jacksonville State",
+   "tag": "QB",
+   "qb_status": "new_starter",
+   "text": "Quarterback Caden Creel, the Conference USA offensive player of the year, is out for the New Orleans Bowl after entering the transfer portal; Jack Moran starts, per coach Charles Kelly.",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/college-football/articles/jacksonville-state-football-qb-caden-182004524.html",
    "date": "2026-12-15"
   },
   {
@@ -31,15 +40,6 @@
    "date": "2026-12-15"
   },
   {
-   "team": "Tennessee",
-   "tag": "QB",
-   "qb_status": "settled",
-   "text": "Quarterback Faizon Brandon is out after knee surgery on Wednesday's CFP report; George MacIntyre, who started the last games, says his knee feels much better and is expected to start. Seven Vols are out.",
-   "source": "Rocky Top Insider (CFP reports)",
-   "url": "https://www.rockytopinsider.com/2026/12/16/tennessee-football-vs-iowa-wednesday-cfp-availability-report/",
-   "date": "2026-12-16"
-  },
-  {
    "team": "Texas",
    "tag": "KEY",
    "text": "Running back Hollywood Smothers, left tackle Trevor Goosby, safety Kobe Black and defensive tackle Hero Kanu are among six Longhorns out on Wednesday's CFP report; none are listed questionable.",
@@ -54,7 +54,7 @@
     "team": "Tennessee",
     "tag": "QB",
     "qb_status": "settled",
-    "text": "Quarterback Faizon Brandon is out after knee surgery on Wednesday's CFP report; George MacIntyre, who started the last games, says his knee feels much better and is expected to start. Seven Vols are out.",
+    "text": "Quarterback Faizon Brandon is out after knee surgery; George MacIntyre, who started the last games, is expected to start. Seven Vols are out, including tight end Ethan Davis.",
     "source": "Rocky Top Insider (CFP reports)",
     "url": "https://www.rockytopinsider.com/2026/12/16/tennessee-football-vs-iowa-wednesday-cfp-availability-report/",
     "date": "2026-12-16"
@@ -117,10 +117,10 @@
    {
     "team": "Alabama",
     "tag": "KEY",
-    "text": "Wide receiver Ryan Coleman-Williams is not expected to play in the Gasparilla Bowl and is preparing for the NFL draft, per On3. Offensive coordinator Ryan Grubb has left; tight end Josh Ford is out for the season.",
-    "source": "ClutchPoints (On3)",
-    "url": "https://clutchpoints.com/ncaa-football/alabama-football-news-ryan-coleman-williams-makes-gasparilla-bowl-decision-nfl-draft-looms",
-    "date": "2026-12-14"
+    "text": "Coach Kalen DeBoer says Alabama will be without about 10-12 starter-type players; receiver Ryan Coleman-Williams and cornerback Zabien Brown opted out and tight end Josh Ford is out for the season.",
+    "source": "Yahoo Sports",
+    "url": "https://sports.yahoo.com/college-football/articles/alabama-down-10-12-players-131523366.html",
+    "date": "2026-12-17"
    }
   ],
   "Cincinnati": [
@@ -199,10 +199,10 @@
     "team": "Texas Tech",
     "tag": "QB",
     "qb_status": "uncertain",
-    "text": "Quarterback Thomas Castellanos is ruled ineligible after an appeals ruling; Texas Tech is fighting it and he was at practice taking first-team reps. Will Hammond is the fallback.",
-    "source": "Bleacher Report",
-    "url": "https://bleacherreport.com/articles/25545661-thomas-castellanos-status-texas-techs-cfp-opener-risk-after-court-ruling",
-    "date": "2026-12-15"
+    "text": "A Lubbock County judge granted Quarterback Thomas Castellanos a restraining order Thursday, so he can play against Miami; the NCAA may still challenge it. Will Hammond is the fallback.",
+    "source": "ESPN",
+    "url": "https://www.espn.com/college-football/story/_/id/50814996/judge-grants-tro-texas-tech-qb-thomas-castellanos",
+    "date": "2026-12-17"
    }
   ],
   "BYU": [
@@ -245,6 +245,17 @@
     "source": "Albuquerque Journal",
     "url": "https://www.abqjournal.com/sports/lobos-qb-faavae-plans-to-enter-transfer-portal/3179892",
     "date": "2026-12-12"
+   }
+  ],
+  "Jacksonville State": [
+   {
+    "team": "Jacksonville State",
+    "tag": "QB",
+    "qb_status": "new_starter",
+    "text": "Quarterback Caden Creel, the Conference USA offensive player of the year, is out for the New Orleans Bowl after entering the transfer portal; Jack Moran starts, per coach Charles Kelly.",
+    "source": "Yahoo Sports",
+    "url": "https://sports.yahoo.com/college-football/articles/jacksonville-state-football-qb-caden-182004524.html",
+    "date": "2026-12-15"
    }
   ]
  }

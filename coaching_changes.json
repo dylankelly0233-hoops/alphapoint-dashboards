@@ -1,17 +1,145 @@
 {
  "about": "Coaching changes the Research Assistant must mention (Dylan, 2026-12-17). Rules: refresh_gap_research.md, 'Coaching changes'. team = the key used in gap_notes_{sport}.json; date = the day it happened; checked = when the sport was last searched.",
- "nfl": {"checked": "2026-12-17", "changes": [
-  {"team": "CAR", "date": "2026-10-30", "role": "defensive coordinator", "out": "Ejiro Evero", "in": "Todd Wash",
-   "text": "The Panthers fired defensive coordinator Ejiro Evero on October 30; line coach Todd Wash took over.",
-   "source": "107.5 The Fan", "url": "https://1075thefan.com/playlist/list-of-nfl-coaches-coordinators-gms-fired/"},
-  {"team": "ARI", "date": "2026-11-23", "role": "defensive coordinator", "out": "Nick Rallis", "in": "Teryl Austin",
-   "text": "The Cardinals fired defensive coordinator Nick Rallis on November 23; assistant Teryl Austin took over.",
-   "source": "107.5 The Fan", "url": "https://1075thefan.com/playlist/list-of-nfl-coaches-coordinators-gms-fired/"},
-  {"team": "LAC", "date": "2026-12-07", "role": "offensive coordinator", "out": "Mike McDaniel", "in": "Shane Day",
-   "text": "The Chargers fired offensive coordinator Mike McDaniel on December 7; quarterbacks coach Shane Day now calls the plays.",
-   "source": "Yahoo Sports", "url": "https://sports.yahoo.com/nfl/articles/shane-day-set-call-offensive-191719621.html"}]},
- "cfb": {"checked": null, "changes": []},
- "cbb": {"checked": null, "changes": []},
- "nba": {"checked": null, "changes": []},
- "nhl": {"checked": null, "changes": []}
+ "nfl": {
+  "checked": "2026-12-17",
+  "changes": [
+   {
+    "team": "CAR",
+    "date": "2026-10-30",
+    "role": "defensive coordinator",
+    "out": "Ejiro Evero",
+    "in": "Todd Wash",
+    "text": "The Panthers fired defensive coordinator Ejiro Evero on October 30; line coach Todd Wash took over.",
+    "source": "107.5 The Fan",
+    "url": "https://1075thefan.com/playlist/list-of-nfl-coaches-coordinators-gms-fired/"
+   },
+   {
+    "team": "ARI",
+    "date": "2026-11-23",
+    "role": "defensive coordinator",
+    "out": "Nick Rallis",
+    "in": "Teryl Austin",
+    "text": "The Cardinals fired defensive coordinator Nick Rallis on November 23; assistant Teryl Austin took over.",
+    "source": "107.5 The Fan",
+    "url": "https://1075thefan.com/playlist/list-of-nfl-coaches-coordinators-gms-fired/"
+   },
+   {
+    "team": "LAC",
+    "date": "2026-12-07",
+    "role": "offensive coordinator",
+    "out": "Mike McDaniel",
+    "in": "Shane Day",
+    "text": "The Chargers fired offensive coordinator Mike McDaniel on December 7; quarterbacks coach Shane Day now calls the plays.",
+    "source": "Yahoo Sports",
+    "url": "https://sports.yahoo.com/nfl/articles/shane-day-set-call-offensive-191719621.html"
+   }
+  ]
+ },
+ "cfb": {
+  "checked": "2026-12-18",
+  "changes": [
+   {
+    "team": "Western Michigan",
+    "date": "2026-12-02",
+    "role": "head coach",
+    "out": "Lance Taylor",
+    "in": "Walt Bell (interim)",
+    "text": "Western Michigan head coach Lance Taylor left for Maryland; offensive coordinator Walt Bell coaches the bowl.",
+    "source": "The Daily Record",
+    "url": "https://thedailyrecord.com/2026/12/02/umd-hires-lance-taylor-western-michigan-football-coach/"
+   },
+   {
+    "team": "New Mexico",
+    "date": "2026-12-06",
+    "role": "head coach",
+    "out": "Jason Eck",
+    "in": "Spence Nowinsky (interim)",
+    "text": "New Mexico head coach Jason Eck left for TCU; defensive coordinator Spence Nowinsky is interim coach for the bowl.",
+    "source": "Yahoo Sports",
+    "url": "https://sports.yahoo.com/college-football/articles/2026-college-football-bowl-news-170047705.html"
+   },
+   {
+    "team": "Florida Atlantic",
+    "date": "2026-12-07",
+    "role": "head coach",
+    "out": "Zach Kittley",
+    "in": "Brett Dewhurst (interim)",
+    "text": "Florida Atlantic head coach Zach Kittley left for UTSA; Brett Dewhurst is interim coach for the bowl.",
+    "source": "Covers",
+    "url": "https://www.covers.com/ncaaf/bowl-game-opt-out-tracker"
+   },
+   {
+    "team": "UTSA",
+    "date": "2026-12-13",
+    "role": "head coach",
+    "out": "Jeff Traylor",
+    "in": "Jess Loepp (interim)",
+    "text": "UTSA head coach Jeff Traylor left for Baylor; defensive coordinator Jess Loepp leads the bowl.",
+    "source": "Covers",
+    "url": "https://www.covers.com/ncaaf/bowl-game-opt-out-tracker"
+   },
+   {
+    "team": "UConn",
+    "date": "2026-12-10",
+    "role": "offensive coordinator",
+    "out": "Nunzio Campanile",
+    "in": "Jason Candle calls plays",
+    "text": "UConn offensive coordinator Nunzio Campanile left for Temple; head coach Jason Candle will call plays.",
+    "source": "Covers",
+    "url": "https://www.covers.com/ncaaf/bowl-game-opt-out-tracker"
+   },
+   {
+    "team": "Stanford",
+    "date": "2026-12-10",
+    "role": "defensive coordinator",
+    "out": "Kris Richard",
+    "in": "two position coaches",
+    "text": "Stanford fired defensive coordinator Kris Richard; two position coaches share the job for the bowl.",
+    "source": "Yahoo Sports",
+    "url": "https://sports.yahoo.com/college-football/articles/2026-college-football-bowl-news-170047705.html"
+   },
+   {
+    "team": "Air Force",
+    "date": "2026-12-13",
+    "role": "offensive coordinator",
+    "out": "Mike Thiessen",
+    "in": "not named",
+    "text": "Air Force offensive coordinator Mike Thiessen is leaving for San Jose State.",
+    "source": "Covers",
+    "url": "https://www.covers.com/ncaaf/bowl-game-opt-out-tracker"
+   },
+   {
+    "team": "Alabama",
+    "date": "2026-12-07",
+    "role": "offensive coordinator",
+    "out": "Ryan Grubb",
+    "in": "not named",
+    "text": "Alabama offensive coordinator Ryan Grubb has left the program.",
+    "source": "ClutchPoints",
+    "url": "https://clutchpoints.com/ncaa-football/alabama-football-news-ryan-coleman-williams-makes-gasparilla-bowl-decision-nfl-draft-looms"
+   },
+   {
+    "team": "Cincinnati",
+    "date": "2026-12-10",
+    "role": "head coach",
+    "out": "Scott Satterfield",
+    "in": "Nic Cardwell (interim)",
+    "text": "Cincinnati fired head coach Scott Satterfield; Nic Cardwell is interim coach for the bowl.",
+    "source": "Sports Betting Dime",
+    "url": "https://www.sportsbettingdime.com/news/college-football/2026-bowl-opt-out-tracker-players-injuries/"
+   }
+  ]
+ },
+ "cbb": {
+  "checked": null,
+  "changes": []
+ },
+ "nba": {
+  "checked": null,
+  "changes": []
+ },
+ "nhl": {
+  "checked": null,
+  "changes": []
+ }
 }
