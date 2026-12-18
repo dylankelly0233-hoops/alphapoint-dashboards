@@ -1,6 +1,6 @@
 {
  "sport": "cbb",
- "generated": "2026-12-18T16:46:26-05:00",
+ "generated": "2026-12-18T17:16:20-05:00",
  "teams": {
   "Dayton": {
    "checked": "2026-12-16T03:20:30-05:00",
@@ -516,7 +516,7 @@
    "watch": []
   },
   "Providence": {
-   "checked": "2026-12-12T12:19:44-05:00",
+   "checked": "2026-12-18T17:16:20-05:00",
    "watch": [
     {
      "direction": "too_low",
@@ -601,7 +601,7 @@
    "checked": "2026-11-25T17:42:56-05:00"
   },
   "Wisconsin": {
-   "checked": "2026-12-18T16:46:26-05:00",
+   "checked": "2026-12-18T17:16:20-05:00",
    "watch": [
     {
      "direction": "too_high",
@@ -660,7 +660,7 @@
   },
   "Georgetown": {
    "watch": [],
-   "checked": "2026-12-12T10:20:12-05:00"
+   "checked": "2026-12-18T17:16:20-05:00"
   },
   "UCLA": {
    "watch": [],
@@ -749,7 +749,7 @@
    "watch": []
   },
   "Murray State": {
-   "checked": "2026-12-17T16:21:00-05:00",
+   "checked": "2026-12-18T17:16:20-05:00",
    "watch": []
   },
   "Washington State": {
@@ -757,15 +757,15 @@
    "checked": "2026-12-03T18:19:53-05:00"
   },
   "Syracuse": {
-   "checked": "2026-12-08T17:21:41-05:00",
+   "checked": "2026-12-18T17:16:20-05:00",
    "watch": [
     {
-     "direction": "too_high",
-     "since": "2026-12-01",
-     "text": "Gavin Doty (27 minutes a game) missed the Dec 1 Oklahoma win with a back injury and Garwey Dual left that game with an ankle injury; neither has a confirmed return, so Syracuse may be weaker than its results.",
-     "source": "Daily Orange",
-     "url": "https://dailyorange.com/2026/12/syracuse-mens-basketball-colgate-beat-writers-prediction/",
-     "date": "2026-12-08"
+     "direction": "too_low",
+     "since": "2026-12-08",
+     "text": "Syracuse guards Garwey Dual and Aiden Tobiason missed recent games; if they return our rating is likely too low. Guard Gavin Doty is out indefinitely.",
+     "source": "The Providence Crier",
+     "url": "https://theprovidencecrier.com/2026/12/17/squeezing-the-orange-in-boston-providence-syracuse-game-preview/",
+     "date": "2026-12-17"
     }
    ]
   },
@@ -801,7 +801,7 @@
   },
   "Auburn": {
    "watch": [],
-   "checked": "2026-12-13T11:42:13-05:00"
+   "checked": "2026-12-18T17:16:20-05:00"
   },
   "Boston College": {
    "watch": [],
@@ -1034,8 +1034,17 @@
    "checked": "2026-12-03T18:19:53-05:00"
   },
   "Seton Hall": {
-   "watch": [],
-   "checked": "2026-12-12T15:19:56-05:00"
+   "watch": [
+    {
+     "direction": "unclear",
+     "since": "2026-12-07",
+     "text": "Seton Hall guard Simeon Wilcher has missed several games with a left foot injury; starting guard Mihailo Petrovic rolled an ankle against Rutgers and missed the next game, and his status for Saturday is unconfirmed.",
+     "source": "Yahoo Sports",
+     "url": "https://sports.yahoo.com/mens-college-basketball/articles/seton-hall-basketball-gets-greensboro-020948340.html",
+     "date": "2026-12-16"
+    }
+   ],
+   "checked": "2026-12-18T17:16:20-05:00"
   },
   "Florida A&M": {
    "watch": [],
@@ -1211,8 +1220,17 @@
    "watch": []
   },
   "Indiana State": {
-   "watch": [],
-   "checked": "2026-12-12T14:21:17-05:00"
+   "watch": [
+    {
+     "direction": "too_high",
+     "since": "2026-12-15",
+     "text": "Indiana State guard Karmani Gregory, the leading scorer, missed the Dec. 15 UIC loss and is day to day.",
+     "source": "Yahoo Sports",
+     "url": "https://sports.yahoo.com/mens-college-basketball/articles/sycamores-fall-79-64-mvc-045900149.html",
+     "date": "2026-12-16"
+    }
+   ],
+   "checked": "2026-12-18T17:16:20-05:00"
   },
   "UC Riverside": {
    "watch": [],
@@ -4038,6 +4056,116 @@
   },
   "401911353": {
    "checked": "2026-12-18T16:30:00-05:00"
+  },
+  "401920571": {
+   "checked": "2026-12-18T17:16:20-05:00",
+   "verdict": "partly",
+   "basis": "reported",
+   "why": "Seton Hall is 11-1 and has won all three recent games while missing guard Simeon Wilcher; Georgetown's rating dipped after a loss to North Carolina. Part of the difference is still unexplained.",
+   "story": "Seton Hall guard Simeon Wilcher has missed several weeks with a left foot injury, but the Pirates have kept winning without him. Starting point guard Mihailo Petrovic rolled an ankle against Rutgers and sat out the next game, and his status for Saturday is not confirmed. Georgetown has no injuries reported.",
+   "numbers": {
+    "injury_pts": {
+     "Seton Hall": 0.5
+    },
+    "gap_left": 4.0
+   },
+   "sources": [
+    {
+     "source": "Yahoo Sports",
+     "url": "https://sports.yahoo.com/mens-college-basketball/articles/seton-hall-basketball-gets-greensboro-020948340.html",
+     "date": "2026-12-16"
+    }
+   ],
+   "reasons": [
+    {
+     "text": "Seton Hall won its last three games (11-1 overall) without Simeon Wilcher, so recent results already reflect the missing guard.",
+     "source": "Yahoo Sports",
+     "url": "https://sports.yahoo.com/mens-college-basketball/articles/seton-hall-basketball-gets-greensboro-020948340.html",
+     "date": "2026-12-16"
+    }
+   ],
+   "swings": {
+    "Georgetown": "Our line on Georgetown moved because Seton Hall is a much stronger opponent than Sacred Heart, whom Georgetown beat 97-79; no new Georgetown injuries reported."
+   }
+  },
+  "401909540": {
+   "checked": "2026-12-18T17:16:20-05:00",
+   "verdict": "partly",
+   "basis": "reported",
+   "why": "Syracuse has won big while missing guards Gavin Doty and Garwey Dual; if Dual and Aiden Tobiason return, the Orange are stronger. Part of the difference is still unexplained.",
+   "story": "Syracuse guard Gavin Doty is out indefinitely with a knee injury. Guard Garwey Dual is questionable (may or may not play), and guard Aiden Tobiason is also uncertain after missing the Canisius game. Syracuse's big recent wins came without some of these players, so the Orange could be stronger if they return. No Providence injuries are reported.",
+   "numbers": {
+    "injury_pts": {
+     "Syracuse": 3.5
+    },
+    "gap_left": 2.0
+   },
+   "sources": [
+    {
+     "source": "Nunes Magician",
+     "url": "https://www.nunesmagician.com/syracuse-basketball-mens-orange-mcnamara/117081/injury-updates-on-gavin-doty-garwey-dual-after-syracuse-beats-colgate",
+     "date": "2026-12-08"
+    },
+    {
+     "source": "The Providence Crier",
+     "url": "https://theprovidencecrier.com/2026/12/17/squeezing-the-orange-in-boston-providence-syracuse-game-preview/",
+     "date": "2026-12-17"
+    }
+   ],
+   "reasons": [
+    {
+     "text": "Syracuse guard Gavin Doty is out indefinitely with a knee injury; guards Garwey Dual and Aiden Tobiason are uncertain for Saturday.",
+     "source": "The Providence Crier",
+     "url": "https://theprovidencecrier.com/2026/12/17/squeezing-the-orange-in-boston-providence-syracuse-game-preview/",
+     "date": "2026-12-17"
+    }
+   ],
+   "returning": [
+    {
+     "team": "Syracuse",
+     "player": "Garwey Dual",
+     "text": "Dual missed games with an ankle injury; his status for Saturday is unclear.",
+     "url": "https://theprovidencecrier.com/2026/12/17/squeezing-the-orange-in-boston-providence-syracuse-game-preview/"
+    }
+   ]
+  },
+  "401922516": {
+   "checked": "2026-12-18T17:16:20-05:00",
+   "verdict": "partly",
+   "basis": "reported",
+   "why": "Indiana State's leading scorer Karmani Gregory missed the last game and is day-to-day, which could explain part of the difference. Part of it is still unexplained.",
+   "story": "Indiana State guard Karmani Gregory, the Sycamores' leading scorer, sat out the loss at UIC and is being evaluated day to day, so his status for Saturday is unclear. Murray State has won its last three by wide margins, which lifted our rating of the Racers. Neither team has other absences reported.",
+   "numbers": {
+    "injury_pts": {
+     "Indiana State": 2.6
+    },
+    "gap_left": 3.0
+   },
+   "sources": [
+    {
+     "source": "Yahoo Sports",
+     "url": "https://sports.yahoo.com/mens-college-basketball/articles/sycamores-fall-79-64-mvc-045900149.html",
+     "date": "2026-12-16"
+    }
+   ],
+   "reasons": [
+    {
+     "text": "Indiana State guard Karmani Gregory (33 minutes a game) missed the UIC loss; his status is day to day.",
+     "source": "Yahoo Sports",
+     "url": "https://sports.yahoo.com/mens-college-basketball/articles/sycamores-fall-79-64-mvc-045900149.html",
+     "date": "2026-12-16"
+    }
+   ]
+  },
+  "401920803": {
+   "checked": "2026-12-18T17:16:20-05:00",
+   "swings": {
+    "Georgetown": "Our line on Georgetown moved because Seton Hall is a much stronger opponent than Sacred Heart, whom Georgetown beat 97-79; no new Georgetown injuries reported.",
+    "Wisconsin": "Our line on Wisconsin moved after its three straight losses and guard Braeden Carrington's leg injury, which may keep him out Saturday.",
+    "Auburn": "Our line on Auburn moved up after three easy home wins, including 87-64 over Middle Tennessee and 88-44 over Alabama State."
+   },
+   "story": "Wisconsin guard Braeden Carrington, its leading scorer, hurt his left leg Dec. 12 and is still not fully cleared, though reports lean toward him playing. Wisconsin has also lost four other guards for the season, which hurts the Badgers. Auburn has no injuries reported.",
+   "basis": "reported"
   }
  }
 }

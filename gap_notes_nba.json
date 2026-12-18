@@ -1,6 +1,6 @@
 {
  "sport": "nba",
- "generated": "2026-12-18T15:22:27-05:00",
+ "generated": "2026-12-18T17:16:20-05:00",
  "teams": {
   "CLE": {
    "checked": "2026-12-18T15:22:27-05:00",
@@ -168,12 +168,12 @@
    "watch": []
   },
   "TOR": {
-   "checked": "2026-12-18T15:22:27-05:00",
+   "checked": "2026-12-18T17:16:20-05:00",
    "tonight": {
     "gid": "20261218_GS_TOR",
-    "text": "Raptors Scottie Barnes (knee bone bruise), Kawhi Leonard and a third player are out; Collin Murray-Boyles is questionable (may or may not play).",
-    "source": "RotoWire NBA lineups",
-    "url": "https://www.rotowire.com/basketball/nba-lineups.php",
+    "text": "Raptors Scottie Barnes, Kawhi Leonard and Trayce Jackson-Davis are out; Collin Murray-Boyles and Jamison Battle are day-to-day.",
+    "source": "Raptors Republic",
+    "url": "https://raptorsrepublic.com/2026/12/18/gameday-warriors-raptors-december-18th/",
     "date": "2026-12-18"
    },
    "watch": []
@@ -201,12 +201,12 @@
    "watch": []
   },
   "GS": {
-   "checked": "2026-12-18T15:22:27-05:00",
+   "checked": "2026-12-18T17:16:20-05:00",
    "tonight": {
     "gid": "20261218_GS_TOR",
-    "text": "Warriors Jimmy Butler, Draymond Green, Moses Moody and Kristaps Porzingis are out; Stephen Curry and De'Anthony Melton are questionable (may or may not play).",
-    "source": "RotoWire NBA lineups",
-    "url": "https://www.rotowire.com/basketball/nba-lineups.php",
+    "text": "Warriors Jimmy Butler, Moses Moody and Kristaps Porzingis are out; Stephen Curry (elbow) and Draymond Green are questionable (may or may not play).",
+    "source": "Raptors Republic",
+    "url": "https://raptorsrepublic.com/2026/12/18/gameday-warriors-raptors-december-18th/",
     "date": "2026-12-18"
    },
    "watch": []
@@ -954,11 +954,11 @@
    ]
   },
   "20261218_GS_TOR": {
-   "checked": "2026-12-18T15:22:27-05:00",
+   "checked": "2026-12-18T17:16:20-05:00",
    "verdict": "partly",
    "basis": "reported",
-   "why": "Raptors star Scottie Barnes and Kawhi Leonard are out, which explains part of the difference; Warriors stars Jimmy Butler and Draymond Green are out too.",
-   "story": "Raptors forward Scottie Barnes is out with a knee bone bruise, and Kawhi Leonard is also out, which hurts Toronto. Warriors Jimmy Butler, Draymond Green, Moses Moody and Kristaps Porzingis are out, and Stephen Curry is questionable (may or may not play). Curry's status is the thing to watch before the game.",
+   "why": "Raptors stars Scottie Barnes and Kawhi Leonard are out, and Warriors Stephen Curry and Draymond Green are questionable. Part of the difference is still unexplained.",
+   "story": "Raptors forward Scottie Barnes is out with a knee bruise, and Kawhi Leonard is also out, which hurts Toronto. Warriors Jimmy Butler, Moses Moody and Kristaps Porzingis are out. Stephen Curry (elbow) and Draymond Green are questionable (may or may not play), and Curry's status is the thing to watch.",
    "numbers": {
     "injury_pts": {
      "Raptors": 0.9
@@ -985,7 +985,11 @@
      "url": "https://www.rotowire.com/basketball/nba-lineups.php",
      "date": "2026-12-18"
     }
-   ]
+   ],
+   "update": {
+    "text": "Draymond Green is now questionable; Stephen Curry (elbow) is expected to try to play.",
+    "at": "2026-12-18T17:16:20-05:00"
+   }
   }
  }
 }
