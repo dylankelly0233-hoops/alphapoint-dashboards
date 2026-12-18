@@ -1,6 +1,6 @@
 {
  "sport": "cfb",
- "generated": "2026-12-17T09:33:06-05:00",
+ "generated": "2026-12-17T23:30:00-05:00",
  "teams": {
   "San José State": {
    "checked": "2026-11-26T09:42:42-05:00",
@@ -277,15 +277,23 @@
    "watch": []
   },
   "Florida Atlantic": {
-   "checked": "2026-12-15T09:32:48-05:00",
+   "checked": "2026-12-17T23:30:00-05:00",
    "watch": [
     {
      "direction": "unclear",
      "since": "2026-12-07",
-     "text": "Brett Dewhurst is interim head coach after Zach Kittley left for UTSA, so the team taking the field is run differently than the one that earned our rating.",
-     "source": "Sports Betting Dime",
-     "url": "https://www.sportsbettingdime.com/news/college-football/2026-bowl-opt-out-tracker-players-injuries/",
-     "date": "2026-12-12"
+     "text": "Brett Dewhurst is interim head coach after Zach Kittley left for UTSA. Quarterbacks coach Trent Vasey calls the plays, so the team on the field is run differently than the one that earned our rating.",
+     "source": "Covers",
+     "url": "https://www.covers.com/ncaaf/bowl-game-opt-out-tracker",
+     "date": "2026-12-15"
+    },
+    {
+     "direction": "too_high",
+     "since": "2026-10-25",
+     "text": "Offensive linemen Aiden Jones (out since Week 10) and Vincent Fiacable (out since Week 11) are injured, which hurts Florida Atlantic's blocking compared with early-season games.",
+     "source": "Covers",
+     "url": "https://www.covers.com/ncaaf/bowl-game-opt-out-tracker",
+     "date": "2026-12-15"
     }
    ]
   },
@@ -642,8 +650,17 @@
    ]
   },
   "UConn": {
-   "checked": "2026-12-15T09:32:48-05:00",
-   "watch": []
+   "checked": "2026-12-17T23:30:00-05:00",
+   "watch": [
+    {
+     "direction": "unclear",
+     "since": "2026-12-10",
+     "text": "Offensive coordinator Nunzio Campanile left for Temple, and head coach Jason Candle will call plays, so UConn's offense may look different than the one that earned our rating.",
+     "source": "Covers",
+     "url": "https://www.covers.com/ncaaf/bowl-game-opt-out-tracker",
+     "date": "2026-12-15"
+    }
+   ]
   },
   "New Mexico": {
    "checked": "2026-12-17T09:33:06-05:00",
@@ -3119,8 +3136,8 @@
    }
   },
   "401874405": {
-   "checked": "2026-12-17T09:33:06-05:00",
-   "story": "Florida Atlantic plays the bowl with interim head coach Brett Dewhurst after Zach Kittley left for UTSA. No injuries or opt-outs are confirmed for either team yet.",
+   "checked": "2026-12-17T23:30:00-05:00",
+   "story": "Florida Atlantic plays the Boca Raton Bowl with interim head coach Brett Dewhurst, and two offensive linemen are out. UConn lost its offensive coordinator to Temple, and head coach Jason Candle will call plays. Neither team has listed opt-outs; check the final injury news before the 11 AM ET kickoff.",
    "basis": "reported"
   },
   "401874297": {
