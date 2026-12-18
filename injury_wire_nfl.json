@@ -1,51 +1,51 @@
 {
  "sport": "nfl",
  "week": 15,
- "generated": "2026-12-18T10:37:18-05:00",
+ "generated": "2026-12-18T17:37:49-05:00",
  "movers": [
-  {
-   "team": "CIN",
-   "tag": "QB",
-   "text": "Bengals quarterback Joe Burrow (ribs) was limited in Thursday's practice after a full practice Wednesday; no game status yet. Joe Flacco would start if he cannot play.",
-   "source": "Bengals injury report",
-   "url": "https://www.bengals.com/news/week-15-2026-injury-report-panthers-bengals",
-   "date": "2026-12-17",
-   "qb_status": "uncertain"
-  },
-  {
-   "team": "ARI",
-   "tag": "QB",
-   "text": "Cardinals coach Mike LaFleur named Kedon Slovis the starting quarterback for Sunday; Carson Beck (back spasms) is the backup. The choice is for this week only.",
-   "source": "ESPN",
-   "url": "https://www.espn.com/nfl/story/_/id/50801827/cardinals-again-start-kedon-slovis-qb",
-   "date": "2026-12-16",
-   "qb_status": "new_starter"
-  },
   {
    "team": "JAX",
    "tag": "QB",
-   "text": "Jaguars quarterback Trevor Lawrence is still in the concussion protocol and missed Thursday's practice too; backup Quinn Ewers starts if he cannot clear it.",
-   "source": "NFL.com injury report",
-   "url": "https://www.nfl.com/injuries/",
-   "date": "2026-12-17",
-   "qb_status": "uncertain"
+   "text": "Jaguars quarterback Trevor Lawrence (concussion) did not practice all week and is out Sunday; backup Quinn Ewers starts.",
+   "source": "Jaguars injury report",
+   "url": "https://www.jaguars.com/team/injury-report/week/REG-15",
+   "date": "2026-12-18",
+   "qb_status": "new_starter"
   },
   {
-   "team": "KC",
+   "team": "CIN",
    "tag": "QB",
-   "text": "Chiefs quarterback Patrick Mahomes (knee/hamstring) was a full participant in Thursday's practice; his game status comes with Friday's report.",
-   "source": "Chiefs injury report",
-   "url": "https://www.chiefs.com/news/week-15-injury-report-patriots-vs-chiefs-2026",
-   "date": "2026-12-17",
+   "text": "Bengals quarterback Joe Burrow (ribs) was limited Wednesday and Thursday; no game status yet. Joe Flacco would start if he cannot play.",
+   "source": "Bengals injury report",
+   "url": "https://www.bengals.com/team/injury-report/week/REG-15",
+   "date": "2026-12-18",
    "qb_status": "uncertain"
   },
   {
    "team": "NE",
    "tag": "QB",
-   "text": "Patriots quarterback Tommy DeVito (chest) was limited in Thursday's practice; starter Drake Maye (fibula) did not practice. Coach Mike Vrabel expects DeVito to play.",
-   "source": "Patriots/Chiefs injury report",
-   "url": "https://www.chiefs.com/news/week-15-injury-report-patriots-vs-chiefs-2026",
-   "date": "2026-12-17",
+   "text": "Patriots quarterback Drake Maye (fibula) did not practice Thursday or Friday; Tommy DeVito (chest) was limited both days. No game status yet for Monday.",
+   "source": "Patriots injury report",
+   "url": "https://www.patriots.com/team/injury-report/week/REG-15",
+   "date": "2026-12-18",
+   "qb_status": "uncertain"
+  },
+  {
+   "team": "ARI",
+   "tag": "QB",
+   "text": "Cardinals named Kedon Slovis the starting quarterback; Carson Beck (back) is limited and questionable as the backup. Running back Jeremiyah Love (ankle) is questionable.",
+   "source": "Cardinals injury report",
+   "url": "https://www.azcardinals.com/team/injury-report/week/REG-15",
+   "date": "2026-12-18",
+   "qb_status": "new_starter"
+  },
+  {
+   "team": "NO",
+   "tag": "QB",
+   "text": "Saints quarterback Tyler Shough (right shoulder) did not practice Wednesday or Thursday; Spencer Rattler has started the last two games.",
+   "source": "Buccaneers/Saints injury report",
+   "url": "https://www.buccaneers.com/team/injury-report/week/REG-15",
+   "date": "2026-12-18",
    "qb_status": "uncertain"
   }
  ],
@@ -54,10 +54,10 @@
    {
     "team": "NE",
     "tag": "QB",
-    "text": "Patriots quarterback Tommy DeVito (chest) was limited in Thursday's practice; starter Drake Maye (fibula) did not practice. Coach Mike Vrabel expects DeVito to play.",
-    "source": "Patriots/Chiefs injury report",
-    "url": "https://www.chiefs.com/news/week-15-injury-report-patriots-vs-chiefs-2026",
-    "date": "2026-12-17",
+    "text": "Patriots quarterback Drake Maye (fibula) did not practice Thursday or Friday; Tommy DeVito (chest) was limited both days. No game status yet for Monday.",
+    "source": "Patriots injury report",
+    "url": "https://www.patriots.com/team/injury-report/week/REG-15",
+    "date": "2026-12-18",
     "qb_status": "uncertain"
    }
   ],
@@ -65,22 +65,11 @@
    {
     "team": "JAX",
     "tag": "QB",
-    "text": "Jaguars quarterback Trevor Lawrence is still in the concussion protocol and missed Thursday's practice too; backup Quinn Ewers starts if he cannot clear it.",
-    "source": "NFL.com injury report",
-    "url": "https://www.nfl.com/injuries/",
-    "date": "2026-12-17",
-    "qb_status": "uncertain"
-   }
-  ],
-  "KC": [
-   {
-    "team": "KC",
-    "tag": "QB",
-    "text": "Chiefs quarterback Patrick Mahomes (knee/hamstring) was a full participant in Thursday's practice; his game status comes with Friday's report.",
-    "source": "Chiefs injury report",
-    "url": "https://www.chiefs.com/news/week-15-injury-report-patriots-vs-chiefs-2026",
-    "date": "2026-12-17",
-    "qb_status": "uncertain"
+    "text": "Jaguars quarterback Trevor Lawrence (concussion) did not practice all week and is out Sunday; backup Quinn Ewers starts.",
+    "source": "Jaguars injury report",
+    "url": "https://www.jaguars.com/team/injury-report/week/REG-15",
+    "date": "2026-12-18",
+    "qb_status": "new_starter"
    }
   ],
   "PIT": [
@@ -98,19 +87,11 @@
    {
     "team": "ARI",
     "tag": "QB",
-    "text": "Cardinals coach Mike LaFleur named Kedon Slovis the starting quarterback for Sunday; Carson Beck (back spasms) is the backup. The choice is for this week only.",
-    "source": "ESPN",
-    "url": "https://www.espn.com/nfl/story/_/id/50801827/cardinals-again-start-kedon-slovis-qb",
-    "date": "2026-12-16",
+    "text": "Cardinals named Kedon Slovis the starting quarterback; Carson Beck (back) is limited and questionable as the backup. Running back Jeremiyah Love (ankle) is questionable.",
+    "source": "Cardinals injury report",
+    "url": "https://www.azcardinals.com/team/injury-report/week/REG-15",
+    "date": "2026-12-18",
     "qb_status": "new_starter"
-   },
-   {
-    "team": "ARI",
-    "tag": "KEY",
-    "text": "Cardinals running back Jeremiyah Love (ankle) is being handled carefully; coach Mike LaFleur said the team will \"be smart about it\" this week.",
-    "source": "The Big Lead",
-    "url": "https://www.thebiglead.com/trevor-lawrence-jeremiyah-love-injury-updates-thursday-nfl-week-15/",
-    "date": "2026-12-17"
    }
   ],
   "SF": [
@@ -136,11 +117,11 @@
   "GB": [
    {
     "team": "GB",
-    "tag": "KEY",
-    "text": "Packers pass rusher Micah Parsons (knee) was limited Wednesday and Thursday; running back Josh Jacobs (finger, quad, illness) did not practice Thursday. Karl Brooks and Brandon Cisse are out.",
+    "tag": "CLUSTER",
+    "text": "Packers ruled out defensive linemen Karl Brooks and Warren Brinson, pass rusher Collin Oliver and cornerback Brandon Cisse; Micah Parsons (knee) is limited.",
     "source": "Packers injury report",
-    "url": "https://packers.com/news/packers-dolphins-injury-report-dec-17-2026",
-    "date": "2026-12-17"
+    "url": "https://www.packers.com/team/injury-report/week/REG-15",
+    "date": "2026-12-18"
    },
    {
     "team": "GB",
@@ -172,19 +153,11 @@
   "DET": [
    {
     "team": "DET",
-    "tag": "RETURNING",
-    "text": "Lions running back Jahmyr Gibbs (ankle) returned to practice as a limited participant Wednesday after missing Week 14; the plan is for him to play at Minnesota.",
-    "source": "SI",
-    "url": "https://si.com/nfl/lions/onsi/detroit-lions-2026-week-15-estimated-wednesday-injury-report",
-    "date": "2026-12-16"
-   },
-   {
-    "team": "DET",
     "tag": "CLUSTER",
-    "text": "Lions offensive line is thin: Penei Sewell, Ben Bartch and Cade Mays are on injured reserve, and Devin Cochran (torn MCL) is out for the season, per coach Dan Campbell.",
-    "source": "SI",
-    "url": "https://si.com/nfl/lions/onsi/detroit-lions-2026-week-15-estimated-wednesday-injury-report",
-    "date": "2026-12-16"
+    "text": "Lions ruled out tackles Devin Cochran and Blake Miller, lineman Giovanni Manu and running back Isiah Pacheco; Jahmyr Gibbs (ankle) is limited.",
+    "source": "Lions injury report",
+    "url": "https://www.vikings.com/team/injury-report/week/REG-15",
+    "date": "2026-12-18"
    }
   ],
   "MIN": [
@@ -206,6 +179,14 @@
     "url": "https://www.si.com/betting/ravens-vs-steelers-prediction-odds-spread-injuries-trends-for-nfl-week-15-2026",
     "date": "2026-12-15",
     "qb_status": "settled"
+   },
+   {
+    "team": "BAL",
+    "tag": "CLUSTER",
+    "text": "Ravens ruled out cornerbacks Nate Wiggins and Keyon Martin, pass rusher Trey Hendrickson and receiver Devontez Walker.",
+    "source": "Steelers/Ravens injury report",
+    "url": "https://www.steelers.com/team/injury-report/week/REG-15",
+    "date": "2026-12-18"
    }
   ],
   "CHI": [
@@ -264,10 +245,10 @@
    {
     "team": "TB",
     "tag": "KEY",
-    "text": "Buccaneers running back Bucky Irving (ankle) did not practice Wednesday; coach Todd Bowles is unsure he plays Sunday, and Sean Tucker would take over.",
-    "source": "Yahoo Sports",
-    "url": "https://sports.yahoo.com/fantasy/article/nfl-injury-report-week-15-latest-news-updates-for-jahmyr-gibbs-patrick-mahomes-trevor-lawrence-and-more-for-fantasy-football-playoffs-133818976.html",
-    "date": "2026-12-16"
+    "text": "Buccaneers ruled out safety Antoine Winfield Jr., running back Bucky Irving and tackle Justin Skule; linebacker Alex Anzalone is questionable.",
+    "source": "Buccaneers injury report",
+    "url": "https://www.buccaneers.com/team/injury-report/week/REG-15",
+    "date": "2026-12-18"
    }
   ],
   "CAR": [
@@ -284,10 +265,10 @@
    {
     "team": "CIN",
     "tag": "QB",
-    "text": "Bengals quarterback Joe Burrow (ribs) was limited in Thursday's practice after a full practice Wednesday; no game status yet. Joe Flacco would start if he cannot play.",
+    "text": "Bengals quarterback Joe Burrow (ribs) was limited Wednesday and Thursday; no game status yet. Joe Flacco would start if he cannot play.",
     "source": "Bengals injury report",
-    "url": "https://www.bengals.com/news/week-15-2026-injury-report-panthers-bengals",
-    "date": "2026-12-17",
+    "url": "https://www.bengals.com/team/injury-report/week/REG-15",
+    "date": "2026-12-18",
     "qb_status": "uncertain"
    }
   ],
@@ -299,6 +280,17 @@
     "source": "NFL.com news roundup",
     "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-thursday-dec-17",
     "date": "2026-12-17"
+   }
+  ],
+  "NO": [
+   {
+    "team": "NO",
+    "tag": "QB",
+    "text": "Saints quarterback Tyler Shough (right shoulder) did not practice Wednesday or Thursday; Spencer Rattler has started the last two games.",
+    "source": "Buccaneers/Saints injury report",
+    "url": "https://www.buccaneers.com/team/injury-report/week/REG-15",
+    "date": "2026-12-18",
+    "qb_status": "uncertain"
    }
   ]
  }

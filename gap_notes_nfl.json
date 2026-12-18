@@ -1,17 +1,17 @@
 {
  "sport": "nfl",
- "generated": "2026-12-18T10:37:18-05:00",
+ "generated": "2026-12-18T17:37:49-05:00",
  "teams": {
   "JAX": {
-   "checked": "2026-12-18T10:37:18-05:00",
+   "checked": "2026-12-18T17:37:49-05:00",
    "watch": [
     {
-     "direction": "unclear",
+     "direction": "too_high",
      "since": "2026-12-15",
-     "text": "Jaguars quarterback Trevor Lawrence is still in the concussion protocol and missed Thursday's practice; if he sits, Jacksonville is weaker than our rating.",
-     "source": "NFL.com injury report",
-     "url": "https://www.nfl.com/injuries/",
-     "date": "2026-12-17"
+     "text": "Jaguars quarterback Trevor Lawrence is out Sunday with a concussion, so backup Quinn Ewers starts and Jacksonville is weaker than our rating.",
+     "source": "Jaguars injury report",
+     "url": "https://www.jaguars.com/team/injury-report/week/REG-15",
+     "date": "2026-12-18"
     }
    ]
   },
@@ -41,15 +41,15 @@
    ]
   },
   "NE": {
-   "checked": "2026-12-18T10:37:18-05:00",
+   "checked": "2026-12-18T17:37:49-05:00",
    "watch": [
     {
      "direction": "too_high",
      "since": "2026-12-10",
-     "text": "Patriots quarterback Tommy DeVito (chest) was limited Thursday; starter Drake Maye (fibula) did not practice, so New England is weaker than its results with Maye.",
-     "source": "Patriots/Chiefs injury report",
-     "url": "https://www.chiefs.com/news/week-15-injury-report-patriots-vs-chiefs-2026",
-     "date": "2026-12-17"
+     "text": "Patriots quarterback Drake Maye (fibula) did not practice Thursday or Friday; backup Tommy DeVito (chest) was limited both days, so New England is weaker than its results with Maye.",
+     "source": "Patriots injury report",
+     "url": "https://www.patriots.com/team/injury-report/week/REG-15",
+     "date": "2026-12-18"
     }
    ]
   },
@@ -257,48 +257,43 @@
  },
  "games": {
   "2026_15_NE_KC": {
-   "checked": "2026-12-18T10:37:18-05:00",
+   "checked": "2026-12-18T17:37:49-05:00",
    "verdict": "partly",
    "why": "Patriots quarterback Tommy DeVito is limited with a chest injury, and Chiefs star Patrick Mahomes practiced fully. Part of the difference is still unexplained.",
-   "story": "Chiefs quarterback Patrick Mahomes (knee/hamstring) practiced fully on Thursday and told reporters he expects no limits Monday. Patriots quarterback Tommy DeVito (chest/ribs) was limited, and starter Drake Maye (fibula) did not practice. If DeVito cannot go, rookie Behren Morton would make his first start. Friday's reports settle both.",
-   "basis": "reported",
+   "story": "Chiefs quarterback Patrick Mahomes practiced fully Thursday and Friday with a knee and hamstring issue. Patriots quarterback Drake Maye (fibula) did not practice either day, and backup Tommy DeVito (chest) was limited both days. No game statuses are posted yet for Monday, so check them before kickoff.",
+   "basis": "official",
    "numbers": {
     "gap_left": 2.5
    },
    "sources": [
     {
-     "source": "Patriots/Chiefs injury report",
-     "url": "https://www.chiefs.com/news/week-15-injury-report-patriots-vs-chiefs-2026",
-     "date": "2026-12-17"
+     "source": "Patriots injury report",
+     "url": "https://www.patriots.com/team/injury-report/week/REG-15",
+     "date": "2026-12-18"
     }
    ],
    "swings": {
     "KC": "Chiefs quarterback Patrick Mahomes hurt his hamstring Sunday, and he practiced fully Thursday (Chiefs injury report, Dec. 17)."
    },
    "update": {
-    "text": "Chiefs quarterback Patrick Mahomes practiced fully Thursday; Patriots quarterback Tommy DeVito was limited.",
-    "at": "2026-12-17T17:38:00-05:00"
+    "text": "Patriots quarterback Drake Maye did not practice Friday; DeVito was limited again.",
+    "at": "2026-12-18T17:37:49-05:00"
    }
   },
   "2026_15_JAX_HOU": {
-   "checked": "2026-12-18T10:37:18-05:00",
+   "checked": "2026-12-18T17:37:49-05:00",
    "verdict": "partly",
-   "why": "Jaguars quarterback Trevor Lawrence is still in the concussion protocol and missed Thursday's practice. Part of the difference is still unexplained.",
-   "story": "Jaguars quarterback Trevor Lawrence is still in the concussion protocol and missed practice a second day Thursday, so his status for Sunday is in doubt. Backup Quinn Ewers starts if Lawrence cannot clear it, which would hurt Jacksonville. A win would clinch the AFC South for the Jaguars. Watch Friday's report.",
-   "basis": "reported",
+   "why": "Jaguars quarterback Trevor Lawrence is out with a concussion, so backup Quinn Ewers starts. Part of the difference is still unexplained.",
+   "story": "Jaguars quarterback Trevor Lawrence did not practice all week and is out Sunday with a concussion, according to the Jaguars' injury report. Backup Quinn Ewers starts, which hurts Jacksonville. Texans tackle Trent Brown, pass rusher Logan Hall and tackle Aireontae Ersery are questionable (may or may not play).",
+   "basis": "official",
    "numbers": {
     "gap_left": 3.0
    },
    "sources": [
     {
-     "source": "NFL.com injury report",
-     "url": "https://www.nfl.com/injuries/",
-     "date": "2026-12-17"
-    },
-    {
-     "source": "Yahoo Sports",
-     "url": "https://sports.yahoo.com/fantasy/article/nfl-injury-report-week-15-latest-news-updates-for-jahmyr-gibbs-patrick-mahomes-trevor-lawrence-and-more-for-fantasy-football-playoffs-133818976.html",
-     "date": "2026-12-16"
+     "source": "Jaguars injury report",
+     "url": "https://www.jaguars.com/team/injury-report/week/REG-15",
+     "date": "2026-12-18"
     }
    ],
    "swings": {
@@ -306,8 +301,8 @@
     "HOU": "Houston's swing comes from the Jacksonville quarterback doubt, not from news on the Texans (Yahoo Sports, Dec. 15)."
    },
    "update": {
-    "text": "Jaguars quarterback Trevor Lawrence missed Thursday's practice and remains in the concussion protocol.",
-    "at": "2026-12-17T17:38:00-05:00"
+    "text": "Jaguars quarterback Trevor Lawrence is out for Sunday; Quinn Ewers starts.",
+    "at": "2026-12-18T17:37:49-05:00"
    }
   },
   "2026_15_SF_LAC": {
@@ -347,38 +342,46 @@
    }
   },
   "2026_15_BAL_PIT": {
-   "checked": "2026-12-16T17:37:29-05:00",
+   "checked": "2026-12-18T17:37:49-05:00",
    "verdict": "partly",
    "why": "Steelers quarterback Mason Rudolph starts after Aaron Rodgers left, and the Ravens play with Jacoby Brissett while Lamar Jackson is injured. Part of the difference is still unexplained.",
-   "story": "Steelers coach Mike McCarthy says Mason Rudolph starts. Steelers defenders Jack Sawyer, Brandin Echols and Sean Murphy-Bunting are questionable. The Ravens are without quarterback Lamar Jackson (thumb), and Jacoby Brissett starts.",
-   "basis": "team",
+   "story": "Steelers coach Mike McCarthy says Mason Rudolph starts. Steelers cornerback Sean Murphy-Bunting is out, and pass rusher Jack Sawyer is out. Ravens quarterback Lamar Jackson (thumb) is on injured reserve, so Jacoby Brissett starts. Ravens cornerbacks Nate Wiggins and Keyon Martin and pass rusher Trey Hendrickson are out.",
+   "basis": "official",
    "numbers": {
     "gap_left": 2.0
    },
    "sources": [
     {
-     "source": "SI",
-     "url": "https://www.si.com/betting/ravens-vs-steelers-prediction-odds-spread-injuries-trends-for-nfl-week-15-2026",
-     "date": "2026-12-15"
+     "source": "Steelers injury report",
+     "url": "https://www.steelers.com/team/injury-report/week/REG-15",
+     "date": "2026-12-18"
     }
-   ]
+   ],
+   "update": {
+    "text": "Ravens ruled out cornerbacks Nate Wiggins and Keyon Martin and pass rusher Trey Hendrickson.",
+    "at": "2026-12-18T17:37:49-05:00"
+   }
   },
   "2026_15_MIA_GB": {
-   "checked": "2026-12-18T10:37:18-05:00",
+   "checked": "2026-12-18T17:37:49-05:00",
    "verdict": "partly",
    "why": "Packers tight end Tucker Kraft is out for the season, but Green Bay is still a big favorite. Part of the difference is still unexplained.",
-   "story": "Packers tight end Tucker Kraft (torn MCL) is on injured reserve for the season. Packers pass rusher Micah Parsons (knee) was limited Wednesday and Thursday, and running back Josh Jacobs did not practice Thursday. Miami starts Kyle McCord at quarterback.",
-   "basis": "team",
+   "story": "Packers tight end Tucker Kraft (torn MCL) is on injured reserve for the season. Packers defensive linemen Karl Brooks and Warren Brinson, pass rusher Collin Oliver and cornerback Brandon Cisse are out; Micah Parsons (knee) is limited. Dolphins safety Dante Trader Jr. is doubtful, and Miami starts Kyle McCord at quarterback.",
+   "basis": "official",
    "numbers": {
     "gap_left": 3.0
    },
    "sources": [
     {
-     "source": "NBC Sports",
-     "url": "https://www.nbcsports.com/fantasy/football/news/nfl-week-15-injury-report-tucker-kraft-tears-mcl-judkins-still-in-protocol-trevor-lawrence-concussed",
-     "date": "2026-12-15"
+     "source": "Packers injury report",
+     "url": "https://www.packers.com/team/injury-report/week/REG-15",
+     "date": "2026-12-18"
     }
-   ]
+   ],
+   "update": {
+    "text": "Packers ruled out four defenders for Sunday, including pass rusher Collin Oliver.",
+    "at": "2026-12-18T17:37:49-05:00"
+   }
   },
   "2026_15_IND_TEN": {
    "checked": "2026-12-18T02:22:38-05:00",
@@ -405,53 +408,48 @@
    }
   },
   "2026_15_NYJ_ARI": {
-   "checked": "2026-12-17T05:22:02-05:00",
+   "checked": "2026-12-18T17:37:49-05:00",
    "verdict": "partly",
    "why": "Cardinals quarterback Kedon Slovis is the named starter over Carson Beck, a backup-level quarterback change. Part of the difference is still unexplained.",
-   "story": "Cardinals coach Mike LaFleur named Kedon Slovis the starting quarterback for Sunday, and Carson Beck (back spasms) is his backup. The decision is for this week only. Slovis threw three touchdowns in his first start, a 39-38 win over the Eagles.",
-   "basis": "team",
+   "story": "Cardinals coach Mike LaFleur named Kedon Slovis the starting quarterback for Sunday. Backup Carson Beck (back) is limited and questionable, and running back Jeremiyah Love (ankle) is questionable (may or may not play). That hurts Arizona. Jets tackle Max Mitchell (concussion) is also questionable.",
+   "basis": "official",
    "numbers": {
     "gap_left": 2.1
    },
    "sources": [
     {
-     "source": "ESPN",
-     "url": "https://www.espn.com/nfl/story/_/id/50801827/cardinals-again-start-kedon-slovis-qb",
-     "date": "2026-12-16"
+     "source": "Cardinals injury report",
+     "url": "https://www.azcardinals.com/team/injury-report/week/REG-15",
+     "date": "2026-12-18"
     }
    ],
    "update": {
-    "text": "Cardinals coach Mike LaFleur named Kedon Slovis the starter over Carson Beck.",
-    "at": "2026-12-16T17:37:29-05:00"
+    "text": "Cardinals quarterback Carson Beck and running back Jeremiyah Love are both questionable.",
+    "at": "2026-12-18T17:37:49-05:00"
    },
    "swings": {
     "NYJ": "Nothing changed for the Jets: quarterback Geno Smith is healthy and no starter is out (Jets injury report, Dec. 16). The shift comes from the Cardinals starting backup quarterback Kedon Slovis, which helps the Jets."
    }
   },
   "2026_15_DET_MIN": {
-   "checked": "2026-12-18T10:37:18-05:00",
+   "checked": "2026-12-18T17:37:49-05:00",
    "verdict": "partly",
    "why": "Lions offensive linemen are out, including tackle Devin Cochran for the season, and Vikings pass rusher Andrew Van Ginkel is out. Part of the difference is still unexplained.",
-   "story": "Lions tackles Penei Sewell and Cade Mays are on injured reserve, and tackle Devin Cochran is out for the season with a torn MCL. Running back Jahmyr Gibbs (ankle) returned to practice as a limited participant on Wednesday. Vikings pass rusher Andrew Van Ginkel went on injured reserve Tuesday. Gibbs was limited again Thursday and is expected to play.",
-   "basis": "team",
+   "story": "Lions tackles Penei Sewell and Cade Mays are on injured reserve, and tackles Devin Cochran and Blake Miller, lineman Giovanni Manu and running back Isiah Pacheco are out Sunday. That hurts Detroit. Running back Jahmyr Gibbs (ankle) is limited. Vikings pass rusher Andrew Van Ginkel is on injured reserve, and tight end T.J. Hockenson is questionable.",
+   "basis": "official",
    "numbers": {
     "gap_left": 3.0
    },
    "sources": [
     {
-     "source": "SI",
-     "url": "https://si.com/nfl/lions/onsi/detroit-lions-2026-week-15-estimated-wednesday-injury-report",
-     "date": "2026-12-16"
-    },
-    {
-     "source": "Vikings.com",
-     "url": "https://www.vikings.com/news/andrew-van-ginkel-outside-linebacker-injured-reserve-2026-nfl-season",
-     "date": "2026-12-15"
+     "source": "Vikings injury report",
+     "url": "https://www.vikings.com/team/injury-report/week/REG-15",
+     "date": "2026-12-18"
     }
    ],
    "update": {
-    "text": "Lions running back Jahmyr Gibbs was limited again Thursday and is expected to play.",
-    "at": "2026-12-18T10:37:18-05:00"
+    "text": "Lions ruled out Devin Cochran, Blake Miller, Giovanni Manu and Isiah Pacheco.",
+    "at": "2026-12-18T17:37:49-05:00"
    }
   },
   "2026_15_CLE_NYG": {
