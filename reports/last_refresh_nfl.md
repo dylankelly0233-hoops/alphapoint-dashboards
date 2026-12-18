@@ -1,5 +1,5 @@
-Date: 2026-12-17 17:40
+Date: 2026-12-18 10:55
 Status: pushed
-Week 15; inputs built 2026-12-17 17:30 ET. Injury Wire: 22 items; movers: Mahomes (full Thursday), Lawrence (missed Thursday, concussion protocol).
-Evening re-check of the laptop run (notes 16:57 ET): updated NE@KC (Mahomes full, DeVito limited, Maye out) and JAX@HOU (Lawrence out of practice); verified SF@LAC (Lenoir out).
-Research Assistant: 19 teams with rating-watch items; 14 game notes (3 re-checked today, rest as of Dec 16-17). Other Sunday games not re-searched this run.
+Week 15; inputs built 2026-12-18 10:19 ET. Injury Wire updated; movers: Burrow (ribs, limited Thursday), Mahomes (full Thursday), DeVito / Lawrence (status open until Friday reports).
+Full run (previous notes were from Dec 16-17). Research Assistant: 21 teams with rating-watch items; 14 flagged game notes, week-15 ones re-checked on Thursday reports, 4 week-16 notes added.
+Warnings: Friday official reports were not out yet; other Sunday games not re-searched this run.

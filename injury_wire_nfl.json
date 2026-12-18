@@ -1,8 +1,17 @@
 {
  "sport": "nfl",
  "week": 15,
- "generated": "2026-12-17T17:38:00-05:00",
+ "generated": "2026-12-18T10:37:18-05:00",
  "movers": [
+  {
+   "team": "CIN",
+   "tag": "QB",
+   "text": "Bengals quarterback Joe Burrow (ribs) was limited in Thursday's practice after a full practice Wednesday; no game status yet. Joe Flacco would start if he cannot play.",
+   "source": "Bengals injury report",
+   "url": "https://www.bengals.com/news/week-15-2026-injury-report-panthers-bengals",
+   "date": "2026-12-17",
+   "qb_status": "uncertain"
+  },
   {
    "team": "ARI",
    "tag": "QB",
@@ -38,14 +47,6 @@
    "url": "https://www.chiefs.com/news/week-15-injury-report-patriots-vs-chiefs-2026",
    "date": "2026-12-17",
    "qb_status": "uncertain"
-  },
-  {
-   "team": "DET",
-   "tag": "RETURNING",
-   "text": "Lions running back Jahmyr Gibbs (ankle) returned to practice as a limited participant Wednesday after missing Week 14; the plan is for him to play at Minnesota.",
-   "source": "SI",
-   "url": "https://si.com/nfl/lions/onsi/detroit-lions-2026-week-15-estimated-wednesday-injury-report",
-   "date": "2026-12-16"
   }
  ],
  "teams": {
@@ -133,6 +134,14 @@
    }
   ],
   "GB": [
+   {
+    "team": "GB",
+    "tag": "KEY",
+    "text": "Packers pass rusher Micah Parsons (knee) was limited Wednesday and Thursday; running back Josh Jacobs (finger, quad, illness) did not practice Thursday. Karl Brooks and Brandon Cisse are out.",
+    "source": "Packers injury report",
+    "url": "https://packers.com/news/packers-dolphins-injury-report-dec-17-2026",
+    "date": "2026-12-17"
+   },
    {
     "team": "GB",
     "tag": "KEY",
@@ -269,6 +278,27 @@
     "source": "Panthers.com",
     "url": "https://www.panthers.com/news/week-15-wednesday-injury-report-a-number-of-big-names-held-out-of-practice",
     "date": "2026-12-16"
+   }
+  ],
+  "CIN": [
+   {
+    "team": "CIN",
+    "tag": "QB",
+    "text": "Bengals quarterback Joe Burrow (ribs) was limited in Thursday's practice after a full practice Wednesday; no game status yet. Joe Flacco would start if he cannot play.",
+    "source": "Bengals injury report",
+    "url": "https://www.bengals.com/news/week-15-2026-injury-report-panthers-bengals",
+    "date": "2026-12-17",
+    "qb_status": "uncertain"
+   }
+  ],
+  "NYG": [
+   {
+    "team": "NYG",
+    "tag": "KEY",
+    "text": "Giants offensive lineman Bryan Hudson (ankle) is on injured reserve and reportedly needs season-ending surgery; receiver Darnell Mooney (knee) did not practice Thursday.",
+    "source": "NFL.com news roundup",
+    "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-thursday-dec-17",
+    "date": "2026-12-17"
    }
   ]
  }

@@ -1,9 +1,9 @@
 {
  "sport": "nfl",
- "generated": "2026-12-18T02:22:38-05:00",
+ "generated": "2026-12-18T10:37:18-05:00",
  "teams": {
   "JAX": {
-   "checked": "2026-12-17T17:38:00-05:00",
+   "checked": "2026-12-18T10:37:18-05:00",
    "watch": [
     {
      "direction": "unclear",
@@ -16,11 +16,11 @@
    ]
   },
   "HOU": {
-   "checked": "2026-12-16T17:37:29-05:00",
+   "checked": "2026-12-18T10:37:18-05:00",
    "watch": []
   },
   "ARI": {
-   "checked": "2026-12-17T10:36:26-05:00",
+   "checked": "2026-12-18T10:37:18-05:00",
    "watch": [
     {
      "direction": "too_high",
@@ -41,7 +41,7 @@
    ]
   },
   "NE": {
-   "checked": "2026-12-17T17:38:00-05:00",
+   "checked": "2026-12-18T10:37:18-05:00",
    "watch": [
     {
      "direction": "too_high",
@@ -54,7 +54,7 @@
    ]
   },
   "DET": {
-   "checked": "2026-12-16T17:37:29-05:00",
+   "checked": "2026-12-18T10:37:18-05:00",
    "watch": [
     {
      "direction": "too_high",
@@ -67,11 +67,20 @@
    ]
   },
   "NYG": {
-   "checked": "2026-12-16T17:37:29-05:00",
-   "watch": []
+   "checked": "2026-12-18T10:37:18-05:00",
+   "watch": [
+    {
+     "direction": "too_high",
+     "since": "2026-12-17",
+     "text": "Giants offensive lineman Bryan Hudson (ankle) went on injured reserve and reportedly needs season-ending surgery.",
+     "source": "NFL.com",
+     "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-thursday-dec-17",
+     "date": "2026-12-17"
+    }
+   ]
   },
   "BAL": {
-   "checked": "2026-12-16T17:37:29-05:00",
+   "checked": "2026-12-18T10:37:18-05:00",
    "watch": [
     {
      "direction": "too_high",
@@ -84,7 +93,7 @@
    ]
   },
   "LAC": {
-   "checked": "2026-12-17T17:38:00-05:00",
+   "checked": "2026-12-18T10:37:18-05:00",
    "watch": [
     {
      "direction": "unclear",
@@ -97,7 +106,7 @@
    ]
   },
   "SF": {
-   "checked": "2026-12-17T17:38:00-05:00",
+   "checked": "2026-12-18T10:37:18-05:00",
    "watch": [
     {
      "direction": "too_high",
@@ -114,7 +123,7 @@
    "watch": []
   },
   "CLE": {
-   "checked": "2026-12-16T17:37:29-05:00",
+   "checked": "2026-12-18T10:37:18-05:00",
    "watch": [
     {
      "direction": "too_high",
@@ -131,7 +140,7 @@
    "watch": []
   },
   "GB": {
-   "checked": "2026-12-16T17:37:29-05:00",
+   "checked": "2026-12-18T10:37:18-05:00",
    "watch": [
     {
      "direction": "too_high",
@@ -140,6 +149,14 @@
      "source": "NBC Sports",
      "url": "https://www.nbcsports.com/fantasy/football/news/nfl-week-15-injury-report-tucker-kraft-tears-mcl-judkins-still-in-protocol-trevor-lawrence-concussed",
      "date": "2026-12-15"
+    },
+    {
+     "direction": "too_high",
+     "since": "2026-12-17",
+     "text": "Packers pass rusher Micah Parsons (knee) is limited and running back Josh Jacobs missed Thursday's practice; both are unconfirmed for Sunday.",
+     "source": "Packers injury report",
+     "url": "https://packers.com/news/packers-dolphins-injury-report-dec-17-2026",
+     "date": "2026-12-17"
     }
    ]
   },
@@ -148,7 +165,7 @@
    "watch": []
   },
   "PIT": {
-   "checked": "2026-12-16T17:37:29-05:00",
+   "checked": "2026-12-18T10:37:18-05:00",
    "watch": [
     {
      "direction": "too_high",
@@ -161,7 +178,7 @@
    ]
   },
   "MIN": {
-   "checked": "2026-12-16T17:37:29-05:00",
+   "checked": "2026-12-18T10:37:18-05:00",
    "watch": [
     {
      "direction": "too_high",
@@ -195,11 +212,11 @@
    ]
   },
   "NYJ": {
-   "checked": "2026-12-16T17:37:29-05:00",
+   "checked": "2026-12-18T10:37:18-05:00",
    "watch": []
   },
   "KC": {
-   "checked": "2026-12-17T17:38:00-05:00",
+   "checked": "2026-12-18T10:37:18-05:00",
    "watch": [
     {
      "direction": "unclear",
@@ -210,15 +227,41 @@
      "date": "2026-12-17"
     }
    ]
+  },
+  "CIN": {
+   "watch": [
+    {
+     "direction": "unclear",
+     "since": "2026-12-17",
+     "text": "Bengals quarterback Joe Burrow (ribs) was limited Thursday after a full practice Wednesday; if he sits, Joe Flacco starts and Cincinnati is weaker than our rating.",
+     "source": "Bengals injury report",
+     "url": "https://www.bengals.com/news/week-15-2026-injury-report-panthers-bengals",
+     "date": "2026-12-17"
+    }
+   ],
+   "checked": "2026-12-18T10:37:18-05:00"
+  },
+  "CAR": {
+   "watch": [
+    {
+     "direction": "unclear",
+     "since": "2026-10-30",
+     "text": "The Panthers fired defensive coordinator Ejiro Evero on October 30; Todd Wash has run the defense since.",
+     "source": "107.5 The Fan",
+     "url": "https://1075thefan.com/playlist/list-of-nfl-coaches-coordinators-gms-fired/",
+     "date": "2026-10-30"
+    }
+   ],
+   "checked": "2026-12-18T10:37:18-05:00"
   }
  },
  "games": {
   "2026_15_NE_KC": {
-   "checked": "2026-12-17T17:38:00-05:00",
+   "checked": "2026-12-18T10:37:18-05:00",
    "verdict": "partly",
    "why": "Patriots quarterback Tommy DeVito is limited with a chest injury, and Chiefs star Patrick Mahomes practiced fully. Part of the difference is still unexplained.",
-   "story": "Chiefs quarterback Patrick Mahomes (knee/hamstring) practiced fully on Thursday, which makes his Monday return look likely. Patriots quarterback Tommy DeVito (chest) was limited, and starter Drake Maye (fibula) did not practice. Watch Friday's reports for both.",
-   "basis": "official",
+   "story": "Chiefs quarterback Patrick Mahomes (knee/hamstring) practiced fully on Thursday and told reporters he expects no limits Monday. Patriots quarterback Tommy DeVito (chest/ribs) was limited, and starter Drake Maye (fibula) did not practice. If DeVito cannot go, rookie Behren Morton would make his first start. Friday's reports settle both.",
+   "basis": "reported",
    "numbers": {
     "gap_left": 2.5
    },
@@ -238,10 +281,10 @@
    }
   },
   "2026_15_JAX_HOU": {
-   "checked": "2026-12-17T17:38:00-05:00",
+   "checked": "2026-12-18T10:37:18-05:00",
    "verdict": "partly",
    "why": "Jaguars quarterback Trevor Lawrence is still in the concussion protocol and missed Thursday's practice. Part of the difference is still unexplained.",
-   "story": "Jaguars quarterback Trevor Lawrence is still in the concussion protocol and missed practice again on Thursday, so his status for Sunday is in doubt. Backup Quinn Ewers starts if Lawrence cannot clear it, which would hurt Jacksonville. Watch Friday's report.",
+   "story": "Jaguars quarterback Trevor Lawrence is still in the concussion protocol and missed practice a second day Thursday, so his status for Sunday is in doubt. Backup Quinn Ewers starts if Lawrence cannot clear it, which would hurt Jacksonville. A win would clinch the AFC South for the Jaguars. Watch Friday's report.",
    "basis": "reported",
    "numbers": {
     "gap_left": 3.0
@@ -321,11 +364,11 @@
    ]
   },
   "2026_15_MIA_GB": {
-   "checked": "2026-12-16T17:37:29-05:00",
+   "checked": "2026-12-18T10:37:18-05:00",
    "verdict": "partly",
    "why": "Packers tight end Tucker Kraft is out for the season, but Green Bay is still a big favorite. Part of the difference is still unexplained.",
-   "story": "Packers tight end Tucker Kraft (torn MCL) is on injured reserve and likely needs season-ending surgery. That hurts Green Bay a little. Miami starts Kyle McCord at quarterback.",
-   "basis": "reported",
+   "story": "Packers tight end Tucker Kraft (torn MCL) is on injured reserve for the season. Packers pass rusher Micah Parsons (knee) was limited Wednesday and Thursday, and running back Josh Jacobs did not practice Thursday. Miami starts Kyle McCord at quarterback.",
+   "basis": "team",
    "numbers": {
     "gap_left": 3.0
    },
@@ -386,10 +429,10 @@
    }
   },
   "2026_15_DET_MIN": {
-   "checked": "2026-12-16T17:37:29-05:00",
+   "checked": "2026-12-18T10:37:18-05:00",
    "verdict": "partly",
    "why": "Lions offensive linemen are out, including tackle Devin Cochran for the season, and Vikings pass rusher Andrew Van Ginkel is out. Part of the difference is still unexplained.",
-   "story": "Lions tackles Penei Sewell and Cade Mays are on injured reserve, and tackle Devin Cochran is out for the season with a torn MCL. Running back Jahmyr Gibbs (ankle) returned to practice as a limited participant on Wednesday. Vikings pass rusher Andrew Van Ginkel went on injured reserve Tuesday.",
+   "story": "Lions tackles Penei Sewell and Cade Mays are on injured reserve, and tackle Devin Cochran is out for the season with a torn MCL. Running back Jahmyr Gibbs (ankle) returned to practice as a limited participant on Wednesday. Vikings pass rusher Andrew Van Ginkel went on injured reserve Tuesday. Gibbs was limited again Thursday and is expected to play.",
    "basis": "team",
    "numbers": {
     "gap_left": 3.0
@@ -407,8 +450,8 @@
     }
    ],
    "update": {
-    "text": "Coach Dan Campbell confirmed Devin Cochran is out for the season; Jahmyr Gibbs practiced.",
-    "at": "2026-12-16T17:37:29-05:00"
+    "text": "Lions running back Jahmyr Gibbs was limited again Thursday and is expected to play.",
+    "at": "2026-12-18T10:37:18-05:00"
    }
   },
   "2026_15_CLE_NYG": {
@@ -461,6 +504,127 @@
     "TEN": "Nothing found: the market moved on the Titans without a clear reason.",
     "LV": "Nothing found: the market moved on the Raiders without a clear reason."
    }
+  },
+  "2026_15_CIN_CAR": {
+   "story": "Bengals quarterback Joe Burrow (ribs) was limited Thursday, and Joe Flacco would start if he cannot play. The Panthers fired defensive coordinator Ejiro Evero on October 30, and Todd Wash has run the defense since.",
+   "basis": "team",
+   "checked": "2026-12-18T10:37:18-05:00"
+  },
+  "2026_16_CIN_IND": {
+   "verdict": "partly",
+   "why": "Colts quarterback Anthony Richardson is the starter over regular Daniel Jones, and cornerback Sauce Gardner is out for the season. Part of the difference is still unexplained.",
+   "story": "Colts cornerback Sauce Gardner (fractured neck vertebra) is on injured reserve for the season, and receiver Alec Pierce (heel) is not practicing this week. Bengals quarterback Joe Burrow (ribs) was limited Thursday, so his status is worth watching.",
+   "basis": "team",
+   "numbers": {
+    "gap_left": 1.5
+   },
+   "sources": [
+    {
+     "source": "SI",
+     "url": "https://www.si.com/nfl/colts/onsi/week-15-injury-report-sauce-gardner-out-for-the-year-as-cluster-of-colts-veterans-miss-practice",
+     "date": "2026-12-16"
+    },
+    {
+     "source": "Bengals injury report",
+     "url": "https://www.bengals.com/news/week-15-2026-injury-report-panthers-bengals",
+     "date": "2026-12-17"
+    }
+   ],
+   "reasons": [
+    {
+     "text": "Colts cornerback Sauce Gardner is out for the season and receiver Alec Pierce is not practicing.",
+     "source": "SI",
+     "url": "https://www.si.com/nfl/colts/onsi/week-15-injury-report-sauce-gardner-out-for-the-year-as-cluster-of-colts-veterans-miss-practice",
+     "date": "2026-12-16"
+    }
+   ],
+   "checked": "2026-12-18T10:37:18-05:00"
+  },
+  "2026_16_CLE_BAL": {
+   "verdict": "unexplained",
+   "why": "Ravens quarterback Jacoby Brissett starts while Lamar Jackson is on injured reserve, and Browns rookie Shedeur Sanders starts for Deshaun Watson. Nothing found explains the market's number.",
+   "story": "Ravens quarterback Lamar Jackson (thumb) is on injured reserve and Jacoby Brissett starts, though a Jackson return later is not ruled out. Browns quarterback Deshaun Watson is on injured reserve and Shedeur Sanders starts.",
+   "basis": "reported",
+   "numbers": {
+    "gap_left": 3.5
+   },
+   "sources": [
+    {
+     "source": "NFL.com news roundup",
+     "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-thursday-dec-17",
+     "date": "2026-12-17"
+    }
+   ],
+   "reasons": [
+    {
+     "text": "Both teams play backup-level quarterbacks, so the difference is not explained by one team's injury.",
+     "source": "NFL.com",
+     "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-thursday-dec-17",
+     "date": "2026-12-17"
+    }
+   ],
+   "checked": "2026-12-18T10:37:18-05:00"
+  },
+  "2026_16_LAC_MIA": {
+   "verdict": "partly",
+   "why": "Chargers linebacker Daiyan Henley and running back Kimani Vidal are out this week, and the Chargers have a new play-caller, Shane Day. Part of the difference is still unexplained.",
+   "story": "The Chargers fired offensive coordinator Mike McDaniel on December 7, and Shane Day now calls the plays. Linebacker Daiyan Henley and running back Kimani Vidal (both knee) are out this week, and safety Derwin James (hamstring) is questionable.",
+   "basis": "team",
+   "numbers": {
+    "gap_left": 2.0
+   },
+   "sources": [
+    {
+     "source": "Yahoo Sports",
+     "url": "https://sports.yahoo.com/nfl/articles/shane-day-set-call-offensive-191719621.html",
+     "date": "2026-12-07"
+    },
+    {
+     "source": "NFL.com news roundup",
+     "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-thursday-dec-17",
+     "date": "2026-12-17"
+    }
+   ],
+   "reasons": [
+    {
+     "text": "Chargers coordinator change on Dec. 7 and two starters out this week.",
+     "source": "Yahoo Sports",
+     "url": "https://sports.yahoo.com/nfl/articles/shane-day-set-call-offensive-191719621.html",
+     "date": "2026-12-07"
+    }
+   ],
+   "checked": "2026-12-18T10:37:18-05:00"
+  },
+  "2026_16_JAX_DAL": {
+   "verdict": "partly",
+   "why": "Jaguars quarterback Trevor Lawrence is in the concussion protocol, so Jacksonville may be weaker by next week. Part of the difference is still unexplained.",
+   "story": "Jaguars quarterback Trevor Lawrence is in the concussion protocol and missed practice Wednesday and Thursday; his status for this Sunday's game at Houston comes first. Next week's status depends on that.",
+   "basis": "reported",
+   "numbers": {
+    "gap_left": 1.5
+   },
+   "sources": [
+    {
+     "source": "NFL.com news roundup",
+     "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-thursday-dec-17",
+     "date": "2026-12-17"
+    }
+   ],
+   "reasons": [
+    {
+     "text": "Lawrence has missed two straight practices in the concussion protocol.",
+     "source": "NFL.com",
+     "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-thursday-dec-17",
+     "date": "2026-12-17"
+    }
+   ],
+   "checked": "2026-12-18T10:37:18-05:00"
+  },
+  "2026_16_SF_KC": {
+   "swings": {
+    "SF": "Nothing found: the market moved on the 49ers without a clear reason beyond cornerback Deommodore Lenoir's injury this week."
+   },
+   "checked": "2026-12-18T10:37:18-05:00"
   }
  }
 }
