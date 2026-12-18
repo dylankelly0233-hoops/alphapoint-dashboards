@@ -34,6 +34,9 @@ FEATURED_FREE = {'gra', 'gapwhy'}
 LABELS = {'Research Assistant': 'gra', 'Strategies': 'strats', 'Our pricing': 'pricing'}
 NAME_OK = {'Fair Line Value'}      # strategy names the free "how we test" text may mention
 
+# The free 'Bowl news' row on college bowls: its items only, so the match can never run past the row's end.
+BOWL_ROW = re.compile(r'<div class="lmove bowlnews">(?:(?!</?div).)*((?:<div><b>(?:(?!</?div).)*</div>)+)</div>', re.S)
+
 PAID_SETS = [(frozenset(k.split('.')), v) for k, v in PAID.items()]
 TOKEN = re.compile(r'<!--.*?-->|<(script|style)\b[^>]*>.*?</\1\s*>|<(/?)([a-zA-Z][\w-]*)((?:"[^"]*"|\'[^\']*\'|[^>"\'])*)>', re.S)
 VOID = {'area', 'base', 'br', 'col', 'embed', 'hr', 'img', 'input', 'link', 'meta', 'source', 'track', 'wbr'}
@@ -163,6 +166,9 @@ def copy_site(src, dst):
     # home page write-ups and Featured tab games, as published to visitors
     teaser = ' '.join(plain(p) for f, s in free.items() if f.endswith('.html') for p, feat in featured_parts(s) if feat)
     teaser += ' '.join(plain(p) for p in re.findall(r'<article class="card featcard">.*?</article>', free['index.html'], re.S))
+    # an assistant read can be the same note as a free 'Bowl news' item: then it is not a secret (2026-12-18, a false alarm
+    # on UConn's coaching news kept visitors off the college football page for 16 hours)
+    teaser += ' ' + ' '.join(plain(m.group(1)) for f, s in free.items() if f.endswith('.html') for m in BOWL_ROW.finditer(s))
     secrets = secrets_in(cut, teaser)
     if not any('stratgrid' in c[:60] for c in cut) or not secrets:
         raise ValueError('found no strategies to remove: did the Strategies page change?')
