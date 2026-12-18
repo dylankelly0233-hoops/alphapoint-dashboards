@@ -1,47 +1,57 @@
 {
  "sport": "cbb",
- "week": 20261217,
- "generated": "2026-12-17T16:52:00-05:00",
+ "week": 20261218,
+ "generated": "2026-12-18T11:42:00-05:00",
  "movers": [
   {
    "tag": "KEY",
-   "player": "Patrick Ngongba II",
-   "status": "out",
-   "text": "Duke center Patrick Ngongba II (14.9 points a game) will miss Thursday night's Grambling State game with a high ankle sprain; coach Jon Scheyer said his status beyond tonight is uncertain.",
+   "player": "Tyran Stokes",
+   "status": "questionable",
+   "text": "Kansas freshman Tyran Stokes (26.8 mpg) has a knee bone bruise; he sat Wednesday's practice by plan and was set to practice Thursday and Friday. No official status for Ohio State yet.",
    "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/mens-college-basketball/articles/duke-basketball-vs-grambling-watch-140008462.html",
-   "date": "2026-12-17",
-   "team": "Duke"
+   "url": "https://sports.yahoo.com/mens-college-basketball/articles/ku-jayhawks-men-basketball-injury-204938540.html",
+   "date": "2026-12-18",
+   "team": "Kansas"
   },
   {
-   "tag": "KEY",
-   "player": "Boogie Fland",
-   "status": "questionable",
-   "text": "Florida guard Boogie Fland (shoulder) has missed four straight games; coach Todd Golden said he will be reevaluated before the Grand Canyon game.",
+   "tag": "RETURNING",
+   "player": "Andrej Stojakovic",
+   "status": "returning",
+   "text": "Illinois guard Andrej Stojakovic (27.4 mpg) is back in practice after missing the Penn State game with a bruised sternum, coach Brad Underwood said; Illinois plays Missouri Sunday.",
    "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/mens-college-basketball/articles/floridas-todd-golden-reveals-latest-010032662.html",
-   "date": "2026-12-15",
-   "team": "Florida"
+   "url": "https://sports.yahoo.com/mens-college-basketball/articles/illinois-andrej-stojakovic-injury-good-165528844.html",
+   "date": "2026-12-17",
+   "team": "Illinois"
   },
   {
    "team": "Wisconsin",
    "tag": "KEY",
    "player": "Braeden Carrington",
    "status": "questionable",
-   "text": "Wisconsin guard Braeden Carrington (29.0 mpg) hurt his left leg Dec. 12; coach Greg Gard said Dec. 15 he may miss little or no time. Not yet cleared for Auburn.",
-   "source": "Ball Exclusives",
-   "url": "https://ballexclusives.com/wisconsins-braeden-carrington-may-miss-little-time-greg-gard-says/",
-   "date": "2026-12-15"
+   "text": "Wisconsin guard Braeden Carrington (29.0 mpg) hurt his left leg Dec. 12; coach Greg Gard says he may miss little or no time and could play Saturday vs Auburn. Not yet confirmed.",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/mens-college-basketball/articles/greg-gard-positive-injury-wisconsin-135758586.html",
+   "date": "2026-12-16"
   },
   {
    "tag": "KEY",
-   "player": "Collin Chandler",
-   "status": "out",
-   "text": "BYU guard Collin Chandler (19.9 points a game) had wrist surgery and is expected to miss 4-6 weeks, the school said Wednesday night.",
-   "source": "Deseret News",
-   "url": "https://www.deseret.com/sports/2026/12/09/collin-chandler-missing-extended-time-with-wrist-injury/",
-   "date": "2026-12-09",
-   "team": "BYU"
+   "player": "Boogie Fland",
+   "status": "questionable",
+   "text": "Florida guard Boogie Fland (shoulder) has missed several straight games; coach Todd Golden said he'd be reevaluated before the Grand Canyon game. No confirmed return found.",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/mens-college-basketball/articles/floridas-todd-golden-reveals-latest-010032662.html",
+   "date": "2026-12-15",
+   "team": "Florida"
+  },
+  {
+   "team": "Kentucky",
+   "tag": "KEY",
+   "player": "Ousmane N'Diaye",
+   "status": "questionable",
+   "text": "Kentucky forward Ousmane N'Diaye (16.8 mpg) is day to day with an ankle injury; coach Mark Pope has not ruled him out for Saturday's game against North Carolina.",
+   "source": "247Sports",
+   "url": "https://247sports.com/college/kentucky/article/kentucky-basketball-ousmane-ndiaye-day-to-day-ankle-294477529/",
+   "date": "2026-12-16"
   }
  ],
  "teams": {
@@ -81,24 +91,12 @@
     "date": "2026-12-12"
    }
   ],
-  "Duke": [
-   {
-    "tag": "KEY",
-    "player": "Patrick Ngongba II",
-    "status": "out",
-    "text": "Duke center Patrick Ngongba II (14.9 points a game) will miss Thursday night's Grambling State game with a high ankle sprain; coach Jon Scheyer said his status beyond tonight is uncertain.",
-    "source": "Yahoo Sports",
-    "url": "https://sports.yahoo.com/mens-college-basketball/articles/duke-basketball-vs-grambling-watch-140008462.html",
-    "date": "2026-12-17",
-    "team": "Duke"
-   }
-  ],
   "Florida": [
    {
     "tag": "KEY",
     "player": "Boogie Fland",
     "status": "questionable",
-    "text": "Florida guard Boogie Fland (shoulder) has missed four straight games; coach Todd Golden said he will be reevaluated before the Grand Canyon game.",
+    "text": "Florida guard Boogie Fland (shoulder) has missed several straight games; coach Todd Golden said he'd be reevaluated before the Grand Canyon game. No confirmed return found.",
     "source": "Yahoo Sports",
     "url": "https://sports.yahoo.com/mens-college-basketball/articles/floridas-todd-golden-reveals-latest-010032662.html",
     "date": "2026-12-15",
@@ -123,10 +121,44 @@
     "tag": "KEY",
     "player": "Braeden Carrington",
     "status": "questionable",
-    "text": "Wisconsin guard Braeden Carrington (29.0 mpg) hurt his left leg Dec. 12; coach Greg Gard said Dec. 15 he may miss little or no time. Not yet cleared for Auburn.",
-    "source": "Ball Exclusives",
-    "url": "https://ballexclusives.com/wisconsins-braeden-carrington-may-miss-little-time-greg-gard-says/",
-    "date": "2026-12-15"
+    "text": "Wisconsin guard Braeden Carrington (29.0 mpg) hurt his left leg Dec. 12; coach Greg Gard says he may miss little or no time and could play Saturday vs Auburn. Not yet confirmed.",
+    "source": "Yahoo Sports",
+    "url": "https://sports.yahoo.com/mens-college-basketball/articles/greg-gard-positive-injury-wisconsin-135758586.html",
+    "date": "2026-12-16"
+   }
+  ],
+  "Kansas": [
+   {
+    "tag": "KEY",
+    "player": "Tyran Stokes",
+    "status": "questionable",
+    "text": "Kansas freshman Tyran Stokes (26.8 mpg) has a knee bone bruise; he sat Wednesday's practice by plan and was set to practice Thursday and Friday. No official status for Ohio State yet.",
+    "source": "Yahoo Sports",
+    "url": "https://sports.yahoo.com/mens-college-basketball/articles/ku-jayhawks-men-basketball-injury-204938540.html",
+    "date": "2026-12-18",
+    "team": "Kansas"
+   },
+   {
+    "tag": "KEY",
+    "player": "Melvin Council Jr.",
+    "status": "out",
+    "text": "Kansas guard Melvin Council Jr. (21.5 mpg) is out of the boot and jogging after foot surgery but not cleared for contact; coach Bill Self targets a return around Jan. 2. Out vs Ohio State.",
+    "source": "Yahoo Sports",
+    "url": "https://sports.yahoo.com/mens-college-basketball/articles/ku-jayhawks-men-basketball-injury-204938540.html",
+    "date": "2026-12-18",
+    "team": "Kansas"
+   }
+  ],
+  "Illinois": [
+   {
+    "tag": "RETURNING",
+    "player": "Andrej Stojakovic",
+    "status": "returning",
+    "text": "Illinois guard Andrej Stojakovic (27.4 mpg) is back in practice after missing the Penn State game with a bruised sternum, coach Brad Underwood said; Illinois plays Missouri Sunday.",
+    "source": "Yahoo Sports",
+    "url": "https://sports.yahoo.com/mens-college-basketball/articles/illinois-andrej-stojakovic-injury-good-165528844.html",
+    "date": "2026-12-17",
+    "team": "Illinois"
    }
   ]
  }
