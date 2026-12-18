@@ -35,6 +35,8 @@ MAYBE = re.compile(r'\b(?:if|may|might|could|questionable|until|when|not)\b', re
 NAME = re.compile(r"\b[A-Z][\w'’.-]+ (?:[A-Z][\w'’-]+)(?: (?:Jr\.|Sr\.|II|III|IV))?")
 STARTED = re.compile(r"(?:started|starting)[^.;]{0,25}?\b(?:last|past|previous)?\s*(\w+) (?:straight |consecutive )?(?:games|starts)|(\w+) straight starts", re.I)
 SINCE = re.compile(r'\b(?:out|sidelined|on (?:injured reserve|IR))\b[^.;]{0,20}? since Week (\d+)', re.I)
+TOTAL_SIDE = re.compile(r'\b(?:(?:lean|favou?rs?|points? to|value|play|back|like)(?:ing|s)?\s+(?:is\s+)?(?:on\s+|toward\s+)?the\s+(?:over|under)|(?:over|under) (?:is|looks|has) (?:the )?(?:play|value|right|good))\b|\blean (?:over|under)\b', re.I)
+TOTAL_NUM = re.compile(r'\btotal (?:of|is|at|to|from) \d|\b\d+(?:\.\d+)?[- ]points? (?:gap|difference|higher|lower|below|above|fewer|more)\b', re.I)
 DEBUT = re.compile(r"\b(?:debut|(?:has|had|have)(?:n't| not| yet to) play(?:ed)? (?:yet |a (?:game|minute) )?(?:this|all) (?:season|year)|yet to play)\b", re.I)
 DEBUTED = re.compile(r'\b(?:made|since|after|in) (?:his|her|the|a) (?:\w+ )?debut\b', re.I)
 _QB, _PLAYED = None, {}
@@ -50,6 +52,23 @@ def coach_changes(sport, now):
         return {}
     first = (now - timedelta(days=COACH_DAYS)).date().isoformat()
     return {r['team']: r for r in sorted(rows, key=lambda r: str(r.get('date'))) if r.get('team') and str(r.get('date')) >= first}
+
+
+_TOTALS = {}
+
+
+def _cand_total(sport):
+    """{gid: our total's facts} from gap_candidates_{sport}.json, when the run has that file (Dylan, 2026-12-18)."""
+    if sport not in _TOTALS:
+        _TOTALS[sport] = {}
+        for d in ('/tmp/in', HERE):                            # the catch-up run keeps its inputs in /tmp/in
+            try:
+                c = json.load(open(os.path.join(d, f'gap_candidates_{sport}.json'), encoding='utf-8'))
+                _TOTALS[sport] = {str(g.get('gid')): g['total'] for g in c.get('games') or [] if g.get('total')}
+                break
+            except (OSError, ValueError):
+                continue
+    return _TOTALS[sport]
 
 
 def _qb_starts():
@@ -127,6 +146,9 @@ def blocks(sport, teams, text):
     m = ADVICE.search(text)
     if m:
         return f'"{m.group(0)}": notes never suggest a bet'
+    m = TOTAL_SIDE.search(text)
+    if m:
+        return f'"{m.group(0)}": say more or less scoring, never a side'
     m = BROKEN.search(text)
     if m:
         return f'"{m.group(0)}": broken text'
@@ -195,6 +217,15 @@ def check(sport, n, now, since=None, games=None):
         for f, most in shown:
             if e.get(f):
                 add(f'games/{gid}/{f}', str(e[f]), pair, most)
+        tot, want = e.get('total'), (_cand_total(sport).get(str(gid)) or {})
+        if isinstance(tot, dict) and tot.get('why'):
+            add(f'games/{gid}/total', str(tot['why']), pair, 45)
+            if TOTAL_NUM.search(str(tot['why'])):
+                res.append((f'games/{gid}/total', 'fix', 'no totals or gap sizes: the site adds them'))
+        elif tot is not None:
+            res.append((f'games/{gid}/total', 'fix', 'needs a why'))
+        elif want.get('gap_flag'):
+            res.append((f'games/{gid}', 'fix', f"our total is {want['ours']:g}, the market's {want['market']:g}: add total.why (see 'Total points')"))
         for t, x in (e.get('swings') or {}).items():
             add(f'games/{gid}/swings/{t}', str(x), pair, 40)
         if LINE.search(str(e.get('story') or '')):

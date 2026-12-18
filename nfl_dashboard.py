@@ -34,6 +34,8 @@ import extras as ex
 import valuation as val
 import futures as fut
 import totals as tot
+import totals_card as tcard
+import ra_summary
 import systems as sy
 import gap_research as gr
 import nfl_model as nflm
@@ -536,6 +538,12 @@ def generate_html(power, vals, sched, week, info):
                                  + ' · two-team teaser at −110 or better', 'tracking': False,
                           'title': 'Six-point two-team teaser leg; about 77% of legs won out of sample. Needs −110 pricing.'})
         t_ours = info['total_fn'](r.home, r.away, r.neutral) if info.get('total_fn') else np.nan
+        if not r.score:
+            qbs = info.get('qb') or {}
+            tcard.remember('nfl', r.game_id, info.get('total_fn'), r.home, r.away, nick(home), nick(away), r.neutral, r.total,
+                           ex.first_total('nfl', r.game_id, r.total), info.get('pace'), info['weather'].get(str(r.game_id)),
+                           None if r.neutral or r.home not in wx.NFL_STADIUMS else wx.NFL_STADIUMS[r.home][2],
+                           [nick(vm.full_name(t)) for t in (r.away, r.home) if (qbs.get(t) or {}).get('backup') and not ra_summary.settled(qbs[t])])
         # news hold (QB change / news explains the gap): strategies greyed, no lean, off Best spots
         nh = None if r.score else gr.lean_hold('nfl', r.game_id, r.home, r.away, nick(vm.full_name(r.home)),
                                                nick(vm.full_name(r.away)), (info['wire'] or {}).get('items'))
@@ -585,7 +593,7 @@ def generate_html(power, vals, sched, week, info):
         if r.home in prof and r.away in prof:
             short = lambda ab: nick(vm.full_name(ab))
             mu_html = mu.card_row(r.game_id, mu.headline(prof, MU_CATS, r.away, r.home, short))
-        move = ra_html + qb_html + odds_html + line_html + strat_html + conf_html + wx_html + inj_html + why_html + mu_html
+        move = ra_html + qb_html + odds_html + line_html + tcard.details('nfl', r.game_id) + strat_html + conf_html + wx_html + inj_html + why_html + mu_html
         facts = (qb_html if 'a change like this' in qb_html or 'a new starter' in qb_html else '') + line_html + odds_html
         blurb = gr.blurb('nfl', r.game_id, r.margin, r.market, bool(r.score), kick=r.kick, teams=((r.away, away), (r.home, home)))
         if r.home in prof and r.away in prof:
@@ -614,7 +622,7 @@ def generate_html(power, vals, sched, week, info):
                                side(r.away, away, r.away_value), side(r.home, home, r.home_value),
                                proj, mkt, r.score,
                                theme.edge_text(pm, r.market, nick(home), nick(away)),   # spread_line is already the home margin
-                               tag_html, move, gid=r.game_id, popup=True, blurb=blurb, facts=facts)
+                               tag_html, move, gid=r.game_id, popup=True, blurb=blurb, facts=facts, total=tcard.front('nfl', r.game_id))
         reasons = info['featured'].get(r.game_id)
         if reasons:
             hfa = 0.0 if r.neutral else HFA_POINTS
@@ -841,7 +849,7 @@ def main():
         total_fn = None
     reg_tot = full.loc[full['game_type'] == 'REG', 'total_line'].dropna()
     info = {'total_top10': float(reg_tot.quantile(0.9)) if len(reg_tot) >= 50 else None,   # tested as the season's top 10%
-            'total_fn': total_fn, 'futures': futures_html, 'val_live': val.live_records('nfl'), 'scale': scale_info,
+            'total_fn': total_fn, 'pace': tcard.nfl_pace(vm.SEASON), 'futures': futures_html, 'val_live': val.live_records('nfl'), 'scale': scale_info,
             'wire': wire_data, 'inj_cards': {t: d.get('card', []) for t, d in cands.get('teams', {}).items()}, 'market_rows': market_rows, 'history': hist, 'full': full, 'freshness': freshness,
             'featured': {r.game_id: [s] + ([f'Week {wk}'] if wk != week else [])
                          for wk, df in ((week, sched), (week + 1, next_sched)) if not df.empty

@@ -26,6 +26,7 @@ import pandas as pd
 import dashboard_theme as theme
 import note_check
 import note_fresh
+import totals_card
 
 GAP_MIN = {'nfl': 2.0, 'cfb': 3.0, 'nba': 3.0, 'cbb': 4.0, 'nhl': 0.3, 'epl': 0.4}   # NHL / EPL in goals (~biggest quarter)
 WATCH_ALL = {'nfl', 'cfb', 'nba', 'cbb', 'nhl', 'epl'}   # Rating watch for every team on the slate (CBB: games with a Power 4 / Big East team)
@@ -689,6 +690,9 @@ def write_candidates(sport, games, wire_path=None, wire=None, sharp=None, linele
                                    for t, nm in ((g['home'], g['home_name']), (g['away'], g['away_name']))}
         rc = {nm: rating_change(sport, t) for t, nm in ((g['home'], g['home_name']), (g['away'], g['away_name']))}
         rc = {nm: v for nm, v in rc.items() if v}
+        tc = totals_card.candidate(sport, g['gid'])
+        if tc:      # our total, what it is built from, pace and the gap (Dylan, 2026-12-18)
+            rec['total'] = tc
         if rc:      # so a note can say 'our Chargers rating fell 2.2 pts after the 35-10 loss' (Dylan, 2026-11-30)
             rec['rating_change'] = rc
         # injuries in points (Dylan, 2026-11-30): what the out / doubtful players are worth, and the gap left once our
@@ -729,6 +733,8 @@ def write_candidates(sport, games, wire_path=None, wire=None, sharp=None, linele
                 extra['player_values'] = json.load(open('nfl_player_values.json', encoding='utf-8'))
             except (OSError, ValueError):
                 pass
+        if sport in totals_card.GAP_MIN:
+            extra['total_model'] = totals_card.model_note(sport)
         if sport in LEAN:         # fact-check here: the licensed score feeds exist only in the build (note_audit.py)
             try:
                 import note_audit
@@ -789,7 +795,8 @@ def game_note(sport, gid):
     if any(bad(n.get(f)) for f in ('why', 'summary')):
         return {}
     up = n.get('update') if isinstance(n.get('update'), dict) else {}
-    return {**n, 'story': None if bad(n.get('story')) else n.get('story'), 'update': None if bad(up.get('text')) else up,
+    tot = n.get('total') if isinstance(n.get('total'), dict) and not bad(n['total'].get('why')) else None
+    return {**n, 'total': tot, 'story': None if bad(n.get('story')) else n.get('story'), 'update': None if bad(up.get('text')) else up,
             'swings': {t: x for t, x in (n.get('swings') or {}).items() if not bad(x)}}
 
 
@@ -1129,6 +1136,9 @@ def blurb(sport, gid, ours, market, completed=False, names={}, kick=None, teams=
         return line('Early look', look) + (f'<div class="gwhen">{theme.esc(when_)}</div>' if when_ else '')
     if known:
         return line('Our line may miss', may, 30) + when
+    tw, tf = (n.get('total') or {}).get('why'), totals_card.get(sport, gid)
+    if tw and tf and tf['gap_flag'] and not big:      # we agree on the spread but not on the total: that is the news here
+        return line('Total points', plain(tw)) + when
     if not waiting and teams:       # no gap to explain: the latest team news it found, so every covered game shows it (Dylan, 2026-12-15)
         for key, name in teams:
             items = [_tonight(sport, gid, key, name) or {}] if sport in LEAN else team_note(sport, gid, key).get('watch') or []

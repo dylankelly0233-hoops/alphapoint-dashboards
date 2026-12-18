@@ -31,6 +31,7 @@ re-check.
              "why": "One line, under ~140 characters: why the market is where it is.",
              "story": "Two to four sentences: the news, who it helps, what to watch (see 'The summary').",
              "basis": "official", "update": {"text": "Andrew Van Ginkel is out for Thursday.", "at": "2026-11-20T10:15:00-05:00"},
+             "total": {"why": "One or two sentences: what our total can't know about this game (see 'Total points')."},
              "numbers": {"injury_pts": {"<team name>": 1.5}, "gap_left": 1.0},
              "sources": [{"source": "NFL.com", "url": "https://...", "date": "2026-11-19"}],
              "reasons": [{"text": "...", "source": "ESPN", "url": "https://...", "date": "2026-11-19"}],
@@ -251,6 +252,47 @@ The 2026-12-17 49ers @ Chargers note left out that the Chargers had fired their 
 - `direction` is `unclear` unless the games since show it. Give results since the change only from `reports/scores_{sport}.csv`.
   Never claim points for a coaching change, and one good or bad game doesn't prove it worked.
 - `note_check.py` lists a game that leaves it out.
+
+## Total points (NFL, CFB, CBB; Dylan, 2026-12-18)
+Every card shows our total next to the market's. Your job is the same as for the spread: **know what our number is made of,
+find what has changed or is different for this game, and say which way it pushes the scoring.**
+
+**What our total is.** Candidates carry `total_model` once per file (`built_on`, `not_in_it`, `half_life_days`, and for the NFL
+`measured_points_vs_our_total`) and `total` per game: `ours`, `market`, `gap` (ours − market), `gap_flag`, `opened`, `average`
+(an average game), and per team `scores_vs_average`, `allows_vs_average` (+ = allows more), `pace` (plays or possessions a
+game, season and last 3) and `last_games` (last 3 finals with the points scored and allowed). Read these first. Our total
+is past scoring only, so it is wrong when tonight's game will not be played like the games it was built on.
+
+**When:** every game with `total.gap_flag` true that you are already researching or re-checking. Also any game where you find big
+scoring news (a starting quarterback out, 15+ mph wind, a new play-caller), flag or not. Create the game entry if it has none; it
+can hold only `total` and `checked`. **Keep usage low: write it from what you already found for this game**, plus at most one
+extra search when the list below leaves an obvious hole. Never start a run just for totals.
+
+**Go down this list and ask "was this true in the games our total was built on?"**
+1. **Who sets the pace or the scoring.** Football: the quarterback, the top runner or receiver, offensive linemen, the
+   pass rush, the secondary. Basketball: the point guard and the lead scorer, the main rim protector, foul trouble or a short
+   bench. An offensive player out lowers scoring; a defensive player out raises it; a **return** does the reverse. Check
+   `last_games`: did he play in them? If he has been out for weeks, our total already has it, so it explains nothing.
+2. **Weather** (`weather` and `roof`; outdoor football only). Wind matters most, then heavy rain or snow. Indoors, skip it.
+3. **Coaching.** A new head coach, offensive or defensive coordinator, or play-caller (`coaching_changes.json`): say who runs it now and
+   what the games since looked like in pace and points, only from `last_games` and `pace`. Too few games = say it is unclear.
+4. **Pace.** `last3` well off `season` (4+ plays or possessions), or one fast and one slow team. Our total does not use pace.
+5. **How the recent scores happened.** Overtime, several defensive or return touchdowns, or one blowout in `last_games`
+   can inflate our number. Only say it when a source shows it.
+6. **What the game is.** Bowl opt-outs, a team resting starters, a neutral or unusual site, a rematch.
+
+**Write `total.why`**: one or two plain sentences, 45 words at most, that name the change and its direction. All the language
+rules above apply. Include its link in the game's `sources`.
+- Good: "The Bears' top two receivers are out, and our total is built mostly on games they played. That points to less
+  scoring than we project."
+- Good: "The Bears' new play-caller has run the offense for only one game, so our total still reflects the old offense. It is
+  too early to say which way that pushes scoring."
+- Nothing found: "We found no news that explains why the market expects less scoring." That is a useful answer. Don't stretch.
+- **No totals, gap sizes or point values**: the build writes both numbers, and adds the wind and backup-quarterback sizes we measured.
+  An interim head coach had no measurable effect on NFL totals, so never claim one.
+- Never a side: not "the under", "lean over" or "value". Say "more scoring" or "less scoring than we project".
+- Check the direction against the gap: news that means less scoring explains a market total **below** ours, not above it. If it
+  points the other way, say that plainly: "That makes the difference harder to explain."
 
 ## 2. Why the market differs (every game with `gap_flag` true)
 Check for both teams: who is out; **who is coming back** (especially when a team's `swing` is 4+ or its `history` shows we've been lower on it lately; list returns in `returning`); coaching changes; schedule spots (short week, long travel, a bye, three road games in a row, back-to-backs); weather (`weather`: wind 15+ mph, heavy rain or snow, outdoors); motivation (rivalry, playoff or bowl spot, eliminated team, lookahead); line movement from the opener and what likely moved it.

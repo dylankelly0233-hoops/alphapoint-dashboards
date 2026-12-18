@@ -60,7 +60,8 @@ Follow `refresh_injury_curation.md` for each sport, writing `injury_wire_{sport}
 ## 3. Research Assistant
 Follow `refresh_gap_research.md` for each sport, writing `gap_notes_{sport}.json`. Read the Injury Wire you just
 wrote: it is newer than the `injury_wire` items inside the candidates file. Coaching changes are a required check: read and
-update `coaching_changes.json` ("Coaching changes" in that runbook).
+update `coaching_changes.json` ("Coaching changes" in that runbook). Games whose `total.gap_flag` is true also need
+`total.why` ("Total points" in that runbook): read `total_model` first, so you know what our total is and isn't built on.
 
 ## 4. Check, then push
 Run `python3 note_check.py --since 3` and fix what it lists until it says `ALL CLEAR` (see refresh_gap_research.md).

@@ -99,6 +99,9 @@ TIPS = {
     'Projected': 'Our line: the rating gap plus home field, rounded to the half point.',
     'Our line': 'Our line: the rating gap plus home field, rounded to the half point.',
     'Market': 'The posted spread right now.',
+    'Our total': 'The total points we project for both teams together, from what each has scored and allowed this season against the teams it played. It does not know about weather, injuries or coaching changes.',
+    'Market total': 'The posted over/under right now: the total points expected from both teams together.',
+    'Total points': 'How our total is built. We start with an average game, then add how much more or less each team scores and allows. Pace is how many plays or possessions a team runs; our total does not use it directly.',
     'Kalshi liquidity': "Dollars resting in Kalshi's spread market near the current price, at the number closest to the posted spread. On Kalshi every resting order is a bet on one side that anyone can take from the other, so 'available to bet' a team is the money resting on its opponent. When one side has 3x the other (and $5K+), it's flagged: that often means a market maker is taking a position on the side with the big resting money.",
     'Who might be out': "College basketball has no official injury list. This shows players our Injury Wire has news on, plus regulars (20+ minutes a game) with no minutes in the team's last game. Missing a game doesn't mean he is out for this one.",
     'Injury check': "NHL: who is out or questionable, from our Research Assistant's game-day look at the injury news, with the time it was checked. There is no live injury feed behind this row, so a late scratch may be missing. The effect is a rough estimate from each skater's scoring and ice time: how much his team's win chance changes. It is a mental note, not a tested number, and is not in our line. Someone out 5+ games is likely already in the line. Goalies have their own row.",
@@ -336,18 +339,18 @@ def _front_rows(facts, researched):
 
 
 def game_card(when, venue, away, home, projected, market, final='', edge='', tags='', move='', labels=('A', 'H'), gid=None,
-              group=None, popup=False, blurb='', facts='', edge_label='Edge'):
+              group=None, popup=False, blurb='', facts='', edge_label='Edge', total=''):
     """
     away / home: dict(name, logo, rating, sd, signal, color, key). key makes the name open the team page.
     projected / market / edge: already-formatted strings. tags: situational tag pills (extras.tag);
     move: line-movement row (extras.line_move).
     popup (Dylan, 2026-11-30: cards too full; 2026-12-15: still too wordy): the front shows the teams, one strip (our
     line, the market, the gap) and one or two short reasons. 'Full details' opens everything
-    else in a pop-up: ratings, luck, facts, notes and all of `move`.
+    else in a pop-up: ratings, luck, facts, notes and all of `move`. total: the over/under row (totals_card.front).
     """
     if popup:
         return _short_card(when, venue, away, home, projected, market, final, edge, tags, move, labels, gid, group, blurb, facts,
-                           edge_label)
+                           edge_label, total)
     def side(t, label):
         stripe = f' style="--team:{t["color"]}"' if t.get('color') else ''
         return (f'<div class="side"{stripe}><span class="ha">{label}</span>{logo_img(t["name"], t["logo"])}'
@@ -380,7 +383,7 @@ def game_card(when, venue, away, home, projected, market, final='', edge='', tag
             f'<div>{k(edge_label)}{edge or "—"}</div>{final_html}</footer>{toggle}{move}</article>')
 
 
-def _short_card(when, venue, away, home, projected, market, final, edge, tags, move, labels, gid, group, blurb, facts, edge_label):
+def _short_card(when, venue, away, home, projected, market, final, edge, tags, move, labels, gid, group, blurb, facts, edge_label, total=''):
     """The popup=True card (see game_card). The footer's labels and order are read by the page script and site_check.py."""
     city = lambda t: t['name'][:-len(t['short'])] if t.get('short') and t['name'] != t['short'] and t['name'].endswith(' ' + t['short']) else ''
     cut = lambda t, s: (s or '').replace(esc(t['name']), f'<i class="fcity">{esc(city(t))}</i>{esc(t["short"])}') if city(t) else s
@@ -415,7 +418,7 @@ def _short_card(when, venue, away, home, projected, market, final, edge, tags, m
             f'{tags_html}{side(away)}{side(home)}'
             f'<footer><div class="gours">{k("Our line")}<b>{both(projected)}</b></div><div class="gmkt">{k("Market")}<span>{both(market)}</span></div>'
             f'<div class="ggap{"" if has_gap else " none"}{" pro" if edge_label == "Gap" else ""}"><span class="k">Gap{tip(edge_label)}</span>'
-            f'{edge or "—"}</div>{final_html}</footer>'
+            f'{edge or "—"}</div>{final_html}</footer>{"" if final else total}'
             f'<div class="gfront">{"".join(front)}{"" if final else _front_rows(facts, researched)}</div>'
             '<div class="gacts"><button type="button" class="gpop" onclick="apDetails(this.closest(\'.card\').querySelector(\'dialog.gmodal\'))">Full details</button></div>'
             f'<dialog class="tmodal gmodal" aria-label="{title}" onclick="if (event.target === this) this.close()">'
@@ -765,6 +768,7 @@ td.pos { color: var(--pos); font-weight: 600; } td.neg { color: var(--neg); font
 .whychart .wo { fill: var(--accent); }
 .whychart .wmk { fill: var(--surface); stroke: var(--ink); stroke-width: 2; }
 .lmove.pricing .pline { display: block; margin-top: 2px; } .lmove.pricing .k + .pline { display: inline; margin-top: 0; }
+.lmove.totrow .pline { display: block; margin-top: 3px; }
 .lmove .pline .tag { font: 700 10.5px/1 var(--display); letter-spacing: .8px; text-transform: uppercase; color: var(--muted); margin-right: 6px; }
 .newsflag { display: block; margin-top: 4px; padding: 5px 8px; border-radius: 6px; background: var(--neg-bg); color: var(--neg);
             font-weight: 600; font-size: 12.5px; }
@@ -1092,6 +1096,9 @@ table.data { font-size: 15px; line-height: 1.45; }
   border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); border-radius: 0; background: var(--surface-2); }
 .card.game.gx footer .k { display: block; margin: 0 0 3px; font: 500 14px/1.3 var(--body); letter-spacing: 0; text-transform: none; white-space: nowrap; }
 .card.game.gx footer > div > b, .card.game.gx footer > div > span:not(.k) { font: 700 17px/1.2 var(--display); letter-spacing: 0; }
+.gtot { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1.15fr) minmax(0, 1fr); gap: 8px 10px; padding: 9px 14px 11px; background: var(--surface-2); border-top: 1px solid var(--line); }
+.gtot .k { display: block; margin: 0 0 3px; font: 500 14px/1.3 var(--body); letter-spacing: 0; text-transform: none; white-space: nowrap; color: var(--muted); }
+.gtot > div > b, .gtot > div > span:not(.k) { font: 700 17px/1.2 var(--display); letter-spacing: 0; }
 .card.game.gx .gours b { color: var(--accent); } .gx footer .fcity { display: none; } .card.game.gx .ggap .edge { color: var(--ink); white-space: normal; }
 .card.game.gx .ggap .edge.strong { margin: -2px 0 0 -7px; padding: 2px 7px; background: color-mix(in srgb, var(--accent) 16%, var(--surface)); } .card.game.gx .ggap .edge.none { color: var(--muted); }
 .card.game.gx footer small { display: block; font: 500 14px/1.3 var(--body); color: var(--muted); }

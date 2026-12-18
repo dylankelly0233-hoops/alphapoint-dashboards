@@ -1,0 +1,207 @@
+"""
+totals_card.py — AlphaPoint Sports: our total next to the market's on every NFL, CFB and CBB card (Dylan, 2026-12-18).
+
+  front()       the row under the spread: our total, the market's, the gap. A comparison, never a pick.
+  details()     Full details: what our total is built from, each team's pace, how the posted total has moved.
+  sentences()   the Research Assistant's paragraph: both numbers, what the conditions are worth where we measured it, and the
+                note's `total.why` (what changed that our total can't know).
+  candidate()   the same facts for the research runs (gap_candidates 'total'), so a note starts from what the number is made of.
+
+Each page calls remember() once per upcoming game; the rest read from it.
+"""
+import numpy as np
+import pandas as pd
+
+import dashboard_theme as theme
+
+GAP_MIN = {'nfl': 4.0, 'cfb': 4.0, 'cbb': 6.0}     # about the biggest quarter to third of gaps; smaller ones are ordinary
+PACE = {'nfl': 'plays', 'cfb': 'plays', 'cbb': 'possessions'}
+AVERAGE = {'nfl': 'NFL', 'cfb': 'college football', 'cbb': 'college basketball'}
+# Actual points minus our projected total, NFL 2015-2026, our total built from earlier games only (3,237 games). Interim head
+# coaches: +0.4 over 116 games, +/-2.9, so no effect we can claim. Not measured for college.
+NFL_MEASURED = {'wind 10-14 mph, outdoors': -2.4, 'wind 15+ mph, outdoors': -4.3, 'indoors or roof closed': 1.4,
+                'one team starting a backup quarterback': -1.3}
+MODEL = {
+    'built_on': ("points each team has scored and allowed this season, adjusted for the opponents it played; newer games count "
+                 "more, and last season's ratings fill in early in the year"),
+    'not_in_it': ['weather', 'injuries and who is playing', 'coaching or play-calling changes', 'a change in pace',
+                  'opt-outs and transfers', 'rest and travel', 'what is at stake'],
+}
+MIN_GAMES = 4
+GAMES = {}                                         # (sport, gid) -> facts for this build
+
+
+def _ok(x):
+    return x is not None and x == x
+
+
+def half(x):
+    return round(x * 2) / 2
+
+
+def pace_table(rows):
+    """{team: {'season', 'last3', 'games'}} from a frame with team, date (or week) and n, one row per team per game."""
+    out = {}
+    if rows is None or not len(rows):
+        return out
+    d = rows.dropna(subset=['n']).sort_values('date', kind='stable')
+    for t, x in d.groupby('team'):
+        out[t] = {'season': round(float(x['n'].mean()), 1), 'last3': round(float(x['n'].tail(3).mean()), 1), 'games': int(len(x))}
+    return out
+
+
+def _recent(games, team, n=3):
+    """The team's last n finals: total points, newest first."""
+    g = games[(games['home'] == team) | (games['away'] == team)].sort_values('date').tail(n)
+    return [{'opponent': r.away if r.home == team else r.home, 'scored': int(r.hp if r.home == team else r.ap),
+             'allowed': int(r.ap if r.home == team else r.hp), 'total': int(r.hp + r.ap)} for r in g.iloc[::-1].itertuples()]
+
+
+def remember(sport, gid, fn, home, away, home_name, away_name, neutral, market, opened=None, pace=None, weather=None, roof=None, backup=()):
+    """Store this game's facts. fn: totals.projector; pace: pace_table(); backup: names of teams starting a backup QB."""
+    ours = fn(home, away, neutral) if fn else np.nan
+    if not _ok(ours):
+        return None
+    parts, games = fn.parts(home, away), fn.games
+    if any(t not in fn.rated and ((games['home'] == t) | (games['away'] == t)).sum() < MIN_GAMES for t in (home, away)):
+        return None                                 # a non-D1 opponent we have seen once or twice
+    shown, market = half(ours), float(market) if _ok(market) else None
+    r1 = lambda x: round(float(x), 1)
+    f = {'ours': shown, 'market': market, 'gap': None if market is None else round(shown - market, 1),
+         'opened': float(opened) if _ok(opened) else None, 'average': r1(parts['average']), 'recent_level': r1(parts['level']),
+         'teams': {}, 'weather': weather, 'roof': roof, 'backup': list(backup)}
+    f['gap_flag'] = f['gap'] is not None and abs(f['gap']) >= GAP_MIN[sport]
+    for t, nm in ((away, away_name), (home, home_name)):
+        f['teams'][nm] = {'scores_vs_average': r1(parts[t][0]), 'allows_vs_average': r1(parts[t][1]),
+                          'pace': (pace or {}).get(t), 'last_games': _recent(games, t)}
+    GAMES[(sport, str(gid))] = f
+    return f
+
+
+def get(sport, gid):
+    return GAMES.get((sport, str(gid)))
+
+
+def gap_text(gap):
+    return '—' if gap is None else 'Even' if abs(gap) < 0.25 else f'{abs(gap):g} {"higher" if gap > 0 else "lower"}'
+
+
+def front(sport, gid):
+    f = get(sport, gid)
+    if not f:
+        return ''
+    return (f'<div class="gtot"><div class="gours">{theme.k("Our total")}<b>{f["ours"]:g}</b></div>'
+            f'<div>{theme.k("Market total")}<span>{"—" if f["market"] is None else format(f["market"], "g")}</span></div>'
+            f'<div><span class="k">Gap</span><span>{gap_text(f["gap"])}</span></div></div>')
+
+
+def _pts(x, more, less):
+    return f'<b>{abs(x):.1f} {more if x > 0 else less}</b>'
+
+
+def details(sport, gid):
+    f = get(sport, gid)
+    if not f:
+        return ''
+    bits = [f'average {AVERAGE[sport]} game {f["average"]:.1f}']
+    for nm, x in f['teams'].items():
+        bits.append(f'{theme.esc(nm)} score {_pts(x["scores_vs_average"], "more", "fewer")} than average and allow '
+                    f'{_pts(x["allows_vs_average"], "more", "fewer")}')
+    if abs(f['recent_level']) >= 0.05:
+        bits.append(f'scoring across the sport lately {_pts(f["recent_level"], "higher", "lower")} than expected')
+    out = f'<span class="pline">Built from: {" · ".join(bits)}</span>'
+    pace = [(nm, x['pace']) for nm, x in f['teams'].items() if x['pace']]
+    if len(pace) == 2:
+        out += (f'<span class="pline">Pace ({PACE[sport]} a game): '
+                + ' · '.join(f'{theme.esc(nm)} {p["season"]:g}' + (f', last 3: {p["last3"]:g}' if p['games'] >= 5 else '') for nm, p in pace) + '</span>')
+    o, m = f['opened'], f['market']
+    if o is not None and m is not None and abs(o - m) >= 0.5:
+        a, b = abs(f['ours'] - m), abs(f['ours'] - o)
+        way = '' if abs(a - b) < 0.25 else ' · toward our number' if a < b else ' · away from our number'
+        out += f'<span class="pline">First seen {o:g} → now {m:g}{way}</span>'
+    return f'<div class="lmove totrow">{theme.k("Total points")}{out}</div>'
+
+
+def _conditions(sport, f):
+    """Sentences about what our total can't see, from live data; a size only where we measured one."""
+    out, w = [], (f['weather'] or {}).get('wind')
+    wind = round(w) if _ok(w) and f['roof'] == 'outdoor' else 0
+    if wind >= 15:
+        out.append(f'The forecast has {wind} mph wind. ' + ('NFL games that windy have finished about 4 points below our totals.' if sport == 'nfl' else
+                                                            'Wind that strong can make passing and kicking harder.'))
+    elif wind >= 10 and sport == 'nfl' and f['gap_flag']:
+        out.append(f'The forecast has {wind} mph wind. NFL games with 10 to 14 mph wind have finished about 2 points below our totals.')
+    if f['backup']:
+        who = ' and '.join(f['backup'])
+        out.append(f'The {who} {"are" if len(f["backup"]) == 1 else "both"} {"starting a backup" if len(f["backup"]) == 1 else "start a backup"} quarterback. '
+                   'Those games have finished about 1 point below our totals.')
+    return out
+
+
+def sentences(sport, gid, note):
+    """(text for the paragraph, True if the note covers the total). '' when the two totals are close and nothing stands out."""
+    f = get(sport, gid)
+    if not f or f['market'] is None:
+        return '', '', False
+    why = str((note.get('total') or {}).get('why') or '') if isinstance(note.get('total'), dict) else ''
+    cond = _conditions(sport, f)
+    if not f['gap_flag'] and not why and not cond:
+        return '', '', False
+    g = f['gap']
+    live = f'For total points, we project {f["ours"]:g} and the market has {f["market"]:g}'
+    live += '.' if abs(g) < 0.25 else f', so we are {abs(g):g} {"point" if abs(g) == 1 else "points"} {"higher" if g > 0 else "lower"}.'
+    miss = 'injuries and coaching changes' if sport == 'cbb' else 'injuries, weather and coaching changes'
+    live += f' Our total is built on the points both teams have scored and allowed, so it can miss {miss}.'
+    return ' '.join([live] + cond), why, bool(why)
+
+
+def candidate(sport, gid):
+    """This game's entry in gap_candidates_{sport}.json."""
+    f = get(sport, gid)
+    if not f:
+        return None
+    return {k: v for k, v in f.items() if k not in ('weather', 'recent_level')}
+
+
+def model_note(sport):
+    """What the number is made of, once per candidates file."""
+    import totals as t
+    out = {**MODEL, 'half_life_days': t.PARAMS[sport][0], 'gap_min': GAP_MIN[sport]}
+    if sport == 'nfl':
+        out['measured_points_vs_our_total'] = NFL_MEASURED
+    return out
+
+
+# ---------- pace, from files the build already has (no extra calls) ----------
+def nfl_pace(season):
+    try:
+        import nfl_model_fetch as nmf
+        d = nmf._season(season)
+        return pace_table(pd.DataFrame({'team': d['team'], 'date': d['week'], 'n': d['plays']}))
+    except Exception as e:
+        print(f'  ! NFL pace: {type(e).__name__} {e}')
+        return {}
+
+
+def cfb_pace(season):
+    try:
+        g = pd.read_csv(f'cfbv_v2games_{season}.csv')
+        a = pd.read_csv(f'cfbv_v2box_{season}.csv').drop_duplicates(['game_id', 'team'])
+        # rushes + pass attempts: the advanced stats' play count leaves out garbage time, so blowouts looked slow
+        a['plays'] = pd.to_numeric(a['rushingAttempts'], errors='coerce') + pd.to_numeric(
+            a['completionAttempts'].astype(str).str.split('-').str[1], errors='coerce')
+        a = a.merge(g[['id', 'startDate']].drop_duplicates('id'), left_on='game_id', right_on='id')
+        return pace_table(pd.DataFrame({'team': a['team'], 'date': a['startDate'], 'n': a['plays']}))
+    except Exception as e:
+        print(f'  ! CFB pace: {type(e).__name__} {e}')
+        return {}
+
+
+def cbb_pace(box):
+    try:
+        mins = pd.to_numeric(box['minutes'], errors='coerce')
+        per40 = box['poss'] * (40 / mins.where(mins.between(40, 80), 40))              # overtime back to 40 minutes
+        return pace_table(pd.DataFrame({'team': box['team'], 'date': box['date'], 'n': per40}))
+    except Exception as e:
+        print(f'  ! CBB pace: {type(e).__name__} {e}')
+        return {}

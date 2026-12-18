@@ -13,6 +13,7 @@ from zoneinfo import ZoneInfo
 
 import dashboard_theme as theme
 import gap_research as gr
+import totals_card
 
 PRO = ('nfl', 'nba', 'nhl', 'epl')
 _OPEN = re.compile(r'still unexplained|\bnothing (?:we |was |else )?found|does(?: not|n.t) show why|no (?:[a-z]+ ){0,4}news that explains|explains? (?:most of |part of )?(?:the|this) (?:small )?(?:gap|difference)', re.I)
@@ -378,14 +379,16 @@ def block(sport, gid, ours, market, home, away, home_name, away_name, wire=None,
     if maybe:
         more.append(f'Watch the status of {_list(maybe)}: {"he is" if len(maybe) == 1 else "both are"} questionable, and the line could move if {"he sits" if len(maybe) == 1 else "either sits"}.')
     checked = note.get('verdict') or told or all(gr.team_note(sport, gid, k, n) for k, n in teams)
-    if not (look or told or worth or swings or maybe or checked or newest(sport, gid, note, teams)):      # a line move alone is on the card's Line row
+    if not (look or told or worth or swings or maybe or checked or newest(sport, gid, note, teams) or totals_card.sentences(sport, gid, note)[0]):      # a line move alone is on the card's Line row
         return ''
     if not told and not note.get('verdict') and checked:
         told = ['We found no other big news on either team.' if sport == 'nhl' else 'We checked both teams and found no big news.']
+    t_live, t_why, _ = totals_card.sentences(sport, gid, note)
     new = newest(sport, gid, note, teams)
     goalies = [t for t in (gr.goalie_text(k, n, gr.team_note(sport, gid, k, n)) for k, n in teams) if t] if sport == 'nhl' and checked else []
     paras = [f'<b>{theme.esc(new[0])}:</b> {theme.esc(new[1])}' if new else '', live('Early look, before our full research.') if look else '', live(line_text(sport, shown, market, home_name, away_name, probs, big)), ' '.join(live(t) for t in goalies), ' '.join(live(t) for t in look), ' '.join(theme.esc(t) for t in told) + ' ' + ' '.join(live(t) for t in worth),
-             ' '.join(swings + [live(t) for t in more])]
+             ' '.join(swings + [live(t) for t in more]),
+             ' '.join(x for x in (live(t_live) if t_live else '', theme.esc(_end(gr.plain(t_why))) if t_why else '') if x)]
     gen = gr.last_verified(sport, gid, (home, home_name), (away, away_name)) if checked else None
     sure = SURE.get(note.get('basis')) if note.get('story') else None
     foot = ' · '.join(([f'How sure: {sure}'] if sure else []) + ([f'Sources: {", ".join(links)}'] if links else []) + ([f'Checked {theme.esc(gr.when_text(gen))}'] if gen else []))

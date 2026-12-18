@@ -27,6 +27,10 @@ PRIOR = 'totals_prior.json'         # last completed season's final ratings: the
 C = 'research_cache'
 PARAMS = {'nfl': (120, 4.0, 0.5), 'cfb': (120, 4.0, 0.5), 'cbb': (60, 6.0, 0.5), 'nba': (45, 6.0, 0.5), 'nhl': (90, 25.0, 0.5)}    # half-life days, ridge, carry
 BREAKEVEN = 110 / 210
+# Scoring across the sport drifts from last season's level: add the average miss of the last N days, shrunk by K games.
+# CBB only (2026-12-18): it cut the walk-forward miss and roughly halved the bias. NFL and CFB are unbiased and gained nothing
+# from any N / K tried, so they are left alone.
+LEVEL = {'cbb': (14, 400)}
 
 
 # ==========================================
@@ -110,12 +114,28 @@ def fit_live(g, sport, prior_ratings=None):
             prior[n + i] = (d.get(t, dm) - dm) * carry
         prior[2 * n], prior[2 * n + 1] = prior_ratings['mu'], prior_ratings['h']
     p = _solve(g, idx, pd.Timestamp.now().normalize(), hl, ridge, prior) if len(g) >= 20 else prior
+    raw = lambda q, home, away: float(2 * q[2 * n] + q[idx[home]] + q[idx[away]] + q[n + idx[home]] + q[n + idx[away]])
+    level = 0.0
+    if sport in LEVEL:
+        days, k = LEVEL[sport]
+        miss = []
+        for day in sorted(x for x in g['date'].unique() if x >= pd.Timestamp.now().normalize() - pd.Timedelta(days=days)):
+            past = g[g['date'] < day]              # each day judged by ratings from earlier games only, like the test
+            if len(past) < 20:
+                continue
+            q = _solve(past, idx, pd.Timestamp(day), hl, ridge, prior)
+            miss += [r.hp + r.ap - raw(q, r.home, r.away) for r in g[g['date'] == day].itertuples()]
+        level = float(sum(miss) / (len(miss) + k))
 
     def total(home, away, neutral=False):
-        if home not in idx or away not in idx:
-            return np.nan
-        h, a = idx[home], idx[away]
-        return float(2 * p[2 * n] + p[h] + p[a] + p[n + h] + p[n + a])
+        return raw(p, home, away) + level if home in idx and away in idx else np.nan
+
+    def parts(home, away):
+        """The same number in pieces: average game, then each team's (scoring, allowing) against average; they add up to it."""
+        om, dm = float(np.mean(p[:n])), float(np.mean(p[n:2 * n]))
+        return {'average': 2 * (float(p[2 * n]) + om + dm), 'level': level,
+                **{t: (float(p[idx[t]]) - om, float(p[n + idx[t]]) - dm) for t in (home, away)}}
+    total.parts, total.games, total.rated = parts, g, set((prior_ratings or {}).get('o', {}))
     return total
 
 

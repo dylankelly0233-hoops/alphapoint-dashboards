@@ -53,6 +53,7 @@ import gap_research as gr
 import crowd
 import valuation as val
 import totals as tot
+import totals_card as tcard
 import dashboard_theme as theme
 import extras as ex
 import featured as fx
@@ -958,6 +959,10 @@ def generate_html(p4, vals, sched, week, season_type, info):
         big = ex.lopsided(mkt_margin, r.margin)
         t_ours = info['total_fn'](r.home, r.away, r.neutral) if info.get('total_fn') else np.nan
         t_mkt = getattr(r, 'total', np.nan)
+        if not r.completed:
+            tcard.remember('cfb', r.game_id, info.get('total_fn'), r.home, r.away, r.home, r.away, r.neutral, t_mkt,
+                           ex.first_total('cfb', r.game_id, t_mkt), info.get('pace'), info['weather'].get(str(r.game_id)),
+                           (info['roofs'].get(str(r.game_id)) or (None, None, None))[2])
         # news hold (QB change / news explains the gap): strategies greyed, no lean, off Best spots
         nh = None if r.completed else gr.lean_hold('cfb', r.game_id, r.home, r.away, r.home, r.away,
                                                    (info['wire'] or {}).get('items'))
@@ -1007,7 +1012,7 @@ def generate_html(p4, vals, sched, week, season_type, info):
         prof = info['mu_prof']
         if r.home in prof and r.away in prof:
             mu_html = mu.card_row(r.game_id, mu.headline(prof, MU_CATS, r.away, r.home, str))
-        move = ra_html + odds_html + line_html + strat_html + conf_html + wx_html + inj_html + why_html + mu_html
+        move = ra_html + odds_html + line_html + tcard.details('cfb', r.game_id) + strat_html + conf_html + wx_html + inj_html + why_html + mu_html
         qb_html, qb_flag = ('', False) if r.completed else qb_row(r, qbs, info['wire'])
         move += qb_html
         facts = (qb_html if qb_flag else '') + line_html + odds_html
@@ -1040,7 +1045,7 @@ def generate_html(p4, vals, sched, week, season_type, info):
         card = theme.game_card(when, venue, side(r.away, r.away_rating, r.away_value),
                                side(r.home, r.home_rating, r.home_value), proj, mkt, r.score, edge, tag_html, move,
                                gid=r.game_id, group=f'{group_of.get(r.home, "FCS")}|{group_of.get(r.away, "FCS")}',
-                               popup=True, blurb=blurb, facts=facts)
+                               popup=True, blurb=blurb, facts=facts, total=tcard.front('cfb', r.game_id))
         reasons = info['featured'].get(r.game_id)
         if reasons:
             hfa = _hfa(r)
@@ -1355,7 +1360,7 @@ def main():
     except Exception as e:
         print(f'  ! totals model failed: {e}')
         total_fn = None
-    info = {'shadow': model, 'los': cfbm.los_net(YEAR), 'lag': cfbm.sr_lag(YEAR), 'held': cfbm.missing(YEAR, vm.fetch_games()), 'p4_names': p4_names, 'total_fn': total_fn, 'val_live': val.live_records('cfb'), 'scale': scale_info, 'sag_asof': sag_asof, 'rating_sd': float(power['composite'].std()),   # FBS-wide spread, sets the rating chip colors
+    info = {'shadow': model, 'los': cfbm.los_net(YEAR), 'lag': cfbm.sr_lag(YEAR), 'held': cfbm.missing(YEAR, vm.fetch_games()), 'p4_names': p4_names, 'total_fn': total_fn, 'pace': tcard.cfb_pace(YEAR), 'val_live': val.live_records('cfb'), 'scale': scale_info, 'sag_asof': sag_asof, 'rating_sd': float(power['composite'].std()),   # FBS-wide spread, sets the rating chip colors
             'wire': wire_data, 'market_rows': market_rows, 'history': hist, 'freshness': freshness, 'results': results,
             'bowls': bowls, 'conf_raw': dict(zip(power['team'], power['conference'])), 'weeks': [(week, sched, last_now)]
                      + ([(week + 1, next_sched, next_last)] if not next_sched.empty else []),

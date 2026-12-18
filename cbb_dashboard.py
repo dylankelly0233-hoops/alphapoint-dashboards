@@ -48,6 +48,7 @@ import crowd
 import situational as sit
 import valuation as val
 import totals as tot
+import totals_card as tcard
 import dashboard_theme as theme
 import extras as ex
 import gap_research as gr
@@ -826,6 +827,9 @@ def generate_html(power, metrics, days, info):
                 sysl += sy.cbb_3p(info.get('p3') or {}, mk_t, g['home'], g['away'], bool(g['score']))
                 sysl += sy.cbb_track(game_last(info, g), g['kick'].date(), mk_t, g['home'], g['away'], bool(g['score']))
             t_ours = info['total_fn'](g['home'], g['away'], g['neutral']) if info.get('total_fn') else np.nan
+            if not g['score']:
+                tcard.remember('cbb', g['game_id'], info.get('total_fn'), g['home'], g['away'], g['home'], g['away'], g['neutral'],
+                               g.get('total'), ex.first_total('cbb', g['game_id'], g.get('total')), info.get('pace'))
             nh = None if g['score'] else gr.lean_hold('cbb', g['game_id'], g['home'], g['away'], g['home'], g['away'], {})
             # the Best spots entry first, so the card's Strategies row can carry its Fair Line Value line too
             sp = ex.spot('CBB', 'cbb.html#games', g['kick'], g['away'], g['home'], margin, mk_t, [],
@@ -868,7 +872,7 @@ def generate_html(power, metrics, days, info):
                                            g['away'], g['home'], sport='cbb')
                 odds_html = oa.sharp_row((info.get('sharp') or {}).get(frozenset((g['home'], g['away']))),
                                          str, info.get('odds_fetched'), theme.k, theme.esc)
-            move = ra_html + odds_html + line_html + move
+            move = ra_html + odds_html + line_html + tcard.details('cbb', g['game_id']) + move
             sched_html = schedule_facts(g, info['results'][0])
             move += sched_html
             facts = ('' if g['score'] else whos_out_row(g, info['who'], info['wire'])) + line_html + odds_html + sched_html
@@ -884,7 +888,7 @@ def generate_html(power, metrics, days, info):
             card = theme.game_card(when, venue,
                                    side(g['away'], a_r, g['away_espn']), side(g['home'], h_r, g['home_espn']),
                                    proj, mkt, g['score'], theme.edge_text(pm, g['market'], g['home'], g['away']),
-                                   move=move, gid=g['game_id'], popup=True, blurb=blurb, facts=facts,
+                                   move=move, gid=g['game_id'], popup=True, blurb=blurb, facts=facts, total=tcard.front('cbb', g['game_id']),
                                    group=f'{group_of.get(g["home"], "MM Non-D1")}|{group_of.get(g["away"], "MM Non-D1")}')
             cards += card
             reasons = info['featured'].get(g['game_id'])
@@ -1171,7 +1175,7 @@ def main():
     except Exception as e:
         print(f'  ! totals model failed: {e}')
         total_fn = None
-    generate_html(power, metrics, days, {'sharp': sharp, 'odds_fetched': odds.get('fetched'), 'total_fn': total_fn, 'val_live': val.live_records('cbb'), 'scale': scale, 'history': hist, 'freshness': freshness, 'who': who, 'wire': wire_data,
+    generate_html(power, metrics, days, {'sharp': sharp, 'odds_fetched': odds.get('fetched'), 'total_fn': total_fn, 'pace': tcard.cbb_pace(box), 'val_live': val.live_records('cbb'), 'scale': scale, 'history': hist, 'freshness': freshness, 'who': who, 'wire': wire_data,
                                          'market_rows': market_rows, 'results': (box, spreads),
                                          'mu_units': units, 'mu_games': mu.cover_log_box(box, sp), 'ranks': ranks,
                                          'featured': {g['game_id']: fx.college_reasons(g['away'], g['home'], ranks, g['market'])
