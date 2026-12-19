@@ -1,6 +1,6 @@
 {
  "sport": "nhl",
- "generated": "2026-12-18T19:20:10-05:00",
+ "generated": "2026-12-19T08:20:30-05:00",
  "teams": {
   "NSH": {
    "checked": "2026-12-18T15:22:27-05:00",
@@ -209,17 +209,17 @@
    "injuries": "Andrei Vasilevskiy, Brandon Hagel, Emil Martinsen Lilleberg, Pontus Holmberg and Conor Geekie are out; Nikita Kucherov is day-to-day."
   },
   "NJ": {
-   "checked": "2026-12-17T15:21:22-05:00",
+   "checked": "2026-12-19T08:20:30-05:00",
    "tonight": {
-    "gid": "20261217_TOR_NJ",
-    "text": "Connor Hellebuyck",
-    "source": "Daily Faceoff starting goalies",
-    "url": "https://www.dailyfaceoff.com/starting-goalies",
-    "date": "2026-12-17"
+    "gid": "20261219_BOS_NJ",
+    "text": "Connor Hellebuyck is expected in goal (unconfirmed). No new absences beyond the long-term injured.",
+    "source": "RotoWire NHL lineups",
+    "url": "https://www.rotowire.com/hockey/nhl-lineups.php",
+    "date": "2026-12-19"
    },
    "watch": [],
-   "goalie": "expected",
-   "goalie_status": "Connor Hellebuyck is expected to start in goal; he was in the crease at the morning skate.",
+   "goalie": "Connor Hellebuyck",
+   "goalie_status": "expected",
    "injuries": "Cody Glass, Brett Pesce and Johnathan Kovacevic are out."
   },
   "NYR": {
@@ -270,18 +270,18 @@
    }
   },
   "BOS": {
-   "checked": "2026-12-17T15:21:22-05:00",
+   "checked": "2026-12-19T08:20:30-05:00",
    "tonight": {
-    "gid": "20261217_STL_BOS",
-    "text": "Jeremy Swayman",
-    "source": "Daily Faceoff starting goalies",
-    "url": "https://www.dailyfaceoff.com/starting-goalies",
-    "date": "2026-12-17"
+    "gid": "20261219_BOS_NJ",
+    "text": "Michael DiPietro is confirmed in goal. Charlie McAvoy is day-to-day and Will Borgen is out.",
+    "source": "RotoWire NHL lineups",
+    "url": "https://www.rotowire.com/hockey/nhl-lineups.php",
+    "date": "2026-12-19"
    },
    "watch": [],
-   "goalie": "confirmed",
-   "goalie_status": "Jeremy Swayman is confirmed to start in goal.",
-   "injuries": "Hampus Lindholm, Nikita Zadorov and Elias Lindholm are out."
+   "goalie": "Michael DiPietro",
+   "goalie_status": "confirmed",
+   "injuries": "Will Borgen, Hampus Lindholm, Elias Lindholm and Nikita Zadorov are out; Charlie McAvoy is day-to-day."
   },
   "CAR": {
    "checked": "2026-12-18T19:20:10-05:00",
@@ -298,32 +298,32 @@
    "injuries": "None reported."
   },
   "CGY": {
-   "checked": "2026-12-17T15:21:22-05:00",
+   "checked": "2026-12-19T08:20:30-05:00",
    "tonight": {
-    "gid": "20261217_CGY_TB",
-    "text": "Dustin Wolf",
-    "source": "Daily Faceoff starting goalies",
-    "url": "https://www.dailyfaceoff.com/starting-goalies",
-    "date": "2026-12-17"
+    "gid": "20261219_CGY_FLA",
+    "text": "Calgary's goalie is not settled: Daily Faceoff lists Devin Cooley, RotoWire lists Dustin Wolf, neither confirmed. Zayne Parekh is out.",
+    "source": "RotoWire NHL lineups / Daily Faceoff",
+    "url": "https://www.rotowire.com/hockey/nhl-lineups.php",
+    "date": "2026-12-19"
    },
    "watch": [],
-   "goalie": "confirmed",
-   "goalie_status": "Dustin Wolf is confirmed to start in goal.",
-   "injuries": "Brennan Othmann and Kevin Bahl are out."
+   "goalie": "Dustin Wolf",
+   "goalie_status": "expected",
+   "injuries": "Zayne Parekh, Kevin Bahl and Brennan Othmann are out."
   },
   "FLA": {
-   "checked": "2026-12-15T14:25:00-05:00",
+   "checked": "2026-12-19T08:20:30-05:00",
    "tonight": {
-    "gid": "20261215_FLA_BOS",
-    "text": "Jacob Markstrom is confirmed to start in goal.",
-    "source": "Daily Faceoff starting goalies",
-    "url": "https://www.dailyfaceoff.com/starting-goalies",
-    "date": "2026-12-15"
+    "gid": "20261219_CGY_FLA",
+    "text": "Jacob Markstrom is expected in goal (unconfirmed). Matthew Tkachuk is day-to-day.",
+    "source": "RotoWire NHL lineups",
+    "url": "https://www.rotowire.com/hockey/nhl-lineups.php",
+    "date": "2026-12-19"
    },
+   "watch": [],
    "goalie": "Jacob Markstrom",
-   "goalie_status": "confirmed",
-   "injuries": "Matthew Tkachuk (upper body) is out; Jonah Gadjovich (neck) is out.",
-   "watch": []
+   "goalie_status": "expected",
+   "injuries": "Jonah Gadjovich is out; Matthew Tkachuk is day-to-day."
   },
   "MIN": {
    "checked": "2026-12-18T15:22:27-05:00",
