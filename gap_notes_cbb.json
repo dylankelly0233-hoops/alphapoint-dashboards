@@ -1,6 +1,6 @@
 {
  "sport": "cbb",
- "generated": "2026-12-19T10:30:00-05:00",
+ "generated": "2026-12-19T11:20:43-05:00",
  "teams": {
   "Dayton": {
    "checked": "2026-12-16T03:20:30-05:00",
@@ -776,7 +776,7 @@
    "watch": []
   },
   "Murray State": {
-   "checked": "2026-12-18T17:16:20-05:00",
+   "checked": "2026-12-19T11:20:43-05:00",
    "watch": []
   },
   "Washington State": {
@@ -922,7 +922,7 @@
      "date": "2026-12-06"
     }
    ],
-   "checked": "2026-12-18T18:23:08-05:00"
+   "checked": "2026-12-19T11:20:43-05:00"
   },
   "UT Arlington": {
    "watch": [],
@@ -938,7 +938,7 @@
   },
   "Virginia Tech": {
    "watch": [],
-   "checked": "2026-12-18T18:23:08-05:00"
+   "checked": "2026-12-19T11:20:43-05:00"
   },
   "Oklahoma State": {
    "watch": [],
@@ -1257,7 +1257,7 @@
      "date": "2026-12-16"
     }
    ],
-   "checked": "2026-12-18T17:16:20-05:00"
+   "checked": "2026-12-19T11:20:43-05:00"
   },
   "UC Riverside": {
    "watch": [],
@@ -4182,11 +4182,11 @@
    }
   },
   "401922516": {
-   "checked": "2026-12-18T17:16:20-05:00",
+   "checked": "2026-12-19T11:20:43-05:00",
    "verdict": "partly",
-   "basis": "reported",
+   "basis": "unclear",
    "why": "Indiana State's leading scorer Karmani Gregory missed the last game and is day-to-day, which could explain part of the difference. Part of it is still unexplained.",
-   "story": "Indiana State guard Karmani Gregory, the Sycamores' leading scorer, sat out the loss at UIC and is being evaluated day to day, so his status for Saturday is unclear. Murray State has won its last three by wide margins, which lifted our rating of the Racers. Neither team has other absences reported.",
+   "story": "Indiana State guard Karmani Gregory, the Sycamores' leading scorer, sat out the loss at UIC and was day to day after that game, and we found no newer status for Saturday. Murray State has won its last three by wide margins, which lifted our rating of the Racers. Neither team has other absences reported.",
    "numbers": {
     "injury_pts": {
      "Indiana State": 2.6
@@ -4207,7 +4207,8 @@
      "url": "https://sports.yahoo.com/mens-college-basketball/articles/sycamores-fall-79-64-mvc-045900149.html",
      "date": "2026-12-16"
     }
-   ]
+   ],
+   "update": null
   },
   "401920803": {
    "checked": "2026-12-18T17:16:20-05:00",
@@ -4423,6 +4424,31 @@
    "swings": {
     "Texas Southern": "Our line on Texas Southern fell after three road losses, the latest 55-72 at Minnesota; no new injuries were reported (iHeart Radio, Dec. 19)."
    }
+  },
+  "401920407": {
+   "checked": "2026-12-19T11:20:43-05:00",
+   "verdict": "unexplained",
+   "basis": "unclear",
+   "why": "We found no news that explains why the market likes Virginia Tech more than we do.",
+   "story": "UCF forward Isaiah Malone is out for the season with a torn ACL, and Churchill Abass has a bigger frontcourt role. We found no injury report for Virginia Tech or newer UCF news before tip-off.",
+   "numbers": {
+    "gap_left": 4.0
+   },
+   "sources": [
+    {
+     "source": "Southern Sports Today",
+     "url": "https://www.southernsportstoday.com/2026/12/06/churchill-abass-stepping-up-for-ucf-with-american-up-next/",
+     "date": "2026-12-06"
+    }
+   ],
+   "reasons": [
+    {
+     "text": "UCF forward Isaiah Malone is out for the season with a torn ACL; his absence is already several games old.",
+     "source": "Southern Sports Today",
+     "url": "https://www.southernsportstoday.com/2026/12/06/churchill-abass-stepping-up-for-ucf-with-american-up-next/",
+     "date": "2026-12-06"
+    }
+   ]
   }
  }
 }
