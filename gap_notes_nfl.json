@@ -1,6 +1,6 @@
 {
  "sport": "nfl",
- "generated": "2026-12-19T13:22:49-05:00",
+ "generated": "2026-12-19T18:09:04-05:00",
  "teams": {
   "JAX": {
    "checked": "2026-12-18T17:37:49-05:00",
@@ -67,7 +67,7 @@
    ]
   },
   "NYG": {
-   "checked": "2026-12-18T10:37:18-05:00",
+   "checked": "2026-12-19T18:09:04-05:00",
    "watch": [
     {
      "direction": "too_high",
@@ -132,7 +132,7 @@
    ]
   },
   "CLE": {
-   "checked": "2026-12-18T10:37:18-05:00",
+   "checked": "2026-12-19T18:09:04-05:00",
    "watch": [
     {
      "direction": "too_high",
@@ -526,24 +526,39 @@
    }
   },
   "2026_15_CLE_NYG": {
-   "checked": "2026-12-16T17:37:29-05:00",
+   "checked": "2026-12-19T18:09:04-05:00",
    "swings": {
-    "NYG": "Nothing found: the market moved on the Giants without a clear reason."
+    "NYG": "Our Giants rating fell 1.0 point after their last loss, while Giants receiver Darnell Mooney and guard Francis Mauigoa are out and center Bryan Hudson is on injured reserve; the market still favors New York (NJ.com, Dec. 18)."
    },
-   "verdict": "unexplained",
-   "why": "Browns quarterback Deshaun Watson is on injured reserve and Shedeur Sanders starts, but that does not explain the market's number. The difference is still unexplained.",
-   "story": "Browns quarterback Deshaun Watson is on injured reserve, so Shedeur Sanders starts. That hurts Cleveland. Nothing found explains why the market favors the Giants by three.",
-   "basis": "official",
+   "verdict": "explained",
+   "why": "Browns quarterback Deshaun Watson is on injured reserve, so backup Shedeur Sanders starts, which makes Cleveland weaker than our ratings show.",
+   "story": "Browns quarterback Deshaun Watson is on injured reserve, so Shedeur Sanders starts again, which hurts Cleveland. Giants wide receiver Darnell Mooney (knee) and right guard Francis Mauigoa (shoulder) are out, and center Bryan Hudson is on injured reserve, which hurts New York. Check the final inactives before kickoff.",
+   "basis": "reported",
    "numbers": {
-    "gap_left": 2.8
+    "injury_pts": {
+     "Cleveland Browns": 2.5
+    },
+    "gap_left": 0
    },
    "sources": [
     {
-     "source": "NFL injury report",
-     "url": "https://www.nfl.com/injuries/",
-     "date": "2026-12-16"
+     "source": "NJ.com via Yahoo Sports",
+     "url": "https://sports.yahoo.com/nfl/articles/browns-giants-injury-report-final-211754350.html",
+     "date": "2026-12-18"
     }
-   ]
+   ],
+   "reasons": [
+    {
+     "text": "Browns quarterback Deshaun Watson is on injured reserve and Shedeur Sanders starts, so Cleveland is weaker than its past results with Watson suggest.",
+     "source": "NJ.com via Yahoo Sports",
+     "url": "https://sports.yahoo.com/nfl/articles/browns-giants-injury-report-final-211754350.html",
+     "date": "2026-12-18"
+    }
+   ],
+   "update": {
+    "text": "Giants receiver Darnell Mooney and guard Francis Mauigoa were ruled out on Friday.",
+    "at": "2026-12-19T18:09:04-05:00"
+   }
   },
   "2026_15_CHI_BUF": {
    "checked": "2026-12-19T13:22:49-05:00",

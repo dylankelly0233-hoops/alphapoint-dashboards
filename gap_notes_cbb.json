@@ -1,6 +1,6 @@
 {
  "sport": "cbb",
- "generated": "2026-12-19T17:30:00-05:00",
+ "generated": "2026-12-19T18:09:04-05:00",
  "teams": {
   "Dayton": {
    "checked": "2026-12-19T15:18:24-05:00",
@@ -40,7 +40,7 @@
      "date": "2026-12-15"
     }
    ],
-   "checked": "2026-12-16T18:20:06-05:00"
+   "checked": "2026-12-19T18:09:04-05:00"
   },
   "North Carolina": {
    "checked": "2026-12-19T13:22:49-05:00",
@@ -308,7 +308,7 @@
    "checked": "2026-11-24T15:50:00-05:00"
   },
   "Wyoming": {
-   "checked": "2026-12-11T18:05:34-05:00",
+   "checked": "2026-12-19T18:09:04-05:00",
    "watch": []
   },
   "Oklahoma": {
@@ -392,7 +392,7 @@
   },
   "Arizona State": {
    "watch": [],
-   "checked": "2026-12-14T20:05:46-05:00"
+   "checked": "2026-12-19T18:09:04-05:00"
   },
   "Baylor": {
    "watch": [],
@@ -536,7 +536,7 @@
      "date": "2026-12-04"
     }
    ],
-   "checked": "2026-12-12T14:21:17-05:00"
+   "checked": "2026-12-19T18:09:04-05:00"
   },
   "Penn State": {
    "checked": "2026-12-19T16:46:22-05:00",
@@ -719,7 +719,7 @@
    "checked": "2026-12-18T18:23:08-05:00"
   },
   "Portland": {
-   "checked": "2026-12-16T19:20:32-05:00",
+   "checked": "2026-12-19T18:09:04-05:00",
    "watch": [
     {
      "direction": "too_high",
@@ -799,7 +799,7 @@
      "date": "2026-12-14"
     }
    ],
-   "checked": "2026-12-18T18:23:08-05:00"
+   "checked": "2026-12-19T18:09:04-05:00"
   },
   "Syracuse": {
    "checked": "2026-12-19T16:46:22-05:00",
@@ -951,7 +951,7 @@
   },
   "Oklahoma State": {
    "watch": [],
-   "checked": "2026-12-12T13:21:06-05:00"
+   "checked": "2026-12-19T18:09:04-05:00"
   },
   "Texas State": {
    "checked": "2026-12-19T13:22:49-05:00",
@@ -1105,7 +1105,7 @@
   },
   "San Diego": {
    "watch": [],
-   "checked": "2026-12-08T17:21:41-05:00"
+   "checked": "2026-12-19T18:09:04-05:00"
   },
   "San José State": {
    "watch": [],
@@ -1113,7 +1113,7 @@
   },
   "Seattle U": {
    "watch": [],
-   "checked": "2026-12-18T18:23:08-05:00"
+   "checked": "2026-12-19T18:09:04-05:00"
   },
   "Southern Miss": {
    "watch": [],
@@ -1347,6 +1347,10 @@
   "Kennesaw State": {
    "checked": "2026-12-19T13:22:49-05:00",
    "watch": []
+  },
+  "Portland State": {
+   "watch": [],
+   "checked": "2026-12-19T18:09:04-05:00"
   }
  },
  "games": {
@@ -4265,7 +4269,7 @@
    "returning": []
   },
   "401917579": {
-   "checked": "2026-12-18T18:23:08-05:00",
+   "checked": "2026-12-19T18:09:04-05:00",
    "verdict": "partly",
    "why": "Washington State has a forward questionable and a guard hurt, and Seattle U has been winning, but these do not clearly explain the market's pick of Seattle U.",
    "story": "Washington State forward Dominik Robinson is listed questionable and guard Sebastian Akins played only five minutes at UNLV with an ankle injury, which hurts Washington State. Seattle U has won three straight, though several regulars missed those games.",
@@ -4538,6 +4542,24 @@
    "checked": "2026-12-19T17:30:00-05:00",
    "story": "NC State is missing center Kyle Evans (rib injury, out per coach Justin Gainey), which our number already counts; Ole Miss gets Roman Siulepa back after two missed games.",
    "basis": "reported"
+  },
+  "401917580": {
+   "checked": "2026-12-19T18:09:04-05:00"
+  },
+  "401920433": {
+   "checked": "2026-12-19T18:09:04-05:00",
+   "story": "UConn center Na'jai Hines hurt his ankle Tuesday and is a game-time decision, which would hurt UConn. Virginia guard Chance Mallory is expected to play after missing the last game, which helps Virginia.",
+   "basis": "reported",
+   "swings": {
+    "UConn": "UConn center Na'jai Hines left the Delaware State game with an ankle injury and is a game-time decision; our rating doesn't see that (AP, Dec. 16)."
+   },
+   "sources": [
+    {
+     "source": "AP via WFSB",
+     "url": "https://www.wfsb.com/2026/12/16/no-16-uconn-has-another-injury-concern-after-center-najai-hines-hurts-his-ankle/",
+     "date": "2026-12-16"
+    }
+   ]
   }
  }
 }

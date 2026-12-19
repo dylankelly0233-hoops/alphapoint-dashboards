@@ -1,6 +1,6 @@
 {
  "sport": "cfb",
- "generated": "2026-12-19T16:25:00-05:00",
+ "generated": "2026-12-19T18:09:04-05:00",
  "teams": {
   "San José State": {
    "checked": "2026-11-26T09:42:42-05:00",
@@ -91,7 +91,7 @@
    "watch": []
   },
   "Texas Tech": {
-   "checked": "2026-12-19T09:33:51-05:00",
+   "checked": "2026-12-19T18:09:04-05:00",
    "watch": [
     {
      "direction": "unclear",
@@ -155,15 +155,15 @@
    "watch": []
   },
   "Central Michigan": {
-   "checked": "2026-12-09T07:20:40-05:00",
+   "checked": "2026-12-19T18:09:04-05:00",
    "watch": [
     {
      "direction": "too_high",
-     "since": "2026-10-24",
-     "text": "Starting QB Angel Flores (concussion, then ankle surgery) is out for the rest of 2026 after being hurt in the Oct. 24 game; Jadyn Glasser starts. Our rating still carries Flores' starts.",
-     "source": "Rotowire",
-     "url": "https://web9.rotowire.com/cfootball/player/angel-flores-44530",
-     "date": "2026-10-27"
+     "since": "2026-12-19",
+     "text": "Central Michigan's starting quarterback Angel Flores is out for the year, and backup Marcus Beamon is expected to start the bowl; receiver Ryan Coleman-Williams and cornerback Zabien Brown are skipping the game.",
+     "source": "Rotowire / Action Network",
+     "url": "https://www.rotowire.com/cfootball/headlines/marcus-beamon-news-will-start-bowl-game-243051",
+     "date": "2026-12-19"
     }
    ],
    "verified_numbers": []
@@ -440,7 +440,7 @@
    "watch": []
   },
   "Miami": {
-   "checked": "2026-12-19T09:33:51-05:00",
+   "checked": "2026-12-19T18:09:04-05:00",
    "watch": [
     {
      "direction": "too_low",
@@ -1451,7 +1451,7 @@
    "watch": []
   },
   "Marshall": {
-   "checked": "2026-11-25T09:44:43-05:00",
+   "checked": "2026-12-19T18:09:04-05:00",
    "watch": []
   },
   "Rice": {
@@ -3332,13 +3332,18 @@
    }
   },
   "401874298": {
-   "checked": "2026-12-19T09:33:51-05:00",
+   "checked": "2026-12-19T18:09:04-05:00",
    "story": "Texas Tech quarterback Thomas Castellanos can play: a Texas appeals court on Friday denied the NCAA's emergency request to stop the restraining order, which helps Texas Tech. The order lasts 14 days. Miami tight end Luka Gilbert is probable, which helps Miami, and wide receiver Joshua Moore is out.",
    "basis": "reported",
    "sources": [
     {
      "source": "ESPN",
      "url": "https://www.espn.com/college-football/story/_/id/50819983/ncaa-files-emergency-request-keep-castellanos-playing",
+     "date": "2026-12-18"
+    },
+    {
+     "source": "KCBD",
+     "url": "https://www.kcbd.com/2026/12/18/ncaa-asks-appeals-court-stop-order-that-granted-castellanos-eligibility/",
      "date": "2026-12-18"
     }
    ],
@@ -3734,6 +3739,36 @@
     "Illinois": "Illinois lost quarterback Katin Houser, two defensive backs and two receivers to injuries and opt-outs announced around Dec. 9, which the market has priced and our rating has not.",
     "North Carolina": "The market raised North Carolina after Illinois's opt-outs were announced; no North Carolina opt-outs are listed (Sports Betting Dime, Dec. 19)."
    }
+  },
+  "401874420": {
+   "checked": "2026-12-19T18:09:04-05:00",
+   "verdict": "partly",
+   "why": "Central Michigan's starting quarterback Angel Flores is out for the year and two other Chippewas are skipping the bowl, which hurts them. Part of the difference is still unexplained.",
+   "story": "Central Michigan quarterback Angel Flores is out for the year, so Marcus Beamon is expected to start, which hurts the Chippewas. Receiver Ryan Coleman-Williams and cornerback Zabien Brown are skipping the bowl. Marshall's coach expects its core players to take part.",
+   "basis": "reported",
+   "numbers": {
+    "gap_left": 3.0
+   },
+   "sources": [
+    {
+     "source": "Rotowire",
+     "url": "https://www.rotowire.com/cfootball/headlines/marcus-beamon-news-will-start-bowl-game-243051",
+     "date": "2026-12-19"
+    },
+    {
+     "source": "Action Network bowl tracker",
+     "url": "https://www.actionnetwork.com/ncaaf/2026-college-football-bowl-news-tracker-opt-outs-transfer-portal-injuries-coaching-changes-updates",
+     "date": "2026-12-19"
+    }
+   ],
+   "reasons": [
+    {
+     "text": "Central Michigan quarterback Angel Flores is out for the year and Marcus Beamon is expected to start the 68 Ventures Bowl.",
+     "source": "Rotowire",
+     "url": "https://www.rotowire.com/cfootball/headlines/marcus-beamon-news-will-start-bowl-game-243051",
+     "date": "2026-12-19"
+    }
+   ]
   }
  }
 }
