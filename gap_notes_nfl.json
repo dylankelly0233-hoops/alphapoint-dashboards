@@ -1,6 +1,6 @@
 {
  "sport": "nfl",
- "generated": "2026-12-19T10:30:00-05:00",
+ "generated": "2026-12-19T10:37:26-05:00",
  "teams": {
   "JAX": {
    "checked": "2026-12-18T17:37:49-05:00",
@@ -41,7 +41,7 @@
    ]
   },
   "NE": {
-   "checked": "2026-12-18T17:37:49-05:00",
+   "checked": "2026-12-19T10:37:26-05:00",
    "watch": [
     {
      "direction": "too_high",
@@ -266,7 +266,7 @@
      "date": "2026-12-17"
     }
    ],
-   "checked": "2026-12-18T10:37:18-05:00"
+   "checked": "2026-12-19T10:37:26-05:00"
   },
   "CAR": {
    "watch": [
@@ -293,11 +293,15 @@
      "date": "2026-12-17"
     }
    ]
+  },
+  "MIA": {
+   "watch": [],
+   "checked": "2026-12-19T10:37:26-05:00"
   }
  },
  "games": {
   "2026_15_NE_KC": {
-   "checked": "2026-12-18T17:37:49-05:00",
+   "checked": "2026-12-19T10:37:26-05:00",
    "verdict": "partly",
    "why": "Patriots quarterback Tommy DeVito is limited with a chest injury, and Chiefs star Patrick Mahomes practiced fully. Part of the difference is still unexplained.",
    "story": "Chiefs quarterback Patrick Mahomes practiced fully Thursday and Friday with a knee and hamstring issue. Patriots quarterback Drake Maye (fibula) did not practice either day, and backup Tommy DeVito (chest) was limited both days. No game statuses are posted yet for Monday, so check them before kickoff.",
@@ -382,7 +386,7 @@
    }
   },
   "2026_15_BAL_PIT": {
-   "checked": "2026-12-18T17:37:49-05:00",
+   "checked": "2026-12-19T10:37:26-05:00",
    "verdict": "partly",
    "why": "Steelers quarterback Mason Rudolph starts after Aaron Rodgers left, and the Ravens play with Jacoby Brissett while Lamar Jackson is injured. Part of the difference is still unexplained.",
    "story": "Steelers coach Mike McCarthy says Mason Rudolph starts. Steelers cornerback Sean Murphy-Bunting is out, and pass rusher Jack Sawyer is out. Ravens quarterback Lamar Jackson (thumb) is on injured reserve, so Jacoby Brissett starts. Ravens cornerbacks Nate Wiggins and Keyon Martin and pass rusher Trey Hendrickson are out.",
@@ -395,18 +399,26 @@
      "source": "Steelers injury report",
      "url": "https://www.steelers.com/team/injury-report/week/REG-15",
      "date": "2026-12-18"
+    },
+    {
+     "source": "Steelers injury report",
+     "url": "https://www.steelers.com/team/injury-report/week/REG-15",
+     "date": "2026-12-18"
     }
    ],
    "update": {
     "text": "Ravens ruled out cornerbacks Nate Wiggins and Keyon Martin and pass rusher Trey Hendrickson.",
     "at": "2026-12-18T17:37:49-05:00"
+   },
+   "total": {
+    "why": "Wind around 14 mph with stronger gusts is forecast outdoors, and both teams start backup quarterbacks (Jacoby Brissett, Mason Rudolph). That points to less scoring than we project."
    }
   },
   "2026_15_MIA_GB": {
-   "checked": "2026-12-18T17:37:49-05:00",
+   "checked": "2026-12-19T10:37:26-05:00",
    "verdict": "partly",
    "why": "Packers tight end Tucker Kraft is out for the season, but Green Bay is still a big favorite. Part of the difference is still unexplained.",
-   "story": "Packers tight end Tucker Kraft (torn MCL) is on injured reserve for the season. Packers defensive linemen Karl Brooks and Warren Brinson, pass rusher Collin Oliver and cornerback Brandon Cisse are out; Micah Parsons (knee) is limited. Dolphins safety Dante Trader Jr. is doubtful, and Miami starts Kyle McCord at quarterback.",
+   "story": "Packers tight end Tucker Kraft (torn MCL) is on injured reserve for the season. Packers defensive linemen Karl Brooks and Warren Brinson, pass rusher Collin Oliver and cornerback Brandon Cisse are out. Dolphins quarterback Malik Willis (groin) is back from injured reserve and questionable (may or may not play); Kyle McCord starts if he cannot.",
    "basis": "official",
    "numbers": {
     "gap_left": 3.0
@@ -416,11 +428,16 @@
      "source": "Packers injury report",
      "url": "https://www.packers.com/team/injury-report/week/REG-15",
      "date": "2026-12-18"
+    },
+    {
+     "source": "Packers.com",
+     "url": "https://www.packers.com/news/packers-list-three-questionable-rule-out-four-vs-dolphins-week-15-injury-report",
+     "date": "2026-12-19"
     }
    ],
    "update": {
-    "text": "Packers ruled out four defenders for Sunday, including pass rusher Collin Oliver.",
-    "at": "2026-12-18T17:37:49-05:00"
+    "text": "Dolphins quarterback Malik Willis is questionable and may return from injured reserve; Kyle McCord is the backup.",
+    "at": "2026-12-19T10:37:26-05:00"
    }
   },
   "2026_15_IND_TEN": {
@@ -448,7 +465,7 @@
    }
   },
   "2026_15_NYJ_ARI": {
-   "checked": "2026-12-18T17:37:49-05:00",
+   "checked": "2026-12-19T10:37:26-05:00",
    "verdict": "partly",
    "why": "Cardinals quarterback Kedon Slovis is the named starter over Carson Beck, a backup-level quarterback change. Part of the difference is still unexplained.",
    "story": "Cardinals coach Mike LaFleur named Kedon Slovis the starting quarterback for Sunday. Backup Carson Beck (back) is limited and questionable, and running back Jeremiyah Love (ankle) is questionable (may or may not play). That hurts Arizona. Jets tackle Max Mitchell (concussion) is also questionable.",
@@ -461,6 +478,11 @@
      "source": "Cardinals injury report",
      "url": "https://www.azcardinals.com/team/injury-report/week/REG-15",
      "date": "2026-12-18"
+    },
+    {
+     "source": "Cardinals injury report",
+     "url": "https://www.azcardinals.com/team/injury-report/week/REG-15",
+     "date": "2026-12-18"
     }
    ],
    "update": {
@@ -469,10 +491,13 @@
    },
    "swings": {
     "NYJ": "Nothing changed for the Jets: quarterback Geno Smith is healthy and no starter is out (Jets injury report, Dec. 16). The shift comes from the Cardinals starting backup quarterback Kedon Slovis, which helps the Jets."
+   },
+   "total": {
+    "why": "The Cardinals start Kedon Slovis, a new starting quarterback, so our total is built on games with a different offense. That points to less scoring than we project."
    }
   },
   "2026_15_DET_MIN": {
-   "checked": "2026-12-18T17:37:49-05:00",
+   "checked": "2026-12-19T10:37:26-05:00",
    "verdict": "partly",
    "why": "Lions offensive linemen are out, including tackle Devin Cochran for the season, and Vikings pass rusher Andrew Van Ginkel is out. Part of the difference is still unexplained.",
    "story": "Lions tackles Penei Sewell and Cade Mays are on injured reserve, and tackles Devin Cochran and Blake Miller, lineman Giovanni Manu and running back Isiah Pacheco are out Sunday. That hurts Detroit. Running back Jahmyr Gibbs (ankle) is limited. Vikings pass rusher Andrew Van Ginkel is on injured reserve, and tight end T.J. Hockenson is questionable.",
@@ -485,11 +510,19 @@
      "source": "Vikings injury report",
      "url": "https://www.vikings.com/team/injury-report/week/REG-15",
      "date": "2026-12-18"
+    },
+    {
+     "source": "Vikings injury report",
+     "url": "https://www.vikings.com/team/injury-report/week/REG-15",
+     "date": "2026-12-18"
     }
    ],
    "update": {
     "text": "Lions ruled out Devin Cochran, Blake Miller, Giovanni Manu and Isiah Pacheco.",
     "at": "2026-12-18T17:37:49-05:00"
+   },
+   "total": {
+    "why": "The Lions are missing tackles Devin Cochran and Blake Miller, which points to less scoring, not more. That makes the difference harder to explain."
    }
   },
   "2026_15_CLE_NYG": {
@@ -525,10 +558,24 @@
    }
   },
   "2026_16_NE_NYJ": {
-   "checked": "2026-12-16T10:37:14-05:00",
+   "checked": "2026-12-19T10:37:26-05:00",
    "swings": {
     "NYJ": "Nothing found: the market moved on the Jets without a clear reason."
-   }
+   },
+   "verdict": "partly",
+   "basis": "unclear",
+   "why": "Patriots quarterback Drake Maye is out with a broken leg, so Tommy DeVito has started, and the Jets are favored. Part of the difference is still unexplained.",
+   "story": "Patriots quarterback Drake Maye (fibula) is still out, and backup Tommy DeVito (chest) has started the last three games. Jets quarterback Geno Smith has started all of his team's last eight games. Whether DeVito is healthy for next week is not known yet.",
+   "numbers": {
+    "gap_left": 3.0
+   },
+   "sources": [
+    {
+     "source": "Patriots injury report",
+     "url": "https://www.patriots.com/team/injury-report/week/REG-15",
+     "date": "2026-12-18"
+    }
+   ]
   },
   "2026_16_TB_ATL": {
    "checked": "2026-12-16T10:37:14-05:00",
@@ -537,16 +584,19 @@
    }
   },
   "2026_16_TEN_LV": {
-   "checked": "2026-12-16T10:37:14-05:00",
+   "checked": "2026-12-19T10:37:26-05:00",
    "swings": {
     "TEN": "Nothing found: the market moved on the Titans without a clear reason.",
     "LV": "Nothing found: the market moved on the Raiders without a clear reason."
+   },
+   "total": {
+    "why": "We found no news a week out that explains the difference; lineups and weather are not set yet."
    }
   },
   "2026_15_CIN_CAR": {
    "story": "Bengals quarterback Joe Burrow (ribs) was limited Thursday, and Joe Flacco would start if he cannot play. The Panthers fired defensive coordinator Ejiro Evero on October 30, and Todd Wash has run the defense since.",
    "basis": "team",
-   "checked": "2026-12-18T10:37:18-05:00"
+   "checked": "2026-12-19T10:37:26-05:00"
   },
   "2026_16_CIN_IND": {
    "verdict": "partly",
@@ -675,6 +725,30 @@
      "date": "2026-12-18"
     }
    ]
+  },
+  "2026_15_DEN_LV": {
+   "total": {
+    "why": "We found no news that explains why the market expects less scoring in this indoor game."
+   },
+   "checked": "2026-12-19T10:37:26-05:00"
+  },
+  "2026_16_WAS_MIN": {
+   "total": {
+    "why": "We found no news a week out that explains the difference; lineups and weather are not set yet."
+   },
+   "checked": "2026-12-19T10:37:26-05:00"
+  },
+  "2026_16_ARI_NO": {
+   "total": {
+    "why": "We found no news a week out that explains the difference; lineups and weather are not set yet."
+   },
+   "checked": "2026-12-19T10:37:26-05:00"
+  },
+  "2026_16_CAR_PIT": {
+   "total": {
+    "why": "We found no news a week out that explains the difference; lineups and weather are not set yet."
+   },
+   "checked": "2026-12-19T10:37:26-05:00"
   }
  }
 }

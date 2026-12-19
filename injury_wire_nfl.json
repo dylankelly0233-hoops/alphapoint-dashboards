@@ -1,7 +1,7 @@
 {
  "sport": "nfl",
  "week": 15,
- "generated": "2026-12-18T17:37:49-05:00",
+ "generated": "2026-12-19T10:37:26-05:00",
  "movers": [
   {
    "team": "JAX",
@@ -31,21 +31,21 @@
    "qb_status": "uncertain"
   },
   {
-   "team": "ARI",
-   "tag": "QB",
-   "text": "Cardinals named Kedon Slovis the starting quarterback; Carson Beck (back) is limited and questionable as the backup. Running back Jeremiyah Love (ankle) is questionable.",
-   "source": "Cardinals injury report",
-   "url": "https://www.azcardinals.com/team/injury-report/week/REG-15",
-   "date": "2026-12-18",
-   "qb_status": "new_starter"
-  },
-  {
    "team": "NO",
    "tag": "QB",
    "text": "Saints quarterback Tyler Shough (right shoulder) did not practice Wednesday or Thursday; Spencer Rattler has started the last two games.",
    "source": "Buccaneers/Saints injury report",
    "url": "https://www.buccaneers.com/team/injury-report/week/REG-15",
    "date": "2026-12-18",
+   "qb_status": "uncertain"
+  },
+  {
+   "team": "MIA",
+   "tag": "QB",
+   "text": "Dolphins quarterback Malik Willis (groin) returned from injured reserve and is questionable for Sunday; Kyle McCord starts if he cannot play.",
+   "source": "Packers.com",
+   "url": "https://www.packers.com/news/packers-list-three-questionable-rule-out-four-vs-dolphins-week-15-injury-report",
+   "date": "2026-12-19",
    "qb_status": "uncertain"
   }
  ],
@@ -290,6 +290,17 @@
     "source": "Buccaneers/Saints injury report",
     "url": "https://www.buccaneers.com/team/injury-report/week/REG-15",
     "date": "2026-12-18",
+    "qb_status": "uncertain"
+   }
+  ],
+  "MIA": [
+   {
+    "team": "MIA",
+    "tag": "QB",
+    "text": "Dolphins quarterback Malik Willis (groin) returned from injured reserve and is questionable for Sunday; Kyle McCord starts if he cannot play.",
+    "source": "Packers.com",
+    "url": "https://www.packers.com/news/packers-list-three-questionable-rule-out-four-vs-dolphins-week-15-injury-report",
+    "date": "2026-12-19",
     "qb_status": "uncertain"
    }
   ]
