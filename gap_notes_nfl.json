@@ -1,6 +1,6 @@
 {
  "sport": "nfl",
- "generated": "2026-12-18T17:37:49-05:00",
+ "generated": "2026-12-19T06:25:00-05:00",
  "teams": {
   "JAX": {
    "checked": "2026-12-18T17:37:49-05:00",
@@ -119,8 +119,17 @@
    ]
   },
   "SEA": {
-   "checked": "2026-12-16T17:37:29-05:00",
-   "watch": []
+   "checked": "2026-12-19T06:25:00-05:00",
+   "watch": [
+    {
+     "direction": "too_high",
+     "since": "2026-12-17",
+     "text": "Seahawks pass rusher DeMarcus Lawrence (shoulder), safety Ty Okada and cornerback Nehemiah Pritchett are out at Philadelphia, so Seattle is weaker than usual; running back Zach Charbonnet is questionable.",
+     "source": "Seahawks injury report",
+     "url": "https://seahawks.com/news/week-15-injury-report-seahawks-at-eagles",
+     "date": "2026-12-17"
+    }
+   ]
   },
   "CLE": {
    "checked": "2026-12-18T10:37:18-05:00",
@@ -136,8 +145,17 @@
    ]
   },
   "PHI": {
-   "checked": "2026-12-16T17:37:29-05:00",
-   "watch": []
+   "checked": "2026-12-19T06:25:00-05:00",
+   "watch": [
+    {
+     "direction": "too_high",
+     "since": "2026-12-17",
+     "text": "Eagles tight end Dallas Goedert (shoulder) and cornerback Woolen (quad) are both out against the Seahawks, so Philadelphia is weaker than usual.",
+     "source": "Seahawks injury report (both teams)",
+     "url": "https://seahawks.com/news/week-15-injury-report-seahawks-at-eagles",
+     "date": "2026-12-17"
+    }
+   ]
   },
   "GB": {
    "checked": "2026-12-18T10:37:18-05:00",
@@ -161,8 +179,17 @@
    ]
   },
   "CHI": {
-   "checked": "2026-12-16T17:37:29-05:00",
-   "watch": []
+   "checked": "2026-12-19T06:25:00-05:00",
+   "watch": [
+    {
+     "direction": "too_high",
+     "since": "2026-12-17",
+     "text": "Bears tight end Colston Loveland (knee) is out against the Bills, so Chicago's passing game is a bit weaker than usual; running back D'Andre Swift returns after practicing fully.",
+     "source": "Bears injury update",
+     "url": "https://www.chicagobears.com/news/injury-update-4-players-out-for-saturday-night-s-game-in-buffalo",
+     "date": "2026-12-17"
+    }
+   ]
   },
   "PIT": {
    "checked": "2026-12-18T10:37:18-05:00",
@@ -253,6 +280,19 @@
     }
    ],
    "checked": "2026-12-18T10:37:18-05:00"
+  },
+  "BUF": {
+   "checked": "2026-12-19T06:25:00-05:00",
+   "watch": [
+    {
+     "direction": "too_high",
+     "since": "2026-12-13",
+     "text": "Bills pass rusher Greg Rousseau (knee) is questionable after missing last week, and tight end Keleki Latu (thumb) is out, so Buffalo may be slightly weaker than usual.",
+     "source": "Bills injury report",
+     "url": "https://www.buffalobills.com/news/buffalo-bills-injury-report-vs-bears-week-15",
+     "date": "2026-12-17"
+    }
+   ]
   }
  },
  "games": {
