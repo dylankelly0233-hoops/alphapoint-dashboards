@@ -1,6 +1,6 @@
 {
  "sport": "cfb",
- "generated": "2026-12-19T15:18:24-05:00",
+ "generated": "2026-12-19T16:25:00-05:00",
  "teams": {
   "San José State": {
    "checked": "2026-11-26T09:42:42-05:00",
@@ -381,8 +381,25 @@
    ]
   },
   "Illinois": {
-   "checked": "2026-11-26T09:41:56-05:00",
-   "watch": []
+   "checked": "2026-12-19T16:25:00-05:00",
+   "watch": [
+    {
+     "direction": "too_high",
+     "since": "2026-11-28",
+     "text": "Illinois quarterback Katin Houser (hand) is out for the Duke's Mayo Bowl, and defensive backs Matthew Bailey and Xavier Scott are sitting out. Our rating comes from games with Houser and Bailey on the field.",
+     "source": "The Daily Illini",
+     "url": "https://dailyillini.com/sports-stories/mens-sports/football/2026/12/09/houser-bailey-scott-out-mayo-bowl/",
+     "date": "2026-12-09"
+    },
+    {
+     "direction": "too_high",
+     "since": "2026-11-13",
+     "text": "Illinois receiver Hudson Clement is out for the season (shoulder), and receiver Collin Dixon has opted out for the NFL Draft. Tight end Kaden Feagin is out after surgery.",
+     "source": "Sports Betting Dime bowl tracker",
+     "url": "https://www.sportsbettingdime.com/news/college-football/2026-bowl-opt-out-tracker-players-injuries/",
+     "date": "2026-12-19"
+    }
+   ]
   },
   "Iowa": {
    "checked": "2026-12-19T10:30:00-05:00",
@@ -1128,15 +1145,15 @@
    ]
   },
   "North Carolina": {
-   "checked": "2026-11-26T09:41:56-05:00",
+   "checked": "2026-12-19T16:25:00-05:00",
    "watch": [
     {
      "direction": "unclear",
      "since": "2026-11-14",
-     "text": "QB Billy Edwards Jr. (hurt Nov. 14 vs Louisville) sat out the loss at Virginia and is off Wednesday's ACC availability report; no starter named between him and Travis Burgess.",
-     "source": "Tar Heel Times",
-     "url": "https://www.tarheeltimes.com/article170114.aspx",
-     "date": "2026-11-25"
+     "text": "North Carolina quarterback Billy Edwards Jr. was hurt on Nov. 14 and one bowl preview rules him out, so Travis Burgess is expected to start. No opt-outs or injuries are listed for the Tar Heels.",
+     "source": "Sports Betting Dime bowl tracker",
+     "url": "https://www.sportsbettingdime.com/news/college-football/2026-bowl-opt-out-tracker-players-injuries/",
+     "date": "2026-12-19"
     }
    ]
   },
@@ -3672,6 +3689,50 @@
    ],
    "total": {
     "why": "Our total leans on James Madison's high-scoring games, and players on both teams are skipping the bowl, so it may be too high. Forecast gusts of about 20 mph at Fenway Park point the same way."
+   }
+  },
+  "401874419": {
+   "checked": "2026-12-19T16:25:00-05:00",
+   "verdict": "partly",
+   "why": "Illinois quarterback Katin Houser is out, plus two starting defensive backs and two receivers, which hurts Illinois. Part of the difference is still unexplained.",
+   "story": "Illinois quarterback Katin Houser is out with a hand injury, so freshman Dane Eisenmenger or sophomore Carson Boyd will play, which hurts Illinois. Defensive backs Matthew Bailey and Xavier Scott are sitting out, and receivers Hudson Clement and Collin Dixon are also gone. North Carolina lists no opt-outs, but its quarterback, Billy Edwards Jr. or Travis Burgess, is not settled.",
+   "basis": "reported",
+   "update": {
+    "text": "Illinois quarterback Katin Houser and two defensive backs are confirmed out for the bowl.",
+    "at": "2026-12-19T16:25:00-05:00"
+   },
+   "numbers": {
+    "gap_left": 2.0
+   },
+   "sources": [
+    {
+     "source": "The Daily Illini",
+     "url": "https://dailyillini.com/sports-stories/mens-sports/football/2026/12/09/houser-bailey-scott-out-mayo-bowl/",
+     "date": "2026-12-09"
+    },
+    {
+     "source": "Sports Betting Dime bowl tracker",
+     "url": "https://www.sportsbettingdime.com/news/college-football/2026-bowl-opt-out-tracker-players-injuries/",
+     "date": "2026-12-19"
+    }
+   ],
+   "reasons": [
+    {
+     "text": "Illinois quarterback Katin Houser is out with a hand injury; he said he would not be cleared until early January.",
+     "source": "The Daily Illini",
+     "url": "https://dailyillini.com/sports-stories/mens-sports/football/2026/12/09/houser-bailey-scott-out-mayo-bowl/",
+     "date": "2026-12-09"
+    },
+    {
+     "text": "Illinois defensive backs Matthew Bailey and Xavier Scott are out, and receiver Hudson Clement is out for the season.",
+     "source": "Sports Betting Dime bowl tracker",
+     "url": "https://www.sportsbettingdime.com/news/college-football/2026-bowl-opt-out-tracker-players-injuries/",
+     "date": "2026-12-19"
+    }
+   ],
+   "swings": {
+    "Illinois": "Illinois lost quarterback Katin Houser, two defensive backs and two receivers to injuries and opt-outs announced around Dec. 9, which the market has priced and our rating has not.",
+    "North Carolina": "The market raised North Carolina after Illinois's opt-outs were announced; no North Carolina opt-outs are listed (Sports Betting Dime, Dec. 19)."
    }
   }
  }
