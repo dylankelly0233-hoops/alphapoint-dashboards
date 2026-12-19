@@ -1,6 +1,6 @@
 {
  "sport": "cbb",
- "generated": "2026-12-19T09:22:21-05:00",
+ "generated": "2026-12-19T10:30:00-05:00",
  "teams": {
   "Dayton": {
    "checked": "2026-12-16T03:20:30-05:00",
@@ -514,7 +514,7 @@
   },
   "Ohio State": {
    "watch": [],
-   "checked": "2026-12-18T11:42:00-05:00"
+   "checked": "2026-12-19T10:30:00-05:00"
   },
   "Oregon": {
    "watch": [
@@ -534,7 +534,7 @@
    "watch": []
   },
   "Providence": {
-   "checked": "2026-12-18T17:16:20-05:00",
+   "checked": "2026-12-19T10:30:00-05:00",
    "watch": [
     {
      "direction": "too_low",
@@ -687,7 +687,7 @@
   },
   "Georgetown": {
    "watch": [],
-   "checked": "2026-12-18T17:16:20-05:00"
+   "checked": "2026-12-19T10:30:00-05:00"
   },
   "UCLA": {
    "watch": [],
@@ -793,7 +793,7 @@
    "checked": "2026-12-18T18:23:08-05:00"
   },
   "Syracuse": {
-   "checked": "2026-12-19T09:22:21-05:00",
+   "checked": "2026-12-19T10:30:00-05:00",
    "watch": [
     {
      "direction": "too_low",
@@ -945,7 +945,7 @@
    "checked": "2026-12-12T13:21:06-05:00"
   },
   "Texas State": {
-   "checked": "2026-12-16T19:20:32-05:00",
+   "checked": "2026-12-19T10:30:00-05:00",
    "watch": []
   },
   "Louisiana Tech": {
@@ -1080,7 +1080,7 @@
      "date": "2026-12-16"
     }
    ],
-   "checked": "2026-12-18T17:16:20-05:00"
+   "checked": "2026-12-19T10:30:00-05:00"
   },
   "Florida A&M": {
    "watch": [],
@@ -1119,7 +1119,7 @@
    "watch": []
   },
   "Kansas": {
-   "checked": "2026-12-18T16:46:26-05:00",
+   "checked": "2026-12-19T10:30:00-05:00",
    "watch": [
     {
      "direction": "too_high",
@@ -1330,6 +1330,10 @@
   "Lafayette": {
    "watch": [],
    "checked": "2026-12-18T18:23:08-05:00"
+  },
+  "Texas Southern": {
+   "checked": "2026-12-19T10:30:00-05:00",
+   "watch": []
   }
  },
  "games": {
@@ -4103,11 +4107,11 @@
    "checked": "2026-12-18T16:30:00-05:00"
   },
   "401920571": {
-   "checked": "2026-12-18T17:16:20-05:00",
+   "checked": "2026-12-19T10:30:00-05:00",
    "verdict": "partly",
    "basis": "reported",
    "why": "Seton Hall is 11-1 and has won all three recent games while missing guard Simeon Wilcher; Georgetown's rating dipped after a loss to North Carolina. Part of the difference is still unexplained.",
-   "story": "Seton Hall guard Simeon Wilcher has missed several weeks with a left foot injury, but the Pirates have kept winning without him. Starting point guard Mihailo Petrovic rolled an ankle against Rutgers and sat out the next game, and his status for Saturday is not confirmed. Georgetown has no injuries reported.",
+   "story": "Seton Hall guard Simeon Wilcher is out with a left foot injury, and the Pirates have kept winning without him. Starting guard Mihailo Petrovic missed the last game with an ankle injury and is expected to play, but Seton Hall has not released an official report. Georgetown has no injuries reported.",
    "numbers": {
     "injury_pts": {
      "Seton Hall": 0.5
@@ -4134,11 +4138,11 @@
    }
   },
   "401909540": {
-   "checked": "2026-12-19T09:22:21-05:00",
+   "checked": "2026-12-19T10:30:00-05:00",
    "verdict": "partly",
    "basis": "reported",
    "why": "Syracuse has won big while missing guards Gavin Doty and Garwey Dual; if Dual and Aiden Tobiason return, the Orange are stronger. Part of the difference is still unexplained.",
-   "story": "Syracuse guard Gavin Doty is out indefinitely with a knee injury. Guard Garwey Dual is questionable (may or may not play), and guard Aiden Tobiason is also uncertain after missing the Canisius game. Syracuse's big recent wins came without some of these players, so the Orange could be stronger if they return. No Providence injuries are reported.",
+   "story": "Syracuse guard Gavin Doty is out indefinitely with a knee injury. Guard Aiden Tobiason sat out the Canisius game with a hamstring problem and is uncertain for Saturday, and guard Garwey Dual's status is unclear. If Dual and Tobiason play, the Orange are stronger than their recent results suggest. No Providence injuries are reported.",
    "numbers": {
     "injury_pts": {
      "Syracuse": 3.5
@@ -4386,6 +4390,39 @@
     "Gonzaga": "Nothing found: no injury news for either team in same-day coverage of the Acrisure Classic; Gonzaga lost 69-73 at Creighton on Dec. 12, and the line has moved since."
    },
    "checked": "2026-12-19T08:20:30-05:00"
+  },
+  "401909793": {
+   "checked": "2026-12-19T10:30:00-05:00",
+   "basis": "reported",
+   "story": "Kansas guard Melvin Council Jr. is out after foot surgery and has not been cleared for contact work. Freshman Tyran Stokes (knee bone bruise) and Christian Reeves (illness) are questionable (may or may not play), which would hurt Kansas. No Ohio State injuries are reported."
+  },
+  "401929203": {
+   "checked": "2026-12-19T10:30:00-05:00",
+   "verdict": "unexplained",
+   "basis": "reported",
+   "why": "No injuries or news explain why our line is so much higher on Texas State. Texas State just lost 52-64 to San Francisco, so part of the difference may be that.",
+   "story": "Texas State guard Kaden Gumbs missed its last two games and is not on any injury list now. Texas Southern has lost three straight, but center Major Freeman is not listed as out. No injuries are reported on either team.",
+   "numbers": {
+    "gap_left": 7.0
+   },
+   "sources": [
+    {
+     "source": "iHeart Radio",
+     "url": "https://khey1380.iheart.com/content/2026-12-19-texas-southern-vs-texas-state-predictions-dec-19/",
+     "date": "2026-12-19"
+    }
+   ],
+   "reasons": [
+    {
+     "text": "No injury news was found for either team, so the gap has no news explanation.",
+     "source": "iHeart Radio",
+     "url": "https://khey1380.iheart.com/content/2026-12-19-texas-southern-vs-texas-state-predictions-dec-19/",
+     "date": "2026-12-19"
+    }
+   ],
+   "swings": {
+    "Texas Southern": "Our line on Texas Southern fell after three road losses, the latest 55-72 at Minnesota; no new injuries were reported (iHeart Radio, Dec. 19)."
+   }
   }
  }
 }

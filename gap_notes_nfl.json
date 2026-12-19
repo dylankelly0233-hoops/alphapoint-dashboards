@@ -1,6 +1,6 @@
 {
  "sport": "nfl",
- "generated": "2026-12-19T06:25:00-05:00",
+ "generated": "2026-12-19T10:30:00-05:00",
  "teams": {
   "JAX": {
    "checked": "2026-12-18T17:37:49-05:00",
@@ -119,7 +119,7 @@
    ]
   },
   "SEA": {
-   "checked": "2026-12-19T06:25:00-05:00",
+   "checked": "2026-12-19T10:30:00-05:00",
    "watch": [
     {
      "direction": "too_high",
@@ -145,7 +145,7 @@
    ]
   },
   "PHI": {
-   "checked": "2026-12-19T06:25:00-05:00",
+   "checked": "2026-12-19T10:30:00-05:00",
    "watch": [
     {
      "direction": "too_high",
@@ -663,6 +663,18 @@
     "SF": "Nothing found: the market moved on the 49ers without a clear reason beyond cornerback Deommodore Lenoir's injury this week."
    },
    "checked": "2026-12-18T10:37:18-05:00"
+  },
+  "2026_15_SEA_PHI": {
+   "checked": "2026-12-19T10:30:00-05:00",
+   "basis": "official",
+   "story": "Eagles tight end Dallas Goedert and cornerback Riq Woolen are out for Saturday, which hurts Philadelphia. Seahawks pass rusher DeMarcus Lawrence is out, which hurts Seattle, and receiver Jaxon Smith-Njigba has no injury designation. Watch the inactives list about 90 minutes before kickoff.",
+   "sources": [
+    {
+     "source": "Seahawks.com",
+     "url": "https://www.seahawks.com/news/week-15-injury-report-seahawks-at-eagles",
+     "date": "2026-12-18"
+    }
+   ]
   }
  }
 }
