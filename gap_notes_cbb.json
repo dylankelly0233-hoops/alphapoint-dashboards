@@ -1,6 +1,6 @@
 {
  "sport": "cbb",
- "generated": "2026-12-19T16:50:20-05:00",
+ "generated": "2026-12-19T17:30:00-05:00",
  "teams": {
   "Dayton": {
    "checked": "2026-12-19T15:18:24-05:00",
@@ -671,7 +671,7 @@
   },
   "Ole Miss": {
    "watch": [],
-   "checked": "2026-12-01T19:21:16-05:00"
+   "checked": "2026-12-19T17:30:00-05:00"
   },
   "TCU": {
    "watch": [],
@@ -891,7 +891,7 @@
    "checked": "2026-12-18T11:42:00-05:00"
   },
   "NC State": {
-   "checked": "2026-12-18T08:20:45-05:00",
+   "checked": "2026-12-19T17:30:00-05:00",
    "watch": [
     {
      "direction": "too_high",
@@ -4508,6 +4508,36 @@
   },
   "401909747": {
    "checked": "2026-12-19T16:50:20-05:00"
+  },
+  "401918964": {
+   "verdict": "partly",
+   "why": "NC State is without center Kyle Evans (rib injury), which the market already prices; our number is a bit shorter than the market's Ole Miss -5.5.",
+   "summary": "Our model has Ole Miss by 2.5 against the market's 5.5. Kyle Evans (NC State's center, 16.4 minutes a game) is out and already counted in our number; Ole Miss's Roman Siulepa is back after two missed games. No other late news.",
+   "reasons": [
+    {
+     "text": "NC State center Kyle Evans (16.4 minutes a game) is out with a rib injury, per coach Justin Gainey; our line already counts about 1.9 points for it.",
+     "source": "Pack Insider",
+     "url": "https://packinsider.com/2026/12/19/gameday-primer-nc-state-vs-20-ole-miss-preview-keys-to-the-game-player-profiles-how-to-watch/",
+     "date": "2026-12-19"
+    },
+    {
+     "text": "Ole Miss's Roman Siulepa is back after missing two games, and Micah Handlogten became eligible and debuted Tuesday against Youngstown State.",
+     "source": "Pack Insider",
+     "url": "https://packinsider.com/2026/12/19/gameday-primer-nc-state-vs-20-ole-miss-preview-keys-to-the-game-player-profiles-how-to-watch/",
+     "date": "2026-12-19"
+    }
+   ],
+   "returning": [
+    {
+     "team": "Ole Miss",
+     "player": "Roman Siulepa",
+     "text": "Back after two missed games."
+    }
+   ],
+   "swings": {},
+   "checked": "2026-12-19T17:30:00-05:00",
+   "story": "NC State is missing center Kyle Evans (rib injury, out per coach Justin Gainey), which our number already counts; Ole Miss gets Roman Siulepa back after two missed games.",
+   "basis": "reported"
   }
  }
 }
