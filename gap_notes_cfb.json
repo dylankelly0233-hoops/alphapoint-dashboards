@@ -1,6 +1,6 @@
 {
  "sport": "cfb",
- "generated": "2026-12-19T10:30:00-05:00",
+ "generated": "2026-12-19T13:22:49-05:00",
  "teams": {
   "San José State": {
    "checked": "2026-11-26T09:42:42-05:00",
@@ -430,15 +430,23 @@
    "watch": []
   },
   "Northwestern": {
-   "checked": "2026-12-05T01:21:08-05:00",
+   "checked": "2026-12-19T13:22:49-05:00",
    "watch": [
     {
      "direction": "too_high",
      "since": "2026-11-08",
-     "text": "QB Aidan Chiles (upper body) has been out (Northwestern lost 0-3 without him) and Braun gave no return date this week; Nicco Marchiol has started in his place.",
-     "source": "SI (Northwestern On SI)",
-     "url": "https://www.si.com/college/northwestern/football/from-6-2-to-6-5-northwestern-s-season-unravels-without-qb-aidan-chiles",
-     "date": "2026-11-22"
+     "text": "Northwestern quarterback Aidan Chiles (upper body) is banged up and may not play in the Pinstripe Bowl; backup Nicco Marchiol would start.",
+     "source": "The Game Haus",
+     "url": "https://thegamehaus.com/college-football/2026-bad-boy-mowers-pinstripe-bowl-preview/2026/12/15/",
+     "date": "2026-12-15"
+    },
+    {
+     "direction": "unclear",
+     "since": "2026-12-05",
+     "text": "Offensive coordinator Chip Kelly left Northwestern for Oregon in early December; quarterbacks coach Jerry Neuheisel was promoted to run the offense, so the bowl is his first game as coordinator.",
+     "source": "FOX 32 Chicago",
+     "url": "https://www.fox32chicago.com/sports/chip-kelly-departs-northwestern-return-oregon-nu-promote-jerry-neuheisel",
+     "date": "2026-12-05"
     }
    ],
    "verified_numbers": [
@@ -595,7 +603,7 @@
    "watch": []
   },
   "Virginia": {
-   "checked": "2026-11-26T09:41:56-05:00",
+   "checked": "2026-12-19T13:22:49-05:00",
    "watch": []
   },
   "Tulane": {
@@ -3565,6 +3573,45 @@
      "date": "2026-12-19"
     }
    ]
+  },
+  "401874417": {
+   "checked": "2026-12-19T13:22:49-05:00",
+   "verdict": "partly",
+   "basis": "reported",
+   "why": "Northwestern quarterback Aidan Chiles is banged up and may miss the bowl, and the team lost its offensive coordinator. No Virginia news was found.",
+   "story": "Northwestern quarterback Aidan Chiles is banged up and may not play in the Pinstripe Bowl, so backup Nicco Marchiol would start. That would hurt Northwestern. Offensive coordinator Chip Kelly left for Oregon in early December, and Jerry Neuheisel now runs the offense. No Virginia injuries or opt-outs have been reported yet; that is the thing to watch.",
+   "numbers": {
+    "gap_left": 3.0
+   },
+   "sources": [
+    {
+     "source": "The Game Haus",
+     "url": "https://thegamehaus.com/college-football/2026-bad-boy-mowers-pinstripe-bowl-preview/2026/12/15/",
+     "date": "2026-12-15"
+    },
+    {
+     "source": "FOX 32 Chicago",
+     "url": "https://www.fox32chicago.com/sports/chip-kelly-departs-northwestern-return-oregon-nu-promote-jerry-neuheisel",
+     "date": "2026-12-05"
+    }
+   ],
+   "reasons": [
+    {
+     "text": "Northwestern quarterback Aidan Chiles is banged up and may not play; if he sits, Nicco Marchiol starts.",
+     "source": "The Game Haus",
+     "url": "https://thegamehaus.com/college-football/2026-bad-boy-mowers-pinstripe-bowl-preview/2026/12/15/",
+     "date": "2026-12-15"
+    },
+    {
+     "text": "Offensive coordinator Chip Kelly left Northwestern for Oregon in early December; Jerry Neuheisel took over, so our ratings reflect an offense run by someone else.",
+     "source": "FOX 32 Chicago",
+     "url": "https://www.fox32chicago.com/sports/chip-kelly-departs-northwestern-return-oregon-nu-promote-jerry-neuheisel",
+     "date": "2026-12-05"
+    }
+   ],
+   "swings": {
+    "Virginia": "Nothing found: the market moved on Virginia without a clear reason, and no Virginia injuries or opt-outs have been reported yet (The Game Haus, Dec. 15)."
+   }
   }
  }
 }

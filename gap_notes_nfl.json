@@ -1,6 +1,6 @@
 {
  "sport": "nfl",
- "generated": "2026-12-19T11:20:43-05:00",
+ "generated": "2026-12-19T13:22:49-05:00",
  "teams": {
   "JAX": {
    "checked": "2026-12-18T17:37:49-05:00",
@@ -179,12 +179,12 @@
    ]
   },
   "CHI": {
-   "checked": "2026-12-19T06:25:00-05:00",
+   "checked": "2026-12-19T13:22:49-05:00",
    "watch": [
     {
      "direction": "too_high",
      "since": "2026-12-17",
-     "text": "Bears tight end Colston Loveland (knee) is out against the Bills, so Chicago's passing game is a bit weaker than usual; running back D'Andre Swift returns after practicing fully.",
+     "text": "Bears tight end Colston Loveland, tackle Ozzy Trapilo, safety Cam Lewis and cornerback Clark Phillips III are out, so Chicago is weaker than usual. Pass rusher Austin Booker is questionable (may or may not play).",
      "source": "Bears injury update",
      "url": "https://www.chicagobears.com/news/injury-update-4-players-out-for-saturday-night-s-game-in-buffalo",
      "date": "2026-12-17"
@@ -282,12 +282,12 @@
    "checked": "2026-12-18T10:37:18-05:00"
   },
   "BUF": {
-   "checked": "2026-12-19T06:25:00-05:00",
+   "checked": "2026-12-19T13:22:49-05:00",
    "watch": [
     {
      "direction": "too_high",
      "since": "2026-12-13",
-     "text": "Bills pass rusher Greg Rousseau (knee) is questionable after missing last week, and tight end Keleki Latu (thumb) is out, so Buffalo may be slightly weaker than usual.",
+     "text": "Bills pass rusher Greg Rousseau (knee) is questionable (may or may not play) after missing last week, and tight end Keleki Latu (thumb) is out, so Buffalo may be slightly weaker than usual.",
      "source": "Bills injury report",
      "url": "https://www.buffalobills.com/news/buffalo-bills-injury-report-vs-bears-week-15",
      "date": "2026-12-17"
@@ -546,10 +546,12 @@
    ]
   },
   "2026_15_CHI_BUF": {
-   "checked": "2026-12-19T11:20:43-05:00",
+   "checked": "2026-12-19T13:22:49-05:00",
    "swings": {
     "CHI": "Bears running back D'Andre Swift is cleared after missing the Miami win. Tight end Colston Loveland is out for a third straight game (Bears injury update, Dec. 17)."
-   }
+   },
+   "story": "Bears tight end Colston Loveland, tackle Ozzy Trapilo, safety Cam Lewis and cornerback Clark Phillips III are out, which hurts Chicago, and pass rusher Austin Booker is questionable (may or may not play). Bills pass rusher Greg Rousseau is questionable and tight end Keleki Latu is out. Official inactives come about 90 minutes before kickoff.",
+   "basis": "team"
   },
   "2026_16_GB_CHI": {
    "checked": "2026-12-16T10:37:14-05:00",

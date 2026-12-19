@@ -1,6 +1,6 @@
 {
  "sport": "cbb",
- "generated": "2026-12-19T11:20:43-05:00",
+ "generated": "2026-12-19T13:22:49-05:00",
  "teams": {
   "Dayton": {
    "checked": "2026-12-16T03:20:30-05:00",
@@ -43,7 +43,7 @@
    "checked": "2026-12-16T18:20:06-05:00"
   },
   "North Carolina": {
-   "checked": "2026-12-18T11:42:00-05:00",
+   "checked": "2026-12-19T13:22:49-05:00",
    "watch": [
     {
      "direction": "too_high",
@@ -324,7 +324,7 @@
    "checked": "2026-12-17T19:22:23-05:00"
   },
   "South Florida": {
-   "checked": "2026-12-16T17:30:00-05:00",
+   "checked": "2026-12-19T13:22:49-05:00",
    "watch": []
   },
   "Stetson": {
@@ -945,7 +945,7 @@
    "checked": "2026-12-12T13:21:06-05:00"
   },
   "Texas State": {
-   "checked": "2026-12-19T10:30:00-05:00",
+   "checked": "2026-12-19T13:22:49-05:00",
    "watch": []
   },
   "Louisiana Tech": {
@@ -1007,7 +1007,7 @@
    "checked": "2026-12-02T16:48:00-05:00"
   },
   "Kentucky": {
-   "checked": "2026-12-18T16:46:26-05:00",
+   "checked": "2026-12-19T13:22:49-05:00",
    "watch": [
     {
      "direction": "too_high",
@@ -1332,7 +1332,11 @@
    "checked": "2026-12-18T18:23:08-05:00"
   },
   "Texas Southern": {
-   "checked": "2026-12-19T10:30:00-05:00",
+   "checked": "2026-12-19T13:22:49-05:00",
+   "watch": []
+  },
+  "Kennesaw State": {
+   "checked": "2026-12-19T13:22:49-05:00",
    "watch": []
   }
  },
@@ -4398,7 +4402,7 @@
    "story": "Kansas guard Melvin Council Jr. is out after foot surgery and has not been cleared for contact work. Freshman Tyran Stokes (knee bone bruise) and Christian Reeves (illness) are questionable (may or may not play), which would hurt Kansas. No Ohio State injuries are reported."
   },
   "401929203": {
-   "checked": "2026-12-19T10:30:00-05:00",
+   "checked": "2026-12-19T13:22:49-05:00",
    "verdict": "unexplained",
    "basis": "reported",
    "why": "No injuries or news explain why our line is so much higher on Texas State. Texas State just lost 52-64 to San Francisco, so part of the difference may be that.",
@@ -4449,6 +4453,36 @@
      "date": "2026-12-06"
     }
    ]
+  },
+  "401918999": {
+   "checked": "2026-12-19T13:22:49-05:00",
+   "verdict": "unexplained",
+   "basis": "unclear",
+   "why": "No injury or lineup news was found for either team that explains why our line is higher on South Florida.",
+   "story": "No injuries or lineup changes were found for either South Florida or Kennesaw State.",
+   "numbers": {
+    "gap_left": 4.0
+   },
+   "sources": [
+    {
+     "source": "Covers",
+     "url": "https://www.covers.com/sport/basketball/ncaab/matchup/385413",
+     "date": "2026-12-19"
+    }
+   ],
+   "reasons": [
+    {
+     "text": "No injury news was found for either team, so the gap has no news explanation.",
+     "source": "Covers",
+     "url": "https://www.covers.com/sport/basketball/ncaab/matchup/385413",
+     "date": "2026-12-19"
+    }
+   ]
+  },
+  "401912714": {
+   "checked": "2026-12-19T13:22:49-05:00",
+   "basis": "reported",
+   "story": "North Carolina guard Neo Avdalas has a broken wrist and was ruled out for about two months in mid-November, so the Tar Heels still miss him. Kentucky forward Ousmane N'Diaye is day to day with an ankle injury and may or may not play. No newer report was found."
   }
  }
 }
