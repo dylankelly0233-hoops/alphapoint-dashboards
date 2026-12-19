@@ -1,0 +1,6224 @@
+{
+ "sport": "nfl",
+ "week": 15,
+ "collected": "2026-12-19T18:24+00:00",
+ "games": [
+  [
+   "SF",
+   "LAC"
+  ],
+  [
+   "SEA",
+   "PHI"
+  ],
+  [
+   "CHI",
+   "BUF"
+  ],
+  [
+   "CIN",
+   "CAR"
+  ],
+  [
+   "MIA",
+   "GB"
+  ],
+  [
+   "JAX",
+   "HOU"
+  ],
+  [
+   "CLE",
+   "NYG"
+  ],
+  [
+   "BAL",
+   "PIT"
+  ],
+  [
+   "NO",
+   "TB"
+  ],
+  [
+   "IND",
+   "TEN"
+  ],
+  [
+   "ATL",
+   "WAS"
+  ],
+  [
+   "NYJ",
+   "ARI"
+  ],
+  [
+   "DAL",
+   "LA"
+  ],
+  [
+   "DEN",
+   "LV"
+  ],
+  [
+   "DET",
+   "MIN"
+  ],
+  [
+   "NE",
+   "KC"
+  ]
+ ],
+ "teams": {
+  "ARI": {
+   "name": "Arizona Cardinals",
+   "items": [
+    {
+     "team": "ARI",
+     "tag": "QB",
+     "text": "QB Carson Beck questionable (back) — Questionable on the Week 15 report; limited in practice",
+     "source": "NFL injury report",
+     "url": "https://www.nfl.com/injuries/",
+     "date": "2026-12-19"
+    },
+    {
+     "team": "ARI",
+     "tag": "QB",
+     "text": "QB Gardner Minshew injured reserve — on injured reserve",
+     "source": "NFL injury report",
+     "url": "https://www.nfl.com/injuries/",
+     "date": "2026-12-19"
+    },
+    {
+     "team": "ARI",
+     "tag": "CLUSTER",
+     "text": "2 secondary starters out: Will Johnson (DB, Injured Reserve), Andrew Wingard (DB, Injured Reserve)",
+     "source": "NFL injury report",
+     "url": "https://www.nfl.com/injuries/",
+     "date": "2026-12-19"
+    },
+    {
+     "team": "ARI",
+     "tag": "RETURNING",
+     "text": "G Jon Gaines II trending back — on the Week 15 report with no game status; full practice",
+     "source": "NFL injury report",
+     "url": "https://www.nfl.com/injuries/",
+     "date": "2026-12-19"
+    }
+   ],
+   "starters_on_report": [
+    {
+     "name": "Isaac Seumalo",
+     "pos": "G",
+     "status": "Active",
+     "injury": "",
+     "note": "on the Week 15 report with no game status; full practice",
+     "detail": "",
+     "days_old": 0,
+     "date": "2026-12-19",
+     "pct": 1.0,
+     "missed_recent": 0,
+     "missed_last": 0,
+     "missed": 0,
+     "team_games": 13,
+     "qb1": false
+    },
+    {
+     "name": "Budda Baker",
+     "pos": "S",
+     "status": "Active",
+     "injury": "",
+     "note": "on the Week 15 report with no game status; full practice",
+     "detail": "",
+     "days_old": 0,
+     "date": "2026-12-19",
+     "pct": 0.98,
+     "missed_recent": 0,
+     "missed_last": 0,
+     "missed": 0,
+     "team_games": 13,
+     "qb1": false
+    },
+    {
+     "name": "Josh Sweat",
+     "pos": "LB",
+     "status": "Active",
+     "injury": "",
+     "note": "on the Week 15 report with no game status; full practice",
+     "detail": "",
+     "days_old": 0,
+     "date": "2026-12-19",
+     "pct": 0.6,
+     "missed_recent": 0,
+     "missed_last": 0,
+     "missed": 0,
+     "team_games": 13,
+     "qb1": false
+    },
+    {
+     "name": "Hjalte Froholdt",
+     "pos": "C",
+     "status": "Active",
+     "injury": "",
+     "note": "on the Week 15 report with no game status; full practice",
+     "detail": "",
+     "days_old": 0,
+     "date": "2026-12-19",
+     "pct": 1.0,
+     "missed_recent": 0,
+     "missed_last": 0,
+     "missed": 0,
+     "team_games": 13,
+     "qb1": false
+    },
+    {
+     "name": "Jon Gaines II",
+     "pos": "G",
+     "status": "Active",
+     "injury": "",
+     "note": "on the Week 15 report with no game status; full practice",
+     "detail": "",
+     "days_old": 0,
+     "date": "2026-12-19",
+     "pct": 0.9,
+     "missed_recent": 3,
+     "missed_last": 1,
+     "missed": 7,
+     "team_games": 13,
+     "qb1": false
+    },
+    {
+     "name": "Wydett Williams Jr.",
+     "pos": "S",
+     "status": "Questionable",
+     "injury": "Knee",
+     "note": "Questionable on the Week 15 report; did not practice",
+     "detail": "",
+     "days_old": 0,
+     "date": "2026-12-19",
+     "pct": 0.64,
+     "missed_recent": 0,
+     "missed_last": 0,
+     "missed": 0,
+     "team_games": 13,
+     "qb1": false
+    },
+    {
+     "name": "Carson Beck",
+     "pos": "QB",
+     "status": "Questionable",
+     "injury": "Back",
+     "note": "Questionable on the Week 15 report; limited in practice",
+     "detail": "",
+     "days_old": 0,
+     "date": "2026-12-19",
+     "pct": 1.0,
+     "missed_recent": 3,
+     "missed_last": 1,
+     "missed": 3,
+     "team_games": 13,
+     "qb1": false
+    },
+    {
+     "name": "Gardner Minshew",
+     "pos": "QB",
+     "status": "Injured Reserve",
+     "injury": "",
+     "note": "on injured reserve",
+     "detail": "",
+     "days_old": 35,
+     "date": "2026-12-19",
+     "pct": 0.71,
+     "missed_recent": 3,
+     "missed_last": 1,
+     "missed": 4,
+     "team_games": 13,
+     "qb1": false
+    },
+    {
+     "name": "Andrew Wingard",
+     "pos": "DB",
+     "status": "Injured Reserve",
+     "injury": "",
+     "note": "on injured reserve",
+     "detail": "",
+     "days_old": 28,
+     "date": "2026-12-19",
+     "pct": 0.86,
+     "missed_recent": 3,
+     "missed_last": 1,
+     "missed": 3,
+     "team_games": 13,
+     "qb1": false
+    },
+    {
+     "name": "Paris Johnson Jr.",
+     "pos": "OL",
+     "status": "Injured Reserve",
+     "injury": "",
+     "note": "on injured reserve",
+     "detail": "",
+     "days_old": 70,
+     "date": "2026-12-19",
+     "pct": 0.99,
+     "missed_recent": 3,
+     "missed_last": 1,
+     "missed": 9,
+     "team_games": 13,
+     "qb1": false
+    },
+    {
+     "name": "Michael Wilson",
+     "pos": "WR",
+     "status": "Injured Reserve",
+     "injury": "",
+     "note": "on injured reserve",
+     "detail": "",
+     "days_old": 35,
+     "date": "2026-12-19",
+     "pct": 0.88,
+     "missed_recent": 3,
+     "missed_last": 1,
+     "missed": 4,
+     "team_games": 13,
+     "qb1": false
+    },
+    {
+     "name": "Will Johnson",
+     "pos": "DB",
+     "status": "Injured Reserve",
+     "injury": "",
+     "note": "on injured reserve",
+     "detail": "",
+     "days_old": 84,
+     "date": "2026-12-19",
+     "pct": 0.9,
+     "missed_recent": 3,
+     "missed_last": 1,
+     "missed": 11,
+     "team_games": 13,
+     "qb1": false
+    }
+   ],
+   "headlines": [
+    {
+     "title": "Cardinals-Jets injury report: Jeremiyah Love, Carson Beck both questionable",
+     "source": "Arizona Sports",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPOUFVRS0xbFNFYnNIbzU2NmdkNmlkNGZTS19lMEluQzVIMjNGNTdRUWc1YWVZbUt1elJsendiQmNyRElibS1JZng5dlpGREhfQzJQbHMyUGw2U19oY2ZYTVV2U1FjVGhTZ1BBcnRVcmJTMUV0VUlpTUxSX05tQzVxbjhTVkVfa2ZTSlhZSmNYMUM5N3RwYWc?oc=5",
+     "date": "2026-12-18"
+    },
+    {
+     "title": "Injury Report: Week 15 vs Jets",
+     "source": "Arizona Cardinals",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9zM1ZNejctdnhzQ2E1R3hkcV9xaThzMldiSjJrY3laRHdOWklVcVZSbllVbmxqNVp3bnlLWTNuQ1NkYnhlMnV5MFFzTy1ydmFFUkQ1ZVNKQTBlZVZwSnVsOENXVERJNndERVVEOWpvMA?oc=5",
+     "date": "2026-12-18"
+    },
+    {
+     "title": "Jets at Cardinals: Final injury reports for both teams",
+     "source": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQSFZfT2tFMHRqUG1RXzBRWkgxN1BzNENqbjI2dTV4Z0Z3dEJvenZGdHhlY25fbWc2eFQzTE4xeWdjejZRLUJsai14Tm9MRjIzN2psektKNzBCc2lzWHhEUHc5VUs3cW02d2N4ZWIwXzhtcWROTVBTLUpnUzU3R1pZc21QS0lpeVJ1Rl9UbVpzdXRJdw?oc=5",
+     "date": "2026-12-19"
+    },
+    {
+     "title": "Jets Injury Report | Week 15 vs. Cardinals - Wednesday",
+     "source": "New York Jets",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOejN5SzBJY3JTcHhuOGtHX1RscU9pcDBwb2d1NXBnSjkyNGNPajJaLUdnNGxOdmpmc3hMdy1ncnQyLWgybkZONmJQV2N3aXFDSFctSVZqUGNVelhIb3gyZ2VrWUlfVU5Cd0pkSjVFSkl6bGJ4TVVRaFc2bXJxWTJqa3c3ZUJzNmNwbkthalNuaFVBd2t2ZTBVLQ?oc=5",
+     "date": "2026-12-16"
+    }
+   ],
+   "card": [
+    {
+     "kind": "out",
+     "name": "Will Johnson",
+     "pos": "DB",
+     "status": "Injured Reserve",
+     "missed": 11,
+     "team_games": 13
+    },
+    {
+     "kind": "out",
+     "name": "Paris Johnson Jr.",
+     "pos": "OL",
+     "status": "Injured Reserve",
+     "missed": 9,
+     "team_games": 13
+    },
+    {
+     "kind": "out",
+     "name": "Michael Wilson",
+     "pos": "WR",
+     "status": "Injured Reserve",
+     "missed": 4,
+     "team_games": 13
+    }
+   ]
+  },
+  "ATL": {
+   "name": "Atlanta Falcons",
+   "items": [
+    {
+     "team": "ATL",
+     "tag": "QB",
+     "text": "QB Michael Penix Jr. injured reserve — on injured reserve",
+     "source": "NFL injury report",
+     "url": "https://www.nfl.com/injuries/",
+     "date": "2026-12-19"
+    }
+   ],
+   "starters_on_report": [
+    {
+     "name": "Jake Matthews",
+     "pos": "T",
+     "status": "Active",
+     "injury": "",
+     "note": "on the Week 15 report with no game status; limited in practice",
+     "detail": "",
+     "days_old": 21,
+     "date": "2026-12-19",
+     "pct": 0.93,
+     "missed_recent": 0,
+     "missed_last": 0,
+     "missed": 0,
+     "team_games": 13,
+     "qb1": false
+    },
+    {
+     "name": "Jawaan Taylor",
+     "pos": "T",
+     "status": "Active",
+     "injury": "",
+     "note": "on the Week 15 report with no game status; full practice",
+     "detail": "",
+     "days_old": 21,
+     "date": "2026-12-19",
+     "pct": 0.97,
+     "missed_recent": 0,
+     "missed_last": 0,
+     "missed": 0,
+     "team_games": 13,
+     "qb1": false
+    },
+    {
+     "name": "C.J. Henderson",
+     "pos": "CB",
+     "status": "Active",
+     "injury": "",
+     "note": "on the Week 15 report with no game status; full practice",
+     "detail": "",
+     "days_old": 0,
+     "date": "2026-12-19",
+     "pct": 0.79,
+     "missed_recent": 0,
+     "missed_last": 0,
+     "missed": 0,
+     "team_games": 13,
+     "qb1": false
+    },
+    {
+     "name": "Kyle Pitts",
+     "pos": "TE",
+     "status": "Active",
+     "injury": "",
+     "note": "on the Week 15 report with no game status; limited in practice",
+     "detail": "",
+     "days_old": 0,
+     "date": "2026-12-19",
+     "pct": 0.65,
+     "missed_recent": 0,
+     "missed_last": 0,
+     "missed": 0,
+     "team_games": 13,
+     "qb1": false
+    },
+    {
+     "name": "Cameron Thomas",
+     "pos": "DE",
+     "status": "Active",
+     "injury": "",
+     "note": "on the Week 15 report with no game status; full practice",
+     "detail": "",
+     "days_old": 7,
+     "date": "2026-12-19",
+     "pct": 0.65,
+     "missed_recent": 0,
+     "missed_last": 0,
+     "missed": 0,
+     "team_games": 13,
+     "qb1": false
+    },
+    {
+     "name": "Matthew Bergeron",
+     "pos": "G",
+     "status": "Active",
+     "injury": "",
+     "note": "on the Week 15 report with no game status; full practice",
+     "detail": "",
+     "days_old": 7,
+     "date": "2026-12-19",
+     "pct": 1.0,
+     "missed_recent": 1,
+     "missed_last": 0,
+     "missed": 0,
+     "team_games": 13,
+     "qb1": false
+    },
+    {
+     "name": "Kendal Daniels",
+     "pos": "LB",
+     "status": "Active",
+     "injury": "",
+     "note": "on the Week 15 report with no game status; full practice",
+     "detail": "",
+     "days_old": 21,
+     "date": "2026-12-19",
+     "pct": 0.78,
+     "missed_recent": 0,
+     "missed_last": 0,
+     "missed": 0,
+     "team_games": 13,
+     "qb1": false
+    },
+    {
+     "name": "Divine Deablo",
+     "pos": "LB",
+     "status": "Injured Reserve",
+     "injury": "",
+     "note": "on injured reserve",
+     "detail": "",
+     "days_old": 14,
+     "date": "2026-12-19",
+     "pct": 0.76,
+     "missed_recent": 2,
+     "missed_last": 1,
+     "missed": 2,
+     "team_games": 13,
+     "qb1": false
+    },
+    {
+     "name": "Michael Penix Jr.",
+     "pos": "QB",
+     "status": "Injured Reserve",
+     "injury": "",
+     "note": "on injured reserve",
+     "detail": "",
+     "days_old": 7,
+     "date": "2026-12-19",
+     "pct": 0.9,
+     "missed_recent": 1,
+     "missed_last": 1,
+     "missed": 1,
+     "team_games": 13,
+     "qb1": true
+    }
+   ],
+   "headlines": [
+    {
+     "title": "Falcons injury report: Brian Robinson Jr., DeMarcco Hellams, LaCale London questionable ahead of Commanders matchup",
+     "source": "Atlanta Falcons",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQeDRWakFXS2dwYkM2Qk9YSlI1U1pPcXFocFpsYi1CWTJibWZCdnZaS09iREpEcm1VTzlSZnFMc0Z6bk9hR0l5clVUc3BxTGFtbXh5S3EyODF4dlcyYWhUeDI3V1hFTGZ0UDVweVI1ZXFvUlFKai12SHFScE0xYUFRZW1GRU10OE82cktjUXJvRWFGWmlKX3hoczA0ZU0tbmpCTFFKZzRSakFEOEhUZFQ0T1dQLWxnb0V0Zlp2ZHlB?oc=5",
+     "date": "2026-12-18"
+    },
+    {
+     "title": "Falcons excited about Zachariah Branch’s future despite injury-disrupted season",
+     "source": "The Atlanta Journal-Constitution",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNTk5DRkRFWlhWYmZQZ1BDOHNNdTIzcnFWZUdDLUtfWFlGZWhrdE9sZE91aHBSaDVvWk9QUGVIc1FnTGhlMkZMTGFZWTVJRGc1ZTlkV3Vwck5WY1FtNkpGclVMVzJCZ0tfU1dRQS01NFBpVHREUzZ4VVBfWjlSVUgtTG1PT3pVYmhuNk85QnprSC1vYWdwYWFNRHJEcDFSTU90TGhuUWhQMW1wRnNqWVQzYUdhOV8?oc=5",
+     "date": "2026-12-19"
+    },
+    {
+     "title": "Injury Report: Atlanta Falcons at Washington Commanders",
+     "source": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQRXVRUlRTZkJFaXhaUWpucFd2YnNENXFmRUFyZHlMQnhZcG9GNy1SX3gxVVlwcUljdUlaNW1vb0ROWXBEeFRtcTBKYTNNSmtYcDBqeTVLUkRYclJBOEpKT2FNOThDc21QMVJ3Z3NXdjV2VlVmeTU3SEJrTG9VQUstR0N6am9ZOEkzVDkyOHprODRfV1JuTTI2YQ?oc=5",
+     "date": "2026-12-18"
+    },
+    {
+     "title": "What the Falcons' Injury Report Tells Us Ahead of Commanders Matchup",
+     "source": "Sports Illustrated",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZnRGb2szWUZNWHN0d3BBeE5MNGVSdlN1YUJKNk1LQzJHMTkyeTZEZEE0eG9wTXoyVGIyZWllcE5RNTk0dUI1RTBsOHQ0YjBpZ3JJSU5vMk11OGdPd1VBVTRnVlZZajIwSmdQeGY2Y0Y1YVVuaUZfRS1PWW4weXNtLVVnWmZLa1pteHk2dXpYeDRSRlIyYWRVc2lKRnBIZjNRUkZaVm9R?oc=5",
+     "date": "2026-12-17"
+    }
+   ],
+   "card": [
+    {
+     "kind": "out",
+     "name": "Divine Deablo",
+     "pos": "LB",
+     "status": "Injured Reserve",
+     "missed": 2,
+     "team_games": 13
+    },
+    {
+     "kind": "out",
+     "name": "Michael Penix Jr.",
+     "pos": "QB",
+     "status": "Injured Reserve",
+     "missed": 1,
+     "team_games": 13
+    }
+   ]
+  },
+  "BAL": {
+   "name": "Baltimore Ravens",
+   "items": [
+    {
+     "team": "BAL",
+     "tag": "QB",
+     "text": "QB Lamar Jackson injured reserve — on injured reserve",
+     "source": "NFL injury report",
+     "url": "https://www.nfl.com/injuries/",
+     "date": "2026-12-19"
+    },
+    {
+     "team": "BAL",
+     "tag": "QB",
+     "text": "QB Tyler Huntley injured reserve — on injured reserve",
+     "source": "NFL injury report",
+     "url": "https://www.nfl.com/injuries/",
+     "date": "2026-12-19"
+    },
+    {
+     "team": "BAL",
+     "tag": "CLUSTER",
+     "text": "2 front seven starters out: Tavius Robinson (LB, Injured Reserve), Trey Hendrickson (LB, Injured Reserve)",
+     "source": "NFL injury report",
+     "url": "https://www.nfl.com/injuries/",
+     "date": "2026-12-19"
+    },
+    {
+     "team": "BAL",
+     "tag": "KEY",
+     "text": "CB Nate Wiggins out (concussion) — Out on the Week 15 report; did not practice",
+     "source": "NFL injury report",
+     "url": "https://www.nfl.com/injuries/",
+     "date": "2026-12-19"
+    },
+    {
+     "team": "BAL",
+     "tag": "RETURNING",
+     "text": "G Olaivavega Ioane trending back — on the Week 15 report with no game status; full practice",
+     "source": "NFL injury report",
+     "url": "https://www.nfl.com/injuries/",
+     "date": "2026-12-19"
+    },
+    {
+     "team": "BAL",
+     "tag": "RETURNING",
+     "text": "WR Rashod Bateman trending back — on the Week 15 report with no game status; full practice",
+     "source": "NFL injury report",
+     "url": "https://www.nfl.com/injuries/",
+     "date": "2026-12-19"
+    }
+   ],
+   "starters_on_report": [
+    {
+     "name": "Ronnie Stanley",
+     "pos": "T",
+     "status": "Active",
+     "injury": "",
+     "note": "on the Week 15 report with no game status; did not practice",
+     "detail": "",
+     "days_old": 7,
+     "date": "2026-12-19",
+     "pct": 0.96,
+     "missed_recent": 0,
+     "missed_last": 0,
+     "missed": 0,
+     "team_games": 13,
+     "qb1": false
+    },
+    {
+     "name": "Trey Hendrickson",
+     "pos": "LB",
+     "status": "Injured Reserve",
+     "injury": "Elbow",
+     "note": "on injured reserve (Out on the Week 15 report; did not practice)",
+     "detail": "",
+     "days_old": 7,
+     "date": "2026-12-19",
+     "pct": 0.63,
+     "missed_recent": 1,
+     "missed_last": 1,
+     "missed": 1,
+     "team_games": 13,
+     "qb1": false
+    },
+    {
+     "name": "Nnamdi Madubuike",
+     "pos": "DT",
+     "status": "Active",
+     "injury": "",
+     "note": "on the Week 15 report with no game status; limited in practice",
+     "detail": "",
+     "days_old": 7,
+     "date": "2026-12-19",
+     "pct": 0.7,
+     "missed_recent": 2,
+     "missed_last": 0,
+     "missed": 0,
+     "team_games": 13,
+     "qb1": false
+    },
+    {
+     "name": "John Simpson",
+     "pos": "G",
+     "status": "Active",
+     "injury": "",
+     "note": "on the Week 15 report with no game status; full practice",
+     "detail": "",
+     "days_old": 0,
+     "date": "2026-12-19",
+     "pct": 1.0,
+     "missed_recent": 0,
+     "missed_last": 0,
+     "missed": 0,
+     "team_games": 13,
+     "qb1": false
+    },
+    {
+     "name": "Rashod Bateman",
+     "pos": "WR",
+     "status": "Active",
+     "injury": "",
+     "note": "on the Week 15 report with no game status; full practice",
+     "detail": "",
+     "days_old": 0,
+     "date": "2026-12-19",
+     "pct": 0.73,
+     "missed_recent": 1,
+     "missed_last": 1,
+     "missed": 1,
+     "team_games": 13,
+     "qb1": false
+    },
+    {
+     "name": "Kyle Hamilton",
+     "pos": "S",
+     "status": "Active",
+     "injury": "",
+     "note": "on the Week 15 report with no game status; full practice",
+     "detail": "",
+     "days_old": 0,
+     "date": "2026-12-19",
+     "pct": 0.94,
+     "missed_recent": 0,
+     "missed_last": 0,
+     "missed": 0,
+     "team_games": 13,
+     "qb1": false
+    },
+    {
+     "name": "Zay Flowers",
+     "pos": "WR",
+     "status": "Active",
+     "injury": "",
+     "note": "on the Week 15 report with no game status; full practice",
+     "detail": "",
+     "days_old": 0,
+     "date": "2026-12-19",
+     "pct": 0.73,
+     "missed_recent": 0,
+     "missed_last": 0,
+     "missed": 0,
+     "team_games": 13,
+     "qb1": false
+    },
+    {
+     "name": "Nate Wiggins",
+     "pos": "CB",
+     "status": "Out",
+     "injury": "Concussion",
+     "note": "Out on the Week 15 report; did not practice",
+     "detail": "",
+     "days_old": 0,
+     "date": "2026-12-19",
+     "pct": 0.92,
+     "missed_recent": 0,
+     "missed_last": 0,
+     "missed": 0,
+     "team_games": 13,
+     "qb1": false
+    },
+    {
+     "name": "Olaivavega Ioane",
+     "pos": "G",
+     "status": "Active",
+     "injury": "",
+     "note": "on the Week 15 report with no game status; full practice",
+     "detail": "",
+     "days_old": 0,
+     "date": "2026-12-19",
+     "pct": 0.88,
+     "missed_recent": 2,
+     "missed_last": 1,
+     "missed": 2,
+     "team_games": 13,
+     "qb1": false
+    },
+    {
+     "name": "Lamar Jackson",
+     "pos": "QB",
+     "status": "Injured Reserve",
+     "injury": "",
+     "note": "on injured reserve",
+     "detail": "",
+     "days_old": 42,
+     "date": "2026-12-19",
+     "pct": 0.71,
+     "missed_recent": 3,
+     "missed_last": 1,
+     "missed": 5,
+     "team_games": 13,
+     "qb1": false
+    },
+    {
+     "name": "Tyler Huntley",
+     "pos": "QB",
+     "status": "Injured Reserve",
+     "injury": "",
+     "note": "on injured reserve",
+     "detail": "",
+     "days_old": 42,
+     "date": "2026-12-19",
+     "pct": 0.74,
+     "missed_recent": 3,
+     "missed_last": 1,
+     "missed": 5,
+     "team_games": 13,
+     "qb1": false
+    },
+    {
+     "name": "Skylar Thompson",
+     "pos": "QB",
+     "status": "Injured Reserve",
+     "injury": "",
+     "note": "on injured reserve",
+     "detail": "",
+     "days_old": 98,
+     "date": "2026-12-19",
+     "pct": 0.0,
+     "missed_recent": 0,
+     "missed_last": 0,
+     "missed": null,
+     "team_games": null,
+     "qb1": false
+    },
+    {
+     "name": "Tavius Robinson",
+     "pos": "LB",
+     "status": "Injured Reserve",
+     "injury": "",
+     "note": "on injured reserve",
+     "detail": "",
+     "days_old": 56,
+     "date": "2026-12-19",
+     "pct": 0.72,
+     "missed_recent": 3,
+     "missed_last": 1,
+     "missed": 7,
+     "team_games": 13,
+     "qb1": false
+    },
+    {
+     "name": "Jovaughn Gwyn",
+     "pos": "OL",
+     "status": "Injured Reserve",
+     "injury": "",
+     "note": "on injured reserve",
+     "detail": "",
+     "days_old": 77,
+     "date": "2026-12-19",
+     "pct": 0.91,
+     "missed_recent": 3,
+     "missed_last": 1,
+     "missed": 10,
+     "team_games": 13,
+     "qb1": false
+    }
+   ],
+   "headlines": [
+    {
+     "title": "Ravens Place Trey Hendrickson on Injured Reserve, Ending His Season",
+     "source": "Baltimore Ravens",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNTlA3c045R3plYm0xN3RlX3NpWUp2aWdDdzkweTlsWkY0Y0FDdUpqak9DTzkycUdPVWRaNVJLc2E0RGk3Y0stb2dKaDdCZk4tMlB1ZlJIcE5PaHVDYWhPUjlHQVlObEV3ckJsSE9JT3poTlhfaTA4ZEdwVEZXbzM5MUhsajJYdllpZ3ZoQllxY1lTaFdmVXFURENrVFZqX1ptV00zckJR?oc=5",
+     "date": "2026-12-18"
+    },
+    {
+     "title": "Ravens injury report hands Steelers massive opening in Week 15",
+     "source": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPWHZ5WlRoZzJ5MmZFNnczMVFRUUdOM0N3TS1WQTRVV0JOUGFydjBMVGxlazNGN0psOXc0TDNYQlJrX3pCTTlyUWlzakxVVU01UkdLZjNWVVRObkpNck5QTHFYMG8xYmllbmVXRUtocnBLclJhMnE0b0dEeHg2aEJiZXlLbkVIeTNlNUQ5S2RXLXdCZw?oc=5",
+     "date": "2026-12-19"
+    },
+    {
+     "title": "Week 15 Injury Report (Ravens)",
+     "source": "Steelers.com",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1tTFcxU1VzR0N3RmxlLVQtV2wtTEZVeWgtcnQxSm5yR21HNHJwODlwLWppdTJoTy11cVl0Y3Q5Yzdleld3ajVuR3J0WjVDcTNqSjZaZllPWHZmM2c1RERSWkJDSjc4OEhpTnc?oc=5",
+     "date": "2026-12-18"
+    },
+    {
+     "title": "Ravens’ Tyler Loop To Return From Injury At Steelers",
+     "source": "Dallas Hoops Journal",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPSWFaTTJVdjlFR3ppTnAwQ08taWhxWGx2dkVBVDJGV2pYQUdrT3Q4RWV0SF9SRHNIU05zd1lfR09iM2UyUl9pNjh3bi0xU2toLV9SYjNveTlENzNvWTVhVktJSjBHbldhMDJ0aVdGTmtMRjgxaVI3OTdSb25rdzhWVmotU2N2S3loTlN5eWJGRQ?oc=5",
+     "date": "2026-12-19"
+    }
+   ],
+   "card": [
+    {
+     "kind": "out",
+     "name": "Jovaughn Gwyn",
+     "pos": "OL",
+     "status": "Injured Reserve",
+     "missed": 10,
+     "team_games": 13
+    },
+    {
+     "kind": "out",
+     "name": "Nate Wiggins",
+     "pos": "CB",
+     "status": "Out",
+     "missed": 0,
+     "team_games": 13
+    },
+    {
+     "kind": "cluster",
+     "unit": "front seven",
+     "players": [
+      {
+       "kind": "out",
+       "name": "Trey Hendrickson",
+       "pos": "LB",
+       "status": "Injured Reserve",
+       "missed": 1,
+       "team_games": 13
+      },
+      {
+       "kind": "out",
+       "name": "Tavius Robinson",
+       "pos": "LB",
+       "status": "Injured Reserve",
+       "missed": 7,
+       "team_games": 13
+      }
+     ]
+    }
+   ]
+  },
+  "BUF": {
+   "name": "Buffalo Bills",
+   "items": [],
+   "starters_on_report": [
+    {
+     "name": "DJ Moore",
+     "pos": "WR",
+     "status": "Active",
+     "injury": "",
+     "note": "on the Week 15 report with no game status; limited in practice",
+     "detail": "",
+     "days_old": 0,
+     "date": "2026-12-19",
+     "pct": 0.62,
+     "missed_recent": 0,
+     "missed_last": 0,
+     "missed": 0,
+     "team_games": 13,
+     "qb1": false
+    },
+    {
+     "name": "Terrel Bernard",
+     "pos": "DT",
+     "status": "Active",
+     "injury": "",
+     "note": "on the Week 15 report with no game status; did not practice",
+     "detail": "",
+     "days_old": 14,
+     "date": "2026-12-19",
+     "pct": 0.84,
+     "missed_recent": 0,
+     "missed_last": 0,
+     "missed": 0,
+     "team_games": 13,
+     "qb1": false
+    }
+   ],
+   "headlines": [
+    {
+     "title": "Greg Rousseau Injury Update Confirms Buffalo Bills Edge Rusher's Week 15 Status",
+     "source": "Sports Illustrated",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQNnFYeXJodDNkQXJJQXMxX21GcUVPQW9uX2xiamhZbm5GOXF6a3NlR1AyS3ZZQ2dtQ1UyeGtNdG9vbFdyN3BGNmRQNllLX0tla2stTDBWSlBwd21JYkpBSHREa1N4R19ybjNzdWxUaVJNX1R0QzV1TFgxdmlOZ0VWWVlmM2NtTXVuVTRUNE94R1JPOWVMbjFPOVo5UHBnMDROS2hXNQ?oc=5",
+     "date": "2026-12-19"
+    },
+    {
+     "title": "Buffalo Bills injury report vs. Bears | Week 15",
+     "source": "Buffalo Bills",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOSTJPQUNrMkpsZXE4R2RDelNnQk42eWNWZU9zeDF0MkRtZmo0MlhsWEdyREJXc2J0Z3FzSWdFSV9FaFZMM09JcG1xTnFEcm9TbXJFcGh3RHRhQ3BuLVVsZEc1VV9vRm5IeXJYTlJfYndUR0tDcXI1R3B2U1RlQ3h5YklvR08?oc=5",
+     "date": "2026-12-17"
+    },
+    {
+     "title": "Bears Week 15 injury report vs. Bills: Coby Bryant return not ruled out for Buffalo game",
+     "source": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNVHVfRXpxeHQ3RmR3aktxQVBXek9nMUM4cFpCNm1JS1RVSHBaRTQzNndNZEY4bFlmclpTa0ZlY3cxNmlXdFBRRHpYSGt3VkZVSU1MS0FzU3AyTW5uUTUtRUplY1lUeG4yd0VQLW1ZZ2ZjTnY3ZzZjUVhaVklzUENCNlZJX2JncXc?oc=5",
+     "date": "2026-12-19"
+    },
+    {
+     "title": "Key Bills WR lands on Thursday’s injury report; Rousseau’s game status revealed",
+     "source": "Buffalo Rumblings",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOdFVFZ19KUVFvV3Z2ZGcxTVBZUElPS2Yyc2MxRG5OcnVEdWhObGM1YmQ3MThfOTR0ZjRPckFpXzhtaUdNdE9jaWQxZWpFbG5RVzlCVVk4Y3VjcW9qTk9mY3dBMnREcGZUWGlId0h0YWRJcEEtZ0JtWWx0djlIYmtjdHNfUmJNLURGUEpvRG43MzN2WjAxZ2NIMzZyXzBXUkduSjA5QzdrUE5sTmQ4VHlCaTlIdk5nQVRpbEFHNg?oc=5",
+     "date": "2026-12-17"
+    }
+   ],
+   "card": []
+  },
+  "CAR": {
+   "name": "Carolina Panthers",
+   "items": [
+    {
+     "team": "CAR",
+     "tag": "CLUSTER",
+     "text": "2 secondary starters out: Jaycee Horn (CB, Injured Reserve), Akayleb Evans (DB, Injured Reserve)",
+     "source": "NFL injury report",
+     "url": "https://www.nfl.com/injuries/",
+     "date": "2026-12-19"
+    },
+    {
+     "team": "CAR",
+     "tag": "CLUSTER",
+     "text": "2 front seven starters out: Devin Lloyd (LB, Out), Patrick Jones II (LB, Out)",
+     "source": "NFL injury report",
+     "url": "https://www.nfl.com/injuries/",
+     "date": "2026-12-19"
+    },
+    {
+     "team": "CAR",
+     "tag": "KEY",
+     "text": "G Damien Lewis questionable (ankle) — Questionable on the Week 15 report; limited in practice",
+     "source": "NFL injury report",
+     "url": "https://www.nfl.com/injuries/",
+     "date": "2026-12-19"
+    }
+   ],
+   "starters_on_report": [
+    {
+     "name": "Derrick Brown",
+     "pos": "DT",
+     "status": "Active",
+     "injury": "",
+     "note": "on the Week 15 report with no game status; limited in practice",
+     "detail": "",
+     "days_old": 0,
+     "date": "2026-12-19",
+     "pct": 0.7,
+     "missed_recent": 0,
+     "missed_last": 0,
+     "missed": 0,
+     "team_games": 13,
+     "qb1": false
+    },
+    {
+     "name": "Damien Lewis",
+     "pos": "G",
+     "status": "Questionable",
+     "injury": "Ankle",
+     "note": "Questionable on the Week 15 report; limited in practice",
+     "detail": "",
+     "days_old": 0,
+     "date": "2026-12-19",
+     "pct": 0.94,
+     "missed_recent": 0,
+     "missed_last": 0,
+     "missed": 0,
+     "team_games": 13,
+     "qb1": false
+    },
+    {
+     "name": "Chuba Hubbard",
+     "pos": "RB",
+     "status": "Active",
+     "injury": "",
+     "note": "on the Week 15 report with no game status; full practice",
+     "detail": "",
+     "days_old": 14,
+     "date": "2026-12-19",
+     "pct": 0.81,
+     "missed_recent": 0,
+     "missed_last": 0,
+     "missed": 0,
+     "team_games": 13,
+     "qb1": false
+    },
+    {
+     "name": "Jaycee Horn",
+     "pos": "CB",
+     "status": "Injured Reserve",
+     "injury": "Quadricep",
+     "note": "on injured reserve (Questionable on the Week 15 report; limited in practice)",
+     "detail": "",
+     "days_old": 0,
+     "date": "2026-12-19",
+     "pct": 0.87,
+     "missed_recent": 3,
+     "missed_last": 1,
+     "missed": 10,
+     "team_games": 13,
+     "qb1": false
+    },
+    {
+     "name": "Patrick Jones II",
+     "pos": "LB",
+     "status": "Out",
+     "injury": "Ankle",
+     "note": "Out on the Week 15 report; did not practice",
+     "detail": "",
+     "days_old": 7,
+     "date": "2026-12-19",
+     "pct": 0.67,
+     "missed_recent": 2,
+     "missed_last": 1,
+     "missed": 1,
+     "team_games": 13,
+     "qb1": false
+    },
+    {
+     "name": "Devin Lloyd",
+     "pos": "LB",
+     "status": "Out",
+     "injury": "Groin",
+     "note": "Out on the Week 15 report; did not practice",
+     "detail": "",
+     "days_old": 0,
+     "date": "2026-12-19",
+     "pct": 0.89,
+     "missed_recent": 0,
+     "missed_last": 0,
+     "missed": 0,
+     "team_games": 13,
+     "qb1": false
+    },
+    {
+     "name": "Bryce Young",
+     "pos": "QB",
+     "status": "Active",
+     "injury": "",
+     "note": "on the Week 15 report with no game status; full practice",
+     "detail": "",
+     "days_old": 28,
+     "date": "2026-12-19",
+     "pct": 0.97,
+     "missed_recent": 0,
+     "missed_last": 0,
+     "missed": 0,
+     "team_games": 13,
+     "qb1": true
+    },
+    {
+     "name": "Taylor Moton",
+     "pos": "OL",
+     "status": "Injured Reserve",
+     "injury": "",
+     "note": "on injured reserve",
+     "detail": "",
+     "days_old": 98,
+     "date": "2026-12-19",
+     "pct": 0.7,
+     "missed_recent": 3,
+     "missed_last": 1,
+     "missed": 7,
+     "team_games": 13,
+     "qb1": false
+    },
+    {
+     "name": "Akayleb Evans",
+     "pos": "DB",
+     "status": "Injured Reserve",
+     "injury": "",
+     "note": "on injured reserve",
+     "detail": "",
+     "days_old": 49,
+     "date": "2026-12-19",
+     "pct": 0.73,
+     "missed_recent": 3,
+     "missed_last": 1,
+     "missed": 7,
+     "team_games": 13,
+     "qb1": false
+    }
+   ],
+   "headlines": [
+    {
+     "title": "Dave Canales on Devin Lloyd and Jaycee Horn's injury status",
+     "source": "Carolina Panthers",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOcGcyb0xUdVlmT0pFRlF1UF9hNWVfWjQ5VjJWWkg0a1lvYWZ0bGVnZzJlNTc1VmR5WnRLSUdKSHF6NjhRQ3FhWDdaQVJneEZZRlNTN0ExWnhxbDFNYUtmSS16RExkOEZrMld2Slh2UEQxV19lNDRFRWNVWTNSNnVybXZTcG5Dd0hPSWtIdk9rSWJtYmp2?oc=5",
+     "date": "2026-12-19"
+    },
+    {
+     "title": "Week 15 Injury Report | Bengals at Panthers",
+     "source": "Cincinnati Bengals",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9xSzE4ZmVWZFhPUGlJcDZYZjNHZEhFTklEVE83TEYtYmFjenFncVpCWV9kZW1YcC1MT3BYTVFJOVIzY1o0NGkwSGw5WFBMem1YZ25uck40eDZJZ3BueTFkS1JnYS1SNE5ReVpybkVhQVg2X0pHcmRXZG9uSEo?oc=5",
+     "date": "2026-12-18"
+    },
+    {
+     "title": "Carolina Panthers’ Final Injury Report: Updates on Jaycee Horn, Devin Lloyd, and more",
+     "source": "Sports Illustrated",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPVmxuc2h3Q05FZzBydXNIRjZoOUNEQmlxTzNKY29LNXpEd3FqdEJ3Z1I1XzdkNzRvelF6SE42elRQejFsTlAxVVVSLWJqWDNMa1JkaWdEd2FPamhUaDdDR280TXg1VVh5ZVZUWGpmRzBKX3NsakhweFlYS2VaSTI3a1lYSmpNX0NRc3cyOHJyd0V3TDNYa3FMX3ZvQ3ozZVg0T0VraVRVRVptS1k2a0JlNmljUjh4WVVBSlE?oc=5",
+     "date": "2026-12-18"
+    },
+    {
+     "title": "Panthers Injury Report & Transactions - Week 15",
+     "source": "Cat Scratch Reader",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOMmJJaWhuMEhKczM3NlZxanN6Vkx2bTBvLXZORm9FZHJNa0Uzdzk0X1BheENkcDFpeEg3cHd2VXEzZXI5c05yemw4bGRMaG9vUkNGaHlYYTlOTnZ6VmRKTDJ3MW5MUVNSck5zMHFqNGdBNlVlU1RmcWZ1V1Y5ejBVcHM3TFVtaEF1ZExIcW5sZTIyOVdvRmM0N29aa3E3WDFibkE4ZUpWYldfcVRmZ0E?oc=5",
+     "date": "2026-12-18"
+    }
+   ],
+   "card": [
+    {
+     "kind": "out",
+     "name": "Jaycee Horn",
+     "pos": "CB",
+     "status": "Injured Reserve",
+     "missed": 10,
+     "team_games": 13
+    },
+    {
+     "kind": "out",
+     "name": "Devin Lloyd",
+     "pos": "LB",
+     "status": "Out",
+     "missed": 0,
+     "team_games": 13
+    },
+    {
+     "kind": "maybe",
+     "name": "Damien Lewis",
+     "pos": "G",
+     "status": "Questionable",
+     "missed": 0,
+     "team_games": 13
+    }
+   ]
+  },
+  "CHI": {
+   "name": "Chicago Bears",
+   "items": [
+    {
+     "team": "CHI",
+     "tag": "KEY",
+     "text": "LB Devin Bush injured reserve — on injured reserve",
+     "source": "NFL injury report",
+     "url": "https://www.nfl.com/injuries/",
+     "date": "2026-12-19"
+    },
+    {
+     "team": "CHI",
+     "tag": "RETURNING",
+     "text": "RB D'Andre Swift trending back — on the Week 15 report with no game status; full practice",
+     "source": "NFL injury report",
+     "url": "https://www.nfl.com/injuries/",
+     "date": "2026-12-19"
+    }
+   ],
+   "starters_on_report": [
+    {
+     "name": "D'Andre Swift",
+     "pos": "RB",
+     "status": "Active",
+     "injury": "",
+     "note": "on the Week 15 report with no game status; full practice",
+     "detail": "",
+     "days_old": 0,
+     "date": "2026-12-19",
+     "pct": 0.6,
+     "missed_recent": 1,
+     "missed_last": 1,
+     "missed": 1,
+     "team_games": 13,
+     "qb1": false
+    },
+    {
+     "name": "Austin Booker",
+     "pos": "DE",
+     "status": "Questionable",
+     "injury": "Oblique",
+     "note": "Questionable on the Week 15 report; limited in practice",
+     "detail": "",
+     "days_old": 0,
+     "date": "2026-12-19",
+     "pct": 0.64,
+     "missed_recent": 0,
+     "missed_last": 0,
+     "missed": 0,
+     "team_games": 13,
+     "qb1": false
+    },
+    {
+     "name": "Colston Loveland",
+     "pos": "TE",
+     "status": "Out",
+     "injury": "Knee",
+     "note": "Out on the Week 15 report; did not practice",
+     "detail": "",
+     "days_old": 14,
+     "date": "2026-12-19",
+     "pct": 0.8,
+     "missed_recent": 2,
+     "missed_last": 1,
+     "missed": 2,
+     "team_games": 13,
+     "qb1": false
+    },
+    {
+     "name": "Devin Bush",
+     "pos": "LB",
+     "status": "Injured Reserve",
+     "injury": "",
+     "note": "on injured reserve",
+     "detail": "",
+     "days_old": 0,
+     "date": "2026-12-19",
+     "pct": 0.92,
+     "missed_recent": 0,
+     "missed_last": 0,
+     "missed": 0,
+     "team_games": 13,
+     "qb1": false
+    },
+    {
+     "name": "Cole Kmet",
+     "pos": "TE",
+     "status": "Injured Reserve",
+     "injury": "",
+     "note": "on injured reserve",
+     "detail": "",
+     "days_old": 49,
+     "date": "2026-12-19",
+     "pct": 0.61,
+     "missed_recent": 3,
+     "missed_last": 1,
+     "missed": 6,
+     "team_games": 13,
+     "qb1": false
+    },
+    {
+     "name": "Braxton Jones",
+     "pos": "OL",
+     "status": "Injured Reserve",
+     "injury": "",
+     "note": "on injured reserve",
+     "detail": "",
+     "days_old": 77,
+     "date": "2026-12-19",
+     "pct": 0.65,
+     "missed_recent": 3,
+     "missed_last": 1,
+     "missed": 10,
+     "team_games": 13,
+     "qb1": false
+    }
+   ],
+   "headlines": [
+    {
+     "title": "Bears Catch a Huge Break in Bills' Latest Injury Update Ahead of Week 15 Showdown",
+     "source": "Sports Illustrated",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPa2Z3VVdod2NWX3RhcVc3cjJ6UGE3SmxoQWxMZF9Rb2dPZW9fSFFCbWt2N0ktVG5rdkV3X0lKTmQ0dXM4TFpKeEVqXy10Mk1kLWJja1lQUWw2RHhVcUhrMGpuN3llUDFoZy1HaW83bDk2VDNFMy1jQ1E2Zzl5UmUtV1M0am0wblZ4NHlhY0hDUHYxQQ?oc=5",
+     "date": "2026-12-19"
+    },
+    {
+     "title": "Injury Update: 4 players out for Saturday night's game in Buffalo",
+     "source": "Chicago Bears",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNUnNFU09ybndNR1R0dkpYbEJRanFJd2Q2Wndxak9YaW5JSExBTDZydC04UUEwMFlhRWo5SEhHTWNnNDZPcVQzajZ2THUwSklRWEZ2UC1WX1F0bjQzMTBnNXE0ZGxhRnJnWVU1UUFuNmdRTXM3azhEaURuR2l6VG5SVC1Sb3kyZ2lTS2RkeGJueHlQdGhVOEMwWFVXb09tQUU?oc=5",
+     "date": "2026-12-17"
+    },
+    {
+     "title": "Bears Week 15 injury report vs. Bills: Coby Bryant return not ruled out for Buffalo game",
+     "source": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNVHVfRXpxeHQ3RmR3aktxQVBXek9nMUM4cFpCNm1JS1RVSHBaRTQzNndNZEY4bFlmclpTa0ZlY3cxNmlXdFBRRHpYSGt3VkZVSU1MS0FzU3AyTW5uUTUtRUplY1lUeG4yd0VQLW1ZZ2ZjTnY3ZzZjUVhaVklzUENCNlZJX2JncXc?oc=5",
+     "date": "2026-12-19"
+    },
+    {
+     "title": "Bears vs. Bills Injury Report: Chicago has 4 out, Austin Booker questionable",
+     "source": "Windy City Gridiron",
+     "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQc0V6aWpEbDhyQnd0aGJIdHdpRXNrdzd6NkdvcUJOa25yX25tcTFNQnlvQVY3QWlkQUNYaW5QOUJmckVpRnJnLWpLczVKTmVuZFRidkdrZUZObGk4eUg1ZWl0YTBIbGJIcWw2TEVDY0FQdDR5c21uenZYOUJvTkotd3oyRXltZUNFVU1OS05RX0h4UmhuMGsxRXR0WjhXN2FRcE01Snh2TnhRRUFZVklWQkphOWNMSzgzRGJRS2tfOGhNVXFxOHFsT0YtNkk5T3R5R0hrTWZWcnBNZVpNTFN5OUs2ZklIZEVPaVhOdkQ2eEg?oc=5",
+     "date": "2026-12-17"
+    }
+   ],
+   "card": [
+    {
+     "kind": "out",
+     "name": "Colston Loveland",
+     "pos": "TE",
+     "status": "Out",
+     "missed": 2,
+     "team_games": 13
+    },
+    {
+     "kind": "out",
+     "name": "Devin Bush",
+     "pos": "LB",
+     "status": "Injured Reserve",
+     "missed": 0,
+     "team_games": 13
+    },
+    {
+     "kind": "returning",
+     "name": "D'Andre Swift",
+     "pos": "RB",
+     "status": "Active",
+     "missed": 1,
+     "team_games": 13
+    }
+   ]
+  },
+  "CIN": {
+   "name": "Cincinnati Bengals",
+   "items": [],
+   "starters_on_report": [
+    {
+     "name": "Jonathan Allen",
+     "pos": "DT",
+     "status": "Active",
+     "injury": "",
+     "note": "on the Week 15 report with no game status; limited in practice",
+     "detail": "",
+     "days_old": 56,
+     "date": "2026-12-19",
+     "pct": 0.61,
+     "missed_recent": 0,
+     "missed_last": 0,
+     "missed": 0,
+     "team_games": 13,
+     "qb1": false
+    },
+    {
+     "name": "Dexter Lawrence",
+     "pos": "DT",
+     "status": "Active",
+     "injury": "",
+     "note": "on the Week 15 report with no game status; did not practice",
+     "detail": "",
+     "days_old": 56,
+     "date": "2026-12-19",
+     "pct": 0.7,
+     "missed_recent": 0,
+     "missed_last": 0,
+     "missed": 0,
+     "team_games": 13,
+     "qb1": false
+    },
+    {
+     "name": "Joe Burrow",
+     "pos": "QB",
+     "status": "Active",
+     "injury": "",
+     "note": "on the Week 15 report with no game status; limited in practice",
+     "detail": "",
+     "days_old": 7,
+     "date": "2026-12-19",
+     "pct": 0.99,
+     "missed_recent": 0,
+     "missed_last": 0,
+     "missed": 0,
+     "team_games": 13,
+     "qb1": true
+    }
+   ],
+   "headlines": [
+    {
+     "title": "Week 15 Injury Report | Bengals at Panthers",
+     "source": "Cincinnati Bengals",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9xSzE4ZmVWZFhPUGlJcDZYZjNHZEhFTklEVE83TEYtYmFjenFncVpCWV9kZW1YcC1MT3BYTVFJOVIzY1o0NGkwSGw5WFBMem1YZ25uck40eDZJZ3BueTFkS1JnYS1SNE5ReVpybkVhQVg2X0pHcmRXZG9uSEo?oc=5",
+     "date": "2026-12-18"
+    },
+    {
+     "title": "Bengals Injury Report: Joe Burrow Dealing With Injury Following Thursday Panthers Practice",
+     "source": "Sports Illustrated",
+     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPWkxHY3NSM3E5RzJkeTFvWGlfWGdzOUdrUjRoeGtCbTlyX09FMEhYT3RSNVZ1RUR2RW9TTFVDdC1Dd0NHVFFjQVpldzY4Ul8tZ3lLOS1UaVBPWV9vR2F1VV9Kdk9VaTRnQTU2SzVxaWFpNmllUFd2ejV4ajhQZlZxQ1RYdXBoQzdOS3JfUWFxR0NYSkk3RmFxTGRwVWtJTUJlQjNWMjhiWC0tQWwyYkp0SG93S3FCRDNHSERjNlZ1NjQzZU9PUjdKOFhPa09VXzh4eXNvYg?oc=5",
+     "date": "2026-12-17"
+    },
+    {
+     "title": "Week 15 Friday Injury Report: Three ruled out for Bengals game",
+     "source": "Carolina Panthers",
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQRDh4T2EzY2dyekxpcE5MWExQdlBzaVRKQnA1dlFrTkpVSjdXSWZnSW9YQ1UwQUdMNExaRUhiT05WdEEzVFpUcVdpZk54SkdzYmhLUFNjTUpWRDR2REhTQ19GWHk0NWpmWGVlU3pFeG1MX1VrRHRkY1R5Zk9FR25QclVIREdwbHhjdFRGOFhRLXFKeEhSREM0NjJKV0ZQQ0g4N2tuSmRBd2FfTnU0V1JET0RwcFJ3YW9hVVZCSm4wU1FXX1ByLTZj?oc=5",
+     "date": "2026-12-18"
+    },
+    {
+     "title": "Cincinnati Bengals Injury Report Week 14",
+     "source": "A to Z Sports",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBRRzVpdWFtS2xzSU5oeU9mdTlxNFdBbHc1ZXZsSGxJOHRnWDltNnlqdGRRV05NZFUtX1cwaUN3STRWUjNNZVllZTN5Yl80cHMwYlk4RG84ckZUOVZiNi1nZ1VWV3VNeVdLY0ZnY0oyNnlteXM?oc=5",
+     "date": "2026-12-16"
+    }
+   ],
+   "card": []
+  },
+  "CLE": {
+   "name": "Cleveland Browns",
+   "items": [
+    {
+     "team": "CLE",
+     "tag": "QB",
+     "text": "QB Deshaun Watson injured reserve — on injured reserve",
+     "source": "NFL injury report",
+     "url": "https://www.nfl.com/injuries/",
+     "date": "2026-12-19"
+    },
+    {
+     "team": "CLE",
+     "tag": "KEY",
+     "text": "LB Carson Schwesinger injured reserve — on injured reserve",
+     "source": "NFL injury report",
+     "url": "https://www.nfl.com/injuries/",
+     "date": "2026-12-19"
+    }
+   ],
+   "starters_on_report": [
+    {
+     "name": "Maliek Collins",
+     "pos": "DT",
+     "status": "Active",
+     "injury": "",
+     "note": "on the Week 15 report with no game status; full practice",
+     "detail": "",
+     "days_old": 0,
+     "date": "2026-12-19",
+     "pct": 0.63,
+     "missed_recent": 0,
+     "missed_last": 0,
+     "missed": 0,
+     "team_games": 13,
+     "qb1": false
+    },
+    {
+     "name": "Tytus Howard",
+     "pos": "T",
+     "status": "Active",
+     "injury": "",
+     "note": "on the Week 15 report with no game status; full practice",
+     "detail": "",
+     "days_old": 14,
+     "date": "2026-12-19",
+     "pct": 0.93,
+     "missed_recent": 0,
+     "missed_last": 0,
+     "missed": 0,
+     "team_games": 13,
+     "qb1": false
+    },
+    {
+     "name": "Elgton Jenkins",
+     "pos": "C",
+     "status": "Active",
+     "injury": "",
+     "note": "on the Week 15 report with no game status; full practice",
+     "detail": "",
+     "days_old": 21,
+     "date": "2026-12-19",
+     "pct": 1.0,
+     "missed_recent": 0,
+     "missed_last": 0,
+     "missed": 0,
+     "team_games": 13,
+     "qb1": false
+    },
+    {
+     "name": "Isaiah McGuire",
+     "pos": "DE",
+     "status": "Active",
+     "injury": "",
+     "note": "on the Week 15 report with no game status; full practice",
+     "detail": "",
+     "days_old": 0,
+     "date": "2026-12-19",
+     "pct": 0.62,
+     "missed_recent": 0,
+     "missed_last": 0,
+     "missed": 0,
+     "team_games": 13,
+     "qb1": false
+    },
+    {
+     "name": "Jared Verse",
+     "pos": "DE",
+     "status": "Active",
+     "injury": "",
+     "note": "on the Week 15 report with no game status; full practice",
+     "detail": "",
+     "days_old": 0,
+     "date": "2026-12-19",
+     "pct": 0.64,
+     "missed_recent": 0,
+     "missed_last": 0,
+     "missed": 0,
+     "team_games": 13,
+     "qb1": false
+    },
+    {
+     "name": "Harold Fannin Jr.",
+     "pos": "TE",
+     "status": "Active",
+     "injury": "",
+     "note": "on the Week 15 report with no game status; full practice",
+     "detail": "",
+     "days_old": 21,
+     "date": "2026-12-19",
+     "pct": 0.86,
+     "missed_recent": 0,
+     "missed_last": 0,
+     "missed": 0,
+     "team_games": 13,
+     "qb1": false
+    },
+    {
+     "name": "Denzel Boston",
+     "pos": "WR",
+     "status": "Questionable",
+     "injury": "Concussion",
+     "note": "Questionable on the Week 15 report; limited in practice",
+     "detail": "",
+     "days_old": 0,
+     "date": "2026-12-19",
+     "pct": 0.81,
+     "missed_recent": 1,
+     "missed_last": 0,
+     "missed": 0,
+     "team_games": 13,
+     "qb1": false
+    },
+    {
+     "name": "Deshaun Watson",
+     "pos": "QB",
+     "status": "Injured Reserve",
+     "injury": "",
+     "note": "on injured reserve",
+     "detail": "",
+     "days_old": 14,
+     "date": "2026-12-19",
+     "pct": 0.99,
+     "missed_recent": 2,
+     "missed_last": 1,
+     "missed": 2,
+     "team_games": 13,
+     "qb1": true
+    },
+    {
+     "name": "Carson Schwesinger",
+     "pos": "LB",
+     "status": "Injured Reserve",
+     "injury": "",
+     "note": "on injured reserve",
+     "detail": "",
+     "days_old": 7,
+     "date": "2026-12-19",
+     "pct": 0.98,
+     "missed_recent": 1,
+     "missed_last": 1,
+     "missed": 1,
+     "team_games": 13,
+     "qb1": false
+    }
+   ],
+   "headlines": [
+    {
+     "title": "Denzel Boston questionable for Week 15 against the Giants | Injury Report",
+     "source": "Cleveland Browns",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOYUotSGRqdUhPOC01bndHUVF6eDZvTjFWNkVrR0MzRXVtREphdnRtYVg0VE9GY0pSRi16cFBtNG1UbzZDYzJENWdjZDZHWm1KSDJNQnZDMVVqVW9VbnhQTFhlVVFhaU93QU9YUXhSWTFhQmFmVGQ4MFVPYTIwcGpWSEdtalVURkZTNmV4Wi14N3R4UmkzanFZV2xxc3hQMW5iNWstdmNvNlhQSktt?oc=5",
+     "date": "2026-12-18"
+    },
+    {
+     "title": "Browns injury update: Good news for Jared Verse, bad news for Quinshon Judkins",
+     "source": "Dawg Pound Daily",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQSXF6R1FtcThaLW9zd1F6VUJnNjdETU1XR2pGODJEQlpYemM3WEJ4Z2V6dXpEVWpWTmlkSzVyMVF5YWdMc05QWlVOSnJ5cHpDb1pBMTN5d1RQbGtnWVAtcVBWSE1FY09SZ1Rzb182SWwwU3Z4cEZKQ19Hcm9wSDlwV3k0RlpTV2NTU3ZRcEZxVlB2d1Y2alpoR3YwRVhMXzNlT3NLaVg0VlZnZ1RqS1ptckhkZ3VHMXc?oc=5",
+     "date": "2026-12-17"
+    },
+    {
+     "title": "Injury Report: Statuses for Giants vs. Browns",
+     "source": "Giants.com",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPQXFwRk0wVmRhNFZkbHdtMG15MjlFRFlzbGtYZlVmbWNsYkRTNzNMd1BwTXJjbGFhMzhqU1FnN2ZjSlRQWmxZOWxfSmJYSm1yckt1N0pPSFZvNC16ci1ELVNyUXdwVHI3Qm1yaDhwZmFTNTNqVXNhdE15cFVPWnNWODZkZmI4LWhMSmh3bGE1MXFpS3U2TGV3cjVQcw?oc=5",
+     "date": "2026-12-18"
+    },
+    {
+     "title": "NY Giants vs Browns final injury report ahead of Sunday's big game",
+     "source": "Bergen Record",
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNSjBRZE5HREFjMjR1bzFNVWFhTEN6ZnJqVWxzQUNqdXB2VmNoUnZyV1d6MXAxbFgxb2w1RjR5NnZ4WFJOX3l3RnFCMkJXOERWSjZEU1liT190SFJON3NSRGNlamJ0QThPUGlXeDJXZkJkN3hSNWg2d1o0STNMN0FiczBxbVRqUFRzbmdIRTFxdjBNYTZKd3FLdnFPNmRIZjl5RVlOQnAwQS1HcTA2NHYxc1hTZkpaSHUyUVlxQ2NjZDk2M0xVTVhr?oc=5",
+     "date": "2026-12-19"
+    }
+   ],
+   "card": [
+    {
+     "kind": "out",
+     "name": "Deshaun Watson",
+     "pos": "QB",
+     "status": "Injured Reserve",
+     "missed": 2,
+     "team_games": 13
+    },
+    {
+     "kind": "out",
+     "name": "Carson Schwesinger",
+     "pos": "LB",
+     "status": "Injured Reserve",
+     "missed": 1,
+     "team_games": 13
+    },
+    {
+     "kind": "maybe",
+     "name": "Denzel Boston",
+     "pos": "WR",
+     "status": "Questionable",
+     "missed": 0,
+     "team_games": 13
+    }
+   ]
+  },
+  "DAL": {
+   "name": "Dallas Cowboys",
+   "items": [],
+   "starters_on_report": [
+    {
+     "name": "Quinnen Williams",
+     "pos": "DT",
+     "status": "Active",
+     "injury": "",
+     "note": "on the Week 15 report with no game status; full practice",
+     "detail": "",
+     "days_old": 0,
+     "date": "2026-12-19",
+     "pct": 0.64,
+     "missed_recent": 0,
+     "missed_last": 0,
+     "missed": 0,
+     "team_games": 13,
+     "qb1": false
+    },
+    {
+     "name": "Tyler Booker",
+     "pos": "G",
+     "status": "Active",
+     "injury": "",
+     "note": "on the Week 15 report with no game status; full practice",
+     "detail": "",
+     "days_old": 0,
+     "date": "2026-12-19",
+     "pct": 0.93,
+     "missed_recent": 2,
+     "missed_last": 0,
+     "missed": 0,
+     "team_games": 13,
+     "qb1": false
+    },
+    {
+     "name": "Caleb Downs",
+     "pos": "S",
+     "status": "Active",
+     "injury": "",
+     "note": "on the Week 15 report with no game status; full practice",
+     "detail": "",
+     "days_old": 0,
+     "date": "2026-12-19",
+     "pct": 0.93,
+     "missed_recent": 0,
+     "missed_last": 0,
+     "missed": 0,
+     "team_games": 13,
+     "qb1": false
+    },
+    {
+     "name": "DaRon Bland",
+     "pos": "DB",
+     "status": "Injured Reserve",
+     "injury": "",
+     "note": "on injured reserve",
+     "detail": "",
+     "days_old": 28,
+     "date": "2026-12-19",
+     "pct": 0.89,
+     "missed_recent": 3,
+     "missed_last": 1,
+     "missed": 3,
+     "team_games": 13,
+     "qb1": false
+    },
+    {
+     "name": "TJ Bass",
+     "pos": "OL",
+     "status": "Injured Reserve",
+     "injury": "",
+     "note": "on injured reserve",
+     "detail": "",
+     "days_old": 14,
+     "date": "2026-12-19",
+     "pct": 0.94,
+     "missed_recent": 1,
+     "missed_last": 1,
+     "missed": 1,
+     "team_games": 13,
+     "qb1": false
+    }
+   ],
+   "headlines": [
+    {
+     "title": "Dallas Cowboys List 2 Players as Questionable on Final Injury Report vs. Rams",
+     "source": "Sports Illustrated",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQV213TktRWW53ZTljcDRkNTZrSkhNWnFtSkN4QWhab05hTEJDQjlobVZkcENNR1NkWThwcjc1RXdLMGs1UllYaVNEMHJfcTZrMEFjOUtQa0VpUDBNQVM5MlNDbHFsbURuZERtYURNVWFaRlFHbGtIS0tna1ZSUGYwTm9UT09fblhWM3praFE5ZzhqSHQteXVmOE5YRzZvdEN6NVM0RFhjSmVrUQ?oc=5",
+     "date": "2026-12-18"
+    },
+    {
+     "title": "Sean McVay & Myles Garrett break down the Week 15 injury report, stopping the Cowboys' offense & more",
+     "source": "Rams",
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQdUNINzdsajQzVWNFWGpBazVRM3N4a2Z6OWYxSzZwSWRBM3Z2TUtfOTdmZ2luU2w4MWhTVVRTYWNXWk9tYnVzY2l4OUdheUQzZGJJY0N6NnNhZFlYdzJ6aFJ1emNERkNoS19Hbkl4OEExT0h1SWY1b2dYc1MxT2liMzFDUXlMSUZyX3VLY0VmbmdiRDB5Z1A2bnpfaTdKbV9nUWtqOFVNczhOSTV2UWpkY0ozekdfWEFnd0d4djB5UlFtUU5wNG51Vw?oc=5",
+     "date": "2026-12-18"
+    },
+    {
+     "title": "Cowboys GM Jerry Jones Refuses to Rest Stars Despite Injury Threats",
+     "source": "NewsBreak: Local News & Alerts",
+     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNQnJqd1ZXeEo3SWhFbFlCcDdWNzV5MHhocWNpdlZMek85RFU3c0N4Y05lUUNONGk5NE84WnlETVA3MGJTREFUMUNMWnVqZG1fUGtZZTJ3QzN5aHhhdUZxS09GZFJnTlUwbFVSZGJ3dW4xSUZ2SUtVUVVKVENOZmQtSkU0TWpQdEpEVHZOcUJqMkd5MnNpSlp4WHRhaXR6YnlYbkVVdlVsX1VrNDhFdHlsVkRtX2hQN1RJVFNpdXJicDMxaEdUdkRmMDFZeTlYWGlqa2c?oc=5",
+     "date": "2026-12-19"
+    },
+    {
+     "title": "Week 15 Injury Report: Cowboys list 2 starters as questionable",
+     "source": "Inside The Star",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOTVJDaThmMHdJMWlQV2ltZ3lNRE1XSVNTbXM1cVYxYlpXbGljczAyRUJTRVhIS2gzd1VrOHZEaWk1aF9wWkdHYV9oTFllRzlYay11VmNMbEQ0RDB2M3NKTllqYTNmcVl2Q3NZb0pqWmo1SnZnd1pIb2pfTlJpZFVCajBoZmhaaDVMR3Nob3d3amQ?oc=5",
+     "date": "2026-12-19"
+    }
+   ],
+   "card": [
+    {
+     "kind": "out",
+     "name": "DaRon Bland",
+     "pos": "DB",
+     "status": "Injured Reserve",
+     "missed": 3,
+     "team_games": 13
+    },
+    {
+     "kind": "out",
+     "name": "TJ Bass",
+     "pos": "OL",
+     "status": "Injured Reserve",
+     "missed": 1,
+     "team_games": 13
+    }
+   ]
+  },
+  "DEN": {
+   "name": "Denver Broncos",
+   "items": [],
+   "starters_on_report": [
+    {
+     "name": "Garett Bolles",
+     "pos": "T",
+     "status": "Active",
+     "injury": "",
+     "note": "on the Week 15 report with no game status; did not practice",
+     "detail": "",
+     "days_old": 0,
+     "date": "2026-12-19",
+     "pct": 0.99,
+     "missed_recent": 0,
+     "missed_last": 0,
+     "missed": 0,
+     "team_games": 13,
+     "qb1": false
+    },
+    {
+     "name": "Zach Allen",
+     "pos": "DE",
+     "status": "Active",
+     "injury": "",
+     "note": "on the Week 15 report with no game status; full practice",
+     "detail": "",
+     "days_old": 14,
+     "date": "2026-12-19",
+     "pct": 0.7,
+     "missed_recent": 0,
+     "missed_last": 0,
+     "missed": 0,
+     "team_games": 13,
+     "qb1": false
+    },
+    {
+     "name": "Justin Strnad",
+     "pos": "LB",
+     "status": "Active",
+     "injury": "",
+     "note": "on the Week 15 report with no game status; full practice",
+     "detail": "",
+     "days_old": 0,
+     "date": "2026-12-19",
+     "pct": 0.78,
+     "missed_recent": 0,
+     "missed_last": 0,
+     "missed": 0,
+     "team_games": 13,
+     "qb1": false
+    },
+    {
+     "name": "Talanoa Hufanga",
+     "pos": "S",
+     "status": "Active",
+     "injury": "",
+     "note": "on the Week 15 report with no game status; full practice",
+     "detail": "",
+     "days_old": 0,
+     "date": "2026-12-19",
+     "pct": 0.92,
+     "missed_recent": 0,
+     "missed_last": 0,
+     "missed": 0,
+     "team_games": 13,
+     "qb1": false
+    },
+    {
+     "name": "Luke Wattenberg",
+     "pos": "C",
+     "status": "Active",
+     "injury": "",
+     "note": "on the Week 15 report with no game status; full practice",
+     "detail": "",
+     "days_old": 0,
+     "date": "2026-12-19",
+     "pct": 0.98,
+     "missed_recent": 0,
+     "missed_last": 0,
+     "missed": 0,
+     "team_games": 13,
+     "qb1": false
+    }
+   ],
+   "headlines": [
+    {
+     "title": "Injury Report: 2 Broncos improve to full participants Thursday ahead of Week 15 game vs. Raiders",
+     "source": "Denver Broncos",
+     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOMGhCZk9uenIwMTRxX2RLa1h5NHZnWmZkTjVsbG9FMWpadG41Z28yaXNYRDR3UGlKZ04wWUJLcG56bWJRVThRTXlxeXp1Nm9pSmRJQ0Q3TkM0QnNReDc3UlVFNW1XUkdjVERTY2ZQdi1iMEV2RmtCOU81VEloUlk3U1pYUldsbkg5a0p5OTY4ZlBuR21NSnh2NjhiYXE0c0ZKYktNdnJXVmg1UWlSazJnYk15VUtXQlpEOTNsb3kta3hKZ3R0N2RMc1dMVF9OSnM5ejFVUzRvT0g1dw?oc=5",
+     "date": "2026-12-17"
+    },
+    {
+     "title": "Raiders-Broncos Week 15 Injury Report: 4 players ruled questionable for Sunday",
+     "source": "Raiders.com",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1Xd2pPRTNrMW8wVjZPakZBODlmSjg4Q2ZQQy1RS1lqdkFhZlpONkZnSjBjdmJiZWg5THNVS0I2WkxIeDE4VUlaTUR3QlloOTZoeFNJaWo0bGRfWENJbmdDM2R6VjRORDViaDNWTVhkMElKc3Rw?oc=5",
+     "date": "2026-12-18"
+    },
+    {
+     "title": "Broncos injury report: Jonathon Cooper's status for Raiders game",
+     "source": "Broncos Wire",
+     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOSTN3aEl3aU1ZNWFkSlB3T0VMbzZvM3h2blpodlZ1SDJMZXpjT3hheURRYUlOYTljUmNXQldmRVFseW8wS2JaZVgtRDdpUDlZcnJQbUhETjJzNFBOUmhkWkI5dU9Oc3h1OEM1MFptbmxDcUZGZUpLZVlobVRlakV6d3FRaXZOM0NLN0Izb0NHOVpSVmxOc0UtT1dhdWs4T0FETlFudWNjcXp1dFV1eEFBdFl5Tm1EOGpoUGk0QXprdVRMbmNUMnA2UHFlbnBsakNvZzFNUzB1NA?oc=5",
+     "date": "2026-12-18"
+    },
+    {
+     "title": "Broncos' final injury report: Jonathon Cooper out, surprise Garett Bolles update",
+     "source": "Predominantly Orange",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOeE01eU9NMkRKOGpURk5HOVhvVTRYcmR1T0V0b1B3eE85YXNnazVHRDZlVUZlNE4yR1MtUWRZdjRiWnRDLXhuMEZtSXVmMTdlTXc5RjVVbkdvYjNyNWZ2Q3lPdERpcjdkblh0NTczYTFFU3ZvNWtkZGM3ZTU2dHVvUmZwLUd3YWhMM2YzZkJRS1JrXzc0dVR2RFZYM3puMmdXOXY0MEdOT1ZUR00wVFllUG83VTljWTdrRUZYSUdTdw?oc=5",
+     "date": "2026-12-19"
+    }
+   ],
+   "card": []
+  },
+  "DET": {
+   "name": "Detroit Lions",
+   "items": [
+    {
+     "team": "DET",
+     "tag": "CLUSTER",
+     "text": "5 OL starters out: Ben Bartch (OL, Injured Reserve), Devin Cochran (T, Out), Blake Miller (T, Out), Penei Sewell (OL, Injured Reserve), Cade Mays (OL, Injured Reserve)",
+     "source": "NFL injury report",
+     "url": "https://www.nfl.com/injuries/",
+     "date": "2026-12-19"
+    },
+    {
+     "team": "DET",
+     "tag": "CLUSTER",
+     "text": "2 secondary starters out: Chuck Clark (DB, Injured Reserve), Avonte Maddox (DB, Injured Reserve)",
+     "source": "NFL injury report",
+     "url": "https://www.nfl.com/injuries/",
+     "date": "2026-12-19"
+    },
+    {
+     "team": "DET",
+     "tag": "CLUSTER",
+     "text": "2 front seven starters out: Jack Campbell (LB, Injured Reserve), Aidan Hutchinson (DL, Injured Reserve)",
+     "source": "NFL injury report",
+     "url": "https://www.nfl.com/injuries/",
+     "date": "2026-12-19"
+    },
+    {
+     "team": "DET",
+     "tag": "RETURNING",
+     "text": "RB Jahmyr Gibbs trending back — on the Week 15 report with no game status; limited in practice",
+     "source": "NFL injury report",
+     "url": "https://www.nfl.com/injuries/",
+     "date": "2026-12-19"
+    }
+   ],
+   "starters_on_report": [
+    {
+     "name": "Devin Cochran",
+     "pos": "T",
+     "status": "Out",
+     "injury": "Knee",
+     "note": "Out on the Week 15 report; did not practice",
+     "detail": "",
+     "days_old": 0,
+     "date": "2026-12-19",
+     "pct": 0.92,
+     "missed_recent": 2,
+     "missed_last": 0,
+     "missed": 0,
+     "team_games": 13,
+     "qb1": false
+    },
+    {
+     "name": "Jahmyr Gibbs",
+     "pos": "RB",
+     "status": "Active",
+     "injury": "",
+     "note": "on the Week 15 report with no game status; limited in practice",
+     "detail": "",
+     "days_old": 0,
+     "date": "2026-12-19",
+     "pct": 0.74,
+     "missed_recent": 1,
+     "missed_last": 1,
+     "missed": 1,
+     "team_games": 13,
+     "qb1": false
+    },
+    {
+     "name": "Blake Miller",
+     "pos": "T",
+     "status": "Out",
+     "injury": "Knee",
+     "note": "Out on the Week 15 report; did not practice",
+     "detail": "",
+     "days_old": 0,
+     "date": "2026-12-19",
+     "pct": 0.92,
+     "missed_recent": 0,
+     "missed_last": 0,
+     "missed": 0,
+     "team_games": 13,
+     "qb1": false
+    },
+    {
+     "name": "Chuck Clark",
+     "pos": "DB",
+     "status": "Injured Reserve",
+     "injury": "",
+     "note": "on injured reserve",
+     "detail": "",
+     "days_old": 0,
+     "date": "2026-12-19",
+     "pct": 0.84,
+     "missed_recent": 1,
+     "missed_last": 0,
+     "missed": 0,
+     "team_games": 13,
+     "qb1": false
+    },
+    {
+     "name": "Avonte Maddox",
+     "pos": "DB",
+     "status": "Injured Reserve",
+     "injury": "",
+     "note": "on injured reserve",
+     "detail": "",
+     "days_old": 84,
+     "date": "2026-12-19",
+     "pct": 0.65,
+     "missed_recent": 3,
+     "missed_last": 1,
+     "missed": 11,
+     "team_games": 13,
+     "qb1": false
+    },
+    {
+     "name": "Ben Bartch",
+     "pos": "OL",
+     "status": "Injured Reserve",
+     "injury": "",
+     "note": "on injured reserve",
+     "detail": "",
+     "days_old": 56,
+     "date": "2026-12-19",
+     "pct": 0.93,
+     "missed_recent": 3,
+     "missed_last": 1,
+     "missed": 11,
+     "team_games": 13,
+     "qb1": false
+    },
+    {
+     "name": "Penei Sewell",
+     "pos": "OL",
+     "status": "Injured Reserve",
+     "injury": "",
+     "note": "on injured reserve",
+     "detail": "",
+     "days_old": 7,
+     "date": "2026-12-19",
+     "pct": 0.91,
+     "missed_recent": 1,
+     "missed_last": 1,
+     "missed": 1,
+     "team_games": 13,
+     "qb1": false
+    },
+    {
+     "name": "Aidan Hutchinson",
+     "pos": "DL",
+     "status": "Injured Reserve",
+     "injury": "",
+     "note": "on injured reserve",
+     "detail": "",
+     "days_old": 28,
+     "date": "2026-12-19",
+     "pct": 0.81,
+     "missed_recent": 3,
+     "missed_last": 1,
+     "missed": 4,
+     "team_games": 13,
+     "qb1": false
+    },
+    {
+     "name": "Cade Mays",
+     "pos": "OL",
+     "status": "Injured Reserve",
+     "injury": "",
+     "note": "on injured reserve",
+     "detail": "",
+     "days_old": 98,
+     "date": "2026-12-19",
+     "pct": 0.66,
+     "missed_recent": 3,
+     "missed_last": 1,
+     "missed": 6,
+     "team_games": 13,
+     "qb1": false
+    },
+    {
+     "name": "Jack Campbell",
+     "pos": "LB",
+     "status": "Injured Reserve",
+     "injury": "",
+     "note": "on injured reserve",
+     "detail": "",
+     "days_old": 42,
+     "date": "2026-12-19",
+     "pct": 0.97,
+     "missed_recent": 3,
+     "missed_last": 1,
+     "missed": 6,
+     "team_games": 13,
+     "qb1": false
+    }
+   ],
+   "headlines": [
+    {
+     "title": "Former Detroit Lions Star Could Miss Sunday Night Showdown",
+     "source": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQNld0Nzh5SlJSSXJ0UlBEb1p4a2YwQ1RYQ1pZU1dvb08wTlpyNUJhQnVKZDE5RWw2YnpDTVE2ZzFIV29qdVdGX1JaazFUSk9SaFlncU9yd3BpUGI5R19WeGxLNVVvRW9TSHJ0aVJnd2Qxc2xwUjZYQzhMSXhHSFdobGFVbS1WSUNQOThFdQ?oc=5",
+     "date": "2026-12-19"
+    },
+    {
+     "title": "Final Vikings Against Lions Injury Report for Week 15 of 2026",
+     "source": "Vikings.com",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5PTi1rZUMtNWRQNC1Sai1zXzJOTWMybFBWVzU4c0psX2tIRi1NWXZaWWNNU3dubzBITnR6U1dHNW54Z1d0dlZJNW5VbFdhZThVQjRGbkhSMVlyWFd6VEdFZUVvMlozNkRWS0szelJBU3Zocm9hakZaVXNRcE0?oc=5",
+     "date": "2026-12-18"
+    },
+    {
+     "title": "Deep dive: How Detroit Lions’ injury situation stacks up against other 9 NFC contenders",
+     "source": "Detroit Football Network",
+     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9zTXM1SjNBSEtvclVwTUsxZ2RVa0R1dWx4TXBoMjJjLXZncWJPN2ZLbWZXQ3Z4Y0ptTS13VXNPOEdQUlhWWGZrZ3lNb2lCSTZ2bmc0QzdjbkpuWUhvNEk4UUJ2dzlmY2tCWUdzUlZfMUVjWm5RLTJr?oc=5",
+     "date": "2026-12-18"
+    },
+    {
+     "title": "Injury report: Jahmyr Gibbs back, 2 Lions RBs ruled OUT",
+     "source": "Pride Of Detroit",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQZEIwSW82X1BJWG80WFBvR1drdnpPTlN5YzJ3NjZfX3V3RmVXS0JaczNiVzh2RTFIRXllN3UxT3kxYU1XTk02WC03Y2dGUmc1SW1zWlBDdUExTkhobmFJM0xROHlBWnVLb0tBbmNmOHBmWld6VFZncXlHWnAteFpMWXhSQUJMeUFHQ3NKMldQTENPWjduR3R1WkRfQ2ptamtMMnZoZUktekxlSnFya3g1eU1CUHdJQ3JkU2F0c2c2Tk9KUXRa?oc=5",
+     "date": "2026-12-18"
+    }
+   ],
+   "card": [
+    {
+     "kind": "out",
+     "name": "Ben Bartch",
+     "pos": "OL",
+     "status": "Injured Reserve",
+     "missed": 11,
+     "team_games": 13
+    },
+    {
+     "kind": "out",
+     "name": "Jack Campbell",
+     "pos": "LB",
+     "status": "Injured Reserve",
+     "missed": 6,
+     "team_games": 13
+    },
+    {
+     "kind": "out",
+     "name": "Aidan Hutchinson",
+     "pos": "DL",
+     "status": "Injured Reserve",
+     "missed": 4,
+     "team_games": 13
+    }
+   ]
+  },
+  "GB": {
+   "name": "Green Bay Packers",
+   "items": [
+    {
+     "team": "GB",
+     "tag": "KEY",
+     "text": "TE Tucker Kraft injured reserve — on injured reserve",
+     "source": "NFL injury report",
+     "url": "https://www.nfl.com/injuries/",
+     "date": "2026-12-19"
+    },
+    {
+     "team": "GB",
+     "tag": "KEY",
+     "text": "CB Brandon Cisse out (ankle) — Out on the Week 15 report; did not practice",
+     "source": "NFL injury report",
+     "url": "https://www.nfl.com/injuries/",
+     "date": "2026-12-19"
+    },
+    {
+     "team": "GB",
+     "tag": "RETURNING",
+     "text": "G Aaron Banks trending back — Questionable on the Week 15 report; limited in practice",
+     "source": "NFL injury report",
+     "url": "https://www.nfl.com/injuries/",
+     "date": "2026-12-19"
+    }
+   ],
+   "starters_on_report": [
+    {
+     "name": "Aaron Banks",
+     "pos": "G",
+     "status": "Questionable",
+     "injury": "Elbow",
+     "note": "Questionable on the Week 15 report; limited in practice",
+     "detail": "",
+     "days_old": 7,
+     "date": "2026-12-19",
+     "pct": 0.61,
+     "missed_recent": 1,
+     "missed_last": 1,
+     "missed": 1,
+     "team_games": 13,
+     "qb1": false
+    },
+    {
+     "name": "Lukas Van Ness",
+     "pos": "LB",
+     "status": "Active",
+     "injury": "",
+     "note": "on the Week 15 report with no game status; limited in practice",
+     "detail": "",
+     "days_old": 7,
+     "date": "2026-12-19",
+     "pct": 0.62,
+     "missed_recent": 0,
+     "missed_last": 0,
+     "missed": 0,
+     "team_games": 13,
+     "qb1": false
+    },
+    {
+     "name": "Brandon Cisse",
+     "pos": "CB",
+     "status": "Out",
+     "injury": "Ankle",
+     "note": "Out on the Week 15 report; did not practice",
+     "detail": "",
+     "days_old": 0,
+     "date": "2026-12-19",
+     "pct": 0.79,
+     "missed_recent": 0,
+     "missed_last": 0,
+     "missed": 0,
+     "team_games": 13,
+     "qb1": false
+    },
+    {
+     "name": "Tucker Kraft",
+     "pos": "TE",
+     "status": "Injured Reserve",
+     "injury": "",
+     "note": "on injured reserve",
+     "detail": "",
+     "days_old": 0,
+     "date": "2026-12-19",
+     "pct": 0.81,
+     "missed_recent": 0,
+     "missed_last": 0,
+     "missed": 0,
+     "team_games": 13,
+     "qb1": false
+    },
+    {
+     "name": "Edgerrin Cooper",
+     "pos": "LB",
+     "status": "Injured Reserve",
+     "injury": "",
+     "note": "on injured reserve",
+     "detail": "",
+     "days_old": 70,
+     "date": "2026-12-19",
+     "pct": 0.82,
+     "missed_recent": 3,
+     "missed_last": 1,
+     "missed": 9,
+     "team_games": 13,
+     "qb1": false
+    }
+   ],
+   "headlines": [
+    {
+     "title": "Packers list three questionable, rule out four vs. Dolphins | Week 15 Injury Report",
+     "source": "Green Bay Packers – packers.com",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxORGlNUlQ1bGRCdFZpSk5OWVN0VG1TbXZLdWhaelBuTVQ1WERPWHlIOGU0ekk2bTFhN0c0aFNJNklBREh3Vk1ST3luam92bVcwYXFkOEhXTWY1NDl5QlZVTVNuZ190Z010czZKb3h0aFRZWFgyMHZKdWFkYTgyVTVkaDlkdlQ2NUZzS0x3UF90TGU1ZU9qVk9fV0xtcm15MmFhaTJEVE5CY3VYY01y?oc=5",
+     "date": "2026-12-19"
+    },
+    {
+     "title": "Packers suffer double injury blow on defense ahead of Dolphins contest",
+     "source": "Lombardi Ave",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOQmVLRnp4RjZFMXRuZWNnQzRMRXc1OVhBaThGY1Y2NFp2d2dKYUduR0I2RmFFUUR0eTB3MldvNV96OUVvdGkzNWFFZ3BGWDZvMUc5VHBpOVpSM2c1ZTdwSFhfMVJGbk45Z3puNno3YnJlcjNGeGhFbjVqcHd4dGpVejZoWXplQzVDWVVyLVVUajI0c0Q1S01ndmRmdDBERFpjNEkwcENR?oc=5",
+     "date": "2026-12-19"
+    },
+    {
+     "title": "Game time: Fast facts, odds and injury report for Dolphins at Packers",
+     "source": "Sun Sentinel",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPZU1KRG01U1hNaFJCczB1NXJ4c3FfaWJpRDJWOU4wZGdtbTd0MU1TelQ5OGxNVmhldjJtUVVGNjcxMUhkMFg4QmlUODBhbGZRQ1R0ZkNJZVNJUEMtdkNTNFd0UkM3YU1hLW5vNmVzeUlIRHc3Y0hCdExYZGdzeFVwODVJTW16cW5nU1VIUS0yYmt5TlczSlpwTEI5LUlVSjFuWGIwUVNkbklNNUVH?oc=5",
+     "date": "2026-12-19"
+    },
+    {
+     "title": "Packers Injury Report: Warren Brinson designated for return",
+     "source": "Acme Packing Company",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOc1RXX05rQk9qcVpsZExxRklOWUN1Sm9hb1FTXzRtQzRVa2R2bVU2aFlGUUxrYmVUeHBRZUdjcGMwVWFieG1GVG1LYUtlYWpMLU9Nb2daUGgxNmRQZ2w0QVM3aWpZZVI2S3RycDhjLUhKeGNsNEhLaXN2alRyOW9YcXZodS1hMUlvSjNJMGFGNWhlS2dtbWJzTVNpak1iYzNEYVBpYm1hSFFBY0dsZXV2UE9GMzhRQnRCR21MSEw3Zw?oc=5",
+     "date": "2026-12-16"
+    }
+   ],
+   "card": [
+    {
+     "kind": "out",
+     "name": "Edgerrin Cooper",
+     "pos": "LB",
+     "status": "Injured Reserve",
+     "missed": 9,
+     "team_games": 13
+    },
+    {
+     "kind": "out",
+     "name": "Brandon Cisse",
+     "pos": "CB",
+     "status": "Out",
+     "missed": 0,
+     "team_games": 13
+    },
+    {
+     "kind": "out",
+     "name": "Tucker Kraft",
+     "pos": "TE",
+     "status": "Injured Reserve",
+     "missed": 0,
+     "team_games": 13
+    }
+   ]
+  },
+  "HOU": {
+   "name": "Houston Texans",
+   "items": [
+    {
+     "team": "HOU",
+     "tag": "KEY",
+     "text": "T Aireontae Ersery questionable (groin) — Questionable on the Week 15 report; full practice",
+     "source": "NFL injury report",
+     "url": "https://www.nfl.com/injuries/",
+     "date": "2026-12-19"
+    },
+    {
+     "team": "HOU",
+     "tag": "KEY",
+     "text": "LB Henry To'oTo'o questionable (hand) — Questionable on the Week 15 report; did not practice",
+     "source": "NFL injury report",
+     "url": "https://www.nfl.com/injuries/",
+     "date": "2026-12-19"
+    },
+    {
+     "team": "HOU",
+     "tag": "RETURNING",
+     "text": "T Trent Brown trending back — Questionable on the Week 15 report; full practice",
+     "source": "NFL injury report",
+     "url": "https://www.nfl.com/injuries/",
+     "date": "2026-12-19"
+    },
+    {
+     "team": "HOU",
+     "tag": "RETURNING",
+     "text": "LB Jake Hansen trending back — Questionable on the Week 15 report; full practice",
+     "source": "NFL injury report",
+     "url": "https://www.nfl.com/injuries/",
+     "date": "2026-12-19"
+    }
+   ],
+   "starters_on_report": [
+    {
+     "name": "Trent Brown",
+     "pos": "T",
+     "status": "Questionable",
+     "injury": "Finger",
+     "note": "Questionable on the Week 15 report; full practice",
+     "detail": "",
+     "days_old": 0,
+     "date": "2026-12-19",
+     "pct": 0.92,
+     "missed_recent": 2,
+     "missed_last": 1,
+     "missed": 1,
+     "team_games": 13,
+     "qb1": false
+    },
+    {
+     "name": "Reed Blankenship",
+     "pos": "S",
+     "status": "Active",
+     "injury": "",
+     "note": "on the Week 15 report with no game status; full practice",
+     "detail": "",
+     "days_old": 0,
+     "date": "2026-12-19",
+     "pct": 0.8,
+     "missed_recent": 0,
+     "missed_last": 0,
+     "missed": 0,
+     "team_games": 13,
+     "qb1": false
+    },
+    {
+     "name": "Jake Hansen",
+     "pos": "LB",
+     "status": "Questionable",
+     "injury": "Back",
+     "note": "Questionable on the Week 15 report; full practice",
+     "detail": "",
+     "days_old": 0,
+     "date": "2026-12-19",
+     "pct": 0.62,
+     "missed_recent": 2,
+     "missed_last": 1,
+     "missed": 2,
+     "team_games": 13,
+     "qb1": false
+    },
+    {
+     "name": "Ed Ingram",
+     "pos": "G",
+     "status": "Out",
+     "injury": "Ankle",
+     "note": "Out on the Week 15 report; did not practice",
+     "detail": "",
+     "days_old": 0,
+     "date": "2026-12-19",
+     "pct": 0.9,
+     "missed_recent": 0,
+     "missed_last": 0,
+     "missed": 0,
+     "team_games": 13,
+     "qb1": false
+    },
+    {
+     "name": "Henry To'oTo'o",
+     "pos": "LB",
+     "status": "Questionable",
+     "injury": "Hand",
+     "note": "Questionable on the Week 15 report; did not practice",
+     "detail": "",
+     "days_old": 0,
+     "date": "2026-12-19",
+     "pct": 0.97,
+     "missed_recent": 0,
+     "missed_last": 0,
+     "missed": 0,
+     "team_games": 13,
+     "qb1": false
+    },
+    {
+     "name": "Xavier Hutchinson",
+     "pos": "WR",
+     "status": "Active",
+     "injury": "",
+     "note": "on the Week 15 report with no game status; full practice",
+     "detail": "",
+     "days_old": 0,
+     "date": "2026-12-19",
+     "pct": 0.64,
+     "missed_recent": 0,
+     "missed_last": 0,
+     "missed": 0,
+     "team_games": 13,
+     "qb1": false
+    },
+    {
+     "name": "Kamari Lassiter",
+     "pos": "CB",
+     "status": "Active",
+     "injury": "",
+     "note": "on the Week 15 report with no game status; full practice",
+     "detail": "",
+     "days_old": 28,
+     "date": "2026-12-19",
+     "pct": 1.0,
+     "missed_recent": 0,
+     "missed_last": 0,
+     "missed": 0,
+     "team_games": 13,
+     "qb1": false
+    },
+    {
+     "name": "Aireontae Ersery",
+     "pos": "T",
+     "status": "Questionable",
+     "injury": "Groin",
+     "note": "Questionable on the Week 15 report; full practice",
+     "detail": "",
+     "days_old": 0,
+     "date": "2026-12-19",
+     "pct": 0.98,
+     "missed_recent": 1,
+     "missed_last": 1,
+     "missed": 1,
+     "team_games": 13,
+     "qb1": false
+    },
+    {
+     "name": "Azeez Al-Shaair",
+     "pos": "LB",
+     "status": "Injured Reserve",
+     "injury": "",
+     "note": "on injured reserve",
+     "detail": "",
+     "days_old": 28,
+     "date": "2026-12-19",
+     "pct": 0.94,
+     "missed_recent": 3,
+     "missed_last": 1,
+     "missed": 5,
+     "team_games": 13,
+     "qb1": false
+    },
+    {
+     "name": "Graham Mertz",
+     "pos": "QB",
+     "status": "Injured Reserve",
+     "injury": "",
+     "note": "on injured reserve",
+     "detail": "",
+     "days_old": 98,
+     "date": "2026-12-19",
+     "pct": 0.0,
+     "missed_recent": 0,
+     "missed_last": 0,
+     "missed": null,
+     "team_games": null,
+     "qb1": false
+    }
+   ],
+   "headlines": [
+    {
+     "title": "Week 15 Injury Report | Texans vs Jaguars",
+     "source": "Houston Texans",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0td3VwNllDcWlnZjVtRkI5NkJUYnhDRUlHT3B6MnhEODk2SzlFVWNHelFxTlUtbVY2T2Z0RE1CUlFReFlvYUk5V3VXLU9RZEhKQWpDdmp3X0dpcjd6SEZMalJHOGk3c3Eyb1BOcTB1OXNnNjBoaDhfMkVxQngxZjg?oc=5",
+     "date": "2026-12-16"
+    },
+    {
+     "title": "Texans' Final Injury Report vs. Jaguars: Who's In, Who's Out for Houston",
+     "source": "Sports Illustrated",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPM3hvUktfVzlaSk8tZElQSTU5SGNTQ2c0cUVaVlY0Tjg2NGw1MWppWG9xS1ZzMl9JTmV4ZVFwYTZBaHJZOUU1MUprUnZKY25seWswb2Etc3ZwWlcyM0Z6dGlVUUhqbkNoQW81NlNIVVk5dHM3Vm1IZVc3OWpadUpFbEtVZWczN0JXdWozOWxhSXV4Nk1KOW9PVjV5SThmbXpQenhac2t3?oc=5",
+     "date": "2026-12-19"
+    },
+    {
+     "title": "Texans' Week 15 Injury Report: Does Thursday Bring Encouraging Updates for Houston?",
+     "source": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPb2tOMGtOTWNfZnhmbUsxQXQyaUpBc2NtXzF3Z252QThSblRuQ0FKeGtYdXNMUXlZSzZhSmRxN0QyVi1lUUJQU3ptNE9US1BndjdyVXZkd0gxM0o5N3FmdFZ1SHZ5c05tSnRZa2JqRVVieVdsZzZwTWl4Y2hyRkNBQnF0a0Uza0Nk?oc=5",
+     "date": "2026-12-18"
+    },
+    {
+     "title": "Final Texans' injury report: Who will play in Week 15?",
+     "source": "Fort Worth Star-Telegram",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1aZ3IxLW1BVmRBUUpNVTFBcHczSmI0VnFDS2hxdy1SV25KWVh3SmxWM0VSdlpCYVhfR21kZ1dzMFdKdV9XOEM5U3hDTjVobGE1N0FtMHYtYnh2ZkRaMXphRUhIRjJ2VWxleHc?oc=5",
+     "date": "2026-12-19"
+    }
+   ],
+   "card": [
+    {
+     "kind": "out",
+     "name": "Azeez Al-Shaair",
+     "pos": "LB",
+     "status": "Injured Reserve",
+     "missed": 5,
+     "team_games": 13
+    },
+    {
+     "kind": "out",
+     "name": "Ed Ingram",
+     "pos": "G",
+     "status": "Out",
+     "missed": 0,
+     "team_games": 13
+    },
+    {
+     "kind": "maybe",
+     "name": "Trent Brown",
+     "pos": "T",
+     "status": "Questionable",
+     "missed": 1,
+     "team_games": 13
+    }
+   ]
+  },
+  "IND": {
+   "name": "Indianapolis Colts",
+   "items": [
+    {
+     "team": "IND",
+     "tag": "KEY",
+     "text": "CB Sauce Gardner injured reserve — on injured reserve (on the Week 15 report with no game status; did not practice)",
+     "source": "NFL injury report",
+     "url": "https://www.nfl.com/injuries/",
+     "date": "2026-12-19"
+    }
+   ],
+   "starters_on_report": [
+    {
+     "name": "Grover Stewart",
+     "pos": "DT",
+     "status": "Active",
+     "injury": "",
+     "note": "on the Week 15 report with no game status; full practice",
+     "detail": "",
+     "days_old": 7,
+     "date": "2026-12-19",
+     "pct": 0.62,
+     "missed_recent": 0,
+     "missed_last": 0,
+     "missed": 0,
+     "team_games": 13,
+     "qb1": false
+    },
+    {
+     "name": "Charvarius Ward",
+     "pos": "CB",
+     "status": "Active",
+     "injury": "",
+     "note": "on the Week 15 report with no game status; full practice",
+     "detail": "",
+     "days_old": 7,
+     "date": "2026-12-19",
+     "pct": 0.88,
+     "missed_recent": 2,
+     "missed_last": 0,
+     "missed": 0,
+     "team_games": 13,
+     "qb1": false
+    },
+    {
+     "name": "Sauce Gardner",
+     "pos": "CB",
+     "status": "Injured Reserve",
+     "injury": "",
+     "note": "on injured reserve (on the Week 15 report with no game status; did not practice)",
+     "detail": "",
+     "days_old": 0,
+     "date": "2026-12-19",
+     "pct": 0.84,
+     "missed_recent": 1,
+     "missed_last": 0,
+     "missed": 0,
+     "team_games": 13,
+     "qb1": false
+    },
+    {
+     "name": "Bernhard Raimann",
+     "pos": "T",
+     "status": "Active",
+     "injury": "",
+     "note": "on the Week 15 report with no game status; full practice",
+     "detail": "",
+     "days_old": 0,
+     "date": "2026-12-19",
+     "pct": 0.9,
+     "missed_recent": 1,
+     "missed_last": 0,
+     "missed": 0,
+     "team_games": 13,
+     "qb1": false
+    },
+    {
+     "name": "Justin Walley",
+     "pos": "CB",
+     "status": "Questionable",
+     "injury": "Hip",
+     "note": "Questionable on the Week 15 report; did not practice",
+     "detail": "",
+     "days_old": 0,
+     "date": "2026-12-19",
+     "pct": 0.8,
+     "missed_recent": 0,
+     "missed_last": 0,
+     "missed": 0,
+     "team_games": 13,
+     "qb1": false
+    },
+    {
+     "name": "Akeem Davis-Gaither",
+     "pos": "LB",
+     "status": "Injured Reserve",
+     "injury": "",
+     "note": "on injured reserve",
+     "detail": "",
+     "days_old": 35,
+     "date": "2026-12-19",
+     "pct": 0.92,
+     "missed_recent": 3,
+     "missed_last": 1,
+     "missed": 5,
+     "team_games": 13,
+     "qb1": false
+    }
+   ],
+   "headlines": [
+    {
+     "title": "Indianapolis Colts Injury Report: Week 15 Who’s In and Who’s Out",
+     "source": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZHM2OXhqUlBQcnlFVW9fMy0xUF9lendrdVJTa21pYUlQVWpXaTRYclBGRUY3QXF4UHhPb0VJdXc4QVNKTlR2ZmVhZ19DV0xKcXc1UlpPRVltSkxxT1cwWmZ0aVg5RlNHQTFxd2JPcVo4QmE1QnFTc2h3YnZiTmlLLTk3RjVIS2ZwX3N5V1R3RVUxZHBm?oc=5",
+     "date": "2026-12-18"
+    },
+    {
+     "title": "Indianapolis Colts vs. Tennessee Titans Week 15 Injury Report: Troublesome Late Additions Made",
+     "source": "roundtable.io",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQX3ZnajlfV0h6VHBmRWNOUFV0UmE5N0xLV3JqNDBXc2dZdklEbW1PcS10c19wMjgzTnYzVGI1NFNRa2JNNnhaR21ZUjZRcm5STy1aYnFBTFkxbkI0Y3U2ME9iMW5NNU51WnJ6dUdSclUtc21Wc0lYbUx1Nk80SW8wcFhCaS1ZeTYzVjhwbTQ1YjFPd0tvWlUxZkRzSVFodUlWRURBMkRIdEN2RDdDb2pmZWVlOA?oc=5",
+     "date": "2026-12-19"
+    },
+    {
+     "title": "Week 15 Injury Report | Titans vs Colts",
+     "source": "Tennessee Titans",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE43dG9XU3VqMGY1Zkl5NWxiSFpfNjJ2Q1luZndkT2ZzZnFWbzRnZW1tMW1IQmRmOTFaQW5mWEhEUk01QWRBZ2oxZVNrVFhSRW1OSUp2bW45eEN3VG1MdG1LQmZHWDhsQTh3aV9FaDM3TExVc0pIWnBmbUhMZHB1a1E?oc=5",
+     "date": "2026-12-16"
+    },
+    {
+     "title": "Indianapolis Colts Injury Report: Week 15 Wednesday",
+     "source": "Stampede Blue",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNWVRvRHZ1Y0NLUTl5YkdNcEtZendXVW5PUkJ6dTJkX05QUTNlTzBrTzNjWFB4TkNkenlZcnFVVl9NQ2hGR2xpT1pzeDBrWjN5YTZBdFFkVi1BS1FyQ3VlSWJfQXdQZGJVMFFqZDZSeVBBakV5UU1FY3VhT3Utb190eC1abktTZE5iZUktQ0hoUUZTVVZZbTNGR1c1THMwcVB1U3dUNzlyU2dNbUJXeVZmVHNOV0k?oc=5",
+     "date": "2026-12-16"
+    }
+   ],
+   "card": [
+    {
+     "kind": "out",
+     "name": "Akeem Davis-Gaither",
+     "pos": "LB",
+     "status": "Injured Reserve",
+     "missed": 5,
+     "team_games": 13
+    },
+    {
+     "kind": "out",
+     "name": "Sauce Gardner",
+     "pos": "CB",
+     "status": "Injured Reserve",
+     "missed": 0,
+     "team_games": 13
+    },
+    {
+     "kind": "maybe",
+     "name": "Justin Walley",
+     "pos": "CB",
+     "status": "Questionable",
+     "missed": 0,
+     "team_games": 13
+    }
+   ]
+  },
+  "JAX": {
+   "name": "Jacksonville Jaguars",
+   "items": [
+    {
+     "team": "JAX",
+     "tag": "QB",
+     "text": "QB Trevor Lawrence out (concussion) — Out on the Week 15 report; did not practice",
+     "source": "NFL injury report",
+     "url": "https://www.nfl.com/injuries/",
+     "date": "2026-12-19"
+    },
+    {
+     "team": "JAX",
+     "tag": "CLUSTER",
+     "text": "2 OL starters out: Anton Harrison (OL, Injured Reserve), Walker Little (OL, Injured Reserve)",
+     "source": "NFL injury report",
+     "url": "https://www.nfl.com/injuries/",
+     "date": "2026-12-19"
+    },
+    {
+     "team": "JAX",
+     "tag": "CLUSTER",
+     "text": "2 secondary starters out: Eric Murray (DB, Injured Reserve), Jarrian Jones (DB, Injured Reserve)",
+     "source": "NFL injury report",
+     "url": "https://www.nfl.com/injuries/",
+     "date": "2026-12-19"
+    },
+    {
+     "team": "JAX",
+     "tag": "RETURNING",
+     "text": "WR Parker Washington trending back — on the Week 15 report with no game status; full practice",
+     "source": "NFL injury report",
+     "url": "https://www.nfl.com/injuries/",
+     "date": "2026-12-19"
+    }
+   ],
+   "starters_on_report": [
+    {
+     "name": "Trevor Lawrence",
+     "pos": "QB",
+     "status": "Out",
+     "injury": "Concussion",
+     "note": "Out on the Week 15 report; did not practice",
+     "detail": "",
+     "days_old": 0,
+     "date": "2026-12-19",
+     "pct": 0.97,
+     "missed_recent": 0,
+     "missed_last": 0,
+     "missed": 0,
+     "team_games": 13,
+     "qb1": true
+    },
+    {
+     "name": "Antonio Johnson",
+     "pos": "S",
+     "status": "Active",
+     "injury": "",
+     "note": "on the Week 15 report with no game status; limited in practice",
+     "detail": "",
+     "days_old": 7,
+     "date": "2026-12-19",
+     "pct": 0.91,
+     "missed_recent": 0,
+     "missed_last": 0,
+     "missed": 0,
+     "team_games": 13,
+     "qb1": false
+    },
+    {
+     "name": "Parker Washington",
+     "pos": "WR",
+     "status": "Active",
+     "injury": "",
+     "note": "on the Week 15 report with no game status; full practice",
+     "detail": "",
+     "days_old": 0,
+     "date": "2026-12-19",
+     "pct": 0.75,
+     "missed_recent": 3,
+     "missed_last": 1,
+     "missed": 3,
+     "team_games": 13,
+     "qb1": false
+    },
+    {
+     "name": "Eric Murray",
+     "pos": "DB",
+     "status": "Injured Reserve",
+     "injury": "",
+     "note": "on injured reserve",
+     "detail": "",
+     "days_old": 42,
+     "date": "2026-12-19",
+     "pct": 0.81,
+     "missed_recent": 3,
+     "missed_last": 1,
+     "missed": 7,
+     "team_games": 13,
+     "qb1": false
+    },
+    {
+     "name": "Walker Little",
+     "pos": "OL",
+     "status": "Injured Reserve",
+     "injury": "",
+     "note": "on injured reserve",
+     "detail": "",
+     "days_old": 14,
+     "date": "2026-12-19",
+     "pct": 0.69,
+     "missed_recent": 2,
+     "missed_last": 1,
+     "missed": 2,
+     "team_games": 13,
+     "qb1": false
+    },
+    {
+     "name": "Anton Harrison",
+     "pos": "OL",
+     "status": "Injured Reserve",
+     "injury": "",
+     "note": "on injured reserve",
+     "detail": "",
+     "days_old": 63,
+     "date": "2026-12-19",
+     "pct": 0.92,
+     "missed_recent": 3,
+     "missed_last": 1,
+     "missed": 8,
+     "team_games": 13,
+     "qb1": false
+    },
+    {
+     "name": "Jarrian Jones",
+     "pos": "DB",
+     "status": "Injured Reserve",
+     "injury": "",
+     "note": "on injured reserve",
+     "detail": "",
+     "days_old": 14,
+     "date": "2026-12-19",
+     "pct": 0.69,
+     "missed_recent": 2,
+     "missed_last": 1,
+     "missed": 2,
+     "team_games": 13,
+     "qb1": false
+    }
+   ],
+   "headlines": [
+    {
+     "title": "In and Out, 2026 Week 14: Tuten Active, Washington Inactive for Steelers vs. Jaguars",
+     "source": "Jacksonville Jaguars",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNOGhjc2F5VnoxWkFIWTlXLTVmYjcyRGxBQzZBV2UzemVlRXRfcERHNFZIbDJLSVR2NURoY2xFTEpmNXRnV1BKZVN3YmdfczZJNUFsQXRzU2x3QjBxUmpyVk52VFdRRzVDWDhZRm5zWWpHbWY1SEtGVGx6TUdzYjk5azMyREdFUGtiY2x5WXVHTEpBOVhWNGxEX21RMWc0SXRSNkF0OERlYTNOUTV2anc?oc=5",
+     "date": "2026-12-14"
+    },
+    {
+     "title": "Trevor Lawrence (concussion) OUT vs. Houston Texans",
+     "source": "The Florida Times-Union",
+     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQSHd1aGhpNjZsOFV6YTEwOHk3TnBiREdvR25lQ0RUN3hadnFBdzFrbmNnWlJGZUN0SWgwTThDZFFSZlZfZmxMcEVoanpJMVZRVmtHTXhualZmU0FTaHJ1RHJuSkxLTXA3UFZid2RaYXdlNHd5T1d5Y18yZXVGdnRlZXpzekNCNHJuUDJycmhiS1FjbHF6T3JGdndzV19HekJQc1NPekVYaHpsdmdsTi1wLTJWQ2tQa3NnbExOTjVPSy1yT0h2dzBLdkt0TlYyTUhydEE?oc=5",
+     "date": "2026-12-18"
+    },
+    {
+     "title": "Jaguars' 1st injury report vs. Texans: Trevor Lawrence in concussion protocol",
+     "source": "Black and Teal",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZzdQVFY3eTJLSk5fak5UNC1ndTFKZ1Y0Y1pnOFlzaUROTzVfYm5rMzdIMjVUQU5TV1VIejVaTU12Wl9sR0tUQkJkRVF1ZHJxNjZnb0xvNnhIWHVRU2ZMS2dKbG5sTjU5TEhpa2NFRHQ5ajNkOFJhMVo2Uk9HSkpIZHlpS0pIdkFPLTZBMEhpZkxsU2VVNng5bXdQQkF5N19WVkdYQVRaNVZjemR4bWc?oc=5",
+     "date": "2026-12-16"
+    },
+    {
+     "title": "Jaguars-Texans Thursday injury updates: Lawrence misses second straight practice",
+     "source": "Big Cat Country",
+     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNU2tJR1pTU2FOdjlmbUxJR3FKODFpS1U0NWRpWl9mZU5STkRmZi1COGE4eHdTWjZPa0VxZnhIOTFJcGRiN09fN0F6SlNvMVVUSnF6Z3ZkTWlsdWZqX0NpNnZXYjhOWFl5b1pCYjZPX3NCbk5ESWx5U2daQXJqVld0WkNPSmQxME4wemY1T1o3S1RGS0ExRDI5X2JRNFBDWEZaVHJLNWVhNnVYOWU0NDJvb1dvcGpNaVVPNkt4c3BrRGMwREY3QWN4cmw3NGxJc2ROck1IWUY2TnY1Z1F2THc?oc=5",
+     "date": "2026-12-17"
+    }
+   ],
+   "card": [
+    {
+     "kind": "out",
+     "name": "Anton Harrison",
+     "pos": "OL",
+     "status": "Injured Reserve",
+     "missed": 8,
+     "team_games": 13
+    },
+    {
+     "kind": "out",
+     "name": "Eric Murray",
+     "pos": "DB",
+     "status": "Injured Reserve",
+     "missed": 7,
+     "team_games": 13
+    },
+    {
+     "kind": "out",
+     "name": "Trevor Lawrence",
+     "pos": "QB",
+     "status": "Out",
+     "missed": 0,
+     "team_games": 13
+    }
+   ]
+  },
+  "KC": {
+   "name": "Kansas City Chiefs",
+   "items": [],
+   "starters_on_report": [
+    {
+     "name": "Patrick Mahomes",
+     "pos": "QB",
+     "status": "Active",
+     "injury": "",
+     "note": "on the Week 15 report with no game status; full practice",
+     "detail": "",
+     "days_old": 63,
+     "date": "2026-12-19",
+     "pct": 0.98,
+     "missed_recent": 0,
+     "missed_last": 0,
+     "missed": 0,
+     "team_games": 13,
+     "qb1": true
+    },
+    {
+     "name": "L'Jarius Sneed",
+     "pos": "CB",
+     "status": "Injured Reserve",
+     "injury": "",
+     "note": "on injured reserve (on the Week 15 report with no game status; full practice)",
+     "detail": "",
+     "days_old": 0,
+     "date": "2026-12-19",
+     "pct": 0.64,
+     "missed_recent": 3,
+     "missed_last": 1,
+     "missed": 7,
+     "team_games": 13,
+     "qb1": false
+    },
+    {
+     "name": "Jaylon Moore",
+     "pos": "T",
+     "status": "Active",
+     "injury": "",
+     "note": "on the Week 15 report with no game status; limited in practice",
+     "detail": "",
+     "days_old": 7,
+     "date": "2026-12-19",
+     "pct": 0.89,
+     "missed_recent": 2,
+     "missed_last": 0,
+     "missed": 0,
+     "team_games": 13,
+     "qb1": false
+    },
+    {
+     "name": "Creed Humphrey",
+     "pos": "C",
+     "status": "Active",
+     "injury": "",
+     "note": "on the Week 15 report with no game status; full practice",
+     "detail": "",
+     "days_old": 0,
+     "date": "2026-12-19",
+     "pct": 0.99,
+     "missed_recent": 0,
+     "missed_last": 0,
+     "missed": 0,
+     "team_games": 13,
+     "qb1": false
+    },
+    {
+     "name": "Trey Smith",
+     "pos": "G",
+     "status": "Active",
+     "injury": "",
+     "note": "on the Week 15 report with no game status; full practice",
+     "detail": "",
+     "days_old": 7,
+     "date": "2026-12-19",
+     "pct": 0.9,
+     "missed_recent": 1,
+     "missed_last": 0,
+     "missed": 0,
+     "team_games": 13,
+     "qb1": false
+    },
+    {
+     "name": "Rashee Rice",
+     "pos": "WR",
+     "status": "Active",
+     "injury": "",
+     "note": "on the Week 15 report with no game status; full practice",
+     "detail": "",
+     "days_old": 49,
+     "date": "2026-12-19",
+     "pct": 0.6,
+     "missed_recent": 0,
+     "missed_last": 0,
+     "missed": 0,
+     "team_games": 13,
+     "qb1": false
+    }
+   ],
+   "headlines": [
+    {
+     "title": "Week 15 Injury Report | Patriots vs Chiefs",
+     "source": "Kansas City Chiefs",
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5VbUZOazNJVmk2SkxrdGtyaGZLQW8zb3JUMW9XREFQVTMxMEd3OFVkbVhXS3Q5U0tEUjZXcnlkVi1ua2ZtTFg3M00tYUVZVHhlWHpsUE5kS1lkRm1rM09mVkVySnQtNE1TVG8yRWpjNUVqbUFTVElMSDZxXzhxdw?oc=5",
+     "date": "2026-12-17"
+    },
+    {
+     "title": "Patrick Mahomes not concerned by injury and believes Kansas City Chiefs have shown they cannot be stopped when at their best",
+     "source": "Sky Sports",
+     "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPZ0xsaDlIa1lMNnRaOWtmOUZnal9LYWh6aWM4Y3pRQnZ6RUx1Tkx2MUNELXJQY1pxU09XMGJKckdEZFF3T0FCc0plTnNsYng5VHFsWk1PWEZpb3phS0RVMDB0X3Brb3FlOVZtWlU5U2xHRms2ZkVXOTcxNWFpbEtweFVhS0JqVGhxZ2I1dWZMNkRzUjRZaGxNZTI4blhjdF9ZZHJ5OFdpeDJPSTZwcXFzLTNjUnhnUTRYa0NZWGV4VkwtdUxkTU1aemxCZXk2aTRkR1lLOVg0emphMEhFLTF5Wm5ucTI2NzhlQkJLUk5JNFhuNy03QnNoUDJ3bEQ?oc=5",
+     "date": "2026-12-19"
+    },
+    {
+     "title": "Kansas City Chiefs injury report shows key players regressing in the wrong direction for MNF vs. the Patriots",
+     "source": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOYW9Db2xnVHdTMFg2ckVPd05IVlJ5V19TaUZBZVQ0VlpMMUhGemZMZmJiUU9JZDN4NHAzNUUzU3FwSlJiMUlDYmdXdmxlRi1nTnRybHdrTzBRTkxadkIxZE1uOVhUWC1KcWx6NWU1UEZfQVVDbFI5cUlrZENBWE91WU5hejhQYmthZHRXTXJB?oc=5",
+     "date": "2026-12-18"
+    },
+    {
+     "title": "Week 15 Injury Report: Patriots at Chiefs",
+     "source": "New England Patriots",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9uVzRCa1RxYmtReDZxZ1dFbE9wZVlrODJkWnBXLTNEdk9aNDRqXzFQdTVTdWtPS0V1ZDlwYUt5ZXVMU1l1TG9ZeEVUUG0xMXB5R0Q3NmwzWjlweHhiNWxjWmZpM3lEU2VGNGNHVHpPSkFNZnlLZmhEQ29n?oc=5",
+     "date": "2026-12-18"
+    }
+   ],
+   "card": []
+  },
+  "LA": {
+   "name": "Los Angeles Rams",
+   "items": [
+    {
+     "team": "LA",
+     "tag": "CLUSTER",
+     "text": "2 OL starters out: Warren McClendon Jr. (OL, Injured Reserve), Bill Murray (OL, Injured Reserve)",
+     "source": "NFL injury report",
+     "url": "https://www.nfl.com/injuries/",
+     "date": "2026-12-19"
+    },
+    {
+     "team": "LA",
+     "tag": "CLUSTER",
+     "text": "2 secondary starters out: Jaylen Watson (DB, Injured Reserve), Josh Wallace (CB, Out)",
+     "source": "NFL injury report",
+     "url": "https://www.nfl.com/injuries/",
+     "date": "2026-12-19"
+    },
+    {
+     "team": "LA",
+     "tag": "CLUSTER",
+     "text": "2 receivers starters out: Puka Nacua (WR, Injured Reserve), Davante Adams (WR, Injured Reserve)",
+     "source": "NFL injury report",
+     "url": "https://www.nfl.com/injuries/",
+     "date": "2026-12-19"
+    }
+   ],
+   "starters_on_report": [
+    {
+     "name": "Matthew Stafford",
+     "pos": "QB",
+     "status": "Active",
+     "injury": "",
+     "note": "on the Week 15 report with no game status; full practice",
+     "detail": "",
+     "days_old": 21,
+     "date": "2026-12-19",
+     "pct": 0.99,
+     "missed_recent": 0,
+     "missed_last": 0,
+     "missed": 0,
+     "team_games": 13,
+     "qb1": true
+    },
+    {
+     "name": "Aaron Donald",
+     "pos": "DT",
+     "status": "Active",
+     "injury": "",
+     "note": "on the Week 15 report with no game status; did not practice",
+     "detail": "",
+     "days_old": 7,
+     "date": "2026-12-19",
+     "pct": 0.64,
+     "missed_recent": 0,
+     "missed_last": 0,
+     "missed": 0,
+     "team_games": 13,
+     "qb1": false
+    },
+    {
+     "name": "Tyler Higbee",
+     "pos": "TE",
+     "status": "Active",
+     "injury": "",
+     "note": "on the Week 15 report with no game status; did not practice",
+     "detail": "",
+     "days_old": 21,
+     "date": "2026-12-19",
+     "pct": 0.64,
+     "missed_recent": 0,
+     "missed_last": 0,
+     "missed": 0,
+     "team_games": 13,
+     "qb1": false
+    },
+    {
+     "name": "Myles Garrett",
+     "pos": "LB",
+     "status": "Questionable",
+     "injury": "Knee",
+     "note": "Questionable on the Week 15 report; limited in practice",
+     "detail": "",
+     "days_old": 7,
+     "date": "2026-12-19",
+     "pct": 0.61,
+     "missed_recent": 0,
+     "missed_last": 0,
+     "missed": 0,
+     "team_games": 13,
+     "qb1": false
+    },
+    {
+     "name": "Trent McDuffie",
+     "pos": "CB",
+     "status": "Active",
+     "injury": "",
+     "note": "on the Week 15 report with no game status; limited in practice",
+     "detail": "",
+     "days_old": 0,
+     "date": "2026-12-19",
+     "pct": 0.97,
+     "missed_recent": 0,
+     "missed_last": 0,
+     "missed": 0,
+     "team_games": 13,
+     "qb1": false
+    },
+    {
+     "name": "Kyren Williams",
+     "pos": "RB",
+     "status": "Active",
+     "injury": "",
+     "note": "on the Week 15 report with no game status; full practice",
+     "detail": "",
+     "days_old": 21,
+     "date": "2026-12-19",
+     "pct": 0.64,
+     "missed_recent": 0,
+     "missed_last": 0,
+     "missed": 0,
+     "team_games": 13,
+     "qb1": false
+    },
+    {
+     "name": "Byron Young",
+     "pos": "LB",
+     "status": "Active",
+     "injury": "",
+     "note": "on the Week 15 report with no game status; did not practice",
+     "detail": "",
+     "days_old": 7,
+     "date": "2026-12-19",
+     "pct": 0.8,
+     "missed_recent": 0,
+     "missed_last": 0,
+     "missed": 0,
+     "team_games": 13,
+     "qb1": false
+    },
+    {
+     "name": "Josh Wallace",
+     "pos": "CB",
+     "status": "Out",
+     "injury": "Hamstring",
+     "note": "Out on the Week 15 report; did not practice",
+     "detail": "",
+     "days_old": 0,
+     "date": "2026-12-19",
+     "pct": 0.8,
+     "missed_recent": 1,
+     "missed_last": 1,
+     "missed": 1,
+     "team_games": 13,
+     "qb1": false
+    },
+    {
+     "name": "Davante Adams",
+     "pos": "WR",
+     "status": "Injured Reserve",
+     "injury": "",
+     "note": "on injured reserve",
+     "detail": "",
+     "days_old": 56,
+     "date": "2026-12-19",
+     "pct": 0.74,
+     "missed_recent": 3,
+     "missed_last": 1,
+     "missed": 7,
+     "team_games": 13,
+     "qb1": false
+    },
+    {
+     "name": "Bill Murray",
+     "pos": "OL",
+     "status": "Injured Reserve",
+     "injury": "",
+     "note": "on injured reserve",
+     "detail": "",
+     "days_old": 14,
+     "date": "2026-12-19",
+     "pct": 0.69,
+     "missed_recent": 2,
+     "missed_last": 1,
+     "missed": 2,
+     "team_games": 13,
+     "qb1": false
+    },
+    {
+     "name": "Jaylen Watson",
+     "pos": "DB",
+     "status": "Injured Reserve",
+     "injury": "",
+     "note": "on injured reserve",
+     "detail": "",
+     "days_old": 42,
+     "date": "2026-12-19",
+     "pct": 0.84,
+     "missed_recent": 3,
+     "missed_last": 1,
+     "missed": 5,
+     "team_games": 13,
+     "qb1": false
+    },
+    {
+     "name": "Puka Nacua",
+     "pos": "WR",
+     "status": "Injured Reserve",
+     "injury": "",
+     "note": "on injured reserve",
+     "detail": "",
+     "days_old": 35,
+     "date": "2026-12-19",
+     "pct": 0.87,
+     "missed_recent": 3,
+     "missed_last": 1,
+     "missed": 4,
+     "team_games": 13,
+     "qb1": false
+    },
+    {
+     "name": "Warren McClendon Jr.",
+     "pos": "OL",
+     "status": "Injured Reserve",
+     "injury": "",
+     "note": "on injured reserve",
+     "detail": "",
+     "days_old": 0,
+     "date": "2026-12-19",
+     "pct": 1.0,
+     "missed_recent": 0,
+     "missed_last": 0,
+     "missed": 0,
+     "team_games": 13,
+     "qb1": false
+    },
+    {
+     "name": "Matthew Caldwell",
+     "pos": "QB",
+     "status": "Injured Reserve",
+     "injury": "",
+     "note": "on injured reserve",
+     "detail": "",
+     "days_old": 98,
+     "date": "2026-12-19",
+     "pct": 0.0,
+     "missed_recent": 0,
+     "missed_last": 0,
+     "missed": null,
+     "team_games": null,
+     "qb1": false
+    }
+   ],
+   "headlines": [
+    {
+     "title": "Trying to navigate the Rams Injured Reserve List",
+     "source": "Turf Show Times",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOTExEZGdGTFZydXZ4REZLNHpDN0ZoSExsMEpsV2IwM0hfMENyQzl6NVdINXVCNjlGeTZqUEt1Qk50VDNiQXpLS3BMdFYwbGttYVhPSDhSZ0ptMjkxcHFSdWIxZ1BLNnptUDFZYlg5ZW9NVTNLTjMtTlBFdzNSTXN4QlRUM2JGQnNmLWRGWEZ5TWM3MjhPN0VNREh3NXRVVEFjQWlz?oc=5",
+     "date": "2026-12-19"
+    },
+    {
+     "title": "Sean McVay & Myles Garrett break down the Week 15 injury report, stopping the Cowboys' offense & more",
+     "source": "Rams",
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQdUNINzdsajQzVWNFWGpBazVRM3N4a2Z6OWYxSzZwSWRBM3Z2TUtfOTdmZ2luU2w4MWhTVVRTYWNXWk9tYnVzY2l4OUdheUQzZGJJY0N6NnNhZFlYdzJ6aFJ1emNERkNoS19Hbkl4OEExT0h1SWY1b2dYc1MxT2liMzFDUXlMSUZyX3VLY0VmbmdiRDB5Z1A2bnpfaTdKbV9nUWtqOFVNczhOSTV2UWpkY0ozekdfWEFnd0d4djB5UlFtUU5wNG51Vw?oc=5",
+     "date": "2026-12-18"
+    },
+    {
+     "title": "Rams Final Week 14 Injury Report: Two Ruled Out Ahead of Week 15",
+     "source": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPcTRDTk1kZV9GWGppY29xaENmdmFac0lwV0VNUko1WC1sUlhfUG9iaDl4VjZ1MGRsV0xCalJNZnlWdmZKU2VmRV9nMEt3TU5BWUJhRUN2dTgwSjBWeUt3TFRBOVktR25NWFhTNnlwNEdpc0U5QmI0Yy1NYTJiSG1qZUpvRjM?oc=5",
+     "date": "2026-12-18"
+    },
+    {
+     "title": "Rams Final Injury Report: Trent McDuffie Good to Go as Myles Garrett Remains Questionable",
+     "source": "Sports Illustrated",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQYU9oaFRXN1VlbU8tV1FsZzJDZHNSQU8wWDR3cFhMa3NFcFpPTkZ5Ujc2U21iTXJTYTg4OVBaY1BZU2x0bG9keFNtbmJZanEyYVZkRUhGTDIzVFFTMGdUVkdybHhXS0dvb3otTDFzd2dVS1p6MnF5dlJmdzZRNzBkUk05TnFrY0wwVkhUZEtNOWJRQQ?oc=5",
+     "date": "2026-12-18"
+    }
+   ],
+   "card": [
+    {
+     "kind": "out",
+     "name": "Jaylen Watson",
+     "pos": "DB",
+     "status": "Injured Reserve",
+     "missed": 5,
+     "team_games": 13
+    },
+    {
+     "kind": "out",
+     "name": "Puka Nacua",
+     "pos": "WR",
+     "status": "Injured Reserve",
+     "missed": 4,
+     "team_games": 13
+    },
+    {
+     "kind": "out",
+     "name": "Josh Wallace",
+     "pos": "CB",
+     "status": "Out",
+     "missed": 1,
+     "team_games": 13
+    }
+   ]
+  },
+  "LAC": {
+   "name": "Los Angeles Chargers",
+   "items": [
+    {
+     "team": "LAC",
+     "tag": "CLUSTER",
+     "text": "2 OL starters out: Rashawn Slater (OL, Injured Reserve), Trevor Penning (OL, Injured Reserve)",
+     "source": "NFL injury report",
+     "url": "https://www.nfl.com/injuries/",
+     "date": "2026-12-19"
+    }
+   ],
+   "starters_on_report": [
+    {
+     "name": "Derwin James",
+     "pos": "S",
+     "status": "Questionable",
+     "injury": "Hamstring",
+     "note": "Questionable on the Week 15 report; limited in practice",
+     "detail": "",
+     "days_old": 0,
+     "date": "2026-12-19",
+     "pct": 0.81,
+     "missed_recent": 2,
+     "missed_last": 0,
+     "missed": 0,
+     "team_games": 14,
+     "qb1": false
+    },
+    {
+     "name": "Daiyan Henley",
+     "pos": "LB",
+     "status": "Out",
+     "injury": "Knee",
+     "note": "Out on the Week 15 report; did not practice",
+     "detail": "",
+     "days_old": 28,
+     "date": "2026-12-19",
+     "pct": 0.87,
+     "missed_recent": 3,
+     "missed_last": 1,
+     "missed": 5,
+     "team_games": 14,
+     "qb1": false
+    },
+    {
+     "name": "Tre Harris",
+     "pos": "WR",
+     "status": "Questionable",
+     "injury": "Back",
+     "note": "Questionable on the Week 15 report; did not practice",
+     "detail": "",
+     "days_old": 14,
+     "date": "2026-12-19",
+     "pct": 0.71,
+     "missed_recent": 2,
+     "missed_last": 1,
+     "missed": 2,
+     "team_games": 14,
+     "qb1": false
+    },
+    {
+     "name": "Travis Burke",
+     "pos": "T",
+     "status": "Questionable",
+     "injury": "Shoulder",
+     "note": "Questionable on the Week 15 report; full practice",
+     "detail": "",
+     "days_old": 14,
+     "date": "2026-12-19",
+     "pct": 0.78,
+     "missed_recent": 2,
+     "missed_last": 0,
+     "missed": 0,
+     "team_games": 14,
+     "qb1": false
+    },
+    {
+     "name": "Rashawn Slater",
+     "pos": "OL",
+     "status": "Injured Reserve",
+     "injury": "",
+     "note": "on injured reserve",
+     "detail": "",
+     "days_old": 70,
+     "date": "2026-12-19",
+     "pct": 0.96,
+     "missed_recent": 3,
+     "missed_last": 1,
+     "missed": 10,
+     "team_games": 14,
+     "qb1": false
+    },
+    {
+     "name": "Trey Lance",
+     "pos": "QB",
+     "status": "Injured Reserve",
+     "injury": "",
+     "note": "on injured reserve",
+     "detail": "",
+     "days_old": 70,
+     "date": "2026-12-19",
+     "pct": 0.0,
+     "missed_recent": 0,
+     "missed_last": 0,
+     "missed": null,
+     "team_games": null,
+     "qb1": false
+    },
+    {
+     "name": "Trevor Penning",
+     "pos": "OL",
+     "status": "Injured Reserve",
+     "injury": "",
+     "note": "on injured reserve",
+     "detail": "",
+     "days_old": 70,
+     "date": "2026-12-19",
+     "pct": 0.68,
+     "missed_recent": 3,
+     "missed_last": 1,
+     "missed": 10,
+     "team_games": 14,
+     "qb1": false
+    }
+   ],
+   "headlines": [
+    {
+     "title": "Chargers vs. 49ers Injury Report: Derwin James & Tre' Harris Questionable For Week 15",
+     "source": "Los Angeles Chargers",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5CcHZBdDZ4Z3I1WW9nMUdOakZkU0dVbGg4UmoxUDZYZi1NZE1TQTFoZHE4czBETzFIekh0eGg3a2NrUktZOC1FZVI2eHcxemZJR3o2OTM5a0EzQldHT1FzVGxZNmFIWEVRZ1VUMHN4emFVT0NfNTFZSEFB?oc=5",
+     "date": "2026-12-16"
+    },
+    {
+     "title": "Lenoir Ruled OUT, Four Questionable vs. Chargers | Practice Report #SFvsLAC",
+     "source": "San Francisco 49ers",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNbmQtZ0E0eHFlcml3UHVVY2w0VFV4azd0ejNvazhOUlVHeDZ0UVBOWUprcXg2YWZuRUNSU0dRQWhnclRSQkZzeUoxSl9PZXFjSVUwY290MGZfdkZaLVJDXzNFNlJ3MDVRZjBSMVBqM3liclhTY3ctZlhHRDh1Tnp0OFU3NmhFSWk2dmxvUmdwSEhZYVdNelgzekhqVWZPUQ?oc=5",
+     "date": "2026-12-17"
+    },
+    {
+     "title": "Chargers Injury Report: Derwin James questionable vs. 49ers",
+     "source": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPaFh5LUR4Mnh0cm9mdHRaU01zSHEtYVQyeVBWUzRjc2xHR1B5WXZGR3FkR0JIVFkwV3RQb1EzdzdVZ0t1NnBJUUFDd3BudU9JLU5QUnZQbVBSZDFIM1hEUnlSNk5sREVtZ2NIZDZpSks1ak90ZlJhZkZDMThSTUdDd0MyLVRTVW9MRlZQcUtLUm9FZw?oc=5",
+     "date": "2026-12-17"
+    },
+    {
+     "title": "San Francisco 49ers beat Los Angeles Chargers 31-21 to improve to 13-1; Evans exits with Achilles injury",
+     "source": "ABC7 Bay Area",
+     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPWkw3ODRjWWlZNHBkVDdwTVduTEd5dHEzSGRUYzVxRVZvRDR0Y0RLVTdlNzI1OEp6WnNNNlBxeVotUnU0OWlJRkVhRWxKbFAya0p3YmhhSS1wUXdxcUhXZ2RnSTJDVzVCbUpnaVZ2aWJUT0VRWFRRa2ZtR3BHRWdzVmJwLVF2cUx4eURaV19NSjVFam5lWG4tbmE3RS1LdkRzRFJsWDVReXREQkdvQlVoQVVoM0Z0YVZ0dm0yTGRoTGNHWmZ2MnlaUWFhamTSAdIBQVVfeXFMTzBncVpwRU9jRlI5UEhaMDdnWlg0QnNqZW5wRE1Kem9CUUhrOWptZlBMbmVndFc3OFNPZXI1aWFOUXh1U0FRaXoydGs1MjlQQzRsVFBJX2wzNEZSVHhoUi1SYWFxNEVtaGlaWHdTLUhtVS1CM2oySGY2WC1UU0ZSYVItX0Y2b05VZGRhclBVUVJYRmFXQUpNdzl3OG11bWQ5X2xTZGhlTWl1LVpjaF9Td3lIM2g5UlVFYmZidHQwd043T2JSalRoX0xnUzRBSDc2WDNB?oc=5",
+     "date": "2026-12-18"
+    }
+   ],
+   "card": [
+    {
+     "kind": "out",
+     "name": "Rashawn Slater",
+     "pos": "OL",
+     "status": "Injured Reserve",
+     "missed": 10,
+     "team_games": 14
+    },
+    {
+     "kind": "out",
+     "name": "Daiyan Henley",
+     "pos": "LB",
+     "status": "Out",
+     "missed": 5,
+     "team_games": 14
+    },
+    {
+     "kind": "maybe",
+     "name": "Derwin James",
+     "pos": "S",
+     "status": "Questionable",
+     "missed": 0,
+     "team_games": 14
+    }
+   ]
+  },
+  "LV": {
+   "name": "Las Vegas Raiders",
+   "items": [],
+   "starters_on_report": [
+    {
+     "name": "Quay Walker",
+     "pos": "LB",
+     "status": "Active",
+     "injury": "",
+     "note": "on the Week 15 report with no game status; full practice",
+     "detail": "",
+     "days_old": 7,
+     "date": "2026-12-19",
+     "pct": 0.99,
+     "missed_recent": 0,
+     "missed_last": 0,
+     "missed": 0,
+     "team_games": 13,
+     "qb1": false
+    },
+    {
+     "name": "Jalen Nailor",
+     "pos": "WR",
+     "status": "Active",
+     "injury": "",
+     "note": "on the Week 15 report with no game status; full practice",
+     "detail": "",
+     "days_old": 0,
+     "date": "2026-12-19",
+     "pct": 0.64,
+     "missed_recent": 0,
+     "missed_last": 0,
+     "missed": 0,
+     "team_games": 13,
+     "qb1": false
+    },
+    {
+     "name": "Nakobe Dean",
+     "pos": "LB",
+     "status": "Active",
+     "injury": "",
+     "note": "on the Week 15 report with no game status; full practice",
+     "detail": "",
+     "days_old": 7,
+     "date": "2026-12-19",
+     "pct": 1.0,
+     "missed_recent": 0,
+     "missed_last": 0,
+     "missed": 0,
+     "team_games": 13,
+     "qb1": false
+    },
+    {
+     "name": "Spencer Burford",
+     "pos": "G",
+     "status": "Active",
+     "injury": "",
+     "note": "on the Week 15 report with no game status; full practice",
+     "detail": "",
+     "days_old": 0,
+     "date": "2026-12-19",
+     "pct": 0.98,
+     "missed_recent": 0,
+     "missed_last": 0,
+     "missed": 0,
+     "team_games": 13,
+     "qb1": false
+    },
+    {
+     "name": "Brock Bowers",
+     "pos": "TE",
+     "status": "Active",
+     "injury": "",
+     "note": "on the Week 15 report with no game status; limited in practice",
+     "detail": "",
+     "days_old": 0,
+     "date": "2026-12-19",
+     "pct": 0.74,
+     "missed_recent": 2,
+     "missed_last": 0,
+     "missed": 0,
+     "team_games": 13,
+     "qb1": false
+    },
+    {
+     "name": "Jackson Powers-Johnson",
+     "pos": "OL",
+     "status": "Injured Reserve",
+     "injury": "",
+     "note": "on injured reserve",
+     "detail": "",
+     "days_old": 21,
+     "date": "2026-12-19",
+     "pct": 0.98,
+     "missed_recent": 3,
+     "missed_last": 1,
+     "missed": 8,
+     "team_games": 13,
+     "qb1": false
+    }
+   ],
+   "headlines": [
+    {
+     "title": "Raiders injury news: 4 players are questionable to play Denver",
+     "source": "Silver And Black Pride",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPRHJHbG9lYkNLSlFIZURBaWZHbjFZVzRjdkpjSng4aXMzR1dRaEFzQ3VodWlYbVJCZXhRbHREQ1RQZ1hUelZFVU9jQVl1R2ZmNUk5MDdNZUpmUExDYjlJeF80Ym1TT2prX052Slo0S1VrYlJsU05Ydk9ibFBRSWNOdHREMmtNSzh1alhzdkUwQVZ2SjBwWVp6a1RsQVE2cWtjZXhsWG1Xb2g4SFZYQjkwNHBsVm90SGZ1SnAxZjZn?oc=5",
+     "date": "2026-12-19"
+    },
+    {
+     "title": "Raiders-Broncos Week 15 Injury Report: 4 players ruled questionable for Sunday",
+     "source": "Raiders.com",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1Xd2pPRTNrMW8wVjZPakZBODlmSjg4Q2ZQQy1RS1lqdkFhZlpONkZnSjBjdmJiZWg5THNVS0I2WkxIeDE4VUlaTUR3QlloOTZoeFNJaWo0bGRfWENJbmdDM2R6VjRORDViaDNWTVhkMElKc3Rw?oc=5",
+     "date": "2026-12-18"
+    },
+    {
+     "title": "Raiders Friday Injury Report Brings Both Concern and Hope",
+     "source": "Sports Illustrated",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNdWFRSl83aFJDcFF3Ym4wTzdsNzVHRXl4S0VXek52TWppRWxDVHZlS1FPQ0hURnJzUVRGRVJCZUJlQ0tERHlUa1hrbF9WS21FUDFnalJOWEFIVGl5Ym1KQ21YSzNjcDBaQVNITFJ1ZkEyYTI1S0RjQTdTU2Z6dV9JWHpjc2FRSnY3MUJwdVV6dENoM0RMV2c?oc=5",
+     "date": "2026-12-18"
+    },
+    {
+     "title": "Raiders news roundup: Final injury report, Derek Carr's new job, Week 15 captains",
+     "source": "Just Blog Baby",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPNDlHMUwyMkh2a2RYZnQ0MmFTbHZXeFhmNG0wZ0xsSjVyelU4aVU3aE5NMl92VElsVm4wTEItOTdUYVB4ZzE3TWNNcXVFdEVIR24tUGQ4NVF3bWlMWnBxa01IQi1hdkdmbzUzUHV0YVJRMEFYRlYxMGNtR25ZNUZMdEtqZEdpaldLUlF1T01jaFdGUmVEVDlZSEt4LURVdGNXcnBZ?oc=5",
+     "date": "2026-12-19"
+    }
+   ],
+   "card": [
+    {
+     "kind": "out",
+     "name": "Jackson Powers-Johnson",
+     "pos": "OL",
+     "status": "Injured Reserve",
+     "missed": 8,
+     "team_games": 13
+    }
+   ]
+  },
+  "MIA": {
+   "name": "Miami Dolphins",
+   "items": [
+    {
+     "team": "MIA",
+     "tag": "QB",
+     "text": "QB Malik Willis injured reserve (groin) — on injured reserve (Questionable on the Week 15 report; limited in practice)",
+     "source": "NFL injury report",
+     "url": "https://www.nfl.com/injuries/",
+     "date": "2026-12-19"
+    },
+    {
+     "team": "MIA",
+     "tag": "CLUSTER",
+     "text": "2 secondary starters out: Chris Johnson (DB, Injured Reserve), Dante Trader Jr. (S, Doubtful)",
+     "source": "NFL injury report",
+     "url": "https://www.nfl.com/injuries/",
+     "date": "2026-12-19"
+    },
+    {
+     "team": "MIA",
+     "tag": "RETURNING",
+     "text": "T Austin Jackson trending back — on the Week 15 report with no game status; full practice",
+     "source": "NFL injury report",
+     "url": "https://www.nfl.com/injuries/",
+     "date": "2026-12-19"
+    },
+    {
+     "team": "MIA",
+     "tag": "RETURNING",
+     "text": "RB Ollie Gordon II trending back — Questionable on the Week 15 report; limited in practice",
+     "source": "NFL injury report",
+     "url": "https://www.nfl.com/injuries/",
+     "date": "2026-12-19"
+    }
+   ],
+   "starters_on_report": [
+    {
+     "name": "Joshua Uche",
+     "pos": "LB",
+     "status": "Active",
+     "injury": "",
+     "note": "on the Week 15 report with no game status; full practice",
+     "detail": "",
+     "days_old": 0,
+     "date": "2026-12-19",
+     "pct": 0.68,
+     "missed_recent": 0,
+     "missed_last": 0,
+     "missed": 0,
+     "team_games": 13,
+     "qb1": false
+    },
+    {
+     "name": "Austin Jackson",
+     "pos": "T",
+     "status": "Active",
+     "injury": "",
+     "note": "on the Week 15 report with no game status; full practice",
+     "detail": "",
+     "days_old": 0,
+     "date": "2026-12-19",
+     "pct": 0.94,
+     "missed_recent": 2,
+     "missed_last": 1,
+     "missed": 2,
+     "team_games": 13,
+     "qb1": false
+    },
+    {
+     "name": "Jordyn Brooks",
+     "pos": "LB",
+     "status": "Active",
+     "injury": "",
+     "note": "on the Week 15 report with no game status; did not practice",
+     "detail": "",
+     "days_old": 0,
+     "date": "2026-12-19",
+     "pct": 0.96,
+     "missed_recent": 0,
+     "missed_last": 0,
+     "missed": 0,
+     "team_games": 13,
+     "qb1": false
+    },
+    {
+     "name": "Greg Dulcich",
+     "pos": "TE",
+     "status": "Active",
+     "injury": "",
+     "note": "on the Week 15 report with no game status; full practice",
+     "detail": "",
+     "days_old": 0,
+     "date": "2026-12-19",
+     "pct": 0.65,
+     "missed_recent": 0,
+     "missed_last": 0,
+     "missed": 0,
+     "team_games": 13,
+     "qb1": false
+    },
+    {
+     "name": "Malik Willis",
+     "pos": "QB",
+     "status": "Injured Reserve",
+     "injury": "Groin",
+     "note": "on injured reserve (Questionable on the Week 15 report; limited in practice)",
+     "detail": "",
+     "days_old": 7,
+     "date": "2026-12-19",
+     "pct": 1.0,
+     "missed_recent": 3,
+     "missed_last": 1,
+     "missed": 5,
+     "team_games": 13,
+     "qb1": true
+    },
+    {
+     "name": "Chop Robinson",
+     "pos": "LB",
+     "status": "Active",
+     "injury": "",
+     "note": "on the Week 15 report with no game status; full practice",
+     "detail": "",
+     "days_old": 7,
+     "date": "2026-12-19",
+     "pct": 0.69,
+     "missed_recent": 0,
+     "missed_last": 0,
+     "missed": 0,
+     "team_games": 13,
+     "qb1": false
+    },
+    {
+     "name": "Dante Trader Jr.",
+     "pos": "S",
+     "status": "Doubtful",
+     "injury": "Groin",
+     "note": "Doubtful on the Week 15 report; did not practice",
+     "detail": "",
+     "days_old": 0,
+     "date": "2026-12-19",
+     "pct": 0.8,
+     "missed_recent": 0,
+     "missed_last": 0,
+     "missed": 0,
+     "team_games": 13,
+     "qb1": false
+    },
+    {
+     "name": "Ollie Gordon II",
+     "pos": "RB",
+     "status": "Questionable",
+     "injury": "Ankle",
+     "note": "Questionable on the Week 15 report; limited in practice",
+     "detail": "",
+     "days_old": 0,
+     "date": "2026-12-19",
+     "pct": 0.61,
+     "missed_recent": 1,
+     "missed_last": 1,
+     "missed": 1,
+     "team_games": 13,
+     "qb1": false
+    },
+    {
+     "name": "Jacob Rodriguez",
+     "pos": "LB",
+     "status": "Active",
+     "injury": "",
+     "note": "on the Week 15 report with no game status; full practice",
+     "detail": "",
+     "days_old": 0,
+     "date": "2026-12-19",
+     "pct": 0.99,
+     "missed_recent": 0,
+     "missed_last": 0,
+     "missed": 0,
+     "team_games": 13,
+     "qb1": false
+    },
+    {
+     "name": "Caleb Douglas",
+     "pos": "WR",
+     "status": "Active",
+     "injury": "",
+     "note": "on the Week 15 report with no game status; full practice",
+     "detail": "",
+     "days_old": 0,
+     "date": "2026-12-19",
+     "pct": 0.77,
+     "missed_recent": 0,
+     "missed_last": 0,
+     "missed": 0,
+     "team_games": 13,
+     "qb1": false
+    },
+    {
+     "name": "Zach Sieler",
+     "pos": "DL",
+     "status": "Injured Reserve",
+     "injury": "",
+     "note": "on injured reserve",
+     "detail": "",
+     "days_old": 35,
+     "date": "2026-12-19",
+     "pct": 0.76,
+     "missed_recent": 3,
+     "missed_last": 1,
+     "missed": 5,
+     "team_games": 13,
+     "qb1": false
+    },
+    {
+     "name": "Malik Washington",
+     "pos": "WR",
+     "status": "Injured Reserve",
+     "injury": "",
+     "note": "on injured reserve",
+     "detail": "",
+     "days_old": 14,
+     "date": "2026-12-19",
+     "pct": 0.76,
+     "missed_recent": 2,
+     "missed_last": 1,
+     "missed": 2,
+     "team_games": 13,
+     "qb1": false
+    },
+    {
+     "name": "Chris Johnson",
+     "pos": "DB",
+     "status": "Injured Reserve",
+     "injury": "",
+     "note": "on injured reserve",
+     "detail": "",
+     "days_old": 7,
+     "date": "2026-12-19",
+     "pct": 0.97,
+     "missed_recent": 1,
+     "missed_last": 1,
+     "missed": 1,
+     "team_games": 13,
+     "qb1": false
+    }
+   ],
+   "headlines": [
+    {
+     "title": "Packers list three questionable, rule out four vs. Dolphins | Week 15 Injury Report",
+     "source": "Green Bay Packers – packers.com",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxORGlNUlQ1bGRCdFZpSk5OWVN0VG1TbXZLdWhaelBuTVQ1WERPWHlIOGU0ekk2bTFhN0c0aFNJNklBREh3Vk1ST3luam92bVcwYXFkOEhXTWY1NDl5QlZVTVNuZ190Z010czZKb3h0aFRZWFgyMHZKdWFkYTgyVTVkaDlkdlQ2NUZzS0x3UF90TGU1ZU9qVk9fV0xtcm15MmFhaTJEVE5CY3VYY01y?oc=5",
+     "date": "2026-12-19"
+    },
+    {
+     "title": "Game time: Fast facts, odds and injury report for Dolphins at Packers",
+     "source": "Sun Sentinel",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPZU1KRG01U1hNaFJCczB1NXJ4c3FfaWJpRDJWOU4wZGdtbTd0MU1TelQ5OGxNVmhldjJtUVVGNjcxMUhkMFg4QmlUODBhbGZRQ1R0ZkNJZVNJUEMtdkNTNFd0UkM3YU1hLW5vNmVzeUlIRHc3Y0hCdExYZGdzeFVwODVJTW16cW5nU1VIUS0yYmt5TlczSlpwTEI5LUlVSjFuWGIwUVNkbklNNUVH?oc=5",
+     "date": "2026-12-19"
+    },
+    {
+     "title": "Miami Dolphins news: Ollie Gordon injury update, mock draft, Jacob Rodriguez on Texas Tech vs. Miami",
+     "source": "The Phinsider",
+     "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPcTlZOVFpTU4waTBlN25oWERMdk9ycS02UF92bm82eHNfNzFrZUVtb09pWXZwTlAyMmNHUVRWLU00aV9jbkV2a1daLWZLaWpYT3V2X0EybGtIZ3NkV1QtUElwMWwydzJST2hTVTRGWXV0R21KSlN2Xzl1dEVLOTJtNDdTdU4tWjJ1dm5UUGpZYk02MnI0cnZRMWt5RUhHQklTa1RGXzlScGRSTV9ZYnBJT3B4QWVKZmoxU0trT0dBRzFrTG5qYW1nUG5BWWppbFVRZ1VTZTF3SEhrbl92ZHRvZEFKRXRibE9JUkVxZE9R?oc=5",
+     "date": "2026-12-17"
+    },
+    {
+     "title": "Packers suffer double injury blow on defense ahead of Dolphins contest",
+     "source": "Lombardi Ave",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOQmVLRnp4RjZFMXRuZWNnQzRMRXc1OVhBaThGY1Y2NFp2d2dKYUduR0I2RmFFUUR0eTB3MldvNV96OUVvdGkzNWFFZ3BGWDZvMUc5VHBpOVpSM2c1ZTdwSFhfMVJGbk45Z3puNno3YnJlcjNGeGhFbjVqcHd4dGpVejZoWXplQzVDWVVyLVVUajI0c0Q1S01ndmRmdDBERFpjNEkwcENR?oc=5",
+     "date": "2026-12-19"
+    }
+   ],
+   "card": [
+    {
+     "kind": "out",
+     "name": "Malik Willis",
+     "pos": "QB",
+     "status": "Injured Reserve",
+     "missed": 5,
+     "team_games": 13
+    },
+    {
+     "kind": "out",
+     "name": "Zach Sieler",
+     "pos": "DL",
+     "status": "Injured Reserve",
+     "missed": 5,
+     "team_games": 13
+    },
+    {
+     "kind": "out",
+     "name": "Malik Washington",
+     "pos": "WR",
+     "status": "Injured Reserve",
+     "missed": 2,
+     "team_games": 13
+    }
+   ]
+  },
+  "MIN": {
+   "name": "Minnesota Vikings",
+   "items": [
+    {
+     "team": "MIN",
+     "tag": "KEY",
+     "text": "LB Andrew Van Ginkel injured reserve — on injured reserve",
+     "source": "NFL injury report",
+     "url": "https://www.nfl.com/injuries/",
+     "date": "2026-12-19"
+    },
+    {
+     "team": "MIN",
+     "tag": "RETURNING",
+     "text": "CB Isaiah Rodgers trending back — on the Week 15 report with no game status; full practice",
+     "source": "NFL injury report",
+     "url": "https://www.nfl.com/injuries/",
+     "date": "2026-12-19"
+    }
+   ],
+   "starters_on_report": [
+    {
+     "name": "Brian O'Neill",
+     "pos": "T",
+     "status": "Active",
+     "injury": "",
+     "note": "on the Week 15 report with no game status; did not practice",
+     "detail": "",
+     "days_old": 0,
+     "date": "2026-12-19",
+     "pct": 0.99,
+     "missed_recent": 0,
+     "missed_last": 0,
+     "missed": 0,
+     "team_games": 13,
+     "qb1": false
+    },
+    {
+     "name": "T.J. Hockenson",
+     "pos": "TE",
+     "status": "Questionable",
+     "injury": "Chest",
+     "note": "Questionable on the Week 15 report; limited in practice",
+     "detail": "",
+     "days_old": 0,
+     "date": "2026-12-19",
+     "pct": 0.68,
+     "missed_recent": 0,
+     "missed_last": 0,
+     "missed": 0,
+     "team_games": 13,
+     "qb1": false
+    },
+    {
+     "name": "Isaiah Rodgers",
+     "pos": "CB",
+     "status": "Active",
+     "injury": "",
+     "note": "on the Week 15 report with no game status; full practice",
+     "detail": "",
+     "days_old": 0,
+     "date": "2026-12-19",
+     "pct": 0.83,
+     "missed_recent": 3,
+     "missed_last": 1,
+     "missed": 4,
+     "team_games": 13,
+     "qb1": false
+    },
+    {
+     "name": "Justin Jefferson",
+     "pos": "WR",
+     "status": "Active",
+     "injury": "",
+     "note": "on the Week 15 report with no game status; limited in practice",
+     "detail": "",
+     "days_old": 0,
+     "date": "2026-12-19",
+     "pct": 0.85,
+     "missed_recent": 0,
+     "missed_last": 0,
+     "missed": 0,
+     "team_games": 13,
+     "qb1": false
+    },
+    {
+     "name": "Christian Darrisaw",
+     "pos": "T",
+     "status": "Active",
+     "injury": "",
+     "note": "on the Week 15 report with no game status; did not practice",
+     "detail": "",
+     "days_old": 7,
+     "date": "2026-12-19",
+     "pct": 0.92,
+     "missed_recent": 1,
+     "missed_last": 0,
+     "missed": 0,
+     "team_games": 13,
+     "qb1": false
+    },
+    {
+     "name": "Andrew Van Ginkel",
+     "pos": "LB",
+     "status": "Injured Reserve",
+     "injury": "",
+     "note": "on injured reserve",
+     "detail": "",
+     "days_old": 0,
+     "date": "2026-12-19",
+     "pct": 0.76,
+     "missed_recent": 1,
+     "missed_last": 1,
+     "missed": 1,
+     "team_games": 13,
+     "qb1": false
+    },
+    {
+     "name": "Donovan Jackson",
+     "pos": "OL",
+     "status": "Injured Reserve",
+     "injury": "",
+     "note": "on injured reserve",
+     "detail": "",
+     "days_old": 70,
+     "date": "2026-12-19",
+     "pct": 0.77,
+     "missed_recent": 3,
+     "missed_last": 1,
+     "missed": 9,
+     "team_games": 13,
+     "qb1": false
+    }
+   ],
+   "headlines": [
+    {
+     "title": "Final Vikings Against Lions Injury Report for Week 15 of 2026",
+     "source": "Vikings.com",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5PTi1rZUMtNWRQNC1Sai1zXzJOTWMybFBWVzU4c0psX2tIRi1NWXZaWWNNU3dubzBITnR6U1dHNW54Z1d0dlZJNW5VbFdhZThVQjRGbkhSMVlyWFd6VEdFZUVvMlozNkRWS0szelJBU3Zocm9hakZaVXNRcE0?oc=5",
+     "date": "2026-12-18"
+    },
+    {
+     "title": "Vikings-Lions Final Injury Report",
+     "source": "Daily Norseman",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOMXRpRGVQN2V4dFR4RFVMblF6QTR3SjNiTExndGlyYzUyMHBVWjg1Mll5a0VFRk9INDFPbGZKMEd5QnJCVlJ1QXJoaU1LMHhhUENWci1rUklsbEdiTkpYdElZNF91RUlmZ2xYSWxkSUxqN2tvelh3NjZldzhjMlBMWVZOa2IzeU55a2FUSDBZd2p4RGVnSTJYYlNsTU1DZw?oc=5",
+     "date": "2026-12-18"
+    },
+    {
+     "title": "Final Vikings-Lions injury report: Good news on Rodgers and Price",
+     "source": "Bring Me the Sports",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNUTAwT2tUXzRLYzF1VmQ0S1E3Zm9IUVNuakhIeFZQbzdkU0FQZUFNZHRMR0VZVVNRQVZManRNMTMtMlhOWkxpX2JLSGxQb1lFVkF0Qi12a00xN0dOOWh4QW5DRDhBZ0pRdHozaG1qYW5MaXpNenNuWlRVWEEzeTVkYlQ3MndGVnl1NERkVXMzeGNnUlJNMTFCdw?oc=5",
+     "date": "2026-12-18"
+    },
+    {
+     "title": "Former Detroit Lions Star Could Miss Sunday Night Showdown",
+     "source": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQNld0Nzh5SlJSSXJ0UlBEb1p4a2YwQ1RYQ1pZU1dvb08wTlpyNUJhQnVKZDE5RWw2YnpDTVE2ZzFIV29qdVdGX1JaazFUSk9SaFlncU9yd3BpUGI5R19WeGxLNVVvRW9TSHJ0aVJnd2Qxc2xwUjZYQzhMSXhHSFdobGFVbS1WSUNQOThFdQ?oc=5",
+     "date": "2026-12-19"
+    }
+   ],
+   "card": [
+    {
+     "kind": "out",
+     "name": "Donovan Jackson",
+     "pos": "OL",
+     "status": "Injured Reserve",
+     "missed": 9,
+     "team_games": 13
+    },
+    {
+     "kind": "out",
+     "name": "Andrew Van Ginkel",
+     "pos": "LB",
+     "status": "Injured Reserve",
+     "missed": 1,
+     "team_games": 13
+    },
+    {
+     "kind": "returning",
+     "name": "Isaiah Rodgers",
+     "pos": "CB",
+     "status": "Active",
+     "missed": 4,
+     "team_games": 13
+    }
+   ]
+  },
+  "NE": {
+   "name": "New England Patriots",
+   "items": [
+    {
+     "team": "NE",
+     "tag": "RETURNING",
+     "text": "QB Drake Maye back after missing time — on the Week 15 report with no game status; did not practice",
+     "source": "NFL injury report",
+     "url": "https://www.nfl.com/injuries/",
+     "date": "2026-12-19"
+    }
+   ],
+   "starters_on_report": [
+    {
+     "name": "Morgan Moses",
+     "pos": "T",
+     "status": "Active",
+     "injury": "",
+     "note": "on the Week 15 report with no game status; limited in practice",
+     "detail": "",
+     "days_old": 14,
+     "date": "2026-12-19",
+     "pct": 0.86,
+     "missed_recent": 0,
+     "missed_last": 0,
+     "missed": 0,
+     "team_games": 13,
+     "qb1": false
+    },
+    {
+     "name": "Matt Pryor",
+     "pos": "G",
+     "status": "Active",
+     "injury": "",
+     "note": "on the Week 15 report with no game status; limited in practice",
+     "detail": "",
+     "days_old": 0,
+     "date": "2026-12-19",
+     "pct": 0.85,
+     "missed_recent": 0,
+     "missed_last": 0,
+     "missed": 0,
+     "team_games": 13,
+     "qb1": false
+    },
+    {
+     "name": "Rhamondre Stevenson",
+     "pos": "RB",
+     "status": "Active",
+     "injury": "",
+     "note": "on the Week 15 report with no game status; limited in practice",
+     "detail": "",
+     "days_old": 7,
+     "date": "2026-12-19",
+     "pct": 0.66,
+     "missed_recent": 0,
+     "missed_last": 0,
+     "missed": 0,
+     "team_games": 13,
+     "qb1": false
+    },
+    {
+     "name": "Tommy DeVito",
+     "pos": "QB",
+     "status": "Active",
+     "injury": "",
+     "note": "on the Week 15 report with no game status; limited in practice",
+     "detail": "",
+     "days_old": 7,
+     "date": "2026-12-19",
+     "pct": 0.69,
+     "missed_recent": 0,
+     "missed_last": 0,
+     "missed": 0,
+     "team_games": 13,
+     "qb1": true
+    },
+    {
+     "name": "Drake Maye",
+     "pos": "QB",
+     "status": "Active",
+     "injury": "",
+     "note": "on the Week 15 report with no game status; did not practice",
+     "detail": "",
+     "days_old": 0,
+     "date": "2026-12-19",
+     "pct": 0.88,
+     "missed_recent": 3,
+     "missed_last": 1,
+     "missed": 3,
+     "team_games": 13,
+     "qb1": true
+    },
+    {
+     "name": "Will Campbell",
+     "pos": "T",
+     "status": "Active",
+     "injury": "",
+     "note": "on the Week 15 report with no game status; limited in practice",
+     "detail": "",
+     "days_old": 0,
+     "date": "2026-12-19",
+     "pct": 0.92,
+     "missed_recent": 0,
+     "missed_last": 0,
+     "missed": 0,
+     "team_games": 13,
+     "qb1": false
+    },
+    {
+     "name": "A.J. Brown",
+     "pos": "WR",
+     "status": "Injured Reserve",
+     "injury": "",
+     "note": "on injured reserve",
+     "detail": "",
+     "days_old": 91,
+     "date": "2026-12-19",
+     "pct": 0.65,
+     "missed_recent": 3,
+     "missed_last": 1,
+     "missed": 3,
+     "team_games": 13,
+     "qb1": false
+    }
+   ],
+   "headlines": [
+    {
+     "title": "Week 15 Injury Report: Patriots at Chiefs",
+     "source": "New England Patriots",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9uVzRCa1RxYmtReDZxZ1dFbE9wZVlrODJkWnBXLTNEdk9aNDRqXzFQdTVTdWtPS0V1ZDlwYUt5ZXVMU1l1TG9ZeEVUUG0xMXB5R0Q3NmwzWjlweHhiNWxjWmZpM3lEU2VGNGNHVHpPSkFNZnlLZmhEQ29n?oc=5",
+     "date": "2026-12-18"
+    },
+    {
+     "title": "Week 15 Injury Report | Patriots vs Chiefs",
+     "source": "Kansas City Chiefs",
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5VbUZOazNJVmk2SkxrdGtyaGZLQW8zb3JUMW9XREFQVTMxMEd3OFVkbVhXS3Q5U0tEUjZXcnlkVi1ua2ZtTFg3M00tYUVZVHhlWHpsUE5kS1lkRm1rM09mVkVySnQtNE1TVG8yRWpjNUVqbUFTVElMSDZxXzhxdw?oc=5",
+     "date": "2026-12-17"
+    },
+    {
+     "title": "DeVito, Maye Injury Status Before Patriots Face Chiefs",
+     "source": "Dallas Hoops Journal",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNVG8weDR2STNIdm0yWV9BZWZ2aURaX1BxaV9rdHJnUFR3TWJldndYNzEwM2VOV0wwLWtaODdMUG4zUjl4ZjhrZlBoRngtS0luZndYZFdReHlqOFNIZmRnU2pmNEMySUI3MDJSdHdhMy1MQWk0cWRPSDlEaDhKeFRSY185QzdRVnJ6RGRfc09UcmxpOTh3S3pHOHNQZWltLUNyemVJUWNNRFZFSV9qXzQ2UVowVHF4OGM?oc=5",
+     "date": "2026-12-19"
+    },
+    {
+     "title": "Patriots vs. Chiefs Friday injury report: Nine project as limited, including Tommy DeVito",
+     "source": "Pats Pulpit",
+     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNUE5WMl8tOFNUaXBDbmFhdHFWaW11UXZ0YVpEanhSUTlSM2lNcEl2eHFhVGVBQmZnaDRkaEpuTk9SSnF1S2tfcmhOODdvX1J0OHdwRzZTbmt5ZEJmLVg1WGJORVpTN08wMXdUcVRJMEJJZ0RMZkdfUXBBNWE0YU9wNnloWHhQQmVQanA0XzBzTi1iN29LZW5pdTZhVmliRXhlc2MydURGRWpMZ1lrdW9xWE1pR0NWenVYRTBQYU5ldmdXa01CQktSRFR5OWI4dzFJd1E?oc=5",
+     "date": "2026-12-18"
+    }
+   ],
+   "card": [
+    {
+     "kind": "returning",
+     "name": "Drake Maye",
+     "pos": "QB",
+     "status": "Active",
+     "missed": 3,
+     "team_games": 13
+    }
+   ]
+  },
+  "NO": {
+   "name": "New Orleans Saints",
+   "items": [
+    {
+     "team": "NO",
+     "tag": "QB",
+     "text": "QB Tyler Shough out (shoulder) — Out on the Week 15 report; did not practice",
+     "source": "NFL injury report",
+     "url": "https://www.nfl.com/injuries/",
+     "date": "2026-12-19"
+    },
+    {
+     "team": "NO",
+     "tag": "KEY",
+     "text": "LB Kaden Elliss questionable (hamstring) — Questionable on the Week 15 report; limited in practice",
+     "source": "NFL injury report",
+     "url": "https://www.nfl.com/injuries/",
+     "date": "2026-12-19"
+    }
+   ],
+   "starters_on_report": [
+    {
+     "name": "Kaden Elliss",
+     "pos": "LB",
+     "status": "Questionable",
+     "injury": "Hamstring",
+     "note": "Questionable on the Week 15 report; limited in practice",
+     "detail": "",
+     "days_old": 0,
+     "date": "2026-12-19",
+     "pct": 1.0,
+     "missed_recent": 0,
+     "missed_last": 0,
+     "missed": 0,
+     "team_games": 13,
+     "qb1": false
+    },
+    {
+     "name": "Carl Granderson",
+     "pos": "LB",
+     "status": "Active",
+     "injury": "",
+     "note": "on the Week 15 report with no game status; full practice",
+     "detail": "",
+     "days_old": 0,
+     "date": "2026-12-19",
+     "pct": 0.69,
+     "missed_recent": 0,
+     "missed_last": 0,
+     "missed": 0,
+     "team_games": 13,
+     "qb1": false
+    },
+    {
+     "name": "Pete Werner",
+     "pos": "LB",
+     "status": "Out",
+     "injury": "Hamstring",
+     "note": "Out on the Week 15 report; did not practice",
+     "detail": "",
+     "days_old": 0,
+     "date": "2026-12-19",
+     "pct": 0.69,
+     "missed_recent": 0,
+     "missed_last": 0,
+     "missed": 0,
+     "team_games": 13,
+     "qb1": false
+    },
+    {
+     "name": "Kelvin Banks Jr.",
+     "pos": "T",
+     "status": "Active",
+     "injury": "",
+     "note": "on the Week 15 report with no game status; full practice",
+     "detail": "",
+     "days_old": 0,
+     "date": "2026-12-19",
+     "pct": 0.95,
+     "missed_recent": 0,
+     "missed_last": 0,
+     "missed": 0,
+     "team_games": 13,
+     "qb1": false
+    },
+    {
+     "name": "Quincy Riley",
+     "pos": "CB",
+     "status": "Active",
+     "injury": "",
+     "note": "on the Week 15 report with no game status; full practice",
+     "detail": "",
+     "days_old": 7,
+     "date": "2026-12-19",
+     "pct": 0.66,
+     "missed_recent": 1,
+     "missed_last": 0,
+     "missed": 0,
+     "team_games": 13,
+     "qb1": false
+    },
+    {
+     "name": "Tyler Shough",
+     "pos": "QB",
+     "status": "Out",
+     "injury": "Shoulder",
+     "note": "Out on the Week 15 report; did not practice",
+     "detail": "",
+     "days_old": 14,
+     "date": "2026-12-19",
+     "pct": 0.99,
+     "missed_recent": 2,
+     "missed_last": 1,
+     "missed": 2,
+     "team_games": 13,
+     "qb1": true
+    }
+   ],
+   "headlines": [
+    {
+     "title": "Morning Break: Ball security, injuries and key matchups headline Saints-Buccaneers week",
+     "source": "New Orleans Saints | NewOrleansSaints.com",
+     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQWjN3YjFQQXo3cFBQOThrT2pGeVZ2LTFGcEluSWZzX1ZkRG04YmxiSGZwT0Z5RVZNYjNvaWRBVWVoMXlDM0ZTLWNYcS0ydFVMZlhlcmxLR1FFTnFQd1JZVmdVcFZtcUJ6Wm56TUttQnJmZUhwWTFXR19HeTVCZldMaTg0TXoyQ3p4REFrLXRZWlhVTEh3NG5ORGZXMF9ZekhjbkZIYWwxTWNOQzIycjRuRGFCZW9hdXZFbXRHUl81T2lPaERzeTZOV3ZxRFFDV1lxRVNsZWs1cDh6cWh0OWhv?oc=5",
+     "date": "2026-12-19"
+    },
+    {
+     "title": "Dave Canales on Devin Lloyd and Jaycee Horn's injury status",
+     "source": "Carolina Panthers",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOcGcyb0xUdVlmT0pFRlF1UF9hNWVfWjQ5VjJWWkg0a1lvYWZ0bGVnZzJlNTc1VmR5WnRLSUdKSHF6NjhRQ3FhWDdaQVJneEZZRlNTN0ExWnhxbDFNYUtmSS16RExkOEZrMld2Slh2UEQxV19lNDRFRWNVWTNSNnVybXZTcG5Dd0hPSWtIdk9rSWJtYmp2?oc=5",
+     "date": "2026-12-19"
+    },
+    {
+     "title": "Saints Wednesday Injury Report: 2026 Week 15 vs. Tampa Bay Buccaneers",
+     "source": "New Orleans Saints | NewOrleansSaints.com",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNbUxPZm9acE1NcWd4d0xMRm5FOHJkSzUxWEt3WUZyX1pBZzVMTVdYODJHQjhoa2pOWElLTXNMVENaRTk3WFR4d2xsdklLdTBCOW94SFl3RGxuWGphR1JEV1Z2V2pjbkNORkxZV2dvdlVtaE1IYVl0VEtaaDdGT2lEWG5xWVBremdNbUlKX3lYWlhzR0ljZWV4UVlGRjhfOTRwWEpHbzhESTcxSU1tQjNqZTNwUWdqanJEVXVYcTNR?oc=5",
+     "date": "2026-12-16"
+    },
+    {
+     "title": "Final Saints vs. Buccaneers Injury Report: LB Pete Werner rules out",
+     "source": "Canal Street Chronicles",
+     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPQzBSVlcwYndPZ3dlZnZrRVBadlpQN05TT3VZV2hUalRkYVFXRXNxNUpyXzFZX0I3bVdKOVRiZ2V3SXA3UkdTbTFYc1N5X3ZJQ3duVndxR18zYTBjSURFTFlCdGtpdU5oYmtvcDNjQlAxdUJhVVBPYXh6ZG03alVNLUs1ZjgtVk5Gdnh5VjRRRmlhb21oVDVBTlQ3aGd3V1BoUnFidHVmVHBDNVlDQk1HNUY2R2lqMTBDUXhCbVE5c0tvQ1RwYjhYb2wybm5aZEZ1VktsSg?oc=5",
+     "date": "2026-12-18"
+    }
+   ],
+   "card": [
+    {
+     "kind": "out",
+     "name": "Tyler Shough",
+     "pos": "QB",
+     "status": "Out",
+     "missed": 2,
+     "team_games": 13
+    },
+    {
+     "kind": "maybe",
+     "name": "Kaden Elliss",
+     "pos": "LB",
+     "status": "Questionable",
+     "missed": 0,
+     "team_games": 13
+    }
+   ]
+  },
+  "NYG": {
+   "name": "New York Giants",
+   "items": [
+    {
+     "team": "NYG",
+     "tag": "QB",
+     "text": "QB Jaxson Dart injured reserve — on injured reserve",
+     "source": "NFL injury report",
+     "url": "https://www.nfl.com/injuries/",
+     "date": "2026-12-19"
+    },
+    {
+     "team": "NYG",
+     "tag": "CLUSTER",
+     "text": "2 OL starters out: Bryan Hudson (C, Injured Reserve), Francis Mauigoa (T, Out)",
+     "source": "NFL injury report",
+     "url": "https://www.nfl.com/injuries/",
+     "date": "2026-12-19"
+    },
+    {
+     "team": "NYG",
+     "tag": "CLUSTER",
+     "text": "2 front seven starters out: Tremaine Edmunds (LB, Injured Reserve), Brian Burns (LB, Injured Reserve)",
+     "source": "NFL injury report",
+     "url": "https://www.nfl.com/injuries/",
+     "date": "2026-12-19"
+    }
+   ],
+   "starters_on_report": [
+    {
+     "name": "Jermaine Eluemunor",
+     "pos": "T",
+     "status": "Active",
+     "injury": "",
+     "note": "on the Week 15 report with no game status; limited in practice",
+     "detail": "",
+     "days_old": 7,
+     "date": "2026-12-19",
+     "pct": 0.96,
+     "missed_recent": 0,
+     "missed_last": 0,
+     "missed": 0,
+     "team_games": 13,
+     "qb1": false
+    },
+    {
+     "name": "Jevon Holland",
+     "pos": "S",
+     "status": "Active",
+     "injury": "",
+     "note": "on the Week 15 report with no game status; full practice",
+     "detail": "",
+     "days_old": 21,
+     "date": "2026-12-19",
+     "pct": 0.99,
+     "missed_recent": 0,
+     "missed_last": 0,
+     "missed": 0,
+     "team_games": 13,
+     "qb1": false
+    },
+    {
+     "name": "Isaiah Likely",
+     "pos": "TE",
+     "status": "Active",
+     "injury": "",
+     "note": "on the Week 15 report with no game status; full practice",
+     "detail": "",
+     "days_old": 7,
+     "date": "2026-12-19",
+     "pct": 0.77,
+     "missed_recent": 0,
+     "missed_last": 0,
+     "missed": 0,
+     "team_games": 13,
+     "qb1": false
+    },
+    {
+     "name": "Bryan Hudson",
+     "pos": "C",
+     "status": "Injured Reserve",
+     "injury": "",
+     "note": "on injured reserve (on the Week 15 report with no game status; did not practice)",
+     "detail": "",
+     "days_old": 7,
+     "date": "2026-12-19",
+     "pct": 1.0,
+     "missed_recent": 0,
+     "missed_last": 0,
+     "missed": 0,
+     "team_games": 13,
+     "qb1": false
+    },
+    {
+     "name": "Malachi Fields",
+     "pos": "WR",
+     "status": "Active",
+     "injury": "",
+     "note": "on the Week 15 report with no game status; full practice",
+     "detail": "",
+     "days_old": 0,
+     "date": "2026-12-19",
+     "pct": 0.8,
+     "missed_recent": 0,
+     "missed_last": 0,
+     "missed": 0,
+     "team_games": 13,
+     "qb1": false
+    },
+    {
+     "name": "Francis Mauigoa",
+     "pos": "T",
+     "status": "Out",
+     "injury": "Shoulder",
+     "note": "Out on the Week 15 report; did not practice",
+     "detail": "",
+     "days_old": 0,
+     "date": "2026-12-19",
+     "pct": 1.0,
+     "missed_recent": 1,
+     "missed_last": 0,
+     "missed": 0,
+     "team_games": 13,
+     "qb1": false
+    },
+    {
+     "name": "Tremaine Edmunds",
+     "pos": "LB",
+     "status": "Injured Reserve",
+     "injury": "",
+     "note": "on injured reserve",
+     "detail": "",
+     "days_old": 56,
+     "date": "2026-12-19",
+     "pct": 1.0,
+     "missed_recent": 3,
+     "missed_last": 1,
+     "missed": 7,
+     "team_games": 13,
+     "qb1": false
+    },
+    {
+     "name": "Brian Burns",
+     "pos": "LB",
+     "status": "Injured Reserve",
+     "injury": "",
+     "note": "on injured reserve",
+     "detail": "",
+     "days_old": 77,
+     "date": "2026-12-19",
+     "pct": 0.65,
+     "missed_recent": 3,
+     "missed_last": 1,
+     "missed": 10,
+     "team_games": 13,
+     "qb1": false
+    },
+    {
+     "name": "Greg Newsome II",
+     "pos": "DB",
+     "status": "Injured Reserve",
+     "injury": "",
+     "note": "on injured reserve",
+     "detail": "",
+     "days_old": 21,
+     "date": "2026-12-19",
+     "pct": 0.83,
+     "missed_recent": 3,
+     "missed_last": 1,
+     "missed": 3,
+     "team_games": 13,
+     "qb1": false
+    },
+    {
+     "name": "Jaxson Dart",
+     "pos": "QB",
+     "status": "Injured Reserve",
+     "injury": "",
+     "note": "on injured reserve",
+     "detail": "",
+     "days_old": 84,
+     "date": "2026-12-19",
+     "pct": 0.56,
+     "missed_recent": 3,
+     "missed_last": 1,
+     "missed": 11,
+     "team_games": 13,
+     "qb1": false
+    }
+   ],
+   "headlines": [
+    {
+     "title": "Injury Report: Statuses for Giants vs. Browns",
+     "source": "Giants.com",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPQXFwRk0wVmRhNFZkbHdtMG15MjlFRFlzbGtYZlVmbWNsYkRTNzNMd1BwTXJjbGFhMzhqU1FnN2ZjSlRQWmxZOWxfSmJYSm1yckt1N0pPSFZvNC16ci1ELVNyUXdwVHI3Qm1yaDhwZmFTNTNqVXNhdE15cFVPWnNWODZkZmI4LWhMSmh3bGE1MXFpS3U2TGV3cjVQcw?oc=5",
+     "date": "2026-12-18"
+    },
+    {
+     "title": "New York Giants mailbag: J.J. McCarthy, Matt Nagy, run game, injuries, more",
+     "source": "Big Blue View",
+     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPY1ZCVU5pOXh4SXZZempGbmJlX0MxdURnaTBVV0xMVFZmZGNZeGdmTVgyWXBFb29WaXhvUU9rQTdXeTZkdXRSRVdsQUVxV1dncUtXOFh3N2o3UjBQaWZpT1ZJclpPdGNic2ZuREEyMEFzVDhkR1lmRi1KdlVlNGhPS2NxWUlZRTRNYjBDeFd6UXdEZWZSRmgxOGctekNOdW05dmgtVi1IUmJmV01QcHAyU3dEc0wyWXpRZUVON2c4R3FOTWtVZ0JoZ3Vkbi1VRVFyYWlpSDNWN0I?oc=5",
+     "date": "2026-12-19"
+    },
+    {
+     "title": "Giants injury report: Darnell Mooney leaves WR room thin, O-line is crumbling",
+     "source": "GMEN HQ",
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOVEs5dFZ0dkFsM0x3dnhjR2FGZllvcl9RbGFaMlBXSmNhRGw5Ym5oSVlRLTJTYzJ0aWdWLTlxeTVFdlhJNFZoYnQtU1BOSHNaQms1M1F4TEVXUmtXTFphN1RjdkFJbG5aSEtxQnVRaF9SWXhrNVFOdF93LVRFS0RXLWNKOXNQcnpKQnMybWNGSjBpc2V5ZzBrRjBGVEZwcElHNTdyQzBzdGVhMlR0OEVDS1VWRDRXSXNHOWdiX3l1LTM3VkpXLXFVSA?oc=5",
+     "date": "2026-12-19"
+    },
+    {
+     "title": "New York Giants injury report: Francis Mauigoa, Darnell Mooney out",
+     "source": "Giants Wire",
+     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxORUVQNmRPaHl0TnNTQk9hT2FrLTgxNTZfcnZub3BKWUFVVXhsR2hqVTV3Z1l3NElWeXJLVHpGYm5EcTM0TzEyUjVzdFJhY2Q0VVpLMF9pVVVJUGFnZXB0cmtNMzBEb1lOTHJCSTZFUVM2bVhpYUoyZ25BUmtjRndsVE5pOEZIQmJ3dGhacHA0czE3blp3LXQ0WUNQaEg2bHVWTVQtbEo4U05qcnhlNXhsaG16enZKTzd2NEFqWk9PeFNoM0VWVXBCZndPbUJZLWNPMWltNUI2R0FlWnpM?oc=5",
+     "date": "2026-12-18"
+    }
+   ],
+   "card": [
+    {
+     "kind": "out",
+     "name": "Tremaine Edmunds",
+     "pos": "LB",
+     "status": "Injured Reserve",
+     "missed": 7,
+     "team_games": 13
+    },
+    {
+     "kind": "out",
+     "name": "Greg Newsome II",
+     "pos": "DB",
+     "status": "Injured Reserve",
+     "missed": 3,
+     "team_games": 13
+    },
+    {
+     "kind": "out",
+     "name": "Bryan Hudson",
+     "pos": "C",
+     "status": "Injured Reserve",
+     "missed": 0,
+     "team_games": 13
+    }
+   ]
+  },
+  "NYJ": {
+   "name": "New York Jets",
+   "items": [],
+   "starters_on_report": [
+    {
+     "name": "Adonai Mitchell",
+     "pos": "WR",
+     "status": "Active",
+     "injury": "",
+     "note": "on the Week 15 report with no game status; full practice",
+     "detail": "",
+     "days_old": 0,
+     "date": "2026-12-19",
+     "pct": 0.71,
+     "missed_recent": 0,
+     "missed_last": 0,
+     "missed": 0,
+     "team_games": 13,
+     "qb1": false
+    }
+   ],
+   "headlines": [
+    {
+     "title": "Jets Injury Report | Week 15 vs. Cardinals - Wednesday",
+     "source": "New York Jets",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOejN5SzBJY3JTcHhuOGtHX1RscU9pcDBwb2d1NXBnSjkyNGNPajJaLUdnNGxOdmpmc3hMdy1ncnQyLWgybkZONmJQV2N3aXFDSFctSVZqUGNVelhIb3gyZ2VrWUlfVU5Cd0pkSjVFSkl6bGJ4TVVRaFc2bXJxWTJqa3c3ZUJzNmNwbkthalNuaFVBd2t2ZTBVLQ?oc=5",
+     "date": "2026-12-16"
+    },
+    {
+     "title": "Jets at Cardinals: Final injury reports for both teams",
+     "source": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQSFZfT2tFMHRqUG1RXzBRWkgxN1BzNENqbjI2dTV4Z0Z3dEJvenZGdHhlY25fbWc2eFQzTE4xeWdjejZRLUJsai14Tm9MRjIzN2psektKNzBCc2lzWHhEUHc5VUs3cW02d2N4ZWIwXzhtcWROTVBTLUpnUzU3R1pZc21QS0lpeVJ1Rl9UbVpzdXRJdw?oc=5",
+     "date": "2026-12-19"
+    },
+    {
+     "title": "Cardinals-Jets injury report: Jeremiyah Love, Carson Beck both questionable",
+     "source": "Arizona Sports",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPOUFVRS0xbFNFYnNIbzU2NmdkNmlkNGZTS19lMEluQzVIMjNGNTdRUWc1YWVZbUt1elJsendiQmNyRElibS1JZng5dlpGREhfQzJQbHMyUGw2U19oY2ZYTVV2U1FjVGhTZ1BBcnRVcmJTMUV0VUlpTUxSX05tQzVxbjhTVkVfa2ZTSlhZSmNYMUM5N3RwYWc?oc=5",
+     "date": "2026-12-18"
+    },
+    {
+     "title": "Where Carson Beck, Jeremiyah Love Stand on Final Cardinals-Jets Injury Report",
+     "source": "Sports Illustrated",
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNY19PU2xKY29KajUtZG8xX0RsOEpqUXVOYUN5SGdIWm1BMkl3N0dwYzA1MG5CQVBZTHZfdV90andwd2hHQ0pzZUljNVY2OVpSenNFOTl0eW1uV09ueXlicU1PaGdCVVlqLWFvM2ZpVGZLdFoyMHQ0RFlhM1lreDktTmNQbXF3TUkxV2hpX3Q2LTFwdExjeU1LdHAzZVBTTmZWRlVKOENNZmpQV0FhOGIwdXd6OERud0VPSlFnX09iNF9VeFA3RUhZ?oc=5",
+     "date": "2026-12-18"
+    }
+   ],
+   "card": []
+  },
+  "PHI": {
+   "name": "Philadelphia Eagles",
+   "items": [
+    {
+     "team": "PHI",
+     "tag": "QB",
+     "text": "QB Jalen Hurts injured reserve — on injured reserve",
+     "source": "NFL injury report",
+     "url": "https://www.nfl.com/injuries/",
+     "date": "2026-12-19"
+    },
+    {
+     "team": "PHI",
+     "tag": "CLUSTER",
+     "text": "2 receivers starters out: Dontayvion Wicks (WR, Injured Reserve), Darius Cooper (WR, Out)",
+     "source": "NFL injury report",
+     "url": "https://www.nfl.com/injuries/",
+     "date": "2026-12-19"
+    },
+    {
+     "team": "PHI",
+     "tag": "KEY",
+     "text": "C Drew Kendall questionable (knee) — Questionable on the Week 15 report; limited in practice",
+     "source": "NFL injury report",
+     "url": "https://www.nfl.com/injuries/",
+     "date": "2026-12-19"
+    },
+    {
+     "team": "PHI",
+     "tag": "KEY",
+     "text": "CB Riq Woolen out (quadricep) — Out on the Week 15 report; did not practice",
+     "source": "NFL injury report",
+     "url": "https://www.nfl.com/injuries/",
+     "date": "2026-12-19"
+    },
+    {
+     "team": "PHI",
+     "tag": "RETURNING",
+     "text": "LB Jeremiah Trotter Jr. trending back — on the Week 15 report with no game status; full practice",
+     "source": "NFL injury report",
+     "url": "https://www.nfl.com/injuries/",
+     "date": "2026-12-19"
+    }
+   ],
+   "starters_on_report": [
+    {
+     "name": "Dallas Goedert",
+     "pos": "TE",
+     "status": "Out",
+     "injury": "Shoulder",
+     "note": "Out on the Week 15 report; limited in practice",
+     "detail": "",
+     "days_old": 14,
+     "date": "2026-12-19",
+     "pct": 0.68,
+     "missed_recent": 2,
+     "missed_last": 1,
+     "missed": 2,
+     "team_games": 13,
+     "qb1": false
+    },
+    {
+     "name": "DeVonta Smith",
+     "pos": "WR",
+     "status": "Active",
+     "injury": "",
+     "note": "on the Week 15 report with no game status; full practice",
+     "detail": "",
+     "days_old": 7,
+     "date": "2026-12-19",
+     "pct": 0.83,
+     "missed_recent": 0,
+     "missed_last": 0,
+     "missed": 0,
+     "team_games": 13,
+     "qb1": false
+    },
+    {
+     "name": "Riq Woolen",
+     "pos": "CB",
+     "status": "Out",
+     "injury": "Quadricep",
+     "note": "Out on the Week 15 report; did not practice",
+     "detail": "",
+     "days_old": 7,
+     "date": "2026-12-19",
+     "pct": 0.94,
+     "missed_recent": 1,
+     "missed_last": 1,
+     "missed": 1,
+     "team_games": 13,
+     "qb1": false
+    },
+    {
+     "name": "Jalen Carter",
+     "pos": "DT",
+     "status": "Active",
+     "injury": "",
+     "note": "on the Week 15 report with no game status; limited in practice",
+     "detail": "",
+     "days_old": 7,
+     "date": "2026-12-19",
+     "pct": 0.8,
+     "missed_recent": 0,
+     "missed_last": 0,
+     "missed": 0,
+     "team_games": 13,
+     "qb1": false
+    },
+    {
+     "name": "Moro Ojomo",
+     "pos": "DT",
+     "status": "Active",
+     "injury": "",
+     "note": "on the Week 15 report with no game status; full practice",
+     "detail": "",
+     "days_old": 0,
+     "date": "2026-12-19",
+     "pct": 0.64,
+     "missed_recent": 0,
+     "missed_last": 0,
+     "missed": 0,
+     "team_games": 13,
+     "qb1": false
+    },
+    {
+     "name": "Jeremiah Trotter Jr.",
+     "pos": "LB",
+     "status": "Active",
+     "injury": "",
+     "note": "on the Week 15 report with no game status; full practice",
+     "detail": "",
+     "days_old": 0,
+     "date": "2026-12-19",
+     "pct": 0.66,
+     "missed_recent": 1,
+     "missed_last": 1,
+     "missed": 1,
+     "team_games": 13,
+     "qb1": false
+    },
+    {
+     "name": "Smael Mondon Jr.",
+     "pos": "LB",
+     "status": "Active",
+     "injury": "",
+     "note": "on the Week 15 report with no game status; full practice",
+     "detail": "",
+     "days_old": 21,
+     "date": "2026-12-19",
+     "pct": 0.61,
+     "missed_recent": 1,
+     "missed_last": 0,
+     "missed": 0,
+     "team_games": 13,
+     "qb1": false
+    },
+    {
+     "name": "Darius Cooper",
+     "pos": "WR",
+     "status": "Out",
+     "injury": "Knee",
+     "note": "Out on the Week 15 report; did not practice",
+     "detail": "",
+     "days_old": 0,
+     "date": "2026-12-19",
+     "pct": 0.68,
+     "missed_recent": 0,
+     "missed_last": 0,
+     "missed": 0,
+     "team_games": 13,
+     "qb1": false
+    },
+    {
+     "name": "Drew Kendall",
+     "pos": "C",
+     "status": "Questionable",
+     "injury": "Knee",
+     "note": "Questionable on the Week 15 report; limited in practice",
+     "detail": "",
+     "days_old": 0,
+     "date": "2026-12-19",
+     "pct": 0.98,
+     "missed_recent": 0,
+     "missed_last": 0,
+     "missed": 0,
+     "team_games": 13,
+     "qb1": false
+    },
+    {
+     "name": "Jihaad Campbell",
+     "pos": "LB",
+     "status": "Active",
+     "injury": "",
+     "note": "on the Week 15 report with no game status; limited in practice",
+     "detail": "",
+     "days_old": 7,
+     "date": "2026-12-19",
+     "pct": 0.86,
+     "missed_recent": 0,
+     "missed_last": 0,
+     "missed": 0,
+     "team_games": 13,
+     "qb1": false
+    },
+    {
+     "name": "Jalen Hurts",
+     "pos": "QB",
+     "status": "Injured Reserve",
+     "injury": "",
+     "note": "on injured reserve",
+     "detail": "",
+     "days_old": 63,
+     "date": "2026-12-19",
+     "pct": 0.98,
+     "missed_recent": 3,
+     "missed_last": 1,
+     "missed": 8,
+     "team_games": 13,
+     "qb1": false
+    },
+    {
+     "name": "Zack Baun",
+     "pos": "LB",
+     "status": "Injured Reserve",
+     "injury": "",
+     "note": "on injured reserve",
+     "detail": "",
+     "days_old": 28,
+     "date": "2026-12-19",
+     "pct": 0.93,
+     "missed_recent": 3,
+     "missed_last": 1,
+     "missed": 4,
+     "team_games": 13,
+     "qb1": false
+    },
+    {
+     "name": "Dontayvion Wicks",
+     "pos": "WR",
+     "status": "Injured Reserve",
+     "injury": "",
+     "note": "on injured reserve",
+     "detail": "",
+     "days_old": 28,
+     "date": "2026-12-19",
+     "pct": 0.8,
+     "missed_recent": 3,
+     "missed_last": 1,
+     "missed": 7,
+     "team_games": 13,
+     "qb1": false
+    }
+   ],
+   "headlines": [
+    {
+     "title": "Seahawks vs. Eagles Injury Report",
+     "source": "Philadelphia Eagles",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNZldSQmM4N0NSVHgyUzMtNGJNTjEwcWNqMnpnMGNlUzdkZXV0MER2Sy1fRjUtMXVMd1B6YXlnN29aUXdmajMxbXo2ejliaHA4c2xmQkFjdDNUSmU1X01CMms2Q05PbTJteG16d1djNm1Ea0I4S1o1TUpQYS1YTG0tQ3J2WmR2Q1AwbUdGVjV3?oc=5",
+     "date": "2026-12-18"
+    },
+    {
+     "title": "Week 15 Injury Report: Seahawks at Eagles",
+     "source": "Seattle Seahawks",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1KWmVIbTZCcUtXSkRfX05GYzZ4ZmRJazFnRk9RNHBNM2ZrS25sMjcwV2tGWG43TVZ2dm1meDFDSFJ2UlE3U2JYWkQwLVRoRnZvQUZwMUFzTFZ0V2xzTkZ5blBmeUlIUVRjZVJvTzRjZUJZWG0xeUg2Rk13?oc=5",
+     "date": "2026-12-18"
+    },
+    {
+     "title": "Zach Charbonnet injury update: Is Seahawks RB playing on Saturday night?",
+     "source": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPb2F6MVhKWDdhcmNrN0U4eDV1U054a3ZXVkUwNWVhejFySU5LS3duUC03VERpd0lRTDBtMDhOQ0I2a2hJcllCNXVRaEczUlN5U19NX0lsRzFVaU5MdUJYWXZzWFF1NHJOYkYyN0FIcFExcjBfaXZGMXU1SUZuTjVNckJ0U1ZJY2tVX1lkaDRmSlU?oc=5",
+     "date": "2026-12-19"
+    },
+    {
+     "title": "Seahawks vs. Eagles Week 15 tracker: Injury updates, prediction, storylines and more",
+     "source": "12th Man Rising",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSlY4MktseUtQbGZ5TElXc0I1emM5YkV6T0tvOVNSQTYyME5odTMwcnREakcteDVNZUxrRmVYbnRMd1hSbU1rQS15dThxLUszaUdjbGR1YWZPcFR4eE5GaUo5UlNBN29qcGY4RFk1Y0tLM3JwNEo0VDV5Mk9jS2huTnBZMkhWNnRJc1FhT1YtNC1tSmFuT08wczA4dmEzdldDYTZ0am53Q1lzWWs?oc=5",
+     "date": "2026-12-19"
+    }
+   ],
+   "card": [
+    {
+     "kind": "out",
+     "name": "Jalen Hurts",
+     "pos": "QB",
+     "status": "Injured Reserve",
+     "missed": 8,
+     "team_games": 13
+    },
+    {
+     "kind": "out",
+     "name": "Dontayvion Wicks",
+     "pos": "WR",
+     "status": "Injured Reserve",
+     "missed": 7,
+     "team_games": 13
+    },
+    {
+     "kind": "out",
+     "name": "Zack Baun",
+     "pos": "LB",
+     "status": "Injured Reserve",
+     "missed": 4,
+     "team_games": 13
+    }
+   ]
+  },
+  "PIT": {
+   "name": "Pittsburgh Steelers",
+   "items": [],
+   "starters_on_report": [
+    {
+     "name": "Cameron Heyward",
+     "pos": "DT",
+     "status": "Active",
+     "injury": "",
+     "note": "on the Week 15 report with no game status; full practice",
+     "detail": "",
+     "days_old": 7,
+     "date": "2026-12-19",
+     "pct": 0.65,
+     "missed_recent": 0,
+     "missed_last": 0,
+     "missed": 0,
+     "team_games": 13,
+     "qb1": false
+    },
+    {
+     "name": "Jalen Ramsey",
+     "pos": "CB",
+     "status": "Active",
+     "injury": "",
+     "note": "on the Week 15 report with no game status; limited in practice",
+     "detail": "",
+     "days_old": 14,
+     "date": "2026-12-19",
+     "pct": 1.0,
+     "missed_recent": 0,
+     "missed_last": 0,
+     "missed": 0,
+     "team_games": 13,
+     "qb1": false
+    },
+    {
+     "name": "T.J. Watt",
+     "pos": "LB",
+     "status": "Active",
+     "injury": "",
+     "note": "on the Week 15 report with no game status; full practice",
+     "detail": "",
+     "days_old": 14,
+     "date": "2026-12-19",
+     "pct": 0.68,
+     "missed_recent": 0,
+     "missed_last": 0,
+     "missed": 0,
+     "team_games": 13,
+     "qb1": false
+    },
+    {
+     "name": "Patrick Queen",
+     "pos": "LB",
+     "status": "Active",
+     "injury": "",
+     "note": "on the Week 15 report with no game status; full practice",
+     "detail": "",
+     "days_old": 0,
+     "date": "2026-12-19",
+     "pct": 1.0,
+     "missed_recent": 0,
+     "missed_last": 0,
+     "missed": 0,
+     "team_games": 13,
+     "qb1": false
+    },
+    {
+     "name": "Darnell Washington",
+     "pos": "TE",
+     "status": "Active",
+     "injury": "",
+     "note": "on the Week 15 report with no game status; full practice",
+     "detail": "",
+     "days_old": 14,
+     "date": "2026-12-19",
+     "pct": 0.63,
+     "missed_recent": 0,
+     "missed_last": 0,
+     "missed": 0,
+     "team_games": 13,
+     "qb1": false
+    },
+    {
+     "name": "Zach Frazier",
+     "pos": "C",
+     "status": "Active",
+     "injury": "",
+     "note": "on the Week 15 report with no game status; full practice",
+     "detail": "",
+     "days_old": 0,
+     "date": "2026-12-19",
+     "pct": 1.0,
+     "missed_recent": 0,
+     "missed_last": 0,
+     "missed": 0,
+     "team_games": 13,
+     "qb1": false
+    },
+    {
+     "name": "Mason McCormick",
+     "pos": "OL",
+     "status": "Injured Reserve",
+     "injury": "",
+     "note": "on injured reserve",
+     "detail": "",
+     "days_old": 28,
+     "date": "2026-12-19",
+     "pct": 0.93,
+     "missed_recent": 3,
+     "missed_last": 1,
+     "missed": 4,
+     "team_games": 13,
+     "qb1": false
+    }
+   ],
+   "headlines": [
+    {
+     "title": "Steelers Injury Central: Three Out, One Questionable vs. Ravens",
+     "source": "Steelers Now",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1za3RUeEV5TlBqQ2FncHBKeThHenBpSTFFdFlhUWdidEl0MlY2eWNfOHRYTXN3TnBnRXBHakxMQkVGdm4wTEkwLW1obW1jUkdIcGFBWGM2Uzh3T3dSN3lheVpiNjlnLVp1c1Jr?oc=5",
+     "date": "2026-12-19"
+    },
+    {
+     "title": "Week 15 Injury Report (Ravens)",
+     "source": "Steelers.com",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1tTFcxU1VzR0N3RmxlLVQtV2wtTEZVeWgtcnQxSm5yR21HNHJwODlwLWppdTJoTy11cVl0Y3Q5Yzdleld3ajVuR3J0WjVDcTNqSjZaZllPWHZmM2c1RERSWkJDSjc4OEhpTnc?oc=5",
+     "date": "2026-12-18"
+    },
+    {
+     "title": "Pittsburgh Steelers sign new kicker after star goes down with injury",
+     "source": "PennLive.com",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOWUlPNmlHUXVBem5tUjhuNXlzMU1Tb0dPRnFvMGl4U1lqaGkyUnptRFZtZFpsS29OUnp3ZkhHTU83c1doTDlob0pHaDBzdW5EUnNSUkYwVHlkQWNSWGF1ZHRXczJMSkx4QnMyV0pwQU8wenhSNU1TOVFjYWVIY0Y2OGFEdWZhbVhJandtbUJoM3ZMQ3dFY2NFX25yQ3U3VmRyU0ZHVWNTVXpJTkN5c2JaSFBKTk5oUQ?oc=5",
+     "date": "2026-12-19"
+    },
+    {
+     "title": "Steelers Sign Veteran Kicker Amidst Chris Boswell Injury Concerns",
+     "source": "Sports Illustrated",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQWFNkcnU1YWhnNjNoZzZVZEpMQ1FYZGxGbUYwTHhhOEJlVzE5S1lIY0VvSmlHSm44RzM2U1Z2dWpXUzdXVVNSLUU0WW9RQUFUVkE2UEs2Z1pyRGgyYlFoWkthWGxrYzg4bGJxdWtKQzRyRGdDZUMyQWJfMWtzNV9ySE05VjRBS0V0ZURleXAzbjRKa1Q2Wkt0YW5NdlFzX2dlWlBxSGMwMDNka2FLUXdQcklWRkNjUQ?oc=5",
+     "date": "2026-12-18"
+    }
+   ],
+   "card": [
+    {
+     "kind": "out",
+     "name": "Mason McCormick",
+     "pos": "OL",
+     "status": "Injured Reserve",
+     "missed": 4,
+     "team_games": 13
+    }
+   ]
+  },
+  "SEA": {
+   "name": "Seattle Seahawks",
+   "items": [
+    {
+     "team": "SEA",
+     "tag": "QB",
+     "text": "QB Drew Lock injured reserve — on injured reserve",
+     "source": "NFL injury report",
+     "url": "https://www.nfl.com/injuries/",
+     "date": "2026-12-19"
+    },
+    {
+     "team": "SEA",
+     "tag": "KEY",
+     "text": "S Ty Okada out (knee) — Out on the Week 15 report; did not practice",
+     "source": "NFL injury report",
+     "url": "https://www.nfl.com/injuries/",
+     "date": "2026-12-19"
+    },
+    {
+     "team": "SEA",
+     "tag": "RETURNING",
+     "text": "T Abraham Lucas trending back — on the Week 15 report with no game status; full practice",
+     "source": "NFL injury report",
+     "url": "https://www.nfl.com/injuries/",
+     "date": "2026-12-19"
+    }
+   ],
+   "starters_on_report": [
+    {
+     "name": "DeMarcus Lawrence",
+     "pos": "LB",
+     "status": "Out",
+     "injury": "Shoulder",
+     "note": "Out on the Week 15 report; did not practice",
+     "detail": "",
+     "days_old": 0,
+     "date": "2026-12-19",
+     "pct": 0.6,
+     "missed_recent": 0,
+     "missed_last": 0,
+     "missed": 0,
+     "team_games": 13,
+     "qb1": false
+    },
+    {
+     "name": "Quenton Nelson",
+     "pos": "G",
+     "status": "Active",
+     "injury": "",
+     "note": "on the Week 15 report with no game status; limited in practice",
+     "detail": "",
+     "days_old": 0,
+     "date": "2026-12-19",
+     "pct": 0.95,
+     "missed_recent": 1,
+     "missed_last": 0,
+     "missed": 0,
+     "team_games": 13,
+     "qb1": false
+    },
+    {
+     "name": "Ernest Jones",
+     "pos": "LB",
+     "status": "Active",
+     "injury": "",
+     "note": "on the Week 15 report with no game status; full practice",
+     "detail": "",
+     "days_old": 21,
+     "date": "2026-12-19",
+     "pct": 0.98,
+     "missed_recent": 0,
+     "missed_last": 0,
+     "missed": 0,
+     "team_games": 13,
+     "qb1": false
+    },
+    {
+     "name": "Abraham Lucas",
+     "pos": "T",
+     "status": "Active",
+     "injury": "",
+     "note": "on the Week 15 report with no game status; full practice",
+     "detail": "",
+     "days_old": 0,
+     "date": "2026-12-19",
+     "pct": 0.92,
+     "missed_recent": 3,
+     "missed_last": 1,
+     "missed": 3,
+     "team_games": 13,
+     "qb1": false
+    },
+    {
+     "name": "Jaxon Smith-Njigba",
+     "pos": "WR",
+     "status": "Active",
+     "injury": "",
+     "note": "on the Week 15 report with no game status; full practice",
+     "detail": "",
+     "days_old": 21,
+     "date": "2026-12-19",
+     "pct": 0.82,
+     "missed_recent": 0,
+     "missed_last": 0,
+     "missed": 0,
+     "team_games": 13,
+     "qb1": false
+    },
+    {
+     "name": "Ty Okada",
+     "pos": "S",
+     "status": "Out",
+     "injury": "Knee",
+     "note": "Out on the Week 15 report; did not practice",
+     "detail": "",
+     "days_old": 0,
+     "date": "2026-12-19",
+     "pct": 0.95,
+     "missed_recent": 0,
+     "missed_last": 0,
+     "missed": 0,
+     "team_games": 13,
+     "qb1": false
+    },
+    {
+     "name": "Drew Lock",
+     "pos": "QB",
+     "status": "Injured Reserve",
+     "injury": "",
+     "note": "on injured reserve",
+     "detail": "",
+     "days_old": 14,
+     "date": "2026-12-19",
+     "pct": 0.97,
+     "missed_recent": 3,
+     "missed_last": 1,
+     "missed": 3,
+     "team_games": 13,
+     "qb1": false
+    },
+    {
+     "name": "Anthony Bradford",
+     "pos": "OL",
+     "status": "Injured Reserve",
+     "injury": "",
+     "note": "on injured reserve",
+     "detail": "",
+     "days_old": 84,
+     "date": "2026-12-19",
+     "pct": 0.94,
+     "missed_recent": 2,
+     "missed_last": 1,
+     "missed": 2,
+     "team_games": 13,
+     "qb1": false
+    }
+   ],
+   "headlines": [
+    {
+     "title": "Week 15 Injury Report: Seahawks at Eagles",
+     "source": "Seattle Seahawks",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1KWmVIbTZCcUtXSkRfX05GYzZ4ZmRJazFnRk9RNHBNM2ZrS25sMjcwV2tGWG43TVZ2dm1meDFDSFJ2UlE3U2JYWkQwLVRoRnZvQUZwMUFzTFZ0V2xzTkZ5blBmeUlIUVRjZVJvTzRjZUJZWG0xeUg2Rk13?oc=5",
+     "date": "2026-12-18"
+    },
+    {
+     "title": "Seahawks Injury Report: Top RB questionable, 3 ruled out vs Eagles",
+     "source": "Seattle Sports",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPdUFuOWZvYUludWZrLXA1RFVwYlBFZXg4OGFjdzBhYzIwUEw4RTF5Q2JFUkZaWlpBVU9IYlRHTDc3MnJOR1RBUVFKNHh3MFoxQzM5bUo3NWJCSXd4QnlBSlhPdDhPMllQdm4xcWFTYnJoVUJHQ0I0WXJVZmo5aEpydUg0b281OUJRbTRKRzJWWmgzejUzYWp4Zl80MzdtWjdKYVNGQnIwclg?oc=5",
+     "date": "2026-12-17"
+    },
+    {
+     "title": "Seahawks vs. Eagles Injury Report",
+     "source": "Philadelphia Eagles",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNZldSQmM4N0NSVHgyUzMtNGJNTjEwcWNqMnpnMGNlUzdkZXV0MER2Sy1fRjUtMXVMd1B6YXlnN29aUXdmajMxbXo2ejliaHA4c2xmQkFjdDNUSmU1X01CMms2Q05PbTJteG16d1djNm1Ea0I4S1o1TUpQYS1YTG0tQ3J2WmR2Q1AwbUdGVjV3?oc=5",
+     "date": "2026-12-18"
+    },
+    {
+     "title": "Zach Charbonnet injury update: Is Seahawks RB playing on Saturday night?",
+     "source": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPb2F6MVhKWDdhcmNrN0U4eDV1U054a3ZXVkUwNWVhejFySU5LS3duUC03VERpd0lRTDBtMDhOQ0I2a2hJcllCNXVRaEczUlN5U19NX0lsRzFVaU5MdUJYWXZzWFF1NHJOYkYyN0FIcFExcjBfaXZGMXU1SUZuTjVNckJ0U1ZJY2tVX1lkaDRmSlU?oc=5",
+     "date": "2026-12-19"
+    }
+   ],
+   "card": [
+    {
+     "kind": "out",
+     "name": "Drew Lock",
+     "pos": "QB",
+     "status": "Injured Reserve",
+     "missed": 3,
+     "team_games": 13
+    },
+    {
+     "kind": "out",
+     "name": "Anthony Bradford",
+     "pos": "OL",
+     "status": "Injured Reserve",
+     "missed": 2,
+     "team_games": 13
+    },
+    {
+     "kind": "out",
+     "name": "Ty Okada",
+     "pos": "S",
+     "status": "Out",
+     "missed": 0,
+     "team_games": 13
+    }
+   ]
+  },
+  "SF": {
+   "name": "San Francisco 49ers",
+   "items": [
+    {
+     "team": "SF",
+     "tag": "KEY",
+     "text": "CB Deommodore Lenoir out (knee) — Out on the Week 15 report; did not practice",
+     "source": "NFL injury report",
+     "url": "https://www.nfl.com/injuries/",
+     "date": "2026-12-19"
+    }
+   ],
+   "starters_on_report": [
+    {
+     "name": "Dre Greenlaw",
+     "pos": "LB",
+     "status": "Questionable",
+     "injury": "Neck",
+     "note": "Questionable on the Week 15 report; limited in practice",
+     "detail": "",
+     "days_old": 0,
+     "date": "2026-12-19",
+     "pct": 0.78,
+     "missed_recent": 0,
+     "missed_last": 0,
+     "missed": 0,
+     "team_games": 14,
+     "qb1": false
+    },
+    {
+     "name": "Deommodore Lenoir",
+     "pos": "CB",
+     "status": "Out",
+     "injury": "Knee",
+     "note": "Out on the Week 15 report; did not practice",
+     "detail": "",
+     "days_old": 0,
+     "date": "2026-12-19",
+     "pct": 0.93,
+     "missed_recent": 1,
+     "missed_last": 1,
+     "missed": 1,
+     "team_games": 14,
+     "qb1": false
+    },
+    {
+     "name": "Mac Jones",
+     "pos": "QB",
+     "status": "Active",
+     "injury": "",
+     "note": "on the Week 15 report with no game status; full practice",
+     "detail": "",
+     "days_old": 7,
+     "date": "2026-12-19",
+     "pct": 0.28,
+     "missed_recent": 2,
+     "missed_last": 0,
+     "missed": 0,
+     "team_games": 14,
+     "qb1": false
+    },
+    {
+     "name": "Dominick Puni",
+     "pos": "G",
+     "status": "Questionable",
+     "injury": "Knee",
+     "note": "Questionable on the Week 15 report; limited in practice",
+     "detail": "",
+     "days_old": 14,
+     "date": "2026-12-19",
+     "pct": 0.96,
+     "missed_recent": 1,
+     "missed_last": 0,
+     "missed": 0,
+     "team_games": 14,
+     "qb1": false
+    },
+    {
+     "name": "Upton Stout",
+     "pos": "CB",
+     "status": "Active",
+     "injury": "",
+     "note": "on the Week 15 report with no game status; limited in practice",
+     "detail": "",
+     "days_old": 0,
+     "date": "2026-12-19",
+     "pct": 0.64,
+     "missed_recent": 0,
+     "missed_last": 0,
+     "missed": 0,
+     "team_games": 14,
+     "qb1": false
+    },
+    {
+     "name": "Colton McKivitz",
+     "pos": "OL",
+     "status": "Injured Reserve",
+     "injury": "",
+     "note": "on injured reserve",
+     "detail": "",
+     "days_old": 21,
+     "date": "2026-12-19",
+     "pct": 0.93,
+     "missed_recent": 3,
+     "missed_last": 1,
+     "missed": 4,
+     "team_games": 14,
+     "qb1": false
+    }
+   ],
+   "headlines": [
+    {
+     "title": "49ers fear possible MCL injury for starting cornerback",
+     "source": "49ers Webzone",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQNFowTmlaNDNqOHRYMGRibDZ1aTRwSUZySDBTQlRFd1VpX1c2VWxNZTJvWnNMaTdISUNjWXNTSWJlY2tJNllGZjVBdzZSakx4UkFSTktHVkV5dVdnNldKYjRWS0l3VTJFRzRYeFlTblc3NFlJQncxaVhyZkpCRktoQWJpaUtCMDJJbkZSdUQxOU0?oc=5",
+     "date": "2026-12-19"
+    },
+    {
+     "title": "After Further Review: Shanahan Gives Evans and Samuel Sr. Injury Updates, Talks Week 15 Win",
+     "source": "San Francisco 49ers",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNLWluenVIUVRhUU1WbUdJR19OSWZCVnN0RVU1a3dNNHRWUmtGbG14V2R5YTZEd09palFZTE5CU3I1YWhSX1p1RkloZU9HSzU1dGNwQ1JRbldDTkFsdGRjZklxN1NyaF95RURaODNsZ2lqX2hoMGM5RTF0c2hwWGZ4dmRBUkJvZEJNX0gxdjNRRlhZQjk4UC1FR29LX2oxUndkS0NBVmt3RnhvQ1RONW1nSURfU0FWQQ?oc=5",
+     "date": "2026-12-18"
+    },
+    {
+     "title": "Chargers vs. 49ers Injury Report: Derwin James & Tre' Harris Questionable For Week 15",
+     "source": "Los Angeles Chargers",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5CcHZBdDZ4Z3I1WW9nMUdOakZkU0dVbGg4UmoxUDZYZi1NZE1TQTFoZHE4czBETzFIekh0eGg3a2NrUktZOC1FZVI2eHcxemZJR3o2OTM5a0EzQldHT1FzVGxZNmFIWEVRZ1VUMHN4emFVT0NfNTFZSEFB?oc=5",
+     "date": "2026-12-16"
+    },
+    {
+     "title": "49ers injury report: Deommodore Lenoir out vs. Chargers but Mike Evans, Deebo Samuel active",
+     "source": "Lyndy's Sports Annuals",
+     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPeW15R0o4RHItWXBEMmRlY0lqZ1pBZFVOT3NoQW1RMTFQaklkSnBMM19lZDdaLW00bjkxakxDRkJsNGpSb2hGOVpuM2NYczVVRlhvdlRUU09uZXhRMEhZVHpYQzdfREMwd2tGRjg2M0hoNHh5RjRfRS1Ga0dvRnVHNFlpUlVkd1VXdFpaRE0yemlyTnlkX2QxeTlWc3NkMHBkZlllQU8yblhFWXZURzZlaGNnM0JrVkVkOS1iUTBFNzRVcUF6bWhBVzNmSmd4U29yd0JHUkZ0eldheXF0Tklxag?oc=5",
+     "date": "2026-12-18"
+    }
+   ],
+   "card": [
+    {
+     "kind": "out",
+     "name": "Colton McKivitz",
+     "pos": "OL",
+     "status": "Injured Reserve",
+     "missed": 4,
+     "team_games": 14
+    },
+    {
+     "kind": "out",
+     "name": "Deommodore Lenoir",
+     "pos": "CB",
+     "status": "Out",
+     "missed": 1,
+     "team_games": 14
+    },
+    {
+     "kind": "maybe",
+     "name": "Dre Greenlaw",
+     "pos": "LB",
+     "status": "Questionable",
+     "missed": 0,
+     "team_games": 14
+    }
+   ]
+  },
+  "TB": {
+   "name": "Tampa Bay Buccaneers",
+   "items": [
+    {
+     "team": "TB",
+     "tag": "KEY",
+     "text": "LB Alex Anzalone questionable (ankle) — Questionable on the Week 15 report; full practice",
+     "source": "NFL injury report",
+     "url": "https://www.nfl.com/injuries/",
+     "date": "2026-12-19"
+    },
+    {
+     "team": "TB",
+     "tag": "RETURNING",
+     "text": "WR Chris Godwin Jr. trending back — on the Week 15 report with no game status; full practice",
+     "source": "NFL injury report",
+     "url": "https://www.nfl.com/injuries/",
+     "date": "2026-12-19"
+    }
+   ],
+   "starters_on_report": [
+    {
+     "name": "Alex Anzalone",
+     "pos": "LB",
+     "status": "Questionable",
+     "injury": "Ankle",
+     "note": "Questionable on the Week 15 report; full practice",
+     "detail": "",
+     "days_old": 0,
+     "date": "2026-12-19",
+     "pct": 0.99,
+     "missed_recent": 0,
+     "missed_last": 0,
+     "missed": 0,
+     "team_games": 13,
+     "qb1": false
+    },
+    {
+     "name": "Chris Godwin Jr.",
+     "pos": "WR",
+     "status": "Active",
+     "injury": "",
+     "note": "on the Week 15 report with no game status; full practice",
+     "detail": "",
+     "days_old": 0,
+     "date": "2026-12-19",
+     "pct": 0.81,
+     "missed_recent": 1,
+     "missed_last": 1,
+     "missed": 1,
+     "team_games": 13,
+     "qb1": false
+    },
+    {
+     "name": "Antoine Winfield Jr.",
+     "pos": "S",
+     "status": "Out",
+     "injury": "Ankle",
+     "note": "Out on the Week 15 report; did not practice",
+     "detail": "",
+     "days_old": 28,
+     "date": "2026-12-19",
+     "pct": 0.89,
+     "missed_recent": 3,
+     "missed_last": 1,
+     "missed": 4,
+     "team_games": 13,
+     "qb1": false
+    },
+    {
+     "name": "Cade Otton",
+     "pos": "TE",
+     "status": "Active",
+     "injury": "",
+     "note": "on the Week 15 report with no game status; full practice",
+     "detail": "",
+     "days_old": 28,
+     "date": "2026-12-19",
+     "pct": 0.93,
+     "missed_recent": 0,
+     "missed_last": 0,
+     "missed": 0,
+     "team_games": 13,
+     "qb1": false
+    },
+    {
+     "name": "Calijah Kancey",
+     "pos": "DT",
+     "status": "Active",
+     "injury": "",
+     "note": "on the Week 15 report with no game status; full practice",
+     "detail": "",
+     "days_old": 14,
+     "date": "2026-12-19",
+     "pct": 0.62,
+     "missed_recent": 0,
+     "missed_last": 0,
+     "missed": 0,
+     "team_games": 13,
+     "qb1": false
+    },
+    {
+     "name": "Bucky Irving",
+     "pos": "RB",
+     "status": "Out",
+     "injury": "Ankle",
+     "note": "Out on the Week 15 report; did not practice",
+     "detail": "",
+     "days_old": 0,
+     "date": "2026-12-19",
+     "pct": 0.66,
+     "missed_recent": 0,
+     "missed_last": 0,
+     "missed": 0,
+     "team_games": 13,
+     "qb1": false
+    },
+    {
+     "name": "Tykee Smith",
+     "pos": "S",
+     "status": "Active",
+     "injury": "",
+     "note": "on the Week 15 report with no game status; full practice",
+     "detail": "",
+     "days_old": 0,
+     "date": "2026-12-19",
+     "pct": 0.96,
+     "missed_recent": 0,
+     "missed_last": 0,
+     "missed": 0,
+     "team_games": 13,
+     "qb1": false
+    }
+   ],
+   "headlines": [
+    {
+     "title": "Buccaneers-Saints Injury Report Dec.18: Winfield Jr., Irving and Skule Ruled Out",
+     "source": "Tampa Bay Buccaneers",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPeWdkY05sV0taWEUxSERBRW1wS1gtYWFrdE9iajJDRFUxaElONWdnLVZIVGV6YTJfZzBGOEdPMHE4TEtCVVlPcE9ubEQ0YTZfWGthblYxc3prdlFjUlc1TU5vdGJSYWd0WTJzVkFjcTlCUmVKQU82cmZlN1FKVGs5cXRBUkpHdFdvYWJj?oc=5",
+     "date": "2026-12-18"
+    },
+    {
+     "title": "Buccaneers vs. Saints final injury report: Bucky Irving, Antoine Winfield Jr. among three ruled out",
+     "source": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxObXFzaVdiZFFyVmFUM1NLdnNBRE01SmFmYWgxZVpMUWluOW1fc21jeXRGNTk2YUwtME8yVkJxN2ZXMUxPR3drNTAzSXJENmE5RDhQQXZXb3M5NnRsclU5MmZycE9rYUxaNGVaaDQ4Nm5YU3NMY0tjOGdiNVRVSmRSdm5uanhueHRMTFE0VkFrRQ?oc=5",
+     "date": "2026-12-19"
+    },
+    {
+     "title": "Buccaneers vs. Saints: Thursday injury report",
+     "source": "Bucs Nation",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQWFh0V3RWTjdwcUdybkd5ME9hTXV0U3lSbFc3eWZpaEJoQV9fYVBiUDNLTnUxMkpuX0FaNGpJOUpyUFJpSGVGN092bTBMUUI4SGtxR21MZV9pRFVRQWNnSmZtdEZ6WW11cmxNa3RzZHFkOFE0X1h0dm11Mlo4ZFFVcHdoYWpUUGlNb3Rab0JRQ0VGNjNEZFVQTHJZR2x5bk1Fa29Yb3RWS0o3Zw?oc=5",
+     "date": "2026-12-18"
+    },
+    {
+     "title": "Buccaneers final injury report: Alex Anzalone returns, good news on Tykee Smith",
+     "source": "The Pewter Plank",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNWTUxOS00TFlabXZCMEZyWTdWV1hjSmRnQlQyTUZ1YmpUUVZubnJxTVJWZmtqLVpDVzVCRjRmdW9wZkIydENnNk96N2RZZmtwcWtBanI1SUxTSGQyWXF2b01IR0NRUlhDQVprNURZMXlFMVBMd2xQTENyTnYzdVJtZVB1MVN1UnpvakRqYUJ1UFdmU01CaWZuRVFzVno3Q0pkSVh1OHJGaw?oc=5",
+     "date": "2026-12-18"
+    }
+   ],
+   "card": [
+    {
+     "kind": "out",
+     "name": "Antoine Winfield Jr.",
+     "pos": "S",
+     "status": "Out",
+     "missed": 4,
+     "team_games": 13
+    },
+    {
+     "kind": "maybe",
+     "name": "Alex Anzalone",
+     "pos": "LB",
+     "status": "Questionable",
+     "missed": 0,
+     "team_games": 13
+    },
+    {
+     "kind": "returning",
+     "name": "Chris Godwin Jr.",
+     "pos": "WR",
+     "status": "Active",
+     "missed": 1,
+     "team_games": 13
+    }
+   ]
+  },
+  "TEN": {
+   "name": "Tennessee Titans",
+   "items": [
+    {
+     "team": "TEN",
+     "tag": "CLUSTER",
+     "text": "2 OL starters out: Jackson Slater (G, Injured Reserve), Peter Skoronski (G, Injured Reserve)",
+     "source": "NFL injury report",
+     "url": "https://www.nfl.com/injuries/",
+     "date": "2026-12-19"
+    },
+    {
+     "team": "TEN",
+     "tag": "KEY",
+     "text": "T JC Latham questionable (shoulder) — Questionable on the Week 15 report; full practice",
+     "source": "NFL injury report",
+     "url": "https://www.nfl.com/injuries/",
+     "date": "2026-12-19"
+    },
+    {
+     "team": "TEN",
+     "tag": "RETURNING",
+     "text": "T Dan Moore Jr. trending back — on the Week 15 report with no game status; full practice",
+     "source": "NFL injury report",
+     "url": "https://www.nfl.com/injuries/",
+     "date": "2026-12-19"
+    }
+   ],
+   "starters_on_report": [
+    {
+     "name": "Tony Pollard",
+     "pos": "RB",
+     "status": "Active",
+     "injury": "",
+     "note": "on the Week 15 report with no game status; full practice",
+     "detail": "",
+     "days_old": 35,
+     "date": "2026-12-19",
+     "pct": 0.71,
+     "missed_recent": 0,
+     "missed_last": 0,
+     "missed": 0,
+     "team_games": 13,
+     "qb1": false
+    },
+    {
+     "name": "Dan Moore Jr.",
+     "pos": "T",
+     "status": "Active",
+     "injury": "",
+     "note": "on the Week 15 report with no game status; full practice",
+     "detail": "",
+     "days_old": 0,
+     "date": "2026-12-19",
+     "pct": 0.96,
+     "missed_recent": 2,
+     "missed_last": 1,
+     "missed": 2,
+     "team_games": 13,
+     "qb1": false
+    },
+    {
+     "name": "Peter Skoronski",
+     "pos": "G",
+     "status": "Injured Reserve",
+     "injury": "Hamstring",
+     "note": "on injured reserve (Questionable on the Week 15 report; full practice)",
+     "detail": "",
+     "days_old": 0,
+     "date": "2026-12-19",
+     "pct": 0.97,
+     "missed_recent": 3,
+     "missed_last": 1,
+     "missed": 5,
+     "team_games": 13,
+     "qb1": false
+    },
+    {
+     "name": "JC Latham",
+     "pos": "T",
+     "status": "Questionable",
+     "injury": "Shoulder",
+     "note": "Questionable on the Week 15 report; full practice",
+     "detail": "",
+     "days_old": 0,
+     "date": "2026-12-19",
+     "pct": 0.94,
+     "missed_recent": 0,
+     "missed_last": 0,
+     "missed": 0,
+     "team_games": 13,
+     "qb1": false
+    },
+    {
+     "name": "Jackson Slater",
+     "pos": "G",
+     "status": "Injured Reserve",
+     "injury": "Foot",
+     "note": "on injured reserve (Questionable on the Week 15 report; full practice)",
+     "detail": "",
+     "days_old": 7,
+     "date": "2026-12-19",
+     "pct": 0.98,
+     "missed_recent": 3,
+     "missed_last": 1,
+     "missed": 10,
+     "team_games": 13,
+     "qb1": false
+    },
+    {
+     "name": "Wan'Dale Robinson",
+     "pos": "WR",
+     "status": "Injured Reserve",
+     "injury": "",
+     "note": "on injured reserve",
+     "detail": "",
+     "days_old": 28,
+     "date": "2026-12-19",
+     "pct": 0.65,
+     "missed_recent": 3,
+     "missed_last": 1,
+     "missed": 4,
+     "team_games": 13,
+     "qb1": false
+    }
+   ],
+   "headlines": [
+    {
+     "title": "Week 15 Injury Report | Titans vs Colts",
+     "source": "Tennessee Titans",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE43dG9XU3VqMGY1Zkl5NWxiSFpfNjJ2Q1luZndkT2ZzZnFWbzRnZW1tMW1IQmRmOTFaQW5mWEhEUk01QWRBZ2oxZVNrVFhSRW1OSUp2bW45eEN3VG1MdG1LQmZHWDhsQTh3aV9FaDM3TExVc0pIWnBmbUhMZHB1a1E?oc=5",
+     "date": "2026-12-16"
+    },
+    {
+     "title": "Indianapolis Colts vs. Tennessee Titans Week 15 Injury Report: Troublesome Late Additions Made",
+     "source": "roundtable.io",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQX3ZnajlfV0h6VHBmRWNOUFV0UmE5N0xLV3JqNDBXc2dZdklEbW1PcS10c19wMjgzTnYzVGI1NFNRa2JNNnhaR21ZUjZRcm5STy1aYnFBTFkxbkI0Y3U2ME9iMW5NNU51WnJ6dUdSclUtc21Wc0lYbUx1Nk80SW8wcFhCaS1ZeTYzVjhwbTQ1YjFPd0tvWlUxZkRzSVFodUlWRURBMkRIdEN2RDdDb2pmZWVlOA?oc=5",
+     "date": "2026-12-19"
+    },
+    {
+     "title": "Titans S Tony Adams Not Worried About Recent Injury Affecting His Play",
+     "source": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNX25EZ01QMVlia1NncUhxblg4bkJXLXdrRXpvNU5nWE84aHpUTi1DYThNV0w4NWI1N1M3QXVnV0NRNHF5LTN1dkpQa0lWd3lHekx4RTBqcE9objdaNXZYVFVreHBzVW8ya01sTHNhZTFJczZYcXlGTGxVN0N2Rk1HZ0pfVkw0RVFrSUE?oc=5",
+     "date": "2026-12-19"
+    },
+    {
+     "title": "Titans Injury Update: Tony Pollard Will Play, But 2 Crucial O-Linemen Remain Unsure vs. Colts",
+     "source": "Sports Illustrated",
+     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQQjRQYXdYU1NPOVl3Y1pKWXJfbk5uY1pOLUpxS3pJWURxci1KWmY1VS1ybmcxMUNGOFU2U3NTUERNeFpLTlQ3WEFIeTd1NTdJUzlNR1dicXkwVFF5dlZ1R2ZKVHRncWN1azNNcVd2S3dlOUxXMno0bFZCY3pnd09XZWJhc01xQzdTSm1RRWVGWEdPaWNLSkJmWUR3bFE5c0dJbmpBLU9oYjFabGk0dWtfZzBZMVZfVXY5S00wU2x4YUY1MVBTZ1hWOVVITGp2ajhkeVh0Qw?oc=5",
+     "date": "2026-12-18"
+    }
+   ],
+   "card": [
+    {
+     "kind": "out",
+     "name": "Jackson Slater",
+     "pos": "G",
+     "status": "Injured Reserve",
+     "missed": 10,
+     "team_games": 13
+    },
+    {
+     "kind": "out",
+     "name": "Peter Skoronski",
+     "pos": "G",
+     "status": "Injured Reserve",
+     "missed": 5,
+     "team_games": 13
+    },
+    {
+     "kind": "maybe",
+     "name": "JC Latham",
+     "pos": "T",
+     "status": "Questionable",
+     "missed": 0,
+     "team_games": 13
+    }
+   ]
+  },
+  "WAS": {
+   "name": "Washington Commanders",
+   "items": [
+    {
+     "team": "WAS",
+     "tag": "CLUSTER",
+     "text": "2 front seven starters out: Daron Payne (DL, Injured Reserve), Javon Kinlaw (DL, Injured Reserve)",
+     "source": "NFL injury report",
+     "url": "https://www.nfl.com/injuries/",
+     "date": "2026-12-19"
+    },
+    {
+     "team": "WAS",
+     "tag": "RETURNING",
+     "text": "WR Antonio Williams trending back — Questionable on the Week 15 report; full practice",
+     "source": "NFL injury report",
+     "url": "https://www.nfl.com/injuries/",
+     "date": "2026-12-19"
+    }
+   ],
+   "starters_on_report": [
+    {
+     "name": "Stefon Diggs",
+     "pos": "WR",
+     "status": "Active",
+     "injury": "",
+     "note": "on the Week 15 report with no game status; did not practice",
+     "detail": "",
+     "days_old": 28,
+     "date": "2026-12-19",
+     "pct": 0.63,
+     "missed_recent": 0,
+     "missed_last": 0,
+     "missed": 0,
+     "team_games": 13,
+     "qb1": false
+    },
+    {
+     "name": "Lucas Patrick",
+     "pos": "C",
+     "status": "Active",
+     "injury": "",
+     "note": "on the Week 15 report with no game status; full practice",
+     "detail": "",
+     "days_old": 7,
+     "date": "2026-12-19",
+     "pct": 0.93,
+     "missed_recent": 0,
+     "missed_last": 0,
+     "missed": 0,
+     "team_games": 13,
+     "qb1": false
+    },
+    {
+     "name": "K'Lavon Chaisson",
+     "pos": "LB",
+     "status": "Active",
+     "injury": "",
+     "note": "on the Week 15 report with no game status; full practice",
+     "detail": "",
+     "days_old": 0,
+     "date": "2026-12-19",
+     "pct": 0.66,
+     "missed_recent": 0,
+     "missed_last": 0,
+     "missed": 0,
+     "team_games": 13,
+     "qb1": false
+    },
+    {
+     "name": "Amik Robertson",
+     "pos": "CB",
+     "status": "Active",
+     "injury": "",
+     "note": "on the Week 15 report with no game status; full practice",
+     "detail": "",
+     "days_old": 7,
+     "date": "2026-12-19",
+     "pct": 0.98,
+     "missed_recent": 2,
+     "missed_last": 0,
+     "missed": 0,
+     "team_games": 13,
+     "qb1": false
+    },
+    {
+     "name": "Jayden Daniels",
+     "pos": "QB",
+     "status": "Active",
+     "injury": "",
+     "note": "on the Week 15 report with no game status; full practice",
+     "detail": "",
+     "days_old": 49,
+     "date": "2026-12-19",
+     "pct": 0.88,
+     "missed_recent": 0,
+     "missed_last": 0,
+     "missed": 0,
+     "team_games": 13,
+     "qb1": true
+    },
+    {
+     "name": "Antonio Williams",
+     "pos": "WR",
+     "status": "Questionable",
+     "injury": "Knee",
+     "note": "Questionable on the Week 15 report; full practice",
+     "detail": "",
+     "days_old": 0,
+     "date": "2026-12-19",
+     "pct": 0.67,
+     "missed_recent": 2,
+     "missed_last": 1,
+     "missed": 2,
+     "team_games": 13,
+     "qb1": false
+    },
+    {
+     "name": "Daron Payne",
+     "pos": "DL",
+     "status": "Injured Reserve",
+     "injury": "",
+     "note": "on injured reserve",
+     "detail": "",
+     "days_old": 42,
+     "date": "2026-12-19",
+     "pct": 0.74,
+     "missed_recent": 3,
+     "missed_last": 1,
+     "missed": 7,
+     "team_games": 13,
+     "qb1": false
+    },
+    {
+     "name": "Terry McLaurin",
+     "pos": "WR",
+     "status": "Injured Reserve",
+     "injury": "",
+     "note": "on injured reserve",
+     "detail": "",
+     "days_old": 49,
+     "date": "2026-12-19",
+     "pct": 0.6,
+     "missed_recent": 3,
+     "missed_last": 1,
+     "missed": 7,
+     "team_games": 13,
+     "qb1": false
+    },
+    {
+     "name": "Javon Kinlaw",
+     "pos": "DL",
+     "status": "Injured Reserve",
+     "injury": "",
+     "note": "on injured reserve",
+     "detail": "",
+     "days_old": 42,
+     "date": "2026-12-19",
+     "pct": 0.6,
+     "missed_recent": 3,
+     "missed_last": 1,
+     "missed": 7,
+     "team_games": 13,
+     "qb1": false
+    }
+   ],
+   "headlines": [
+    {
+     "title": "Game Status | Sam Cosmi, Antonio Williams questionable for Sunday vs. Falcons",
+     "source": "Washington Commanders",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBLS3FkLV8xS3p5dUYzNzQ3RkJvNmNrZXducFpGS1RkV09nMXdtXzRDSFFkMllpNUZkQkUyZnEyMXBpMURlX2FoNlRrRXYtbmpxMEcxTEgzVzRJdXFGa0d2a1cyaThobE94UGxuTDhkWlZabXprVWxxUjRB?oc=5",
+     "date": "2026-12-18"
+    },
+    {
+     "title": "Commanders vs. Falcons Thursday injury report: Brandon Aiyuk not seen during open practice",
+     "source": "Hogs Haven",
+     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPajZTeVZJNjg1Mk51U0NOcmtGUFBPTnhVck9xVHUxN0NuNkIwaWk2eEVaNDJmOWwzRG9IeVRCZlB3MU81dGc4cVBSclB5OVpuU0duazZvampuR2FsbnJEZC05S09rLWR4S3FTMzE4MzcyTXhRQkZwbzFFZGJJSU41ZWVvQW4zVnM4cUxYN2FQeFlZRjJWOTFUNjlkQnlYNUJ0dGloQVBFMGNObjJGWllSWHk1enBnWVBBMFhpNzlJYnFpRzlxWHBqSkptRUNmbE55TjBIRnZ3?oc=5",
+     "date": "2026-12-17"
+    },
+    {
+     "title": "How to watch Commanders vs Falcons: TV, radio, streaming, Week 15 injury report",
+     "source": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNV1hiZF8wbUlwT2ZHaEY1TDd2NGFhM3U3YWtRdGo3cXM3WTRYbjlDQU5xUlhkcVVaMnB3dlZYTTBzSlExb05CU21MVUozakZTOEdwOG5LWnlLOEhwZ01yOHhBc0xYSE83NVRMVmlnRkppLUNBakZkbDJvV09HRHV2WGItUV9wd05kc0hF?oc=5",
+     "date": "2026-12-19"
+    },
+    {
+     "title": "Commanders legend LaVar Arrington drops harsh Jayden Daniels reality check amid injury woes",
+     "source": "ClutchPoints",
+     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQTDFlRlVtSTN2S0Q2NTFDYkV3VzduZ0ZCMml5STFiSXE0ODM2MTNnRzBQcUZZXzkxTnBuaWsxTllmem5pdm1SMHFUUnlBdTNXN1FaSDN3UFBBWkVFS29OLXBGWEp2ZHZNN2NHWHAyemxLWHZOQ2JGOWJDSklzWEUxYlp5MFduRng1aHA4SnRfeE45WFBvbjdFWlpBX2ZBcXJHVFVUblBFV25xMTcxUGhLelpMUVlZU3BGd1lLbzdGcjNVVHJSTnp5aXRZakJFN2s?oc=5",
+     "date": "2026-12-19"
+    }
+   ],
+   "card": [
+    {
+     "kind": "cluster",
+     "unit": "front seven",
+     "players": [
+      {
+       "kind": "out",
+       "name": "Daron Payne",
+       "pos": "DL",
+       "status": "Injured Reserve",
+       "missed": 7,
+       "team_games": 13
+      },
+      {
+       "kind": "out",
+       "name": "Javon Kinlaw",
+       "pos": "DL",
+       "status": "Injured Reserve",
+       "missed": 7,
+       "team_games": 13
+      }
+     ]
+    },
+    {
+     "kind": "returning",
+     "name": "Antonio Williams",
+     "pos": "WR",
+     "status": "Questionable",
+     "missed": 2,
+     "team_games": 13
+    }
+   ]
+  }
+ }
+}

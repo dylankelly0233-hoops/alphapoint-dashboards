@@ -1,0 +1,3404 @@
+{
+ "sport": "cfb",
+ "generated": "2026-12-19T18:23:58+00:00",
+ "total_model": {
+  "built_on": "points each team has scored and allowed this season, adjusted for the opponents it played; newer games count more, and last season's ratings fill in early in the year",
+  "not_in_it": [
+   "weather",
+   "injuries and who is playing",
+   "coaching or play-calling changes",
+   "a change in pace",
+   "opt-outs and transfers",
+   "rest and travel",
+   "what is at stake"
+  ],
+  "half_life_days": 120,
+  "gap_min": 4.0
+ },
+ "gap_min": 3.0,
+ "swing_min": 7.0,
+ "watch_teams": [
+  "Air Force",
+  "App State",
+  "Arizona State",
+  "Boise State",
+  "Delaware",
+  "Georgia Southern",
+  "Jacksonville State",
+  "Liberty",
+  "Louisiana",
+  "Miami",
+  "Miami (OH)",
+  "Middle Tennessee",
+  "New Mexico",
+  "Northwestern",
+  "Oregon State",
+  "San Diego State",
+  "Stanford",
+  "Texas",
+  "Texas State",
+  "Texas Tech",
+  "Toledo",
+  "Tulane",
+  "UNLV",
+  "UTSA",
+  "Virginia",
+  "Washington",
+  "Western Michigan",
+  "Wyoming"
+ ],
+ "swings_to_explain": [
+  {
+   "gid": "401874409",
+   "team": "Miami (OH)"
+  },
+  {
+   "gid": "401874412",
+   "team": "Jacksonville State"
+  },
+  {
+   "gid": "401874413",
+   "team": "UTSA"
+  },
+  {
+   "gid": "401874414",
+   "team": "Liberty"
+  },
+  {
+   "gid": "401874417",
+   "team": "Virginia"
+  },
+  {
+   "gid": "401915245",
+   "team": "Stanford"
+  },
+  {
+   "gid": "401915245",
+   "team": "Oregon State"
+  }
+ ],
+ "games": [
+  {
+   "gid": "401874297",
+   "home": "Texas",
+   "away": "Boise State",
+   "home_name": "Texas",
+   "away_name": "Boise State",
+   "weather": {
+    "temp": 64.0,
+    "wind": 3.4523383440706272,
+    "gust": 9.20623558418834,
+    "wet": 0
+   },
+   "kick": "2026-12-19T15:30:00-05:00",
+   "ours": 16.3,
+   "market": 18.5,
+   "opened": 20.0,
+   "gap": -2.2,
+   "gap_flag": false,
+   "we_like": "Boise State",
+   "ours_text": "Texas −16.5",
+   "market_text": "Texas −18.5",
+   "unit": "pts",
+   "sources": {
+    "AlphaPoint model": 7.1
+   },
+   "injury_wire": {
+    "Texas": [
+     "Running back Hollywood Smothers, left tackle Trevor Goosby, safety Kobe Black and defensive tackle Hero Kanu are among six Longhorns out on Wednesday's CFP report; none are listed questionable."
+    ],
+    "Boise State": [
+     "Defensive tackle Mikaio Edward, guard Carson Rasmussen (started four games) and defensive back Josiah Alanis are out on Wednesday's report; defensive back Demetrius Freeney Jr. is questionable."
+    ]
+   },
+   "history": {
+    "Texas": {
+     "n": 5,
+     "higher": 4,
+     "lower": 1,
+     "avg": 1.4,
+     "last": -5.2,
+     "swing": 2.9
+    },
+    "Boise State": {
+     "n": 3,
+     "higher": 2,
+     "lower": 1,
+     "avg": 1.1,
+     "last": 2.5,
+     "swing": -0.3
+    }
+   },
+   "recent_games": {
+    "Texas": {
+     "games": [
+      {
+       "week": 14,
+       "date": "2026-12-05",
+       "opponent": "Georgia",
+       "result": "L 17-34",
+       "qb": "Arch Manning",
+       "rating_change": -1.1,
+       "where": "away"
+      },
+      {
+       "week": 13,
+       "date": "2026-11-27",
+       "opponent": "Texas A&M",
+       "result": "W 16-6",
+       "qb": "Arch Manning",
+       "rating_change": -0.0,
+       "where": "away"
+      },
+      {
+       "week": 12,
+       "date": "2026-11-21",
+       "opponent": "Arkansas",
+       "result": "W 45-3",
+       "qb": "Arch Manning",
+       "where": "home"
+      }
+     ]
+    },
+    "Boise State": {
+     "games": [
+      {
+       "week": 14,
+       "date": "2026-12-04",
+       "opponent": "San Diego State",
+       "result": "W 28-17",
+       "qb": "Maddux Madsen",
+       "rating_change": -0.0,
+       "where": "home"
+      },
+      {
+       "week": 13,
+       "date": "2026-11-28",
+       "opponent": "Colorado State",
+       "result": "W 49-28",
+       "qb": "Maddux Madsen",
+       "rating_change": 1.6,
+       "where": "away"
+      },
+      {
+       "week": 12,
+       "date": "2026-11-21",
+       "opponent": "San Diego State",
+       "result": "L 20-22",
+       "qb": "Maddux Madsen",
+       "where": "home"
+      }
+     ]
+    }
+   },
+   "total": {
+    "ours": 53.5,
+    "market": 51.0,
+    "gap": 2.5,
+    "opened": 51.0,
+    "average": 51.9,
+    "teams": {
+     "Boise State": {
+      "scores_vs_average": 7.6,
+      "allows_vs_average": -1.9,
+      "pace": {
+       "season": 69.7,
+       "last3": 68.3,
+       "games": 13
+      },
+      "last_games": [
+       {
+        "opponent": "San Diego State",
+        "scored": 28,
+        "allowed": 17,
+        "total": 45
+       },
+       {
+        "opponent": "Colorado State",
+        "scored": 49,
+        "allowed": 28,
+        "total": 77
+       },
+       {
+        "opponent": "San Diego State",
+        "scored": 20,
+        "allowed": 22,
+        "total": 42
+       }
+      ]
+     },
+     "Texas": {
+      "scores_vs_average": 6.1,
+      "allows_vs_average": -10.3,
+      "pace": {
+       "season": 65.4,
+       "last3": 63.3,
+       "games": 13
+      },
+      "last_games": [
+       {
+        "opponent": "Georgia",
+        "scored": 17,
+        "allowed": 34,
+        "total": 51
+       },
+       {
+        "opponent": "Texas A&M",
+        "scored": 16,
+        "allowed": 6,
+        "total": 22
+       },
+       {
+        "opponent": "Arkansas",
+        "scored": 45,
+        "allowed": 3,
+        "total": 48
+       }
+      ]
+     }
+    },
+    "roof": "outdoor",
+    "backup": [],
+    "gap_flag": false
+   },
+   "pinnacle": {
+    "first": {
+     "spread_home": -20.5,
+     "total": 51.5,
+     "seen": "2026-12-07T10:17:40-05:00"
+    },
+    "now": {
+     "spread_home": -17.5,
+     "total": 51.5,
+     "as_of": "2026-12-19T10:38:10-05:00"
+    },
+    "spread_move": -3.0,
+    "toward_us": true,
+    "gap_vs_pinnacle_now": -1.2,
+    "total_move": 0.0,
+    "changes": [
+     {
+      "between": [
+       "2026-12-14T10:06:56-05:00",
+       "2026-12-15T10:17:58-05:00"
+      ],
+      "spread_home": [
+       -20.5,
+       -18.5
+      ]
+     },
+     {
+      "between": [
+       "2026-12-17T10:18:05-05:00",
+       "2026-12-18T09:33:50-05:00"
+      ],
+      "spread_home": [
+       -18.5,
+       -17.5
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "gid": "401874298",
+   "home": "Miami",
+   "away": "Texas Tech",
+   "home_name": "Miami",
+   "away_name": "Texas Tech",
+   "weather": {
+    "temp": 65.0,
+    "wind": 9.20623558418834,
+    "gust": 18.41247116837668,
+    "wet": 0
+   },
+   "kick": "2026-12-19T19:30:00-05:00",
+   "ours": 7.1,
+   "market": 7.5,
+   "opened": 7.0,
+   "gap": -0.4,
+   "gap_flag": false,
+   "we_like": "Texas Tech",
+   "ours_text": "Miami −7",
+   "market_text": "Miami −7.5",
+   "unit": "pts",
+   "sources": {
+    "AlphaPoint model": 9.8
+   },
+   "injury_wire": {
+    "Miami": [
+     "Tight end Luka Gilbert, who missed the whole regular season, is a 'full go' for Texas Tech, coach Mario Cristobal said Monday."
+    ],
+    "Texas Tech": [
+     "Quarterback Thomas Castellanos can play against Miami: a Texas appeals court on Friday denied the NCAA's emergency request to stop the restraining order. Will Hammond is the fallback."
+    ]
+   },
+   "history": {
+    "Miami": {
+     "n": 5,
+     "higher": 3,
+     "lower": 1,
+     "avg": 0.6,
+     "last": -6.5,
+     "swing": 6.2
+    },
+    "Texas Tech": {
+     "n": 5,
+     "higher": 2,
+     "lower": 2,
+     "avg": -0.1,
+     "last": -4.3,
+     "swing": 4.7
+    }
+   },
+   "recent_games": {
+    "Miami": {
+     "games": [
+      {
+       "week": 14,
+       "date": "2026-12-05",
+       "opponent": "Wake Forest",
+       "result": "L 31-34",
+       "qb": "Darian Mensah",
+       "rating_change": -0.5,
+       "where": "home"
+      },
+      {
+       "week": 13,
+       "date": "2026-11-28",
+       "opponent": "Boston College",
+       "result": "W 45-11",
+       "qb": "Darian Mensah",
+       "rating_change": 3.0,
+       "where": "home",
+       "missing": [
+        "Malachi Toney"
+       ]
+      },
+      {
+       "week": 12,
+       "date": "2026-11-21",
+       "opponent": "Virginia Tech",
+       "result": "W 28-20",
+       "qb": "Darian Mensah",
+       "where": "home",
+       "missing": [
+        "Malachi Toney",
+        "Chase Smith"
+       ]
+      }
+     ],
+     "missing_now": {
+      "Malachi Toney": {
+       "role": "WR/TE",
+       "status_now": "not on the Injury Wire"
+      },
+      "Chase Smith": {
+       "role": "Defense",
+       "status_now": "not on the Injury Wire"
+      }
+     }
+    },
+    "Texas Tech": {
+     "games": [
+      {
+       "week": 14,
+       "date": "2026-12-04",
+       "opponent": "Utah",
+       "result": "L 33-34",
+       "qb": "Thomas Castellanos",
+       "rating_change": -0.1,
+       "where": "away",
+       "missing": [
+        "Will Hammond"
+       ]
+      },
+      {
+       "week": 13,
+       "date": "2026-11-26",
+       "opponent": "TCU",
+       "result": "W 48-27",
+       "qb": "Thomas Castellanos",
+       "rating_change": -0.1,
+       "where": "home"
+      },
+      {
+       "week": 12,
+       "date": "2026-11-21",
+       "opponent": "Baylor",
+       "result": "W 20-10",
+       "qb": "Thomas Castellanos",
+       "where": "away",
+       "missing": [
+        "Will Hammond"
+       ]
+      }
+     ],
+     "missing_now": {
+      "Will Hammond": {
+       "role": "QB",
+       "status_now": "Quarterback Thomas Castellanos can play against Miami: a Texas appeals court on Friday denied the NCAA's emergency request to stop the restraining order. Will Hammond is the fallback."
+      }
+     }
+    }
+   },
+   "total": {
+    "ours": 64.5,
+    "market": 62.5,
+    "gap": 2.0,
+    "opened": 64.5,
+    "average": 51.9,
+    "teams": {
+     "Texas Tech": {
+      "scores_vs_average": 10.4,
+      "allows_vs_average": -3.7,
+      "pace": {
+       "season": 67.4,
+       "last3": 62.3,
+       "games": 13
+      },
+      "last_games": [
+       {
+        "opponent": "Utah",
+        "scored": 33,
+        "allowed": 34,
+        "total": 67
+       },
+       {
+        "opponent": "TCU",
+        "scored": 48,
+        "allowed": 27,
+        "total": 75
+       },
+       {
+        "opponent": "Baylor",
+        "scored": 20,
+        "allowed": 10,
+        "total": 30
+       }
+      ]
+     },
+     "Miami": {
+      "scores_vs_average": 11.8,
+      "allows_vs_average": -6.1,
+      "pace": {
+       "season": 70.0,
+       "last3": 70.7,
+       "games": 13
+      },
+      "last_games": [
+       {
+        "opponent": "Wake Forest",
+        "scored": 31,
+        "allowed": 34,
+        "total": 65
+       },
+       {
+        "opponent": "Boston College",
+        "scored": 45,
+        "allowed": 11,
+        "total": 56
+       },
+       {
+        "opponent": "Virginia Tech",
+        "scored": 28,
+        "allowed": 20,
+        "total": 48
+       }
+      ]
+     }
+    },
+    "roof": "outdoor",
+    "backup": [],
+    "gap_flag": false
+   },
+   "pinnacle": {
+    "first": {
+     "spread_home": -6.0,
+     "total": 63.5,
+     "seen": "2026-12-07T10:17:40-05:00"
+    },
+    "now": {
+     "spread_home": -7.5,
+     "total": 62.0,
+     "as_of": "2026-12-19T10:38:10-05:00"
+    },
+    "spread_move": 1.5,
+    "toward_us": true,
+    "gap_vs_pinnacle_now": -0.4,
+    "total_move": -1.5,
+    "changes": [
+     {
+      "between": [
+       "2026-12-07T10:17:40-05:00",
+       "2026-12-08T10:17:51-05:00"
+      ],
+      "spread_home": [
+       -6.0,
+       -6.5
+      ],
+      "total": [
+       63.5,
+       64.5
+      ]
+     },
+     {
+      "between": [
+       "2026-12-08T10:17:51-05:00",
+       "2026-12-09T10:17:46-05:00"
+      ],
+      "spread_home": [
+       -6.5,
+       -7.0
+      ]
+     },
+     {
+      "between": [
+       "2026-12-15T10:17:58-05:00",
+       "2026-12-15T16:17:40-05:00"
+      ],
+      "spread_home": [
+       -7.0,
+       -7.5
+      ],
+      "total": [
+       64.5,
+       61.5
+      ]
+     },
+     {
+      "between": [
+       "2026-12-16T18:17:32-05:00",
+       "2026-12-17T10:18:05-05:00"
+      ],
+      "spread_home": [
+       -7.5,
+       -8.5
+      ]
+     },
+     {
+      "between": [
+       "2026-12-17T10:18:05-05:00",
+       "2026-12-18T09:33:50-05:00"
+      ],
+      "spread_home": [
+       -8.5,
+       -7.0
+      ],
+      "total": [
+       61.5,
+       63.5
+      ]
+     },
+     {
+      "between": [
+       "2026-12-18T13:17:46-05:00",
+       "2026-12-19T10:17:52-05:00"
+      ],
+      "spread_home": [
+       -7.0,
+       -7.5
+      ],
+      "total": [
+       63.5,
+       62.0
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "gid": "401874407",
+   "home": "Middle Tennessee",
+   "away": "App State",
+   "home_name": "Middle Tennessee",
+   "away_name": "App State",
+   "weather": {
+    "temp": 52.0,
+    "wind": 3.4523383440706272,
+    "gust": 6.9046766881412545,
+    "wet": 0
+   },
+   "kick": "2026-12-21T11:00:00-05:00",
+   "ours": -2.3,
+   "market": -7.0,
+   "opened": -4.0,
+   "gap": 4.7,
+   "gap_flag": true,
+   "we_like": "Middle Tennessee",
+   "ours_text": "App State −2.5",
+   "market_text": "App State −7",
+   "unit": "pts",
+   "sources": {
+    "AlphaPoint model": -0.2
+   },
+   "injury_wire": {
+    "Middle Tennessee": [
+     "Quarterback Roman Gagliano, who started the last games, opted out of the Myrtle Beach Bowl and is entering the transfer portal."
+    ],
+    "App State": []
+   },
+   "history": {
+    "Middle Tennessee": {
+     "n": 2,
+     "higher": 1,
+     "lower": 0,
+     "avg": 0.6,
+     "last": 1.7,
+     "swing": 3.0
+    },
+    "App State": {
+     "n": 2,
+     "higher": 1,
+     "lower": 0,
+     "avg": 1.4,
+     "last": 0.1,
+     "swing": -4.8
+    }
+   },
+   "recent_games": {
+    "Middle Tennessee": {
+     "games": [
+      {
+       "week": 13,
+       "date": "2026-11-28",
+       "opponent": "New Mexico State",
+       "result": "W 49-35",
+       "qb": "Roman Gagliano",
+       "rating_change": 1.3,
+       "where": "home"
+      },
+      {
+       "week": 12,
+       "date": "2026-11-21",
+       "opponent": "Sam Houston",
+       "result": "W 31-28",
+       "qb": "Roman Gagliano",
+       "where": "away"
+      },
+      {
+       "week": 11,
+       "date": "2026-11-14",
+       "opponent": "Liberty",
+       "result": "L 23-28",
+       "qb": "Roman Gagliano",
+       "where": "away",
+       "missing": [
+        "Terrence Brown Jr."
+       ]
+      }
+     ],
+     "missing_now": {
+      "Terrence Brown Jr.": {
+       "role": "WR/TE",
+       "status_now": "not on the Injury Wire"
+      }
+     }
+    },
+    "App State": {
+     "games": [
+      {
+       "week": 13,
+       "date": "2026-11-27",
+       "opponent": "South Alabama",
+       "result": "L 13-20",
+       "qb": "Malachi Singleton",
+       "rating_change": 0.0,
+       "where": "away"
+      },
+      {
+       "week": 12,
+       "date": "2026-11-21",
+       "opponent": "UL Monroe",
+       "result": "W 17-16",
+       "qb": "Malachi Singleton",
+       "where": "home",
+       "missing": [
+        "Jaquari Lewis"
+       ]
+      },
+      {
+       "week": 11,
+       "date": "2026-11-14",
+       "opponent": "Marshall",
+       "result": "W 20-16",
+       "qb": "Malachi Singleton",
+       "where": "away"
+      }
+     ],
+     "missing_now": {
+      "Jaquari Lewis": {
+       "role": "RB",
+       "status_now": "not on the Injury Wire"
+      }
+     }
+    }
+   },
+   "total": {
+    "ours": 54.0,
+    "market": 51.5,
+    "gap": 2.5,
+    "opened": 53.0,
+    "average": 51.9,
+    "teams": {
+     "App State": {
+      "scores_vs_average": -4.8,
+      "allows_vs_average": -0.1,
+      "pace": {
+       "season": 67.1,
+       "last3": 70.3,
+       "games": 12
+      },
+      "last_games": [
+       {
+        "opponent": "South Alabama",
+        "scored": 13,
+        "allowed": 20,
+        "total": 33
+       },
+       {
+        "opponent": "UL Monroe",
+        "scored": 17,
+        "allowed": 16,
+        "total": 33
+       },
+       {
+        "opponent": "Marshall",
+        "scored": 20,
+        "allowed": 16,
+        "total": 36
+       }
+      ]
+     },
+     "Middle Tennessee": {
+      "scores_vs_average": 0.9,
+      "allows_vs_average": 6.2,
+      "pace": {
+       "season": 62.2,
+       "last3": 59.0,
+       "games": 12
+      },
+      "last_games": [
+       {
+        "opponent": "New Mexico State",
+        "scored": 49,
+        "allowed": 35,
+        "total": 84
+       },
+       {
+        "opponent": "Sam Houston",
+        "scored": 31,
+        "allowed": 28,
+        "total": 59
+       },
+       {
+        "opponent": "Liberty",
+        "scored": 23,
+        "allowed": 28,
+        "total": 51
+       }
+      ]
+     }
+    },
+    "roof": "outdoor",
+    "backup": [],
+    "gap_flag": false
+   },
+   "pinnacle": {
+    "first": {
+     "spread_home": 3.0,
+     "total": 53.0,
+     "seen": "2026-12-07T10:17:40-05:00"
+    },
+    "now": {
+     "spread_home": 6.5,
+     "total": 51.5,
+     "as_of": "2026-12-19T10:38:10-05:00"
+    },
+    "spread_move": -3.5,
+    "toward_us": false,
+    "gap_vs_pinnacle_now": 4.2,
+    "total_move": -1.5,
+    "changes": [
+     {
+      "between": [
+       "2026-12-11T10:17:30-05:00",
+       "2026-12-12T10:17:31-05:00"
+      ],
+      "spread_home": [
+       3.0,
+       4.5
+      ]
+     },
+     {
+      "between": [
+       "2026-12-14T10:06:56-05:00",
+       "2026-12-15T10:17:58-05:00"
+      ],
+      "spread_home": [
+       4.5,
+       6.5
+      ]
+     },
+     {
+      "between": [
+       "2026-12-17T10:18:05-05:00",
+       "2026-12-18T09:33:50-05:00"
+      ],
+      "total": [
+       53.0,
+       51.5
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "gid": "401874408",
+   "home": "Texas State",
+   "away": "Western Michigan",
+   "home_name": "Texas State",
+   "away_name": "Western Michigan",
+   "weather": {
+    "temp": 39.0,
+    "wind": 8.055456136164798,
+    "gust": 18.41247116837668,
+    "wet": 24
+   },
+   "kick": "2026-12-21T14:30:00-05:00",
+   "ours": 18.0,
+   "market": 14.0,
+   "opened": 7.0,
+   "gap": 4.0,
+   "gap_flag": true,
+   "we_like": "Texas State",
+   "ours_text": "Texas State −18",
+   "market_text": "Texas State −14",
+   "unit": "pts",
+   "sources": {
+    "AlphaPoint model": 9.9
+   },
+   "injury_wire": {
+    "Texas State": [],
+    "Western Michigan": [
+     "Walt Bell, the offensive coordinator, is interim head coach for the bowl after Lance Taylor left for Maryland."
+    ]
+   },
+   "history": {
+    "Texas State": {
+     "n": 1,
+     "higher": 1,
+     "lower": 0,
+     "avg": 2.6,
+     "last": 2.6,
+     "swing": 1.5
+    },
+    "Western Michigan": {
+     "n": 2,
+     "higher": 1,
+     "lower": 0,
+     "avg": 0.7,
+     "last": 1.3,
+     "swing": -5.3
+    }
+   },
+   "recent_games": {
+    "Texas State": {
+     "games": [
+      {
+       "week": 13,
+       "date": "2026-11-28",
+       "opponent": "Utah State",
+       "result": "L 31-37",
+       "qb": "Brad Jackson",
+       "rating_change": 0.1,
+       "where": "away"
+      },
+      {
+       "week": 12,
+       "date": "2026-11-21",
+       "opponent": "Washington State",
+       "result": "W 42-14",
+       "qb": "Brad Jackson",
+       "where": "home"
+      },
+      {
+       "week": 11,
+       "date": "2026-11-14",
+       "opponent": "Fresno State",
+       "result": "W 37-35",
+       "qb": "Brad Jackson",
+       "where": "home"
+      }
+     ]
+    },
+    "Western Michigan": {
+     "games": [
+      {
+       "week": 13,
+       "date": "2026-11-24",
+       "opponent": "Miami (OH)",
+       "result": "L 24-28",
+       "qb": "Broc Lowry",
+       "where": "home"
+      },
+      {
+       "week": 12,
+       "date": "2026-11-17",
+       "opponent": "Eastern Michigan",
+       "result": "W 34-27",
+       "qb": "Broc Lowry",
+       "where": "home",
+       "missing": [
+        "Aveion Chenault"
+       ]
+      },
+      {
+       "week": 11,
+       "date": "2026-11-10",
+       "opponent": "Akron",
+       "result": "W 42-14",
+       "qb": "Broc Lowry",
+       "where": "away",
+       "missing": [
+        "Justyce Betts"
+       ]
+      }
+     ],
+     "missing_now": {
+      "Aveion Chenault": {
+       "role": "WR/TE",
+       "status_now": "not on the Injury Wire"
+      },
+      "Justyce Betts": {
+       "role": "Defense",
+       "status_now": "not on the Injury Wire"
+      }
+     }
+    }
+   },
+   "total": {
+    "ours": 61.0,
+    "market": 56.5,
+    "gap": 4.5,
+    "opened": 55.5,
+    "average": 51.9,
+    "teams": {
+     "Western Michigan": {
+      "scores_vs_average": 0.2,
+      "allows_vs_average": -2.4,
+      "pace": {
+       "season": 62.6,
+       "last3": 71.3,
+       "games": 12
+      },
+      "last_games": [
+       {
+        "opponent": "Miami (OH)",
+        "scored": 24,
+        "allowed": 28,
+        "total": 52
+       },
+       {
+        "opponent": "Eastern Michigan",
+        "scored": 34,
+        "allowed": 27,
+        "total": 61
+       },
+       {
+        "opponent": "Akron",
+        "scored": 42,
+        "allowed": 14,
+        "total": 56
+       }
+      ]
+     },
+     "Texas State": {
+      "scores_vs_average": 8.6,
+      "allows_vs_average": 2.6,
+      "pace": {
+       "season": 75.2,
+       "last3": 74.3,
+       "games": 12
+      },
+      "last_games": [
+       {
+        "opponent": "Utah State",
+        "scored": 31,
+        "allowed": 37,
+        "total": 68
+       },
+       {
+        "opponent": "Washington State",
+        "scored": 42,
+        "allowed": 14,
+        "total": 56
+       },
+       {
+        "opponent": "Fresno State",
+        "scored": 37,
+        "allowed": 35,
+        "total": 72
+       }
+      ]
+     }
+    },
+    "roof": "outdoor",
+    "backup": [],
+    "gap_flag": true
+   },
+   "pinnacle": {
+    "first": {
+     "spread_home": -10.0,
+     "total": 55.5,
+     "seen": "2026-12-07T10:17:40-05:00"
+    },
+    "now": {
+     "spread_home": -13.5,
+     "total": 55.5,
+     "as_of": "2026-12-19T10:38:10-05:00"
+    },
+    "spread_move": 3.5,
+    "toward_us": true,
+    "gap_vs_pinnacle_now": 4.5,
+    "total_move": 0.0,
+    "changes": [
+     {
+      "between": [
+       "2026-12-09T10:17:46-05:00",
+       "2026-12-10T10:17:35-05:00"
+      ],
+      "spread_home": [
+       -10.0,
+       -12.5
+      ]
+     },
+     {
+      "between": [
+       "2026-12-14T10:06:56-05:00",
+       "2026-12-15T10:17:58-05:00"
+      ],
+      "spread_home": [
+       -12.5,
+       -13.5
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "gid": "401874409",
+   "home": "Miami (OH)",
+   "away": "Delaware",
+   "home_name": "Miami (OH)",
+   "away_name": "Delaware",
+   "weather": null,
+   "kick": "2026-12-22T13:30:00-05:00",
+   "ours": 3.6,
+   "market": -3.0,
+   "opened": 2.0,
+   "gap": 6.6,
+   "gap_flag": true,
+   "we_like": "Miami (OH)",
+   "ours_text": "Miami (OH) −3.5",
+   "market_text": "Delaware −3",
+   "unit": "pts",
+   "sources": {
+    "AlphaPoint model": 4.7
+   },
+   "injury_wire": {
+    "Miami (OH)": [
+     "Quarterback David McComb is out for the season; true freshman Drew Bellisari has started the last three games and is expected to lead the offense in the Puerto Rico Bowl."
+    ],
+    "Delaware": []
+   },
+   "history": {
+    "Miami (OH)": {
+     "n": 2,
+     "higher": 1,
+     "lower": 1,
+     "avg": 2.7,
+     "last": -1.3,
+     "swing": 7.9
+    },
+    "Delaware": {
+     "n": 2,
+     "higher": 1,
+     "lower": 1,
+     "avg": 0.8,
+     "last": -3.9,
+     "swing": -2.7
+    }
+   },
+   "recent_games": {
+    "Miami (OH)": {
+     "games": [
+      {
+       "week": 13,
+       "date": "2026-11-24",
+       "opponent": "Western Michigan",
+       "result": "W 28-24",
+       "qb": "Drew Bellisari",
+       "where": "away",
+       "missing": [
+        "Caleb Heavner"
+       ]
+      },
+      {
+       "week": 12,
+       "date": "2026-11-17",
+       "opponent": "Kent State",
+       "result": "W 20-3",
+       "qb": "Drew Bellisari",
+       "where": "away",
+       "missing": [
+        "Caleb Heavner",
+        "Dillon Tatum"
+       ]
+      },
+      {
+       "week": 11,
+       "date": "2026-11-10",
+       "opponent": "Ohio",
+       "result": "W 34-17",
+       "qb": "Drew Bellisari",
+       "where": "home"
+      }
+     ],
+     "missing_now": {
+      "Caleb Heavner": {
+       "role": "QB",
+       "status_now": "not on the Injury Wire"
+      },
+      "Dillon Tatum": {
+       "role": "Defense",
+       "status_now": "not on the Injury Wire"
+      }
+     }
+    },
+    "Delaware": {
+     "games": [
+      {
+       "week": 13,
+       "date": "2026-11-28",
+       "opponent": "Jacksonville State",
+       "result": "L 14-28",
+       "qb": "Nick Minicucci",
+       "rating_change": -0.6,
+       "where": "home"
+      },
+      {
+       "week": 12,
+       "date": "2026-11-21",
+       "opponent": "New Mexico State",
+       "result": "W 42-30",
+       "qb": "Nick Minicucci",
+       "where": "away"
+      },
+      {
+       "week": 11,
+       "date": "2026-11-14",
+       "opponent": "Florida International",
+       "result": "W 24-16",
+       "qb": "Nick Minicucci",
+       "where": "home"
+      }
+     ]
+    }
+   },
+   "total": {
+    "ours": 56.5,
+    "market": 55.5,
+    "gap": 1.0,
+    "opened": 56.0,
+    "average": 51.9,
+    "teams": {
+     "Delaware": {
+      "scores_vs_average": 1.6,
+      "allows_vs_average": 3.8,
+      "pace": {
+       "season": 67.3,
+       "last3": 64.7,
+       "games": 12
+      },
+      "last_games": [
+       {
+        "opponent": "Jacksonville State",
+        "scored": 14,
+        "allowed": 28,
+        "total": 42
+       },
+       {
+        "opponent": "New Mexico State",
+        "scored": 42,
+        "allowed": 30,
+        "total": 72
+       },
+       {
+        "opponent": "Florida International",
+        "scored": 24,
+        "allowed": 16,
+        "total": 40
+       }
+      ]
+     },
+     "Miami (OH)": {
+      "scores_vs_average": -0.6,
+      "allows_vs_average": -0.3,
+      "pace": {
+       "season": 60.2,
+       "last3": 62.0,
+       "games": 12
+      },
+      "last_games": [
+       {
+        "opponent": "Western Michigan",
+        "scored": 28,
+        "allowed": 24,
+        "total": 52
+       },
+       {
+        "opponent": "Kent State",
+        "scored": 20,
+        "allowed": 3,
+        "total": 23
+       },
+       {
+        "opponent": "Ohio",
+        "scored": 34,
+        "allowed": 17,
+        "total": 51
+       }
+      ]
+     }
+    },
+    "roof": null,
+    "backup": [],
+    "gap_flag": false
+   },
+   "pinnacle": {
+    "first": {
+     "spread_home": -2.0,
+     "total": 56.0,
+     "seen": "2026-12-03T10:03:31-05:00"
+    },
+    "now": {
+     "spread_home": 3.0,
+     "total": 56.0,
+     "as_of": "2026-12-19T10:38:10-05:00"
+    },
+    "spread_move": -5.0,
+    "toward_us": false,
+    "gap_vs_pinnacle_now": 6.6,
+    "total_move": 0.0,
+    "changes": [
+     {
+      "between": [
+       "2026-12-08T10:17:51-05:00",
+       "2026-12-09T10:17:46-05:00"
+      ],
+      "spread_home": [
+       -2.0,
+       2.5
+      ]
+     },
+     {
+      "between": [
+       "2026-12-14T10:06:56-05:00",
+       "2026-12-15T10:17:58-05:00"
+      ],
+      "spread_home": [
+       2.5,
+       3.0
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "gid": "401874410",
+   "home": "Georgia Southern",
+   "away": "Toledo",
+   "home_name": "Georgia Southern",
+   "away_name": "Toledo",
+   "weather": {
+    "temp": 73.0,
+    "wind": 10.357015032211882,
+    "gust": 19.56325061640022,
+    "wet": 24
+   },
+   "kick": "2026-12-22T17:00:00-05:00",
+   "ours": 11.8,
+   "market": 11.0,
+   "opened": 6.5,
+   "gap": 0.8,
+   "gap_flag": false,
+   "we_like": "Georgia Southern",
+   "ours_text": "Georgia Southern −12",
+   "market_text": "Georgia Southern −11",
+   "unit": "pts",
+   "sources": {
+    "AlphaPoint model": 8.6
+   },
+   "injury_wire": {
+    "Georgia Southern": [],
+    "Toledo": [
+     "Quarterback John Alan Richter (3,153 passing yards) will miss the Cure Bowl and enter the transfer portal; Toledo has not named a starter. Offensive coordinator Cris Reisert is leaving for Georgia Tech."
+    ]
+   },
+   "history": {
+    "Georgia Southern": {
+     "n": 3,
+     "higher": 3,
+     "lower": 0,
+     "avg": 3.6,
+     "last": 5.0,
+     "swing": -4.2
+    },
+    "Toledo": {
+     "n": 3,
+     "higher": 1,
+     "lower": 1,
+     "avg": 0.5,
+     "last": 2.5,
+     "swing": -3.3
+    }
+   },
+   "recent_games": {
+    "Georgia Southern": {
+     "games": [
+      {
+       "week": 14,
+       "date": "2026-12-04",
+       "opponent": "Louisiana Tech",
+       "result": "W 41-17",
+       "qb": "Max Johnson",
+       "rating_change": 0.1,
+       "where": "home"
+      },
+      {
+       "week": 13,
+       "date": "2026-11-28",
+       "opponent": "Louisiana Tech",
+       "result": "W 41-3",
+       "qb": "Max Johnson",
+       "rating_change": 2.7,
+       "where": "home"
+      },
+      {
+       "week": 12,
+       "date": "2026-11-21",
+       "opponent": "Troy",
+       "result": "W 45-7",
+       "qb": "Max Johnson",
+       "where": "away"
+      }
+     ]
+    },
+    "Toledo": {
+     "games": [
+      {
+       "week": 14,
+       "date": "2026-12-05",
+       "opponent": "Buffalo",
+       "result": "W 17-16",
+       "qb": "John Alan Richter",
+       "rating_change": -0.2,
+       "where": "away"
+      },
+      {
+       "week": 13,
+       "date": "2026-11-27",
+       "opponent": "Ohio",
+       "result": "W 34-31",
+       "qb": "John Alan Richter",
+       "rating_change": 1.0,
+       "where": "away"
+      },
+      {
+       "week": 12,
+       "date": "2026-11-20",
+       "opponent": "Bowling Green",
+       "result": "W 19-0",
+       "qb": "John Alan Richter",
+       "where": "home"
+      }
+     ]
+    }
+   },
+   "total": {
+    "ours": 50.0,
+    "market": 54.0,
+    "gap": -4.0,
+    "opened": 51.0,
+    "average": 51.9,
+    "teams": {
+     "Toledo": {
+      "scores_vs_average": 1.3,
+      "allows_vs_average": -2.8,
+      "pace": {
+       "season": 70.6,
+       "last3": 72.3,
+       "games": 13
+      },
+      "last_games": [
+       {
+        "opponent": "Buffalo",
+        "scored": 17,
+        "allowed": 16,
+        "total": 33
+       },
+       {
+        "opponent": "Ohio",
+        "scored": 34,
+        "allowed": 31,
+        "total": 65
+       },
+       {
+        "opponent": "Bowling Green",
+        "scored": 19,
+        "allowed": 0,
+        "total": 19
+       }
+      ]
+     },
+     "Georgia Southern": {
+      "scores_vs_average": 4.6,
+      "allows_vs_average": -5.1,
+      "pace": {
+       "season": 66.1,
+       "last3": 59.7,
+       "games": 13
+      },
+      "last_games": [
+       {
+        "opponent": "Louisiana Tech",
+        "scored": 41,
+        "allowed": 17,
+        "total": 58
+       },
+       {
+        "opponent": "Louisiana Tech",
+        "scored": 41,
+        "allowed": 3,
+        "total": 44
+       },
+       {
+        "opponent": "Troy",
+        "scored": 45,
+        "allowed": 7,
+        "total": 52
+       }
+      ]
+     }
+    },
+    "roof": "outdoor",
+    "backup": [],
+    "gap_flag": true
+   },
+   "pinnacle": {
+    "first": {
+     "spread_home": -7.5,
+     "total": 51.5,
+     "seen": "2026-12-07T10:17:40-05:00"
+    },
+    "now": {
+     "spread_home": -11.0,
+     "total": 53.5,
+     "as_of": "2026-12-19T10:38:10-05:00"
+    },
+    "spread_move": 3.5,
+    "toward_us": true,
+    "gap_vs_pinnacle_now": 0.8,
+    "total_move": 2.0,
+    "changes": [
+     {
+      "between": [
+       "2026-12-14T10:06:56-05:00",
+       "2026-12-15T10:17:58-05:00"
+      ],
+      "spread_home": [
+       -7.5,
+       -7.0
+      ],
+      "total": [
+       51.5,
+       54.0
+      ]
+     },
+     {
+      "between": [
+       "2026-12-16T10:17:42-05:00",
+       "2026-12-16T18:17:32-05:00"
+      ],
+      "spread_home": [
+       -7.0,
+       -10.0
+      ],
+      "total": [
+       54.0,
+       52.5
+      ]
+     },
+     {
+      "between": [
+       "2026-12-17T10:18:05-05:00",
+       "2026-12-18T09:33:50-05:00"
+      ],
+      "spread_home": [
+       -10.0,
+       -11.0
+      ],
+      "total": [
+       52.5,
+       53.5
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "gid": "401874411",
+   "home": "Washington",
+   "away": "Arizona State",
+   "home_name": "Washington",
+   "away_name": "Arizona State",
+   "weather": {
+    "temp": 65.0,
+    "wind": 11.507794480235424,
+    "gust": 16.110912272329596,
+    "wet": 75
+   },
+   "kick": "2026-12-22T20:30:00-05:00",
+   "ours": 7.5,
+   "market": 9.5,
+   "opened": 4.0,
+   "gap": -2.0,
+   "gap_flag": false,
+   "we_like": "Arizona State",
+   "ours_text": "Washington −7.5",
+   "market_text": "Washington −9.5",
+   "unit": "pts",
+   "sources": {
+    "AlphaPoint model": 6.0
+   },
+   "injury_wire": {
+    "Washington": [],
+    "Arizona State": [
+     "Receiver Omarion Miller is out for the Independence Bowl, and offensive coordinator Marcus Arroyo has left; Sean Brophy was hired."
+    ]
+   },
+   "history": {
+    "Washington": {
+     "n": 4,
+     "higher": 2,
+     "lower": 0,
+     "avg": 0.8,
+     "last": 0.1,
+     "swing": -2.0
+    },
+    "Arizona State": {
+     "n": 4,
+     "higher": 2,
+     "lower": 2,
+     "avg": 0.6,
+     "last": -1.6,
+     "swing": 3.6
+    }
+   },
+   "recent_games": {
+    "Washington": {
+     "games": [
+      {
+       "week": 13,
+       "date": "2026-11-28",
+       "opponent": "Oregon",
+       "result": "W 33-27",
+       "qb": "Demond Williams Jr.",
+       "rating_change": 0.2,
+       "where": "away"
+      },
+      {
+       "week": 12,
+       "date": "2026-11-21",
+       "opponent": "Indiana",
+       "result": "W 27-24",
+       "qb": "Demond Williams Jr.",
+       "where": "home"
+      },
+      {
+       "week": 11,
+       "date": "2026-11-14",
+       "opponent": "Michigan State",
+       "result": "W 21-14",
+       "qb": "Demond Williams Jr.",
+       "where": "away"
+      }
+     ]
+    },
+    "Arizona State": {
+     "games": [
+      {
+       "week": 13,
+       "date": "2026-11-28",
+       "opponent": "Arizona",
+       "result": "L 21-42",
+       "qb": "Jake Fette",
+       "rating_change": 0.1,
+       "where": "away",
+       "missing": [
+        "Omarion Miller"
+       ]
+      },
+      {
+       "week": 12,
+       "date": "2026-11-21",
+       "opponent": "Oklahoma State",
+       "result": "L 27-30",
+       "qb": "Jake Fette",
+       "where": "home",
+       "missing": [
+        "Omarion Miller"
+       ]
+      },
+      {
+       "week": 11,
+       "date": "2026-11-14",
+       "opponent": "UCF",
+       "result": "W 26-13",
+       "qb": "Jake Fette",
+       "where": "away"
+      }
+     ],
+     "missing_now": {
+      "Omarion Miller": {
+       "role": "WR/TE",
+       "status_now": "Receiver Omarion Miller is out for the Independence Bowl, and offensive coordinator Marcus Arroyo has left; Sean Brophy was hired."
+      }
+     }
+    }
+   },
+   "total": {
+    "ours": 50.0,
+    "market": 49.5,
+    "gap": 0.5,
+    "opened": 50.0,
+    "average": 51.9,
+    "teams": {
+     "Arizona State": {
+      "scores_vs_average": -0.0,
+      "allows_vs_average": -0.8,
+      "pace": {
+       "season": 71.4,
+       "last3": 79.7,
+       "games": 12
+      },
+      "last_games": [
+       {
+        "opponent": "Arizona",
+        "scored": 21,
+        "allowed": 42,
+        "total": 63
+       },
+       {
+        "opponent": "Oklahoma State",
+        "scored": 27,
+        "allowed": 30,
+        "total": 57
+       },
+       {
+        "opponent": "UCF",
+        "scored": 26,
+        "allowed": 13,
+        "total": 39
+       }
+      ]
+     },
+     "Washington": {
+      "scores_vs_average": 3.7,
+      "allows_vs_average": -4.9,
+      "pace": {
+       "season": 64.7,
+       "last3": 68.0,
+       "games": 12
+      },
+      "last_games": [
+       {
+        "opponent": "Oregon",
+        "scored": 33,
+        "allowed": 27,
+        "total": 60
+       },
+       {
+        "opponent": "Indiana",
+        "scored": 27,
+        "allowed": 24,
+        "total": 51
+       },
+       {
+        "opponent": "Michigan State",
+        "scored": 21,
+        "allowed": 14,
+        "total": 35
+       }
+      ]
+     }
+    },
+    "roof": "outdoor",
+    "backup": [],
+    "gap_flag": false
+   },
+   "pinnacle": {
+    "first": {
+     "spread_home": -5.0,
+     "total": 50.0,
+     "seen": "2026-12-07T10:17:40-05:00"
+    },
+    "now": {
+     "spread_home": -9.0,
+     "total": 49.5,
+     "as_of": "2026-12-19T10:38:10-05:00"
+    },
+    "spread_move": 4.0,
+    "toward_us": true,
+    "gap_vs_pinnacle_now": -1.5,
+    "total_move": -0.5,
+    "changes": [
+     {
+      "between": [
+       "2026-12-14T10:06:56-05:00",
+       "2026-12-15T10:17:58-05:00"
+      ],
+      "spread_home": [
+       -5.0,
+       -6.5
+      ]
+     },
+     {
+      "between": [
+       "2026-12-17T10:18:05-05:00",
+       "2026-12-18T09:33:50-05:00"
+      ],
+      "spread_home": [
+       -6.5,
+       -8.5
+      ]
+     },
+     {
+      "between": [
+       "2026-12-18T13:17:46-05:00",
+       "2026-12-19T10:17:52-05:00"
+      ],
+      "spread_home": [
+       -8.5,
+       -9.0
+      ],
+      "total": [
+       50.0,
+       49.5
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "gid": "401874412",
+   "home": "Jacksonville State",
+   "away": "Louisiana",
+   "home_name": "Jacksonville State",
+   "away_name": "Louisiana",
+   "weather": null,
+   "kick": "2026-12-23T14:00:00-05:00",
+   "ours": -1.5,
+   "market": -3.0,
+   "opened": 1.0,
+   "gap": 1.5,
+   "gap_flag": false,
+   "we_like": "Jacksonville State",
+   "ours_text": "Louisiana −1.5",
+   "market_text": "Louisiana −3",
+   "unit": "pts",
+   "sources": {
+    "AlphaPoint model": 0.6
+   },
+   "injury_wire": {
+    "Jacksonville State": [
+     "Quarterback Caden Creel, the Conference USA offensive player of the year, is out for the New Orleans Bowl after entering the transfer portal; Jack Moran starts, per coach Charles Kelly."
+    ],
+    "Louisiana": []
+   },
+   "history": {
+    "Jacksonville State": {
+     "n": 3,
+     "higher": 2,
+     "lower": 1,
+     "avg": -1.8,
+     "last": -10.7,
+     "swing": 12.2
+    },
+    "Louisiana": {
+     "n": 2,
+     "higher": 0,
+     "lower": 1,
+     "avg": -0.5,
+     "last": -1.0,
+     "swing": -0.4
+    }
+   },
+   "recent_games": {
+    "Jacksonville State": {
+     "games": [
+      {
+       "week": 14,
+       "date": "2026-12-04",
+       "opponent": "Liberty",
+       "result": "W 20-17",
+       "qb": "Caden Creel",
+       "rating_change": 2.1,
+       "where": "away"
+      },
+      {
+       "week": 13,
+       "date": "2026-11-28",
+       "opponent": "Delaware",
+       "result": "W 28-14",
+       "qb": "Caden Creel",
+       "rating_change": 0.8,
+       "where": "away"
+      },
+      {
+       "week": 12,
+       "date": "2026-11-21",
+       "opponent": "Missouri State",
+       "result": "W 25-20",
+       "qb": "Caden Creel",
+       "where": "home"
+      }
+     ]
+    },
+    "Louisiana": {
+     "games": [
+      {
+       "week": 13,
+       "date": "2026-11-28",
+       "opponent": "Georgia State",
+       "result": "W 40-38",
+       "qb": "D'Wayne' Winfield",
+       "rating_change": 0.1,
+       "where": "away"
+      },
+      {
+       "week": 12,
+       "date": "2026-11-21",
+       "opponent": "Coastal Carolina",
+       "result": "W 38-24",
+       "qb": "D'Wayne' Winfield",
+       "where": "home",
+       "missing": [
+        "Jake St. Andre"
+       ]
+      },
+      {
+       "week": 11,
+       "date": "2026-11-12",
+       "opponent": "UL Monroe",
+       "result": "W 42-21",
+       "qb": "D'Wayne' Winfield",
+       "where": "away"
+      }
+     ],
+     "missing_now": {
+      "Jake St. Andre": {
+       "role": "Defense",
+       "status_now": "not on the Injury Wire"
+      }
+     }
+    }
+   },
+   "total": {
+    "ours": 51.0,
+    "market": 48.5,
+    "gap": 2.5,
+    "opened": 51.5,
+    "average": 51.9,
+    "teams": {
+     "Louisiana": {
+      "scores_vs_average": 2.7,
+      "allows_vs_average": 0.5,
+      "pace": {
+       "season": 63.2,
+       "last3": 52.0,
+       "games": 12
+      },
+      "last_games": [
+       {
+        "opponent": "Georgia State",
+        "scored": 40,
+        "allowed": 38,
+        "total": 78
+       },
+       {
+        "opponent": "Coastal Carolina",
+        "scored": 38,
+        "allowed": 24,
+        "total": 62
+       },
+       {
+        "opponent": "UL Monroe",
+        "scored": 42,
+        "allowed": 21,
+        "total": 63
+       }
+      ]
+     },
+     "Jacksonville State": {
+      "scores_vs_average": -0.5,
+      "allows_vs_average": -3.6,
+      "pace": {
+       "season": 61.7,
+       "last3": 65.7,
+       "games": 13
+      },
+      "last_games": [
+       {
+        "opponent": "Liberty",
+        "scored": 20,
+        "allowed": 17,
+        "total": 37
+       },
+       {
+        "opponent": "Delaware",
+        "scored": 28,
+        "allowed": 14,
+        "total": 42
+       },
+       {
+        "opponent": "Missouri State",
+        "scored": 25,
+        "allowed": 20,
+        "total": 45
+       }
+      ]
+     }
+    },
+    "roof": "dome",
+    "backup": [],
+    "gap_flag": false
+   },
+   "pinnacle": {
+    "first": {
+     "spread_home": -1.0,
+     "total": 51.5,
+     "seen": "2026-12-07T10:17:40-05:00"
+    },
+    "now": {
+     "spread_home": 3.0,
+     "total": 49.0,
+     "as_of": "2026-12-19T10:38:10-05:00"
+    },
+    "spread_move": -4.0,
+    "toward_us": true,
+    "gap_vs_pinnacle_now": 1.5,
+    "total_move": -2.5,
+    "changes": [
+     {
+      "between": [
+       "2026-12-10T10:17:35-05:00",
+       "2026-12-11T10:17:30-05:00"
+      ],
+      "spread_home": [
+       -1.0,
+       2.5
+      ]
+     },
+     {
+      "between": [
+       "2026-12-16T10:17:42-05:00",
+       "2026-12-16T18:17:32-05:00"
+      ],
+      "spread_home": [
+       2.5,
+       3.0
+      ]
+     },
+     {
+      "between": [
+       "2026-12-17T10:18:05-05:00",
+       "2026-12-18T09:33:50-05:00"
+      ],
+      "total": [
+       51.5,
+       49.0
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "gid": "401874413",
+   "home": "Air Force",
+   "away": "UTSA",
+   "home_name": "Air Force",
+   "away_name": "UTSA",
+   "weather": {
+    "temp": 49.0,
+    "wind": 13.809353376282509,
+    "gust": 24.166368408494392,
+    "wet": 3
+   },
+   "kick": "2026-12-23T17:30:00-05:00",
+   "ours": 5.1,
+   "market": 9.5,
+   "opened": 7.0,
+   "gap": -4.4,
+   "gap_flag": true,
+   "we_like": "UTSA",
+   "ours_text": "Air Force −5",
+   "market_text": "Air Force −9.5",
+   "unit": "pts",
+   "sources": {
+    "AlphaPoint model": 5.4
+   },
+   "injury_wire": {
+    "Air Force": [],
+    "UTSA": []
+   },
+   "history": {
+    "Air Force": {
+     "n": 2,
+     "higher": 1,
+     "lower": 1,
+     "avg": 0.5,
+     "last": -1.8,
+     "swing": -2.6
+    },
+    "UTSA": {
+     "n": 3,
+     "higher": 2,
+     "lower": 1,
+     "avg": 0.5,
+     "last": -3.7,
+     "swing": 8.1
+    }
+   },
+   "recent_games": {
+    "Air Force": {
+     "games": [
+      {
+       "week": 13,
+       "date": "2026-11-27",
+       "opponent": "New Mexico",
+       "result": "L 19-42",
+       "qb": "Evan Medders",
+       "rating_change": -1.8,
+       "where": "away",
+       "missing": [
+        "Blake Fletcher"
+       ]
+      },
+      {
+       "week": 12,
+       "date": "2026-11-20",
+       "opponent": "UTEP",
+       "result": "W 52-3",
+       "qb": "Evan Medders",
+       "where": "home",
+       "missing": [
+        "Blake Fletcher"
+       ]
+      },
+      {
+       "week": 11,
+       "date": "2026-11-14",
+       "opponent": "San José State",
+       "result": "W 24-3",
+       "qb": "Evan Medders",
+       "where": "home"
+      }
+     ],
+     "missing_now": {
+      "Blake Fletcher": {
+       "role": "Defense",
+       "status_now": "not on the Injury Wire"
+      }
+     }
+    },
+    "UTSA": {
+     "games": [
+      {
+       "week": 14,
+       "date": "2026-12-05",
+       "opponent": "North Texas",
+       "result": "W 39-38",
+       "qb": "Owen McCown",
+       "rating_change": -0.1,
+       "where": "home",
+       "missing": [
+        "David Amador"
+       ]
+      },
+      {
+       "week": 13,
+       "date": "2026-11-27",
+       "opponent": "Tulsa",
+       "result": "W 28-22",
+       "qb": "Owen McCown",
+       "rating_change": 0.4,
+       "where": "home"
+      },
+      {
+       "week": 12,
+       "date": "2026-11-21",
+       "opponent": "UAB",
+       "result": "W 19-17",
+       "qb": "Owen McCown",
+       "where": "away"
+      }
+     ],
+     "missing_now": {
+      "David Amador": {
+       "role": "WR/TE",
+       "status_now": "not on the Injury Wire"
+      }
+     }
+    }
+   },
+   "total": {
+    "ours": 56.0,
+    "market": 54.5,
+    "gap": 1.5,
+    "opened": 53.5,
+    "average": 51.9,
+    "teams": {
+     "UTSA": {
+      "scores_vs_average": 3.8,
+      "allows_vs_average": -0.2,
+      "pace": {
+       "season": 68.0,
+       "last3": 71.0,
+       "games": 13
+      },
+      "last_games": [
+       {
+        "opponent": "North Texas",
+        "scored": 39,
+        "allowed": 38,
+        "total": 77
+       },
+       {
+        "opponent": "Tulsa",
+        "scored": 28,
+        "allowed": 22,
+        "total": 50
+       },
+       {
+        "opponent": "UAB",
+        "scored": 19,
+        "allowed": 17,
+        "total": 36
+       }
+      ]
+     },
+     "Air Force": {
+      "scores_vs_average": 2.4,
+      "allows_vs_average": -1.8,
+      "pace": {
+       "season": 72.2,
+       "last3": 73.7,
+       "games": 12
+      },
+      "last_games": [
+       {
+        "opponent": "New Mexico",
+        "scored": 19,
+        "allowed": 42,
+        "total": 61
+       },
+       {
+        "opponent": "UTEP",
+        "scored": 52,
+        "allowed": 3,
+        "total": 55
+       },
+       {
+        "opponent": "San José State",
+        "scored": 24,
+        "allowed": 3,
+        "total": 27
+       }
+      ]
+     }
+    },
+    "roof": "outdoor",
+    "backup": [],
+    "gap_flag": false
+   },
+   "pinnacle": {
+    "first": {
+     "spread_home": -7.0,
+     "total": 53.5,
+     "seen": "2026-12-07T10:17:40-05:00"
+    },
+    "now": {
+     "spread_home": -9.5,
+     "total": 54.5,
+     "as_of": "2026-12-19T10:38:10-05:00"
+    },
+    "spread_move": 2.5,
+    "toward_us": false,
+    "gap_vs_pinnacle_now": -4.4,
+    "total_move": 1.0,
+    "changes": [
+     {
+      "between": [
+       "2026-12-08T10:17:51-05:00",
+       "2026-12-09T10:17:46-05:00"
+      ],
+      "spread_home": [
+       -7.0,
+       -7.5
+      ]
+     },
+     {
+      "between": [
+       "2026-12-15T16:17:40-05:00",
+       "2026-12-16T10:17:42-05:00"
+      ],
+      "spread_home": [
+       -7.5,
+       -8.5
+      ]
+     },
+     {
+      "between": [
+       "2026-12-17T10:18:05-05:00",
+       "2026-12-18T09:33:50-05:00"
+      ],
+      "spread_home": [
+       -8.5,
+       -9.5
+      ],
+      "total": [
+       53.5,
+       54.5
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "gid": "401915245",
+   "home": "Oregon State",
+   "away": "Stanford",
+   "home_name": "Oregon State",
+   "away_name": "Stanford",
+   "weather": {
+    "temp": 60.0,
+    "wind": 3.4523383440706272,
+    "gust": 8.055456136164798,
+    "wet": 0
+   },
+   "kick": "2026-12-23T19:30:00-05:00",
+   "ours": 13.3,
+   "market": 1.0,
+   "opened": 1.5,
+   "gap": 12.3,
+   "gap_flag": true,
+   "we_like": "Oregon State",
+   "ours_text": "Oregon State −13.5",
+   "market_text": "Oregon State −1",
+   "unit": "pts",
+   "sources": {
+    "AlphaPoint model": 16.5
+   },
+   "injury_wire": {
+    "Oregon State": [
+     "Quarterback Braden Atkinson (hand, missed three games) plans to enter the transfer portal, his agent says; whether he plays in the Poinsettia Bowl is unclear. Maalik Murphy is the fallback."
+    ],
+    "Stanford": []
+   },
+   "history": {
+    "Oregon State": {
+     "n": 2,
+     "higher": 2,
+     "lower": 0,
+     "avg": 4.7,
+     "last": 4.4,
+     "swing": 7.9
+    },
+    "Stanford": {
+     "n": 3,
+     "higher": 0,
+     "lower": 0,
+     "avg": -0.5,
+     "last": -0.2,
+     "swing": -12.1
+    }
+   },
+   "recent_games": {
+    "Oregon State": {
+     "games": [
+      {
+       "week": 13,
+       "date": "2026-11-28",
+       "opponent": "Fresno State",
+       "result": "W 38-10",
+       "qb": "Maalik Murphy",
+       "rating_change": 0.1,
+       "where": "away",
+       "missing": [
+        "Braden Atkinson"
+       ]
+      },
+      {
+       "week": 12,
+       "date": "2026-11-21",
+       "opponent": "Utah State",
+       "result": "W 31-24",
+       "qb": "Maalik Murphy",
+       "where": "home",
+       "missing": [
+        "Braden Atkinson"
+       ]
+      },
+      {
+       "week": 11,
+       "date": "2026-11-14",
+       "opponent": "Boise State",
+       "result": "L 41-46",
+       "qb": "Maalik Murphy",
+       "where": "away",
+       "missing": [
+        "Braden Atkinson"
+       ]
+      }
+     ],
+     "missing_now": {
+      "Braden Atkinson": {
+       "role": "QB",
+       "status_now": "Quarterback Braden Atkinson (hand, missed three games) plans to enter the transfer portal, his agent says; whether he plays in the Poinsettia Bowl is unclear. Maalik Murphy is the fallback."
+      }
+     }
+    },
+    "Stanford": {
+     "games": [
+      {
+       "week": 13,
+       "date": "2026-11-28",
+       "opponent": "SMU",
+       "result": "W 35-34",
+       "qb": "Davis Warren",
+       "rating_change": 0.6,
+       "where": "home"
+      },
+      {
+       "week": 12,
+       "date": "2026-11-21",
+       "opponent": "California",
+       "result": "W 44-28",
+       "qb": "Davis Warren",
+       "where": "away"
+      },
+      {
+       "week": 11,
+       "date": "2026-11-14",
+       "opponent": "Virginia Tech",
+       "result": "W 40-22",
+       "qb": "Davis Warren",
+       "where": "away"
+      }
+     ]
+    }
+   },
+   "total": {
+    "ours": 64.0,
+    "market": 65.0,
+    "gap": -1.0,
+    "opened": 65.5,
+    "average": 51.9,
+    "teams": {
+     "Stanford": {
+      "scores_vs_average": 0.9,
+      "allows_vs_average": 5.0,
+      "pace": {
+       "season": 66.7,
+       "last3": 69.7,
+       "games": 12
+      },
+      "last_games": [
+       {
+        "opponent": "SMU",
+        "scored": 35,
+        "allowed": 34,
+        "total": 69
+       },
+       {
+        "opponent": "California",
+        "scored": 44,
+        "allowed": 28,
+        "total": 72
+       },
+       {
+        "opponent": "Virginia Tech",
+        "scored": 40,
+        "allowed": 22,
+        "total": 62
+       }
+      ]
+     },
+     "Oregon State": {
+      "scores_vs_average": 5.9,
+      "allows_vs_average": 0.2,
+      "pace": {
+       "season": 68.9,
+       "last3": 60.0,
+       "games": 12
+      },
+      "last_games": [
+       {
+        "opponent": "Fresno State",
+        "scored": 38,
+        "allowed": 10,
+        "total": 48
+       },
+       {
+        "opponent": "Utah State",
+        "scored": 31,
+        "allowed": 24,
+        "total": 55
+       },
+       {
+        "opponent": "Boise State",
+        "scored": 41,
+        "allowed": 46,
+        "total": 87
+       }
+      ]
+     }
+    },
+    "roof": "outdoor",
+    "backup": [],
+    "gap_flag": false
+   },
+   "pinnacle": {
+    "first": {
+     "spread_home": -2.5,
+     "total": 66.0,
+     "seen": "2026-12-07T10:17:40-05:00"
+    },
+    "now": {
+     "spread_home": -1.0,
+     "total": 65.0,
+     "as_of": "2026-12-19T10:38:10-05:00"
+    },
+    "spread_move": -1.5,
+    "toward_us": false,
+    "gap_vs_pinnacle_now": 12.3,
+    "total_move": -1.0,
+    "changes": [
+     {
+      "between": [
+       "2026-12-18T13:17:46-05:00",
+       "2026-12-19T10:17:52-05:00"
+      ],
+      "spread_home": [
+       -2.5,
+       -1.0
+      ],
+      "total": [
+       66.0,
+       65.0
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "gid": "401874414",
+   "home": "New Mexico",
+   "away": "Liberty",
+   "home_name": "New Mexico",
+   "away_name": "Liberty",
+   "weather": null,
+   "kick": "2026-12-23T21:00:00-05:00",
+   "ours": 1.4,
+   "market": -3.5,
+   "opened": -2.5,
+   "gap": 4.9,
+   "gap_flag": true,
+   "we_like": "New Mexico",
+   "ours_text": "New Mexico −1.5",
+   "market_text": "Liberty −3.5",
+   "unit": "pts",
+   "sources": {
+    "AlphaPoint model": -2.6
+   },
+   "injury_wire": {
+    "New Mexico": [
+     "Quarterback Toa Fa'avae plans to enter the transfer portal and it is unclear if he plays in the Frisco Bowl; Luke Moga is expected to start."
+    ],
+    "Liberty": []
+   },
+   "history": {
+    "New Mexico": {
+     "n": 3,
+     "higher": 3,
+     "lower": 0,
+     "avg": 3.1,
+     "last": 5.2,
+     "swing": -0.3
+    },
+    "Liberty": {
+     "n": 3,
+     "higher": 3,
+     "lower": 0,
+     "avg": 8.1,
+     "last": 10.7,
+     "swing": -15.6
+    }
+   },
+   "recent_games": {
+    "New Mexico": {
+     "games": [
+      {
+       "week": 14,
+       "date": "2026-12-04",
+       "opponent": "North Dakota State",
+       "result": "W 30-27",
+       "qb": "Luke Moga",
+       "rating_change": -0.0,
+       "where": "home"
+      },
+      {
+       "week": 13,
+       "date": "2026-11-27",
+       "opponent": "Air Force",
+       "result": "W 42-19",
+       "qb": "Luke Moga",
+       "rating_change": 1.8,
+       "where": "home"
+      },
+      {
+       "week": 12,
+       "date": "2026-11-20",
+       "opponent": "Wyoming",
+       "result": "W 24-17",
+       "qb": "Luke Moga",
+       "where": "away"
+      }
+     ]
+    },
+    "Liberty": {
+     "games": [
+      {
+       "week": 14,
+       "date": "2026-12-04",
+       "opponent": "Jacksonville State",
+       "result": "L 17-20",
+       "qb": "Deshawn Purdie",
+       "rating_change": -2.0,
+       "where": "home"
+      },
+      {
+       "week": 13,
+       "date": "2026-11-28",
+       "opponent": "Missouri State",
+       "result": "W 52-29",
+       "qb": "Deshawn Purdie",
+       "rating_change": 1.2,
+       "where": "away",
+       "missing": [
+        "Makai Jackson"
+       ]
+      },
+      {
+       "week": 12,
+       "date": "2026-11-21",
+       "opponent": "Western Kentucky",
+       "result": "W 45-14",
+       "qb": "Deshawn Purdie",
+       "where": "home"
+      }
+     ],
+     "missing_now": {
+      "Makai Jackson": {
+       "role": "WR/TE",
+       "status_now": "not on the Injury Wire"
+      }
+     }
+    }
+   },
+   "total": {
+    "ours": 47.5,
+    "market": 43.5,
+    "gap": 4.0,
+    "opened": 42.0,
+    "average": 51.9,
+    "teams": {
+     "Liberty": {
+      "scores_vs_average": 4.3,
+      "allows_vs_average": -5.6,
+      "pace": {
+       "season": 63.0,
+       "last3": 57.7,
+       "games": 13
+      },
+      "last_games": [
+       {
+        "opponent": "Jacksonville State",
+        "scored": 17,
+        "allowed": 20,
+        "total": 37
+       },
+       {
+        "opponent": "Missouri State",
+        "scored": 52,
+        "allowed": 29,
+        "total": 81
+       },
+       {
+        "opponent": "Western Kentucky",
+        "scored": 45,
+        "allowed": 14,
+        "total": 59
+       }
+      ]
+     },
+     "New Mexico": {
+      "scores_vs_average": 3.5,
+      "allows_vs_average": -6.5,
+      "pace": {
+       "season": 64.7,
+       "last3": 70.3,
+       "games": 13
+      },
+      "last_games": [
+       {
+        "opponent": "North Dakota State",
+        "scored": 30,
+        "allowed": 27,
+        "total": 57
+       },
+       {
+        "opponent": "Air Force",
+        "scored": 42,
+        "allowed": 19,
+        "total": 61
+       },
+       {
+        "opponent": "Wyoming",
+        "scored": 24,
+        "allowed": 17,
+        "total": 41
+       }
+      ]
+     }
+    },
+    "roof": null,
+    "backup": [],
+    "gap_flag": true
+   },
+   "pinnacle": {
+    "first": {
+     "spread_home": 3.0,
+     "total": 42.0,
+     "seen": "2026-12-07T10:17:40-05:00"
+    },
+    "now": {
+     "spread_home": 3.0,
+     "total": 44.0,
+     "as_of": "2026-12-19T10:38:10-05:00"
+    },
+    "spread_move": 0.0,
+    "gap_vs_pinnacle_now": 4.4,
+    "total_move": 2.0,
+    "changes": [
+     {
+      "between": [
+       "2026-12-15T10:17:58-05:00",
+       "2026-12-15T16:17:40-05:00"
+      ],
+      "total": [
+       42.0,
+       44.0
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "gid": "401874415",
+   "home": "Tulane",
+   "away": "Wyoming",
+   "home_name": "Tulane",
+   "away_name": "Wyoming",
+   "weather": {
+    "temp": 31.0,
+    "wind": 6.9046766881412545,
+    "gust": 9.20623558418834,
+    "wet": 0
+   },
+   "kick": "2026-12-24T14:30:00-05:00",
+   "ours": -3.7,
+   "market": -2.5,
+   "opened": -3.0,
+   "gap": -1.2,
+   "gap_flag": false,
+   "we_like": "Wyoming",
+   "ours_text": "Wyoming −3.5",
+   "market_text": "Wyoming −2.5",
+   "unit": "pts",
+   "sources": {
+    "AlphaPoint model": -4.0
+   },
+   "injury_wire": {
+    "Tulane": [],
+    "Wyoming": [
+     "Quarterback Tyler Hughes, who missed the last three regular-season games with a forearm fracture, is on track to return for the New Mexico Bowl."
+    ]
+   },
+   "history": {
+    "Tulane": {
+     "n": 2,
+     "higher": 0,
+     "lower": 2,
+     "avg": -3.0,
+     "last": -4.2,
+     "swing": 3.0
+    },
+    "Wyoming": {
+     "n": 2,
+     "higher": 0,
+     "lower": 2,
+     "avg": -2.2,
+     "last": -2.0,
+     "swing": 3.2
+    }
+   },
+   "recent_games": {
+    "Tulane": {
+     "games": [
+      {
+       "week": 13,
+       "date": "2026-11-28",
+       "opponent": "South Florida",
+       "result": "L 24-34",
+       "qb": "Trace Johnson",
+       "rating_change": 0.8,
+       "where": "away"
+      },
+      {
+       "week": 12,
+       "date": "2026-11-21",
+       "opponent": "North Texas",
+       "result": "W 28-24",
+       "qb": "Trace Johnson",
+       "where": "home",
+       "missing": [
+        "Anthony Brown",
+        "Kevin Adams"
+       ]
+      },
+      {
+       "week": 11,
+       "date": "2026-11-14",
+       "opponent": "Rice",
+       "result": "W 20-17",
+       "qb": "Trace Johnson",
+       "where": "away",
+       "missing": [
+        "Johnnie Daniels"
+       ]
+      }
+     ],
+     "missing_now": {
+      "Anthony Brown": {
+       "role": "WR/TE",
+       "status_now": "not on the Injury Wire"
+      },
+      "Kevin Adams": {
+       "role": "Defense",
+       "status_now": "not on the Injury Wire"
+      },
+      "Johnnie Daniels": {
+       "role": "RB",
+       "status_now": "not on the Injury Wire"
+      }
+     }
+    },
+    "Wyoming": {
+     "games": [
+      {
+       "week": 13,
+       "date": "2026-11-28",
+       "opponent": "UConn",
+       "result": "L 10-17",
+       "qb": "Landon Sims",
+       "rating_change": -1.8,
+       "where": "home",
+       "missing": [
+        "Tyler Hughes"
+       ]
+      },
+      {
+       "week": 12,
+       "date": "2026-11-20",
+       "opponent": "New Mexico",
+       "result": "L 17-24",
+       "qb": "Landon Sims",
+       "where": "home",
+       "missing": [
+        "Tyler Hughes"
+       ]
+      },
+      {
+       "week": 11,
+       "date": "2026-11-14",
+       "opponent": "UTEP",
+       "result": "W 27-15",
+       "qb": "Landon Sims",
+       "where": "away",
+       "missing": [
+        "Tyler Hughes"
+       ]
+      }
+     ],
+     "missing_now": {
+      "Tyler Hughes": {
+       "role": "QB",
+       "status_now": "Quarterback Tyler Hughes, who missed the last three regular-season games with a forearm fracture, is on track to return for the New Mexico Bowl."
+      }
+     }
+    }
+   },
+   "total": {
+    "ours": 41.0,
+    "market": 45.5,
+    "gap": -4.5,
+    "opened": 45.5,
+    "average": 51.9,
+    "teams": {
+     "Wyoming": {
+      "scores_vs_average": -4.9,
+      "allows_vs_average": -3.1,
+      "pace": {
+       "season": 58.2,
+       "last3": 55.7,
+       "games": 12
+      },
+      "last_games": [
+       {
+        "opponent": "UConn",
+        "scored": 10,
+        "allowed": 17,
+        "total": 27
+       },
+       {
+        "opponent": "New Mexico",
+        "scored": 17,
+        "allowed": 24,
+        "total": 41
+       },
+       {
+        "opponent": "UTEP",
+        "scored": 27,
+        "allowed": 15,
+        "total": 42
+       }
+      ]
+     },
+     "Tulane": {
+      "scores_vs_average": -3.0,
+      "allows_vs_average": -0.0,
+      "pace": {
+       "season": 62.2,
+       "last3": 63.3,
+       "games": 12
+      },
+      "last_games": [
+       {
+        "opponent": "South Florida",
+        "scored": 24,
+        "allowed": 34,
+        "total": 58
+       },
+       {
+        "opponent": "North Texas",
+        "scored": 28,
+        "allowed": 24,
+        "total": 52
+       },
+       {
+        "opponent": "Rice",
+        "scored": 20,
+        "allowed": 17,
+        "total": 37
+       }
+      ]
+     }
+    },
+    "roof": "outdoor",
+    "backup": [],
+    "gap_flag": true
+   },
+   "pinnacle": {
+    "first": {
+     "spread_home": 2.5,
+     "total": 45.5,
+     "seen": "2026-12-07T10:17:40-05:00"
+    },
+    "now": {
+     "spread_home": 2.5,
+     "total": 45.5,
+     "as_of": "2026-12-19T10:38:10-05:00"
+    },
+    "spread_move": 0.0,
+    "gap_vs_pinnacle_now": -1.2,
+    "total_move": 0.0,
+    "changes": []
+   }
+  },
+  {
+   "gid": "401874416",
+   "home": "UNLV",
+   "away": "San Diego State",
+   "home_name": "UNLV",
+   "away_name": "San Diego State",
+   "weather": {
+    "temp": 80.0,
+    "wind": 16.110912272329596,
+    "gust": 21.86480951244731,
+    "wet": 10
+   },
+   "kick": "2026-12-24T19:00:00-05:00",
+   "ours": 4.2,
+   "market": 2.0,
+   "opened": 3.0,
+   "gap": 2.2,
+   "gap_flag": false,
+   "we_like": "UNLV",
+   "ours_text": "UNLV −4",
+   "market_text": "UNLV −2",
+   "unit": "pts",
+   "sources": {
+    "AlphaPoint model": 7.0
+   },
+   "injury_wire": {
+    "UNLV": [
+     "Linebacker Elias Rudolph opted out of the Hawaii Bowl and plans to transfer, per coach Dan Mullen."
+    ],
+    "San Diego State": []
+   },
+   "history": {
+    "UNLV": {
+     "n": 2,
+     "higher": 2,
+     "lower": 0,
+     "avg": 1.5,
+     "last": 1.0,
+     "swing": 1.1
+    },
+    "San Diego State": {
+     "n": 3,
+     "higher": 2,
+     "lower": 1,
+     "avg": 1.2,
+     "last": -2.5,
+     "swing": 0.4
+    }
+   },
+   "recent_games": {
+    "UNLV": {
+     "games": [
+      {
+       "week": 13,
+       "date": "2026-11-28",
+       "opponent": "Nevada",
+       "result": "W 34-14",
+       "qb": "Jackson Arnold",
+       "rating_change": -0.2,
+       "where": "home"
+      },
+      {
+       "week": 12,
+       "date": "2026-11-21",
+       "opponent": "San José State",
+       "result": "W 24-22",
+       "qb": "Jackson Arnold",
+       "where": "away"
+      },
+      {
+       "week": 11,
+       "date": "2026-11-14",
+       "opponent": "New Mexico",
+       "result": "W 21-17",
+       "qb": "Jackson Arnold",
+       "where": "away"
+      }
+     ]
+    },
+    "San Diego State": {
+     "games": [
+      {
+       "week": 14,
+       "date": "2026-12-04",
+       "opponent": "Boise State",
+       "result": "L 17-28",
+       "qb": "Stone Saunders",
+       "rating_change": 0.0,
+       "where": "away"
+      },
+      {
+       "week": 13,
+       "date": "2026-11-28",
+       "opponent": "Washington State",
+       "result": "L 14-20",
+       "qb": "Stone Saunders",
+       "rating_change": -1.6,
+       "where": "away",
+       "missing": [
+        "Jaylon Hawkins"
+       ]
+      },
+      {
+       "week": 12,
+       "date": "2026-11-21",
+       "opponent": "Boise State",
+       "result": "W 22-20",
+       "qb": "Stone Saunders",
+       "where": "away"
+      }
+     ],
+     "missing_now": {
+      "Jaylon Hawkins": {
+       "role": "WR/TE",
+       "status_now": "not on the Injury Wire"
+      }
+     }
+    }
+   },
+   "total": {
+    "ours": 50.5,
+    "market": 51.0,
+    "gap": -0.5,
+    "opened": 52.0,
+    "average": 51.9,
+    "teams": {
+     "San Diego State": {
+      "scores_vs_average": -1.7,
+      "allows_vs_average": -0.5,
+      "pace": {
+       "season": 62.5,
+       "last3": 60.0,
+       "games": 13
+      },
+      "last_games": [
+       {
+        "opponent": "Boise State",
+        "scored": 17,
+        "allowed": 28,
+        "total": 45
+       },
+       {
+        "opponent": "Washington State",
+        "scored": 14,
+        "allowed": 20,
+        "total": 34
+       },
+       {
+        "opponent": "Boise State",
+        "scored": 22,
+        "allowed": 20,
+        "total": 42
+       }
+      ]
+     },
+     "UNLV": {
+      "scores_vs_average": 1.6,
+      "allows_vs_average": -1.0,
+      "pace": {
+       "season": 65.1,
+       "last3": 64.0,
+       "games": 12
+      },
+      "last_games": [
+       {
+        "opponent": "Nevada",
+        "scored": 34,
+        "allowed": 14,
+        "total": 48
+       },
+       {
+        "opponent": "San José State",
+        "scored": 24,
+        "allowed": 22,
+        "total": 46
+       },
+       {
+        "opponent": "New Mexico",
+        "scored": 21,
+        "allowed": 17,
+        "total": 38
+       }
+      ]
+     }
+    },
+    "roof": "outdoor",
+    "backup": [],
+    "gap_flag": false
+   },
+   "pinnacle": {
+    "first": {
+     "spread_home": -2.5,
+     "total": 51.5,
+     "seen": "2026-12-07T10:17:40-05:00"
+    },
+    "now": {
+     "spread_home": -2.5,
+     "total": 51.5,
+     "as_of": "2026-12-19T10:38:10-05:00"
+    },
+    "spread_move": 0.0,
+    "gap_vs_pinnacle_now": 1.7,
+    "total_move": 0.0,
+    "changes": []
+   }
+  },
+  {
+   "gid": "401874417",
+   "home": "Northwestern",
+   "away": "Virginia",
+   "home_name": "Northwestern",
+   "away_name": "Virginia",
+   "weather": {
+    "temp": 43.0,
+    "wind": 12.658573928258967,
+    "gust": 20.714030064423763,
+    "wet": 5
+   },
+   "kick": "2026-12-26T12:00:00-05:00",
+   "ours": 9.2,
+   "market": 2.5,
+   "opened": -1.0,
+   "gap": 6.7,
+   "gap_flag": true,
+   "we_like": "Northwestern",
+   "ours_text": "Northwestern −9",
+   "market_text": "Northwestern −2.5",
+   "unit": "pts",
+   "sources": {
+    "AlphaPoint model": 5.0
+   },
+   "injury_wire": {
+    "Northwestern": [],
+    "Virginia": []
+   },
+   "history": {
+    "Northwestern": {
+     "n": 4,
+     "higher": 3,
+     "lower": 0,
+     "avg": 3.1,
+     "last": 3.9,
+     "swing": 2.7
+    },
+    "Virginia": {
+     "n": 3,
+     "higher": 3,
+     "lower": 0,
+     "avg": 2.1,
+     "last": 2.2,
+     "swing": -8.9
+    }
+   },
+   "recent_games": {
+    "Northwestern": {
+     "games": [
+      {
+       "week": 13,
+       "date": "2026-11-28",
+       "opponent": "Illinois",
+       "result": "W 31-17",
+       "qb": "Nicco Marchiol",
+       "rating_change": 0.3,
+       "where": "home",
+       "missing": [
+        "Aidan Chiles",
+        "Robert Fitzgerald"
+       ]
+      },
+      {
+       "week": 12,
+       "date": "2026-11-21",
+       "opponent": "Minnesota",
+       "result": "L 17-20",
+       "qb": "Nicco Marchiol",
+       "where": "away",
+       "missing": [
+        "Aidan Chiles"
+       ]
+      },
+      {
+       "week": 11,
+       "date": "2026-11-14",
+       "opponent": "Ohio State",
+       "result": "L 19-28",
+       "qb": "Nicco Marchiol",
+       "where": "away",
+       "missing": [
+        "Aidan Chiles"
+       ]
+      }
+     ],
+     "missing_now": {
+      "Aidan Chiles": {
+       "role": "QB",
+       "status_now": "not on the Injury Wire"
+      },
+      "Robert Fitzgerald": {
+       "role": "Defense",
+       "status_now": "not on the Injury Wire"
+      }
+     }
+    },
+    "Virginia": {
+     "games": [
+      {
+       "week": 13,
+       "date": "2026-11-28",
+       "opponent": "Virginia Tech",
+       "result": "W 37-13",
+       "qb": "Beau Pribula",
+       "rating_change": 2.9,
+       "where": "away"
+      },
+      {
+       "week": 12,
+       "date": "2026-11-21",
+       "opponent": "North Carolina",
+       "result": "W 41-24",
+       "qb": "Beau Pribula",
+       "where": "home"
+      },
+      {
+       "week": 11,
+       "date": "2026-11-14",
+       "opponent": "California",
+       "result": "W 36-7",
+       "qb": "Beau Pribula",
+       "where": "home"
+      }
+     ]
+    }
+   },
+   "total": {
+    "ours": 45.5,
+    "market": 43.0,
+    "gap": 2.5,
+    "opened": 42.5,
+    "average": 51.9,
+    "teams": {
+     "Virginia": {
+      "scores_vs_average": 0.7,
+      "allows_vs_average": -4.5,
+      "pace": {
+       "season": 66.9,
+       "last3": 65.3,
+       "games": 12
+      },
+      "last_games": [
+       {
+        "opponent": "Virginia Tech",
+        "scored": 37,
+        "allowed": 13,
+        "total": 50
+       },
+       {
+        "opponent": "North Carolina",
+        "scored": 41,
+        "allowed": 24,
+        "total": 65
+       },
+       {
+        "opponent": "California",
+        "scored": 36,
+        "allowed": 7,
+        "total": 43
+       }
+      ]
+     },
+     "Northwestern": {
+      "scores_vs_average": 3.3,
+      "allows_vs_average": -5.8,
+      "pace": {
+       "season": 64.0,
+       "last3": 59.7,
+       "games": 12
+      },
+      "last_games": [
+       {
+        "opponent": "Illinois",
+        "scored": 31,
+        "allowed": 17,
+        "total": 48
+       },
+       {
+        "opponent": "Minnesota",
+        "scored": 17,
+        "allowed": 20,
+        "total": 37
+       },
+       {
+        "opponent": "Ohio State",
+        "scored": 19,
+        "allowed": 28,
+        "total": 47
+       }
+      ]
+     }
+    },
+    "roof": "outdoor",
+    "backup": [],
+    "gap_flag": false
+   },
+   "pinnacle": {
+    "first": {
+     "spread_home": -1.0,
+     "total": 42.5,
+     "seen": "2026-12-07T10:17:40-05:00"
+    },
+    "now": {
+     "spread_home": -2.5,
+     "total": 42.5,
+     "as_of": "2026-12-19T10:38:10-05:00"
+    },
+    "spread_move": 1.5,
+    "toward_us": true,
+    "gap_vs_pinnacle_now": 6.7,
+    "total_move": 0.0,
+    "changes": [
+     {
+      "between": [
+       "2026-12-17T10:18:05-05:00",
+       "2026-12-18T09:33:50-05:00"
+      ],
+      "spread_home": [
+       -1.0,
+       -2.0
+      ]
+     },
+     {
+      "between": [
+       "2026-12-18T13:17:46-05:00",
+       "2026-12-19T10:17:52-05:00"
+      ],
+      "spread_home": [
+       -2.0,
+       -2.5
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}
