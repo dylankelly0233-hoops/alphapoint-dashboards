@@ -1,6 +1,6 @@
 {
  "sport": "cfb",
- "generated": "2026-12-19T13:22:49-05:00",
+ "generated": "2026-12-19T14:22:26-05:00",
  "teams": {
   "San José State": {
    "checked": "2026-11-26T09:42:42-05:00",
@@ -61,7 +61,7 @@
    "watch": []
   },
   "Boise State": {
-   "checked": "2026-12-19T09:33:51-05:00",
+   "checked": "2026-12-19T14:22:26-05:00",
    "watch": [
     {
      "direction": "too_high",
@@ -397,8 +397,25 @@
    ]
   },
   "James Madison": {
-   "checked": "2026-11-25T09:47:48-05:00",
-   "watch": []
+   "checked": "2026-12-19T14:22:26-05:00",
+   "watch": [
+    {
+     "direction": "too_high",
+     "since": "2026-12-17",
+     "text": "Quarterback Camden Coleman is likely to transfer after the bowl, and his role is not set. Wide receiver Michael Scott and linebacker Gannon Weathersby are in the portal, which may weaken James Madison.",
+     "source": "Yahoo Sports",
+     "url": "https://sports.yahoo.com/college-football/articles/james-madison-qb-camden-coleman-164458778.html",
+     "date": "2026-12-17"
+    },
+    {
+     "direction": "too_high",
+     "since": "2026-12-01",
+     "text": "Left tackle DJ Fox is out for the season, which hurts James Madison; running back George Pettaway may return for the bowl.",
+     "source": "Covers",
+     "url": "https://www.covers.com/ncaaf/bowl-game-opt-out-tracker",
+     "date": "2026-12-19"
+    }
+   ]
   },
   "Memphis": {
    "checked": "2026-11-26T09:41:56-05:00",
@@ -812,7 +829,7 @@
    ]
   },
   "Texas": {
-   "checked": "2026-12-19T09:33:51-05:00",
+   "checked": "2026-12-19T14:22:26-05:00",
    "watch": [
     {
      "direction": "too_high",
@@ -1285,23 +1302,23 @@
    ]
   },
   "Pittsburgh": {
-   "checked": "2026-11-26T09:41:56-05:00",
+   "checked": "2026-12-19T14:22:26-05:00",
    "watch": [
     {
      "direction": "too_high",
-     "since": "2026-10-02",
-     "text": "QB Mason Heintschel tore his ACL in the Oct. 2 win at Virginia Tech; Pitt is 1-5 since, and Narduzzi says practice this week decides between Holden Geriner and Corey Dailey.",
-     "source": "Sports Illustrated (Inside the Panthers)",
-     "url": "https://www.si.com/college/pittsburgh/football/which-quarterback-should-pitt-end-season-with",
-     "date": "2026-11-24"
+     "since": "2026-12-17",
+     "text": "Five Pitt players are expected to skip the Fenway Bowl and enter the portal, including center Ryan Carretta and right guard BJ Williams. That weakens the Panthers.",
+     "source": "Yahoo Sports",
+     "url": "https://sports.yahoo.com/college-football/articles/james-madison-qb-camden-coleman-164458778.html",
+     "date": "2026-12-17"
     },
     {
      "direction": "too_high",
-     "since": "2026-11-25",
-     "text": "RB Damon Ferguson Jr. (740 rushing yards, 7th in the ACC) is doubtful for Cal on the ACC availability report.",
-     "source": "California Golden Bears On SI (via Yahoo Sports)",
-     "url": "https://sports.yahoo.com/college-football/articles/cal-pitt-injury-report-pitts-045017028.html",
-     "date": "2026-11-25"
+     "since": "2026-10-02",
+     "text": "Quarterback Mason Heintschel tore his ACL on Oct. 2, and Pitt is 1-5 since; trackers still list Holden Geriner or freshman Corey Dailey as the bowl starter.",
+     "source": "Covers",
+     "url": "https://www.covers.com/ncaaf/bowl-game-opt-out-tracker",
+     "date": "2026-12-19"
     }
    ],
    "verified_numbers": [
@@ -3178,7 +3195,7 @@
    "basis": "reported"
   },
   "401874297": {
-   "checked": "2026-12-19T09:33:51-05:00",
+   "checked": "2026-12-19T14:22:26-05:00",
    "verdict": "partly",
    "basis": "official",
    "why": "Texas has six players out, including running back Hollywood Smothers and left tackle Trevor Goosby, but that does not fully explain why the market makes Texas such a big favorite.",
@@ -3611,6 +3628,49 @@
    ],
    "swings": {
     "Virginia": "Nothing found: the market moved on Virginia without a clear reason, and no Virginia injuries or opt-outs have been reported yet (The Game Haus, Dec. 15)."
+   }
+  },
+  "401874418": {
+   "checked": "2026-12-19T14:22:26-05:00",
+   "verdict": "partly",
+   "basis": "reported",
+   "why": "Pitt will be without five players who are skipping the bowl, which helps explain why the market likes James Madison more than we do. Part of the difference is still unexplained.",
+   "story": "Pittsburgh expects to play without center Ryan Carretta, right guard BJ Williams, defensive ends Jaeden Moore and Isaiah Neal and safety Cruce Brookins, who are skipping the bowl, according to Yahoo Sports. That hurts Pitt, which also lost starting quarterback Mason Heintschel to a torn ACL in October. James Madison quarterback Camden Coleman is likely to transfer after the game, and his role is not set, so watch who starts.",
+   "update": {
+    "text": "Five Pitt players are expected to skip the Fenway Bowl and enter the transfer portal.",
+    "at": "2026-12-19T14:22:26-05:00"
+   },
+   "numbers": {
+    "gap_left": 2.0
+   },
+   "sources": [
+    {
+     "source": "Yahoo Sports",
+     "url": "https://sports.yahoo.com/college-football/articles/james-madison-qb-camden-coleman-164458778.html",
+     "date": "2026-12-17"
+    },
+    {
+     "source": "Covers",
+     "url": "https://www.covers.com/ncaaf/bowl-game-opt-out-tracker",
+     "date": "2026-12-19"
+    }
+   ],
+   "reasons": [
+    {
+     "text": "Five Pitt players are expected to sit out the Fenway Bowl and enter the transfer portal, which weakens the Panthers.",
+     "source": "Yahoo Sports",
+     "url": "https://sports.yahoo.com/college-football/articles/james-madison-qb-camden-coleman-164458778.html",
+     "date": "2026-12-17"
+    },
+    {
+     "text": "James Madison quarterback Camden Coleman is likely to transfer after the bowl and his role is not set; wide receiver Michael Scott is in the portal, which could weaken James Madison.",
+     "source": "Yahoo Sports",
+     "url": "https://sports.yahoo.com/college-football/articles/james-madison-qb-camden-coleman-164458778.html",
+     "date": "2026-12-17"
+    }
+   ],
+   "total": {
+    "why": "Our total leans on James Madison's high-scoring games, and players on both teams are skipping the bowl, so it may be too high. Forecast gusts of about 20 mph at Fenway Park point the same way."
    }
   }
  }
