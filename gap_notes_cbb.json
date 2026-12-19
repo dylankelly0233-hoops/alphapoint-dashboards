@@ -1,6 +1,6 @@
 {
  "sport": "cbb",
- "generated": "2026-12-18T21:22:10-05:00",
+ "generated": "2026-12-18T23:22:52-05:00",
  "teams": {
   "Dayton": {
    "checked": "2026-12-16T03:20:30-05:00",
@@ -475,7 +475,7 @@
    "checked": "2026-12-18T18:23:08-05:00"
   },
   "Marquette": {
-   "checked": "2026-12-18T08:20:45-05:00",
+   "checked": "2026-12-18T23:22:52-05:00",
    "watch": [
     {
      "direction": "too_high",
@@ -616,8 +616,8 @@
    "checked": "2026-12-18T18:23:08-05:00"
   },
   "Xavier": {
-   "watch": [],
-   "checked": "2026-12-05T18:19:57-05:00"
+   "checked": "2026-12-18T23:22:52-05:00",
+   "watch": []
   },
   "George Mason": {
    "watch": [],
@@ -4349,6 +4349,43 @@
     "Purdue": "Nothing found: the market moved on Purdue without a clear reason after its 90-63 win over Tennessee on Dec. 11; no injury or lineup news was found."
    },
    "checked": "2026-12-18T21:22:10-05:00"
+  },
+  "401920573": {
+   "checked": "2026-12-18T23:22:52-05:00",
+   "verdict": "partly",
+   "why": "Marquette guard Colin Porter is ineligible after a court ruling, which makes the Golden Eagles a bit weaker than our line assumes.",
+   "story": "Marquette guard Colin Porter, who averages 6.6 points off the bench, was ruled ineligible after a Kentucky appeals court ended the order that let him play. His camp is seeking to restore eligibility, and no reinstatement was found. That hurts Marquette. Xavier has no confirmed injuries; one outlet mentioned a Xavier guard with a leg injury, but we could not confirm it.",
+   "basis": "reported",
+   "update": {
+    "text": "Marquette guard Colin Porter is ineligible for the Xavier game unless the court acts.",
+    "at": "2026-12-18T23:22:52-05:00"
+   },
+   "numbers": {
+    "injury_pts": {
+     "Marquette": 1.0
+    },
+    "gap_left": 3.0
+   },
+   "sources": [
+    {
+     "source": "Yahoo Sports",
+     "url": "https://sports.yahoo.com/mens-college-basketball/articles/colin-porter-ruled-legally-ineligible-234328302.html",
+     "date": "2026-12-16"
+    }
+   ],
+   "reasons": [
+    {
+     "text": "Porter, a bench guard averaging 6.6 points, can practice but not play; no reinstatement was reported before tip.",
+     "source": "Yahoo Sports",
+     "url": "https://sports.yahoo.com/mens-college-basketball/articles/colin-porter-ruled-legally-ineligible-234328302.html",
+     "date": "2026-12-16"
+    }
+   ],
+   "returning": [],
+   "swings": {},
+   "verified_numbers": [
+    "6.6"
+   ]
   }
  }
 }
