@@ -1,6 +1,6 @@
 {
  "sport": "nba",
- "generated": "2026-12-19T14:22:26-05:00",
+ "generated": "2026-12-19T16:50:20-05:00",
  "teams": {
   "CLE": {
    "checked": "2026-12-18T15:22:27-05:00",
@@ -102,12 +102,12 @@
    "watch": []
   },
   "DEN": {
-   "checked": "2026-12-19T14:22:26-05:00",
+   "checked": "2026-12-19T16:50:20-05:00",
    "tonight": {
     "gid": "20261219_LAL_DEN",
-    "text": "Nuggets forward Trevon Brazile is out (thumb); Rui Hachimura, Kris Dunn and Derrick Jones Jr. are questionable with a trade pending.",
-    "source": "Covers NBA injuries",
-    "url": "https://www.covers.com/sport/basketball/nba/injuries",
+    "text": "Trevon Brazile is out; Derrick Jones Jr. is available.",
+    "source": "ESPN (Dave McMenamin, via injury wire)",
+    "url": "https://www.espn.com/nba/injuries",
     "date": "2026-12-19"
    },
    "watch": []
@@ -124,12 +124,12 @@
    "watch": []
   },
   "LAL": {
-   "checked": "2026-12-19T14:22:26-05:00",
+   "checked": "2026-12-19T16:50:20-05:00",
    "tonight": {
     "gid": "20261219_LAL_DEN",
-    "text": "Lakers guard Matisse Thybulle (knee) and guard Bronny James (illness) are day-to-day; no one else is listed.",
-    "source": "Covers NBA injuries",
-    "url": "https://www.covers.com/sport/basketball/nba/injuries",
+    "text": "Luka Doncic is out (right calf contusion); Matisse Thybulle is questionable; Quentin Grimes is available.",
+    "source": "ESPN (Dave McMenamin, via injury wire)",
+    "url": "https://www.espn.com/nba/injuries",
     "date": "2026-12-19"
    },
    "watch": []
@@ -990,6 +990,38 @@
     "text": "Draymond Green is now questionable; Stephen Curry (elbow) is expected to try to play.",
     "at": "2026-12-18T17:16:20-05:00"
    }
+  },
+  "20261219_LAL_DEN": {
+   "checked": "2026-12-19T16:50:20-05:00",
+   "verdict": "explained",
+   "basis": "reported",
+   "why": "Lakers star Luka Doncic is out with a right calf contusion, which explains why the market favors Denver more than our line does.",
+   "story": "Lakers guard Luka Doncic is out with a right calf contusion, according to ESPN. That hurts Los Angeles. Guard Quentin Grimes is available with a finger splint. Watch the official injury report for Matisse Thybulle, who is questionable.",
+   "update": {
+    "text": "Lakers guard Luka Doncic is ruled out for Saturday's game at Denver.",
+    "at": "2026-12-19T16:50:20-05:00"
+   },
+   "numbers": {
+    "injury_pts": {
+     "Lakers": 2.4
+    },
+    "gap_left": -1.2
+   },
+   "sources": [
+    {
+     "source": "ESPN (Dave McMenamin, via injury wire)",
+     "url": "https://www.espn.com/nba/injuries",
+     "date": "2026-12-19"
+    }
+   ],
+   "reasons": [
+    {
+     "text": "Doncic is out with a right calf contusion; Grimes is available.",
+     "source": "ESPN (Dave McMenamin, via injury wire)",
+     "url": "https://www.espn.com/nba/injuries",
+     "date": "2026-12-19"
+    }
+   ]
   }
  }
 }
