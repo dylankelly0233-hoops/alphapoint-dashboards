@@ -1258,7 +1258,7 @@ h3.fxday { margin: 18px 0 0; font: 700 24px/1.1 var(--display); padding-bottom: 
   .listed .gx > footer { grid-area: 1 / 2 / -1 / 3; } .listed .gx > .gtot { grid-area: 1 / 3 / -1 / 4; } .listed .gx > .gfront { grid-area: 1 / 4 / -1 / 5; } .listed .gx > .gacts { grid-area: 1 / 5 / -1 / 6; flex-direction: column; align-items: flex-start; gap: 0; }
   .nototal .gx > .gfront { grid-area: 1 / 3 / -1 / 4; } .nototal .gx > .gacts { grid-area: 1 / 4 / -1 / 5; }
   .listed .gx > .since { grid-area: 7 / 1 / 8 / -1; }
-  .listed .card.game.gx .k { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .listed .card.game.gx > footer .k, .listed .card.game.gx > .gtot .k { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
   .listed .gx .gfin { margin-top: 2px; } .listed .card.game.gx .gfin .k { position: static; width: auto; height: auto; clip-path: none; font-size: 14px; margin: 0; }
 }
 @media (max-width: 999.98px) {
