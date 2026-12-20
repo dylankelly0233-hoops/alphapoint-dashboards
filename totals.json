@@ -1,7 +1,7 @@
 {
  "sports": {
   "nfl": {
-   "n": 3191,
+   "n": 3239,
    "seasons": [
     2015,
     2016,
@@ -17,18 +17,18 @@
     2026
    ],
    "mae_ours": 10.93,
-   "mae_close": 10.44,
-   "sigma": 13.21,
+   "mae_close": 10.45,
+   "sigma": 13.23,
    "n_open": 3148,
    "share": 0.132,
    "share_se": 0.071,
    "moved_toward": 0.616,
    "n_moved": 2128,
    "mae_open": 10.67,
-   "share_close": -0.2
+   "share_close": -0.187
   },
   "cfb": {
-   "n": 7310,
+   "n": 7424,
    "seasons": [
     2022,
     2023,
@@ -36,33 +36,33 @@
     2025,
     2026
    ],
-   "mae_ours": 13.01,
+   "mae_ours": 13.0,
    "mae_close": 12.61,
    "sigma": 15.84,
-   "n_open": 3669,
-   "share": 0.193,
-   "share_se": 0.062,
-   "moved_toward": 0.568,
-   "n_moved": 2253,
-   "mae_open": 12.8,
-   "share_close": 0.109
+   "n_open": 3783,
+   "share": 0.209,
+   "share_se": 0.061,
+   "moved_toward": 0.572,
+   "n_moved": 2334,
+   "mae_open": 12.79,
+   "share_close": 0.118
   },
   "cbb": {
-   "n": 5831,
+   "n": 7858,
    "seasons": [
     2026,
     2027
    ],
-   "mae_ours": 14.21,
-   "mae_close": 13.7,
-   "sigma": 18.33,
-   "n_open": 5755,
-   "share": 0.216,
-   "share_se": 0.059,
-   "moved_toward": 0.585,
-   "n_moved": 3843,
-   "mae_open": 13.92,
-   "share_close": 0.039
+   "mae_ours": 14.66,
+   "mae_close": 14.14,
+   "sigma": 20.41,
+   "n_open": 7782,
+   "share": 0.181,
+   "share_se": 0.056,
+   "moved_toward": 0.565,
+   "n_moved": 4955,
+   "mae_open": 14.33,
+   "share_close": 0.042
   },
   "epl": {
    "n": 1356,
@@ -86,34 +86,34 @@
    "mae_close": null
   },
   "nba": {
-   "n": 1236,
+   "n": 1393,
    "seasons": [
     2026,
     2027
    ],
-   "mae_ours": 15.02,
-   "mae_close": 14.61,
-   "sigma": 18.44,
-   "n_open": 1236,
-   "share": 0.28,
-   "share_se": 0.116,
-   "moved_toward": 0.605,
-   "n_moved": 865,
-   "mae_open": 14.94,
-   "share_close": -0.014
+   "mae_ours": 14.91,
+   "mae_close": 14.47,
+   "sigma": 18.25,
+   "n_open": 1393,
+   "share": 0.251,
+   "share_se": 0.11,
+   "moved_toward": 0.595,
+   "n_moved": 978,
+   "mae_open": 14.8,
+   "share_close": -0.05
   },
   "nhl": {
-   "n": 1273,
+   "n": 1464,
    "unit": "prob",
-   "share": -0.785,
-   "share_se": 0.286,
+   "share": -0.786,
+   "share_se": 0.267,
    "vs": "closing price",
-   "brier_ours": 0.255,
-   "brier_close": 0.2489,
+   "brier_ours": 0.2551,
+   "brier_close": 0.249,
    "sigma": null,
    "mae_ours": null,
    "mae_close": null
   }
  },
- "updated": "2026-11-24"
+ "updated": "2026-12-20"
 }

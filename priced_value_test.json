@@ -2,68 +2,68 @@
  "results": {
   "nfl spreads": {
    "open": {
-    "picked": 250,
-    "decided": 248,
-    "win_rate": 0.569,
-    "lo": 0.506,
-    "hi": 0.629,
+    "picked": 248,
+    "decided": 246,
+    "win_rate": 0.573,
+    "lo": 0.511,
+    "hi": 0.633,
     "expected": 0.534,
-    "roi_at_110": 0.085,
+    "roi_at_110": 0.094,
     "pushes": 2
    },
    "close": {
     "picked": 186,
-    "decided": 182,
-    "win_rate": 0.511,
-    "lo": 0.439,
-    "hi": 0.583,
+    "decided": 183,
+    "win_rate": 0.514,
+    "lo": 0.442,
+    "hi": 0.585,
     "expected": 0.528,
-    "roi_at_110": -0.024,
-    "pushes": 4
+    "roi_at_110": -0.019,
+    "pushes": 3
    }
   },
   "cbb spreads": {
    "open": {
-    "picked": 1966,
-    "decided": 1941,
-    "win_rate": 0.496,
-    "lo": 0.474,
-    "hi": 0.518,
-    "expected": 0.532,
-    "roi_at_110": -0.053,
-    "pushes": 25
+    "picked": 2939,
+    "decided": 2908,
+    "win_rate": 0.48,
+    "lo": 0.462,
+    "hi": 0.498,
+    "expected": 0.535,
+    "roi_at_110": -0.084,
+    "pushes": 31
    },
    "close": {
-    "picked": 1989,
-    "decided": 1950,
-    "win_rate": 0.487,
-    "lo": 0.465,
-    "hi": 0.509,
-    "expected": 0.532,
-    "roi_at_110": -0.071,
-    "pushes": 39
+    "picked": 2965,
+    "decided": 2918,
+    "win_rate": 0.479,
+    "lo": 0.461,
+    "hi": 0.497,
+    "expected": 0.534,
+    "roi_at_110": -0.086,
+    "pushes": 47
    }
   },
   "cbb_p4 spreads": {
    "open": {
-    "picked": 298,
-    "decided": 291,
-    "win_rate": 0.498,
-    "lo": 0.441,
-    "hi": 0.555,
-    "expected": 0.528,
-    "roi_at_110": -0.049,
+    "picked": 568,
+    "decided": 561,
+    "win_rate": 0.499,
+    "lo": 0.458,
+    "hi": 0.54,
+    "expected": 0.533,
+    "roi_at_110": -0.047,
     "pushes": 7
    },
    "close": {
-    "picked": 327,
-    "decided": 317,
-    "win_rate": 0.457,
-    "lo": 0.403,
-    "hi": 0.512,
-    "expected": 0.527,
-    "roi_at_110": -0.127,
-    "pushes": 10
+    "picked": 589,
+    "decided": 578,
+    "win_rate": 0.474,
+    "lo": 0.434,
+    "hi": 0.515,
+    "expected": 0.531,
+    "roi_at_110": -0.095,
+    "pushes": 11
    }
   },
   "nfl totals": {
@@ -90,93 +90,93 @@
   },
   "cfb totals": {
    "open": {
-    "picked": 385,
-    "decided": 383,
-    "win_rate": 0.512,
-    "lo": 0.462,
-    "hi": 0.561,
+    "picked": 399,
+    "decided": 397,
+    "win_rate": 0.519,
+    "lo": 0.47,
+    "hi": 0.568,
     "expected": 0.532,
-    "roi_at_110": -0.023,
+    "roi_at_110": -0.009,
     "pushes": 2
    },
    "close": {
-    "picked": 437,
-    "decided": 436,
-    "win_rate": 0.482,
-    "lo": 0.435,
-    "hi": 0.529,
+    "picked": 456,
+    "decided": 455,
+    "win_rate": 0.492,
+    "lo": 0.447,
+    "hi": 0.538,
     "expected": 0.531,
-    "roi_at_110": -0.08,
+    "roi_at_110": -0.06,
     "pushes": 1
    }
   },
   "cbb totals": {
    "open": {
-    "picked": 455,
-    "decided": 455,
-    "win_rate": 0.525,
+    "picked": 1087,
+    "decided": 1083,
+    "win_rate": 0.509,
     "lo": 0.479,
-    "hi": 0.571,
-    "expected": 0.534,
-    "roi_at_110": 0.003,
-    "pushes": 0
+    "hi": 0.538,
+    "expected": 0.535,
+    "roi_at_110": -0.029,
+    "pushes": 4
    },
    "close": {
-    "picked": 493,
-    "decided": 493,
-    "win_rate": 0.483,
-    "lo": 0.439,
-    "hi": 0.527,
-    "expected": 0.534,
-    "roi_at_110": -0.078,
-    "pushes": 0
+    "picked": 1225,
+    "decided": 1218,
+    "win_rate": 0.501,
+    "lo": 0.473,
+    "hi": 0.529,
+    "expected": 0.535,
+    "roi_at_110": -0.044,
+    "pushes": 7
    }
   },
   "cbb_p4 totals": {
    "open": {
-    "picked": 83,
-    "decided": 83,
-    "win_rate": 0.578,
-    "lo": 0.471,
-    "hi": 0.679,
-    "expected": 0.529,
-    "roi_at_110": 0.104,
-    "pushes": 0
+    "picked": 270,
+    "decided": 267,
+    "win_rate": 0.536,
+    "lo": 0.476,
+    "hi": 0.594,
+    "expected": 0.531,
+    "roi_at_110": 0.022,
+    "pushes": 3
    },
    "close": {
-    "picked": 96,
-    "decided": 96,
-    "win_rate": 0.542,
-    "lo": 0.442,
-    "hi": 0.638,
-    "expected": 0.53,
-    "roi_at_110": 0.034,
-    "pushes": 0
+    "picked": 329,
+    "decided": 326,
+    "win_rate": 0.512,
+    "lo": 0.458,
+    "hi": 0.566,
+    "expected": 0.531,
+    "roi_at_110": -0.022,
+    "pushes": 3
    }
   },
   "nba totals": {
    "open": {
-    "picked": 118,
-    "decided": 118,
-    "win_rate": 0.525,
-    "lo": 0.436,
-    "hi": 0.613,
+    "picked": 165,
+    "decided": 165,
+    "win_rate": 0.521,
+    "lo": 0.445,
+    "hi": 0.596,
     "expected": 0.537,
-    "roi_at_110": 0.003,
+    "roi_at_110": -0.005,
     "pushes": 0
    },
    "close": {
-    "picked": 186,
-    "decided": 186,
-    "win_rate": 0.473,
-    "lo": 0.403,
-    "hi": 0.545,
+    "picked": 254,
+    "decided": 254,
+    "win_rate": 0.461,
+    "lo": 0.4,
+    "hi": 0.522,
     "expected": 0.536,
-    "roi_at_110": -0.097,
+    "roi_at_110": -0.121,
     "pushes": 0
    }
   }
  },
- "updated": "2026-11-24",
+ "updated": "2026-12-20",
  "min_prior_games": 500
 }
