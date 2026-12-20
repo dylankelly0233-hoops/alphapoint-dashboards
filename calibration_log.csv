@@ -62,3 +62,13 @@ date,sport,setting,old,new,games,why
 2026-12-14,epl,hfa,0.29,0.28,60,market lines imply spread 1.37x and home edge 0.26 over 60 games
 2026-12-14,nfl,value_share,0.05,0.071,44,our logged games show +0.62 ± 0.64 over 44 games; backtest +0.05
 2026-12-14,epl,dc_rho,-0.117,-0.137,,30.2% of 149 matches drawn
+2026-12-20,nfl,scale,1.022,1.019,63,market lines imply spread 1.03x and home edge 1.65 over 63 games
+2026-12-20,nfl,hfa,1.6,1.7,63,market lines imply spread 1.03x and home edge 1.65 over 63 games
+2026-12-20,cfb,scale,0.8,0.806,124,market lines imply spread 0.73x and home edge 2.45 over 124 games
+2026-12-20,cfb,crowd_slope,1.2,1.23,78,market lines imply 1.00 points per doubling of crowd over 78 home games
+2026-12-20,cbb,scale,0.993,0.986,865,market lines imply spread 0.99x and home edge 2.67 over 865 games
+2026-12-20,cbb,hfa,2.8,2.7,865,market lines imply spread 0.99x and home edge 2.67 over 865 games
+2026-12-20,cbb,crowd_slope,0.35,0.33,779,market lines imply 0.21 points per doubling of crowd over 779 home games
+2026-12-20,epl,scale,1.2,1.215,70,market lines imply spread 1.37x and home edge 0.27 over 70 games
+2026-12-20,cfb,value_share,0.387,0.379,89,our logged games show +0.06 ± 0.36 over 89 games; backtest +0.41
+2026-12-20,epl,dc_rho,-0.137,-0.157,,29.7% of 158 matches drawn
