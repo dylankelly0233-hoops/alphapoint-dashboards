@@ -503,34 +503,6 @@ def _reason(timing, main, basis, record, tip=''):
 strict_proof = sy.strict_proof                                  # shared with the game cards (systems.flv_items)
 
 
-FEAT_POINTS = {'marquee': 2, 'competitive': 1, 'tv': 1, 'story': 1, 'proven': 1}
-FEAT_MIN, FEAT_PER_DAY, FEAT_PER_SPORT = 1, 2, 1   # Dylan, 2026-11-20: 'one or maybe 2 max per day'
-# who gets the day's featured spots first (Dylan, 2026-12-07: NBA and NHL can be featured, but big CBB games come first)
-FEAT_ORDER = ('nfl', 'big college', 'cfb', 'nba', 'cbb', 'nhl')      # big college = a CFB or CBB marquee matchup
-
-
-def _feat_tier(key, marquee):
-    return FEAT_ORDER.index('big college' if marquee and key in ('cfb', 'cbb') else key)
-
-
-CLOSE_LINE = {'nfl': 3.0, 'cfb': 3.0, 'nba': 4.0, 'cbb': 4.0}
-
-
-def _proven_names(s):
-    """Names of the proven strategies on this game (the same strict filter Best spots uses)."""
-    names = []
-    if s.get('hold'):      # same as Best spots: the card says 'On hold', so the home page must not show it as live
-        return names
-    if any(label.startswith('Teaser') for label, _ in s.get('tags') or []) and sy.criteria_ok('teaser'):
-        names.append(sy.NAMES['teaser'])
-    names += [sy.NAMES.get(x.get('key'), 'System') for x in s.get('systems') or [] if not x.get('tracking')]
-    if not s.get('flags'):
-        for x in s.get('priced') or []:
-            if x.get('proof') and strict_proof(x['proof'], f"{s['sport'].lower()}_{x['kind'].lower()}|{x['proof']['slice']}"):
-                names.append(sy.NAMES['priced'])
-    return list(dict.fromkeys(names))
-
-
 FX = {}        # game id -> its featured card's HTML, with its sport's pop-up files named on it (collect_featured)
 
 
@@ -656,96 +628,6 @@ def featured_page():
     return ('<!DOCTYPE html>\n<html lang="en">\n<head>\n<meta charset="utf-8">\n'
             '<meta name="viewport" content="width=device-width, initial-scale=1">\n'
             f'</head>\n<body>\n{page}\n</body>\n</html>')
-
-
-def featured_games(lead=''):
-    """
-    The home page's 2-3 featured games per day (Dylan, 2026-11-20: easier to take in than a long list; 'mostly
-    interesting games', strategies are one ingredient). Each upcoming game scores:
-      marquee matchup (ranked vs ranked, a top-10 team in a close game, or both teams in our top quarter)  2
-      competitive (market spread 3 or less in football, 4 or less in basketball)                             1
-      prime time / national TV                                                                               1
-      (a game must have a marquee matchup or prime time / national TV, and in college a Power 4 / Big East team)
-      a storyline: a Research Assistant rating-watch item on either team, or an unexplained gap             1
-      a proven strategy applies (once)                                                                       1
-      tracking strategies: tiebreaker only
-    Sports go in FEAT_ORDER: NFL, big college games, other college football, the NBA Game of the Day, other college
-    basketball, the NHL Game of the Day. The points decide within each step.
-    It needs FEAT_MIN points; up to FEAT_PER_DAY per day and FEAT_PER_SPORT per sport, ties to the bigger gap from the
-    market, then the earlier start. Lopsided games and games on hold (data not in yet) are skipped.
-    """
-    import gap_research as gr
-    spots = []
-    for sport in BEST_SPORTS:
-        try:
-            with open(os.path.join(HERE, f'spots_{sport}.json'), encoding='utf-8') as f:
-                spots += json.load(f)
-        except (OSError, ValueError):
-            continue
-    for sport in ('nba', 'nhl'):          # Game of the Day only; never read by Best spots
-        try:
-            with open(os.path.join(HERE, f'spots_home_{sport}.json'), encoding='utf-8') as f:
-                spots += json.load(f)
-        except (OSError, ValueError):
-            continue
-    now = datetime.now().astimezone()
-    today = now.date()
-    cands = []
-    for s in spots:
-        f = s.get('feat') or {}
-        dt = datetime.fromisoformat(s['kick'])
-        if dt <= now or s.get('tbd') or (dt.date() - today).days > 1 or 'lopsided' in (s.get('flags') or []) \
-                or f.get('held') or s.get('market_num') is None:
-            continue
-        key = f.get('key') or s['sport'].lower()
-        # a featured game needs a headline reason (marquee matchup or prime time / national TV), and in college at
-        # least one Power 4 team (Big East counts in basketball): a close line, news or a strategy alone doesn't make a
-        # Delaware @ New Mexico State worth featuring (Dylan, 2026-11-20)
-        if not (f.get('marquee') or f.get('tv')) or (key in ('cfb', 'cbb') and not f.get('p4')):
-            continue
-        if not f.get('preview'):     # only games with a write-up in their sport's Featured tab (the home page shortens it)
-            continue
-        chips, score = [], 0.0
-        if f.get('marquee'):
-            score += FEAT_POINTS['marquee']   # scores; the chip shows the TV network instead (Dylan, 2026-11-20)
-        if abs(s['market_num']) <= CLOSE_LINE.get(key, 3.0):
-            score += FEAT_POINTS['competitive']          # still scores; no chip (Dylan, 2026-11-20)
-        if f.get('tv'):
-            score += FEAT_POINTS['tv']; chips.append(('tv', f['tv']))
-        story = []
-        for tk, tn in ((f.get('away_key'), s['away']), (f.get('home_key'), s['home'])):
-            w = gr.team_note(key, s.get('gid'), tk).get('watch') or []
-            if w:
-                story.append((tn, w[0]))
-        if story or gr.verdict(key, s.get('gid')) == 'unexplained':
-            score += FEAT_POINTS['story']       # news still helps a game get featured; no 'News: team' chip (Dylan, 2026-11-30)
-            if gr.verdict(key, s.get('gid')) == 'unexplained':
-                chips.append(('story', 'Unexplained gap with the market'))
-        proven = _proven_names(s)
-        if proven:
-            score += FEAT_POINTS['proven']
-            chips += [('proven', n) for n in proven]
-        tracking = [x for x in s.get('systems') or [] if x.get('tracking')]
-        if score < FEAT_MIN:
-            continue
-        cands.append((score - 100 * _feat_tier(key, f.get('marquee')) + 0.01 * min(len(tracking), 5), s.get('edge') or 0, dt, s, chips))
-    days = {}
-    cands = [c for c in cands if str(c[3].get('gid')) != lead]
-    for c in sorted(cands, key=lambda c: (-c[0], -c[1], c[2])):
-        d = c[2].date()
-        picked = days.setdefault(d, [])
-        if len(picked) < FEAT_PER_DAY and sum(1 for x in picked if x[3]['sport'] == c[3]['sport']) < FEAT_PER_SPORT:
-            picked.append(c)
-    if not days:
-        return ''
-    html = ''
-    for d in sorted(days):
-        nice = d.strftime('%a %b %d').replace(' 0', ' ')
-        cards = ''.join(FX.get(str(c[3].get('gid')), '') for c in sorted(days[d], key=lambda c: c[2]))
-        if cards:
-            html += f'<h3 class="fxday">{"Today" if d == today else "Tomorrow"} · {theme.esc(nice)}</h3><div class="fxgrid">{cards}</div>'
-    return ('<section class="homefx"><div class="feathead"><h2>More featured games</h2><a href="featured.html">All featured games</a></div>'
-            + html + '</section>') if html else ''
 
 
 TOP_ROWS = None
@@ -1356,8 +1238,8 @@ def spots_guide():
 SPORT_LABEL = {'nfl': 'NFL', 'cfb': 'College football', 'cbb': 'College basketball', 'nba': 'NBA', 'nhl': 'NHL', 'epl': 'Premier League'}
 
 
-# The home page (Dylan, 2026-12-20: lead with the games, not with slogans and sport tiles): the biggest game, upcoming
-# marquee games in every league (marquee.py), more featured games, then ratings and injuries from the league pages.
+# The home page (Dylan, 2026-12-20: lead with the games, not with slogans and sport tiles): the biggest game, the featured
+# games in every league, most popular first (marquee.py), then ratings and injuries from the league pages.
 LEAGUES = ('nfl', 'cfb', 'cbb', 'nba', 'nhl')
 _GAMES = None
 
@@ -1401,10 +1283,12 @@ def _line(g, txt):
 
 
 def marquee_list(games):
-    rows, last = '', ''
+    """The home page's one list of big games: featured games in popularity order (Dylan, 2026-12-20: one section, not two)."""
+    rows = ''
     for g in sorted(games, key=lambda g: g['kick']):
         ours, mkt = _line(g, g['ours']), _line(g, g['market'])
-        label = theme.esc(g['league'].upper()) + (f' · {theme.esc(g["tv"])}' if g['tv'] and g['league'] != 'nfl' else '')
+        why = re.search(r'class="fx-reason">(.*?)</span>', FX.get(g['gid'], ''))       # 'Top 25 clash · No. 10 vs No. 16'
+        label = theme.esc(g['league'].upper()) + (f' · {why.group(1).split(" · ")[0]}' if why and why.group(1) else '')
         nums = f'Ours <b>{theme.esc(ours)}</b>' if ours else ''
         rows += (f'<li><a href="{g["href"]}"><span class="d"><b>{_day(g["kick"])}</b>, {_clock(g["kick"])} ET · {label}</span>'
                  f'{_tile(g, 0)}<span class="t">{theme.esc(g["names"][0])}</span><span class="x">{nums}</span>'
@@ -1515,10 +1399,11 @@ def landing(results):
     live = [x for x in LEAGUES if any(g['league'] == x for g in games)]
     show = [x for x in ('nfl', 'cbb', 'cfb', 'nba', 'nhl') if x in live][:2]
     stale = [SPORT_LABEL[p[:-5]] for p in sorted(ACTIVE) if not results.get(p, True)]
-    picks = marquee.pick([g for g in games if g['gid'] != gid], 6)
-    home = (f'<div class="hometop">{lead or "<p>No games today.</p>"}<aside><h2 class="rule">Upcoming marquee games</h2>'
-            f'{marquee_list(picks) if picks else "<p>No games in the next week.</p>"}</aside></div>'
-            f'{featured_games(gid)}'
+    rest = [g for g in games if g['gid'] != gid]
+    picks = marquee.pick([g for g in rest if g['gid'] in FX] or rest, 6)
+    home = (f'<div class="hometop">{lead or "<p>No games today.</p>"}<aside><h2 class="rule">Featured games</h2>'
+            f'{marquee_list(picks) if picks else "<p>No games in the next week.</p>"}'
+            '<a class="morelink" href="featured.html">All featured games</a></aside></div>'
             f'<div class="home3">{"".join(ratings_list(x) for x in show)}{injury_list(games)}</div>'
             '<p class="homenote">We rate every team, set our own line for each game and compare it with the betting market. The '
             'Research Assistant then looks for why they differ. Research and education, not picks. '
