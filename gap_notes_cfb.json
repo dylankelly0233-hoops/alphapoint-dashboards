@@ -1,6 +1,6 @@
 {
  "sport": "cfb",
- "generated": "2026-12-20T01:19:50-05:00",
+ "generated": "2026-12-20T09:32:12-05:00",
  "teams": {
   "San José State": {
    "checked": "2026-11-26T09:42:42-05:00",
@@ -138,7 +138,7 @@
    "verified_numbers": []
   },
   "App State": {
-   "checked": "2026-12-19T09:33:51-05:00",
+   "checked": "2026-12-20T09:32:12-05:00",
    "watch": []
   },
   "Ball State": {
@@ -180,7 +180,7 @@
    ]
   },
   "Middle Tennessee": {
-   "checked": "2026-12-19T09:33:51-05:00",
+   "checked": "2026-12-20T09:32:12-05:00",
    "watch": [
     {
      "direction": "too_high",
@@ -227,7 +227,7 @@
    ]
   },
   "Washington": {
-   "checked": "2026-12-19T09:33:51-05:00",
+   "checked": "2026-12-20T09:32:12-05:00",
    "watch": []
   },
   "San Diego State": {
@@ -633,7 +633,7 @@
    "watch": []
   },
   "Tulane": {
-   "checked": "2026-12-19T09:33:51-05:00",
+   "checked": "2026-12-20T09:32:12-05:00",
    "watch": []
   },
   "South Florida": {
@@ -684,7 +684,7 @@
    ]
   },
   "Wyoming": {
-   "checked": "2026-12-19T09:33:51-05:00",
+   "checked": "2026-12-20T09:32:12-05:00",
    "watch": [
     {
      "direction": "too_low",
@@ -753,7 +753,7 @@
    "watch": []
   },
   "Toledo": {
-   "checked": "2026-12-19T09:33:51-05:00",
+   "checked": "2026-12-20T09:32:12-05:00",
    "watch": [
     {
      "direction": "too_high",
@@ -1081,7 +1081,7 @@
    "watch": []
   },
   "Arizona State": {
-   "checked": "2026-12-19T09:33:51-05:00",
+   "checked": "2026-12-20T09:32:12-05:00",
    "watch": [
     {
      "direction": "too_high",
@@ -1219,7 +1219,7 @@
    ]
   },
   "Stanford": {
-   "checked": "2026-12-19T09:33:51-05:00",
+   "checked": "2026-12-20T09:32:12-05:00",
    "watch": [
     {
      "direction": "unclear",
@@ -1372,7 +1372,7 @@
    "watch": []
   },
   "Georgia Southern": {
-   "checked": "2026-12-19T09:33:51-05:00",
+   "checked": "2026-12-20T09:32:12-05:00",
    "watch": [
     {
      "direction": "too_high",
@@ -1555,7 +1555,7 @@
    ]
   },
   "Oregon State": {
-   "checked": "2026-12-19T09:33:51-05:00",
+   "checked": "2026-12-20T09:32:12-05:00",
    "watch": [
     {
      "direction": "unclear",
@@ -3278,14 +3278,14 @@
    }
   },
   "401874407": {
-   "checked": "2026-12-19T09:33:51-05:00",
+   "checked": "2026-12-20T09:32:12-05:00",
    "verdict": "partly",
    "basis": "reported",
    "why": "Middle Tennessee's starting quarterback Roman Gagliano is skipping the bowl for the transfer portal, which hurts the Blue Raiders. Part of the difference is still unexplained.",
-   "story": "Middle Tennessee quarterback Roman Gagliano is entering the transfer portal and will not play in the Myrtle Beach Bowl, according to a Dec. 14 report. That hurts the Blue Raiders. App State has reports of players missing, but trackers disagree on who sits. Watch for confirmed opt-outs closer to kickoff.",
+   "story": "Middle Tennessee quarterback Roman Gagliano is skipping the Myrtle Beach Bowl for the transfer portal, which hurts the Blue Raiders. Coach Derek Mason has not named a starter; the depth chart lists freshman Rocco Williams or graduate student Peter Costelli. No injury or opt-out news is reported for App State. Check final availability before kickoff.",
    "update": {
-    "text": "Middle Tennessee quarterback Roman Gagliano is skipping the bowl for the transfer portal.",
-    "at": "2026-12-14T17:20:15-05:00"
+    "text": "Middle Tennessee has not named a starter; depth chart lists Rocco Williams or Peter Costelli.",
+    "at": "2026-12-20T09:32:12-05:00"
    },
    "numbers": {
     "gap_left": 2.0
@@ -3295,6 +3295,11 @@
      "source": "Rutherford Source",
      "url": "https://rutherfordsource.com/roman-gagliano-enters-transfer-portal-before-myrtle-beach-bowl/",
      "date": "2026-12-14"
+    },
+    {
+     "source": "MTSU Sidelines",
+     "url": "https://mtsusidelines.com/2026/12/18/mtsu-football-vs-app-state-3-things-to-know-before-the-myrtle-beach-bowl/",
+     "date": "2026-12-18"
     }
    ],
    "reasons": [
@@ -3381,10 +3386,10 @@
    }
   },
   "401874410": {
-   "checked": "2026-12-19T09:33:51-05:00",
+   "checked": "2026-12-20T09:32:12-05:00",
    "verdict": "unexplained",
    "why": "Toledo's starting quarterback John Alan Richter is out and its offensive coordinator is leaving, which hurts the Rockets. That does not explain why the market is lower on Georgia Southern than our line.",
-   "story": "Toledo's starting quarterback John Alan Richter will miss the Cure Bowl and enter the transfer portal, and offensive coordinator Cris Reisert is leaving for Georgia Tech, which hurts Toledo. Running back CJ Miller is also questionable. No starter has been named. Georgia Southern receiver Jeremiah Ware's status is the thing to watch.",
+   "story": "Toledo's starting quarterback John Alan Richter will miss the Cure Bowl and enter the transfer portal, and offensive coordinator Cris Reisert is leaving for Georgia Tech, which hurts Toledo. Running back CJ Miller is also questionable. Backups Khamoni Robinson and Walter Moses have thrown only seven passes between them this season, per a game preview. Georgia Southern receiver Jeremiah Ware's status is the thing to watch.",
    "basis": "team",
    "numbers": {
     "gap_left": 0.8
@@ -3482,7 +3487,7 @@
    ]
   },
   "401915245": {
-   "checked": "2026-12-19T09:33:51-05:00",
+   "checked": "2026-12-20T09:32:12-05:00",
    "verdict": "unexplained",
    "basis": "unclear",
    "why": "The news shows no clear reason for the market's number. Oregon State's quarterback could return, and Stanford lost its defensive coordinator.",
@@ -3562,7 +3567,7 @@
    }
   },
   "401874411": {
-   "checked": "2026-12-19T09:33:51-05:00",
+   "checked": "2026-12-20T09:32:12-05:00",
    "story": "Arizona State receiver Omarion Miller is out and offensive coordinator Marcus Arroyo has left, which hurts Arizona State. Washington is missing running backs Quaid Carr and Julian McMahan, and Jedd Fisch does not expect opt-outs. Quarterback Demond Williams is returning next season.",
    "basis": "reported",
    "sources": [
@@ -3579,14 +3584,19 @@
    ]
   },
   "401874415": {
-   "checked": "2026-12-19T09:33:51-05:00",
-   "story": "Wyoming quarterback Tyler Hughes, who missed the last three regular-season games with a forearm fracture, is expected to be available, which would help Wyoming. Trackers disagree on Tulane's injuries and on who from either team is transferring, so check the final reports.",
-   "basis": "unclear",
+   "checked": "2026-12-20T09:32:12-05:00",
+   "story": "Wyoming quarterback Tyler Hughes, who missed the last three regular-season games with a forearm fracture, has returned to practice and is set to start the New Mexico Bowl, which would help Wyoming. Trackers disagree on Tulane's injuries and on who from either team is transferring, so check the final reports.",
+   "basis": "team",
    "sources": [
     {
      "source": "RotoWire",
      "url": "https://www.rotowire.com/cfootball/headlines/tyler-hughes-injury-expected-to-play-in-bowl-game-242562",
      "date": "2026-12-11"
+    },
+    {
+     "source": "Wyoming Athletics",
+     "url": "https://gowyo.com/news/2026/12/16/football-cowboys-set-to-face-tulane-in-2026-isleta-new-mexico-bowl",
+     "date": "2026-12-16"
     }
    ],
    "total": {

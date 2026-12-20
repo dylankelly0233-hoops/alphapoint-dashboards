@@ -1,5 +1,5 @@
-Date: 2026-12-19 09:35
+Date: 2026-12-20 09:45
 Status: pushed
-Week 15 (bowls + CFP first round); inputs built 2026-12-19 09:25 ET. Full run (previous wire was Dec 18).
-Injury Wire: 12 items. Movers: Texas Tech QB Castellanos cleared to play (appeals court denied NCAA stay), Toledo QB Richter out + OC leaving, Oregon State QB Atkinson heading to portal (bowl status unclear).
-Research Assistant: 28 teams checked; 14 gap games researched (5 flagged spread gaps, 3 flagged totals written); coaching_changes.json updated (Arizona State, New Mexico OC, Toledo OC).
+Week 15 (bowls); inputs built 2026-12-20 08:23 ET. Full run (notes were 8+ hours old), focused on the Dec 21-24 bowls.
+Injury Wire: 16 teams. Movers unchanged; updated Middle Tennessee QB (no starter named: Rocco Williams or Peter Costelli), Toledo backups, Wyoming QB Hughes practicing.
+Research Assistant: 32 teams stamped, 16 games; 5 re-checked (MTSU, Toledo, Wash/ASU, Oregon State, Wyoming/Tulane). Arizona State QB (Boley portal) not confirmed from an opened page, so not added.
