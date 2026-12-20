@@ -1,6 +1,6 @@
 {
  "sport": "cfb",
- "generated": "2026-12-19T18:09:04-05:00",
+ "generated": "2026-12-19T20:20:44-05:00",
  "teams": {
   "San José State": {
    "checked": "2026-11-26T09:42:42-05:00",
@@ -553,23 +553,23 @@
    ]
   },
   "Minnesota": {
-   "checked": "2026-11-26T09:41:56-05:00",
+   "checked": "2026-12-19T20:20:44-05:00",
    "watch": [
+    {
+     "direction": "too_high",
+     "since": "2026-11-30",
+     "text": "Minnesota quarterback Drake Lindsey is in the transfer portal and will not play in the Cactus Bowl; senior Max Shikenjanski, with eight career pass attempts, will likely start.",
+     "source": "Yahoo Sports (Action Network)",
+     "url": "https://sports.yahoo.com/college-football/articles/2026-college-football-bowl-news-170047705.html",
+     "date": "2026-12-18"
+    },
     {
      "direction": "unclear",
      "since": "2026-11-15",
-     "text": "Minnesota fired OC/QB coach Greg Harbaugh after the Penn State loss; Fleck hasn't named the play caller, and the Gophers beat Northwestern 20-17 in the first game since.",
-     "source": "Yahoo Sports (Pioneer Press)",
-     "url": "https://sports.yahoo.com/articles/gophers-seek-offensive-jolt-play-181200368.html",
-     "date": "2026-11-20"
-    },
-    {
-     "direction": "too_high",
-     "since": "2026-11-07",
-     "text": "DTs Theorin Randle, Riley Sunram and Jaylin Hicks (season, since the UCLA game) are all out again on the Nov. 24 availability report; starting C Ashton Beers is out for the year.",
-     "source": "Milwaukee Journal Sentinel",
-     "url": "https://sports.yahoo.com/college-football/articles/look-availability-report-wisconsin-vs-030620547.html",
-     "date": "2026-11-25"
+     "text": "Minnesota fired offensive coordinator Greg Harbaugh in mid-November; tight ends coach Eric Koehler called plays for the last two games.",
+     "source": "Yahoo Sports (Action Network)",
+     "url": "https://sports.yahoo.com/college-football/articles/2026-college-football-bowl-news-170047705.html",
+     "date": "2026-12-18"
     }
    ]
   },
@@ -617,15 +617,15 @@
    ]
   },
   "UCF": {
-   "checked": "2026-12-05T01:21:08-05:00",
+   "checked": "2026-12-19T20:20:44-05:00",
    "watch": [
     {
-     "direction": "too_low",
-     "since": "2026-09-19",
-     "text": "QB Alonza Barnett III was out with a hamstring injury in September and October and has played since Oct. 30; ratings still carry the games without him.",
-     "source": "Yahoo Sports",
-     "url": "https://sports.yahoo.com/fantasy/article/week-13-college-fantasy-football-waiver-wire-pickups-brandon-smith-josh-derry-among-top-adds-for-title-matchups-200218133.html",
-     "date": "2026-11-22"
+     "direction": "too_high",
+     "since": "2026-12-07",
+     "text": "UCF cornerback Antione Jackson (first-team All-Big 12) and defensive end Isaiah Nixon are out for the Cactus Bowl, and quarterback Alonza Barnett III is a possible opt-out; coach Scott Frost has not named a starter.",
+     "source": "Yahoo Sports (Action Network)",
+     "url": "https://sports.yahoo.com/college-football/articles/2026-college-football-bowl-news-170047705.html",
+     "date": "2026-12-18"
     }
    ]
   },
@@ -3769,6 +3769,49 @@
      "date": "2026-12-19"
     }
    ]
+  },
+  "401874422": {
+   "checked": "2026-12-19T20:20:44-05:00",
+   "verdict": "partly",
+   "why": "UCF is missing its top cornerback and a starting end, and Minnesota's starting quarterback has left. Part of the difference is still unexplained.",
+   "story": "UCF cornerback Antione Jackson and defensive end Isaiah Nixon are out, and quarterback Alonza Barnett III is a possible opt-out, which hurts UCF. Minnesota quarterback Drake Lindsey is in the transfer portal and will not play, so a backup starts. That hurts Minnesota.",
+   "basis": "reported",
+   "numbers": {
+    "gap_left": 2.5
+   },
+   "sources": [
+    {
+     "source": "Yahoo Sports (Action Network)",
+     "url": "https://sports.yahoo.com/college-football/articles/2026-college-football-bowl-news-170047705.html",
+     "date": "2026-12-18"
+    },
+    {
+     "source": "Yahoo Sports",
+     "url": "https://sports.yahoo.com/college-football/articles/trip-cactus-bowl-homecoming-sorts-164700860.html",
+     "date": "2026-12-07"
+    }
+   ],
+   "reasons": [
+    {
+     "text": "UCF cornerback Antione Jackson and end Isaiah Nixon are out; Barnett is a possible opt-out and coach Scott Frost has not named a starting quarterback.",
+     "source": "Yahoo Sports (Action Network)",
+     "url": "https://sports.yahoo.com/college-football/articles/2026-college-football-bowl-news-170047705.html",
+     "date": "2026-12-18"
+    },
+    {
+     "text": "Minnesota quarterback Drake Lindsey will not play after entering the portal; senior Max Shikenjanski likely starts.",
+     "source": "Yahoo Sports (Action Network)",
+     "url": "https://sports.yahoo.com/college-football/articles/2026-college-football-bowl-news-170047705.html",
+     "date": "2026-12-18"
+    }
+   ],
+   "returning": [],
+   "swings": {
+    "Minnesota": "Minnesota's starting quarterback Drake Lindsey entered the transfer portal Nov. 30 and will miss the Cactus Bowl, so the market's view of the Gophers changed."
+   },
+   "total": {
+    "why": "Minnesota's starting quarterback is out and UCF has not named a starter, so the passing games differ from the games our total is built on. That likely points to less scoring than we project."
+   }
   }
  }
 }

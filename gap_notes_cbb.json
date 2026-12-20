@@ -1,6 +1,6 @@
 {
  "sport": "cbb",
- "generated": "2026-12-19T19:40:00-05:00",
+ "generated": "2026-12-19T20:20:44-05:00",
  "teams": {
   "Dayton": {
    "checked": "2026-12-19T15:18:24-05:00",
@@ -89,7 +89,7 @@
    "watch": []
   },
   "San Diego State": {
-   "checked": "2026-12-18T18:23:08-05:00",
+   "checked": "2026-12-19T20:20:44-05:00",
    "watch": []
   },
   "Iowa State": {
@@ -225,8 +225,16 @@
    "checked": "2026-12-11T20:20:46-05:00"
   },
   "BYU": {
-   "checked": "2026-12-18T18:23:08-05:00",
+   "checked": "2026-12-19T20:20:44-05:00",
    "watch": [
+    {
+     "direction": "too_high",
+     "since": "2026-12-08",
+     "text": "BYU guard Collin Chandler (19.9 points a game) had wrist surgery and is out 4-6 weeks; he has missed three games, and our rating still includes earlier games with him.",
+     "source": "Covers injury report",
+     "url": "https://www.covers.com/sport/basketball/ncaab/injuries",
+     "date": "2026-12-19"
+    },
     {
      "direction": "too_low",
      "since": "2026-11-19",
@@ -238,7 +246,7 @@
    ]
   },
   "Washington": {
-   "checked": "2026-12-18T18:23:08-05:00",
+   "checked": "2026-12-19T20:20:44-05:00",
    "watch": [
     {
      "direction": "too_high",
@@ -396,7 +404,7 @@
   },
   "Baylor": {
    "watch": [],
-   "checked": "2026-12-18T18:23:08-05:00"
+   "checked": "2026-12-19T20:20:44-05:00"
   },
   "Clemson": {
    "checked": "2026-12-18T18:23:08-05:00",
@@ -4338,7 +4346,7 @@
    }
   },
   "401909756": {
-   "checked": "2026-12-18T18:23:08-05:00",
+   "checked": "2026-12-19T20:20:44-05:00",
    "verdict": "unexplained",
    "why": "Washington has been without guard Wesley Yates III for eight games, which our rating already reflects, so we found nothing new that explains the market's view.",
    "story": "Washington guard Wesley Yates III (calf) has missed eight straight games with no return date, and forward Mamadou Traore is out 4-6 weeks, which hurts Washington. Baylor has no injuries listed.",
@@ -4572,6 +4580,11 @@
    "swings": {
     "Florida Atlantic": "Nothing found: Florida Atlantic lost 72-50 at Loyola Chicago on Dec. 18, and Covers lists no injuries for the Owls."
    }
+  },
+  "401921677": {
+   "checked": "2026-12-19T20:20:44-05:00",
+   "story": "BYU guard Collin Chandler is out 4-6 weeks after wrist surgery, which hurts BYU. Guard Bahr was listed as questionable with an illness on Dec. 14.",
+   "basis": "reported"
   }
  }
 }
