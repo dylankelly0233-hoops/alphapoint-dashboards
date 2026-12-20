@@ -25,6 +25,7 @@ import pandas as pd
 import requests
 
 import dashboard_theme as theme
+import marquee
 import systems as sy
 import perf_page
 
@@ -51,30 +52,27 @@ DASHBOARDS = [
 ACTIVE = {'nfl.html', 'cfb.html', 'cbb.html', 'nba.html', 'nhl.html'}     # NBA + NHL back 2026-12-06 (Dylan), on licensed feeds
 
 LANDING_CSS = """
-.homefx { margin: 0 0 16px; } .feathead { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 4px 16px; margin: 0 0 10px; }
-.feathead h2 { margin: 0; } .feathead a { color: var(--accent); font-weight: 600; }
-.featday { font: 700 12px/1 var(--display); letter-spacing: 1px; text-transform: uppercase; color: var(--muted); margin: 14px 0 8px; }
+.featday { font: 600 13.5px/1.2 var(--body); color: var(--muted); margin: 14px 0 8px; }
 .featgrid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
 .ftext p { margin: 6px 0 0; font-size: 14px; line-height: 1.5; } .ftext .fx-bottom { border-left: 3px solid var(--accent);
            padding-left: 10px; } .flinks { display: flex; gap: 16px; font-size: 13px; font-weight: 600; margin-top: 4px; }
 .flinks a { color: var(--accent); text-decoration: none; } h3.fmatch { margin: 0; }
-.fnums { display: flex; gap: 8px; flex-wrap: wrap; } .fnums span { background: rgba(100, 116, 139, .1); border-radius: 6px;
-         padding: 5px 9px; font-weight: 700; font-size: 13.5px; } .fnums em { display: block; font: 700 9.5px/1.2 var(--display);
-         letter-spacing: .8px; text-transform: uppercase; color: var(--muted); font-style: normal; }
+.fnums { display: flex; gap: 8px; flex-wrap: wrap; } .fnums span { background: rgba(100, 116, 139, .1); border-radius: 3px;
+         padding: 5px 9px; font-weight: 700; font-size: 13.5px; } .fnums em { display: block; font: 600 12.5px/1.2 var(--body); color: var(--muted); font-style: normal; }
 .fknow { margin: 4px 0 0; padding-left: 18px; font-size: 13px; line-height: 1.45; color: var(--ink); } .fknow li { margin: 3px 0; }
 .featcard { display: flex; flex-direction: column; gap: 6px; padding: 12px 14px; text-decoration: none; color: var(--ink);
             border-top: 3px solid var(--accent); }
 .featcard:hover, .featcard:focus-visible { box-shadow: 0 8px 20px rgba(10, 20, 40, .12); outline: none; }
-.fmeta { font-size: 12px; color: var(--muted); } .fsport { font: 700 11px/1 var(--display); letter-spacing: .8px;
+.fmeta { font-size: 12px; color: var(--muted); } .fsport { font: 600 12.5px/1.2 var(--body);
          background: var(--ink); color: var(--bg, #fff); border-radius: 3px; padding: 3px 5px; margin-right: 6px; }
 .fmatch { font: 700 17px/1.2 var(--display); } .fmatch span { color: var(--muted); font-weight: 500; }
 .flines { font-size: 13px; color: var(--muted); } .flines b { color: var(--ink); }
 .fwhy { display: flex; flex-wrap: wrap; gap: 5px; }
-.fchip { font-size: 11.5px; padding: 3px 7px; border-radius: 10px; background: rgba(100, 116, 139, .14); }
+.fchip { font-size: 11.5px; padding: 3px 7px; border-radius: 3px; background: rgba(100, 116, 139, .14); }
 .fchip.marquee { background: rgba(37, 99, 235, .14); } .fchip.proven { background: rgba(15, 118, 110, .16); }
 .fchip.story { background: rgba(180, 83, 9, .14); } .fchip.tv { background: rgba(100, 116, 139, .14); }
 .fgo { font-size: 12.5px; color: var(--accent); font-weight: 600; margin-top: auto; }
-.spotsbtn { display: flex; justify-content: space-between; gap: 12px; margin: 0 0 16px; padding: 13px 16px; border-radius: 10px; background: var(--accent);
+.spotsbtn { display: flex; justify-content: space-between; gap: 12px; margin: 0 0 16px; padding: 13px 16px; border-radius: 3px; background: var(--accent);
             color: #fff; font-weight: 700; text-decoration: none; } .spotsbtn:hover { filter: brightness(1.08); }
 @media (max-width: 760px) { .featgrid { grid-template-columns: 1fr; } }
 
@@ -82,10 +80,10 @@ LANDING_CSS = """
 .tile { display: flex; flex-direction: column; gap: 4px; padding: 14px 16px 12px; text-decoration: none; color: var(--ink);
         border-top: 4px solid var(--accent); transition: transform .15s ease, box-shadow .15s ease; }
 .tile:hover, .tile:focus-visible { transform: translateY(-2px); box-shadow: 0 8px 20px rgba(10, 20, 40, .12); outline: none; }
-.tile .abbr { font: 800 clamp(30px, 5vw, 42px)/.9 var(--display); letter-spacing: 1px; }
-.tile .name { font: 700 15px/1.1 var(--display); text-transform: uppercase; letter-spacing: .6px; }
+.tile .abbr { font: 800 clamp(30px, 5vw, 42px)/.9 var(--display); }
+.tile .name { font: 700 15px/1.1 var(--display); }
 .tile .cov { color: var(--muted); font-size: 13px; }
-.tile .go { margin-top: 6px; font: 700 12px/1 var(--display); letter-spacing: 1.2px; text-transform: uppercase; color: var(--accent); }
+.tile .go { margin-top: 6px; font: 600 13.5px/1.2 var(--body); color: var(--accent); }
 .tile.soon { border-top-color: var(--line); } .tile.soon .abbr { color: var(--muted); }
 .tile .warn { color: var(--neg); font-size: 12px; }
 @media (max-width: 560px) { .tiles { gap: 8px; grid-template-columns: repeat(2, minmax(0, 1fr)); }
@@ -103,48 +101,41 @@ LANDING_CSS = """
 .info { display: grid; gap: 16px; }
 .info section { padding: 18px 20px 6px; }
 .info section > p { margin: 0 0 12px; line-height: 1.55; max-width: 760px; }
-.info h3 { font: 700 20px/1.15 var(--display); letter-spacing: .2px; margin: 0 0 10px; }
+.info h3 { font: 700 20px/1.15 var(--display); margin: 0 0 10px; }
 .info dl { margin: 0; display: grid; grid-template-columns: minmax(120px, 160px) 1fr; gap: 8px 16px; }
-.info dt { font: 700 13px/1.4 var(--display); letter-spacing: .8px; text-transform: uppercase; color: var(--muted); }
+.info dt { font: 600 14px/1.4 var(--body); color: var(--muted); }
 .info dd { margin: 0 0 8px; max-width: 75ch; }
 @media (max-width: 560px) { .info dl { grid-template-columns: 1fr; } .info dd { margin-bottom: 12px; } }
 @media (prefers-reduced-motion: reduce) { .tile { transition: none; } .tile:hover { transform: none; } }
 .spots { padding: 16px 18px 8px; margin-bottom: 18px; }
 .spots-head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 4px 16px; margin-bottom: 6px; }
-.spots-head h2 { margin: 0; font: 700 22px/1.1 var(--display); letter-spacing: .2px; }
+.spots-head h2 { margin: 0; font: 700 22px/1.1 var(--display); }
 .spotlist { list-style: none; margin: 0; padding: 0; }
 .spotlist a { display: grid; grid-template-columns: 84px 44px minmax(0, 1fr) auto; align-items: center; gap: 4px 12px;
-              padding: 10px 6px; border-top: 1px solid var(--line); color: var(--ink); text-decoration: none; border-radius: 6px; }
+              padding: 10px 6px; border-top: 1px solid var(--line); color: var(--ink); text-decoration: none; border-radius: 3px; }
 .spotlist li:first-child a { border-top: 0; }
 .spotlist a:hover, .spotlist a:focus-visible { background: var(--surface-2); outline: none; }
-.spotday { margin: 14px 0 2px; padding: 6px 6px 4px; font: 700 15px/1.2 var(--display); text-transform: uppercase;
-           letter-spacing: .6px; border-bottom: 2px solid var(--line); }
-.spotday span { font: 500 12px/1 var(--body, inherit); text-transform: none; letter-spacing: 0; color: var(--muted); margin-left: 6px; }
+.spotday { margin: 14px 0 2px; padding: 6px 6px 4px; font: 700 15px/1.2 var(--display); border-bottom: 2px solid var(--line); }
+.spotday span { font: 500 12px/1 var(--body, inherit); text-transform: none; color: var(--muted); margin-left: 6px; }
 .spotnone { margin: 10px 6px 0; }
 .spotsec { margin-top: 16px; } .spotsec:first-of-type { margin-top: 6px; }
-.spothead { margin: 0; font: 700 18px/1.2 var(--display); letter-spacing: .2px; }
+.spothead { margin: 0; font: 700 18px/1.2 var(--display); }
 .spothint { margin: 2px 0 4px; font-size: 13px; }
 /* Best spots: every reason = when-to-bet badge + pick + what it is based on + its record */
 .sr { display: block; margin: 3px 0 5px; }
-.tm { display: inline-block; font: 700 10px/1 var(--display); letter-spacing: .6px; text-transform: uppercase; padding: 3px 6px;
-      border-radius: 4px; color: #fff; margin-right: 6px; vertical-align: 1px; }
+.tm { display: inline-block; font: 600 12.5px/1.2 var(--body); padding: 3px 6px;
+      border-radius: 3px; color: #fff; margin-right: 6px; vertical-align: 1px; }
 .tm.early { background: #b45309; } .tm.kick { background: #92400e; } .tm.late { background: #a16207; }   /* amber family: timing */
 .tm.range { background: #9a3412; } .tm.timing { background: #64748b; }
-.whyap { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; margin: 0 0 18px; }
-.whyap div { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; font-size: 14px; line-height: 1.45;
-             color: color-mix(in srgb, var(--ink) 82%, var(--surface)); }   /* theme colors so dark mode is not a white box */
-.whyap b { display: block; color: var(--ink); font-size: 15px; margin-bottom: 3px; }
-@media (max-width: 760px) { .whyap { grid-template-columns: 1fr; gap: 8px; } }
-.newhere { margin: 0 0 14px; font-size: 15px; line-height: 1.45; } .newhere a { font-weight: 700; white-space: nowrap; }
 .syslist li { margin-bottom: 6px; }
-.stratsh { margin: 8px 0 0; font: 700 22px/1.1 var(--display); letter-spacing: .2px; }
+.stratsh { margin: 8px 0 0; font: 700 22px/1.1 var(--display); }
 .stratgrid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 16px; }
 .strat { scroll-margin-top: 12px; } .strat p { margin: 0 0 10px; }
 .stratmeta { display: flex; align-items: center; gap: 8px; font-size: 13px; color: var(--muted); }
 .spotlist .sabout { font-weight: 500; color: var(--muted); }
 @media (max-width: 560px) { .stratgrid { grid-template-columns: 1fr; } }
 .sfilters { display: flex; flex-wrap: wrap; gap: 6px; margin: 6px 0 4px; }
-.schip { border: 1px solid var(--line); background: transparent; color: var(--ink); border-radius: 999px; padding: 6px 11px;
+.schip { border: 1px solid var(--line); background: transparent; color: var(--ink); border-radius: 3px; padding: 6px 11px;
          font: 600 12.5px/1 var(--body); cursor: pointer; }
 .schip[aria-pressed="true"] { background: var(--ink); color: var(--surface); border-color: var(--ink); }
 .schip:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
@@ -156,13 +147,13 @@ LANDING_CSS = """
 .sgroup > summary > span { margin-left: auto; }
 .swatch { margin-top: 18px; } .swatch > summary { color: var(--muted); }
 .spot > summary { list-style: none; cursor: pointer; display: grid; grid-template-columns: 84px 44px minmax(0, 1fr) auto;
-                  align-items: center; gap: 2px 12px; padding: 9px 6px; border-top: 1px solid var(--line); border-radius: 6px; }
+                  align-items: center; gap: 2px 12px; padding: 9px 6px; border-top: 1px solid var(--line); border-radius: 3px; }
 .spotlist li:first-child .spot > summary { border-top: 0; }
 .spot > summary:hover, .spot > summary:focus-visible { background: var(--surface-2); outline: none; }
 .spot[open] > summary { background: var(--surface-2); }
 .spot .sedge { display: flex; flex-direction: column; align-items: flex-end; gap: 4px; }
 .spot .sedge .tm { margin: 0; }
-.sdetail { padding: 6px 8px 10px 140px; background: var(--surface-2); border-radius: 0 0 6px 6px; font-size: 13.5px; }
+.sdetail { padding: 6px 8px 10px 140px; background: var(--surface-2); border-radius: 0 0 3px 3px; font-size: 13.5px; }
 .spotlist .sopen { display: block; padding: 0; border: 0; margin-top: 6px; font-weight: 600; color: var(--accent); text-decoration: none; }
 .spotlist .sopen:hover { background: none; text-decoration: underline; }
 .stime { display: none; }
@@ -178,20 +169,20 @@ LANDING_CSS = """
                             .spot .sedge { grid-column: 2; flex-direction: row; flex-wrap: wrap; align-items: center; gap: 6px; text-align: left; }
                             .spotday { padding-block: 10px 8px; } .spots { padding-inline: 14px; } } .spotsguide dl.plain dt .tm { margin: 0; }
 .whys { display: flex; flex-wrap: wrap; gap: 4px; margin: 2px 0 3px; }
-.why { font: 700 10px/1 var(--display); letter-spacing: .6px; text-transform: uppercase; padding: 3px 6px; border-radius: 4px;
+.why { font: 600 12.5px/1.2 var(--body); padding: 3px 6px; border-radius: 3px;
        background: var(--surface-2); color: var(--muted); border: 1px solid var(--line); }
 /* Priced value: win chance shaded green by how far it clears what −110 needs */
-.sedge .pv { display: inline-block; font-weight: 700; font-size: 15px; color: var(--pos); padding: 2px 6px; border-radius: 6px; }
+.sedge .pv { display: inline-block; font-weight: 700; font-size: 15px; color: var(--pos); padding: 2px 6px; border-radius: 3px; }
 .spotsguide p, .spotsguide li, .spotsguide dd { max-width: 75ch; line-height: 1.5; }
 .spotsguide ul, .spotsguide ol { margin: 4px 0 12px; padding-left: 20px; }
 .spotsguide dl.plain { display: block; margin: 0 0 8px; } .spotsguide dl.plain dt { font-weight: 700; margin-top: 8px; }
 .spotsguide dl.plain dd { margin: 2px 0 0; }
 .sproof { display: block; font-size: 12px; color: var(--muted); margin-top: 2px; }
-.spotsport { margin: 10px 0 0; padding: 4px 6px 2px; font: 700 12px/1.2 var(--display); letter-spacing: 1px; text-transform: uppercase;
+.spotsport { margin: 10px 0 0; padding: 4px 6px 2px; font: 600 13.5px/1.2 var(--body);
              color: var(--muted); }
 .spotsport span { font-weight: 500; margin-left: 4px; }
-.sday { font: 600 13px/1.2 var(--display); letter-spacing: .5px; text-transform: uppercase; color: var(--muted); }
-.ssport { font: 700 11px/1 var(--display); letter-spacing: 1px; text-align: center; padding: 4px 0; border-radius: 4px;
+.sday { font: 600 14px/1.2 var(--body); color: var(--muted); }
+.ssport { font: 600 12.5px/1.2 var(--body); text-align: center; padding: 4px 0; border-radius: 3px;
           background: var(--mast-2); color: var(--mast-ink); }
 .slogo { position: relative; justify-self: center; display: inline-flex; }
 .slogo .logo { width: 34px; height: 34px; background-size: contain; background-repeat: no-repeat; background-position: center; }
@@ -206,18 +197,18 @@ LANDING_CSS = """
                             .sday { grid-column: 1 / -1; } }
 .guide { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: 18px; align-items: start; }
 .guide-intro { grid-column: 1 / -1; padding: 18px 20px; }
-.guide-intro h2 { margin: 0 0 6px; font: 700 24px/1.1 var(--display); letter-spacing: .2px; }
+.guide-intro h2 { margin: 0 0 6px; font: 700 24px/1.1 var(--display); }
 .guide-intro p { margin: 0; max-width: 80ch; color: var(--muted); }
 .steps { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; counter-reset: step; }
 .steps li { position: relative; padding: 14px 16px 12px 58px; counter-increment: step; }
 .steps li::before { content: counter(step); position: absolute; left: 16px; top: 14px; width: 28px; height: 28px; border-radius: 50%;
                     display: grid; place-items: center; background: var(--accent); color: var(--accent-ink); font: 700 15px/1 var(--display); }
-.steps h3 { margin: 2px 0 4px; font: 700 18px/1.2 var(--display); letter-spacing: .2px; }
+.steps h3 { margin: 2px 0 4px; font: 700 18px/1.2 var(--display); }
 .steps p { margin: 0; font-size: 14.5px; line-height: 1.5; }
 .steps .where { display: block; margin-top: 6px; font-size: 12.5px; color: var(--muted); }
 .example { position: sticky; top: 12px; display: grid; gap: 10px; }
-.example .k { display: block; font: 700 11px/1 var(--display); letter-spacing: 1px; text-transform: uppercase; color: var(--muted); }
-.example .label { font: 700 13px/1 var(--display); letter-spacing: 1px; text-transform: uppercase; color: var(--muted); }
+.example .k { display: block; font: 600 12.5px/1.2 var(--body); color: var(--muted); }
+.example .label { font: 600 14px/1.2 var(--body); color: var(--muted); }
 .example .read { padding: 12px 14px; font-size: 14px; line-height: 1.5; }
 .example .read p { margin: 0 0 6px; } .example .read p:last-child { margin: 0; }
 @media (max-width: 860px) { .guide { grid-template-columns: 1fr; } .example { position: static; } }
@@ -274,7 +265,7 @@ def guide():
             "<p><b>Verdict:</b> mixed. A real lean, but the line move and the wind are open questions to run down first.</p>")
     return ('<div class="guide"><section class="card guide-intro"><h2>How to use AlphaPoint</h2>'
             '<p>A research routine for any game, about five minutes. Tap any <b>?</b> on the dashboards for a quick '
-            'definition. On any sport page, <b>How to read a card</b> in the header replays a 30-second walkthrough of one real card.</p></section>'
+            'definition. On any sport page, <b>How to read a game</b> next to the tabs replays a 30-second walkthrough of one real game.</p></section>'
             f'<ol class="steps">{steps}</ol>'
             f'<div class="example"><span class="label">Example game (made-up numbers)</span>{card}'
             f'<section class="card read">{read}</section></div></div>')
@@ -667,7 +658,7 @@ def featured_page():
             f'</head>\n<body>\n{page}\n</body>\n</html>')
 
 
-def featured_games():
+def featured_games(lead=''):
     """
     The home page's 2-3 featured games per day (Dylan, 2026-11-20: easier to take in than a long list; 'mostly
     interesting games', strategies are one ingredient). Each upcoming game scores:
@@ -739,22 +730,22 @@ def featured_games():
             continue
         cands.append((score - 100 * _feat_tier(key, f.get('marquee')) + 0.01 * min(len(tracking), 5), s.get('edge') or 0, dt, s, chips))
     days = {}
+    cands = [c for c in cands if str(c[3].get('gid')) != lead]
     for c in sorted(cands, key=lambda c: (-c[0], -c[1], c[2])):
         d = c[2].date()
         picked = days.setdefault(d, [])
         if len(picked) < FEAT_PER_DAY and sum(1 for x in picked if x[3]['sport'] == c[3]['sport']) < FEAT_PER_SPORT:
             picked.append(c)
     if not days:
-        return ('<section class="homefx"><div class="feathead"><h2>Featured games</h2><a href="featured.html">See all featured games →</a></div>'
-                '<p class="hint">Nothing stands out in the next two days. Every game is on its sport\'s page.</p></section>')
+        return ''
     html = ''
     for d in sorted(days):
         nice = d.strftime('%a %b %d').replace(' 0', ' ')
         cards = ''.join(FX.get(str(c[3].get('gid')), '') for c in sorted(days[d], key=lambda c: c[2]))
         if cards:
             html += f'<h3 class="fxday">{"Today" if d == today else "Tomorrow"} · {theme.esc(nice)}</h3><div class="fxgrid">{cards}</div>'
-    return ('<section class="homefx"><div class="feathead"><h2>Featured games</h2><a href="featured.html">See all featured games →</a></div>'
-            + (html or '<p class="hint">Nothing stands out in the next two days.</p>') + '</section>')
+    return ('<section class="homefx"><div class="feathead"><h2>More featured games</h2><a href="featured.html">All featured games</a></div>'
+            + html + '</section>') if html else ''
 
 
 TOP_ROWS = None
@@ -1365,49 +1356,183 @@ def spots_guide():
 SPORT_LABEL = {'nfl': 'NFL', 'cfb': 'College football', 'cbb': 'College basketball', 'nba': 'NBA', 'nhl': 'NHL', 'epl': 'Premier League'}
 
 
-# Why the site exists (Dylan, 2026-12-13): research and education first; it saves regular bettors the hours of piecing
-# research together from many sites. Home page only, under the sport tiles. Never promise winnings.
-WHY_STRIP = ('<div class="whyap">'
-             '<div><b>Everything in one place</b>Our line, the market, line moves, injuries and matchups on a single '
-             'card, instead of a dozen sites and an hour of digging.</div>'
-             '<div><b>Explained in plain English</b>The Research Assistant tells you why our number and the market '
-             'disagree, and what could be different about this game.</div>'
-             '<div><b>Honest about results</b>Tested strategies with their real records and the break-even mark, and '
-             '&ldquo;too few games to judge&rdquo; where that is true. No locks, no promises.</div></div>')
+# The home page (Dylan, 2026-12-20: lead with the games, not with slogans and sport tiles): the biggest game, upcoming
+# marquee games in every league (marquee.py), more featured games, then ratings and injuries from the league pages.
+LEAGUES = ('nfl', 'cfb', 'cbb', 'nba', 'nhl')
+_GAMES = None
+
+
+def all_games():
+    """Every upcoming game in every published league, read once from the finished pages."""
+    global _GAMES
+    if _GAMES is None:
+        tv = {}
+        for sport in LEAGUES:
+            try:
+                with open(os.path.join(HERE, f'spots_{sport}.json'), encoding='utf-8') as f:
+                    tv.update({str(x.get('gid')): (x.get('feat') or {}).get('tv') for x in json.load(f)})
+            except (OSError, ValueError):
+                continue
+        clash = {gid for gid, card in FX.items() if 'Top 25 clash' in card[:1500]}
+        _GAMES = marquee.load(SITE, [x for x in LEAGUES if f'{x}.html' in ACTIVE], tv, clash)
+    return _GAMES
+
+
+def _tile(g, i, size='sm'):
+    return (f'<span class="logo {size} img tb {g["cls"][i]}" aria-hidden="true"></span>' if g['cls'][i] else
+            theme.logo_img(g['names'][i], None, size))
+
+
+def _clock(t):
+    return t.strftime('%I:%M %p').lstrip('0')
+
+
+def _day(t):
+    n = (t.date() - datetime.now().date()).days
+    return 'Today' if n == 0 else 'Tomorrow' if n == 1 else t.strftime('%a, %b %d').replace(' 0', ' ')
+
+
+def _line(g, txt):
+    """'Vikings −3.5' -> 'MIN −3.5'; '' when no line is up."""
+    for n, a in sorted(zip(g['names'], g['abbr']), key=lambda x: -len(x[0])):
+        if txt.startswith(n + ' '):
+            return a + txt[len(n):]
+    return 'Pick' if txt.upper() in ('PICK', 'PK') else ''
+
+
+def marquee_list(games):
+    rows, last = '', ''
+    for g in sorted(games, key=lambda g: g['kick']):
+        ours, mkt = _line(g, g['ours']), _line(g, g['market'])
+        label = theme.esc(g['league'].upper()) + (f' · {theme.esc(g["tv"])}' if g['tv'] and g['league'] != 'nfl' else '')
+        nums = f'Ours <b>{theme.esc(ours)}</b>' if ours else ''
+        rows += (f'<li><a href="{g["href"]}"><span class="d"><b>{_day(g["kick"])}</b>, {_clock(g["kick"])} ET · {label}</span>'
+                 f'{_tile(g, 0)}<span class="t">{theme.esc(g["names"][0])}</span><span class="x">{nums}</span>'
+                 f'{_tile(g, 1)}<span class="t">{theme.esc(g["names"][1])}</span>'
+                 f'<span class="x">{"Market " + theme.esc(mkt) if mkt else "No line yet"}</span></a></li>')
+    return f'<ul class="plain mq">{rows}</ul>'
+
+
+def lead_game():
+    """(game id, html) of the biggest featured game still to start today or tomorrow; the soonest one if there is none."""
+    now = datetime.now()
+    have = [g for g in all_games() if g['gid'] in FX]
+    soon = [g for g in have if (g['kick'].date() - now.date()).days <= 1] or sorted(have, key=lambda g: g['kick'])[:1]
+    if not soon:
+        return '', ''
+    # tonight's game beats a slightly bigger one tomorrow
+    g = max(soon, key=lambda g: marquee.score(g, now) - 8 * (g['kick'].date() > now.date()))
+    card = FX[g['gid']]
+    with open(os.path.join(SITE, f'{g["league"]}.html'), encoding='utf-8') as f:
+        page = f.read()
+    for cls in g['cls']:           # the team colors, for the band across the top
+        m = re.search(rf'\.{re.escape(cls or "-")}\{{background:(#\w+);color:(#\w+)\}}', page)
+        if m:
+            card = re.sub(rf'<div class="side"(?: style="[^"]*")?>(?=<span class="logo md[^"]* {re.escape(cls)}")',
+                          f'<div class="side" style="--band2:{m.group(1)};--tink:{m.group(2)}">', card, count=1)
+    return g['gid'], f'<div class="lead">{card}</div>'
+
+
+def ratings_list(sport, n=5):
+    with open(os.path.join(SITE, f'{sport}.html'), encoding='utf-8') as f:
+        s = f.read()
+    t = re.search(r'id="power-table".*?</table>', s, re.S)
+    rows = ''
+    for r in re.findall(r'<tr data-group.*?</tr>', t.group(0), re.S)[:n] if t else []:
+        cls = re.search(r'\btb-[\w-]+', r)
+        name = re.search(r'class="tlink"[^>]*>(.*?)</button>', r, re.S)
+        rec = re.search(r'<td class="muted">(\d+-\d+(?:-\d+)?)</td>', r)
+        val = re.search(r'class="chip[^"]*">(.*?)</span>', r)
+        rk = re.search(r'class="rank">(\d+)<', r)
+        if not (name and val and rk):
+            continue
+        rows += (f'<li><span class="n">{rk.group(1)}</span>{f"""<span class="logo sm img tb {cls.group(0)}" aria-hidden="true"></span>""" if cls else ""}'
+                 f'<span>{marquee.text(name.group(1))}</span><span class="rec">{rec.group(1) if rec else ""}</span><b>{val.group(1)}</b></li>')
+    if not rows:
+        return ''
+    title = {'nfl': 'NFL', 'cfb': 'College football', 'cbb': 'College basketball', 'nba': 'NBA', 'nhl': 'NHL'}[sport]
+    return (f'<section><h2 class="rule">{title} ratings</h2><ul class="plain rk5">{rows}</ul>'
+            f'<a class="morelink" href="{sport}.html#power">All {title if title.isupper() else title.lower()} ratings</a></section>')
+
+
+def injury_list(games, n=4):
+    """The top Injury Wire items for teams with a game coming up, one sport at a time so no league fills the list."""
+    playing = {c for g in games for c in g['cls']}
+    by = []
+    for sport in LEAGUES:
+        path = os.path.join(SITE, f'{sport}.html')
+        if not os.path.exists(path):
+            continue
+        with open(path, encoding='utf-8') as f:
+            m = re.search(r'class="card wirecard">.*?<ul class="wlist">(.*?)</ul>', f.read(), re.S)
+        items = []
+        for li in re.findall(r'<li class="wi">.*?</li>', m.group(1), re.S) if m else []:
+            cls, team, txt = re.search(r'\btb-[\w-]+', li), re.search(r'</span><b>(.*?)</b>', li, re.S), re.search(r'<p>(.*?)</p>', li, re.S)
+            if cls and team and txt and cls.group(0) in playing and 'class="wtag ret"' not in li:
+                items.append(f'<li><b><span class="logo sm img tb {cls.group(0)}" aria-hidden="true"></span>{team.group(1)}</b>'
+                             f'{theme.esc(theme.short_text(marquee.text(txt.group(1)), 18))}</li>')
+        by.append(items)
+    out = [x[i] for i in range(n) for x in by if len(x) > i][:n]
+    return (f'<section><h2 class="rule">Key injuries</h2><ul class="plain inj3">{"".join(out)}</ul></section>') if out else ''
+
+
+def add_strips():
+    """The strip of games under the header: a sport page shows its own next games, every other page the biggest ones."""
+    now = datetime.now()
+    games = all_games()
+    for page in [p for p in sorted(ACTIVE)] + ['index.html', 'featured.html']:
+        path = os.path.join(SITE, page)
+        if not os.path.exists(path):
+            continue
+        with open(path, encoding='utf-8') as f:
+            s = f.read()
+        own = [g for g in games if f'{g["league"]}.html' == page]
+        if page in ACTIVE:
+            show = sorted(own, key=lambda g: g['kick'])
+            show = show[:16] if page != 'cbb.html' else sorted(marquee.pick([g for g in own], 16, 2, now), key=lambda g: g['kick'])
+            label = (theme.esc(page[:-5].upper()), 'Next games')
+        else:
+            show = sorted(marquee.pick(games, 14, 2, now), key=lambda g: g['kick'])
+            label = ('Next up', 'All sports')
+        row = lambda g, i, word, v: f'<span class="r">{_tile(g, i)}<em>{word}</em><b>{theme.esc(v) or "—"}</b></span>'
+        items = ''.join(f'<a href="{g["href"]}"><small>{g["kick"].strftime("%a")} {_clock(g["kick"])}{"" if page in ACTIVE else " · " + g["league"].upper()}</small>'
+                        f'{row(g, 0, "Ours", _line(g, g["ours"]))}{row(g, 1, "Market", _line(g, g["market"]))}</a>' for g in show)
+        strip = (f'<div class="strip"><div class="wrap"><div class="snext">{label[0]}<small>{label[1]}</small></div>{items}</div></div>'
+                 if items else '<div class="strip" hidden></div>')
+        s = re.sub(r'<div class="strip".*?(?=<i class="stripend")', lambda m: strip, s, count=1, flags=re.S)
+        if page not in ACTIVE:         # badges for teams that only appear in the strip or the home page lists
+            s = s.replace('</style>', fx_css(s) + '</style>', 1)
+        with open(path, 'w', encoding='utf-8') as f:
+            f.write(s)
 
 
 def landing(results):
-    tiles = ''
-    for page, _, _, abbr, name, coverage in sorted(DASHBOARDS, key=lambda d: d[0] not in ACTIVE):
-        if page not in ACTIVE:
-            tiles += (f'<a class="card tile soon" href="{page}"><span class="abbr">{abbr}</span><span class="name">'
-                      f'{theme.esc(name)}</span><span class="cov">Coming soon</span></a>')
-            continue
-        warn = '' if results.get(page, True) else '<span class="warn">Last refresh failed — showing the previous version</span>'
-        tiles += (f'<a class="card tile" href="{page}"><span class="abbr">{abbr}</span><span class="name">{theme.esc(name)}</span>'
-                  f'<span class="cov">{theme.esc(coverage)}</span>{warn}<span class="go">Open →</span></a>')
     updated = datetime.now().strftime('%b %d, %I:%M %p').replace(' 0', ' ')
     spots_html = best_spots()
     n_proven = spots_html.count('<li data-sport')
-    home = ('<p class="newhere"><b>New here?</b> We rate every team, set our own line for each game and compare it with the '
-            'betting market. The Research Assistant then looks for why they differ. '
-            '<a href="index.html#guide" onclick="var t=document.querySelector(&#39;[data-page=guide]&#39;);if(t){t.click();scrollTo(0,0);return false}">'
-            'How it works →</a></p>'
-            f'<div class="tiles">{tiles}</div>{WHY_STRIP}{featured_games()}'
-            f'<a class="spotsbtn" href="#spots" onclick="showTab(&#39;spots&#39;); window.scrollTo(0, 0); return false"><span>Best spots: '
-            f'{"nothing right now" if not n_proven else "1 game" if n_proven == 1 else f"{n_proven} games"}</span><span>See why →</span></a>'
-            f'<p class="hint updated">Updated {updated} ET · updates every hour, 7 AM to 1 AM</p>')
+    games = all_games()
+    gid, lead = lead_game()
+    live = [x for x in LEAGUES if any(g['league'] == x for g in games)]
+    show = [x for x in ('nfl', 'cbb', 'cfb', 'nba', 'nhl') if x in live][:2]
+    stale = [SPORT_LABEL[p[:-5]] for p in sorted(ACTIVE) if not results.get(p, True)]
+    picks = marquee.pick([g for g in games if g['gid'] != gid], 6)
+    home = (f'<div class="hometop">{lead or "<p>No games today.</p>"}<aside><h2 class="rule">Upcoming marquee games</h2>'
+            f'{marquee_list(picks) if picks else "<p>No games in the next week.</p>"}</aside></div>'
+            f'{featured_games(gid)}'
+            f'<div class="home3">{"".join(ratings_list(x) for x in show)}{injury_list(games)}</div>'
+            '<p class="homenote">We rate every team, set our own line for each game and compare it with the betting market. The '
+            'Research Assistant then looks for why they differ. Research and education, not picks. '
+            '<a href="index.html#guide" onclick="if(showTab(&#39;guide&#39;)){scrollTo(0,0);return false}">How it works</a></p>'
+            + (f'<p class="hint">Showing the last good update for: {theme.esc(", ".join(stale))}.</p>' if stale else ''))
     info = '<div class="info">' + ''.join(
         f'<section class="card"><h3>{theme.esc(title)}</h3><dl>'
         + ''.join(f'<dt>{theme.esc(k)}</dt><dd>{theme.esc(v)}</dd>' for k, v in rows) + '</dl></section>'
         for title, rows in INFO) + '</div>'
     page = theme.render_page(title='AlphaPoint Sports', league='Home', headline='Sharper research, every game',
-                             subtitle='Power ratings, value metrics and market data for the NFL, NBA, NHL, college football '
-                                      'and college basketball, with more sports coming soon. Research, not picks.',
                              meta_items=[('Updated', updated)],
-                             tabs=[('home', 'Dashboards', home),
+                             tabs=[('home', 'Home', home),
                                    # its own tab since 2026-12-07 (Dylan); .allspots is what free_copy.py locks
-                                   ('spots', 'Best spots', f'<div class="allspots">{spots_html}</div>'),
+                                   ('spots', f'Best spots ({n_proven})' if n_proven else 'Best spots', f'<div class="allspots">{spots_html}</div>'),
                                    ('spotsguide', 'Strategies', spots_guide()),
                                    # Model performance is private since 2026-11-23 (Dylan: 'track it here, not publicly'):
                                    # performance.json still feeds the daily digest and weekly email; perf_tab() is kept
@@ -1730,6 +1855,10 @@ def main():
             continue
         with open(os.path.join(SITE, page), 'w', encoding='utf-8') as f:
             f.write(html)
+    try:
+        add_strips()
+    except Exception as e:                          # cosmetic: never block publishing
+        print(f'  ! game strip: {e}')
     if TOP_ROWS is not None:        # private Top Plays: encrypted log only, never a page on this site (top_plays.py)
         try:
             import top_plays
