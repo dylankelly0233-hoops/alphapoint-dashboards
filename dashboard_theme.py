@@ -2059,7 +2059,8 @@ document.querySelectorAll('table.sortable').forEach(t => {
   document.addEventListener('keydown', e => { if (e.key === 'Escape' && pop && pop.isConnected) end(); });
   let seen = true;
   try { seen = !!localStorage.getItem(SEEN); } catch (e) {}
-  if (!seen) start();
+  // not on the home page (Dylan, 2026-12-20: it scrolled past the header), nor over a game someone followed a link to
+  if (!seen && !document.querySelector('.pagehead.home') && location.hash.indexOf('~g-') < 0) start();
 })();
 """
 
