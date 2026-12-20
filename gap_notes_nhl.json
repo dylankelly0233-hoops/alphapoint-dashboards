@@ -1,6 +1,6 @@
 {
  "sport": "nhl",
- "generated": "2026-12-20T14:22:28-05:00",
+ "generated": "2026-12-20T15:14:03-05:00",
  "teams": {
   "NSH": {
    "checked": "2026-12-20T14:22:28-05:00",
@@ -210,7 +210,7 @@
    }
   },
   "TB": {
-   "checked": "2026-12-20T13:22:02-05:00",
+   "checked": "2026-12-20T15:14:03-05:00",
    "tonight": {
     "gid": "20261220_TB_DET",
     "text": "Lightning goalie Mads Sogaard is expected in goal; starter Andrei Vasilevskiy is out with an upper-body injury.",
@@ -431,10 +431,10 @@
    "watch": []
   },
   "DET": {
-   "checked": "2026-12-20T13:22:02-05:00",
+   "checked": "2026-12-20T15:14:03-05:00",
    "tonight": {
     "gid": "20261220_TB_DET",
-    "text": "Red Wings goalie Michal Postava is expected in goal with Sam Montembeault on injured reserve.",
+    "text": "Red Wings goalie Michal Postava is expected in goal with Sam Montembeault on injured reserve; one projection lists John Gibson, so it is not confirmed.",
     "source": "https://www.dailyfaceoff.com/starting-goalies",
     "url": "https://www.dailyfaceoff.com/starting-goalies",
     "date": "2026-12-20"
@@ -1063,11 +1063,11 @@
    ]
   },
   "20261220_TB_DET": {
-   "checked": "2026-12-20T13:22:02-05:00",
+   "checked": "2026-12-20T15:14:03-05:00",
    "verdict": "partly",
    "basis": "reported",
    "why": "Lightning starter Andrei Vasilevskiy is out, and Mads Sogaard is expected in goal. Detroit's Sam Montembeault is also out. Part of the difference is still unexplained.",
-   "story": "Lightning goalie Andrei Vasilevskiy is out with an upper-body injury, and Mads Sogaard is expected to start, which hurts Tampa Bay. Red Wings goalie Sam Montembeault is on injured reserve, and Michal Postava is expected in goal.",
+   "story": "Lightning goalie Andrei Vasilevskiy is out with an upper-body injury, and Mads Sogaard is expected to start, which hurts Tampa Bay. Red Wings goalie Sam Montembeault is on injured reserve; Michal Postava is expected in goal, though one projection lists John Gibson. Neither starter is confirmed yet.",
    "numbers": {
     "gap_left": 0.15
    },
@@ -1090,7 +1090,11 @@
      "url": "https://www.cbssports.com/nhl/injuries/",
      "date": "2026-12-20"
     }
-   ]
+   ],
+   "update": {
+    "text": "Detroit's starter is unconfirmed: Postava expected, but one projection lists Gibson.",
+    "at": "2026-12-20T15:14:03-05:00"
+   }
   },
   "20261220_LA_BUF": {
    "checked": "2026-12-20T13:22:02-05:00",
