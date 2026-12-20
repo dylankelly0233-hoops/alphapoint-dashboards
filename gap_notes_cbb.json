@@ -1,6 +1,6 @@
 {
  "sport": "cbb",
- "generated": "2026-12-20T11:42:04-05:00",
+ "generated": "2026-12-20T13:22:02-05:00",
  "teams": {
   "Dayton": {
    "checked": "2026-12-19T15:18:24-05:00",
@@ -218,7 +218,7 @@
   },
   "Nevada": {
    "watch": [],
-   "checked": "2026-12-18T15:22:27-05:00"
+   "checked": "2026-12-20T13:22:02-05:00"
   },
   "San Francisco": {
    "watch": [],
@@ -369,7 +369,7 @@
    "watch": []
   },
   "UConn": {
-   "checked": "2026-12-20T11:42:04-05:00",
+   "checked": "2026-12-20T13:22:02-05:00",
    "watch": [
     {
      "direction": "too_high",
@@ -626,7 +626,7 @@
   },
   "Virginia": {
    "watch": [],
-   "checked": "2026-12-20T11:42:04-05:00"
+   "checked": "2026-12-20T13:22:02-05:00"
   },
   "Wake Forest": {
    "watch": [],
@@ -1347,7 +1347,7 @@
   },
   "Loyola Chicago": {
    "watch": [],
-   "checked": "2026-12-18T12:20:05-05:00"
+   "checked": "2026-12-20T13:22:02-05:00"
   },
   "Florida Atlantic": {
    "watch": [],
@@ -4570,8 +4570,8 @@
    "checked": "2026-12-19T18:09:04-05:00"
   },
   "401920433": {
-   "checked": "2026-12-20T11:42:04-05:00",
-   "story": "UConn center Na'jai Hines hurt his ankle Tuesday and is a game-time decision, which would hurt UConn. Virginia guard Chance Mallory is expected to play after missing the last game, which helps Virginia.",
+   "checked": "2026-12-20T13:22:02-05:00",
+   "story": "UConn center Na'jai Hines hurt his lower right leg Tuesday and is a game-time decision, which would hurt UConn if he sits. Coach Dan Hurley said it is not a high ankle sprain. Virginia guard Chance Mallory is expected to play after missing the last game, which helps Virginia.",
    "basis": "reported",
    "swings": {
     "UConn": "UConn center Na'jai Hines left the Delaware State game with an ankle injury and is a game-time decision; our rating doesn't see that (AP, Dec. 16)."
@@ -4581,8 +4581,17 @@
      "source": "AP via WFSB",
      "url": "https://www.wfsb.com/2026/12/16/no-16-uconn-has-another-injury-concern-after-center-najai-hines-hurts-his-ankle/",
      "date": "2026-12-16"
+    },
+    {
+     "source": "Yahoo Sports",
+     "url": "https://sports.yahoo.com/mens-college-basketball/articles/na-jai-hines-listed-day-032548465.html",
+     "date": "2026-12-20"
     }
-   ]
+   ],
+   "update": {
+    "text": "Coach Dan Hurley said Na'jai Hines does not have a high ankle sprain; he is still a game-time decision.",
+    "at": "2026-12-20T13:22:02-05:00"
+   }
   },
   "401923266": {
    "checked": "2026-12-19T19:40:00-05:00",
@@ -4645,6 +4654,12 @@
   },
   "401909692": {
    "checked": "2026-12-20T11:42:04-05:00"
+  },
+  "401911236": {
+   "checked": "2026-12-20T13:22:02-05:00",
+   "swings": {
+    "Nevada": "Nothing found: the market moved on Nevada without a clear reason."
+   }
   }
  }
 }

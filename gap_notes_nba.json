@@ -1,15 +1,15 @@
 {
  "sport": "nba",
- "generated": "2026-12-20T11:21:08-05:00",
+ "generated": "2026-12-20T13:22:10-05:00",
  "teams": {
   "CLE": {
-   "checked": "2026-12-18T15:22:27-05:00",
+   "checked": "2026-12-20T13:22:02-05:00",
    "tonight": {
-    "gid": "20261218_CLE_DET",
-    "text": "Cavaliers have one player out.",
-    "source": "RotoWire NBA lineups",
-    "url": "https://www.rotowire.com/basketball/nba-lineups.php",
-    "date": "2026-12-18"
+    "gid": "20261220_UTAH_CLE",
+    "text": "Cavaliers forward Nae'Qwan Tomlin (low back stress reaction) is out and has not played this season. No other rotation absences.",
+    "source": "Athlon Sports",
+    "url": "https://athlonsports.com/nba/cleveland-cavaliers/utah-jazz-vs-cleveland-cavaliers-injury-report-december-20-2026",
+    "date": "2026-12-20"
    },
    "watch": []
   },
@@ -25,13 +25,13 @@
    "watch": []
   },
   "UTAH": {
-   "checked": "2026-12-18T15:22:27-05:00",
+   "checked": "2026-12-20T13:22:02-05:00",
    "tonight": {
-    "gid": "20261218_UTAH_BOS",
-    "text": "Jazz Josh Green and one other player are out.",
-    "source": "RotoWire NBA lineups",
-    "url": "https://www.rotowire.com/basketball/nba-lineups.php",
-    "date": "2026-12-18"
+    "gid": "20261220_UTAH_CLE",
+    "text": "Jazz players Darryn Peterson (right adductor strain) and Josh Green (right ankle sprain) are out.",
+    "source": "Athlon Sports",
+    "url": "https://athlonsports.com/nba/cleveland-cavaliers/utah-jazz-vs-cleveland-cavaliers-injury-report-december-20-2026",
+    "date": "2026-12-20"
    },
    "watch": []
   },
@@ -58,12 +58,12 @@
    "watch": []
   },
   "WSH": {
-   "checked": "2026-12-20T11:21:08-05:00",
+   "checked": "2026-12-20T13:22:02-05:00",
    "tonight": {
     "gid": "20261220_WSH_BKN",
-    "text": "Wizards forward Anthony Davis and guard Tre Johnson are questionable (may or may not play); three other players are out.",
-    "source": "RotoWire NBA lineups",
-    "url": "https://www.rotowire.com/basketball/nba-lineups.php",
+    "text": "Wizards forward-center Anthony Davis (back spasm) and Tre Johnson (right knee) are questionable (may or may not play).",
+    "source": "NBC Sports",
+    "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-19/anthony-davis-back-questionable-sunday-vs-nets",
     "date": "2026-12-20"
    },
    "watch": [
@@ -122,15 +122,24 @@
    "watch": []
   },
   "SAC": {
-   "checked": "2026-12-18T15:22:27-05:00",
+   "checked": "2026-12-20T13:22:02-05:00",
    "tonight": {
-    "gid": "20261218_SAC_NO",
-    "text": "Kings Keegan Murray is out and Ben Simmons is out for the season.",
-    "source": "RotoWire NBA lineups",
-    "url": "https://www.rotowire.com/basketball/nba-lineups.php",
-    "date": "2026-12-18"
+    "gid": "20261220_SAC_MIA",
+    "text": "Kings forward Keegan Murray (left ankle) is out, and Ben Simmons is out for the season (Achilles).",
+    "source": "Athlon Sports",
+    "url": "https://athlonsports.com/nba/miami-heat/sacramento-kings-vs-miami-heat-injury-report-december-20-2026",
+    "date": "2026-12-20"
    },
-   "watch": []
+   "watch": [
+    {
+     "direction": "unclear",
+     "since": "2026-12-03",
+     "text": "The Kings fired head coach Doug Christie on Dec. 3, and Mike Woodson is now interim coach. Our ratings include games under both coaches.",
+     "source": "Eurohoops",
+     "url": "https://www.eurohoops.net/en/nba-news/2044289/sacramento-kings-fire-head-coach-doug-christie/",
+     "date": "2026-12-03"
+    }
+   ]
   },
   "LAL": {
    "checked": "2026-12-19T16:50:20-05:00",
@@ -144,13 +153,13 @@
    "watch": []
   },
   "MIA": {
-   "checked": "2026-12-18T15:22:27-05:00",
+   "checked": "2026-12-20T13:22:02-05:00",
    "tonight": {
-    "gid": "20261218_LAC_MIA",
-    "text": "Heat Andrew Wiggins is out; Davion Mitchell is doubtful (unlikely to play).",
-    "source": "RotoWire NBA lineups",
-    "url": "https://www.rotowire.com/basketball/nba-lineups.php",
-    "date": "2026-12-18"
+    "gid": "20261220_SAC_MIA",
+    "text": "Heat forward Andrew Wiggins (personal reasons) was listed questionable and guard Davion Mitchell (hamstring soreness) probable.",
+    "source": "Athlon Sports",
+    "url": "https://athlonsports.com/nba/miami-heat/sacramento-kings-vs-miami-heat-injury-report-december-20-2026",
+    "date": "2026-12-20"
    },
    "watch": []
   },
@@ -188,12 +197,12 @@
    "watch": []
   },
   "BKN": {
-   "checked": "2026-12-20T11:21:08-05:00",
+   "checked": "2026-12-20T13:22:02-05:00",
    "tonight": {
     "gid": "20261220_WSH_BKN",
-    "text": "Nets guard Nolan Traore is out; no other Nets players are listed.",
-    "source": "RotoWire NBA lineups",
-    "url": "https://www.rotowire.com/basketball/nba-lineups.php",
+    "text": "No rotation players on the Nets' injury report.",
+    "source": "Athlon Sports",
+    "url": "https://athlonsports.com/nba/brooklyn-nets/washington-wizards-vs-brooklyn-nets-injury-report-december-20-2026",
     "date": "2026-12-20"
    },
    "watch": []
@@ -1056,6 +1065,14 @@
      "date": "2026-12-20"
     }
    ]
+  },
+  "20261220_WSH_BKN": {
+   "checked": "2026-12-20T13:22:02-05:00"
+  },
+  "20261220_SAC_MIA": {
+   "checked": "2026-12-20T13:22:10-05:00",
+   "story": "The Kings fired head coach Doug Christie on Dec. 3, and Mike Woodson is interim coach. Kings forward Keegan Murray is out with a left ankle injury, and Ben Simmons is out for the season.",
+   "basis": "reported"
   }
  }
 }

@@ -1,6 +1,6 @@
 {
  "sport": "nfl",
- "generated": "2026-12-20T12:17:09-05:00",
+ "generated": "2026-12-20T13:22:02-05:00",
  "teams": {
   "JAX": {
    "checked": "2026-12-20T06:20:36-05:00",
@@ -54,7 +54,7 @@
    ]
   },
   "DET": {
-   "checked": "2026-12-18T10:37:18-05:00",
+   "checked": "2026-12-20T13:22:02-05:00",
    "watch": [
     {
      "direction": "too_high",
@@ -205,7 +205,7 @@
    ]
   },
   "MIN": {
-   "checked": "2026-12-18T10:37:18-05:00",
+   "checked": "2026-12-20T13:22:02-05:00",
    "watch": [
     {
      "direction": "too_high",
@@ -514,10 +514,10 @@
    }
   },
   "2026_15_DET_MIN": {
-   "checked": "2026-12-19T10:37:26-05:00",
+   "checked": "2026-12-20T13:22:02-05:00",
    "verdict": "partly",
    "why": "Lions offensive linemen are out, including tackle Devin Cochran for the season, and Vikings pass rusher Andrew Van Ginkel is out. Part of the difference is still unexplained.",
-   "story": "Lions tackles Penei Sewell and Cade Mays are on injured reserve, and tackles Devin Cochran and Blake Miller, lineman Giovanni Manu and running back Isiah Pacheco are out Sunday. That hurts Detroit. Running back Jahmyr Gibbs (ankle) is limited. Vikings pass rusher Andrew Van Ginkel is on injured reserve, and tight end T.J. Hockenson is questionable.",
+   "story": "Lions tackles Penei Sewell and Cade Mays are on injured reserve, and tackles Devin Cochran and Blake Miller, lineman Giovanni Manu and running back Isiah Pacheco are out Sunday. That hurts Detroit. Running back Jahmyr Gibbs is back with no injury designation. Vikings pass rusher Andrew Van Ginkel is on injured reserve, and tight end T.J. Hockenson is questionable (may or may not play).",
    "basis": "official",
    "numbers": {
     "gap_left": 3.0
@@ -532,11 +532,16 @@
      "source": "Vikings injury report",
      "url": "https://www.vikings.com/team/injury-report/week/REG-15",
      "date": "2026-12-18"
+    },
+    {
+     "source": "CBS Sports",
+     "url": "https://cbssports.com/nfl/news/nfl-week-15-injury-report-lions-jahmyr-gibbs-back-rams-myles-garrett-questionable",
+     "date": "2026-12-20"
     }
    ],
    "update": {
-    "text": "Lions ruled out Devin Cochran, Blake Miller, Giovanni Manu and Isiah Pacheco.",
-    "at": "2026-12-18T17:37:49-05:00"
+    "text": "Lions running back Jahmyr Gibbs has no injury designation for Sunday night.",
+    "at": "2026-12-20T13:22:02-05:00"
    },
    "total": {
     "why": "The Lions are missing tackles Devin Cochran and Blake Miller, which points to less scoring, not more. That makes the difference harder to explain."

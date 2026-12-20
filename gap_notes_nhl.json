@@ -1,6 +1,6 @@
 {
  "sport": "nhl",
- "generated": "2026-12-20T08:20:49-05:00",
+ "generated": "2026-12-20T13:22:02-05:00",
  "teams": {
   "NSH": {
    "checked": "2026-12-18T15:22:27-05:00",
@@ -102,23 +102,23 @@
    }
   },
   "WPG": {
-   "checked": "2026-12-19T14:22:26-05:00",
+   "checked": "2026-12-20T13:22:02-05:00",
    "tonight": {
-    "gid": "20261219_DAL_WPG",
-    "text": "Jets goalie Stuart Skinner is confirmed in goal.",
-    "source": "Daily Faceoff / CBS Sports",
-    "url": "https://www.dailyfaceoff.com/starting-goalies",
-    "date": "2026-12-19"
+    "gid": "20261220_DAL_WPG",
+    "text": "Jets goalie Nico Daws is expected in goal, but both he and Stuart Skinner are day-to-day with an illness.",
+    "source": "NHL.com status report",
+    "url": "https://www.nhl.com/news/nhl-status-report-news-and-notes-december-20-2026",
+    "date": "2026-12-20"
    },
-   "goalie": "Stuart Skinner",
-   "goalie_status": "confirmed",
+   "goalie": "Nico Daws",
+   "goalie_status": "expected",
    "watch": [],
    "injuries_source": {
     "source": "Daily Faceoff",
     "url": "https://www.dailyfaceoff.com/teams/winnipeg-jets/line-combinations",
     "date": "2026-12-15"
    },
-   "injuries": "Nick Bjugstad and Dylan DeMelo are on injured reserve; Alex Iafallo is day-to-day."
+   "injuries": "Dylan DeMelo and Nick Bjugstad are out; goalies Nico Daws and Stuart Skinner are day-to-day with an illness."
   },
   "ANA": {
    "checked": "2026-12-18T15:22:27-05:00",
@@ -135,18 +135,18 @@
    "injuries": "Troy Terry is out; Jeff Malott and Tim Washe are on injured reserve."
   },
   "BUF": {
-   "checked": "2026-12-18T15:22:27-05:00",
+   "checked": "2026-12-20T13:22:02-05:00",
    "tonight": {
-    "gid": "20261218_MTL_BUF",
-    "text": "Sabres goalie Colten Ellis is expected in goal; no new absences.",
-    "source": "RotoWire NHL lineups / Daily Faceoff",
-    "url": "https://www.rotowire.com/hockey/nhl-lineups.php",
-    "date": "2026-12-18"
+    "gid": "20261220_LA_BUF",
+    "text": "Sabres goalie Ukko-Pekka Luukkonen is expected in goal.",
+    "source": "https://www.dailyfaceoff.com/starting-goalies",
+    "url": "https://www.dailyfaceoff.com/starting-goalies",
+    "date": "2026-12-20"
    },
-   "goalie": "Colten Ellis",
+   "goalie": "Ukko-Pekka Luukkonen",
    "goalie_status": "expected",
    "watch": [],
-   "injuries": "Matt Grzelcyk, Noah Ostlund and Mattias Samuelsson are on injured reserve."
+   "injuries": "Jason Zucker, Matt Grzelcyk, Noah Ostlund and Mattias Samuelsson are out."
   },
   "SEA": {
    "checked": "2026-12-18T15:22:27-05:00",
@@ -210,18 +210,18 @@
    }
   },
   "TB": {
-   "checked": "2026-12-19T14:22:26-05:00",
+   "checked": "2026-12-20T13:22:02-05:00",
    "tonight": {
-    "gid": "20261219_TB_TOR",
-    "text": "Lightning goalie Dennis Hildeby is confirmed in goal; starter Andrei Vasilevskiy has an undisclosed injury and is not starting.",
-    "source": "Daily Faceoff / CBS Sports",
+    "gid": "20261220_TB_DET",
+    "text": "Lightning goalie Mads Sogaard is expected in goal; starter Andrei Vasilevskiy is out with an upper-body injury.",
+    "source": "https://www.dailyfaceoff.com/starting-goalies",
     "url": "https://www.dailyfaceoff.com/starting-goalies",
-    "date": "2026-12-19"
+    "date": "2026-12-20"
    },
    "watch": [],
-   "goalie": "Dennis Hildeby",
-   "goalie_status": "confirmed",
-   "injuries": "Andrei Vasilevskiy (goalie, undisclosed) is not starting; Brandon Hagel and Yanni Gourde are game-time decisions.",
+   "goalie": "Mads Sogaard",
+   "goalie_status": "expected",
+   "injuries": "Andrei Vasilevskiy, Yanni Gourde, Brandon Hagel, Pontus Holmberg, Emil Martinsen Lilleberg and Conor Geekie are out.",
    "injuries_source": {
     "source": "CBS Sports",
     "url": "https://www.cbssports.com/nhl/injuries/",
@@ -431,32 +431,32 @@
    "watch": []
   },
   "DET": {
-   "checked": "2026-12-18T15:22:27-05:00",
+   "checked": "2026-12-20T13:22:02-05:00",
    "tonight": {
-    "gid": "20261218_DET_PHI",
-    "text": "Red Wings goalie Daniil Tarasov is expected in goal; Michael Rasmussen is out and Nate Danielson is day-to-day.",
-    "source": "RotoWire NHL lineups / Daily Faceoff",
-    "url": "https://www.rotowire.com/hockey/nhl-lineups.php",
-    "date": "2026-12-18"
+    "gid": "20261220_TB_DET",
+    "text": "Red Wings goalie Michal Postava is expected in goal with Sam Montembeault on injured reserve.",
+    "source": "https://www.dailyfaceoff.com/starting-goalies",
+    "url": "https://www.dailyfaceoff.com/starting-goalies",
+    "date": "2026-12-20"
    },
    "watch": [],
-   "goalie": "Daniil Tarasov",
+   "goalie": "Michal Postava",
    "goalie_status": "expected",
-   "injuries": "Red Wings Michael Rasmussen is out; Nate Danielson is day-to-day."
+   "injuries": "Sam Montembeault and Mason Appleton are out; Nate Danielson is day-to-day."
   },
   "DAL": {
-   "checked": "2026-12-19T14:22:26-05:00",
+   "checked": "2026-12-20T13:22:02-05:00",
    "tonight": {
-    "gid": "20261219_DAL_WPG",
-    "text": "Stars goalie Jake Oettinger is confirmed in goal; center Tyler Seguin is out.",
-    "source": "Daily Faceoff / CBS Sports",
-    "url": "https://www.dailyfaceoff.com/starting-goalies",
-    "date": "2026-12-19"
+    "gid": "20261220_DAL_WPG",
+    "text": "Stars goalie Casey DeSmith is confirmed to start. Forward Mikko Rantanen is doubtful with an upper-body injury.",
+    "source": "NHL.com status report",
+    "url": "https://www.nhl.com/news/nhl-status-report-news-and-notes-december-20-2026",
+    "date": "2026-12-20"
    },
    "watch": [],
-   "goalie": "Jake Oettinger",
+   "goalie": "Casey DeSmith",
    "goalie_status": "confirmed",
-   "injuries": "Tyler Seguin and Lian Bichsel are out; Tyler Myers is day-to-day. Matt Duchene and Radek Faksa are out long term.",
+   "injuries": "Tyler Seguin, Mikko Rantanen (doubtful), Matt Duchene and Radek Faksa are out; Nils Lundkvist (illness) and Tyler Myers are day-to-day.",
    "injuries_source": {
     "source": "CBS Sports",
     "url": "https://www.cbssports.com/nhl/injuries/",
@@ -483,18 +483,18 @@
    }
   },
   "LA": {
-   "checked": "2026-12-19T14:22:26-05:00",
+   "checked": "2026-12-20T13:22:02-05:00",
    "tonight": {
-    "gid": "20261219_LA_CBJ",
-    "text": "Kings goalie Anton Forsberg is confirmed in goal; starter Darcy Kuemper is injured.",
-    "source": "Daily Faceoff / CBS Sports",
+    "gid": "20261220_LA_BUF",
+    "text": "Kings goalie Carter George is expected in goal with Darcy Kuemper on injured reserve.",
+    "source": "https://www.dailyfaceoff.com/starting-goalies",
     "url": "https://www.dailyfaceoff.com/starting-goalies",
-    "date": "2026-12-19"
+    "date": "2026-12-20"
    },
    "watch": [],
-   "goalie": "Anton Forsberg",
-   "goalie_status": "confirmed",
-   "injuries": "Darcy Kuemper (goalie) is out until at least Dec. 26.",
+   "goalie": "Carter George",
+   "goalie_status": "expected",
+   "injuries": "Darcy Kuemper is out (injured reserve, through at least Dec 26).",
    "injuries_source": {
     "source": "CBS Sports",
     "url": "https://www.cbssports.com/nhl/injuries/",
@@ -1059,6 +1059,66 @@
      "source": "Daily Faceoff starting goalies",
      "url": "https://www.dailyfaceoff.com/starting-goalies",
      "date": "2026-12-18"
+    }
+   ]
+  },
+  "20261220_TB_DET": {
+   "checked": "2026-12-20T13:22:02-05:00",
+   "verdict": "partly",
+   "basis": "reported",
+   "why": "Lightning starter Andrei Vasilevskiy is out, and Mads Sogaard is expected in goal. Detroit's Sam Montembeault is also out. Part of the difference is still unexplained.",
+   "story": "Lightning goalie Andrei Vasilevskiy is out with an upper-body injury, and Mads Sogaard is expected to start, which hurts Tampa Bay. Red Wings goalie Sam Montembeault is on injured reserve, and Michal Postava is expected in goal.",
+   "numbers": {
+    "gap_left": 0.15
+   },
+   "sources": [
+    {
+     "source": "Daily Faceoff",
+     "url": "https://www.dailyfaceoff.com/starting-goalies",
+     "date": "2026-12-20"
+    },
+    {
+     "source": "CBS Sports",
+     "url": "https://www.cbssports.com/nhl/injuries/",
+     "date": "2026-12-20"
+    }
+   ],
+   "reasons": [
+    {
+     "text": "Lightning goalie Andrei Vasilevskiy is out with an upper-body injury through at least Dec. 22, so Mads Sogaard is expected in goal.",
+     "source": "CBS Sports",
+     "url": "https://www.cbssports.com/nhl/injuries/",
+     "date": "2026-12-20"
+    }
+   ]
+  },
+  "20261220_LA_BUF": {
+   "checked": "2026-12-20T13:22:02-05:00",
+   "verdict": "partly",
+   "basis": "reported",
+   "why": "Kings starter Darcy Kuemper is on injured reserve, and Carter George is expected in goal. The Kings also played last night. Part of the difference is still unexplained.",
+   "story": "Kings goalie Darcy Kuemper is on injured reserve, and Carter George is expected to start, which hurts Los Angeles. Sabres goalie Ukko-Pekka Luukkonen is likely to start, and Buffalo has four skaters out.",
+   "numbers": {
+    "gap_left": 0.15
+   },
+   "sources": [
+    {
+     "source": "Daily Faceoff",
+     "url": "https://www.dailyfaceoff.com/starting-goalies",
+     "date": "2026-12-20"
+    },
+    {
+     "source": "CBS Sports",
+     "url": "https://www.cbssports.com/nhl/injuries/",
+     "date": "2026-12-20"
+    }
+   ],
+   "reasons": [
+    {
+     "text": "Kings goalie Darcy Kuemper is on injured reserve through at least Dec. 26, so Carter George is expected in goal.",
+     "source": "CBS Sports",
+     "url": "https://www.cbssports.com/nhl/injuries/",
+     "date": "2026-12-20"
     }
    ]
   }
