@@ -1204,7 +1204,7 @@ nav.sports a:hover, .more-links a:hover { color: #fff; }
 nav.sports a[aria-current] { color: #fff; background: none; border-bottom-color: #4b8dff; }
 .more-links { display: flex; height: 100%; }
 /* the account links the site adds at the top of the page sit inside the header */
-div[aria-label=Account] { position: absolute; top: 0; left: 0; right: 0; background: none !important; pointer-events: none; }
+div[aria-label=Account] { position: absolute; top: 0; left: 0; right: 0; background: none !important; pointer-events: none; z-index: 20; }
 div[aria-label=Account] nav { height: 60px; padding: 0 max(16px, env(safe-area-inset-right, 0px)) !important; gap: 16px !important; font: 600 15px/1.3 var(--body) !important; }
 div[aria-label=Account] nav > * { pointer-events: auto; }
 div[aria-label=Account] a { text-decoration: none !important; }
