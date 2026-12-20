@@ -1,6 +1,6 @@
 {
  "sport": "nfl",
- "generated": "2026-12-20T10:36:21-05:00",
+ "generated": "2026-12-20T12:17:09-05:00",
  "teams": {
   "JAX": {
    "checked": "2026-12-20T06:20:36-05:00",
@@ -337,19 +337,19 @@
    }
   },
   "2026_15_JAX_HOU": {
-   "checked": "2026-12-20T10:36:21-05:00",
+   "checked": "2026-12-20T12:17:09-05:00",
    "verdict": "partly",
    "why": "Jaguars quarterback Trevor Lawrence is out with a concussion, so backup Quinn Ewers starts. Part of the difference is still unexplained.",
-   "story": "Jaguars quarterback Trevor Lawrence did not practice all week and is out Sunday with a concussion, according to the Jaguars' injury report. Backup Quinn Ewers starts, which hurts Jacksonville. Texans tackle Trent Brown, pass rusher Logan Hall and tackle Aireontae Ersery are questionable (may or may not play).",
+   "story": "Jaguars quarterback Trevor Lawrence is inactive with a concussion, so Quinn Ewers makes his first start for Jacksonville, which hurts the Jaguars. Jaguars safeties Kaevon Merriweather and Jalen Huskey are also inactive. Texans guards Ed Ingram and Wyatt Teller and pass rusher Logan Hall are inactive, which hurts Houston's line.",
    "basis": "official",
    "numbers": {
     "gap_left": 3.0
    },
    "sources": [
     {
-     "source": "Jaguars injury report",
-     "url": "https://www.jaguars.com/team/injury-report/week/REG-15",
-     "date": "2026-12-18"
+     "source": "Yahoo Sports inactives",
+     "url": "https://sports.yahoo.com/nfl/live/nfl-scores-news-live-updates-week-15-schedule-inactives-highlights-stats-where-to-watch-141115471.html",
+     "date": "2026-12-20"
     }
    ],
    "swings": {
@@ -357,8 +357,8 @@
     "HOU": "Houston's swing comes from the Jacksonville quarterback doubt, not from news on the Texans (Yahoo Sports, Dec. 15)."
    },
    "update": {
-    "text": "Jaguars quarterback Trevor Lawrence is out for Sunday; Quinn Ewers starts.",
-    "at": "2026-12-18T17:37:49-05:00"
+    "text": "Texans guards Ed Ingram and Wyatt Teller are inactive; Jaguars quarterback Quinn Ewers starts.",
+    "at": "2026-12-20T12:17:09-05:00"
    }
   },
   "2026_15_SF_LAC": {
@@ -398,70 +398,75 @@
    }
   },
   "2026_15_BAL_PIT": {
-   "checked": "2026-12-20T06:20:36-05:00",
+   "checked": "2026-12-20T12:17:09-05:00",
    "verdict": "partly",
    "why": "Steelers quarterback Mason Rudolph starts after Aaron Rodgers left, and the Ravens play with Jacoby Brissett while Lamar Jackson is injured. Part of the difference is still unexplained.",
-   "story": "Steelers coach Mike McCarthy says Mason Rudolph starts. Steelers cornerback Sean Murphy-Bunting is out, and pass rusher Jack Sawyer is out. Ravens quarterback Lamar Jackson (thumb) is on injured reserve, so Jacoby Brissett starts. Ravens cornerbacks Nate Wiggins and Keyon Martin and pass rusher Trey Hendrickson are out.",
+   "story": "Steelers quarterback Mason Rudolph starts, and Ravens quarterback Lamar Jackson (thumb) is on injured reserve, so Jacoby Brissett starts. Ravens cornerbacks Nate Wiggins and Keyon Martin are inactive, and pass rusher Trey Hendrickson is on injured reserve for the season. Steelers cornerback Sean Murphy-Bunting and pass rusher Jack Sawyer are inactive, and kicker Michael Badgley replaces the injured Chris Boswell.",
    "basis": "official",
    "numbers": {
     "gap_left": 2.0
    },
    "sources": [
     {
-     "source": "Steelers injury report",
-     "url": "https://www.steelers.com/team/injury-report/week/REG-15",
-     "date": "2026-12-18"
+     "source": "Yahoo Sports inactives",
+     "url": "https://sports.yahoo.com/nfl/live/nfl-scores-news-live-updates-week-15-schedule-inactives-highlights-stats-where-to-watch-141115471.html",
+     "date": "2026-12-20"
     },
     {
-     "source": "Steelers injury report",
-     "url": "https://www.steelers.com/team/injury-report/week/REG-15",
-     "date": "2026-12-18"
+     "source": "Yahoo Sports",
+     "url": "https://sports.yahoo.com/nfl/articles/ravens-lb-trey-hendrickson-season-194848638.html",
+     "date": "2026-12-20"
     }
    ],
    "update": {
-    "text": "Ravens ruled out cornerbacks Nate Wiggins and Keyon Martin and pass rusher Trey Hendrickson.",
-    "at": "2026-12-18T17:37:49-05:00"
+    "text": "Ravens pass rusher Trey Hendrickson is on injured reserve for the season; Steelers kicker Chris Boswell is out.",
+    "at": "2026-12-20T12:17:09-05:00"
    },
    "total": {
     "why": "Wind around 14 mph with stronger gusts is forecast outdoors, and both teams start backup quarterbacks (Jacoby Brissett, Mason Rudolph). That points to less scoring than we project."
    }
   },
   "2026_15_MIA_GB": {
-   "checked": "2026-12-20T10:36:21-05:00",
+   "checked": "2026-12-20T12:17:09-05:00",
    "verdict": "partly",
    "why": "Packers tight end Tucker Kraft is out for the season, but Green Bay is still a big favorite. Part of the difference is still unexplained.",
-   "story": "Packers tight end Tucker Kraft (torn MCL) is on injured reserve for the season. Packers defensive linemen Karl Brooks and Warren Brinson, pass rusher Collin Oliver and cornerback Brandon Cisse are out; Micah Parsons and Josh Jacobs have no game status. Dolphins quarterback Malik Willis (groin) was activated from injured reserve Saturday and is expected to start; Kyle McCord is the backup.",
-   "basis": "reported",
+   "story": "Dolphins quarterback Malik Willis (groin) was activated from injured reserve and is set to start; Dolphins running back Ollie Gordon is out. Packers guards Aaron Banks and Donovan Jennings, center Jager Burton and cornerback Brandon Cisse are inactive, which hurts Green Bay's line. Packers tight end Tucker Kraft is out for the season.",
+   "basis": "official",
    "numbers": {
     "gap_left": 3.0
    },
    "sources": [
     {
+     "source": "Yahoo Sports inactives",
+     "url": "https://sports.yahoo.com/nfl/live/nfl-scores-news-live-updates-week-15-schedule-inactives-highlights-stats-where-to-watch-141115471.html",
+     "date": "2026-12-20"
+    },
+    {
      "source": "Packers injury report",
      "url": "https://www.packers.com/team/injury-report/week/REG-15",
      "date": "2026-12-18"
-    },
-    {
-     "source": "Packers.com",
-     "url": "https://www.packers.com/news/packers-list-three-questionable-rule-out-four-vs-dolphins-week-15-injury-report",
-     "date": "2026-12-19"
     }
    ],
    "update": {
-    "text": "Dolphins quarterback Malik Willis was activated from injured reserve and is expected to start.",
-    "at": "2026-12-20T10:36:21-05:00"
+    "text": "Packers guards Aaron Banks and Donovan Jennings and center Jager Burton are inactive.",
+    "at": "2026-12-20T12:17:09-05:00"
    }
   },
   "2026_15_IND_TEN": {
-   "checked": "2026-12-20T06:20:36-05:00",
+   "checked": "2026-12-20T12:17:09-05:00",
    "verdict": "unexplained",
    "why": "Colts cornerback Sauce Gardner is out for the season, but nothing found explains the market's number. The difference is still unexplained.",
-   "story": "Colts cornerback Sauce Gardner fractured a neck vertebra and is on injured reserve for the rest of the season, according to coach Shane Steichen. Cornerback Charvarius Ward and several others sat out Wednesday. Titans receiver Wan'Dale Robinson is also out for the year.",
-   "basis": "team",
+   "story": "Colts cornerback Sauce Gardner fractured a neck vertebra and is on injured reserve for the rest of the season, according to coach Shane Steichen. Colts pass rusher Arden Key, tackle Wanya Morris and guard Easton Kilty are inactive, which hurts Indianapolis. Titans tackle JC Latham (shoulder) was questionable; check his status before kickoff.",
+   "basis": "official",
    "numbers": {
     "gap_left": 2.4
    },
    "sources": [
+    {
+     "source": "Yahoo Sports inactives",
+     "url": "https://sports.yahoo.com/nfl/live/nfl-scores-news-live-updates-week-15-schedule-inactives-highlights-stats-where-to-watch-141115471.html",
+     "date": "2026-12-20"
+    },
     {
      "source": "SI",
      "url": "https://www.si.com/nfl/colts/onsi/week-15-injury-report-sauce-gardner-out-for-the-year-as-cluster-of-colts-veterans-miss-practice",
@@ -469,8 +474,8 @@
     }
    ],
    "update": {
-    "text": "Colts coach Shane Steichen confirmed Sauce Gardner's neck fracture ends his season.",
-    "at": "2026-12-16T17:37:29-05:00"
+    "text": "Colts pass rusher Arden Key, tackle Wanya Morris and guard Easton Kilty are inactive.",
+    "at": "2026-12-20T12:17:09-05:00"
    },
    "swings": {
     "TEN": "The market moved toward the Titans (Colts -1.5 at the open, now Titans -1.5), and left tackle Dan Moore Jr. is expected back after two missed games, per Music City Miracles (Dec 17)."
@@ -538,14 +543,14 @@
    }
   },
   "2026_15_CLE_NYG": {
-   "checked": "2026-12-20T06:20:36-05:00",
+   "checked": "2026-12-20T12:17:09-05:00",
    "swings": {
     "NYG": "Our Giants rating fell 1.0 point after their last loss, while Giants receiver Darnell Mooney and guard Francis Mauigoa are out and center Bryan Hudson is on injured reserve; the market still favors New York (NJ.com, Dec. 18)."
    },
    "verdict": "explained",
    "why": "Browns quarterback Deshaun Watson is on injured reserve, so backup Shedeur Sanders starts, which makes Cleveland weaker than our ratings show.",
-   "story": "Browns quarterback Deshaun Watson is on injured reserve, so Shedeur Sanders starts again, which hurts Cleveland. Giants wide receiver Darnell Mooney (knee) and right guard Francis Mauigoa (shoulder) are out, and center Bryan Hudson is on injured reserve, which hurts New York. Check the final inactives before kickoff.",
-   "basis": "reported",
+   "story": "Browns quarterback Deshaun Watson is on injured reserve, so Shedeur Sanders starts again, which hurts Cleveland. Browns running back Quinshon Judkins is inactive with a concussion. Giants receiver Darnell Mooney, guards Francis Mauigoa and J.C. Davis and pass rusher Von Miller are inactive, which hurts New York.",
+   "basis": "official",
    "numbers": {
     "injury_pts": {
      "Cleveland Browns": 2.5
@@ -554,9 +559,9 @@
    },
    "sources": [
     {
-     "source": "NJ.com via Yahoo Sports",
-     "url": "https://sports.yahoo.com/nfl/articles/browns-giants-injury-report-final-211754350.html",
-     "date": "2026-12-18"
+     "source": "Yahoo Sports inactives",
+     "url": "https://sports.yahoo.com/nfl/live/nfl-scores-news-live-updates-week-15-schedule-inactives-highlights-stats-where-to-watch-141115471.html",
+     "date": "2026-12-20"
     }
    ],
    "reasons": [
@@ -568,8 +573,8 @@
     }
    ],
    "update": {
-    "text": "Giants receiver Darnell Mooney and guard Francis Mauigoa were ruled out on Friday.",
-    "at": "2026-12-19T18:09:04-05:00"
+    "text": "Giants pass rusher Von Miller is a surprise inactive; guard J.C. Davis is out too.",
+    "at": "2026-12-20T12:17:09-05:00"
    }
   },
   "2026_15_CHI_BUF": {
@@ -623,13 +628,20 @@
    }
   },
   "2026_15_CIN_CAR": {
-   "story": "Bengals quarterback Joe Burrow (ribs) has no injury designation and is expected to play. The Panthers fired defensive coordinator Ejiro Evero on October 30, and Todd Wash has run the defense since.",
-   "basis": "team",
-   "checked": "2026-12-20T10:36:21-05:00",
+   "story": "Bengals quarterback Joe Burrow has no injury designation and is expected to play. Panthers linebacker Devin Lloyd, center Sam Hecht, tight end Darren Waller and pass rusher Pat Jones are inactive, and cornerback Jaycee Horn was not activated from injured reserve, which hurts Carolina. The Panthers fired defensive coordinator Ejiro Evero on October 30; Todd Wash has run the defense since.",
+   "basis": "official",
+   "checked": "2026-12-20T12:17:09-05:00",
    "update": {
-    "text": "Bengals quarterback Joe Burrow has no injury designation for Sunday and is expected to play.",
-    "at": "2026-12-20T06:20:36-05:00"
-   }
+    "text": "Panthers inactive: linebacker Devin Lloyd, center Sam Hecht and tight end Darren Waller; Jaycee Horn stays on injured reserve.",
+    "at": "2026-12-20T12:17:09-05:00"
+   },
+   "sources": [
+    {
+     "source": "Yahoo Sports inactives",
+     "url": "https://sports.yahoo.com/nfl/live/nfl-scores-news-live-updates-week-15-schedule-inactives-highlights-stats-where-to-watch-141115471.html",
+     "date": "2026-12-20"
+    }
+   ]
   },
   "2026_16_CIN_IND": {
    "verdict": "partly",
@@ -784,25 +796,37 @@
    "checked": "2026-12-19T10:37:26-05:00"
   },
   "2026_15_NO_TB": {
-   "checked": "2026-12-20T10:36:21-05:00",
+   "checked": "2026-12-20T12:17:09-05:00",
    "swings": {
     "TB": "Buccaneers safety Antoine Winfield Jr. and running back Bucky Irving are out on the final report, and receiver Chris Godwin's status is unclear; we found no news that explains the market's move toward Tampa Bay."
    },
    "verdict": "unexplained",
    "basis": "official",
    "why": "Saints quarterback Tyler Shough is out, so backup Spencer Rattler starts again; that hurts New Orleans. Part of the difference is still unexplained.",
-   "story": "Saints quarterback Tyler Shough (shoulder) is out Sunday, according to the NFL injury report, so Spencer Rattler starts. That hurts New Orleans. Buccaneers safety Antoine Winfield Jr. and running back Bucky Irving are also out.",
+   "story": "Saints quarterback Tyler Shough (shoulder) is inactive, so Spencer Rattler starts, which hurts New Orleans. Buccaneers safety Antoine Winfield Jr., running back Bucky Irving and tackle Justin Skule are inactive, which hurts Tampa Bay. Saints receivers Bryce Lance and Barion Brown and linebacker Pete Werner are also inactive.",
    "update": {
-    "text": "Saints quarterback Tyler Shough is ruled out; Spencer Rattler starts.",
-    "at": "2026-12-20T10:36:21-05:00"
+    "text": "Saints quarterback Tyler Shough is inactive; Buccaneers safety Antoine Winfield Jr. is also out.",
+    "at": "2026-12-20T12:17:09-05:00"
    },
    "numbers": {
     "gap_left": 0.5
    },
    "sources": [
     {
-     "source": "NFL injury report",
-     "url": "https://www.nfl.com/injuries/",
+     "source": "Yahoo Sports inactives",
+     "url": "https://sports.yahoo.com/nfl/live/nfl-scores-news-live-updates-week-15-schedule-inactives-highlights-stats-where-to-watch-141115471.html",
+     "date": "2026-12-20"
+    }
+   ]
+  },
+  "2026_15_ATL_WAS": {
+   "checked": "2026-12-20T12:17:09-05:00",
+   "story": "Falcons quarterback Michael Penix Jr. is on injured reserve and Andy Dalton starts; Falcons receiver Olamide Zaccheaus and cornerback Billy Bowman Jr. are inactive. Commanders cornerback Fabian Moreau and defensive end Charles Omenihu are inactive.",
+   "basis": "official",
+   "sources": [
+    {
+     "source": "Yahoo Sports inactives",
+     "url": "https://sports.yahoo.com/nfl/live/nfl-scores-news-live-updates-week-15-schedule-inactives-highlights-stats-where-to-watch-141115471.html",
      "date": "2026-12-20"
     }
    ]
