@@ -1,9 +1,9 @@
 {
  "sport": "nfl",
- "generated": "2026-12-19T22:22:44-05:00",
+ "generated": "2026-12-20T06:20:36-05:00",
  "teams": {
   "JAX": {
-   "checked": "2026-12-18T17:37:49-05:00",
+   "checked": "2026-12-20T06:20:36-05:00",
    "watch": [
     {
      "direction": "too_high",
@@ -16,7 +16,7 @@
    ]
   },
   "HOU": {
-   "checked": "2026-12-18T10:37:18-05:00",
+   "checked": "2026-12-20T06:20:36-05:00",
    "watch": []
   },
   "ARI": {
@@ -67,7 +67,7 @@
    ]
   },
   "NYG": {
-   "checked": "2026-12-19T18:09:04-05:00",
+   "checked": "2026-12-20T06:20:36-05:00",
    "watch": [
     {
      "direction": "too_high",
@@ -80,7 +80,7 @@
    ]
   },
   "BAL": {
-   "checked": "2026-12-18T10:37:18-05:00",
+   "checked": "2026-12-20T06:20:36-05:00",
    "watch": [
     {
      "direction": "too_high",
@@ -132,7 +132,7 @@
    ]
   },
   "CLE": {
-   "checked": "2026-12-19T18:09:04-05:00",
+   "checked": "2026-12-20T06:20:36-05:00",
    "watch": [
     {
      "direction": "too_high",
@@ -158,7 +158,7 @@
    ]
   },
   "GB": {
-   "checked": "2026-12-18T10:37:18-05:00",
+   "checked": "2026-12-20T06:20:36-05:00",
    "watch": [
     {
      "direction": "too_high",
@@ -169,12 +169,12 @@
      "date": "2026-12-15"
     },
     {
-     "direction": "too_high",
+     "direction": "unclear",
      "since": "2026-12-17",
-     "text": "Packers pass rusher Micah Parsons (knee) is limited and running back Josh Jacobs missed Thursday's practice; both are unconfirmed for Sunday.",
-     "source": "Packers injury report",
-     "url": "https://packers.com/news/packers-dolphins-injury-report-dec-17-2026",
-     "date": "2026-12-17"
+     "text": "Packers pass rusher Micah Parsons (knee) and running back Josh Jacobs have no game status on the final report and are expected to play.",
+     "source": "Packers.com",
+     "url": "https://www.packers.com/news/packers-list-three-questionable-rule-out-four-vs-dolphins-week-15-injury-report",
+     "date": "2026-12-19"
     }
    ]
   },
@@ -192,7 +192,7 @@
    ]
   },
   "PIT": {
-   "checked": "2026-12-18T10:37:18-05:00",
+   "checked": "2026-12-20T06:20:36-05:00",
    "watch": [
     {
      "direction": "too_high",
@@ -218,7 +218,7 @@
    ]
   },
   "IND": {
-   "checked": "2026-12-17T10:36:26-05:00",
+   "checked": "2026-12-20T06:20:36-05:00",
    "watch": [
     {
      "direction": "too_high",
@@ -256,17 +256,8 @@
    ]
   },
   "CIN": {
-   "watch": [
-    {
-     "direction": "unclear",
-     "since": "2026-12-17",
-     "text": "Bengals quarterback Joe Burrow (ribs) was limited Thursday after a full practice Wednesday; if he sits, Joe Flacco starts and Cincinnati is weaker than our rating.",
-     "source": "Bengals injury report",
-     "url": "https://www.bengals.com/news/week-15-2026-injury-report-panthers-bengals",
-     "date": "2026-12-17"
-    }
-   ],
-   "checked": "2026-12-19T10:37:26-05:00"
+   "watch": [],
+   "checked": "2026-12-20T06:20:36-05:00"
   },
   "CAR": {
    "watch": [
@@ -279,7 +270,7 @@
      "date": "2026-10-30"
     }
    ],
-   "checked": "2026-12-18T10:37:18-05:00"
+   "checked": "2026-12-20T06:20:36-05:00"
   },
   "BUF": {
    "checked": "2026-12-19T13:22:49-05:00",
@@ -296,11 +287,28 @@
   },
   "MIA": {
    "watch": [],
-   "checked": "2026-12-19T10:37:26-05:00"
+   "checked": "2026-12-20T06:20:36-05:00"
   },
   "TB": {
+   "watch": [
+    {
+     "direction": "too_high",
+     "since": "2026-12-19",
+     "text": "Buccaneers safety Antoine Winfield Jr. and running back Bucky Irving are out; receiver Chris Godwin practiced fully Friday with no game status.",
+     "source": "Buccaneers.com",
+     "url": "https://www.buccaneers.com/news/buccaneers-saints-injury-report-dec-18-week-15-2026",
+     "date": "2026-12-18"
+    }
+   ],
+   "checked": "2026-12-20T06:20:36-05:00"
+  },
+  "NO": {
    "watch": [],
-   "checked": "2026-12-19T22:22:44-05:00"
+   "checked": "2026-12-20T06:20:36-05:00"
+  },
+  "TEN": {
+   "watch": [],
+   "checked": "2026-12-20T06:20:36-05:00"
   }
  },
  "games": {
@@ -329,7 +337,7 @@
    }
   },
   "2026_15_JAX_HOU": {
-   "checked": "2026-12-18T17:37:49-05:00",
+   "checked": "2026-12-20T06:20:36-05:00",
    "verdict": "partly",
    "why": "Jaguars quarterback Trevor Lawrence is out with a concussion, so backup Quinn Ewers starts. Part of the difference is still unexplained.",
    "story": "Jaguars quarterback Trevor Lawrence did not practice all week and is out Sunday with a concussion, according to the Jaguars' injury report. Backup Quinn Ewers starts, which hurts Jacksonville. Texans tackle Trent Brown, pass rusher Logan Hall and tackle Aireontae Ersery are questionable (may or may not play).",
@@ -390,7 +398,7 @@
    }
   },
   "2026_15_BAL_PIT": {
-   "checked": "2026-12-19T10:37:26-05:00",
+   "checked": "2026-12-20T06:20:36-05:00",
    "verdict": "partly",
    "why": "Steelers quarterback Mason Rudolph starts after Aaron Rodgers left, and the Ravens play with Jacoby Brissett while Lamar Jackson is injured. Part of the difference is still unexplained.",
    "story": "Steelers coach Mike McCarthy says Mason Rudolph starts. Steelers cornerback Sean Murphy-Bunting is out, and pass rusher Jack Sawyer is out. Ravens quarterback Lamar Jackson (thumb) is on injured reserve, so Jacoby Brissett starts. Ravens cornerbacks Nate Wiggins and Keyon Martin and pass rusher Trey Hendrickson are out.",
@@ -419,10 +427,10 @@
    }
   },
   "2026_15_MIA_GB": {
-   "checked": "2026-12-19T10:37:26-05:00",
+   "checked": "2026-12-20T06:20:36-05:00",
    "verdict": "partly",
    "why": "Packers tight end Tucker Kraft is out for the season, but Green Bay is still a big favorite. Part of the difference is still unexplained.",
-   "story": "Packers tight end Tucker Kraft (torn MCL) is on injured reserve for the season. Packers defensive linemen Karl Brooks and Warren Brinson, pass rusher Collin Oliver and cornerback Brandon Cisse are out. Dolphins quarterback Malik Willis (groin) is back from injured reserve and questionable (may or may not play); Kyle McCord starts if he cannot.",
+   "story": "Packers tight end Tucker Kraft (torn MCL) is on injured reserve for the season. Packers defensive linemen Karl Brooks and Warren Brinson, pass rusher Collin Oliver and cornerback Brandon Cisse are out; Micah Parsons and Josh Jacobs have no game status. Dolphins quarterback Malik Willis (groin) is back from injured reserve and questionable (may or may not play); Kyle McCord starts if he cannot.",
    "basis": "official",
    "numbers": {
     "gap_left": 3.0
@@ -445,7 +453,7 @@
    }
   },
   "2026_15_IND_TEN": {
-   "checked": "2026-12-18T02:22:38-05:00",
+   "checked": "2026-12-20T06:20:36-05:00",
    "verdict": "unexplained",
    "why": "Colts cornerback Sauce Gardner is out for the season, but nothing found explains the market's number. The difference is still unexplained.",
    "story": "Colts cornerback Sauce Gardner fractured a neck vertebra and is on injured reserve for the rest of the season, according to coach Shane Steichen. Cornerback Charvarius Ward and several others sat out Wednesday. Titans receiver Wan'Dale Robinson is also out for the year.",
@@ -530,7 +538,7 @@
    }
   },
   "2026_15_CLE_NYG": {
-   "checked": "2026-12-19T18:09:04-05:00",
+   "checked": "2026-12-20T06:20:36-05:00",
    "swings": {
     "NYG": "Our Giants rating fell 1.0 point after their last loss, while Giants receiver Darnell Mooney and guard Francis Mauigoa are out and center Bryan Hudson is on injured reserve; the market still favors New York (NJ.com, Dec. 18)."
    },
@@ -615,9 +623,13 @@
    }
   },
   "2026_15_CIN_CAR": {
-   "story": "Bengals quarterback Joe Burrow (ribs) was limited Thursday, and Joe Flacco would start if he cannot play. The Panthers fired defensive coordinator Ejiro Evero on October 30, and Todd Wash has run the defense since.",
+   "story": "Bengals quarterback Joe Burrow (ribs) has no injury designation and is expected to play. The Panthers fired defensive coordinator Ejiro Evero on October 30, and Todd Wash has run the defense since.",
    "basis": "team",
-   "checked": "2026-12-19T10:37:26-05:00"
+   "checked": "2026-12-20T06:20:36-05:00",
+   "update": {
+    "text": "Bengals quarterback Joe Burrow has no injury designation for Sunday and is expected to play.",
+    "at": "2026-12-20T06:20:36-05:00"
+   }
   },
   "2026_16_CIN_IND": {
    "verdict": "partly",
@@ -772,7 +784,7 @@
    "checked": "2026-12-19T10:37:26-05:00"
   },
   "2026_15_NO_TB": {
-   "checked": "2026-12-19T22:22:44-05:00",
+   "checked": "2026-12-20T06:20:36-05:00",
    "swings": {
     "TB": "Buccaneers safety Antoine Winfield Jr. and running back Bucky Irving are out on the final report, and receiver Chris Godwin's status is unclear; we found no news that explains the market's move toward Tampa Bay."
    }
