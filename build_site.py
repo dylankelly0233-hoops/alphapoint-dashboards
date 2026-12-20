@@ -1238,8 +1238,8 @@ def spots_guide():
 SPORT_LABEL = {'nfl': 'NFL', 'cfb': 'College football', 'cbb': 'College basketball', 'nba': 'NBA', 'nhl': 'NHL', 'epl': 'Premier League'}
 
 
-# The home page (Dylan, 2026-12-20: lead with the games, not with slogans and sport tiles): the biggest game, the featured
-# games in every league, most popular first (marquee.py), then ratings and injuries from the league pages.
+# The home page (Dylan, 2026-12-20: lead with the games, not with slogans and sport tiles): one Featured games
+# section in every league, the biggest game first and larger (marquee.py), then ratings and injuries from the league pages.
 LEAGUES = ('nfl', 'cfb', 'cbb', 'nba', 'nhl')
 _GAMES = None
 
@@ -1282,15 +1282,20 @@ def _line(g, txt):
     return 'Pick' if txt.upper() in ('PICK', 'PK') else ''
 
 
+def _when(g):
+    """'Today, 8:20 PM ET · NFL · Sunday Night Football': the line above each featured game on the home page."""
+    why = re.search(r'class="fx-reason">(.*?)</span>', FX.get(g['gid'], ''))       # 'Top 25 clash · No. 10 vs No. 16'
+    label = theme.esc(g['league'].upper()) + (f' · {why.group(1).split(" · ")[0]}' if why and why.group(1) else '')
+    return f'<b>{_day(g["kick"])}</b>, {_clock(g["kick"])} ET · {label}'
+
+
 def marquee_list(games):
     """The home page's one list of big games: featured games in popularity order (Dylan, 2026-12-20: one section, not two)."""
     rows = ''
     for g in sorted(games, key=lambda g: g['kick']):
         ours, mkt = _line(g, g['ours']), _line(g, g['market'])
-        why = re.search(r'class="fx-reason">(.*?)</span>', FX.get(g['gid'], ''))       # 'Top 25 clash · No. 10 vs No. 16'
-        label = theme.esc(g['league'].upper()) + (f' · {why.group(1).split(" · ")[0]}' if why and why.group(1) else '')
         nums = f'Ours <b>{theme.esc(ours)}</b>' if ours else ''
-        rows += (f'<li><a href="{g["href"]}"><span class="d"><b>{_day(g["kick"])}</b>, {_clock(g["kick"])} ET · {label}</span>'
+        rows += (f'<li><a href="{g["href"]}"><span class="d">{_when(g)}</span>'
                  f'{_tile(g, 0)}<span class="t">{theme.esc(g["names"][0])}</span><span class="x">{nums}</span>'
                  f'{_tile(g, 1)}<span class="t">{theme.esc(g["names"][1])}</span>'
                  f'<span class="x">{"Market " + theme.esc(mkt) if mkt else "No line yet"}</span></a></li>')
@@ -1314,7 +1319,7 @@ def lead_game():
         if m:
             card = re.sub(rf'<div class="side"(?: style="[^"]*")?>(?=<span class="logo md[^"]* {re.escape(cls)}")',
                           f'<div class="side" style="--band2:{m.group(1)};--tink:{m.group(2)}">', card, count=1)
-    return g['gid'], f'<div class="lead">{card}</div>'
+    return g['gid'], f'<div class="lead"><p class="d">{_when(g)}{" · Neutral site" if g["neutral"] else ""}</p>{card}</div>'
 
 
 def ratings_list(sport, n=5):
@@ -1401,9 +1406,9 @@ def landing(results):
     stale = [SPORT_LABEL[p[:-5]] for p in sorted(ACTIVE) if not results.get(p, True)]
     rest = [g for g in games if g['gid'] != gid]
     picks = marquee.pick([g for g in rest if g['gid'] in FX] or rest, 6)
-    home = (f'<div class="hometop">{lead or "<p>No games today.</p>"}<aside><h2 class="rule">Featured games</h2>'
-            f'{marquee_list(picks) if picks else "<p>No games in the next week.</p>"}'
-            '<a class="morelink" href="featured.html">All featured games</a></aside></div>'
+    home = ('<div class="homehead"><h2>Featured games</h2><a href="featured.html">See all</a></div>'
+            f'<div class="hometop{"" if lead else " nolead"}">{lead}<div>'
+            f'{marquee_list(picks) if picks else "<p>No games in the next week.</p>"}</div></div>'
             f'<div class="home3">{"".join(ratings_list(x) for x in show)}{injury_list(games)}</div>'
             '<p class="homenote">We rate every team, set our own line for each game and compare it with the betting market. The '
             'Research Assistant then looks for why they differ. Research and education, not picks. '

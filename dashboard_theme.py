@@ -1193,7 +1193,7 @@ nav.tabs button:hover, nav.tabs button.on { color: var(--ink); }
 .pagehead.home h1.title { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); } .pagehead.home .wrap { padding-top: 6px; }
 .page { padding-top: 16px; }
 
-@media (min-width: 761px) and (max-width: 1180px) { .pagehead .wrap { flex-wrap: wrap; } .pagehead .meta { order: 1; } nav.tabs { order: 2; width: 100%; } h1.title { padding-bottom: 2px; } .tabmore { order: 3; } }
+@media (min-width: 761px) and (max-width: 1180px) { .pagehead .wrap { flex-wrap: wrap; row-gap: 0; } .pagehead .meta { order: 1; } nav.tabs { order: 2; width: 100%; } h1.title { padding-bottom: 2px; } .tabmore { order: 3; } }
 @media (min-width: 1181px) { .tabmore { display: none !important; } nav.tabs { flex: none; } }
 .pagehead .meta > span:first-child:not(:last-of-type) { display: none; }   /* the season: the games say it */
 /* Section headings: a heading on a rule */
@@ -1277,14 +1277,16 @@ h3.fxday { margin: 18px 0 0; font: 700 24px/1.1 var(--display); padding-bottom: 
 @media (min-width: 1000px) { .listed .fx .card.game.gx { grid-template-rows: auto auto auto auto auto 1fr; align-items: start; padding-top: 7px; } .listed .fx .gx > .gfront { margin-top: -30px; } }
 .listed .card.game.gx .gmkt.none > b, .listed .card.game.gx .gmkt.none > span:not(.k) { font: 500 14px/1.3 var(--body) !important; color: var(--muted); white-space: normal; }
 /* Home page */
-.hometop { display: grid; grid-template-columns: minmax(0, 1fr) 404px; gap: 40px; padding-top: 8px; }
-.lead .fx { margin: 0; } .lead .fx-top { padding: 0 0 10px; border: 0; background: none; } .lead .fx-reason { font-size: 16px; }
+.homehead { display: flex; align-items: baseline; justify-content: space-between; gap: 16px; padding: 4px 0 9px; border-bottom: 3px solid var(--rule); } .homehead h2 { margin: 0; font: 800 30px/1.1 var(--display); } .homehead a { color: var(--accent); font-weight: 600; text-decoration: none; }
+.hometop { display: grid; grid-template-columns: minmax(0, 1fr) 404px; gap: 40px; } .hometop.nolead { grid-template-columns: 1fr; }
+.lead .d { margin: 0; padding: 9px 0 8px; font-size: 15px; line-height: 1.3; color: var(--muted); } .lead .d b { color: var(--ink); font-weight: 600; } .lead .fx-top, .lead .card.game.gx > header { display: none; }
+.lead .fx { margin: 0; }
 .lead .card.game.gx { display: grid; grid-template-columns: 1fr 1fr; border: 0; border-radius: 0; background: none; }
-.lead .gx > .side, .lead .gx > .side ~ .side { grid-row: 1; height: 146px; padding: 0 24px !important; background: var(--band2, var(--mast)); color: var(--tink, #fff); } .lead .gx > .side ~ .side { flex-direction: row-reverse; text-align: right; border-left: 2px solid var(--bg) !important; }
+.lead .gx > .side, .lead .gx > .side ~ .side { grid-row: 1; height: 112px; padding: 0 24px !important; background: var(--band2, var(--mast)); color: var(--tink, #fff); } .lead .gx > .side ~ .side { flex-direction: row-reverse; text-align: right; border-left: 2px solid var(--bg) !important; }
 .lead .side .logo { display: none; } .lead .gx .gname { font: 800 44px/1 var(--display); } .lead .tlink:hover { color: inherit; } .lead .favbtn { color: inherit; opacity: .7; }
-.lead .gx > header { grid-area: 2 / 1 / 3 / 3; padding: 13px 0 4px !important; font: 600 14.5px/1.3 var(--body); justify-content: flex-start; gap: 14px; } .lead .gx > .gtags { grid-area: 3 / 1 / 4 / 3; padding: 0; } .lead .gtag { background: none; color: var(--muted); padding: 0; font: 600 14.5px/1.3 var(--body); }
-.lead .gfront { grid-area: 4 / 1 / 5 / 3; padding: 0; } .lead .card.game .gfront > div { margin: 8px 0 0 !important; font-size: 16px !important; }
-.lead .card.game .gfront > .gra, .lead .card.game .gfront > .gsoon { margin: 0 !important; padding: 0 !important; border: 0; background: none; font: 700 30px/1.14 var(--display) !important; text-wrap: pretty; }
+.lead .gx > .gtags { grid-area: 3 / 1 / 4 / 3; padding: 0; } .lead .gtag { background: none; color: var(--muted); padding: 0; font: 600 14.5px/1.3 var(--body); }
+.lead .gfront { grid-area: 4 / 1 / 5 / 3; padding: 12px 0 0; } .lead .card.game .gfront > div { margin: 8px 0 0 !important; font-size: 16px !important; }
+.lead .card.game .gfront > .gra, .lead .card.game .gfront > .gsoon { margin: 0 !important; padding: 0 !important; border: 0; background: none; font: 700 26px/1.16 var(--display) !important; text-wrap: pretty; }
 .lead .card.game .gfront .grh { display: block; margin: 2px 0 4px; font: 600 14.5px/1.3 var(--body); color: var(--accent); }
 .lead .card.game.gx > footer, .lead .gx > .gtot { grid-row: 5; margin: 16px 0 4px; padding: 11px 0 12px; border: 0; border-top: 1px solid var(--rule); border-bottom: 1px solid var(--line); background: none; } .lead .gx > footer { grid-column: 1; } .lead .gx > .gtot { grid-column: 2; padding-left: 20px !important; position: relative; } .lead .gtot::before { content: ""; position: absolute; left: 0; top: 10px; bottom: 10px; width: 1px; background: var(--line); }
 .lead .gx:not(:has(.gtot)) > footer { grid-column: 1 / 3; }
@@ -1303,7 +1305,7 @@ h2.rule { margin: 0; padding-bottom: 9px; border-bottom: 3px solid var(--rule); 
 @media (max-width: 1120px) { .more-links { display: none; } div[aria-label=Account] nav > span:first-child { display: none; } }
 div[aria-label=Account] nav > span:first-child:has(+ span) { display: none; }
 @media (min-width: 1121px) { .more-links { margin-left: auto; margin-right: 210px; } body:not(:has(div[aria-label=Account])) .more-links { margin-right: 0; } }
-@media (max-width: 999.98px) { .hometop, .home3 { grid-template-columns: 1fr; gap: 28px; } .home3 { margin-top: 26px; } }
+@media (max-width: 999.98px) { .hometop, .home3 { grid-template-columns: 1fr; gap: 28px; } .hometop { gap: 14px; } .home3 { margin-top: 26px; } }
 @media (max-width: 920px) {
   .mast .wrap { flex-wrap: wrap; height: auto; gap: 0; padding-top: 8px; } .mark { font-size: 21px; line-height: 40px; }
   nav.sports { order: 9; width: 100%; height: 42px; } nav.sports a { padding: 3px 0 0; margin-right: 20px; font-size: 16px; }
@@ -1313,11 +1315,12 @@ div[aria-label=Account] nav > span:first-child:has(+ span) { display: none; }
   .pagehead { position: sticky; top: var(--mast-top, 0px); z-index: 30; } .pagehead .wrap { display: block; padding-top: 14px; } h1.title { font-size: 30px; padding: 0; margin: 0; }
   .pagehead .meta { padding: 2px 0 0; font-size: 13px; } .pagehead .wrap { display: flex; flex-direction: column; align-items: stretch; gap: 0; } .pagehead .meta { order: 2; margin: 0; } nav.tabs { order: 3; } .pagehead.home .meta { display: none; }
   nav.tabs button { padding: 10px 0; } .strip a { width: 176px; padding-inline: 12px; } body:has(.pagehead:not(.home)) .strip { display: none; }
-  .hometop { padding-top: 0; gap: 24px; } .lead .gx > .side, .lead .gx > .side ~ .side { height: 84px; padding: 0 16px !important; } .lead .gx .gname { font-size: 30px; } .lead .fx { margin-inline: 0; }
+  .homehead { padding-top: 0; } .homehead h2 { font-size: 26px; } .hometop { gap: 6px; } .lead .gx > .side, .lead .gx > .side ~ .side { height: 58px; padding: 0 16px !important; } .lead .gx .gname { font-size: 26px; } .lead .fx { margin-inline: 0; }
   .lead .favbtn, .lead .gfront > .gwhy, .lead .gfront > .gwhen { display: none; }      /* both are in Full details and on the sport page */
-  .lead .card.game .gfront > .gra, .lead .card.game .gfront > .gsoon { font-size: 23px !important; }
-  .lead .card.game.gx > footer { grid-area: 5 / 1 / 6 / 3; margin-bottom: 0; border-bottom: 0; } .lead .gx > .gtot { grid-area: 6 / 1 / 7 / 3; margin: 0; border-top: 1px solid var(--line); padding-left: 0 !important; } .lead .gtot::before { display: none; }
-  .lead .card.game.gx footer > div > b, .lead .card.game.gx footer > div > span:not(.k), .lead .gtot > div > b, .lead .gtot > div > span:not(.k), .lead .fnm::before, .lead .card.game.gx .ggap .edge { font-size: 22px; }
+  .lead .gfront { padding-top: 9px; } .lead .card.game .gfront > .gra, .lead .card.game .gfront > .gsoon { font: 500 16px/1.4 var(--body) !important; } .lead .card.game .gfront .grh { display: inline; margin: 0 5px 0 0; font: 700 16px/1.4 var(--body); }
+  .lead .card.game.gx > footer { grid-column: 1 / 3; margin: 10px 0 0; padding: 9px 0 0; border-top-color: var(--line); border-bottom: 0; } .lead .gx > .gtot { display: none; }      /* the total is in Full details */
+  .lead .card.game.gx footer > div > b, .lead .card.game.gx footer > div > span:not(.k), .lead .fnm::before, .lead .card.game.gx .ggap .edge { font-size: 21px; }
+  .lead .card.game .gacts { padding: 2px 0 4px; border-bottom: 1px solid var(--line); }
 }
 @media (max-width: 560px) {
   .logo.md { width: 33px; height: 20px; } .listed .gx .gname { font: 600 15.5px/1.1 var(--display); } .listed .gx .side { gap: 6px; } .listed .favbtn { margin: 0 0 0 -3px; padding: 0; font-size: 14px; }
