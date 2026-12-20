@@ -1,19 +1,19 @@
 {
  "sport": "nhl",
- "generated": "2026-12-20T16:49:50-05:00",
+ "generated": "2026-12-20T17:20:10-05:00",
  "teams": {
   "NSH": {
-   "checked": "2026-12-20T14:22:28-05:00",
+   "checked": "2026-12-20T17:20:10-05:00",
    "tonight": {
     "gid": "20261220_NSH_NJ",
-    "text": "Predators goalie Justus Annunen is listed in goal; some previews list Juuse Saros, so check before puck drop.",
+    "text": "Goalie Justus Annunen is confirmed in goal.",
     "source": "RotoWire NHL lineups",
     "url": "https://www.rotowire.com/hockey/nhl-lineups.php",
     "date": "2026-12-20"
    },
    "watch": [],
    "goalie": "Justus Annunen",
-   "goalie_status": "expected",
+   "goalie_status": "confirmed",
    "injuries": "None reported."
   },
   "STL": {
@@ -229,7 +229,7 @@
    }
   },
   "NJ": {
-   "checked": "2026-12-20T14:22:28-05:00",
+   "checked": "2026-12-20T17:20:10-05:00",
    "tonight": {
     "gid": "20261220_NSH_NJ",
     "text": "Goalie Connor Hellebuyck is confirmed in goal. Devils played last night.",
@@ -1127,10 +1127,10 @@
    ]
   },
   "20261220_NSH_NJ": {
-   "checked": "2026-12-20T14:22:28-05:00",
+   "checked": "2026-12-20T17:20:10-05:00",
    "verdict": "partly",
-   "why": "Predators goalie Justus Annunen may start, which would help the Devils, so it does not explain the market. The Devils played last night. Part of the difference is still unexplained.",
-   "story": "Predators goalie Justus Annunen is listed in goal tonight, though some previews still list Juuse Saros. Devils goalie Connor Hellebuyck is confirmed in goal, one day after the Devils beat Boston 5-2. That makes it a second game in two nights for New Jersey.",
+   "why": "Predators goalie Justus Annunen is confirmed to start, which helps the Devils, so it does not explain the market. The Devils played last night. Part of the difference is still unexplained.",
+   "story": "Predators goalie Justus Annunen is confirmed in goal, not Juuse Saros. Devils goalie Connor Hellebuyck is confirmed in goal, one day after the Devils beat Boston 5-2. That makes it a second game in two nights for New Jersey.",
    "basis": "reported",
    "numbers": {
     "gap_left": 0.2
@@ -1154,7 +1154,11 @@
      "url": "https://www.rotowire.com/hockey/nhl-lineups.php",
      "date": "2026-12-20"
     }
-   ]
+   ],
+   "update": {
+    "text": "Predators confirmed Justus Annunen, not Juuse Saros, as the starting goalie.",
+    "at": "2026-12-20T17:20:10-05:00"
+   }
   },
   "20261220_SEA_COL": {
    "checked": "2026-12-20T16:49:50-05:00",
