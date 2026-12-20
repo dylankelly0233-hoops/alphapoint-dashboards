@@ -1,6 +1,6 @@
 {
  "sport": "cbb",
- "generated": "2026-12-20T15:14:03-05:00",
+ "generated": "2026-12-20T16:22:50-05:00",
  "teams": {
   "Dayton": {
    "checked": "2026-12-19T15:18:24-05:00",
@@ -429,7 +429,7 @@
   },
   "Colorado State": {
    "watch": [],
-   "checked": "2026-12-18T15:22:27-05:00"
+   "checked": "2026-12-20T16:22:50-05:00"
   },
   "Duke": {
    "checked": "2026-12-20T11:42:04-05:00",
@@ -604,17 +604,8 @@
    "checked": "2026-12-13T11:42:13-05:00"
   },
   "Utah State": {
-   "checked": "2026-12-18T18:23:08-05:00",
-   "watch": [
-    {
-     "direction": "unclear",
-     "since": "2026-12-12",
-     "text": "Utah State guard Solomon Callaghan (28.9 minutes a game) missed the Dec. 12 Winthrop game and is listed questionable; forward Collin Mulholland is also questionable. Reports on Callaghan for Saturday conflict.",
-     "source": "Covers injury report",
-     "url": "https://www.covers.com/sport/basketball/ncaab/injuries",
-     "date": "2026-12-18"
-    }
-   ]
+   "checked": "2026-12-20T16:22:50-05:00",
+   "watch": []
   },
   "VCU": {
    "watch": [],
@@ -861,8 +852,8 @@
    "checked": "2026-12-12T10:20:12-05:00"
   },
   "George Washington": {
-   "watch": [],
-   "checked": "2026-12-12T10:20:12-05:00"
+   "checked": "2026-12-20T16:22:50-05:00",
+   "watch": []
   },
   "Indiana": {
    "watch": [],
@@ -1351,7 +1342,7 @@
   },
   "Florida Atlantic": {
    "watch": [],
-   "checked": "2026-12-18T12:20:05-05:00"
+   "checked": "2026-12-20T16:22:50-05:00"
   },
   "Lafayette": {
    "watch": [],
@@ -4594,10 +4585,12 @@
    }
   },
   "401923266": {
-   "checked": "2026-12-19T19:40:00-05:00",
+   "checked": "2026-12-20T16:22:50-05:00",
    "swings": {
     "Florida Atlantic": "Nothing found: Florida Atlantic lost 72-50 at Loyola Chicago on Dec. 18, and Covers lists no injuries for the Owls."
-   }
+   },
+   "story": "Colorado State forward Jaden Ghoreishi is listed out indefinitely, per Athlon Sports. Florida Atlantic's Josh Harris is questionable (may or may not play), per Capper's Picks. No official report was found.",
+   "basis": "reported"
   },
   "401921677": {
    "checked": "2026-12-19T20:20:44-05:00",
@@ -4668,7 +4661,38 @@
    "swings": {
     "Tulsa": "Nothing found: no Tulsa injuries are listed, so the 6-point swing looks like our rating catching up after its recent wins over Jackson State and Florida A&M rather than a player change."
    },
-   "checked": "2026-12-20T15:14:03-05:00"
+   "checked": "2026-12-20T15:14:03-05:00",
+   "total": {
+    "why": "San Francisco has slowed down lately, with fewer possessions per game over its last three games than all season. Our total does not use pace, so we likely project more scoring than the market."
+   }
+  },
+  "401911216": {
+   "checked": "2026-12-20T16:22:50-05:00",
+   "verdict": "unexplained",
+   "why": "We found no news that explains the market's lower number on Utah State. Guard Solomon Callaghan played Saturday, so he is not an absence.",
+   "story": "Utah State guard Solomon Callaghan missed the Dec. 12 Winthrop game but played and scored 10 points in Saturday's win over Tulsa. We found no new injuries for either team.",
+   "basis": "reported",
+   "numbers": {
+    "gap_left": 6.4
+   },
+   "sources": [
+    {
+     "source": "KUTV",
+     "url": "https://kutv.com/sports/utah-state-beats-tulsa-80-69-at-texas-legends-classic",
+     "date": "2026-12-19"
+    }
+   ],
+   "reasons": [
+    {
+     "text": "Utah State guard Solomon Callaghan played and scored 10 points in the Dec. 19 win over Tulsa, so he is not an absence for this game.",
+     "source": "KUTV",
+     "url": "https://kutv.com/sports/utah-state-beats-tulsa-80-69-at-texas-legends-classic",
+     "date": "2026-12-19"
+    }
+   ],
+   "swings": {
+    "George Washington": "Nothing found: the market moved on George Washington without a clear reason; the Colonials beat San Francisco 79-75 on Dec. 19."
+   }
   }
  }
 }

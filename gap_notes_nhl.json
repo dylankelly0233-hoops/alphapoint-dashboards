@@ -1,6 +1,6 @@
 {
  "sport": "nhl",
- "generated": "2026-12-20T15:14:03-05:00",
+ "generated": "2026-12-20T16:22:50-05:00",
  "teams": {
   "NSH": {
    "checked": "2026-12-20T14:22:28-05:00",
@@ -135,10 +135,10 @@
    "injuries": "Troy Terry is out; Jeff Malott and Tim Washe are out."
   },
   "BUF": {
-   "checked": "2026-12-20T13:22:02-05:00",
+   "checked": "2026-12-20T16:22:50-05:00",
    "tonight": {
     "gid": "20261220_LA_BUF",
-    "text": "Sabres goalie Ukko-Pekka Luukkonen is expected in goal.",
+    "text": "Sabres goalie Ukko-Pekka Luukkonen is expected in goal; no starter is confirmed.",
     "source": "https://www.dailyfaceoff.com/starting-goalies",
     "url": "https://www.dailyfaceoff.com/starting-goalies",
     "date": "2026-12-20"
@@ -146,7 +146,7 @@
    "goalie": "Ukko-Pekka Luukkonen",
    "goalie_status": "expected",
    "watch": [],
-   "injuries": "Jason Zucker, Matt Grzelcyk, Noah Ostlund and Mattias Samuelsson are out."
+   "injuries": "Matt Grzelcyk, Noah Ostlund and Mattias Samuelsson are out (injured reserve); Jason Zucker is day-to-day."
   },
   "SEA": {
    "checked": "2026-12-20T14:22:28-05:00",
@@ -483,10 +483,10 @@
    }
   },
   "LA": {
-   "checked": "2026-12-20T13:22:02-05:00",
+   "checked": "2026-12-20T16:22:50-05:00",
    "tonight": {
     "gid": "20261220_LA_BUF",
-    "text": "Kings goalie Carter George is expected in goal with Darcy Kuemper on injured reserve.",
+    "text": "Kuemper is on injured reserve; Carter George is expected in goal, though Anton Forsberg is possible and no starter is confirmed.",
     "source": "https://www.dailyfaceoff.com/starting-goalies",
     "url": "https://www.dailyfaceoff.com/starting-goalies",
     "date": "2026-12-20"
@@ -1097,11 +1097,11 @@
    }
   },
   "20261220_LA_BUF": {
-   "checked": "2026-12-20T13:22:02-05:00",
+   "checked": "2026-12-20T16:22:50-05:00",
    "verdict": "partly",
    "basis": "reported",
    "why": "Kings starter Darcy Kuemper is on injured reserve, and Carter George is expected in goal. The Kings also played last night. Part of the difference is still unexplained.",
-   "story": "Kings goalie Darcy Kuemper is on injured reserve, and Carter George is expected to start, which hurts Los Angeles. Sabres goalie Ukko-Pekka Luukkonen is likely to start, and Buffalo has four skaters out.",
+   "story": "Kings goalie Darcy Kuemper is on injured reserve until about Dec. 26, so Carter George or Anton Forsberg starts; Forsberg played Saturday, so George is more likely. Sabres goalie Ukko-Pekka Luukkonen is expected to start, and Buffalo has several skaters out.",
    "numbers": {
     "gap_left": 0.15
    },
