@@ -1,6 +1,6 @@
 {
  "sport": "nba",
- "generated": "2026-12-19T19:40:00-05:00",
+ "generated": "2026-12-20T11:21:08-05:00",
  "teams": {
   "CLE": {
    "checked": "2026-12-18T15:22:27-05:00",
@@ -58,15 +58,24 @@
    "watch": []
   },
   "WSH": {
-   "checked": "2026-12-18T15:22:27-05:00",
+   "checked": "2026-12-20T11:21:08-05:00",
    "tonight": {
-    "gid": "20261218_NY_WSH",
-    "text": "Wizards have three players out; Alex Sarr is questionable (may or may not play).",
+    "gid": "20261220_WSH_BKN",
+    "text": "Wizards forward Anthony Davis and guard Tre Johnson are questionable (may or may not play); three other players are out.",
     "source": "RotoWire NBA lineups",
     "url": "https://www.rotowire.com/basketball/nba-lineups.php",
-    "date": "2026-12-18"
+    "date": "2026-12-20"
    },
-   "watch": []
+   "watch": [
+    {
+     "direction": "unclear",
+     "since": "2026-11-28",
+     "text": "The Wizards fired head coach Brian Keefe on Nov. 28; Adam Caporn is interim coach for the rest of the season.",
+     "source": "Eurohoops",
+     "url": "https://www.eurohoops.net/en/nba-news/2042441/the-washington-wizards-part-ways-with-brian-keefe/",
+     "date": "2026-11-28"
+    }
+   ]
   },
   "MIN": {
    "checked": "2026-12-18T15:22:27-05:00",
@@ -168,24 +177,24 @@
    "watch": []
   },
   "TOR": {
-   "checked": "2026-12-18T17:16:20-05:00",
+   "checked": "2026-12-20T11:21:08-05:00",
    "tonight": {
-    "gid": "20261218_GS_TOR",
-    "text": "Raptors Scottie Barnes, Kawhi Leonard and Trayce Jackson-Davis are out; Collin Murray-Boyles and Jamison Battle are day-to-day.",
-    "source": "Raptors Republic",
-    "url": "https://raptorsrepublic.com/2026/12/18/gameday-warriors-raptors-december-18th/",
-    "date": "2026-12-18"
+    "gid": "20261220_HOU_TOR",
+    "text": "Raptors forward Scottie Barnes, forward Kawhi Leonard and center Trayce Jackson-Davis are out; center Jakob Poeltl and two others are questionable (may or may not play).",
+    "source": "RotoWire NBA lineups",
+    "url": "https://www.rotowire.com/basketball/nba-lineups.php",
+    "date": "2026-12-20"
    },
    "watch": []
   },
   "BKN": {
-   "checked": "2026-12-18T15:22:27-05:00",
+   "checked": "2026-12-20T11:21:08-05:00",
    "tonight": {
-    "gid": "20261218_ORL_BKN",
-    "text": "Nets have one player out; Egor Demin is questionable (may or may not play).",
+    "gid": "20261220_WSH_BKN",
+    "text": "Nets guard Nolan Traore is out; no other Nets players are listed.",
     "source": "RotoWire NBA lineups",
     "url": "https://www.rotowire.com/basketball/nba-lineups.php",
-    "date": "2026-12-18"
+    "date": "2026-12-20"
    },
    "watch": []
   },
@@ -248,13 +257,13 @@
    "watch": []
   },
   "MEM": {
-   "checked": "2026-12-18T15:22:27-05:00",
+   "checked": "2026-12-20T11:21:08-05:00",
    "tonight": {
-    "gid": "20261218_HOU_MEM",
-    "text": "Grizzlies GG Jackson, Ty Jerome and two other players are out; Quentin Post is doubtful (unlikely to play).",
+    "gid": "20261220_PHX_MEM",
+    "text": "Grizzlies forward Cameron Boozer, guard Ty Jerome and three other players are out.",
     "source": "RotoWire NBA lineups",
     "url": "https://www.rotowire.com/basketball/nba-lineups.php",
-    "date": "2026-12-18"
+    "date": "2026-12-20"
    },
    "watch": []
   },
@@ -292,13 +301,13 @@
    "watch": []
   },
   "HOU": {
-   "checked": "2026-12-18T15:22:27-05:00",
+   "checked": "2026-12-20T11:21:08-05:00",
    "tonight": {
-    "gid": "20261218_HOU_MEM",
-    "text": "Rockets Steven Adams is questionable (may or may not play); nobody is out.",
+    "gid": "20261220_HOU_TOR",
+    "text": "Rockets center Steven Adams is out; no other Rockets players are listed.",
     "source": "RotoWire NBA lineups",
     "url": "https://www.rotowire.com/basketball/nba-lineups.php",
-    "date": "2026-12-18"
+    "date": "2026-12-20"
    },
    "watch": []
   },
@@ -314,13 +323,13 @@
    "watch": []
   },
   "PHX": {
-   "checked": "2026-12-18T15:22:27-05:00",
+   "checked": "2026-12-20T11:21:08-05:00",
    "tonight": {
-    "gid": "20261218_PHX_MIL",
-    "text": "Suns have three players out; Luke Kennard is questionable (may or may not play).",
+    "gid": "20261220_PHX_MEM",
+    "text": "Suns forward Dillon Brooks is doubtful (unlikely to play); guard Luke Kennard is questionable and three players are out.",
     "source": "RotoWire NBA lineups",
     "url": "https://www.rotowire.com/basketball/nba-lineups.php",
-    "date": "2026-12-18"
+    "date": "2026-12-20"
    },
    "watch": []
   },
@@ -1020,6 +1029,31 @@
      "source": "ESPN (Dave McMenamin, via injury wire)",
      "url": "https://www.espn.com/nba/injuries",
      "date": "2026-12-19"
+    }
+   ]
+  },
+  "20261220_PHX_MEM": {
+   "checked": "2026-12-20T11:21:08-05:00",
+   "verdict": "unexplained",
+   "why": "Grizzlies forward Cameron Boozer, guard Ty Jerome and three others are out, and that does not explain a Memphis price this high. Nothing found explains the difference.",
+   "story": "Grizzlies forward Cameron Boozer, guard Ty Jerome and three other players are out. Suns forward Dillon Brooks is doubtful, and Mark Williams and two others are out. Both teams are thin, so lineup news does not clearly point to a reason for the market's view.",
+   "basis": "reported",
+   "numbers": {
+    "gap_left": 3.5
+   },
+   "sources": [
+    {
+     "source": "RotoWire NBA lineups",
+     "url": "https://www.rotowire.com/basketball/nba-lineups.php",
+     "date": "2026-12-20"
+    }
+   ],
+   "reasons": [
+    {
+     "text": "Memphis has played its last three games without Boozer and Jerome, so its recent results already include those absences.",
+     "source": "RotoWire NBA lineups",
+     "url": "https://www.rotowire.com/basketball/nba-lineups.php",
+     "date": "2026-12-20"
     }
    ]
   }

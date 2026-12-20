@@ -1,6 +1,6 @@
 {
  "sport": "cbb",
- "generated": "2026-12-20T08:20:49-05:00",
+ "generated": "2026-12-20T11:21:08-05:00",
  "teams": {
   "Dayton": {
    "checked": "2026-12-19T15:18:24-05:00",
@@ -48,7 +48,7 @@
      "date": "2026-12-19"
     }
    ],
-   "checked": "2026-12-19T22:22:44-05:00"
+   "checked": "2026-12-20T11:21:08-05:00"
   },
   "North Carolina": {
    "checked": "2026-12-19T13:22:49-05:00",
@@ -840,15 +840,15 @@
    ]
   },
   "Florida State": {
-   "checked": "2026-12-12T13:21:06-05:00",
+   "checked": "2026-12-20T11:21:08-05:00",
    "watch": [
     {
      "direction": "too_high",
      "since": "2026-11-24",
-     "text": "Forward Shon Abaev (about 27 minutes and 13 points a game) is out indefinitely and needs surgery on a lower-leg injury from the Nov. 24 UNC Asheville win; most of our rating was built with him.",
-     "source": "Associated Press (Yahoo)",
-     "url": "https://sports.yahoo.com/mens-college-basketball/articles/florida-states-shon-abaev-indefinitely-234720148.html",
-     "date": "2026-11-27"
+     "text": "Forward Shon Abaev is out for the season (ankle) and guard Anthony Robinson II is out (shoulder), so Florida State is weaker than its season results. Guard Martay Barnes is questionable.",
+     "source": "Covers",
+     "url": "https://www.covers.com/sport/basketball/ncaab/injuries",
+     "date": "2026-12-20"
     }
    ]
   },
@@ -896,7 +896,7 @@
   },
   "Missouri": {
    "watch": [],
-   "checked": "2026-12-18T11:42:00-05:00"
+   "checked": "2026-12-20T11:21:08-05:00"
   },
   "NC State": {
    "checked": "2026-12-19T17:30:00-05:00",
@@ -968,7 +968,7 @@
      "date": "2026-12-17"
     }
    ],
-   "checked": "2026-12-19T22:22:44-05:00"
+   "checked": "2026-12-20T11:21:08-05:00"
   },
   "Texas State": {
    "checked": "2026-12-19T13:22:49-05:00",
@@ -1171,7 +1171,7 @@
   },
   "Houston": {
    "watch": [],
-   "checked": "2026-12-19T01:20:02-05:00"
+   "checked": "2026-12-20T11:21:08-05:00"
   },
   "UTSA": {
    "checked": "2026-12-08T18:20:43-05:00",
@@ -1199,12 +1199,12 @@
    "watch": []
   },
   "Illinois": {
-   "checked": "2026-12-18T11:42:00-05:00",
+   "checked": "2026-12-20T11:21:08-05:00",
    "watch": [
     {
      "direction": "too_low",
      "since": "2026-12-13",
-     "text": "Illinois guard Andrej Stojakovic missed the Penn State game with a bruised sternum and is back in practice before Sunday's Missouri game; if he plays, Illinois is stronger than its last result.",
+     "text": "Illinois guard Andrej Stojakovic missed the Penn State game and is listed questionable (may or may not play) for Missouri; if he plays, Illinois is stronger than its last result.",
      "source": "Yahoo Sports",
      "url": "https://sports.yahoo.com/mens-college-basketball/articles/illinois-andrej-stojakovic-injury-good-165528844.html",
      "date": "2026-12-17"
@@ -4596,7 +4596,7 @@
    "basis": "reported"
   },
   "401919045": {
-   "checked": "2026-12-19T22:22:44-05:00",
+   "checked": "2026-12-20T11:21:08-05:00",
    "verdict": "partly",
    "why": "Northwestern's leading scorer Jake West may sit with a knee injury, and Oklahoma State guard Jordan Burks is also hurt. Part of the difference is still unexplained.",
    "story": "Northwestern guard Jake West, the team's leading scorer, is questionable with a knee injury and missed the last game. Oklahoma State's Jordan Burks hurt his knee against Oral Roberts, and his status is unclear. Watch for both players' status before tip-off in Tulsa.",
@@ -4637,6 +4637,11 @@
    "swings": {
     "Oklahoma State": "Guard Jordan Burks hurt his knee in the Dec. 17 win over Oral Roberts and his status is unclear; we found no other news behind the swing."
    }
+  },
+  "401909703": {
+   "checked": "2026-12-20T11:21:08-05:00",
+   "story": "Florida State is short at guard: forward Shon Abaev is out for the season and guard Anthony Robinson II is out, while freshman guard Martay Barnes is questionable (may or may not play). Houston has no injuries listed. That hurts the Seminoles.",
+   "basis": "reported"
   }
  }
 }
