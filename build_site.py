@@ -741,11 +741,12 @@ def best_spots():
             right = (f'<span class="{cls}" title="{theme.esc(tip)}">{100 * best["p"]:.1f}%'
                      f'<small> / {100 * need:.1f}% needed</small></span>')
         more = f' · {len(rs)} reasons' if len(rs) > 1 else ''
+        m = re.fullmatch(r'(.+?) \((.+)\)', rs[0][2])                 # 'UConn −3.5 (opponent 9 pts better ...)'
+        pick, because = m.groups() if m else (rs[0][2], '')
         return (f'<li data-sport="{theme.esc(s["sport"])}" data-strat="{" ".join(keys)}"><details class="spot"><summary>'
-                f'<span class="sday">{theme.esc(when)}</span>{league_mark(s["sport"])}'
-                f'<span class="smain"><span class="smatch">{theme.esc(rs[0][2])}</span>'
-                f'<span class="sline"><span class="stime">{theme.esc(when)} · </span>{theme.esc(s["away"])} @ '
-                f'{theme.esc(s["home"])} · {theme.esc(src)}{more}</span>{rs[0][4]}</span>'
+                f'<span class="smain"><span class="sline">{theme.esc(when)} · {theme.esc(s["sport"])} · {theme.esc(s["away"])} @ {theme.esc(s["home"])}</span>'
+                f'<span class="smatch">{theme.esc(pick)}</span>'
+                f'<span class="swhy"><b>{theme.esc(src)}</b>{": " + theme.esc(because) if because else ""}{more}</span>{rs[0][4]}</span>'
                 f'<span class="sedge">{_badge(rs[0][1])}{right}</span></summary>'
                 f'<div class="sdetail">{"".join(r[3] for r in rs)}{_labels(s)}'
                 + (f'<p class="hint">Our own ratings lean the other way here (ours {theme.esc(s["ours"])}, market '
@@ -796,7 +797,7 @@ def best_spots():
                + ''.join(chip('sport', sp, f'{sp} {n}') for sp, n in sorted(sports.items(), key=lambda x: order.index(x[0]) if x[0] in order else 9))
                + '</div><div class="sfilters" role="group" aria-label="Filter by strategy">' + chip('strat', 'all', 'All strategies', True)
                + ''.join(chip('strat', k, f'{STRATEGY_SHORT.get(k, "System")} {n}')
-                         for k, n in sorted(strats.items(), key=lambda x: (x[0] == 'watch', -x[1]))) + '</div>') if allr else ''
+                         for k, n in sorted(strats.items(), key=lambda x: (x[0] == 'watch', -x[1]))) + '</div>') if len(allr) > 5 else ''     # a short list needs no filters
     script = r"""<script>(function(){var root=document.querySelector('.spots');if(!root)return;var f={sport:'all',strat:'all'};
 function apply(){var any=false;root.querySelectorAll('li[data-sport]').forEach(function(li){var ok=(f.sport==='all'||li.dataset.sport===f.sport)&&(f.strat==='all'||li.dataset.strat.split(' ').indexOf(f.strat)>=0);li.hidden=!ok;if(ok)any=true;});
 var filtered=f.sport!=='all'||f.strat!=='all';root.querySelectorAll('details.sgroup').forEach(function(g){var n=g.querySelectorAll('li[data-sport]:not([hidden])').length;g.hidden=!n;g.querySelector('.scount').textContent=n;if(filtered&&n)g.open=true;});
@@ -804,10 +805,9 @@ var none=root.querySelector('.sfnone');if(none)none.hidden=any;}
 root.querySelectorAll('.schip').forEach(function(c){c.addEventListener('click',function(){var k=c.dataset.k;f[k]=c.dataset.v;root.querySelectorAll('.schip[data-k="'+k+'"]').forEach(function(x){x.setAttribute('aria-pressed',x.dataset.v===f[k]?'true':'false');});apply();});});})();</script>"""
     if not allr:
         body = '<p class="hint spotnone">Nothing qualifies in the next 7 days.</p>'
-    return ('<section class="card spots"><div class="spots-head"><h2>Best spots</h2>'
-            '<span class="hint"><b>Research, not picks.</b> Games where a strategy that passed our tests applies · next 7 days · tap a game for why · '
-            '<a href="#spotsguide" onclick="showTab(\'spotsguide\'); window.scrollTo(0, 0)">How this works →</a>'
-            '</span></div>' + filters + body
+    return ('<section class="card spots"><p class="pagelead">Games in the next 7 days where a strategy that passed our tests applies. Research, '
+            'not picks. <a href="#spotsguide" onclick="showTab(\'spotsguide\'); window.scrollTo(0, 0)">See the strategies</a></p>'
+            + filters + body
             + ('<p class="hint spotnone sfnone" hidden>Nothing matches these filters.</p>' + script if allr else '')
             + '</section>')
 
@@ -1119,18 +1119,19 @@ def strategy_cards(sport=None):
         card = (f'<section class="card strat" id="strat-{key}"><h3>{theme.esc(sy.NAMES.get(key, key))}</h3>'
                   f'<p class="stratmeta">{_badge(t) if t and on else "<span class=\"tm timing\">Tracking</span>"}'
                   f'<span>{theme.esc(SPORT_LABEL[sport] if sport else sports)}</span></p>'
-                  + (f'<p class="hint"><b>Not on Best spots.</b> {theme.esc(why_not)}'
+                  + f'<div class="sbody"><p>{theme.esc(what)}</p>'
+                  f'<details><summary>{"Why it can work" if on else "Why it can work, and why it is not proven"}</summary>'
+                  f'<p>{theme.esc(why.format(proven=proven_list(sport)))}</p>'
+                  + (f'<p><b>Not on Best spots.</b> {theme.esc(why_not)}'
                      + ('' if key in ('nfl_def_fade', 'mlb_aces_under') else
                         ' It shows on game cards (grey).' if key in ('cfb_lag', 'nba_cold_over') else
                         ' It still shows on game cards (grey), and is re-tested every month.')
                      + '</p>' if not on else '')
-                  + f'<p><b>What it does.</b> {theme.esc(what)}</p>'
-                  f'<p><b>Why it can work.</b> {theme.esc(why.format(proven=proven_list(sport)))}</p>'
-                  f'<p class="{"srec" if sport else "hint"}"><b>{"Past seasons" if now else "Record"}:</b> {theme.esc(strategy_record(key, sysr, sport))}</p>'
-                  + (f'<p class="{"srec" if sport else "hint"}"><b>Live:</b> {theme.esc(now)}</p>' if now else '')
-                  + ''
-                  + (f'<p class="hint"><b>Checks:</b> {theme.esc(criteria_text(key))}</p>' if criteria_text(key) else '')
-                  + '</section>')
+                  + (f'<p><b>Checks:</b> {theme.esc(criteria_text(key))}</p>' if criteria_text(key) else '')
+                  + '</details></div>'
+                  f'<div class="srecs"><p><b>{"Past seasons" if now else "Record"}</b> {theme.esc(strategy_record(key, sysr, sport))}</p>'
+                  + (f'<p><b>Live</b> {theme.esc(now)}</p>' if now else '')
+                  + '</div></section>')
         if on:
             cards += card
         else:
@@ -1142,10 +1143,10 @@ def league_strategies(sport):
     """The Strategies tab on a league page (Dylan, 2026-12-10): this league's strategies, the proven ones first, with their
     past-season and live records. Added to the built page by add_strategies, so every build has the latest numbers."""
     cards, tracked = strategy_cards(sport)
-    lead = ('<section class="card"><h3>Strategies</h3><p>A strategy is a simple rule that points to one side of a game. We test each '
-            'one on past seasons, then keep score on new games. <b>Past seasons</b> is how it did in our tests. <b>Live</b> is how it '
-            'has done on real games since we started keeping score, updated every hour. Past results are no guarantee. This is '
-            'research, not picks. <a href="index.html#spotsguide">How we test, and what the labels mean</a></p></section>')
+    lead = '<p class="pagelead">Simple rules that point to one side of a game, tested on past seasons. Research, not picks.</p>'
+    notes = ('<details class="guidebit"><summary>How to read this</summary><div><p><b>Past seasons</b> is how a strategy did in our tests. '
+             '<b>Live</b> is how it has done on real games since we started keeping score, updated every hour. Past results are no '
+             'guarantee. <a href="index.html#spotsguide">How we test, and what the labels mean</a></p></div></details>')
     if not cards and not tracked:
         body = ('<section class="card"><h3>None yet</h3><p>We have tested many hockey ideas on past seasons, such as fading backup goalies '
                 'and tired teams. None has held up well enough to list or track. If one does, it will show here.</p></section>')
@@ -1153,10 +1154,10 @@ def league_strategies(sport):
         body = ((f'<h2 class="stratsh">Passed our tests</h2><div class="stratgrid">{cards}</div>' if cards else '')
                 + (f'<h2 class="stratsh">Tracking: not proven yet</h2><div class="stratgrid">{tracked}</div>' if tracked else ''))
     css = '\n'.join(l for l in LANDING_CSS.splitlines() if l.startswith(('.tm', '.strat', '@media (max-width: 560px) { .stratgrid'))
-                    or l.startswith('      border-radius: 4px; color: #fff; margin-right: 6px'))
+                    or l.startswith('      border-radius: 3px; color: #fff; margin-right: 6px'))
     return (f'<style>{css}\n.leaguestrats {{ display: grid; gap: 16px; }} .leaguestrats .card {{ padding: 16px 18px; }} .leaguestrats h3 {{ margin: 0 0 8px; }}'
             f'.leaguestrats p {{ margin: 0 0 10px; font-size: 14px; line-height: 1.5; }} .leaguestrats p:last-child {{ margin-bottom: 0; }} .leaguestrats a {{ color: var(--accent); }} '
-            f'.leaguestrats .srec {{ background: rgba(100, 116, 139, .1); border-radius: 6px; padding: 8px 10px; }}</style><div class="info leaguestrats">{lead}{body}</div>')
+            f'.leaguestrats .srec {{ background: rgba(100, 116, 139, .1); border-radius: 6px; padding: 8px 10px; }}</style><div class="info leaguestrats">{lead}{body}{notes}</div>')
 
 
 def add_strategies(page):
@@ -1183,7 +1184,7 @@ def spots_guide():
     intro = [
         ('How Best spots works',
          '<p>Best spots lists upcoming games where a strategy that <b>passed all of our tests</b> applies. Anything '
-         'short of that is listed under Tracking below and stays off. Past results are no guarantee, each strategy shows '
+         'short of that is listed under Tracking above and stays off. Past results are no guarantee, each strategy shows '
          'its past-season test and its live results since we started keeping score, and this is research, not picks.</p><details class="method"><summary>The tests, and when a strategy is '
          'paused</summary><div>To be listed, it beat the line in the earlier and later years of past seasons on its own; the low end of its likely win rate is '
          '51% or better (not a near miss); it has 300+ past games; its rule was set before the later years were looked at; '
@@ -1191,9 +1192,8 @@ def spots_guide():
          'break-even over the last five seasons. Once listed, it is paused if it stops working on new games: if its last '
          '200 live games drop under 50%, or sooner, after 20+ live games, if its record is too far under break-even to be '
          'bad luck. '
-         'Everything is re-tested every month, and anything that stops holding up drops off on its own.</div></details><p>Each game is one line: the side, the strategy name, and a '
-         'colored badge for which line it was tested against. Tap it for the details and the game card. Use the chips at the top to show '
-         'one sport or one strategy.</p>'),
+         'Everything is re-tested every month, and anything that stops holding up drops off on its own.</div></details><p>Each game shows the side, the strategy, and a colored badge for which line '
+         'it was tested against. Tap it for the details and the game card.</p>'),
         ('Which line each edge was tested against',
          '<p>Each edge was measured against a specific line, and that decides what the record means:</p>'
          '<dl class="plain">' + badges + '</dl><p>Most of what we have is an <b>Opener edge</b>: the market finds the same '
@@ -1229,10 +1229,11 @@ def spots_guide():
          'card: injuries, weather and how our line is built.</li><li>Treat each row as a reason to look closer, not a bet. '
          'Even the best of these win 54–57% of the time.</li></ol>'),
     ]
-    sec = lambda items: ''.join(f'<section class="card"><h3>{theme.esc(t)}</h3>{c}</section>' for t, c in items)
-    return (f'<div class="info spotsguide">{sec(intro)}<h2 class="stratsh">On Best spots: passed our tests</h2>'
-            f'<div class="stratgrid">{cards}</div><h2 class="stratsh">Tracking: has not passed yet</h2>'
-            f'<div class="stratgrid">{tracked}</div>{sec(outro)}</div>')
+    sec = lambda items: ''.join(f'<details class="guidebit"><summary>{theme.esc(t)}</summary><div>{c}</div></details>' for t, c in items)
+    return ('<div class="info spotsguide"><p class="pagelead">Simple rules that point to one side of a game, tested on past seasons. '
+            'Research, not picks.</p><h2 class="stratsh">Passed our tests</h2>'
+            f'<div class="stratgrid">{cards}</div><h2 class="stratsh">Tracking: not proven yet</h2>'
+            f'<div class="stratgrid">{tracked}</div><h2 class="stratsh">How it works</h2><div>{sec(intro + outro)}</div></div>')
 
 
 SPORT_LABEL = {'nfl': 'NFL', 'cfb': 'College football', 'cbb': 'College basketball', 'nba': 'NBA', 'nhl': 'NHL', 'epl': 'Premier League'}

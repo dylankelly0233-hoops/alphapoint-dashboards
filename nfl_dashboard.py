@@ -680,7 +680,7 @@ def generate_html(power, vals, sched, week, info):
             f'lower (EV roughly +6.5% core, +13.7% ★). Tags follow the current line: a +3 that moves to +3.5 drops out.'))
 
     # --- Injury Wire tab ---
-    games = [{'away': r.away, 'home': r.home, 'when': theme.kick_text(r.kick)} for r in sched.itertuples()]
+    games = [{'away': r.away, 'home': r.home, 'when': theme.kick_text(r.kick), 'done': r.score != ''} for r in sched.itertuples()]
     injury_html = theme.injury_tab(
         games, info['wire'], lambda ab: (vm.full_name(ab), _logo(ab, meta)),
         "Sources: the NFL's official weekly injury report (from Wednesday's practice report on) and injured reserve "

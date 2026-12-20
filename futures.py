@@ -203,7 +203,7 @@ def tab_html(sport, sim, km, name, records, logo=lambda t: ''):
         wins_cell = (_cell(float((W[r.team] >= k).mean()), strikes[k]) if k is not None else '<td>—</td><td>—</td><td>—</td>')
         po = (_cell(r.playoff, km['playoff'].get(r.team)) if CFG[sport]['playoff']
               else f'<td data-v="{r.playoff:.3f}">{r.playoff:.0%}</td>')
-        rows.append(f'<tr><td class="l"><b>{theme.esc(name(r.team) or r.team)}</b> '
+        rows.append(f'<tr><td class="l"><b>{theme.nick_html(name(r.team) or r.team)}</b> '
                     f'<span class="muted">{theme.esc(records.get(r.team, ""))}</span></td>'
                     f'<td data-v="{r.wins:.2f}">{r.wins:.1f}</td><td data-v="{k or 0}">{f"{k}+" if k is not None else "—"}</td>'
                     f'{wins_cell}{po}{_cell(r.champ, km["champ"].get(r.team))}</tr>')
@@ -234,7 +234,7 @@ def _tab_ours(sport, sim, name, records):
     import dashboard_theme as theme
     rows = []
     for r in sim.sort_values('champ', ascending=False).itertuples():
-        rows.append(f'<tr><td class="l"><b>{theme.esc(name(r.team) or r.team)}</b> '
+        rows.append(f'<tr><td class="l"><b>{theme.nick_html(name(r.team) or r.team)}</b> '
                     f'<span class="muted">{theme.esc(records.get(r.team, ""))}</span></td>'
                     f'<td data-v="{r.wins:.2f}">{r.wins:.1f}</td><td data-v="{r.playoff:.3f}">{r.playoff:.0%}</td>'
                     f'<td data-v="{r.champ:.3f}">{r.champ:.1%}</td></tr>')

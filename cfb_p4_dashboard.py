@@ -1142,7 +1142,7 @@ def generate_html(p4, vals, sched, week, season_type, info):
 
     # --- Injury Wire tab ---
     games = [{'away': r.away, 'home': r.home,
-              'when': theme.kick_text(r.kick if r.kick is not None and not pd.isna(r.kick) else None, getattr(r, 'tbd', False))}
+              'when': theme.kick_text(r.kick if r.kick is not None and not pd.isna(r.kick) else None, getattr(r, 'tbd', False)), 'done': bool(r.completed)}
              for r in sched.itertuples()
              if (soon(r.kick) and not r.completed if bowls else r.home in p4n or r.away in p4n)]     # news scan: Power 4 games, every bowl
     injury_html = theme.injury_tab(

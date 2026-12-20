@@ -183,10 +183,23 @@ def team_name(name, key=None):
     return f'<button type="button" class="tlink" data-team="{esc(key)}">{esc(name)}</button>'
 
 
+TWO_WORD_NICKS = ('Trail Blazers', 'Maple Leafs', 'Blue Jackets', 'Golden Knights', 'Red Wings')
+
+
+def nick_html(name):
+    """A pro team's name with its city marked, so phone tables show only the nickname ('49ers')."""
+    w = str(name).split()
+    n = 2 if ' '.join(w[-2:]) in TWO_WORD_NICKS else 1
+    return f'<i class="fcity">{esc(" ".join(w[:-n]))} </i>{esc(" ".join(w[-n:]))}' if len(w) > n else esc(name)
+
+
 def team_cell(name, logo, sub='', key=None):
     sub_html = f'<span class="sub">{esc(sub)}</span>' if sub else ''
+    label = team_name(name, key)
+    if re.match(r'tb-(?:nfl|nba|nhl)_', str(logo or '')):          # school names have no nickname to fall back to
+        label = label.replace(esc(name), nick_html(name)) if key is None else label.replace(f'>{esc(name)}</', f'>{nick_html(name)}</')
     return (f'<div class="team">{logo_img(name, logo)}'
-            f'<div class="tname"><b>{team_name(name, key)}</b>{sub_html}</div></div>')
+            f'<div class="tname"><b>{label}</b>{sub_html}</div></div>')
 
 
 def rating_chip(v, sd, fmt='{:+.1f}'):
@@ -383,6 +396,31 @@ def game_card(when, venue, away, home, projected, market, final='', edge='', tag
             f'<div>{k(edge_label)}{edge or "—"}</div>{final_html}</footer>{toggle}{move}</article>')
 
 
+def details_numbers(ours, market, gap, total=''):
+    """The top of Full details: our number, the market and the gap, for the spread and (when there is one) the total."""
+    row = lambda name, vals: f'<div><span class="dl">{name}</span>' + ''.join(f'<span class="dv">{v}</span>' for v in vals) + '</div>'
+    tot = [re.sub(r'^<div[^>]*>(?:<span class="k">.*?</span>)?|</div>$', '', x, flags=re.S)
+           for x in _rows(re.sub(r'^<div[^>]*>|</div>$', '', total or ''))]
+    return ('<div class="dnums"><div class="dhead"><span class="dl"></span><span class="dv">Ours</span><span class="dv">Market</span><span class="dv">Gap</span></div>'
+            + row('Line', (ours or '—', market or '—', gap or '—')) + (row('Total', tot) if len(tot) == 3 else '') + '</div>')
+
+
+def details_rows(h):
+    """
+    The rest of Full details, in reading order: one Research Assistant section, then the supporting rows. The one-line
+    read is left out when the full note is there (it only repeated it), and 'Updated ...' goes under the note.
+    """
+    rows = _rows(h)
+    note = next((r for r in rows if r.startswith('<div class="lmove gapwhy"')), '')
+    read = next((r for r in rows if r.startswith('<div class="gra')), '')
+    when = next((r for r in rows if r.startswith('<div class="gwhen"><b>Research Assistant:</b>')), '')
+    for r in (note, read, when):
+        h = h.replace(r, '', 1) if r else h
+    if note:
+        read, when = '', when.replace('<b>Research Assistant:</b> ', '')
+    return f'{note}{read}{when}{h}'
+
+
 def _short_card(when, venue, away, home, projected, market, final, edge, tags, move, labels, gid, group, blurb, facts, edge_label, total=''):
     """The popup=True card (see game_card). The footer's labels and order are read by the page script and site_check.py."""
     city = lambda t: t['name'][:-len(t['short'])] if t.get('short') and t['name'] != t['short'] and t['name'].endswith(' ' + t['short']) else ''
@@ -432,8 +470,9 @@ def _short_card(when, venue, away, home, projected, market, final, edge, tags, m
             '<div class="gacts"><button type="button" class="gpop" onclick="apDetails(this.closest(\'.card\').querySelector(\'dialog.gmodal\'))">Full details</button></div>'
             f'<dialog class="tmodal gmodal" aria-label="{title}" onclick="if (event.target === this) this.close()">'
             '<button type="button" class="tclose" aria-label="Close" onclick="this.closest(\'dialog\').close()">×</button>'
-            f'<div class="tbody"><div class="gmhead">{title}<span>{esc(when)}</span></div>'
-            f'<div class="gteams">{full(away, labels[0])}{full(home, labels[1])}</div>{later}{extra}{move}</div></dialog></article>')
+            f'<div class="tbody"><div class="gmhead">{title}<span>{esc(when)}{f" · Final {esc(final)}" if final else ""}</span></div>'
+            f'{details_numbers(cut(home, cut(away, projected)), cut(home, cut(away, market)), edge, "" if final else total)}'
+            f'<div class="gteams">{full(away, labels[0])}{full(home, labels[1])}</div>{details_rows(later + extra + (move or ""))}</div></dialog></article>')
 
 
 WIRE_TAGS  = {'QB': ('qb', 'QB'), 'CLUSTER': ('cluster', 'Cluster'), 'RETURNING': ('ret', 'Returning'),
@@ -445,10 +484,13 @@ def wire_item(it, team_name, logo):
     cls, label = WIRE_TAGS.get(it.get('tag'), ('news', it.get('tag', 'News')))
     url, src, date = it.get('url', ''), esc(it.get('source', '')), esc(it.get('date', ''))
     link = f'<a href="{esc(url)}" target="_blank" rel="noopener">{src or "Source"}</a>' if url else src
+    m = re.fullmatch(r'\d{4}-(\d\d)-(\d\d)', date)                  # '2026-12-20' -> 'Dec 20'
+    if m:
+        date = f'{"Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec".split()[int(m.group(1)) - 1]} {int(m.group(2))}'
     meta = ' · '.join(x for x in (link, date) if x)
-    return (f'<li class="wi"><span class="wtag {cls}">{esc(label)}</span>'
-            f'<div class="wtext"><div class="wteam">{logo_img(team_name, logo, "sm")}<b>{esc(team_name)}</b></div>'
-            f'<p>{esc(it.get("text", ""))}</p>{impact_text(it)}<span class="wsrc">{meta}</span></div></li>')
+    return (f'<li class="wi"><div class="wteam">{logo_img(team_name, logo, "sm")}<b>{esc(team_name)}</b>'
+            f'<span class="wtag {cls}">{esc(label)}</span></div>'
+            f'<p>{esc(it.get("text", ""))}</p>{impact_text(it)}<span class="wsrc">{meta}</span></li>')
 
 
 def impact_text(it):
@@ -464,7 +506,7 @@ def impact_text(it):
 
 def injury_tab(games, wire, team_info, note, empty='No impactful injury news this week.'):
     """
-    games: list of dict(away, home, when) with team keys; wire: injury_wire.load_wire() result;
+    games: list of dict(away, home, when) with team keys, plus done=True once a game is over (left out of the list); wire: injury_wire.load_wire() result;
     team_info(key) → (display name, logo class). note: one line on the sources for this sport.
     """
     items = wire['items']
@@ -478,6 +520,8 @@ def injury_tab(games, wire, team_info, note, empty='No impactful injury news thi
 
     blocks, quiet = '', []
     for g in games:
+        if g.get('done'):
+            continue
         its = sorted_items(g['away'], g['home'])
         a_name, a_logo = team_info(g['away'])
         h_name, h_logo = team_info(g['home'])
@@ -668,15 +712,13 @@ td.pos { color: var(--pos); font-weight: 600; } td.neg { color: var(--neg); font
 .wmatch { display: flex; align-items: center; gap: 6px; color: var(--ink); font-size: 15px; }
 .wmatch i { font-style: normal; color: var(--muted); padding-inline: 2px; }
 .wlist { list-style: none; margin: 0; padding: 0 14px; }
-.wi { display: flex; align-items: flex-start; gap: 10px; padding: 10px 0; border-top: 1px solid var(--line); }
+.wi { padding: 11px 0 12px; border-top: 1px solid var(--line); }
 .wlist .wi:first-child { border-top: 0; }
-.wtag { flex: none; width: 84px; text-align: center; font: 600 12.5px/1.2 var(--body);
-        padding: 5px 4px; border-radius: 3px; color: var(--chip-ink); background: var(--t3); margin-top: 2px; }
+.wtag { flex: none; font: 600 12.5px/1.2 var(--body); padding: 2px 6px; border-radius: 3px; color: var(--chip-ink); background: var(--t3); }
 .wtag.qb { background: var(--neg); } .wtag.cluster { background: var(--t2); } .wtag.ret { background: var(--pos); }
 .wtag.key { background: var(--accent); color: var(--accent-ink); } .wtag.news { background: var(--t3); }
-.wtext { flex: 1; min-width: 0; }
-.wteam { display: flex; align-items: center; gap: 6px; font-size: 13px; }
-.wtext p { margin: 3px 0 2px; font-size: 14px; line-height: 1.4; overflow-wrap: anywhere; }
+.wteam { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 8px; font-size: 15px; }
+.wi p { margin: 6px 0 4px; font-size: 15px; line-height: 1.5; overflow-wrap: anywhere; max-width: 75ch; }
 .wsrc { font-size: 12px; color: var(--muted); }
 .wimp { display: block; font-size: 12px; margin: 2px 0 4px; }
 .wsrc a { color: var(--accent); text-decoration: none; } .wsrc a:hover { text-decoration: underline; }
@@ -1334,6 +1376,48 @@ div[aria-label=Account] nav > span:first-child:has(+ span) { display: none; }
   .listed .card.game.gx, .ghead { grid-template-columns: minmax(0, 33%) minmax(0, 1fr); column-gap: 5px; } .listed .gx .gname { font-size: 14.5px; } .listed .favbtn { display: none; } .ghead .tip { display: none; }
   .listed .card.game.gx footer > div > b, .listed .card.game.gx footer > div > span:not(.k), .listed .gtot > div > b, .listed .gtot > div > span:not(.k), .listed .fnm::before { font-size: 14.5px; }
 }
+/* Full details: the numbers, then the note, then the supporting rows (label left, facts right) */
+dialog.gmodal .gmhead { font: 700 23px/1.15 var(--display); margin: 0 44px 12px 0; } dialog.gmodal .gmhead span { display: block; margin: 5px 0 0; font: 500 14px/1.3 var(--body); }
+.dnums { border-top: 3px solid var(--rule); border-bottom: 1px solid var(--line); font-variant-numeric: tabular-nums; }
+.dnums > div { display: grid; grid-template-columns: 62px 1.15fr 1.15fr 1fr; gap: 10px; align-items: baseline; padding: 8px 0; } .dnums > div + div { border-top: 1px solid var(--line); }
+.dnums .dhead { padding: 7px 0 5px; } .dnums .dhead .dv, .dnums .dl { font: 500 14px/1.2 var(--body); color: var(--muted); }
+.dnums > div:not(.dhead) .dv { font: 700 20px/1.15 var(--display); min-width: 0; overflow-wrap: anywhere; } .dnums > div:not(.dhead) .dv:nth-child(2) { color: var(--accent); }
+.dnums .dv b, .dnums .dv .edge { font: inherit; color: inherit; background: none; padding: 0; } .dnums .fcity { display: none; } .dnums small { font: 500 13px/1.2 var(--body); color: var(--muted); }
+dialog.gmodal .gteams { margin: 0; border: 0; border-bottom: 1px solid var(--line); border-radius: 0; } dialog.gmodal .gteams > div { padding: 7px 0; } dialog.gmodal .gteams .ha { display: none; } dialog.gmodal .gteams .pill { margin-left: 8px; }
+dialog.gmodal .lmove { padding: 11px 0; font-size: 14.5px; line-height: 1.5; } dialog.gmodal .lmove .k { font-size: 14px; }
+dialog.gmodal .lmove.gapwhy { border-top: 0; padding: 14px 0 4px; } dialog.gmodal .lmove.gapwhy > .k { display: block; margin-bottom: 8px; font: 700 18px/1.2 var(--display); color: var(--ink); }
+dialog.gmodal .gapwhy p { margin: 0 0 10px; font-size: 16px; line-height: 1.55; max-width: 68ch; } dialog.gmodal .gapwhy .hint { font-size: 13.5px; }
+dialog.gmodal .gwhen { padding: 0 0 12px; margin: 0 !important; font-size: 13.5px; }
+@media (min-width: 700px) {
+  dialog.gmodal .lmove:not(.gapwhy):not(.fx-words) { position: relative; padding-left: 148px; } dialog.gmodal .lmove:not(.gapwhy):not(.fx-words) > .k:first-child { position: absolute; left: 0; top: 13px; width: 136px; margin: 0; }
+}
+@media (max-width: 699.98px) { dialog.gmodal .lmove:not(.gapwhy) > .k:first-child { display: block; margin: 0 0 3px; } .dnums > div { grid-template-columns: 44px 1.15fr 1.15fr 1fr; gap: 8px; } .dnums > div:not(.dhead) .dv { font-size: 18px; } }
+
+/* Tables on phones: nicknames, so a team is one line */
+@media (max-width: 560px) { table.data .fcity { display: none; } }
+
+/* Injury Wire: plain rows, text across the full width */
+.card.wirecard, .card.wgame { padding: 0; margin: 0; border: 0; border-radius: 0; background: none; box-shadow: none; } .wlist { padding: 0; }
+.wirecard { margin: 18px 0 26px !important; } .wirecard h3 { margin: 0; padding-bottom: 8px; font-size: 19px; border-bottom: 1px solid var(--rule); }
+.wgrid { gap: 26px 36px; } .wgame header { padding: 0 0 8px; border-bottom: 1px solid var(--rule); } .wmatch { flex-wrap: wrap; font: 700 17px/1.25 var(--display); }
+@media (min-width: 900px) { .wirecard .wlist { column-count: 2; column-gap: 36px; } .wirecard .wi { break-inside: avoid; } .wirecard .wi:first-child { border-top: 1px solid transparent; } }
+
+/* Strategies and Best spots: rows like the games */
+.page .pagelead { margin: 14px 0 0; font-size: 16px; line-height: 1.5; color: var(--muted); max-width: 75ch; } .page .pagelead a { color: var(--accent); font-weight: 600; text-decoration: none; }
+.page .info { display: block; } .page .stratsh { margin: 24px 0 0; padding-bottom: 8px; font: 700 22px/1.15 var(--display); border-bottom: 3px solid var(--rule); }
+.page .stratgrid { display: block; } .page .stratgrid .card.strat { padding: 16px 0; border: 0; border-bottom: 1px solid var(--line); border-radius: 0; background: none; }
+.page .strat h3 { margin: 0 0 6px; font: 700 19px/1.2 var(--display); } .page .strat p { margin: 0 0 8px; font-size: 15px; line-height: 1.5; max-width: 68ch; } .page .strat p.stratmeta { margin: 0 0 8px; font-size: 14px; flex-wrap: wrap; }
+.page .strat summary, .page .guidebit summary { cursor: pointer; } .page .strat summary { font: 600 14.5px/1.4 var(--body); color: var(--accent); } .page .strat details p { margin-top: 8px; color: var(--muted); }
+.page .srecs p { font-size: 14.5px; color: var(--muted); } .page .srecs b { display: block; color: var(--ink); } .page .srecs p:last-child { margin: 0; }
+.page .guidebit { border-bottom: 1px solid var(--line); } .page .guidebit summary { padding: 13px 0; font: 600 16px/1.3 var(--body); } .page .guidebit > div { padding: 0 0 12px; font-size: 15px; line-height: 1.55; } .page .leaguestrats > .guidebit { margin-top: 24px; border-top: 1px solid var(--line); }
+@media (min-width: 900px) { .page .stratgrid .card.strat { display: grid; grid-template-columns: 230px minmax(0, 1fr) minmax(0, 340px); grid-template-rows: auto 1fr; column-gap: 32px; }
+  .page .strat .stratmeta { align-self: start; } .page .strat .sbody { grid-area: 1 / 2 / 3 / 3; } .page .strat .srecs { grid-area: 1 / 3 / 3 / 4; } }
+@media (max-width: 899.98px) { .page .strat .srecs { margin-top: 10px; } }
+.page .card.spots { padding: 0; border: 0; background: none; box-shadow: none; } .page .spotday { margin: 22px 0 0; padding: 0 0 8px; font: 700 20px/1.2 var(--display); border-bottom: 3px solid var(--rule); } .page .sfilters { margin-top: 12px; } @media (max-width: 560px) { .page .sfilters { margin-right: 0; padding-right: 0; } }
+.page .spot > summary { grid-template-columns: minmax(0, 1fr) auto; gap: 8px 20px; padding: 13px 0; border-radius: 0; border-top: 0; border-bottom: 1px solid var(--line); }
+.page .spot > summary:hover, .page .spot[open] > summary, .page .sdetail { background: none; } .page .spot .sline { font-size: 14px; } .page .spot .smatch { margin: 3px 0; font: 700 20px/1.2 var(--display); }
+.spot .swhy { display: block; font-size: 15px; line-height: 1.45; } .spot .swhy b { font-weight: 600; } .page .sdetail { padding: 10px 0 14px; border-bottom: 1px solid var(--line); font-size: 14.5px; }
+@media (max-width: 560px) { .page .spot > summary { grid-template-columns: minmax(0, 1fr); } .page .spot .sedge { grid-column: 1; } }
 """
 
 JS = """
