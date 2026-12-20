@@ -1,19 +1,19 @@
 {
  "sport": "nhl",
- "generated": "2026-12-20T13:22:02-05:00",
+ "generated": "2026-12-20T14:22:28-05:00",
  "teams": {
   "NSH": {
-   "checked": "2026-12-18T15:22:27-05:00",
+   "checked": "2026-12-20T14:22:28-05:00",
    "tonight": {
-    "gid": "20261218_NSH_NYR",
-    "text": "Predators goalie Juuse Saros is confirmed in goal; no injuries reported.",
-    "source": "RotoWire NHL lineups / Daily Faceoff",
+    "gid": "20261220_NSH_NJ",
+    "text": "Predators goalie Justus Annunen is listed in goal; some previews list Juuse Saros, so check before puck drop.",
+    "source": "RotoWire NHL lineups",
     "url": "https://www.rotowire.com/hockey/nhl-lineups.php",
-    "date": "2026-12-18"
+    "date": "2026-12-20"
    },
    "watch": [],
-   "goalie": "Juuse Saros",
-   "goalie_status": "confirmed",
+   "goalie": "Justus Annunen",
+   "goalie_status": "expected",
    "injuries": "None reported."
   },
   "STL": {
@@ -36,18 +36,18 @@
    }
   },
   "EDM": {
-   "checked": "2026-12-19T11:20:43-05:00",
+   "checked": "2026-12-20T14:22:28-05:00",
    "tonight": {
-    "gid": "20261219_UTAH_EDM",
-    "text": "Tristan Jarry is confirmed to start in goal.",
-    "source": "Daily Faceoff starting goalies",
-    "url": "https://www.dailyfaceoff.com/starting-goalies",
-    "date": "2026-12-19"
+    "gid": "20261220_ANA_EDM",
+    "text": "Oilers goalie Devon Levi is confirmed in goal; defenseman Shakir Mukhamadullin is day-to-day.",
+    "source": "RotoWire NHL lineups",
+    "url": "https://www.rotowire.com/hockey/nhl-lineups.php",
+    "date": "2026-12-20"
    },
    "watch": [],
-   "goalie": "Tristan Jarry",
+   "goalie": "Devon Levi",
    "goalie_status": "confirmed",
-   "injuries": "Filip Hallander, Trent Frederic, Zach Hyman, Frederik Andersen and Mattias Janmark are out."
+   "injuries": "Shakir Mukhamadullin is day-to-day; Filip Hallander, Trent Frederic, Zach Hyman, Frederik Andersen and Mattias Janmark are out."
   },
   "CHI": {
    "checked": "2026-12-20T03:13:09-05:00",
@@ -121,18 +121,18 @@
    "injuries": "Dylan DeMelo and Nick Bjugstad are out; goalies Nico Daws and Stuart Skinner are day-to-day with an illness."
   },
   "ANA": {
-   "checked": "2026-12-18T15:22:27-05:00",
+   "checked": "2026-12-20T14:22:28-05:00",
    "tonight": {
-    "gid": "20261218_ANA_MIN",
-    "text": "Ducks goalie Ville Husso is expected in goal; forward Troy Terry is out.",
-    "source": "RotoWire NHL lineups / Daily Faceoff",
+    "gid": "20261220_ANA_EDM",
+    "text": "Ducks goalie Lukas Dostal is expected in goal; forward Troy Terry is out.",
+    "source": "RotoWire NHL lineups",
     "url": "https://www.rotowire.com/hockey/nhl-lineups.php",
-    "date": "2026-12-18"
+    "date": "2026-12-20"
    },
-   "goalie": "Ville Husso",
+   "goalie": "Lukas Dostal",
    "goalie_status": "expected",
    "watch": [],
-   "injuries": "Troy Terry is out; Jeff Malott and Tim Washe are on injured reserve."
+   "injuries": "Troy Terry is out; Jeff Malott and Tim Washe are out."
   },
   "BUF": {
    "checked": "2026-12-20T13:22:02-05:00",
@@ -149,46 +149,46 @@
    "injuries": "Jason Zucker, Matt Grzelcyk, Noah Ostlund and Mattias Samuelsson are out."
   },
   "SEA": {
-   "checked": "2026-12-18T15:22:27-05:00",
+   "checked": "2026-12-20T14:22:28-05:00",
    "tonight": {
-    "gid": "20261218_SEA_PIT",
-    "text": "Kraken goalie Joey Daccord is expected in goal; no new absences.",
-    "source": "RotoWire NHL lineups / Daily Faceoff",
+    "gid": "20261220_SEA_COL",
+    "text": "Kraken goalie Philipp Grubauer is expected in goal; no new absences.",
+    "source": "RotoWire NHL lineups",
     "url": "https://www.rotowire.com/hockey/nhl-lineups.php",
-    "date": "2026-12-18"
+    "date": "2026-12-20"
    },
    "watch": [],
-   "goalie": "Joey Daccord",
+   "goalie": "Philipp Grubauer",
    "goalie_status": "expected",
-   "injuries": "Berkly Catton and Mackie Samoskevich are on injured reserve."
+   "injuries": "Berkly Catton and Mackie Samoskevich are out."
   },
   "COL": {
-   "checked": "2026-12-18T19:20:10-05:00",
+   "checked": "2026-12-20T14:22:28-05:00",
    "tonight": {
-    "gid": "20261218_CAR_COL",
-    "text": "Avalanche goalie Scott Wedgewood is confirmed in goal with Mackenzie Blackwood out; Nathan MacKinnon is on injured reserve.",
-    "source": "RotoWire NHL lineups / Daily Faceoff",
+    "gid": "20261220_SEA_COL",
+    "text": "Avalanche goalie Ilya Nabokov is confirmed in goal with Mackenzie Blackwood and Trent Miner out.",
+    "source": "RotoWire NHL lineups",
     "url": "https://www.rotowire.com/hockey/nhl-lineups.php",
-    "date": "2026-12-18"
+    "date": "2026-12-20"
    },
-   "injuries": "Mackenzie Blackwood, Trent Miner and Logan O'Connor are out; Nathan MacKinnon and Josh Manson are on injured reserve.",
+   "injuries": "Mackenzie Blackwood, Trent Miner and Logan O'Connor are out; Josh Manson is out long-term.",
    "watch": [],
-   "goalie": "Scott Wedgewood",
+   "goalie": "Ilya Nabokov",
    "goalie_status": "confirmed"
   },
   "NYI": {
-   "checked": "2026-12-18T15:22:27-05:00",
+   "checked": "2026-12-20T14:22:28-05:00",
    "tonight": {
-    "gid": "20261218_NYI_VGK",
-    "text": "Islanders goalie Ilya Sorokin is confirmed in goal; defenseman Ryan Pulock is out.",
-    "source": "RotoWire NHL lineups / Daily Faceoff",
+    "gid": "20261220_NYR_NYI",
+    "text": "Islanders goalie Ilya Sorokin is expected in goal; Bo Horvat and Mitchell Chaffee are day-to-day.",
+    "source": "RotoWire NHL lineups",
     "url": "https://www.rotowire.com/hockey/nhl-lineups.php",
-    "date": "2026-12-18"
+    "date": "2026-12-20"
    },
    "watch": [],
    "goalie": "Ilya Sorokin",
-   "goalie_status": "confirmed",
-   "injuries": "Ryan Pulock is out; Anthony Duclair, Kyle Palmieri and Alexander Romanov are on injured reserve."
+   "goalie_status": "expected",
+   "injuries": "Bo Horvat and Mitchell Chaffee are day-to-day; Anthony Duclair, Kyle Palmieri, Ryan Pulock and Alexander Romanov are out."
   },
   "CBJ": {
    "checked": "2026-12-19T14:22:26-05:00",
@@ -229,32 +229,32 @@
    }
   },
   "NJ": {
-   "checked": "2026-12-19T08:20:30-05:00",
+   "checked": "2026-12-20T14:22:28-05:00",
    "tonight": {
-    "gid": "20261219_BOS_NJ",
-    "text": "Connor Hellebuyck is expected in goal (unconfirmed). No new absences beyond the long-term injured.",
+    "gid": "20261220_NSH_NJ",
+    "text": "Goalie Connor Hellebuyck is confirmed in goal. Devils played last night.",
     "source": "RotoWire NHL lineups",
     "url": "https://www.rotowire.com/hockey/nhl-lineups.php",
-    "date": "2026-12-19"
+    "date": "2026-12-20"
    },
    "watch": [],
    "goalie": "Connor Hellebuyck",
-   "goalie_status": "expected",
+   "goalie_status": "confirmed",
    "injuries": "Cody Glass, Brett Pesce and Johnathan Kovacevic are out."
   },
   "NYR": {
-   "checked": "2026-12-18T15:22:27-05:00",
+   "checked": "2026-12-20T14:22:28-05:00",
    "tonight": {
-    "gid": "20261218_NSH_NYR",
-    "text": "Rangers goalie Joonas Korpisalo is confirmed in goal with Igor Shesterkin on injured reserve.",
-    "source": "RotoWire NHL lineups / Daily Faceoff",
+    "gid": "20261220_NYR_NYI",
+    "text": "Rangers goalie Dylan Garand is confirmed in goal; defenseman Sean Durzi is day-to-day.",
+    "source": "RotoWire NHL lineups",
     "url": "https://www.rotowire.com/hockey/nhl-lineups.php",
-    "date": "2026-12-18"
+    "date": "2026-12-20"
    },
    "watch": [],
-   "goalie": "Joonas Korpisalo",
+   "goalie": "Dylan Garand",
    "goalie_status": "confirmed",
-   "injuries": "Igor Shesterkin, Joe Veleno, Oliver Bjorkstrand, Pavel Dorofeyev, Gabe Perreault and Eeli Tolvanen are on injured reserve."
+   "injuries": "Sean Durzi is day-to-day; Igor Shesterkin, Joe Veleno, Oliver Bjorkstrand, Alberts Smits, Aidan Thompson and Eeli Tolvanen are out."
   },
   "WSH": {
    "checked": "2026-12-19T14:22:26-05:00",
@@ -1118,6 +1118,36 @@
      "text": "Kings goalie Darcy Kuemper is on injured reserve through at least Dec. 26, so Carter George is expected in goal.",
      "source": "CBS Sports",
      "url": "https://www.cbssports.com/nhl/injuries/",
+     "date": "2026-12-20"
+    }
+   ]
+  },
+  "20261220_NSH_NJ": {
+   "checked": "2026-12-20T14:22:28-05:00",
+   "verdict": "partly",
+   "why": "Predators goalie Justus Annunen may start, which would help the Devils, so it does not explain the market. The Devils played last night. Part of the difference is still unexplained.",
+   "story": "Predators goalie Justus Annunen is listed in goal tonight, though some previews still list Juuse Saros. Devils goalie Connor Hellebuyck is confirmed in goal, one day after the Devils beat Boston 5-2. That makes it a second game in two nights for New Jersey.",
+   "basis": "reported",
+   "numbers": {
+    "gap_left": 0.2
+   },
+   "sources": [
+    {
+     "source": "RotoWire NHL lineups",
+     "url": "https://www.rotowire.com/hockey/nhl-lineups.php",
+     "date": "2026-12-20"
+    },
+    {
+     "source": "Daily Faceoff",
+     "url": "https://dailyfaceoff.com/news/nhl-best-bets-predictions-picks-trades-odds-for-sunday-december-20",
+     "date": "2026-12-20"
+    }
+   ],
+   "reasons": [
+    {
+     "text": "The Devils played Friday night and play again Sunday; back-to-back nights are not in our line.",
+     "source": "RotoWire NHL lineups",
+     "url": "https://www.rotowire.com/hockey/nhl-lineups.php",
      "date": "2026-12-20"
     }
    ]
