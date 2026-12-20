@@ -1,6 +1,6 @@
 {
  "sport": "cbb",
- "generated": "2026-12-19T20:20:44-05:00",
+ "generated": "2026-12-19T22:22:44-05:00",
  "teams": {
   "Dayton": {
    "checked": "2026-12-19T15:18:24-05:00",
@@ -38,9 +38,17 @@
      "source": "Covers",
      "url": "https://www.covers.com/sport/basketball/ncaab/injuries",
      "date": "2026-12-15"
+    },
+    {
+     "direction": "too_high",
+     "since": "2026-12-17",
+     "text": "Top scorer Jake West, out with a knee bone bruise, sat out the Mercyhurst game; his status for Sunday is unclear.",
+     "source": "The Ticket",
+     "url": "https://www.theticket.com/2026/12/19/oklahoma-state-intent-on-staying-focused-against-northwestern/",
+     "date": "2026-12-19"
     }
    ],
-   "checked": "2026-12-19T18:09:04-05:00"
+   "checked": "2026-12-19T22:22:44-05:00"
   },
   "North Carolina": {
    "checked": "2026-12-19T13:22:49-05:00",
@@ -958,8 +966,17 @@
    "checked": "2026-12-19T15:18:24-05:00"
   },
   "Oklahoma State": {
-   "watch": [],
-   "checked": "2026-12-19T18:09:04-05:00"
+   "watch": [
+    {
+     "direction": "too_high",
+     "since": "2026-12-17",
+     "text": "Guard Jordan Burks hurt his knee in the Oral Roberts game and is seeing doctors; his status for Sunday is unclear.",
+     "source": "Sports Illustrated",
+     "url": "https://www.si.com/college/oklahomastate/basketball/steve-lutz-explains-oklahoma-state-s-lineup-shakeup-against-oral-roberts",
+     "date": "2026-12-17"
+    }
+   ],
+   "checked": "2026-12-19T22:22:44-05:00"
   },
   "Texas State": {
    "checked": "2026-12-19T13:22:49-05:00",
@@ -4585,6 +4602,49 @@
    "checked": "2026-12-19T20:20:44-05:00",
    "story": "BYU guard Collin Chandler is out 4-6 weeks after wrist surgery, which hurts BYU. Guard Bahr was listed as questionable with an illness on Dec. 14.",
    "basis": "reported"
+  },
+  "401919045": {
+   "checked": "2026-12-19T22:22:44-05:00",
+   "verdict": "partly",
+   "why": "Northwestern's leading scorer Jake West may sit with a knee injury, and Oklahoma State guard Jordan Burks is also hurt. Part of the difference is still unexplained.",
+   "story": "Northwestern guard Jake West, the team's leading scorer, is questionable with a knee injury and missed the last game. Oklahoma State's Jordan Burks hurt his knee against Oral Roberts, and his status is unclear. Watch for both players' status before tip-off in Tulsa.",
+   "basis": "unclear",
+   "update": {
+    "text": "Jake West and Jordan Burks are both listed questionable with knee injuries.",
+    "at": "2026-12-19T22:22:44-05:00"
+   },
+   "numbers": {
+    "gap_left": 3.0
+   },
+   "sources": [
+    {
+     "source": "The Ticket",
+     "url": "https://www.theticket.com/2026/12/19/oklahoma-state-intent-on-staying-focused-against-northwestern/",
+     "date": "2026-12-19"
+    },
+    {
+     "source": "Sports Illustrated",
+     "url": "https://www.si.com/college/oklahomastate/basketball/steve-lutz-explains-oklahoma-state-s-lineup-shakeup-against-oral-roberts",
+     "date": "2026-12-17"
+    }
+   ],
+   "reasons": [
+    {
+     "text": "Northwestern's Jake West, its top scorer, has a knee bone bruise from the Dec. 5 BYU game and sat out the Mercyhurst win; his status for Sunday is unclear.",
+     "source": "The Ticket",
+     "url": "https://www.theticket.com/2026/12/19/oklahoma-state-intent-on-staying-focused-against-northwestern/",
+     "date": "2026-12-19"
+    },
+    {
+     "text": "Oklahoma State's Jordan Burks hurt his knee against Oral Roberts, coach Steve Lutz said, and is seeing doctors.",
+     "source": "Sports Illustrated",
+     "url": "https://www.si.com/college/oklahomastate/basketball/steve-lutz-explains-oklahoma-state-s-lineup-shakeup-against-oral-roberts",
+     "date": "2026-12-17"
+    }
+   ],
+   "swings": {
+    "Oklahoma State": "Guard Jordan Burks hurt his knee in the Dec. 17 win over Oral Roberts and his status is unclear; we found no other news behind the swing."
+   }
   }
  }
 }
