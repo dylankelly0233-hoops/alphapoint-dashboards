@@ -1,6 +1,6 @@
 {
  "sport": "nfl",
- "generated": "2026-12-20T09:37:15-05:00",
+ "generated": "2026-12-20T10:36:21-05:00",
  "teams": {
   "JAX": {
    "checked": "2026-12-20T06:20:36-05:00",
@@ -313,7 +313,7 @@
  },
  "games": {
   "2026_15_NE_KC": {
-   "checked": "2026-12-19T10:37:26-05:00",
+   "checked": "2026-12-20T10:36:21-05:00",
    "verdict": "partly",
    "why": "Patriots quarterback Tommy DeVito is limited with a chest injury, and Chiefs star Patrick Mahomes practiced fully. Part of the difference is still unexplained.",
    "story": "Chiefs quarterback Patrick Mahomes practiced fully Thursday and Friday with a knee and hamstring issue. Patriots quarterback Drake Maye (fibula) did not practice either day, and backup Tommy DeVito (chest) was limited both days. No game statuses are posted yet for Monday, so check them before kickoff.",
@@ -337,7 +337,7 @@
    }
   },
   "2026_15_JAX_HOU": {
-   "checked": "2026-12-20T06:20:36-05:00",
+   "checked": "2026-12-20T10:36:21-05:00",
    "verdict": "partly",
    "why": "Jaguars quarterback Trevor Lawrence is out with a concussion, so backup Quinn Ewers starts. Part of the difference is still unexplained.",
    "story": "Jaguars quarterback Trevor Lawrence did not practice all week and is out Sunday with a concussion, according to the Jaguars' injury report. Backup Quinn Ewers starts, which hurts Jacksonville. Texans tackle Trent Brown, pass rusher Logan Hall and tackle Aireontae Ersery are questionable (may or may not play).",
@@ -427,11 +427,11 @@
    }
   },
   "2026_15_MIA_GB": {
-   "checked": "2026-12-20T06:20:36-05:00",
+   "checked": "2026-12-20T10:36:21-05:00",
    "verdict": "partly",
    "why": "Packers tight end Tucker Kraft is out for the season, but Green Bay is still a big favorite. Part of the difference is still unexplained.",
-   "story": "Packers tight end Tucker Kraft (torn MCL) is on injured reserve for the season. Packers defensive linemen Karl Brooks and Warren Brinson, pass rusher Collin Oliver and cornerback Brandon Cisse are out; Micah Parsons and Josh Jacobs have no game status. Dolphins quarterback Malik Willis (groin) is back from injured reserve and questionable (may or may not play); Kyle McCord starts if he cannot.",
-   "basis": "official",
+   "story": "Packers tight end Tucker Kraft (torn MCL) is on injured reserve for the season. Packers defensive linemen Karl Brooks and Warren Brinson, pass rusher Collin Oliver and cornerback Brandon Cisse are out; Micah Parsons and Josh Jacobs have no game status. Dolphins quarterback Malik Willis (groin) was activated from injured reserve Saturday and is expected to start; Kyle McCord is the backup.",
+   "basis": "reported",
    "numbers": {
     "gap_left": 3.0
    },
@@ -448,8 +448,8 @@
     }
    ],
    "update": {
-    "text": "Dolphins quarterback Malik Willis is questionable and may return from injured reserve; Kyle McCord is the backup.",
-    "at": "2026-12-19T10:37:26-05:00"
+    "text": "Dolphins quarterback Malik Willis was activated from injured reserve and is expected to start.",
+    "at": "2026-12-20T10:36:21-05:00"
    }
   },
   "2026_15_IND_TEN": {
@@ -625,7 +625,7 @@
   "2026_15_CIN_CAR": {
    "story": "Bengals quarterback Joe Burrow (ribs) has no injury designation and is expected to play. The Panthers fired defensive coordinator Ejiro Evero on October 30, and Todd Wash has run the defense since.",
    "basis": "team",
-   "checked": "2026-12-20T06:20:36-05:00",
+   "checked": "2026-12-20T10:36:21-05:00",
    "update": {
     "text": "Bengals quarterback Joe Burrow has no injury designation for Sunday and is expected to play.",
     "at": "2026-12-20T06:20:36-05:00"
@@ -784,10 +784,28 @@
    "checked": "2026-12-19T10:37:26-05:00"
   },
   "2026_15_NO_TB": {
-   "checked": "2026-12-20T06:20:36-05:00",
+   "checked": "2026-12-20T10:36:21-05:00",
    "swings": {
     "TB": "Buccaneers safety Antoine Winfield Jr. and running back Bucky Irving are out on the final report, and receiver Chris Godwin's status is unclear; we found no news that explains the market's move toward Tampa Bay."
-   }
+   },
+   "verdict": "unexplained",
+   "basis": "official",
+   "why": "Saints quarterback Tyler Shough is out, so backup Spencer Rattler starts again; that hurts New Orleans. Part of the difference is still unexplained.",
+   "story": "Saints quarterback Tyler Shough (shoulder) is out Sunday, according to the NFL injury report, so Spencer Rattler starts. That hurts New Orleans. Buccaneers safety Antoine Winfield Jr. and running back Bucky Irving are also out.",
+   "update": {
+    "text": "Saints quarterback Tyler Shough is ruled out; Spencer Rattler starts.",
+    "at": "2026-12-20T10:36:21-05:00"
+   },
+   "numbers": {
+    "gap_left": 0.5
+   },
+   "sources": [
+    {
+     "source": "NFL injury report",
+     "url": "https://www.nfl.com/injuries/",
+     "date": "2026-12-20"
+    }
+   ]
   }
  }
 }

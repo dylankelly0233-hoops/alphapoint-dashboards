@@ -1,7 +1,7 @@
 {
  "sport": "nfl",
  "week": 15,
- "generated": "2026-12-19T10:37:26-05:00",
+ "generated": "2026-12-20T10:36:21-05:00",
  "movers": [
   {
    "team": "JAX",
@@ -13,15 +13,6 @@
    "qb_status": "new_starter"
   },
   {
-   "team": "CIN",
-   "tag": "QB",
-   "text": "Bengals quarterback Joe Burrow (ribs) was limited Wednesday and Thursday; no game status yet. Joe Flacco would start if he cannot play.",
-   "source": "Bengals injury report",
-   "url": "https://www.bengals.com/team/injury-report/week/REG-15",
-   "date": "2026-12-18",
-   "qb_status": "uncertain"
-  },
-  {
    "team": "NE",
    "tag": "QB",
    "text": "Patriots quarterback Drake Maye (fibula) did not practice Thursday or Friday; Tommy DeVito (chest) was limited both days. No game status yet for Monday.",
@@ -31,22 +22,22 @@
    "qb_status": "uncertain"
   },
   {
-   "team": "NO",
-   "tag": "QB",
-   "text": "Saints quarterback Tyler Shough (right shoulder) did not practice Wednesday or Thursday; Spencer Rattler has started the last two games.",
-   "source": "Buccaneers/Saints injury report",
-   "url": "https://www.buccaneers.com/team/injury-report/week/REG-15",
-   "date": "2026-12-18",
-   "qb_status": "uncertain"
-  },
-  {
    "team": "MIA",
    "tag": "QB",
-   "text": "Dolphins quarterback Malik Willis (groin) returned from injured reserve and is questionable for Sunday; Kyle McCord starts if he cannot play.",
-   "source": "Packers.com",
-   "url": "https://www.packers.com/news/packers-list-three-questionable-rule-out-four-vs-dolphins-week-15-injury-report",
-   "date": "2026-12-19",
-   "qb_status": "uncertain"
+   "qb_status": "returning",
+   "text": "Dolphins quarterback Malik Willis (groin) was activated from injured reserve Saturday and is expected to start Sunday; Kyle McCord is the backup.",
+   "source": "ESPN",
+   "url": "https://www.espn.com/nfl/story/_/id/50829137/dolphins-activate-qb-malik-willis-injured-reserve",
+   "date": "2026-12-19"
+  },
+  {
+   "team": "NO",
+   "tag": "QB",
+   "qb_status": "new_starter",
+   "text": "Saints quarterback Tyler Shough (right shoulder) is out Sunday on the NFL injury report; Spencer Rattler starts his third straight game.",
+   "source": "NFL injury report",
+   "url": "https://www.nfl.com/injuries/",
+   "date": "2026-12-20"
   }
  ],
  "teams": {
@@ -261,17 +252,6 @@
     "date": "2026-12-16"
    }
   ],
-  "CIN": [
-   {
-    "team": "CIN",
-    "tag": "QB",
-    "text": "Bengals quarterback Joe Burrow (ribs) was limited Wednesday and Thursday; no game status yet. Joe Flacco would start if he cannot play.",
-    "source": "Bengals injury report",
-    "url": "https://www.bengals.com/team/injury-report/week/REG-15",
-    "date": "2026-12-18",
-    "qb_status": "uncertain"
-   }
-  ],
   "NYG": [
    {
     "team": "NYG",
@@ -286,22 +266,22 @@
    {
     "team": "NO",
     "tag": "QB",
-    "text": "Saints quarterback Tyler Shough (right shoulder) did not practice Wednesday or Thursday; Spencer Rattler has started the last two games.",
-    "source": "Buccaneers/Saints injury report",
-    "url": "https://www.buccaneers.com/team/injury-report/week/REG-15",
-    "date": "2026-12-18",
-    "qb_status": "uncertain"
+    "qb_status": "new_starter",
+    "text": "Saints quarterback Tyler Shough (right shoulder) is out Sunday on the NFL injury report; Spencer Rattler starts his third straight game.",
+    "source": "NFL injury report",
+    "url": "https://www.nfl.com/injuries/",
+    "date": "2026-12-20"
    }
   ],
   "MIA": [
    {
     "team": "MIA",
     "tag": "QB",
-    "text": "Dolphins quarterback Malik Willis (groin) returned from injured reserve and is questionable for Sunday; Kyle McCord starts if he cannot play.",
-    "source": "Packers.com",
-    "url": "https://www.packers.com/news/packers-list-three-questionable-rule-out-four-vs-dolphins-week-15-injury-report",
-    "date": "2026-12-19",
-    "qb_status": "uncertain"
+    "qb_status": "returning",
+    "text": "Dolphins quarterback Malik Willis (groin) was activated from injured reserve Saturday and is expected to start Sunday; Kyle McCord is the backup.",
+    "source": "ESPN",
+    "url": "https://www.espn.com/nfl/story/_/id/50829137/dolphins-activate-qb-malik-willis-injured-reserve",
+    "date": "2026-12-19"
    }
   ]
  }
