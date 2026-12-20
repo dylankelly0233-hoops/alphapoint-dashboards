@@ -1,6 +1,6 @@
 {
  "sport": "nhl",
- "generated": "2026-12-19T14:22:26-05:00",
+ "generated": "2026-12-20T03:13:09-05:00",
  "teams": {
   "NSH": {
    "checked": "2026-12-18T15:22:27-05:00",
@@ -50,27 +50,32 @@
    "injuries": "Filip Hallander, Trent Frederic, Zach Hyman, Frederik Andersen and Mattias Janmark are out."
   },
   "CHI": {
-   "checked": "2026-12-18T08:20:26-05:00",
+   "checked": "2026-12-20T03:13:09-05:00",
    "tonight": {
-    "gid": "20261218_CHI_OTT",
-    "text": "Drew Commesso is expected in goal (unconfirmed). Bowen Byram and Patrick Kane will not play in Germany; Byram is a possibility for Sunday.",
-    "source": "Daily Faceoff starting goalies",
-    "url": "https://www.dailyfaceoff.com/starting-goalies",
-    "date": "2026-12-18"
+    "gid": "20261220_OTT_CHI",
+    "text": "Drew Commesso is likely in goal again (unconfirmed) because Spencer Knight is ill. Bowen Byram is out and Patrick Kane is doubtful.",
+    "source": "The Sports Leader / Daily Faceoff",
+    "url": "https://thesportsleader.com/2026/12/19/blackhawks-go-for-sweep-of-slumping-senators-in-germany/",
+    "date": "2026-12-20"
    },
    "watch": [],
    "goalie": "Drew Commesso",
    "goalie_status": "expected",
-   "injuries": "Connor Bedard, Bowen Byram and Patrick Kane are out; Byram has not played since Oct. 13 and Kane has missed nine straight games."
+   "injuries": "Connor Bedard and Bowen Byram are out; Patrick Kane is doubtful; Spencer Knight is ill and a game-time decision.",
+   "injuries_source": {
+    "source": "The Sports Leader",
+    "url": "https://thesportsleader.com/2026/12/19/blackhawks-go-for-sweep-of-slumping-senators-in-germany/",
+    "date": "2026-12-20"
+   }
   },
   "OTT": {
-   "checked": "2026-12-18T08:20:26-05:00",
+   "checked": "2026-12-20T03:13:09-05:00",
    "tonight": {
-    "gid": "20261218_CHI_OTT",
-    "text": "Linus Ullmark is expected in goal (unconfirmed). William Eklund and Warren Foegele are out.",
-    "source": "NHL.com projected lineups",
-    "url": "https://www.nhl.com/news/chicago-blackhawks-ottawa-senators-nhl-global-series-game-preview-december-18-2026",
-    "date": "2026-12-18"
+    "gid": "20261220_OTT_CHI",
+    "text": "Linus Ullmark is listed in goal (unconfirmed); he played Friday, so backup Samuel Ersson could start. William Eklund and Warren Foegele are out.",
+    "source": "Daily Faceoff starting goalies",
+    "url": "https://www.dailyfaceoff.com/starting-goalies",
+    "date": "2026-12-20"
    },
    "watch": [],
    "goalie": "Linus Ullmark",
