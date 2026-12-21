@@ -26,6 +26,7 @@ PAID = {
     'gtag.bounce': '', 'gtag.teaser': '', 'gtag.system': '',
     'allspots': 'Best spots',                        # the Best spots tab
     'stratgrid': 'The strategies and their records',  # Strategies page (how we test stays free)
+    'nlbody': 'This issue',                          # Newsletter tab: titles and dates free, the text for members
 }
 # Featured games are the teaser (Dylan, 2026-12-06): write-up and full Research Assistant are free on the home page and
 # on the Featured page (featured.html). Strategies and pricing stay members-only there too.

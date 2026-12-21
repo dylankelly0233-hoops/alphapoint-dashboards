@@ -1236,6 +1236,45 @@ def spots_guide():
             f'<div class="stratgrid">{tracked}</div><h2 class="stratsh">How it works</h2><div>{sec(intro + outro)}</div></div>')
 
 
+def _md(text):
+    """The small Markdown the newsletter files use: ## headings, - lists, **bold**, [links](url), paragraphs."""
+    def inline(s):
+        s = theme.esc(s)
+        s = re.sub(r'\*\*(.+?)\*\*', r'<b>\1</b>', s)
+        return re.sub(r'\[(.+?)\]\((https?://[^)\s]+)\)', r'<a href="\2">\1</a>', s)
+    out = []
+    for block in re.split(r'\n\s*\n', text.strip()):
+        lines = block.strip().splitlines()
+        if lines[0].startswith('## '):
+            out.append(f'<h4>{inline(lines[0][3:])}</h4>')
+            lines = lines[1:]
+        if lines and all(l.startswith('- ') for l in lines):
+            out.append('<ul>' + ''.join(f'<li>{inline(l[2:])}</li>' for l in lines) + '</ul>')
+        elif lines:
+            out.append(f'<p>{inline(" ".join(lines))}</p>')
+    return ''.join(out)
+
+
+def newsletter_tab():
+    """
+    Newsletter tab (Dylan, 2026-12-20): every issue, newest first, from newsletter/*.md (first line '# Title', second
+    'Date: ...'). Titles and dates are free; the text is members-only (.nlbody in private_site/free_copy.py).
+    """
+    folder = os.path.join(HERE, 'newsletter')
+    files = sorted((f for f in os.listdir(folder) if f.endswith('.md')), reverse=True) if os.path.isdir(folder) else []
+    issues = ''
+    for i, f in enumerate(files):
+        with open(os.path.join(folder, f), encoding='utf-8') as fh:
+            lines = fh.read().splitlines()
+        title = lines[0].lstrip('# ').strip() if lines else f
+        date = lines[1][5:].strip() if len(lines) > 1 and lines[1].startswith('Date:') else ''
+        issues += (f'<details class="nlissue"{" open" if i == 0 else ""}><summary><span class="nldate">{theme.esc(date)}</span>'
+                   f'<b>{theme.esc(title)}</b></summary><div class="nlbody">{_md(chr(10).join(lines[2:]))}</div></details>')
+    return ('<div class="nlpage"><p class="pagelead">What we tested, what we learned and what changed on the site, every couple of '
+            'weeks. Everyone with a free account gets it by email. Research, not picks.</p>'
+            + (issues or '<p class="hint">The first issue is on its way.</p>') + '</div>')
+
+
 SPORT_LABEL = {'nfl': 'NFL', 'cfb': 'College football', 'cbb': 'College basketball', 'nba': 'NBA', 'nhl': 'NHL', 'epl': 'Premier League'}
 
 
@@ -1425,6 +1464,7 @@ def landing(results):
                                    # its own tab since 2026-12-07 (Dylan); .allspots is what free_copy.py locks
                                    ('spots', f'Best spots ({n_proven})' if n_proven else 'Best spots', f'<div class="allspots">{spots_html}</div>'),
                                    ('spotsguide', 'Strategies', spots_guide()),
+                                   ('newsletter', 'Newsletter', newsletter_tab()),
                                    # Model performance is private since 2026-11-23 (Dylan: 'track it here, not publicly'):
                                    # performance.json still feeds the daily digest and weekly email; perf_tab() is kept
                                    ('guide', 'How to use', guide()), ('info', 'Info', info)],
