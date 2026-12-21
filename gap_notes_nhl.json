@@ -1,6 +1,6 @@
 {
  "sport": "nhl",
- "generated": "2026-12-21T09:22:00-05:00",
+ "generated": "2026-12-21T16:22:47-05:00",
  "teams": {
   "NSH": {
    "checked": "2026-12-20T17:20:10-05:00",
@@ -17,18 +17,18 @@
    "injuries": "None reported."
   },
   "STL": {
-   "checked": "2026-12-19T14:22:26-05:00",
+   "checked": "2026-12-21T16:22:47-05:00",
    "tonight": {
-    "gid": "20261219_STL_WSH",
-    "text": "Blues goalie Joel Hofer is the expected starter; forward Pavel Buchnevich is day-to-day.",
-    "source": "Daily Faceoff / CBS Sports",
+    "gid": "20261221_STL_FLA",
+    "text": "Goalie Jordan Binnington is confirmed in goal.",
+    "source": "Daily Faceoff starting goalies",
     "url": "https://www.dailyfaceoff.com/starting-goalies",
-    "date": "2026-12-19"
+    "date": "2026-12-21"
    },
    "watch": [],
-   "goalie": "Joel Hofer",
-   "goalie_status": "expected",
-   "injuries": "Dillon Dube and Tyler Tucker are out; Pavel Buchnevich is day-to-day.",
+   "goalie": "Jordan Binnington",
+   "goalie_status": "confirmed",
+   "injuries": "Dillon Dube and Torey Krug are out.",
    "injuries_source": {
     "source": "CBS Sports",
     "url": "https://www.cbssports.com/nhl/injuries/",
@@ -191,18 +191,18 @@
    "injuries": "Bo Horvat and Mitchell Chaffee are day-to-day; Anthony Duclair, Kyle Palmieri, Ryan Pulock and Alexander Romanov are out."
   },
   "CBJ": {
-   "checked": "2026-12-19T14:22:26-05:00",
+   "checked": "2026-12-21T16:22:47-05:00",
    "tonight": {
-    "gid": "20261219_LA_CBJ",
-    "text": "Blue Jackets goalie Jet Greaves is confirmed in goal.",
-    "source": "Daily Faceoff / CBS Sports",
+    "gid": "20261221_CBJ_PHI",
+    "text": "Goalie Cam Talbot is confirmed in goal.",
+    "source": "Daily Faceoff starting goalies",
     "url": "https://www.dailyfaceoff.com/starting-goalies",
-    "date": "2026-12-19"
+    "date": "2026-12-21"
    },
    "watch": [],
-   "goalie": "Jet Greaves",
+   "goalie": "Cam Talbot",
    "goalie_status": "confirmed",
-   "injuries": "Mathieu Olivier is out (upper body).",
+   "injuries": "Mathieu Olivier is out.",
    "injuries_source": {
     "source": "CBS Sports",
     "url": "https://www.cbssports.com/nhl/injuries/",
@@ -276,18 +276,18 @@
    }
   },
   "VAN": {
-   "checked": "2026-12-19T14:22:26-05:00",
+   "checked": "2026-12-21T16:22:47-05:00",
    "tonight": {
-    "gid": "20261219_SJ_VAN",
-    "text": "Canucks forward Elias Pettersson is out (upper body) and Jake DeBrusk is week to week; goalie Leevi Merilainen is expected to start.",
-    "source": "Daily Faceoff / NHL.com",
+    "gid": "20261221_UTAH_VAN",
+    "text": "Goalie Leevi Merilainen is confirmed in goal with Thatcher Demko out; center Elias Pettersson is day-to-day.",
+    "source": "Daily Faceoff starting goalies",
     "url": "https://www.dailyfaceoff.com/starting-goalies",
-    "date": "2026-12-19"
+    "date": "2026-12-21"
    },
    "watch": [],
    "goalie": "Leevi Merilainen",
-   "goalie_status": "expected",
-   "injuries": "Elias Pettersson is out (upper body) and day-to-day; Jake DeBrusk is week to week.",
+   "goalie_status": "confirmed",
+   "injuries": "Thatcher Demko, Filip Chytil, Jake DeBrusk, Zeev Buium and Guillaume Brisebois are out; Elias Pettersson is day-to-day.",
    "injuries_source": {
     "source": "NHL.com",
     "url": "https://nhl.com/news/nhl-status-report-news-and-notes-december-18-2026",
@@ -309,17 +309,17 @@
    "injuries": "Hampus Lindholm, Elias Lindholm and Nikita Zadorov are out (injured reserve); Will Borgen is day-to-day."
   },
   "CAR": {
-   "checked": "2026-12-18T19:20:10-05:00",
+   "checked": "2026-12-21T16:22:47-05:00",
    "tonight": {
-    "gid": "20261218_CAR_COL",
-    "text": "Hurricanes goalie Pyotr Kochetkov is expected in goal on the second night in a row of games; no injuries reported.",
-    "source": "RotoWire NHL lineups / Daily Faceoff",
+    "gid": "20261221_CAR_VGK",
+    "text": "Goalie Brandon Bussi is confirmed in goal. No Hurricanes absences listed.",
+    "source": "RotoWire NHL lineups",
     "url": "https://www.rotowire.com/hockey/nhl-lineups.php",
-    "date": "2026-12-18"
+    "date": "2026-12-21"
    },
    "watch": [],
-   "goalie": "Pyotr Kochetkov",
-   "goalie_status": "expected",
+   "goalie": "Brandon Bussi",
+   "goalie_status": "confirmed",
    "injuries": "None reported."
   },
   "CGY": {
@@ -337,18 +337,18 @@
    "injuries": "Zayne Parekh, Kevin Bahl and Brennan Othmann are out."
   },
   "FLA": {
-   "checked": "2026-12-19T08:20:30-05:00",
+   "checked": "2026-12-21T16:22:47-05:00",
    "tonight": {
-    "gid": "20261219_CGY_FLA",
-    "text": "Jacob Markstrom is expected in goal (unconfirmed). Matthew Tkachuk is day-to-day.",
-    "source": "RotoWire NHL lineups",
-    "url": "https://www.rotowire.com/hockey/nhl-lineups.php",
-    "date": "2026-12-19"
+    "gid": "20261221_STL_FLA",
+    "text": "Goalie Jacob Markstrom is confirmed in goal.",
+    "source": "Daily Faceoff starting goalies",
+    "url": "https://www.dailyfaceoff.com/starting-goalies",
+    "date": "2026-12-21"
    },
    "watch": [],
    "goalie": "Jacob Markstrom",
-   "goalie_status": "expected",
-   "injuries": "Jonah Gadjovich is out; Matthew Tkachuk is day-to-day."
+   "goalie_status": "confirmed",
+   "injuries": "Jonah Gadjovich is out."
   },
   "MIN": {
    "checked": "2026-12-19T14:22:26-05:00",
@@ -370,18 +370,18 @@
    }
   },
   "PHI": {
-   "checked": "2026-12-20T08:20:49-05:00",
+   "checked": "2026-12-21T16:22:47-05:00",
    "tonight": {
-    "gid": "20261220_PHI_BOS",
-    "text": "Joseph Woll is expected in goal. Nikita Grebenkin and Dan Vladar are on injured reserve.",
+    "gid": "20261221_CBJ_PHI",
+    "text": "Goalie Joseph Woll is expected in goal on the second night in a row; forward Owen Tippett is out.",
     "source": "RotoWire NHL lineups",
     "url": "https://www.rotowire.com/hockey/nhl-lineups.php",
-    "date": "2026-12-20"
+    "date": "2026-12-21"
    },
    "watch": [],
    "goalie": "Joseph Woll",
    "goalie_status": "expected",
-   "injuries": "Nikita Grebenkin and Dan Vladar (goalie) are out (injured reserve)."
+   "injuries": "Owen Tippett and Nikita Grebenkin are out; goalie Dan Vladar is on injured reserve."
   },
   "PIT": {
    "checked": "2026-12-18T15:22:27-05:00",
@@ -417,17 +417,17 @@
    }
   },
   "VGK": {
-   "checked": "2026-12-18T15:22:27-05:00",
+   "checked": "2026-12-21T16:22:47-05:00",
    "tonight": {
-    "gid": "20261218_NYI_VGK",
-    "text": "Golden Knights goalie Carter Hart is confirmed in goal; forward Victor Olofsson is out.",
-    "source": "RotoWire NHL lineups / Daily Faceoff",
+    "gid": "20261221_CAR_VGK",
+    "text": "Goalie Adin Hill is confirmed in goal; forward Victor Olofsson is day-to-day.",
+    "source": "RotoWire NHL lineups",
     "url": "https://www.rotowire.com/hockey/nhl-lineups.php",
-    "date": "2026-12-18"
+    "date": "2026-12-21"
    },
-   "goalie": "Carter Hart",
+   "goalie": "Adin Hill",
    "goalie_status": "confirmed",
-   "injuries": "Victor Olofsson is out; Brett Howden and Alex Pietrangelo are on long-term injured reserve.",
+   "injuries": "Brett Howden and Alex Pietrangelo are out long-term; Victor Olofsson is day-to-day.",
    "watch": []
   },
   "DET": {
@@ -502,18 +502,18 @@
    }
   },
   "UTAH": {
-   "checked": "2026-12-19T11:20:43-05:00",
+   "checked": "2026-12-21T16:22:47-05:00",
    "tonight": {
-    "gid": "20261219_UTAH_EDM",
-    "text": "Karel Vejmelka is expected in goal; not yet confirmed.",
-    "source": "Daily Faceoff starting goalies",
-    "url": "https://www.dailyfaceoff.com/starting-goalies",
-    "date": "2026-12-19"
+    "gid": "20261221_UTAH_VAN",
+    "text": "Goalie Karel Vejmelka is expected in goal; center Logan Cooley is day-to-day.",
+    "source": "RotoWire NHL lineups",
+    "url": "https://www.rotowire.com/hockey/nhl-lineups.php",
+    "date": "2026-12-21"
    },
    "watch": [],
    "goalie": "Karel Vejmelka",
    "goalie_status": "expected",
-   "injuries": "Mikhail Sergachev, Michael Carcone and Maveric Lamoureux are out."
+   "injuries": "Michael Carcone and Maveric Lamoureux are out; Logan Cooley is day-to-day."
   }
  },
  "games": {
@@ -1193,6 +1193,66 @@
     "text": "Starting goalies for both teams are not settled; MacKinnon is a possibility to return.",
     "at": "2026-12-20T19:25:46-05:00"
    }
+  },
+  "20261221_CBJ_PHI": {
+   "checked": "2026-12-21T16:22:47-05:00",
+   "verdict": "partly",
+   "why": "The Flyers play a second game in two nights, which our line does not count, so that helps explain why the market is lower on them. Part of the difference is still unexplained.",
+   "story": "The Flyers play for the second night in a row after Sunday's win at Boston, with goalie Joseph Woll expected and forward Owen Tippett out. The Blue Jackets have had a day off, and goalie Cam Talbot is confirmed.",
+   "basis": "reported",
+   "numbers": {
+    "gap_left": 0.25
+   },
+   "sources": [
+    {
+     "source": "RotoWire NHL lineups",
+     "url": "https://www.rotowire.com/hockey/nhl-lineups.php",
+     "date": "2026-12-21"
+    },
+    {
+     "source": "Daily Faceoff starting goalies",
+     "url": "https://www.dailyfaceoff.com/starting-goalies",
+     "date": "2026-12-21"
+    }
+   ],
+   "reasons": [
+    {
+     "text": "The Flyers played Sunday at Boston; Woll is expected in goal and forward Owen Tippett is out.",
+     "source": "RotoWire NHL lineups",
+     "url": "https://www.rotowire.com/hockey/nhl-lineups.php",
+     "date": "2026-12-21"
+    }
+   ]
+  },
+  "20261221_STL_FLA": {
+   "checked": "2026-12-21T16:22:47-05:00",
+   "verdict": "unexplained",
+   "why": "Both goalies are confirmed and neither team has a new key absence. We found no news that explains the difference.",
+   "story": "Jordan Binnington starts in goal for the Blues and Jacob Markstrom for the Panthers. Blues center Dillon Dube has been out since early December and Florida's Jonah Gadjovich is out long-term, so neither list is new.",
+   "basis": "reported",
+   "numbers": {
+    "gap_left": 0.38
+   },
+   "sources": [
+    {
+     "source": "RotoWire NHL lineups",
+     "url": "https://www.rotowire.com/hockey/nhl-lineups.php",
+     "date": "2026-12-21"
+    },
+    {
+     "source": "Daily Faceoff starting goalies",
+     "url": "https://www.dailyfaceoff.com/starting-goalies",
+     "date": "2026-12-21"
+    }
+   ],
+   "reasons": [
+    {
+     "text": "Blues goalie Jordan Binnington and Panthers goalie Jacob Markstrom are confirmed; Blues forward Dillon Dube has been out since early December.",
+     "source": "Daily Faceoff starting goalies",
+     "url": "https://www.dailyfaceoff.com/starting-goalies",
+     "date": "2026-12-21"
+    }
+   ]
   }
  }
 }

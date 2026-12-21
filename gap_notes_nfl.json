@@ -1,6 +1,6 @@
 {
  "sport": "nfl",
- "generated": "2026-12-21T13:30:00-05:00",
+ "generated": "2026-12-21T16:22:47-05:00",
  "teams": {
   "JAX": {
    "checked": "2026-12-20T21:21:04-05:00",
@@ -976,6 +976,31 @@
    "swings": {
     "HOU": "The earlier gap on Houston came from Jacksonville quarterback Trevor Lawrence's concussion moving that line. Texans quarterback C.J. Stroud played Sunday and expects to play Thursday (TSN, Dec. 20)."
    }
+  },
+  "2026_16_NYG_DET": {
+   "checked": "2026-12-21T16:22:47-05:00",
+   "verdict": "partly",
+   "why": "The Lions' offensive line is badly thinned, with tackle Devin Cochran out for the season, which helps explain why the market is lower on Detroit. Part of the difference is still unexplained.",
+   "story": "Lions tackle Devin Cochran is out for the season with a knee injury, and tackles Blake Miller and Penei Sewell have also missed time, so Detroit's line is much thinner than earlier results suggest. The Giants are without guards Francis Mauigoa and J.C. Davis and lineman Bryan Hudson. The game is a week away, so the official report is the thing to watch.",
+   "basis": "reported",
+   "numbers": {
+    "gap_left": 1.2
+   },
+   "sources": [
+    {
+     "source": "AP via La Nacion",
+     "url": "https://www.lanacion.com.ar/usa/lions-take-another-hit-on-their-banged-up-offensive-line-losing-tackle-devin-cochran-to-knee-injury-nid16122026/",
+     "date": "2026-12-16"
+    }
+   ],
+   "reasons": [
+    {
+     "text": "Lions tackle Devin Cochran is lost for the season; Blake Miller was hurt Dec. 13 and Penei Sewell has also missed time.",
+     "source": "AP via La Nacion",
+     "url": "https://www.lanacion.com.ar/usa/lions-take-another-hit-on-their-banged-up-offensive-line-losing-tackle-devin-cochran-to-knee-injury-nid16122026/",
+     "date": "2026-12-16"
+    }
+   ]
   }
  }
 }
