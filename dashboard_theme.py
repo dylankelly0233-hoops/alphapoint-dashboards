@@ -1394,10 +1394,15 @@ dialog.gmodal .gwhen { padding: 0 0 12px; margin: 0 !important; font-size: 13.5p
 @media (max-width: 699.98px) { dialog.gmodal .lmove:not(.gapwhy) > .k:first-child { display: block; margin: 0 0 3px; } .dnums > div { grid-template-columns: 44px 1.15fr 1.15fr 1fr; gap: 8px; } .dnums > div:not(.dhead) .dv { font-size: 18px; } }
 
 /* Newsletter tab */
-.nlpage { max-width: 760px; } .nlissue { border-bottom: 1px solid var(--line); } .nlissue:first-of-type { margin-top: 18px; border-top: 3px solid var(--rule); }
-.nlissue > summary { cursor: pointer; padding: 14px 0; list-style: none; } .nlissue > summary::-webkit-details-marker { display: none; }
-.nlissue > summary b { display: block; font: 700 21px/1.25 var(--display); } .nldate { display: block; margin-bottom: 3px; font-size: 14px; color: var(--muted); }
-.nlbody { padding: 0 0 18px; font-size: 16px; line-height: 1.6; } .nlbody h4 { margin: 20px 0 6px; font: 700 18px/1.25 var(--display); }
+.nlpage { max-width: 760px; } .nlissue { margin: 12px 0; border: 1px solid var(--line); border-radius: 10px; background: var(--surface); }
+.nlissue:first-of-type { margin-top: 18px; } .nlissue[open] { border-color: var(--rule); }
+.nlissue > summary { cursor: pointer; padding: 16px 18px; list-style: none; } .nlissue > summary::-webkit-details-marker { display: none; }
+.nlissue > summary:hover b { color: var(--accent); } .nlissue > summary b { display: block; font: 700 21px/1.25 var(--display); }
+.nldate { display: block; margin-bottom: 3px; font-size: 14px; color: var(--muted); }
+.nlteaser { display: block; margin-top: 6px; font-size: 15px; line-height: 1.45; color: var(--muted); }
+.nlmore { display: inline-block; margin-top: 10px; font-size: 15px; font-weight: 600; color: var(--accent); } .nlmore::after { content: 'Read the issue ›'; }
+.nlissue[open] .nlmore::after { content: 'Close'; } .nlissue[open] .nlteaser { display: none; }
+.nlbody { padding: 0 18px 18px; font-size: 16px; line-height: 1.6; } .nlbody h4 { margin: 20px 0 6px; font: 700 18px/1.25 var(--display); }
 .nlbody p { margin: 0 0 12px; } .nlbody figure { margin: 4px 0 18px; } .nlbody img { display: block; max-width: 100%; height: auto; border: 1px solid var(--line); border-radius: 6px; } .nlbody ul { margin: 0 0 12px; padding-left: 20px; } .nlbody li { margin: 0 0 6px; } .nlbody a { color: var(--accent); }
 
 /* Tables on phones: nicknames, so a team is one line */

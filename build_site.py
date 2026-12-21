@@ -1270,13 +1270,19 @@ def newsletter_tab():
     if os.path.isdir(os.path.join(folder, 'img')):   # pictures go with the full site only (free_copy.py copies pages)
         shutil.copytree(os.path.join(folder, 'img'), os.path.join(SITE, 'nl'), dirs_exist_ok=True)
     issues = ''
-    for i, f in enumerate(files):
+    for f in files:   # every issue starts closed: a headline and a one-line summary, click to read (Dylan, 2026-12-20)
         with open(os.path.join(folder, f), encoding='utf-8') as fh:
             lines = fh.read().splitlines()
         title = lines[0].lstrip('# ').strip() if lines else f
-        date = lines[1][5:].strip() if len(lines) > 1 and lines[1].startswith('Date:') else ''
-        issues += (f'<details class="nlissue"{" open" if i == 0 else ""}><summary><span class="nldate">{theme.esc(date)}</span>'
-                   f'<b>{theme.esc(title)}</b></summary><div class="nlbody">{_md(chr(10).join(lines[2:]))}</div></details>')
+        meta, body = {}, lines[1:]
+        while body and re.match(r'(Date|Summary):', body[0]):
+            key, _, val = body.pop(0).partition(':')
+            meta[key] = val.strip()
+        teaser = meta.get('Summary') or next((re.sub(r'[*_`]|\[([^\]]*)\]\([^)]*\)', r'\1', x).strip() for x in body
+                                              if x.strip() and not x.lstrip().startswith(('#', '-', '!'))), '')
+        issues += (f'<details class="nlissue"><summary><span class="nldate">{theme.esc(meta.get("Date", ""))}</span>'
+                   f'<b>{theme.esc(title)}</b><span class="nlteaser">{theme.esc(teaser)}</span>'
+                   f'<span class="nlmore"></span></summary><div class="nlbody">{_md(chr(10).join(body))}</div></details>')
     return ('<div class="nlpage"><p class="pagelead">What we tested, what we learned and what changed on the site, every '
             'week. Everyone with a free account gets it by email.</p>'
             + (issues or '<p class="hint">The first issue is on its way.</p>') + '</div>')
