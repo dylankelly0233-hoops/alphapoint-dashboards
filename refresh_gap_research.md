@@ -46,6 +46,30 @@ points, what they leave open, the backup-quarterback note, the line move. You wr
   it helps or hurts; the next most important thing, usually on the other team; last, what to watch before the game, if
   anything. Plain-language rules below apply.
 - **No lines, gap sizes, point values or "still unexplained"**: the build adds them around your text. Don't repeat it.
+- **Write it like a beat writer, not an injury report (Dylan, 2026-12-21: "like normal write-ups from professional sports
+  journalists: clear, concise, easy to consume").** The reader wants to know why our number and the market's differ.
+  - **Order:** first sentence = the one thing that matters most for this game (usually a quarterback or the biggest absence),
+    stated as news with its effect. Then the next thing, usually on the other team. Last, what to watch, only if something is
+    still undecided. Rank by impact, not by team or by report order.
+  - **Group the small stuff.** Name at most four players in the whole story. Starters worth little on their own go in one
+    phrase: "Houston is also without two guards and a pass rusher" or "Tampa Bay is missing three starters, led by safety
+    Antoine Winfield Jr." Leave out backups and depth players.
+  - **Say who it helps once per team,** in the sentence with the biggest news, not after every clause. Never "which hurts X"
+    twice in one story.
+  - **Active, specific verbs:** "starts", "returns", "is out", "was limited all week". Vary how sentences open; don't start
+    two in a row with the same team name.
+  - **No filler or hedging chains:** no "it is worth noting", "the thing to watch", "a backup-level change", "check his
+    status before kickoff" (the card already says when it was checked). One "likely" at most.
+  - Not (an injury list): "Saints quarterback Tyler Shough (shoulder) is inactive, so Spencer Rattler starts, which hurts New
+    Orleans. Buccaneers safety Antoine Winfield Jr., running back Bucky Irving and tackle Justin Skule are inactive, which hurts
+    Tampa Bay. Saints receivers Bryce Lance and Barion Brown and linebacker Pete Werner are also inactive."
+  - Write: "Spencer Rattler starts again for New Orleans with Tyler Shough out (shoulder), and the Saints are also without
+    two receivers and a starting linebacker. Tampa Bay is shorthanded too, missing safety Antoine Winfield Jr., running back
+    Bucky Irving and a starting tackle."
+- **`why` must match the verdict.** `partly`: end with "Part of the difference is still unexplained." `unexplained`: say
+  what you checked found nothing ("We found no news that explains the difference."), never "Part of ...". `explained`: no
+  "unexplained" at all. And the `why` must explain: "Packers tight end Tucker Kraft is out, but Green Bay is still a big
+  favorite" says nothing about the gap.
 - Good: "Patriots quarterback Drake Maye is out with a broken leg, so backup Tommy DeVito starts again. That hurts New
   England. Vikings pass rusher Andrew Van Ginkel hurt his shoulder Sunday, and his status for Thursday is the thing to watch."
 - **Plain sentences (Dylan, 2026-12-11).** One player per clause, each with his status now: "X is out for the season (knee); Y is out with a foot injury", never "X is out, after Y (foot)". Say who is out *now*, not the order they got hurt, and don't pack stats, dates and statuses into one sentence.

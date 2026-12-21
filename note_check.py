@@ -234,6 +234,13 @@ def check(sport, n, now, since=None, games=None):
             b = blocks(sport, pair, r.get('text'))
             if b:
                 res.append((f'games/{gid}/reasons[{i}]', 'block', b))
+        why = str(e.get('why') or '')
+        if e.get('verdict') == 'unexplained' and re.search(r'\bpart of the difference\b', why, re.I):
+            res.append((f'games/{gid}/why', 'fix', "verdict is unexplained: end with 'The difference is still unexplained.', not 'Part of ...'"))
+        if e.get('verdict') == 'explained' and re.search(r'still unexplained', why, re.I):
+            res.append((f'games/{gid}/why', 'fix', "verdict is explained: drop 'still unexplained', or make it partly"))
+        if len(re.findall(r'\bwhich (?:hurts|helps)\b', str(e.get('story') or ''), re.I)) > 1:
+            res.append((f'games/{gid}/story', 'fix', "'which hurts / helps' more than once: lead with what matters most and say who it helps once"))
         if e.get('verdict') and not e.get('story'):
             res.append((f'games/{gid}', 'fix', 'no story'))
         if e.get('story') and e.get('basis') not in BASIS:

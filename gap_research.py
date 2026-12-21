@@ -1114,6 +1114,7 @@ def blurb(sport, gid, ours, market, completed=False, names={}, kick=None, teams=
         why = reword(cand) if cand else ''   # first sentence still standing once restated lines are stripped
         if why:
             break
+    why = verdict_words(v, why)
     big = market is not None and market == market and abs(ours - market) >= GAP_MIN[sport]
     # The front is one short line (Dylan, 2026-12-15: the site is wordy); no verdict badge (2026-11-30: 'Partly'
     # means little to a new reader). Whatever is cut follows as a second, longer block, which game_card puts in Full details.
@@ -1150,6 +1151,17 @@ def blurb(sport, gid, ours, market, completed=False, names={}, kick=None, teams=
     if big:
         return (f'<div class="gsoon"><b class="grh">Research Assistant</b>{soon.strip()}</div>' if soon else line('', 'Not researched yet. Our line and the market are far apart here.')) + when
     return (f'<div class="gsoon"><b class="grh">Research Assistant</b>{soon}{theme.esc(covers)}</div>' if soon else '') + when
+
+
+def verdict_words(v, why):
+    """The closing words must match the verdict (2026-12-21 review: an 'unexplained' note said 'Part of the difference is
+    still unexplained', and an 'explained' one can't say it at all)."""
+    part = re.compile(r'\s*Part of the difference is still unexplained\.?', re.I)
+    if v == 'unexplained':
+        return part.sub(' The difference is still unexplained.', why).strip()
+    if v == 'explained':
+        return part.sub('', why).strip()
+    return why
 
 
 QB_SPORTS = {'nfl', 'cfb'}
