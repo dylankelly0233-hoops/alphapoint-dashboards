@@ -1393,7 +1393,10 @@ def _lead_note(card, words=70):
     text = theme.short_text(' '.join(paras), words)
     if len(text.split()) <= len(html_lib.unescape(front.group(2)).split()):
         return card
-    return card.replace(front.group(0), front.group(1) + theme.esc(text) + front.group(3), 1)
+    first = theme.short_text(text, 36)        # phones show only these whole sentences (.lmore is hidden there)
+    rest = text[len(first):].strip()
+    body = theme.esc(first) + (f'<span class="lmore"> {theme.esc(rest)}</span>' if rest else '')
+    return card.replace(front.group(0), front.group(1) + body + front.group(3), 1)
 
 
 def ratings_list(sport, n=5):

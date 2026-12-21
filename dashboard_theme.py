@@ -1359,7 +1359,7 @@ div[aria-label=Account] nav > span:first-child:has(+ span) { display: none; }
   nav.tabs button { padding: 10px 0; } .strip a { width: 176px; padding-inline: 12px; } body:has(.pagehead:not(.home)) .strip { display: none; }
   .homehead { padding-top: 0; } .homehead h2 { font-size: 26px; } .hometop { gap: 6px; } .lead .gx > .side, .lead .gx > .side ~ .side { height: 58px; padding: 0 16px !important; } .lead .gx .gname { font-size: 26px; } .lead .fx { margin-inline: 0; }
   .lead .favbtn, .lead .gfront > .gwhy, .lead .gfront > .gwhen { display: none; }      /* both are in Full details and on the sport page */
-  .lead .gfront { padding-top: 9px; } .lead .card.game .gfront > .gra, .lead .card.game .gfront > .gsoon { font: 500 16px/1.4 var(--body) !important; } .lead .card.game .gfront .grh { display: inline; margin: 0 5px 0 0; font: 700 16px/1.4 var(--body); }
+  .lead .gfront { padding-top: 9px; } .lead .card.game .gfront > .gra, .lead .card.game .gfront > .gsoon { font: 400 14px/1.45 var(--body) !important; } .lead .card.game .gfront > .gra .lmore { display: none; } .lead .card.game .gfront .grh { display: inline; margin: 0 5px 0 0; font: 700 14px/1.45 var(--body); }   /* phones: small, first sentences only; Full details has the rest (Dylan, 2026-12-21) */
   .lead .card.game.gx > footer { grid-column: 1 / 3; margin: 10px 0 0; padding: 9px 0 0; border-top-color: var(--line); border-bottom: 0; } .lead .gx > .gtot { display: none; }      /* the total is in Full details */
   .lead .card.game.gx footer > div > b, .lead .card.game.gx footer > div > span:not(.k), .lead .fnm::before, .lead .card.game.gx .ggap .edge { font-size: 21px; }
   .lead .card.game .gacts { padding: 2px 0 4px; border-bottom: 1px solid var(--line); }
