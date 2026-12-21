@@ -1,5 +1,6 @@
-Date: 2026-12-20 12:17
+Date: 2026-12-21 10:36
 Status: pushed
-Week 15 NFL, evening/pre-kickoff run (full run: the 10:36 AM notes were older than 90 minutes); inputs built 11:46 AM ET.
-Injury Wire: updated from the 1 PM inactives (Yahoo, CBS). Top movers: Lawrence out (Ewers starts), Willis back for MIA, Shough out for NO, Von Miller surprise scratch.
-Research Assistant: 8 early games refreshed from the inactives; 4 PM, 8:20 PM and week-16 games not re-researched, so they keep their 10:36 AM notes and stamps.
+Week 15 NFL daily (full run: wire was older than 90 min); inputs built 10:19 AM ET. Web search returned mostly old seasons, so only the Monday night game was re-researched.
+Injury Wire: added NE QB item (DeVito questionable, Maye out); other items kept from the Dec 20 wire. Not re-checked: JAX, PIT, PHI, ARI quarterbacks (no fresh sources found).
+Research Assistant: NE @ KC re-checked on the official Dec 19 report (Henderson out); other games keep their Dec 20-21 notes and stamps.
+Warnings: week-16 games not re-researched this run.

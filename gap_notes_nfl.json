@@ -1,6 +1,6 @@
 {
  "sport": "nfl",
- "generated": "2026-12-21T01:19:53-05:00",
+ "generated": "2026-12-21T10:36:37-05:00",
  "teams": {
   "JAX": {
    "checked": "2026-12-20T21:21:04-05:00",
@@ -41,7 +41,7 @@
    ]
   },
   "NE": {
-   "checked": "2026-12-19T10:37:26-05:00",
+   "checked": "2026-12-21T10:36:37-05:00",
    "watch": [
     {
      "direction": "too_high",
@@ -243,7 +243,7 @@
    "watch": []
   },
   "KC": {
-   "checked": "2026-12-18T10:37:18-05:00",
+   "checked": "2026-12-21T10:36:37-05:00",
    "watch": [
     {
      "direction": "unclear",
@@ -326,27 +326,32 @@
  },
  "games": {
   "2026_15_NE_KC": {
-   "checked": "2026-12-20T10:36:21-05:00",
+   "checked": "2026-12-21T10:36:37-05:00",
    "verdict": "partly",
    "why": "Patriots quarterback Tommy DeVito is limited with a chest injury, and Chiefs star Patrick Mahomes practiced fully. Part of the difference is still unexplained.",
-   "story": "Chiefs quarterback Patrick Mahomes practiced fully Thursday and Friday with a knee and hamstring issue. Patriots quarterback Drake Maye (fibula) did not practice either day, and backup Tommy DeVito (chest) was limited both days. No game statuses are posted yet for Monday, so check them before kickoff.",
+   "story": "Patriots quarterback Tommy DeVito (chest) is questionable (may or may not play) after limited practices all week, and starter Drake Maye (fibula) is out. Patriots tackle Caleb Lomu and running back TreVeyon Henderson are out; receiver DeMario Douglas is questionable. Chiefs quarterback Patrick Mahomes practiced fully all week with a knee and hamstring issue and has no game status. Chiefs tackle Jaylon Moore and cornerback L'Jarius Sneed are questionable.",
    "basis": "official",
    "numbers": {
     "gap_left": 2.5
    },
    "sources": [
     {
-     "source": "Patriots injury report",
-     "url": "https://www.patriots.com/team/injury-report/week/REG-15",
-     "date": "2026-12-18"
+     "source": "Chiefs.com Week 15 injury report",
+     "url": "https://www.chiefs.com/news/week-15-injury-report-patriots-vs-chiefs-2026",
+     "date": "2026-12-19"
+    },
+    {
+     "source": "NFL.com injury report",
+     "url": "https://www.nfl.com/injuries/",
+     "date": "2026-12-21"
     }
    ],
    "swings": {
     "KC": "Chiefs quarterback Patrick Mahomes hurt his hamstring Sunday, and he practiced fully Thursday (Chiefs injury report, Dec. 17)."
    },
    "update": {
-    "text": "Patriots quarterback Drake Maye did not practice Friday; DeVito was limited again.",
-    "at": "2026-12-18T17:37:49-05:00"
+    "text": "Patriots running back TreVeyon Henderson is out for Monday night; DeVito remains questionable.",
+    "at": "2026-12-21T10:36:37-05:00"
    }
   },
   "2026_15_JAX_HOU": {
