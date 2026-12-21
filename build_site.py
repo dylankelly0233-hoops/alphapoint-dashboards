@@ -1243,8 +1243,13 @@ def _md(text):
         s = re.sub(r'\*\*(.+?)\*\*', r'<b>\1</b>', s)
         return re.sub(r'\[(.+?)\]\((https?://[^)\s]+)\)', r'<a href="\2">\1</a>', s)
     out = []
+    pic = re.compile(r'!\[(.*?)\]\(img/([\w.-]+\.(?:png|jpg))\)')
     for block in re.split(r'\n\s*\n', text.strip()):
         lines = block.strip().splitlines()
+        m = pic.fullmatch(block.strip())
+        if m:   # a picture on its own line: newsletter/img/<file>, copied to site/nl/ by newsletter_tab()
+            out.append(f'<figure><img src="nl/{m[2]}" alt="{theme.esc(m[1])}" loading="lazy"></figure>')
+            continue
         if lines[0].startswith('## '):
             out.append(f'<h4>{inline(lines[0][3:])}</h4>')
             lines = lines[1:]
@@ -1262,6 +1267,8 @@ def newsletter_tab():
     """
     folder = os.path.join(HERE, 'newsletter')
     files = sorted((f for f in os.listdir(folder) if f.endswith('.md')), reverse=True) if os.path.isdir(folder) else []
+    if os.path.isdir(os.path.join(folder, 'img')):   # pictures go with the full site only (free_copy.py copies pages)
+        shutil.copytree(os.path.join(folder, 'img'), os.path.join(SITE, 'nl'), dirs_exist_ok=True)
     issues = ''
     for i, f in enumerate(files):
         with open(os.path.join(folder, f), encoding='utf-8') as fh:

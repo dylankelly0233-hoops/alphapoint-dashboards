@@ -1398,7 +1398,7 @@ dialog.gmodal .gwhen { padding: 0 0 12px; margin: 0 !important; font-size: 13.5p
 .nlissue > summary { cursor: pointer; padding: 14px 0; list-style: none; } .nlissue > summary::-webkit-details-marker { display: none; }
 .nlissue > summary b { display: block; font: 700 21px/1.25 var(--display); } .nldate { display: block; margin-bottom: 3px; font-size: 14px; color: var(--muted); }
 .nlbody { padding: 0 0 18px; font-size: 16px; line-height: 1.6; } .nlbody h4 { margin: 20px 0 6px; font: 700 18px/1.25 var(--display); }
-.nlbody p { margin: 0 0 12px; } .nlbody ul { margin: 0 0 12px; padding-left: 20px; } .nlbody li { margin: 0 0 6px; } .nlbody a { color: var(--accent); }
+.nlbody p { margin: 0 0 12px; } .nlbody figure { margin: 4px 0 18px; } .nlbody img { display: block; max-width: 100%; height: auto; border: 1px solid var(--line); border-radius: 6px; } .nlbody ul { margin: 0 0 12px; padding-left: 20px; } .nlbody li { margin: 0 0 6px; } .nlbody a { color: var(--accent); }
 
 /* Tables on phones: nicknames, so a team is one line */
 @media (max-width: 560px) { table.data .fcity { display: none; } }
