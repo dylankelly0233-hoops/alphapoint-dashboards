@@ -18,7 +18,7 @@ Four games can't tell you who has the better numbers. They can show what each nu
 
 ## Game by game: could the gap have been explained?
 
-**Iowa 25, Tennessee 24. Yes, at least partly.** We had Tennessee by 4.6 and the market had them by 3.5. The Research Assistant had reported days earlier that quarterback Faizon Brandon was out after knee surgery, with George MacIntyre starting and seven Volunteers ruled out. Our line does not adjust for a quarterback change. MacIntyre threw three interceptions in the first half. This is the clearest case of the news pointing to the right side of a gap.
+**Iowa 25, Tennessee 24. Only partly.** We had Tennessee by 4.6 and the market had them by 3.5. The Research Assistant had reported days earlier that seven Volunteers were ruled out, including quarterback Faizon Brandon. But his replacement, George MacIntyre, had already played in 11 games this season, so our ratings had seen plenty of him and the quarterback news explains less than it seems. Most of this one was decided on the field: MacIntyre threw three interceptions in the first half, Tennessee muffed a punt that led to a touchdown, and leading rusher DeSean Bishop left hurt.
 
 **BYU 31, Indiana 21. Only a little.** We had it close to even, with Indiana by 0.3. The market had BYU by 1.5. The note listed Indiana's center, right guard and a cornerback as out, but BYU was missing one of its best pass rushers and a running back too. No injury report predicts a 100-yard interception return.
 
@@ -32,7 +32,7 @@ Nothing, and that was by design. **CFB Opener Snipe** covers the regular season 
 
 ## What we take from it
 
-- **A small gap plus a missing quarterback deserves a second look.** Tennessee was only a 1-point gap, so it was easy to skip.
+- **With a backup quarterback, check how much he has already played.** The news matters most when our ratings haven't seen him yet. MacIntyre had played most of the year, so they had.
 - **A list of injuries is not the same as an explanation.** Texas had the longer list and won by 26.
 - **Know what our line leaves out.** It does not account for opt-outs, transfers or coaching changes. Bowl cards now list the players each team will be without, with a source for each.
 
