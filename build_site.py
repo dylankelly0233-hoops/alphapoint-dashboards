@@ -1261,18 +1261,27 @@ def _md(text):
 
 
 ISSUE_PAGES = []
+SECTION_PAGES = {   # share links for the home page's tabs: page -> (tab, title, summary) (Dylan, 2026-12-21)
+    'strategies': ('spotsguide', 'Strategies · AlphaPoint Sports',
+                   'What each strategy does, how it did on past seasons and how it is doing on new games. Research, not picks.'),
+    'best-spots': ('spots', 'Best spots · AlphaPoint Sports',
+                   'Games that match a strategy that passed our tests, with the reason for each. Research, not picks.'),
+    'newsletter': ('newsletter', 'Newsletter · AlphaPoint Sports',
+                   'What we tested, what we learned and what changed on the site. Free by email with an account.'),
+}
 
 
-def issue_page(link, title, summary):
+def issue_page(link, title, summary, tab=None):
     """
     <link>.html: an address for sharing one newsletter issue (Dylan, 2026-12-21). Link previews (X, texts) ignore the part of
     an address after '#', so a link to the Newsletter tab always showed the home page's card. This page only carries the
-    issue's own title, summary and picture (brand/og-<link>.png, else og-newsletter.png) and sends people on to the issue.
+    issue's own title, summary and picture (brand/og-<link>.png, else og-newsletter.png; make_cards.py) and sends people on to
+    the issue, or to a tab of the home page (tab: SECTION_PAGES).
     """
     page = f'{link}.html'
     if page in DESCRIPTIONS and page not in ISSUE_PAGES or page in ('404.html', 'featured.html'):
         raise ValueError(f'newsletter Link: {link} is already a page')
-    to = f'index.html?utm_source=share&amp;utm_campaign={link}#newsletter~{link}'
+    to = f'index.html?utm_source=share&amp;utm_campaign={link}#{tab or f'newsletter~{link}'}'
     DESCRIPTIONS[page] = summary
     if page not in ISSUE_PAGES:
         ISSUE_PAGES.append(page)
@@ -1874,6 +1883,8 @@ def main():
         site_extras()
     except Exception as e:                          # cosmetic: never block publishing
         print(f'  ! 404 / sitemap / robots: {e}')
+    for link, (tab, title, summary) in SECTION_PAGES.items():
+        issue_page(link, title, summary, tab)
     for page in [p for p, *_ in DASHBOARDS] + ['index.html', 'featured.html', 'legal.html', '404.html'] + ISSUE_PAGES:
         if os.path.exists(os.path.join(SITE, page)):
             try:
