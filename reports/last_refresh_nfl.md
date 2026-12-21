@@ -1,6 +1,6 @@
-Date: 2026-12-21 10:36
+Date: 2026-12-21 17:45
 Status: pushed
-Week 15 NFL daily (full run: wire was older than 90 min); inputs built 10:19 AM ET. Web search returned mostly old seasons, so only the Monday night game was re-researched.
-Injury Wire: added NE QB item (DeVito questionable, Maye out); other items kept from the Dec 20 wire. Not re-checked: JAX, PIT, PHI, ARI quarterbacks (no fresh sources found).
-Research Assistant: NE @ KC re-checked on the official Dec 19 report (Henderson out); other games keep their Dec 20-21 notes and stamps.
-Warnings: week-16 games not re-researched this run.
+Week 15/16 NFL evening re-check (notes: laptop run 4:22 PM was within 90 min; wire older, kept). Inputs built 5:25 PM ET.
+Injury Wire: unchanged (22 teams with items). Re-checked Patriots @ Chiefs on the team's Dec 20 report: Maye out, DeVito questionable, Mahomes no designation; inactives not posted yet.
+Research Assistant: NE @ KC re-verified, no change; other notes keep their stamps. Searches for week-16 QB news (Rudolph, Milton) returned only old seasons, so those were not changed.
+Warnings: no new injury news found this run.
