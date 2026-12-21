@@ -1,6 +1,6 @@
 {
  "sport": "nhl",
- "generated": "2026-12-20T17:20:10-05:00",
+ "generated": "2026-12-20T19:25:46-05:00",
  "teams": {
   "NSH": {
    "checked": "2026-12-20T17:20:10-05:00",
@@ -149,12 +149,12 @@
    "injuries": "Matt Grzelcyk, Noah Ostlund and Mattias Samuelsson are out (injured reserve); Jason Zucker is day-to-day."
   },
   "SEA": {
-   "checked": "2026-12-20T16:49:50-05:00",
+   "checked": "2026-12-20T19:25:46-05:00",
    "tonight": {
     "gid": "20261220_SEA_COL",
-    "text": "Philipp Grubauer is expected in goal; not yet confirmed.",
+    "text": "Philipp Grubauer is projected in goal, though some lineups list Joey Daccord; neither is confirmed.",
     "source": "Daily Faceoff starting goalies",
-    "url": "https://www.dailyfaceoff.com/starting-goalies",
+    "url": "https://www.dailyfaceoff.com/starting-goalies/2026-12-20",
     "date": "2026-12-20"
    },
    "watch": [],
@@ -163,17 +163,17 @@
    "injuries": "Berkly Catton and Mackie Samoskevich are out."
   },
   "COL": {
-   "checked": "2026-12-20T16:49:50-05:00",
+   "checked": "2026-12-20T19:25:46-05:00",
    "tonight": {
     "gid": "20261220_SEA_COL",
-    "text": "Ilya Nabokov is confirmed in goal. Nathan MacKinnon could return after practicing in full Saturday.",
-    "source": "NHL.com game preview",
-    "url": "https://www.nhl.com/news/seattle-kraken-colorado-avalanche-game-preview-december-20-2026",
+    "text": "Ilya Nabokov is listed in goal, though one projection has Scott Wedgewood. Nathan MacKinnon could return after practicing in full.",
+    "source": "Daily Faceoff starting goalies",
+    "url": "https://www.dailyfaceoff.com/starting-goalies/2026-12-20",
     "date": "2026-12-20"
    },
    "watch": [],
    "goalie": "Ilya Nabokov",
-   "goalie_status": "confirmed",
+   "goalie_status": "expected",
    "injuries": "Mackenzie Blackwood, Logan O'Connor, Josh Manson and Gavin Brindley are out. Nathan MacKinnon (lower body) has missed 15 games and could be back."
   },
   "NYI": {
@@ -1161,34 +1161,38 @@
    }
   },
   "20261220_SEA_COL": {
-   "checked": "2026-12-20T16:49:50-05:00",
+   "checked": "2026-12-20T19:25:46-05:00",
    "verdict": "unexplained",
-   "basis": "reported",
-   "why": "Colorado's Ilya Nabokov is confirmed in goal and Nathan MacKinnon could return, but nothing found explains why the market is a bit higher on Colorado than our line.",
-   "story": "Colorado has confirmed Ilya Nabokov in goal, with Mackenzie Blackwood out after ankle surgery. Nathan MacKinnon has missed 15 games and could return after a full practice Saturday, according to NHL.com. Seattle is expected to start Philipp Grubauer; Jared McCann is in the projected lineup.",
+   "basis": "unclear",
+   "why": "Colorado's Nathan MacKinnon could return and both goalie starts are not settled, but nothing found explains why the market is a bit higher on Colorado than our line.",
+   "story": "Colorado's Nathan MacKinnon has missed 15 games and is a possibility to return Sunday after skating in a regular jersey. Ilya Nabokov is listed as Colorado's goalie by Daily Faceoff, but one projection has Scott Wedgewood. Seattle's goalie is not settled: Philipp Grubauer is projected, while some lineups list Joey Daccord.",
    "numbers": {
     "gap_left": 0.35
    },
    "sources": [
     {
      "source": "Daily Faceoff starting goalies",
-     "url": "https://www.dailyfaceoff.com/starting-goalies",
+     "url": "https://www.dailyfaceoff.com/starting-goalies/2026-12-20",
      "date": "2026-12-20"
     },
     {
-     "source": "NHL.com game preview",
-     "url": "https://www.nhl.com/news/seattle-kraken-colorado-avalanche-game-preview-december-20-2026",
+     "source": "Inside the Rink",
+     "url": "https://insidetherink.com/nhl-game-preview-seattle-kraken-at-colorado-avalanche-with-line-combinations-12-20-2026/",
      "date": "2026-12-20"
     }
    ],
    "reasons": [
     {
-     "text": "Nabokov is confirmed for Colorado and Grubauer is expected for Seattle; MacKinnon could return from a lower-body injury, which would help Colorado.",
-     "source": "NHL.com",
-     "url": "https://www.nhl.com/news/seattle-kraken-colorado-avalanche-game-preview-december-20-2026",
+     "text": "MacKinnon could return from a lower-body injury, which would help Colorado; both starting goalies are unconfirmed.",
+     "source": "Inside the Rink",
+     "url": "https://insidetherink.com/nhl-game-preview-seattle-kraken-at-colorado-avalanche-with-line-combinations-12-20-2026/",
      "date": "2026-12-20"
     }
-   ]
+   ],
+   "update": {
+    "text": "Starting goalies for both teams are not settled; MacKinnon is a possibility to return.",
+    "at": "2026-12-20T19:25:46-05:00"
+   }
   }
  }
 }

@@ -1,6 +1,6 @@
 {
  "sport": "nfl",
- "generated": "2026-12-20T13:22:02-05:00",
+ "generated": "2026-12-20T19:24:53-05:00",
  "teams": {
   "JAX": {
    "checked": "2026-12-20T06:20:36-05:00",
@@ -16,7 +16,7 @@
    ]
   },
   "HOU": {
-   "checked": "2026-12-20T06:20:36-05:00",
+   "checked": "2026-12-20T19:24:53-05:00",
    "watch": []
   },
   "ARI": {
@@ -93,7 +93,7 @@
    ]
   },
   "LAC": {
-   "checked": "2026-12-18T10:37:18-05:00",
+   "checked": "2026-12-20T19:24:53-05:00",
    "watch": [
     {
      "direction": "unclear",
@@ -145,20 +145,20 @@
    ]
   },
   "PHI": {
-   "checked": "2026-12-19T10:30:00-05:00",
+   "checked": "2026-12-20T19:24:53-05:00",
    "watch": [
     {
      "direction": "too_high",
-     "since": "2026-12-17",
-     "text": "Eagles tight end Dallas Goedert (shoulder) and cornerback Woolen (quad) are both out against the Seahawks, so Philadelphia is weaker than usual.",
-     "source": "Seahawks injury report (both teams)",
-     "url": "https://seahawks.com/news/week-15-injury-report-seahawks-at-eagles",
-     "date": "2026-12-17"
+     "since": "2026-12-19",
+     "text": "Eagles quarterback Joe Milton III has a high left ankle sprain from Saturday's loss to Seattle, so backup Tanner McKee would likely start, which makes Philadelphia weaker than our rating.",
+     "source": "Yardbarker",
+     "url": "https://www.yardbarker.com/nfl/articles/eagles_qb_joe_milton_iii_suffers_high_ankle_sprain/s1_17668_44740360",
+     "date": "2026-12-20"
     }
    ]
   },
   "GB": {
-   "checked": "2026-12-20T06:20:36-05:00",
+   "checked": "2026-12-20T19:24:53-05:00",
    "watch": [
     {
      "direction": "too_high",
@@ -170,24 +170,24 @@
     },
     {
      "direction": "unclear",
-     "since": "2026-12-17",
-     "text": "Packers pass rusher Micah Parsons (knee) and running back Josh Jacobs have no game status on the final report and are expected to play.",
-     "source": "Packers.com",
-     "url": "https://www.packers.com/news/packers-list-three-questionable-rule-out-four-vs-dolphins-week-15-injury-report",
-     "date": "2026-12-19"
+     "since": "2026-12-20",
+     "text": "Packers running back Josh Jacobs is questionable (illness, may or may not play) for the Bears game; pass rusher Micah Parsons has no injury listing.",
+     "source": "CBS Sports",
+     "url": "https://www.cbssports.com/nfl/teams/gb/green-bay-packers/injuries/",
+     "date": "2026-12-20"
     }
    ]
   },
   "CHI": {
-   "checked": "2026-12-19T13:22:49-05:00",
+   "checked": "2026-12-20T19:24:53-05:00",
    "watch": [
     {
      "direction": "too_high",
-     "since": "2026-12-17",
-     "text": "Bears tight end Colston Loveland, tackle Ozzy Trapilo, safety Cam Lewis and cornerback Clark Phillips III are out, so Chicago is weaker than usual. Pass rusher Austin Booker is questionable (may or may not play).",
-     "source": "Bears injury update",
-     "url": "https://www.chicagobears.com/news/injury-update-4-players-out-for-saturday-night-s-game-in-buffalo",
-     "date": "2026-12-17"
+     "since": "2026-12-19",
+     "text": "Bears cornerback Kyler Gordon and safety Elijah Hicks are doubtful (probably out) against the Packers, and tackle Ozzy Trapilo is on injured reserve.",
+     "source": "CBS Sports",
+     "url": "https://www.cbssports.com/nfl/injuries/",
+     "date": "2026-12-20"
     }
    ]
   },
@@ -218,7 +218,7 @@
    ]
   },
   "IND": {
-   "checked": "2026-12-20T06:20:36-05:00",
+   "checked": "2026-12-20T19:24:53-05:00",
    "watch": [
     {
      "direction": "too_high",
@@ -257,7 +257,7 @@
   },
   "CIN": {
    "watch": [],
-   "checked": "2026-12-20T06:20:36-05:00"
+   "checked": "2026-12-20T19:24:53-05:00"
   },
   "CAR": {
    "watch": [
@@ -287,20 +287,20 @@
   },
   "MIA": {
    "watch": [],
-   "checked": "2026-12-20T06:20:36-05:00"
+   "checked": "2026-12-20T19:24:53-05:00"
   },
   "TB": {
+   "checked": "2026-12-20T19:24:53-05:00",
    "watch": [
     {
      "direction": "too_high",
      "since": "2026-12-19",
-     "text": "Buccaneers safety Antoine Winfield Jr. and running back Bucky Irving are out; receiver Chris Godwin practiced fully Friday with no game status.",
-     "source": "Buccaneers.com",
-     "url": "https://www.buccaneers.com/news/buccaneers-saints-injury-report-dec-18-week-15-2026",
-     "date": "2026-12-18"
+     "text": "Buccaneers safety Antoine Winfield Jr. and running back Bucky Irving were out Sunday against New Orleans; their status for Atlanta is not reported yet.",
+     "source": "CBS Sports",
+     "url": "https://www.cbssports.com/nfl/teams/tb/tampa-bay-buccaneers/injuries/",
+     "date": "2026-12-20"
     }
-   ],
-   "checked": "2026-12-20T06:20:36-05:00"
+   ]
   },
   "NO": {
    "watch": [],
@@ -309,6 +309,19 @@
   "TEN": {
    "watch": [],
    "checked": "2026-12-20T06:20:36-05:00"
+  },
+  "ATL": {
+   "checked": "2026-12-20T19:24:53-05:00",
+   "watch": [
+    {
+     "direction": "too_high",
+     "since": "2026-12-10",
+     "text": "Falcons quarterback Michael Penix Jr. (shoulder) is on injured reserve and Andy Dalton starts; receiver Drake London (concussion) is questionable (may or may not play).",
+     "source": "CBS Sports",
+     "url": "https://www.cbssports.com/nfl/injuries/",
+     "date": "2026-12-20"
+    }
+   ]
   }
  },
  "games": {
@@ -591,7 +604,7 @@
    "basis": "team"
   },
   "2026_16_GB_CHI": {
-   "checked": "2026-12-16T10:37:14-05:00",
+   "checked": "2026-12-20T19:24:53-05:00",
    "swings": {
     "CHI": "Nothing found: the market moved on the Bears without a clear reason beyond this week's practice report."
    }
@@ -617,10 +630,37 @@
    ]
   },
   "2026_16_TB_ATL": {
-   "checked": "2026-12-16T10:37:14-05:00",
+   "checked": "2026-12-20T19:24:53-05:00",
    "swings": {
     "TB": "Nothing found: the market moved on the Buccaneers without a clear reason."
-   }
+   },
+   "verdict": "explained",
+   "why": "Falcons quarterback Michael Penix Jr. is on injured reserve, so Andy Dalton starts, which hurts Atlanta.",
+   "story": "Falcons quarterback Michael Penix Jr. is on injured reserve, so Andy Dalton starts for Atlanta. Falcons receiver Drake London (concussion) and running back Bijan Robinson (knee) are questionable (may or may not play). Buccaneers safety Antoine Winfield Jr. and running back Bucky Irving were out Sunday against New Orleans.",
+   "basis": "reported",
+   "numbers": {
+    "gap_left": 0.3
+   },
+   "sources": [
+    {
+     "source": "CBS Sports Falcons injuries",
+     "url": "https://www.cbssports.com/nfl/injuries/",
+     "date": "2026-12-20"
+    },
+    {
+     "source": "CBS Sports Buccaneers injuries",
+     "url": "https://www.cbssports.com/nfl/teams/tb/tampa-bay-buccaneers/injuries/",
+     "date": "2026-12-20"
+    }
+   ],
+   "reasons": [
+    {
+     "text": "Falcons quarterback Michael Penix Jr. is on injured reserve and Andy Dalton starts; Drake London and Bijan Robinson are questionable.",
+     "source": "CBS Sports",
+     "url": "https://www.cbssports.com/nfl/injuries/",
+     "date": "2026-12-20"
+    }
+   ]
   },
   "2026_16_TEN_LV": {
    "checked": "2026-12-19T10:37:26-05:00",
@@ -649,12 +689,12 @@
    ]
   },
   "2026_16_CIN_IND": {
-   "verdict": "partly",
-   "why": "Colts quarterback Anthony Richardson is the starter over regular Daniel Jones, and cornerback Sauce Gardner is out for the season. Part of the difference is still unexplained.",
-   "story": "Colts cornerback Sauce Gardner (fractured neck vertebra) is on injured reserve for the season, and receiver Alec Pierce (heel) is not practicing this week. Bengals quarterback Joe Burrow (ribs) was limited Thursday, so his status is worth watching.",
-   "basis": "team",
+   "verdict": "explained",
+   "why": "Colts quarterback Anthony Richardson is starting, and cornerback Sauce Gardner is out for the season; both help explain why the market has Cincinnati higher.",
+   "story": "Colts quarterback Anthony Richardson is the starter, and cornerback Sauce Gardner (fractured neck vertebra) is on injured reserve for the season. Receiver Alec Pierce (heel) was not practicing earlier this week. Bengals quarterback Joe Burrow has a rib injury, so his status is worth watching.",
+   "basis": "reported",
    "numbers": {
-    "gap_left": 1.5
+    "gap_left": 0.5
    },
    "sources": [
     {
@@ -670,13 +710,13 @@
    ],
    "reasons": [
     {
-     "text": "Colts cornerback Sauce Gardner is out for the season and receiver Alec Pierce is not practicing.",
+     "text": "Colts quarterback Anthony Richardson starts instead of the regular starter Daniel Jones, and cornerback Sauce Gardner is out for the season.",
      "source": "SI",
      "url": "https://www.si.com/nfl/colts/onsi/week-15-injury-report-sauce-gardner-out-for-the-year-as-cluster-of-colts-veterans-miss-practice",
      "date": "2026-12-16"
     }
    ],
-   "checked": "2026-12-18T10:37:18-05:00"
+   "checked": "2026-12-20T19:24:53-05:00"
   },
   "2026_16_CLE_BAL": {
    "verdict": "unexplained",
@@ -705,33 +745,41 @@
   },
   "2026_16_LAC_MIA": {
    "verdict": "partly",
-   "why": "Chargers linebacker Daiyan Henley and running back Kimani Vidal are out this week, and the Chargers have a new play-caller, Shane Day. Part of the difference is still unexplained.",
-   "story": "The Chargers fired offensive coordinator Mike McDaniel on December 7, and Shane Day now calls the plays. Linebacker Daiyan Henley and running back Kimani Vidal (both knee) are out this week, and safety Derwin James (hamstring) is questionable.",
-   "basis": "team",
+   "why": "Chargers tackles Rashawn Slater and Trevor Penning are expected back from injured reserve, and Shane Day now calls the plays. Part of the difference is still unexplained.",
+   "story": "Chargers tackles Rashawn Slater and Trevor Penning are listed as expected back from injured reserve this week, which helps Los Angeles. The Chargers fired offensive coordinator Mike McDaniel on December 7, and Shane Day now calls the plays. Dolphins quarterback Malik Willis is set to start after returning from injured reserve.",
+   "basis": "reported",
    "numbers": {
-    "gap_left": 2.0
+    "gap_left": 1.5
    },
    "sources": [
+    {
+     "source": "CBS Sports Chargers injuries",
+     "url": "https://www.cbssports.com/nfl/teams/lac/los-angeles-chargers/injuries/",
+     "date": "2026-12-17"
+    },
     {
      "source": "Yahoo Sports",
      "url": "https://sports.yahoo.com/nfl/articles/shane-day-set-call-offensive-191719621.html",
      "date": "2026-12-07"
-    },
-    {
-     "source": "NFL.com news roundup",
-     "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-thursday-dec-17",
-     "date": "2026-12-17"
     }
    ],
    "reasons": [
     {
-     "text": "Chargers coordinator change on Dec. 7 and two starters out this week.",
-     "source": "Yahoo Sports",
-     "url": "https://sports.yahoo.com/nfl/articles/shane-day-set-call-offensive-191719621.html",
-     "date": "2026-12-07"
+     "text": "Chargers tackles Rashawn Slater and Trevor Penning are listed as expected back for Week 16, and the offensive coordinator changed on Dec. 7.",
+     "source": "CBS Sports",
+     "url": "https://www.cbssports.com/nfl/teams/lac/los-angeles-chargers/injuries/",
+     "date": "2026-12-17"
     }
    ],
-   "checked": "2026-12-18T10:37:18-05:00"
+   "checked": "2026-12-20T19:24:53-05:00",
+   "returning": [
+    {
+     "team": "Los Angeles Chargers",
+     "player": "Rashawn Slater",
+     "text": "Left tackle Rashawn Slater is listed as expected back from injured reserve for Week 16.",
+     "url": "https://www.cbssports.com/nfl/teams/lac/los-angeles-chargers/injuries/"
+    }
+   ]
   },
   "2026_16_JAX_DAL": {
    "verdict": "partly",
@@ -832,6 +880,43 @@
     {
      "source": "Yahoo Sports inactives",
      "url": "https://sports.yahoo.com/nfl/live/nfl-scores-news-live-updates-week-15-schedule-inactives-highlights-stats-where-to-watch-141115471.html",
+     "date": "2026-12-20"
+    }
+   ]
+  },
+  "2026_16_HOU_PHI": {
+   "checked": "2026-12-20T19:24:53-05:00",
+   "verdict": "explained",
+   "why": "Eagles quarterback Joe Milton III left Saturday's game with a high ankle sprain, so backup Tanner McKee would likely start for Philadelphia.",
+   "story": "Eagles quarterback Joe Milton III was carted off Saturday against Seattle, and an MRI reportedly shows a high ankle sprain. Backup Tanner McKee finished that game and is the likely starter, which hurts Philadelphia. Texans guard Ed Ingram is out (ankle); Houston's other injuries are mostly questionable tags.",
+   "basis": "reported",
+   "update": {
+    "text": "Eagles quarterback Joe Milton III was hurt Saturday; an MRI reportedly shows a high ankle sprain.",
+    "at": "2026-12-20T19:24:53-05:00"
+   },
+   "numbers": {
+    "gap_left": 0.5
+   },
+   "total": {
+    "why": "The Eagles' starting quarterback is hurt, and a backup would likely mean less scoring than we project. Houston also scored 10 points or fewer in two of its last three games."
+   },
+   "sources": [
+    {
+     "source": "Yardbarker",
+     "url": "https://www.yardbarker.com/nfl/articles/eagles_qb_joe_milton_iii_suffers_high_ankle_sprain/s1_17668_44740360",
+     "date": "2026-12-20"
+    },
+    {
+     "source": "Yahoo Sports (Heavy)",
+     "url": "https://sports.yahoo.com/nfl/articles/eagles-qb-joe-milton-facing-191433675.html",
+     "date": "2026-12-20"
+    }
+   ],
+   "reasons": [
+    {
+     "text": "Eagles quarterback Joe Milton III has a high left ankle sprain after Saturday's 25-17 loss to Seattle; Tanner McKee is the likely replacement.",
+     "source": "Yardbarker",
+     "url": "https://www.yardbarker.com/nfl/articles/eagles_qb_joe_milton_iii_suffers_high_ankle_sprain/s1_17668_44740360",
      "date": "2026-12-20"
     }
    ]

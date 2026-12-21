@@ -1,6 +1,6 @@
 {
  "sport": "cbb",
- "generated": "2026-12-20T16:46:22-05:00",
+ "generated": "2026-12-20T19:25:46-05:00",
  "teams": {
   "Dayton": {
    "checked": "2026-12-19T15:18:24-05:00",
@@ -218,7 +218,7 @@
   },
   "Nevada": {
    "watch": [],
-   "checked": "2026-12-20T13:22:02-05:00"
+   "checked": "2026-12-20T19:25:46-05:00"
   },
   "San Francisco": {
    "watch": [],
@@ -483,7 +483,7 @@
    "checked": "2026-12-18T18:23:08-05:00"
   },
   "Kansas State": {
-   "checked": "2026-12-17T19:22:23-05:00",
+   "checked": "2026-12-20T19:25:46-05:00",
    "watch": []
   },
   "LSU": {
@@ -776,8 +776,17 @@
    "watch": []
   },
   "Wichita State": {
-   "checked": "2026-12-11T20:20:46-05:00",
-   "watch": []
+   "checked": "2026-12-20T19:25:46-05:00",
+   "watch": [
+    {
+     "direction": "too_high",
+     "since": "2026-12-14",
+     "text": "Wichita State center William Berg (ankle) missed the last two games, and backup big man Emmanuel Okorafor is ineligible after a court ruling, so the Shockers are thinner inside than their results.",
+     "source": "KWCH",
+     "url": "https://www.kwch.com/2026/12/18/wichita-state-meets-sc-st-nonconference-basketball-schedule-winds-down/",
+     "date": "2026-12-18"
+    }
+   ]
   },
   "Southeast Missouri State": {
    "checked": "2026-11-29T14:55:00-05:00",
@@ -886,8 +895,17 @@
    "checked": "2026-12-09T17:21:00-05:00"
   },
   "Missouri": {
-   "watch": [],
-   "checked": "2026-12-20T16:46:22-05:00"
+   "watch": [
+    {
+     "direction": "unclear",
+     "since": "2026-12-19",
+     "text": "Missouri guard Mark Mitchell is eligible for Sunday after a judge granted a temporary restraining order against the NCAA ruling; he missed Friday's Indiana game with an ankle injury.",
+     "source": "The Daily Illini",
+     "url": "https://dailyillini.com/sports-stories/mens-sports/men-basketball/2026/12/19/braggin-rights-rivalry-spirit/",
+     "date": "2026-12-19"
+    }
+   ],
+   "checked": "2026-12-20T19:25:46-05:00"
   },
   "NC State": {
    "checked": "2026-12-19T17:30:00-05:00",
@@ -1190,15 +1208,15 @@
    "watch": []
   },
   "Illinois": {
-   "checked": "2026-12-20T16:46:22-05:00",
+   "checked": "2026-12-20T19:25:46-05:00",
    "watch": [
     {
      "direction": "too_low",
      "since": "2026-12-13",
-     "text": "Illinois guard Andrej Stojakovic missed the Penn State game and is listed questionable (may or may not play) for Missouri; if he plays, Illinois is stronger than its last result.",
-     "source": "Yahoo Sports",
-     "url": "https://sports.yahoo.com/mens-college-basketball/articles/illinois-andrej-stojakovic-injury-good-165528844.html",
-     "date": "2026-12-17"
+     "text": "Illinois guard Andrej Stojakovic missed the Penn State game with a bruised sternum; coach Brad Underwood says he is healthy and will play against Missouri, so Illinois is stronger than its last result.",
+     "source": "The Daily Illini",
+     "url": "https://dailyillini.com/sports-stories/mens-sports/men-basketball/2026/12/19/braggin-rights-rivalry-spirit/",
+     "date": "2026-12-19"
     },
     {
      "direction": "too_high",
@@ -1338,7 +1356,7 @@
   },
   "Loyola Chicago": {
    "watch": [],
-   "checked": "2026-12-20T13:22:02-05:00"
+   "checked": "2026-12-20T19:25:46-05:00"
   },
   "Florida Atlantic": {
    "watch": [],
@@ -1359,6 +1377,14 @@
   "Portland State": {
    "watch": [],
    "checked": "2026-12-20T15:14:03-05:00"
+  },
+  "Jacksonville State": {
+   "checked": "2026-12-20T19:25:46-05:00",
+   "watch": []
+  },
+  "Lindenwood": {
+   "checked": "2026-12-20T19:25:46-05:00",
+   "watch": []
   }
  },
  "games": {
@@ -4649,7 +4675,7 @@
    "checked": "2026-12-20T11:42:04-05:00"
   },
   "401911236": {
-   "checked": "2026-12-20T13:22:02-05:00",
+   "checked": "2026-12-20T19:25:46-05:00",
    "swings": {
     "Nevada": "Nothing found: the market moved on Nevada without a clear reason."
    }
@@ -4693,6 +4719,25 @@
    "swings": {
     "George Washington": "Nothing found: the market moved on George Washington without a clear reason; the Colonials beat San Francisco 79-75 on Dec. 19."
    }
+  },
+  "401913533": {
+   "checked": "2026-12-20T19:25:46-05:00"
+  },
+  "401919038": {
+   "checked": "2026-12-20T19:25:46-05:00",
+   "swings": {
+    "Wichita State": "Center William Berg (ankle) missed the last two wins. Backup Emmanuel Okorafor is ineligible after a court ruling, which likely explains the market's lower view."
+   },
+   "total": {
+    "why": "Wichita State's top center is out and a backup big man is ineligible, so a thinner lineup likely means less scoring than we project."
+   },
+   "sources": [
+    {
+     "source": "KWCH",
+     "url": "https://www.kwch.com/2026/12/18/wichita-state-meets-sc-st-nonconference-basketball-schedule-winds-down/",
+     "date": "2026-12-18"
+    }
+   ]
   }
  }
 }
