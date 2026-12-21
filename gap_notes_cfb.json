@@ -1,6 +1,6 @@
 {
  "sport": "cfb",
- "generated": "2026-12-21T16:22:47-05:00",
+ "generated": "2026-12-21T17:20:53-05:00",
  "teams": {
   "San José State": {
    "checked": "2026-11-26T09:42:42-05:00",
@@ -1086,8 +1086,17 @@
    "watch": []
   },
   "Arizona": {
-   "checked": "2026-11-26T09:41:56-05:00",
-   "watch": []
+   "checked": "2026-12-21T17:20:53-05:00",
+   "watch": [
+    {
+     "direction": "too_high",
+     "since": "2026-12-18",
+     "text": "Arizona running back Ismail Mahdi, tight end Tyler Powell and receiver Rodney Gallagher III, all starters, are listed as out for the Holiday Bowl, so the Wildcats are thinner on offense than their results.",
+     "source": "SportsbookReview",
+     "url": "https://www.sportsbookreview.com/picks/college-football/opt-out-tracker-injuries-transfers-coaching-changes-bowl-games-2026-27/",
+     "date": "2026-12-18"
+    }
+   ]
   },
   "Arizona State": {
    "checked": "2026-12-20T09:32:12-05:00",
@@ -1254,7 +1263,7 @@
    ]
   },
   "Duke": {
-   "checked": "2026-11-26T09:41:56-05:00",
+   "checked": "2026-12-21T17:20:53-05:00",
    "watch": [
     {
      "direction": "too_high",
@@ -3864,6 +3873,31 @@
    "total": {
     "why": "Minnesota's starting quarterback is out and UCF has not named a starter, so the passing games differ from the games our total is built on. That likely points to less scoring than we project."
    }
+  },
+  "401915453": {
+   "checked": "2026-12-21T17:20:53-05:00",
+   "verdict": "partly",
+   "basis": "reported",
+   "why": "Arizona is missing three starting skill players to the portal or other reasons, which likely explains part of why the market rates the Wildcats lower. Part of the difference is still unexplained.",
+   "story": "Arizona is without running back Ismail Mahdi, tight end Tyler Powell and receiver Rodney Gallagher III, all starters, according to a bowl opt-out tracker. Duke's only listed starter missing is defensive tackle David Anderson, who entered the portal. Both teams have been idle since Nov. 28.",
+   "numbers": {
+    "gap_left": 2.5
+   },
+   "sources": [
+    {
+     "source": "SportsbookReview opt-out tracker",
+     "url": "https://www.sportsbookreview.com/picks/college-football/opt-out-tracker-injuries-transfers-coaching-changes-bowl-games-2026-27/",
+     "date": "2026-12-18"
+    }
+   ],
+   "reasons": [
+    {
+     "text": "Arizona starters Ismail Mahdi (running back), Tyler Powell (tight end) and Rodney Gallagher III (receiver) are listed as not playing in the bowl.",
+     "source": "SportsbookReview",
+     "url": "https://www.sportsbookreview.com/picks/college-football/opt-out-tracker-injuries-transfers-coaching-changes-bowl-games-2026-27/",
+     "date": "2026-12-18"
+    }
+   ]
   }
  }
 }

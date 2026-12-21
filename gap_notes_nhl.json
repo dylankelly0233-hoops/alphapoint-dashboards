@@ -1,6 +1,6 @@
 {
  "sport": "nhl",
- "generated": "2026-12-21T16:22:47-05:00",
+ "generated": "2026-12-21T17:20:53-05:00",
  "teams": {
   "NSH": {
    "checked": "2026-12-20T17:20:10-05:00",
@@ -17,7 +17,7 @@
    "injuries": "None reported."
   },
   "STL": {
-   "checked": "2026-12-21T16:22:47-05:00",
+   "checked": "2026-12-21T17:20:53-05:00",
    "tonight": {
     "gid": "20261221_STL_FLA",
     "text": "Goalie Jordan Binnington is confirmed in goal.",
@@ -191,7 +191,7 @@
    "injuries": "Bo Horvat and Mitchell Chaffee are day-to-day; Anthony Duclair, Kyle Palmieri, Ryan Pulock and Alexander Romanov are out."
   },
   "CBJ": {
-   "checked": "2026-12-21T16:22:47-05:00",
+   "checked": "2026-12-21T17:20:53-05:00",
    "tonight": {
     "gid": "20261221_CBJ_PHI",
     "text": "Goalie Cam Talbot is confirmed in goal.",
@@ -337,7 +337,7 @@
    "injuries": "Zayne Parekh, Kevin Bahl and Brennan Othmann are out."
   },
   "FLA": {
-   "checked": "2026-12-21T16:22:47-05:00",
+   "checked": "2026-12-21T17:20:53-05:00",
    "tonight": {
     "gid": "20261221_STL_FLA",
     "text": "Goalie Jacob Markstrom is confirmed in goal.",
@@ -370,18 +370,18 @@
    }
   },
   "PHI": {
-   "checked": "2026-12-21T16:22:47-05:00",
+   "checked": "2026-12-21T17:20:53-05:00",
    "tonight": {
     "gid": "20261221_CBJ_PHI",
-    "text": "Goalie Joseph Woll is expected in goal on the second night in a row; forward Owen Tippett is out.",
+    "text": "Goalie Joseph Woll is confirmed in goal on the second night in a row; forwards Owen Tippett and Matvei Michkov are out.",
     "source": "RotoWire NHL lineups",
     "url": "https://www.rotowire.com/hockey/nhl-lineups.php",
     "date": "2026-12-21"
    },
    "watch": [],
    "goalie": "Joseph Woll",
-   "goalie_status": "expected",
-   "injuries": "Owen Tippett and Nikita Grebenkin are out; goalie Dan Vladar is on injured reserve."
+   "goalie_status": "confirmed",
+   "injuries": "Owen Tippett and Matvei Michkov are out; Nikita Grebenkin and goalie Dan Vladar are on injured reserve."
   },
   "PIT": {
    "checked": "2026-12-18T15:22:27-05:00",
@@ -1195,10 +1195,10 @@
    }
   },
   "20261221_CBJ_PHI": {
-   "checked": "2026-12-21T16:22:47-05:00",
+   "checked": "2026-12-21T17:20:53-05:00",
    "verdict": "partly",
    "why": "The Flyers play a second game in two nights, which our line does not count, so that helps explain why the market is lower on them. Part of the difference is still unexplained.",
-   "story": "The Flyers play for the second night in a row after Sunday's win at Boston, with goalie Joseph Woll expected and forward Owen Tippett out. The Blue Jackets have had a day off, and goalie Cam Talbot is confirmed.",
+   "story": "The Flyers play for the second night in a row after Sunday's win at Boston, with goalie Joseph Woll confirmed and forwards Owen Tippett and Matvei Michkov out. The Blue Jackets have had a day off, and goalie Cam Talbot is confirmed.",
    "basis": "reported",
    "numbers": {
     "gap_left": 0.25
@@ -1222,10 +1222,14 @@
      "url": "https://www.rotowire.com/hockey/nhl-lineups.php",
      "date": "2026-12-21"
     }
-   ]
+   ],
+   "update": {
+    "text": "Flyers goalie Joseph Woll is confirmed, and Matvei Michkov is also out.",
+    "at": "2026-12-21T17:20:53-05:00"
+   }
   },
   "20261221_STL_FLA": {
-   "checked": "2026-12-21T16:22:47-05:00",
+   "checked": "2026-12-21T17:20:53-05:00",
    "verdict": "unexplained",
    "why": "Both goalies are confirmed and neither team has a new key absence. We found no news that explains the difference.",
    "story": "Jordan Binnington starts in goal for the Blues and Jacob Markstrom for the Panthers. Blues center Dillon Dube has been out since early December and Florida's Jonah Gadjovich is out long-term, so neither list is new.",
