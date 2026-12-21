@@ -1372,7 +1372,28 @@ def lead_game():
         if m:
             card = re.sub(rf'<div class="side"(?: style="[^"]*")?>(?=<span class="logo md[^"]* {re.escape(cls)}")',
                           f'<div class="side" style="--band2:{m.group(1)};--tink:{m.group(2)}">', card, count=1)
+    card = _lead_note(card)
     return g['gid'], f'<div class="lead"><p class="d">{_when(g)}{" · Neutral site" if g["neutral"] else ""}</p>{card}</div>'
+
+
+def _lead_note(card, words=70):
+    """
+    The big game gets a longer Research Assistant write-up in smaller text (Dylan, 2026-12-21): the first ~70 words of
+    the full note from Full details, without its opening line of numbers (the card shows those just below).
+    Other cards keep the one-liner.
+    """
+    m = re.search(r'<div class="lmove gapwhy">(.*?)</div>', card, re.S)
+    front = re.search(r'(<div class="gra"><b class="grh">Research Assistant</b>(?:<b>[^<]*</b> )?)([^<]*)(</div>)', card)
+    if not (m and front):
+        return card
+    paras = [html_lib.unescape(re.sub(r'<[^>]+>', '', x)).strip() for x in re.findall(r'<p>(.*?)</p>', m.group(1), re.S)]
+    paras = [x for x in paras if x]
+    if paras and paras[0].startswith('We have '):
+        paras = paras[1:]
+    text = theme.short_text(' '.join(paras), words)
+    if len(text.split()) <= len(html_lib.unescape(front.group(2)).split()):
+        return card
+    return card.replace(front.group(0), front.group(1) + theme.esc(text) + front.group(3), 1)
 
 
 def ratings_list(sport, n=5):
