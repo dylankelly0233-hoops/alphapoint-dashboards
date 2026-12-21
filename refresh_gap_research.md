@@ -184,7 +184,9 @@ missing player once, with `pos` and `status_now` from this week's report). For e
   lines: the team's main QB, main runner, top 2 receivers and top 3 tacklers, with `role`; `qb` is who threw the most
   passes. No stat line usually means he didn't play, but a receiver can play without a catch: verify before saying he
   was out. Offensive linemen aren't covered. Bowl season: opt-outs, transfers and coaching changes matter most, so
-  check them for every team even when nothing is missing. A bowl with `market` null has no line yet: check both teams
+  check them for every team even when nothing is missing. Start from `opt_outs` (the bowl opt-out sweep, per team: player,
+  position, why, starter, source); the card already lists them, so the `story` says what they mean (who replaces the
+  quarterback, a whole unit thinned out), not the list again. A bowl with `market` null has no line yet: check both teams
   for the Rating watch, but write no game entry.
 
 ## 1. Rating watch (every team in `watch_teams`)

@@ -156,6 +156,29 @@ def _cfb_days():
     return _CFB_DAYS
 
 
+OPT_OUTS = 'bowl_opt_outs.json'     # the CFB run's bowl opt-out sweep (Dylan, 2026-12-21); refresh_cloud.md step 2b
+_OPT = None
+OPT_WHY = {'draft': 'to enter the NFL draft', 'portal': 'to enter the transfer portal', 'injury': 'with an injury',
+           'other': 'for personal reasons'}
+
+
+def opt_outs(team):
+    """[{'player', 'pos', 'why', 'starter', 'source', 'url', 'date'}] for one bowl team, [] when none or not swept."""
+    global _OPT
+    if _OPT is None:
+        try:
+            _OPT = json.load(open(OPT_OUTS, encoding='utf-8'))
+        except (OSError, ValueError):
+            _OPT = {}
+    return [x for x in (_OPT.get('teams') or {}).get(team) or [] if x.get('player')]
+
+
+def opt_checked():
+    """When the sweep last ran (ISO string) or None."""
+    opt_outs('')
+    return (_OPT or {}).get('checked')
+
+
 def rest(sport, gid, team, kick=None):
     """Rest facts for one team in one game, or None. NFL: {'days'}; CBB: {'rest', 'third_in_5'}; CFB: {'last', 'days'}."""
     if sport == 'nfl':
@@ -749,6 +772,10 @@ def write_candidates(sport, games, wire_path=None, wire=None, sharp=None, linele
         mt = {nm: market_trend(sport, t) for t, nm in ((g['home'], g['home_name']), (g['away'], g['away_name']))}
         if any(mt.values()):    # how the market priced each team against our ratings lately (Dylan, 2026-12-21)
             rec['market_trend'] = {nm: v for nm, v in mt.items() if v}
+        if sport == 'cfb':      # the bowl opt-out sweep (Dylan, 2026-12-21)
+            oo = {nm: opt_outs(t) for t, nm in ((g['home'], g['home_name']), (g['away'], g['away_name']))}
+            if any(oo.values()):
+                rec['opt_outs'] = {nm: v for nm, v in oo.items() if v}
         rs = {nm: rest(sport, g['gid'], t, g.get('kick')) for t, nm in ((g['home'], g['home_name']), (g['away'], g['away_name']))}
         if any(rs.values()):    # days since each team's last game (NFL: already in our line)
             rec['rest'] = {nm: v for nm, v in rs.items() if v}

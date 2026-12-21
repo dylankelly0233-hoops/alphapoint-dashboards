@@ -57,6 +57,27 @@ Follow `refresh_injury_curation.md` for each sport, writing `injury_wire_{sport}
 - In `late` mode follow the step 3 differences in `refresh_cbb_late.md` (start from the existing wire if its `week`
   matches, up to 8 extra searches for teams playing today).
 
+## 2b. Bowl opt-out sweep (CFB only, Dec 7 to the title game; Dylan, 2026-12-21)
+Bowl gaps are mostly opt-outs and transfers, and they are announced weeks early, so one sweep covers every bowl team at once
+instead of a search per team. In `daily` mode, run it when `bowl_opt_outs.json` is missing or its `checked` is more than 3
+days old:
+- Open one or two current opt-out trackers (search "bowl opt-out tracker <season>", the date in the query; CBS Sports,
+  On3, 247Sports or ESPN articles; skip paywalled pages and anything from another season). If a tracker covers transfers
+  too, use it; otherwise one more page for transfer portal entries of starters on bowl teams. About 2-4 page reads in all.
+- Keep players on teams in `gap_candidates_cfb.json` (bowl and playoff games, any date). Team keys are the school names
+  exactly as in that file's `home` / `away`.
+- Write `bowl_opt_outs.json`, replacing the file:
+  `{"season": 2026, "checked": "<now, ISO with offset>", "sources": [{"source": "...", "url": "..."}],
+    "teams": {"Texas": [{"player": "Full Name", "pos": "QB", "why": "draft|portal|injury|other", "starter": true,
+                         "source": "CBS Sports", "url": "https://...", "date": "YYYY-MM-DD"}]}}`
+  `starter` = he started most of the team's games this season (the tracker or the team's depth chart says so); when unsure,
+  `false`. Only players a source says are opting out, have entered the portal or won't play in the bowl: no rumors, no
+  "considering". Keep every player from the previous file unless a source says he will play after all.
+- In any mode, add an opt-out you come across while researching a game (with its source), and update `checked` only after a
+  full sweep.
+The site shows these on the bowl cards and in the Research Assistant's summary, and the candidates file carries them as
+`opt_outs`, so the notes need not repeat the list: say what the absences mean for the game.
+
 ## 3. Research Assistant
 Follow `refresh_gap_research.md` for each sport, writing `gap_notes_{sport}.json`. Read the Injury Wire you just
 wrote: it is newer than the `injury_wire` items inside the candidates file. Coaching changes are a required check: read and
@@ -67,6 +88,7 @@ update `coaching_changes.json` ("Coaching changes" in that runbook). Games whose
 Run `python3 note_check.py --since 3` and fix what it lists until it says `ALL CLEAR` (see refresh_gap_research.md).
 ```
 git add injury_wire_SPORT.json gap_notes_SPORT.json coaching_changes.json reports/last_refresh_SPORT.md
+git add bowl_opt_outs.json 2>/dev/null   # CFB, when the sweep ran
 git commit -m "SPORT MODE refresh (cloud)"
 git pull --rebase && git push origin main
 ```

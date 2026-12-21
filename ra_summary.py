@@ -326,6 +326,28 @@ def rest_text(sport, gid, teams, kick=None):
     return ''
 
 
+OPT_SHORT = {'draft': 'NFL draft', 'portal': 'transfer portal', 'injury': 'injury', 'other': 'opted out'}
+
+
+def opt_text(sport, teams):
+    """Bowl opt-outs from the sweep (Dylan, 2026-12-21): who each team is without and why, starters first. '' when none."""
+    if sport != 'cfb':
+        return ''
+    out = []
+    for k, n in teams:
+        xs = gr.opt_outs(k)
+        if not xs:
+            continue
+        top = [x for x in xs if x.get('starter')] or xs
+        top = sorted(top, key=lambda x: not x.get('starter'))[:3]
+        rest_n = len(xs) - len(top)
+        name = lambda x: (POS.get(str(x.get('pos') or '').upper(), str(x.get('pos') or '').lower()) + ' ' if x.get('pos') else '') + x['player']
+        bits = [f'{name(x)} ({OPT_SHORT.get(x.get("why"), "opted out")})' for x in top]
+        more = f', plus {rest_n} other player{"" if rest_n == 1 else "s"}' if rest_n else ''
+        out.append(f'{n} will be without {_list(bits)}{more}.')
+    return (' '.join(out) + ' Our line does not account for opt-outs.') if out else ''
+
+
 def pd_day(iso):
     from datetime import date
     d = date.fromisoformat(iso)
@@ -440,7 +462,7 @@ def block(sport, gid, ours, market, home, away, home_name, away_name, wire=None,
         inj += [f'The {n} played yesterday, so their backup goalie is more likely to start.' for k, n in teams
                 if gr._pf(sport, k).get('played_yesterday') and gr._today_game(gid)
                 and not gr.team_note(sport, gid, k, n).get('goalie')]      # the notes already name tonight's goalie
-    worth = qb + inj
+    worth = [t for t in (opt_text(sport, teams),) if t] + qb + inj
     look = early(sport, gid, teams, kick)[1]
     if big:
         net = lambda t: gr.lineup_net(sport, gid, t, wire) if sport in gr.LEAN else gr.injury_points(sport, gid, t, wire)[0]
