@@ -646,6 +646,8 @@ def schedule_facts(g, box):
             continue
         last = d.max()
         rest = int((day - last).days) - 1
+        third = int(((d >= day - pd.Timedelta(days=4))).sum()) >= 2
+        gr.CBB_REST.setdefault(str(g.get('game_id') or g.get('gid') or ''), {})[team] = {'rest': rest, 'third_in_5': third}   # Research Assistant
         bit = f'<b>{theme.esc(team)}</b> {rest} rest day{"" if rest == 1 else "s"}'
         loc = seen.get((team, last.date()))
         if loc and loc[0]:
@@ -855,6 +857,7 @@ def generate_html(power, metrics, days, info):
                                 ('Crowd', (g.get('crowd') or {}).get('adj'))] + list(g.get('spot_parts') or []),
                                margin, g['market'], g['home'], g['away'], lead=pr,
                                note='' if g['score'] else ex.LOPSIDED_NOTE if big else ex.NO_EDGE)
+            sched_html = schedule_facts(g, info['results'][0])      # first: it also hands rest days to the Research Assistant
             ra_html = odds_html = blurb = ''
             if not big or g.get('ncaa'):
                 ra_html = gr.card_row('cbb', g['game_id'], margin, g['market'], g['home'], g['away'], g['home'], g['away'],
@@ -873,7 +876,6 @@ def generate_html(power, metrics, days, info):
                 odds_html = oa.sharp_row((info.get('sharp') or {}).get(frozenset((g['home'], g['away']))),
                                          str, info.get('odds_fetched'), theme.k, theme.esc)
             move = ra_html + odds_html + line_html + tcard.details('cbb', g['game_id']) + move
-            sched_html = schedule_facts(g, info['results'][0])
             move += sched_html
             facts = ('' if g['score'] else whos_out_row(g, info['who'], info['wire'])) + line_html + odds_html + sched_html
             mprof = info['mu_prof']

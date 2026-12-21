@@ -9,6 +9,15 @@ Used by every NFL run (daily 10 AM; Mon/Wed/Thu/Fri 5 PM; Sunday 11:45 AM), ever
 **Input:** `DIR\gap_candidates_{sport}.json`, written by the dashboard script you just ran.
 - `watch_teams`: the teams to cover in the Rating watch.
 - `games`: each game has our line (`ours_text`, `ours`) and the market's (`market_text`, `market`), both as home margins (positive = home favored), the `gap` (ours − market), `gap_flag` (true = far enough from the market to research why), `we_like`, the opener, each rating source's line (`sources`), weather, the curated Injury Wire items for both teams (`injury_wire`), and each team's recent `history` against the market: `higher` / `lower` = in how many of its last `n` games our line was 1+ point higher / lower on that team than the market, `avg` = the average gap, `swing` = how far today's gap moved from that team's previous game.
+- `market_trend` (NFL, CFB, CBB; Dylan, 2026-12-21), per team: `last3` = how many points higher the market's closing lines
+  rated the team than our line did, averaged over its last 3 games (negative = lower), and `prev3` = the same for the 3
+  games before. When `last3` points the same way as tonight's gap, the market already saw the team this way: the gap is
+  not this week's news, so look for what happened before those games (an injury, a quarterback change, a coaching change).
+  When `last3` moved a lot from `prev3`, find what changed between them. The card writes the numbers; you explain why.
+- `rest` (Dylan, 2026-12-21), per team: NFL `days` since its last game (our NFL line **already counts rest**, so rest never
+  explains an NFL gap); CBB `rest` = days off and `third_in_5`; CFB `last` (date of its last game) and `days`. Our college
+  lines do **not** count rest or layoffs. Mention it in the `story` only when it is part of the explanation (a bowl team off
+  four weeks against one that played its conference title game; a third game in five days). The card already writes the facts.
 - The previous `DIR\gap_notes_{sport}.json` (if any): keep what is still true, update what changed, drop what no longer matters.
 
 **Output:** `DIR\gap_notes_{sport}.json`, replacing the file. `generated` is the current time with the Eastern offset.

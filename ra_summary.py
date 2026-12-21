@@ -261,6 +261,71 @@ def news(sport, gid, note, teams, sized=()):
     return out, links
 
 
+def trend_text(sport, key, name, g):
+    """
+    How the market priced a team against our ratings over its last three games, and whether that moved (Dylan, 2026-12-21).
+    g: tonight's gap from this team's side (ours - market). '' when it is small.
+    """
+    t = gr.market_trend(sport, key)
+    if not t:
+        return ''
+    step, last, prev = gr.TREND[sport], t['last3'], t['prev3']
+    moved = prev is not None and abs(last - prev) >= step
+    if abs(last) < step and not moved:
+        return ''
+    word = lambda x: 'higher' if x > 0 else 'lower'
+    out = (f'In {_whose(sport, name)} last three games, the market rated them about {_pts(last)} {word(last)} than we did'
+           if abs(last) >= 0.5 else f'In {_whose(sport, name)} last three games, the market and our ratings roughly agreed on them')
+    if moved and abs(prev) >= 0.5:
+        out += f', compared with about {_pts(prev)} {word(prev)} in the three before'
+    elif moved:
+        out += ', after roughly agreeing in the three before'
+    same = abs(last) >= 0.5 and last * g < 0         # the market was already where it is tonight
+    return out + ((', so the market had already warmed to them before this week.' if last > 0 else
+                   ', so the market had already cooled on them before this week.') if same and moved else
+                  ', so this gap is not new.' if same else '.')
+
+
+def rest_text(sport, gid, teams, kick=None):
+    """One sentence on rest when it is notable (Dylan, 2026-12-21). NFL rest is in our line; college rest is not."""
+    r = {n: gr.rest(sport, gid, k, kick) for k, n in teams}
+    if not all(r.values()):
+        return ''
+    (an, a), (hn, h) = r.items()
+    if sport == 'nfl':
+        da, dh = a['days'], h['days']
+        if not (min(da, dh) <= 5 or max(da, dh) >= 10 or abs(da - dh) >= 3):
+            return ''
+        def desc(d):
+            return ('coming off a bye' if d >= 13 else f'coming off extra rest ({d} days)' if d >= 10 else
+                    f'on a short week ({d} days of rest)' if d <= 5 else 'on a normal week')
+        return (f'The {an} are {desc(da)}, and the {hn} are {desc(dh)}. Our line already counts the rest difference, '
+                'so it does not explain the gap.')
+    if sport == 'cbb':
+        ra, rh = a['rest'], h['rest']
+        if not (a.get('third_in_5') or h.get('third_in_5') or (min(ra, rh) <= 1 and abs(ra - rh) >= 2)):
+            return ''
+        def desc(n, x):
+            d = x['rest']
+            s = (f'{n} played yesterday' if d == 0 else f'{n} has had one day off' if d == 1 else f'{n} has had {d} days off')
+            return s + (', and this is its third game in five days' if x.get('third_in_5') else '')
+        return f'{desc(an, a)}; {desc(hn, h)}. Our line does not account for rest.'
+    if sport == 'cfb':
+        if abs(a['days'] - h['days']) < 7:
+            return ''
+        fmt = lambda x: pd_day(x['last'])
+        first, second = sorted(((an, a), (hn, h)), key=lambda x: x[1]['last'], reverse=True)
+        return (f'{first[0]} last played {fmt(first[1])}, while {second[0]} has been off since {fmt(second[1])}. '
+                'Our line does not account for rest or layoffs.')
+    return ''
+
+
+def pd_day(iso):
+    from datetime import date
+    d = date.fromisoformat(iso)
+    return f'{d.strftime("%b")} {d.day}'
+
+
 EARLY_H = 36          # an injury list says little about a game further out
 SETTLED_OUT = 10      # games missed in a row: the line already counts it
 
@@ -384,7 +449,10 @@ def block(sport, gid, ours, market, home, away, home_name, away_name, wire=None,
     more, swings = [], []
     for k, n, g in ((away, away_name, -raw), (home, home_name, raw)):
         h = None if no_line else gr.history(sport, k, g)
-        if big and sport not in gr.LEAN and gr.history_text(h, n, sport):
+        tr = trend_text(sport, k, n, g) if big else ''
+        if tr:
+            more.append(tr)
+        elif big and sport not in gr.LEAN and gr.history_text(h, n, sport):
             side = 'higher' if h['avg'] > 0 else 'lower'
             same = (h['avg'] > 0) == (g > 0)          # the same way as tonight's gap: part of it is an old disagreement, not news
             more.append(f'We have been {side} on {_the(sport, n)} than the market in {h[side]} of their last {h["n"]} games'
@@ -394,6 +462,9 @@ def block(sport, gid, ours, market, home, away, home_name, away_name, wire=None,
             # a game's story or verdict already covers it
             if why and not note.get('story') and not big and not swings and not re.match(r'nothing (?:was )?found', why, re.I):
                 swings.append(theme.esc(_end(gr.plain(why))))
+    rt = rest_text(sport, gid, teams, kick) if big or sport != 'nfl' else ''      # NFL rest is in our line: only to rule it out
+    if rt:
+        more.append(rt)
     if not no_line and opened is not None and opened == opened and abs(market - opened) >= 1 and sport not in ('nhl', 'epl'):
         a, b = abs(shown - market), abs(shown - opened)
         if (opened - shown) * (market - shown) < 0 and min(a, b) >= 0.25:

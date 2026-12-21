@@ -108,6 +108,67 @@ def history(sport, team, gap_now=None):
     return out
 
 
+TREND = {'nfl': 1.5, 'cfb': 2.5, 'cbb': 2.0}    # points: how far the market sat from our ratings before it is worth saying
+
+
+def market_trend(sport, team):
+    """
+    How the market has priced a team against our ratings lately (Dylan, 2026-12-21: "market movement" for NFL, CFB, CBB, like
+    NBA / NHL's market_lately): {'last3', 'prev3'} = how many points higher the market's closing lines rated the team than our
+    line did, averaged over its last 3 logged games and the 3 before (prev3 None with fewer than 6). + = market higher on it.
+    From projections_{sport}.csv, our own log. None for NBA / NHL (their line is the market's) or under 3 games.
+    """
+    if sport in LEAN:
+        return None
+    if sport not in _HIST:
+        _HIST[sport] = _team_gaps(sport)
+    g = [x for _, x in _HIST[sport].get(team, [])][-6:]
+    if len(g) < 3:
+        return None
+    mean = lambda xs: -sum(xs) / len(xs)
+    return {'last3': _r(sport, mean(g[-3:])), 'prev3': _r(sport, mean(g[:-3])) if len(g) == 6 else None}
+
+
+NFL_REST = {}     # {gid: {team: days since its last game}} from nflverse, set by nfl_dashboard (already in our NFL line)
+CBB_REST = {}     # {gid: {team: {'rest': days off, 'third_in_5': bool}}}, set by cbb_dashboard.schedule_facts
+_CFB_DAYS = None
+
+
+def _cfb_days():
+    """{team: [Eastern dates of its games]}: exact kickoffs from projections_cfb.csv, else the score file's UTC date."""
+    global _CFB_DAYS
+    if _CFB_DAYS is None:
+        _CFB_DAYS = {}
+        try:
+            p = pd.read_csv('projections_cfb.csv', dtype={'game_id': str})
+            p['d'] = pd.to_datetime(p['kickoff'], utc=True).dt.tz_convert(ET).dt.date
+            s = pd.read_csv('reports/scores_cfb.csv', dtype={'game_id': str})
+            s = s[~s['game_id'].isin(set(p['game_id']))]
+            s['d'] = pd.to_datetime(s['date']).dt.date
+            for x in (p, s):
+                for r in x.itertuples():
+                    for t in (r.home, r.away):
+                        _CFB_DAYS.setdefault(t, set()).add(r.d)
+        except (OSError, ValueError, KeyError):
+            pass
+    return _CFB_DAYS
+
+
+def rest(sport, gid, team, kick=None):
+    """Rest facts for one team in one game, or None. NFL: {'days'}; CBB: {'rest', 'third_in_5'}; CFB: {'last', 'days'}."""
+    if sport == 'nfl':
+        d = (NFL_REST.get(str(gid)) or {}).get(team)
+        return {'days': int(d)} if d is not None and d == d else None
+    if sport == 'cbb':
+        return (CBB_REST.get(str(gid)) or {}).get(team)
+    if sport == 'cfb' and kick is not None:
+        day = pd.Timestamp(kick)
+        day = (day.tz_localize(ET) if day.tzinfo is None else day.tz_convert(ET)).date()
+        before = [d for d in _cfb_days().get(team, ()) if d < day]
+        return {'last': max(before).isoformat(), 'days': (day - max(before)).days} if before else None
+    return None
+
+
 def history_text(h, name, sport=None):
     """'We have been higher on Chiefs than the market in 5 of their last 6 games (average +2.8)'."""
     if not h or h['n'] < 3:
@@ -676,6 +737,12 @@ def write_candidates(sport, games, wire_path=None, wire=None, sharp=None, linele
                     'sources': {k: _r(sport, v) for k, v in (g.get('sources') or {}).items() if v == v},
                     'injury_wire': {t: [_inj_text(i) for i in wire.get(t, [])] for t in (g['home'], g['away'])},
                     'history': {g['home_name']: history(sport, g['home'], gap), g['away_name']: history(sport, g['away'], -gap)}})
+        mt = {nm: market_trend(sport, t) for t, nm in ((g['home'], g['home_name']), (g['away'], g['away_name']))}
+        if any(mt.values()):    # how the market priced each team against our ratings lately (Dylan, 2026-12-21)
+            rec['market_trend'] = {nm: v for nm, v in mt.items() if v}
+        rs = {nm: rest(sport, g['gid'], t, g.get('kick')) for t, nm in ((g['home'], g['home_name']), (g['away'], g['away_name']))}
+        if any(rs.values()):    # days since each team's last game (NFL: already in our line)
+            rec['rest'] = {nm: v for nm, v in rs.items() if v}
         recent = {'nfl': NFL_RECENT, 'cbb': CBB_RECENT, 'cfb': CFB_RECENT}.get(sport)
         if recent:      # who played in the last games vs who is healthy now (research only)
             rec['recent_games'] = {nm: _compact_recent(recent.get(t) or [])

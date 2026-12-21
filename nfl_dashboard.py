@@ -767,6 +767,8 @@ def main():
     qb_info = nflm.qb_table(vm.SEASON, pre_wire.get('items'))       # who starts at QB and our proposed adjustment (cards)
     gr.NFL_QB = qb_info                                              # injury numbers count it like other absences
     gr.NFL_RECENT = gr.nfl_recent(full, vm.SEASON)                   # who played lately vs who is healthy now (research)
+    gr.NFL_REST = {str(g.game_id): {g.home_team: g.home_rest, g.away_team: g.away_rest} for g in full.itertuples()
+                   if pd.notna(getattr(g, 'home_rest', np.nan)) and pd.notna(getattr(g, 'away_rest', np.nan))}   # rest days (Research Assistant)
     for src, names in scale_info['unmatched'].items():
         print(f'  ! {src} names not matched: {", ".join(names)}')
     missing = power.loc[power['composite'].isna(), 'abbr'].tolist()
