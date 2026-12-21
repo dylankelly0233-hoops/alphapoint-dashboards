@@ -14,8 +14,9 @@
     "WHOP_PAID": "prod_v4VxbUoou9Kgf",
     "WHOP_JOIN": "https://whop.com/checkout/plan_feHG2Ld7Yiu9P",
     "WHOP_LIVE": "yes",
-    // who can see what: test = invite codes only, open, account = free Whop account (since 2026-12-13), paid
-    "ACCESS": "account",
+    // who can see what: test = invite codes only, open = everything, joining optional (since 2026-12-21),
+    // account = free Whop account, paid
+    "ACCESS": "open",
     // own domain (2026-12-14): every other address (workers.dev, www) forwards here, see worker.js
     "CANONICAL_HOST": "alphapointsports.com",
     // Umami Cloud visitor counts (worker.js umami()): the site id is public, it is in every page

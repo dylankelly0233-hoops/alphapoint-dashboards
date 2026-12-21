@@ -1267,7 +1267,7 @@ SECTION_PAGES = {   # share links for the home page's tabs: page -> (tab, title,
     'best-spots': ('spots', 'Best spots · AlphaPoint Sports',
                    'Games that match a strategy that passed our tests, with the reason for each. Research, not picks.'),
     'newsletter': ('newsletter', 'Newsletter · AlphaPoint Sports',
-                   'What we tested, what we learned and what changed on the site. Free by email with an account.'),
+                   'What we tested, what we learned and what changed on the site.'),
 }
 
 
@@ -1321,11 +1321,11 @@ def newsletter_tab():
                    f'<b>{theme.esc(title)}</b><span class="nlteaser">{theme.esc(teaser)}</span>'
                    f'<span class="nlmore"></span></summary><div class="nlbody">{_md(chr(10).join(body))}</div></details>')
     return ('<div class="nlpage"><p class="pagelead">What we tested, what we learned and what changed on the site, every '
-            'week. Everyone with a free account gets it by email.</p>'
+            'week. Read it here, or <a href="/login" data-umami-event="signup-newsletter">get it by email</a>.</p>'
             + (issues or '<p class="hint">The first issue is on its way.</p>') + '</div>'
             # a link to one issue (#newsletter~playoff-rewind) opens it
             '<script>addEventListener("load",function(){var m=/^#newsletter~([a-z0-9-]+)$/.exec(location.hash),'
-            'd=m&&document.getElementById("nl-"+m[1]);if(d){d.open=true;d.scrollIntoView()}})</script>')
+            'd=m&&document.getElementById("nl-"+m[1]);if(d){d.open=true;d.style.scrollMarginTop="64px";d.scrollIntoView()}})</script>')
 
 
 SPORT_LABEL = {'nfl': 'NFL', 'cfb': 'College football', 'cbb': 'College basketball', 'nba': 'NBA', 'nhl': 'NHL', 'epl': 'Premier League'}
@@ -1591,11 +1591,11 @@ LEGAL_SECTIONS = [   # legal.html (Dylan, 2026-11-22: disclaimers before the sit
         'creates. The public source code is visible on GitHub so the site can be hosted there, but it is not licensed '
         'for reuse.']),
     ('Privacy', [
-        'The site has no ads. Accounts are handled by Whop: when you sign in, the site keeps one sign-in cookie so it '
+        'The site has no ads, and you can read it without an account. Accounts are optional and handled by Whop: when you sign in, the site keeps one sign-in cookie so it '
         'knows you are a member, and Whop’s own privacy policy covers the details you give Whop.',
         'We count visits with Umami and Cloudflare Web Analytics. Neither uses cookies or follows you to other sites: '
         'they record the page, where the visit came from (for example a link on X), the country and the type of device, '
-        'and Umami notes whether the visitor was signed in, not who they are. We use this only to see which pages help people.',
+        'and Umami notes whether the visitor was signed in, not who they are. It also counts taps on the sign-up links. We use this only to see which pages help people.',
         'A few conveniences are saved in your own browser only: your favorite teams, the lines you saw on your last '
         'visit, and whether you have seen the card walkthrough. They are never sent to us, and clearing your browser’s '
         'site data removes them. The site is hosted on Cloudflare, which keeps standard technical logs of visits. '

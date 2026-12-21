@@ -138,6 +138,18 @@ const practice = jar(await whopIn(wenv(), trial));
 check('trial: practice sign-in works, on the practice site only', (await text('/nfl.html', wenv(), `${trial}; ${practice}`)).includes('you are a free member') && asked.every((h) => h === 'sandbox-api.whop.com'));
 check('a practice login is no good on the real site', !(await text('/nfl.html', live, practice)).includes(FULL));
 const strip = async (p, e, c) => (/aria-label="Account".*?<\/div>/s.exec(await text(p, e, c)) || [''])[0];
+// open mode (2026-12-21): the whole site without an account; joining is a quiet option
+const open = wenv('open', 'yes');
+for (const p of PAGES) if ((await call(p, open)).status !== 200) check(`open: visitor can read ${p}`, false);
+check('open: visitor gets the full page, no pop-up', (await text('/nfl.html', open)).includes(FULL) && !(await text('/nfl.html', open)).includes('id="apjoin"') && (await text('/', open)).includes('class="card strat"'));
+check('open: one quiet Sign up link', /signup-header" href="\/login">Sign up</.test(await strip('/', open)) && !/Join free/.test(await strip('/', open)));
+const offer = await call('/login', open);
+check('open: sign-up page is an offer, not a wall', offer.status === 200 && /no account needed.*checkout\/plan_1.*No thanks/s.test(await offer.text()));
+check('open: a member keeps their account and is sent home from /login', /Free member/.test(await strip('/nfl.html', open, free)) && (await call('/login', open, free)).status === 303);
+owns = { prod_free: 1 };
+check('open: signing in works', (await whopIn(open)).status === 303);
+check('open: Top Plays stays private', (await call('/top-plays.html', { ...open, TOP_PLAYS_VIEWERS: 'x' })).status === 404 && (await call('/Top_Plays.html'.replace('_', '-'), open)).status === 404);
+check('open: search engines may list pages, sign-up page not', !(await call('/nfl.html', open)).headers.get('X-Robots-Tag') && !!(await call('/login', open)).headers.get('X-Robots-Tag'));
 check('strip: visitor can sign in or join', /Sign in.*Join free/s.test(await strip('/', live)));
 check('strip: member sees who they are and can sign out', /Free member.*whop\/logout/s.test(await strip('/nfl.html', live, free)) && /Full member/.test(await strip('/nfl.html', wenv('paid', 'yes'), paid)));
 check('strip: shows the email, safely', (await strip('/nfl.html', live, free)).includes('a~b&#60;i&#62;@x.example'));

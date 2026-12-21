@@ -5,7 +5,8 @@
  *          INVITES      {"sha256 of code": "tester name"}; remove a tester and their login stops working
  * The switch: variable ACCESS in the Cloudflare dashboard (kept across deploys by keep_vars)
  *   test  everyone needs to sign in; full site (also when ACCESS is missing or misspelled)
- *   open  no sign-in; everyone gets the full site
+ *   open  no sign-in; everyone gets the full site. Joining is optional: a quiet Sign up link and the /login page (once Whop
+ *         is set up), no pop-up and no locked boxes (Dylan, 2026-12-21: open until we charge)
  *   account  visitors get the free copy's home page; any account, free or paid, opens the full site
  *   paid  free accounts get the free copy (_free/, made by free_copy.py), paid members the full site. Visitors get its home
  *         page, or all of the free copy while Whop is not set up
@@ -63,20 +64,22 @@ const WHY = {
   failed: ['That did not work', 'The sign-in did not go through. Please try again.'],
 };
 
-/** Sign in or sign up with Whop. level: '', 'none', 'free' or 'failed'. */
+/** Sign in or sign up with Whop. level: '', 'none', 'free' or 'failed'. In open mode nothing is locked, so it is only an offer. */
 function joinPage(next, env, level, trial, why = '') {
-  const [title, text] = WHY[level] || ['Get the full research on every game, free', 'Ratings, line moves, injuries and the Research Assistant for every game, in one place. Make smarter decisions without spending hours piecing it together. All you need is an email.'];
+  const open = env.ACCESS === 'open' && !trial;
+  const [title, text] = (open && level !== 'failed' && ['Get the newsletter by email',
+    'Everything on the site is free to read right now, no account needed. Signing up just gets you our free email newsletter: what we tested, how the strategies are doing on real games, and what changed on the site.']) || WHY[level] || ['Get the full research on every game, free', 'Ratings, line moves, injuries and the Research Assistant for every game, in one place. Make smarter decisions without spending hours piecing it together. All you need is an email.'];
   const button = 'style="display:block;box-sizing:border-box;text-align:center;text-decoration:none;font-weight:600;padding:10px 12px;border-radius:8px;margin-top:10px;';
   return new Response(`<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>${title}</title><style>${CSS}</style></head><body><form method="post" action="/login"><h1>${title}</h1><p>${text}</p>${trial && why ? `<p>Trial note: ${why.replace(/[<>&]/g, ' ')}</p>` : ''}
-${level === 'free' ? '' : `<a ${button}background:#0f766e;color:#fff" href="${env.WHOP_JOIN.replace(/&/g, '&amp;')}">Create a free account</a>
-<a ${button}border:1px solid #0f766e;color:#0f766e" href="/whop/start?next=${next}">Sign in with Whop</a>`}
-${level === 'free' ? '' : '<p style="margin:14px 0 0;font-size:14px">Joining also signs you up for our free weekly email newsletter: how our strategies are doing on real games, new ideas we are testing, and site updates. Unsubscribe anytime.</p>'}
-<a ${button}color:#475569" href="/">Back to the home page</a>
+<title>${title}</title><style>${CSS}</style>${trial ? '' : umami(env, level)}</head><body><form method="post" action="/login"><h1>${title}</h1><p>${text}</p>${trial && why ? `<p>Trial note: ${why.replace(/[<>&]/g, ' ')}</p>` : ''}
+${level === 'free' ? '' : `<a ${button}background:#0f766e;color:#fff" data-umami-event="signup-create" href="${env.WHOP_JOIN.replace(/&/g, '&amp;')}">${open ? 'Sign up free' : 'Create a free account'}</a>
+<a ${button}border:1px solid #0f766e;color:#0f766e" data-umami-event="signup-signin" href="/whop/start?next=${next}">Sign in with Whop</a>`}
+${open ? '<p style="margin:14px 0 0;font-size:14px">Sign-up is handled by Whop, our membership provider. All you need is an email, and you can unsubscribe anytime.</p>' : level === 'free' ? '' : '<p style="margin:14px 0 0;font-size:14px">Joining also signs you up for our free weekly email newsletter: how our strategies are doing on real games, new ideas we are testing, and site updates. Unsubscribe anytime.</p>'}
+<a ${button}color:#475569" href="${open ? next : '/'}">${open ? 'No thanks, back to the site' : 'Back to the home page'}</a>
 ${trial ? '' : `<details style="margin-top:12px;font-size:14px"><summary>Have an invite code?</summary>
 <input name="code" aria-label="Invite code" autocomplete="off" autocapitalize="none" spellcheck="false" required><input type="hidden" name="next" value="${next}"><button>Use code</button></details>`}
 <small>Research and entertainment only. 21+. Gambling problem? Call or text 1-800-GAMBLER.</small></form>${trial ? trialBar('', level) : ''}</body></html>`,
-  { status: level === 'failed' ? 400 : 401, headers: { ...HEADERS, 'Content-Type': 'text/html; charset=utf-8' } });
+  { status: level === 'failed' ? 400 : open ? 200 : 401, headers: { ...HEADERS, 'Content-Type': 'text/html; charset=utf-8' } });
 }
 
 const go = (to, cookie) => new Response(null, { status: 303, headers: { ...HEADERS, Location: to, ...(cookie && { 'Set-Cookie': cookie }) } });
@@ -124,6 +127,7 @@ function accountStrip(env, member, level, email) {
   const who = { paid: 'Full member', free: 'Free member' }[level] || (member ? 'Invited guest' : '');
   const mail = email ? `<span style="min-width:0;overflow:hidden;text-overflow:ellipsis">${email.replace(/[&<>"]/g, (c) => `&#${c.charCodeAt(0)};`)}</span>` : '';
   const items = who ? `${mail}<span>${who}</span>${out}`
+    : env.ACCESS === 'open' && level !== 'none' ? `<a ${link} data-umami-event="signup-header" href="/login">Sign up</a>`
     : level === 'none' ? `${mail}<a ${link} href="/login">Finish joining</a>${out}`
       : `<a ${link} href="/whop/start">Sign in</a><a style="background:#1a5fd0;color:#fff;font-weight:700;text-decoration:none;padding:6px 14px;border-radius:6px" href="${env.WHOP_JOIN.replace(/&/g, '&amp;')}">Join free</a>`;
   return `<div role="navigation" aria-label="Account" style="background:#0b1a2e"><nav style="display:flex;justify-content:flex-end;align-items:center;gap:18px;box-sizing:border-box;max-width:1280px;margin:0 auto;white-space:nowrap;color:#c5d0de;padding:6px 16px;font:14px/1.4 system-ui,sans-serif">${items}</nav></div>`;
@@ -181,7 +185,7 @@ export default {
     const trial = seen === 'account' || seen === 'paid';
     const mode = trial ? seen : ['open', 'account', 'paid'].includes(env.ACCESS) ? env.ACCESS : 'test';
     const member = trial ? null : tester;
-    const whop = whopReady(env) && (trial || (env.WHOP_LIVE === 'yes' && (mode === 'account' || mode === 'paid')));
+    const whop = whopReady(env) && (trial || (env.WHOP_LIVE === 'yes' && (mode === 'open' || mode === 'account' || mode === 'paid')));
     if (url.pathname.startsWith('/whop/')) {
       if (!whop) return new Response('Not found', { status: 404, headers: HEADERS });
       if (url.pathname === '/whop/start') return whopStart(url, env, safe(url.searchParams.get('next')), HEADERS);
@@ -211,7 +215,7 @@ async function serve(request, env, url, { mode, member, whop, level, email, tria
   const ask = (next) => (whop ? joinPage(next, env, level, trial) : loginPage(next, false));
   const full = member || mode === 'open' || level === 'paid' || (mode === 'account' && level === 'free');
   const top = whop ? accountStrip(env, member, level, email) : '';
-  if (url.pathname === '/login') return full ? go('/') : ask('/');
+  if (url.pathname === '/login') return full && (member || level || !whop) ? go('/') : ask('/');
   if (!full && mode === 'test') return loginPage(safe(url.pathname), false);
   if (preview || !full) {
     // without an account: the home page only, once there are accounts to sign up for. Except in account mode with Whop
