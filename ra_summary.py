@@ -149,6 +149,7 @@ POS = {'QB': 'quarterback', 'RB': 'running back', 'FB': 'fullback', 'WR': 'recei
        'OL': 'offensive lineman', 'DE': 'defensive end', 'DT': 'defensive tackle', 'NT': 'nose tackle', 'DL': 'defensive lineman',
        'EDGE': 'pass rusher', 'LB': 'linebacker', 'ILB': 'linebacker', 'OLB': 'linebacker', 'MLB': 'linebacker', 'CB': 'cornerback',
        'DB': 'defensive back', 'S': 'safety', 'FS': 'safety', 'SS': 'safety', 'K': 'kicker', 'P': 'punter', 'LS': 'long snapper',
+       'NB': 'nickel back', 'IOL': 'offensive lineman', 'KOS': 'kickoff specialist',
        'PG': 'point guard', 'SG': 'shooting guard', 'SF': 'small forward', 'PF': 'power forward', 'F': 'forward'}
 
 
@@ -326,7 +327,7 @@ def rest_text(sport, gid, teams, kick=None):
     return ''
 
 
-OPT_SHORT = {'draft': 'NFL draft', 'portal': 'transfer portal', 'injury': 'injury', 'other': 'opted out'}
+OPT_SHORT = {'draft': 'NFL draft', 'portal': 'transfer portal', 'injury': 'injury', 'other': 'not playing'}
 
 
 def opt_text(sport, teams):
@@ -341,8 +342,9 @@ def opt_text(sport, teams):
         top = [x for x in xs if x.get('starter')] or xs
         top = sorted(top, key=lambda x: not x.get('starter'))[:3]
         rest_n = len(xs) - len(top)
-        name = lambda x: (POS.get(str(x.get('pos') or '').upper(), str(x.get('pos') or '').lower()) + ' ' if x.get('pos') else '') + x['player']
-        bits = [f'{name(x)} ({OPT_SHORT.get(x.get("why"), "opted out")})' for x in top]
+        p1 = lambda x: str(x.get('pos') or '').upper().split('/')[0]          # 'CB/PR' -> cornerback
+        name = lambda x: (POS[p1(x)] + ' ' if p1(x) in POS else '') + x['player']
+        bits = [f'{name(x)} ({OPT_SHORT.get(x.get("why"), "not playing")})' for x in top]
         more = f', plus {rest_n} other player{"" if rest_n == 1 else "s"}' if rest_n else ''
         out.append(f'{n} will be without {_list(bits)}{more}.')
     return (' '.join(out) + ' Our line does not account for opt-outs.') if out else ''

@@ -399,14 +399,14 @@ def soon(kick):
 def bowl_news_row(r, wire_data):
     """Opt-out, transfer portal and coaching news for both teams (Injury Wire, then Rating watch); '' until both are checked."""
     seen, out, checked = set(), [], []
-    why = {'draft': 'opted out for the NFL draft', 'portal': 'entered the transfer portal', 'injury': 'out with an injury', 'other': 'opted out'}
+    why = {'draft': 'opted out for the NFL draft', 'portal': 'entered the transfer portal', 'injury': 'out with an injury', 'other': 'not playing in the bowl'}
     for t in (r.away, r.home):            # the opt-out sweep (bowl_opt_outs.json; Dylan, 2026-12-21)
         for x in gr.opt_outs(t):
             seen.add(x.get('url') or x['player'])
             src = (f' <a href="{theme.esc(x["url"])}" target="_blank" rel="noopener">{theme.esc(x.get("source") or "source")}</a>'
                    if str(x.get('url') or '').startswith('http') else '')
             pos = f' ({theme.esc(str(x["pos"]))})' if x.get('pos') else ''
-            out.append(f'<div><b>{theme.esc(t)}:</b> {theme.esc(x["player"])}{pos} {why.get(x.get("why"), "opted out")}{src}</div>')
+            out.append(f'<div><b>{theme.esc(t)}:</b> {theme.esc(x["player"])}{pos} {why.get(x.get("why"), "not playing in the bowl")}{src}</div>')
     for t in (r.away, r.home):
         note = gr.team_note('cfb', r.game_id, t)
         items = ((wire_data.get('items') or {}).get(t) or []) if wire_data.get('mode') == 'curated' else []

@@ -70,8 +70,10 @@ days old:
   `{"season": 2026, "checked": "<now, ISO with offset>", "sources": [{"source": "...", "url": "..."}],
     "teams": {"Texas": [{"player": "Full Name", "pos": "QB", "why": "draft|portal|injury|other", "starter": true,
                          "source": "CBS Sports", "url": "https://...", "date": "YYYY-MM-DD"}]}}`
-  `starter` = he started most of the team's games this season (the tracker or the team's depth chart says so); when unsure,
-  `false`. Only players a source says are opting out, have entered the portal or won't play in the bowl: no rumors, no
+  `starter` = a key player: he started most of the team's games, or the tracker leads with him (its headline absences for the
+  game); when unsure, `false`. The write-up names key players first. `why` "other" = ruled out, ineligible or left the team.
+  Leave out long-term injuries (the ratings already reflect games he missed), "watch" / "TBD" / "active for bowl" entries, and coaches
+  (coaching_changes.json covers them). Only players a source says are opting out, have entered the portal or won't play in the bowl: no rumors, no
   "considering". Keep every player from the previous file unless a source says he will play after all.
 - In any mode, add an opt-out you come across while researching a game (with its source), and update `checked` only after a
   full sweep.
