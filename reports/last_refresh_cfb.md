@@ -1,5 +1,4 @@
-Date: 2026-12-20 09:45
+Date: 2026-12-21 09:31
 Status: pushed
-Week 15 (bowls); inputs built 2026-12-20 08:23 ET. Full run (notes were 8+ hours old), focused on the Dec 21-24 bowls.
-Injury Wire: 16 teams. Movers unchanged; updated Middle Tennessee QB (no starter named: Rocco Williams or Peter Costelli), Toledo backups, Wyoming QB Hughes practicing.
-Research Assistant: 32 teams stamped, 16 games; 5 re-checked (MTSU, Toledo, Wash/ASU, Oregon State, Wyoming/Tulane). Arizona State QB (Boley portal) not confirmed from an opened page, so not added.
+Week 15 (bowls); inputs built 2026-12-21 09:24 ET; Injury Wire: 17 items on 15 teams (carried from Dec 20, re-verified, no new changes found); top movers: Texas Tech QB Castellanos, Toledo QB Richter.
+Research Assistant: re-check of the laptop's 09:22 run; no gaps left to fill; searched Idaho Potato, Pinstripe, Cactus, Cure, Poinsettia bowls: nothing new (Chiles, Atkinson, Barnett still unconfirmed); 16 bowl games (0 explained, 12 partly, 2 unexplained, 2 no verdict).
