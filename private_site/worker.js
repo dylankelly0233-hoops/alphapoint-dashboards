@@ -71,7 +71,7 @@ function joinPage(next, env, level, trial, why = '') {
 <title>${title}</title><style>${CSS}</style></head><body><form method="post" action="/login"><h1>${title}</h1><p>${text}</p>${trial && why ? `<p>Trial note: ${why.replace(/[<>&]/g, ' ')}</p>` : ''}
 ${level === 'free' ? '' : `<a ${button}background:#0f766e;color:#fff" href="${env.WHOP_JOIN.replace(/&/g, '&amp;')}">Create a free account</a>
 <a ${button}border:1px solid #0f766e;color:#0f766e" href="/whop/start?next=${next}">Sign in with Whop</a>`}
-${level === 'free' ? '' : '<p style="margin:14px 0 0;font-size:14px">Joining also signs you up for our free weekly email newsletter: how the models are doing, new strategies we are testing, and site updates. Unsubscribe anytime.</p>'}
+${level === 'free' ? '' : '<p style="margin:14px 0 0;font-size:14px">Joining also signs you up for our free weekly email newsletter: how our strategies are doing on real games, new ideas we are testing, and site updates. Unsubscribe anytime.</p>'}
 <a ${button}color:#475569" href="/">Back to the home page</a>
 ${trial ? '' : `<details style="margin-top:12px;font-size:14px"><summary>Have an invite code?</summary>
 <input name="code" aria-label="Invite code" autocomplete="off" autocapitalize="none" spellcheck="false" required><input type="hidden" name="next" value="${next}"><button>Use code</button></details>`}
@@ -101,7 +101,7 @@ box-shadow:0 10px 30px rgba(0,0,0,.35);font:15px/1.45 system-ui,sans-serif">
 <button type="button" aria-label="Close" style="position:absolute;top:6px;right:8px;border:0;background:none;font-size:22px;line-height:1;
 color:#475569;cursor:pointer;padding:6px">&times;</button>
 <b style="display:block;font-size:17px;margin:0 22px 6px 0">Enjoying the research?</b>
-Create a free account to unlock the Research Assistant and strategies on every game, and get our free weekly newsletter: how the models are doing, new strategies we are testing, and site updates.
+Create a free account to unlock the Research Assistant and strategies on every game, and get our free weekly newsletter: how our strategies are doing on real games, new ideas we are testing, and site updates.
 <a href="/login" style="display:block;text-align:center;margin-top:12px;padding:10px;border-radius:8px;background:#0f766e;color:#fff;
 font-weight:600;text-decoration:none">Join free</a></div>
 <script>(function(){try{var L=localStorage,k='apjoin',d=JSON.parse(L.getItem(k)||'{}'),now=Date.now();
