@@ -1,5 +1,6 @@
 # Playoff Rewind: How our numbers did in round one
 Date: December 2026
+Link: playoff-rewind
 Summary: Four playoff games, our line next to the market's, and which gaps the news could have explained before kickoff.
 
 The first round of the College Football Playoff is done. We had a line and a total on all four games, so here is how they held up against the market, including where we were wrong.

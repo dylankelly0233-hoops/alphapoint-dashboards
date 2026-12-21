@@ -1260,6 +1260,29 @@ def _md(text):
     return ''.join(out)
 
 
+ISSUE_PAGES = []
+
+
+def issue_page(link, title, summary):
+    """
+    <link>.html: an address for sharing one newsletter issue (Dylan, 2026-12-21). Link previews (X, texts) ignore the part of
+    an address after '#', so a link to the Newsletter tab always showed the home page's card. This page only carries the
+    issue's own title, summary and picture (brand/og-<link>.png, else og-newsletter.png) and sends people on to the issue.
+    """
+    page = f'{link}.html'
+    if page in DESCRIPTIONS and page not in ISSUE_PAGES or page in ('404.html', 'featured.html'):
+        raise ValueError(f'newsletter Link: {link} is already a page')
+    to = f'index.html?utm_source=share&amp;utm_campaign={link}#newsletter~{link}'
+    DESCRIPTIONS[page] = summary
+    if page not in ISSUE_PAGES:
+        ISSUE_PAGES.append(page)
+    with open(os.path.join(SITE, page), 'w', encoding='utf-8') as f:
+        f.write(f'<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width">'
+                f'<title>{theme.esc(title)}</title></head><body style="font:16px system-ui,sans-serif;padding:24px">'
+                f'<p><a id="to" href="{to}">Read: {theme.esc(title)}</a></p>'
+                '<script>location.replace(document.getElementById("to").href)</script></body></html>')
+
+
 def newsletter_tab():
     """
     Newsletter tab (Dylan, 2026-12-20): every issue, newest first, from newsletter/*.md (first line '# Title', second
@@ -1275,17 +1298,25 @@ def newsletter_tab():
             lines = fh.read().splitlines()
         title = lines[0].lstrip('# ').strip() if lines else f
         meta, body = {}, lines[1:]
-        while body and re.match(r'(Date|Summary):', body[0]):
+        while body and re.match(r'(Date|Summary|Link):', body[0]):
             key, _, val = body.pop(0).partition(':')
             meta[key] = val.strip()
         teaser = meta.get('Summary') or next((re.sub(r'[*_`]|\[([^\]]*)\]\([^)]*\)', r'\1', x).strip() for x in body
                                               if x.strip() and not x.lstrip().startswith(('#', '-', '!'))), '')
-        issues += (f'<details class="nlissue"><summary><span class="nldate">{theme.esc(meta.get("Date", ""))}</span>'
+        link = meta.get('Link', '')
+        if re.fullmatch(r'[a-z0-9-]+', link):
+            issue_page(link, title, teaser)
+        else:
+            link = ''
+        issues += (f'<details class="nlissue"{f" id={chr(34)}nl-{link}{chr(34)}" if link else ""}><summary><span class="nldate">{theme.esc(meta.get("Date", ""))}</span>'
                    f'<b>{theme.esc(title)}</b><span class="nlteaser">{theme.esc(teaser)}</span>'
                    f'<span class="nlmore"></span></summary><div class="nlbody">{_md(chr(10).join(body))}</div></details>')
     return ('<div class="nlpage"><p class="pagelead">What we tested, what we learned and what changed on the site, every '
             'week. Everyone with a free account gets it by email.</p>'
-            + (issues or '<p class="hint">The first issue is on its way.</p>') + '</div>')
+            + (issues or '<p class="hint">The first issue is on its way.</p>') + '</div>'
+            # a link to one issue (#newsletter~playoff-rewind) opens it
+            '<script>addEventListener("load",function(){var m=/^#newsletter~([a-z0-9-]+)$/.exec(location.hash),'
+            'd=m&&document.getElementById("nl-"+m[1]);if(d){d.open=true;d.scrollIntoView()}})</script>')
 
 
 SPORT_LABEL = {'nfl': 'NFL', 'cfb': 'College football', 'cbb': 'College basketball', 'nba': 'NBA', 'nhl': 'NHL', 'epl': 'Premier League'}
@@ -1730,7 +1761,8 @@ def head_tags(page):
     m = re.search(r'<title>(.*?)</title>', s, re.S)
     title = theme.esc(html_lib.unescape(m.group(1)).strip()) if m else 'AlphaPoint Sports'
     desc = theme.esc(DESCRIPTIONS.get(page, DESCRIPTIONS['index.html']))
-    img = f'{LIVE_SITE}brand/og-{stem if os.path.exists(os.path.join(HERE, "brand", f"og-{stem}.png")) else "index"}.png'
+    img = (f'{LIVE_SITE}brand/og-'
+           f'{stem if os.path.exists(os.path.join(HERE, "brand", f"og-{stem}.png")) else "newsletter" if page in ISSUE_PAGES else "index"}.png')
     url = LIVE_SITE + ('' if page == 'index.html' else page)
     pairs = [('name', 'description', desc), ('name', 'theme-color', '#0b1a2e'),
              ('name', 'apple-mobile-web-app-title', 'AlphaPoint'),
@@ -1842,7 +1874,7 @@ def main():
         site_extras()
     except Exception as e:                          # cosmetic: never block publishing
         print(f'  ! 404 / sitemap / robots: {e}')
-    for page in [p for p, *_ in DASHBOARDS] + ['index.html', 'featured.html', 'legal.html', '404.html']:
+    for page in [p for p, *_ in DASHBOARDS] + ['index.html', 'featured.html', 'legal.html', '404.html'] + ISSUE_PAGES:
         if os.path.exists(os.path.join(SITE, page)):
             try:
                 head_tags(page)
