@@ -1278,7 +1278,7 @@ def newsletter_tab():
         issues += (f'<details class="nlissue"{" open" if i == 0 else ""}><summary><span class="nldate">{theme.esc(date)}</span>'
                    f'<b>{theme.esc(title)}</b></summary><div class="nlbody">{_md(chr(10).join(lines[2:]))}</div></details>')
     return ('<div class="nlpage"><p class="pagelead">What we tested, what we learned and what changed on the site, every '
-            'week. Everyone with a free account gets it by email. Research, not picks.</p>'
+            'week. Everyone with a free account gets it by email.</p>'
             + (issues or '<p class="hint">The first issue is on its way.</p>') + '</div>')
 
 
