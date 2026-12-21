@@ -10,8 +10,8 @@ The first round of the College Football Playoff is done. We had a line and a tot
 
 ## Our numbers against the market
 
-- **Spreads:** we missed the final margin by 7.7 points a game on average. The market missed by 6.6. The team our line liked more than the market did covered once, with Texas Tech.
-- **Totals:** we missed by 7.5 points a game and the market by 9.8. We were higher than the market every time, and all four games went over.
+- **Spreads:** the market was closer on BYU, Iowa and Texas. We were closer on Miami. The team our line liked more than the market did covered once, with Texas Tech.
+- **Totals:** we were higher than the market every time, and all four games went over.
 - **The catch:** Miami and Texas Tech were tied 20–20 after regulation. Without overtime that game finishes far under both totals, and the market is closer.
 
 Four games can't tell you who has the better numbers. They can show what each number was missing.
