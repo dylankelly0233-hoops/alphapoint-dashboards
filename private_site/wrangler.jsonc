@@ -17,7 +17,9 @@
     // who can see what: test = invite codes only, open, account = free Whop account (since 2026-12-13), paid
     "ACCESS": "account",
     // own domain (2026-12-14): every other address (workers.dev, www) forwards here, see worker.js
-    "CANONICAL_HOST": "alphapointsports.com"
+    "CANONICAL_HOST": "alphapointsports.com",
+    // Umami Cloud visitor counts (worker.js umami()): the site id is public, it is in every page
+    "UMAMI_ID": "b329f0c4-9f9e-4c5f-99e1-80267651dddf"
   },
   // alphapointsports.com and www are attached in the Cloudflare dashboard (Workers > site-test > Domains), not here:
   // the build's token only has Workers rights
