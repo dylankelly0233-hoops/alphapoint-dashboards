@@ -1,17 +1,17 @@
 {
  "sport": "cbb",
  "week": 20261221,
- "generated": "2026-12-21T11:41:53-05:00",
+ "generated": "2026-12-21T16:46:46-05:00",
  "movers": [
   {
    "team": "Duke",
    "tag": "KEY",
    "player": "Patrick Ngongba II",
-   "status": "questionable",
-   "text": "Duke center Patrick Ngongba II has a high ankle sprain (Dec. 15) and sat out Grambling State; no report yet on his status for Texas Tech.",
-   "source": "Sports Illustrated",
-   "url": "https://www.si.com/college/duke/blue-devils-basketball-reveals-major-health-update-patrick-ngongba",
-   "date": "2026-12-17"
+   "status": "doubtful",
+   "text": "Duke center Patrick Ngongba II (high ankle sprain, Dec. 15) is expected to miss the Texas Tech game; no timeline has been given.",
+   "source": "BallDurham",
+   "url": "https://balldurham.com/duke-vs-texas-tech-how-to-watch-odds-injuries-more-as-blue-devils-seek-msg-revenge",
+   "date": "2026-12-20"
   },
   {
    "team": "UConn",
@@ -22,6 +22,26 @@
    "source": "WFSB (AP)",
    "url": "https://www.wfsb.com/2026/12/16/no-16-uconn-has-another-injury-concern-after-center-najai-hines-hurts-his-ankle/",
    "date": "2026-12-16"
+  },
+  {
+   "team": "Texas Tech",
+   "tag": "KEY",
+   "player": "Donovan Atwell",
+   "status": "questionable",
+   "text": "Texas Tech guard Donovan Atwell is listed as questionable for the Duke game.",
+   "source": "BallDurham",
+   "url": "https://balldurham.com/duke-vs-texas-tech-how-to-watch-odds-injuries-more-as-blue-devils-seek-msg-revenge",
+   "date": "2026-12-20"
+  },
+  {
+   "team": "Texas Tech",
+   "tag": "KEY",
+   "player": "Darrion Williams",
+   "status": "questionable",
+   "text": "Texas Tech forward Darrion Williams is listed as questionable for the Duke game.",
+   "source": "BallDurham",
+   "url": "https://balldurham.com/duke-vs-texas-tech-how-to-watch-odds-injuries-more-as-blue-devils-seek-msg-revenge",
+   "date": "2026-12-20"
   }
  ],
  "teams": {
@@ -30,11 +50,11 @@
     "team": "Duke",
     "tag": "KEY",
     "player": "Patrick Ngongba II",
-    "status": "questionable",
-    "text": "Duke center Patrick Ngongba II has a high ankle sprain (Dec. 15) and sat out Grambling State; no report yet on his status for Texas Tech.",
-    "source": "Sports Illustrated",
-    "url": "https://www.si.com/college/duke/blue-devils-basketball-reveals-major-health-update-patrick-ngongba",
-    "date": "2026-12-17"
+    "status": "doubtful",
+    "text": "Duke center Patrick Ngongba II (high ankle sprain, Dec. 15) is expected to miss the Texas Tech game; no timeline has been given.",
+    "source": "BallDurham",
+    "url": "https://balldurham.com/duke-vs-texas-tech-how-to-watch-odds-injuries-more-as-blue-devils-seek-msg-revenge",
+    "date": "2026-12-20"
    }
   ],
   "UConn": [
@@ -47,6 +67,28 @@
     "source": "WFSB (AP)",
     "url": "https://www.wfsb.com/2026/12/16/no-16-uconn-has-another-injury-concern-after-center-najai-hines-hurts-his-ankle/",
     "date": "2026-12-16"
+   }
+  ],
+  "Texas Tech": [
+   {
+    "team": "Texas Tech",
+    "tag": "KEY",
+    "player": "Donovan Atwell",
+    "status": "questionable",
+    "text": "Texas Tech guard Donovan Atwell is listed as questionable for the Duke game.",
+    "source": "BallDurham",
+    "url": "https://balldurham.com/duke-vs-texas-tech-how-to-watch-odds-injuries-more-as-blue-devils-seek-msg-revenge",
+    "date": "2026-12-20"
+   },
+   {
+    "team": "Texas Tech",
+    "tag": "KEY",
+    "player": "Darrion Williams",
+    "status": "questionable",
+    "text": "Texas Tech forward Darrion Williams is listed as questionable for the Duke game.",
+    "source": "BallDurham",
+    "url": "https://balldurham.com/duke-vs-texas-tech-how-to-watch-odds-injuries-more-as-blue-devils-seek-msg-revenge",
+    "date": "2026-12-20"
    }
   ]
  }

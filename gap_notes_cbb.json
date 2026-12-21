@@ -1,6 +1,6 @@
 {
  "sport": "cbb",
- "generated": "2026-12-21T11:41:53-05:00",
+ "generated": "2026-12-21T16:46:46-05:00",
  "teams": {
   "Dayton": {
    "checked": "2026-12-19T15:18:24-05:00",
@@ -166,8 +166,17 @@
    ]
   },
   "Texas Tech": {
-   "checked": "2026-12-21T08:23:16-05:00",
-   "watch": []
+   "checked": "2026-12-21T16:46:46-05:00",
+   "watch": [
+    {
+     "direction": "too_high",
+     "since": "2026-12-20",
+     "text": "Texas Tech guards and forwards Donovan Atwell and Darrion Williams, two of its top five in minutes, are questionable for the Duke game, which would hurt the Red Raiders.",
+     "source": "BallDurham",
+     "url": "https://balldurham.com/duke-vs-texas-tech-how-to-watch-odds-injuries-more-as-blue-devils-seek-msg-revenge",
+     "date": "2026-12-20"
+    }
+   ]
   },
   "Maryland": {
    "watch": [],
@@ -440,15 +449,15 @@
    "checked": "2026-12-20T16:22:50-05:00"
   },
   "Duke": {
-   "checked": "2026-12-21T11:41:53-05:00",
+   "checked": "2026-12-21T16:46:46-05:00",
    "watch": [
     {
      "direction": "too_high",
      "since": "2026-12-15",
-     "text": "Duke center Patrick Ngongba II, the team leader at 14.9 points a game, has a high ankle sprain from Dec. 15 and sat out against Grambling State. His status for Texas Tech is unclear, which would hurt Duke.",
-     "source": "Yahoo Sports",
-     "url": "https://sports.yahoo.com/mens-college-basketball/articles/duke-basketball-vs-grambling-watch-140008462.html",
-     "date": "2026-12-17"
+     "text": "Duke center Patrick Ngongba II, the team leader at 14.9 points a game, has a high ankle sprain from Dec. 15 and missed the Grambling State game. He is expected to miss Monday's Texas Tech game, which would hurt Duke.",
+     "source": "BallDurham",
+     "url": "https://balldurham.com/duke-vs-texas-tech-how-to-watch-odds-injuries-more-as-blue-devils-seek-msg-revenge",
+     "date": "2026-12-20"
     }
    ]
   },
@@ -4680,16 +4689,20 @@
    "basis": "reported"
   },
   "401909692": {
-   "checked": "2026-12-21T11:41:53-05:00",
-   "story": "Duke center Patrick Ngongba II, the team leader in scoring, sprained his ankle on Dec. 15 and missed the Grambling State game. His status for Texas Tech was not known in the reports we found.",
-   "basis": "unclear",
+   "checked": "2026-12-21T16:46:46-05:00",
+   "story": "Duke is expected to be without center Patrick Ngongba II, its leading scorer, who has a high ankle sprain from Dec. 15 and missed the Grambling State game. Texas Tech is also thin: guard Donovan Atwell and forward Darrion Williams are questionable (may or may not play).",
+   "basis": "reported",
    "sources": [
     {
-     "source": "Sports Illustrated",
-     "url": "https://www.si.com/college/duke/blue-devils-basketball-reveals-major-health-update-patrick-ngongba",
-     "date": "2026-12-17"
+     "source": "BallDurham",
+     "url": "https://balldurham.com/duke-vs-texas-tech-how-to-watch-odds-injuries-more-as-blue-devils-seek-msg-revenge",
+     "date": "2026-12-20"
     }
-   ]
+   ],
+   "update": {
+    "text": "Duke's Patrick Ngongba II is now expected to miss the Texas Tech game.",
+    "at": "2026-12-21T16:46:46-05:00"
+   }
   },
   "401911236": {
    "checked": "2026-12-20T19:25:46-05:00",
