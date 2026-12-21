@@ -1,6 +1,6 @@
 {
  "sport": "nba",
- "generated": "2026-12-21T17:20:53-05:00",
+ "generated": "2026-12-21T17:39:20-05:00",
  "teams": {
   "CLE": {
    "checked": "2026-12-21T17:20:53-05:00",
@@ -1161,6 +1161,64 @@
   },
   "20261221_SAC_ORL": {
    "checked": "2026-12-21T17:20:53-05:00"
+  },
+  "20261221_MIL_SA": {
+   "checked": "2026-12-21T17:39:20-05:00",
+   "verdict": "explained",
+   "why": "Spurs star Victor Wembanyama is sitting out for rest, and Devin Vassell is out too, so the market cut the Spurs' line from 15.5 to 11 points. That covers most of the difference.",
+   "story": "San Antonio is without Victor Wembanyama (rest), Devin Vassell, De'Aaron Fox and Keldon Johnson. Milwaukee is also short: Tyler Herro, Myles Turner, Kyle Kuzma, Jaime Jaquez Jr. and Caris LeVert are all out.",
+   "numbers": {
+    "injury_pts": {
+     "Spurs": 5.8,
+     "Bucks": 0
+    },
+    "gap_left": 1.3
+   },
+   "sources": [
+    {
+     "source": "NBA official injury report (5:30 PM ET)",
+     "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-21_05_30PM.pdf",
+     "date": "2026-12-21"
+    }
+   ],
+   "reasons": [
+    {
+     "text": "Wembanyama (rest) and Vassell (right hip tightness) are out for the Spurs, on top of Fox and Johnson. Milwaukee is missing Herro, Turner, Kuzma, Jaquez Jr. and LeVert.",
+     "source": "NBA official injury report",
+     "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-21_05_30PM.pdf",
+     "date": "2026-12-21"
+    }
+   ],
+   "basis": "official"
+  },
+  "20261221_DEN_LAC": {
+   "checked": "2026-12-21T17:39:20-05:00",
+   "verdict": "partly",
+   "why": "Clippers guard Darius Garland is out for rest, and Bradley Beal is also out, which helps explain why the market has Denver by 11. About 2 points are still unexplained.",
+   "story": "The Clippers are without Darius Garland (rest), Bradley Beal, Isaiah Jackson and Jordan Miller. Denver is missing only Trevon Brazile, plus two-way and assignment players.",
+   "numbers": {
+    "injury_pts": {
+     "Clippers": 0.9,
+     "Nuggets": 0.6
+    },
+    "gap_left": 2.0
+   },
+   "sources": [
+    {
+     "source": "NBA official injury report (5:30 PM ET)",
+     "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-21_05_30PM.pdf",
+     "date": "2026-12-21"
+    }
+   ],
+   "reasons": [
+    {
+     "text": "Garland (rest) and Beal (right knee injury management) are out for the Clippers, along with Jackson (illness) and Miller (shoulder surgery). Denver lists only Brazile (thumb) out.",
+     "source": "NBA official injury report",
+     "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-21_05_30PM.pdf",
+     "date": "2026-12-21"
+    }
+   ],
+   "basis": "official"
   }
  }
 }
