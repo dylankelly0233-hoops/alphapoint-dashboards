@@ -1,6 +1,6 @@
 {
  "sport": "cfb",
- "generated": "2026-12-20T16:22:50-05:00",
+ "generated": "2026-12-21T05:23:12-05:00",
  "teams": {
   "San José State": {
    "checked": "2026-11-26T09:42:42-05:00",
@@ -138,8 +138,17 @@
    "verified_numbers": []
   },
   "App State": {
-   "checked": "2026-12-20T09:32:12-05:00",
-   "watch": []
+   "checked": "2026-12-21T05:23:06-05:00",
+   "watch": [
+    {
+     "direction": "too_high",
+     "since": "2026-12-20",
+     "text": "App State wide receiver Sam Pickett III is skipping the Myrtle Beach Bowl, so the Mountaineers are a little weaker than our rating says.",
+     "source": "MTSU Sidelines",
+     "url": "https://mtsusidelines.com/2026/12/20/the-other-sideline-previewing-mtsus-myrtle-beach-bowl-opponent-in-appalachian-state/",
+     "date": "2026-12-20"
+    }
+   ]
   },
   "Ball State": {
    "checked": "2026-11-25T09:48:54-05:00",
@@ -180,7 +189,7 @@
    ]
   },
   "Middle Tennessee": {
-   "checked": "2026-12-20T09:32:12-05:00",
+   "checked": "2026-12-21T05:23:06-05:00",
    "watch": [
     {
      "direction": "too_high",
@@ -1538,8 +1547,17 @@
    "watch": []
   },
   "Texas State": {
-   "checked": "2026-12-19T09:33:51-05:00",
-   "watch": []
+   "checked": "2026-12-21T05:23:06-05:00",
+   "watch": [
+    {
+     "direction": "too_high",
+     "since": "2026-12-20",
+     "text": "Texas State receiver Chris Dawn Jr. is skipping the Idaho Potato Bowl, so the Bobcats are a little weaker than our rating says. Quarterback Brad Jackson is expected to play.",
+     "source": "Yahoo Sports",
+     "url": "https://sports.yahoo.com/college-football/articles/famous-idaho-potato-bowl-preview-233752818.html",
+     "date": "2026-12-20"
+    }
+   ]
   },
   "Fresno State": {
    "checked": "2026-12-16T17:42:27-05:00",
@@ -1568,7 +1586,7 @@
    ]
   },
   "Western Michigan": {
-   "checked": "2026-12-19T09:33:51-05:00",
+   "checked": "2026-12-21T05:23:06-05:00",
    "watch": [
     {
      "direction": "too_high",
@@ -1577,6 +1595,14 @@
      "source": "The Daily Record",
      "url": "https://thedailyrecord.com/2026/12/02/umd-hires-lance-taylor-western-michigan-football-coach/",
      "date": "2026-12-02"
+    },
+    {
+     "direction": "too_high",
+     "since": "2026-12-20",
+     "text": "Five Western Michigan defensive starters, four of them in the secondary, are skipping the Idaho Potato Bowl, so the Broncos are weaker than our rating says.",
+     "source": "Yahoo Sports",
+     "url": "https://sports.yahoo.com/college-football/articles/famous-idaho-potato-bowl-preview-233752818.html",
+     "date": "2026-12-20"
     }
    ]
   },
@@ -3245,13 +3271,13 @@
    }
   },
   "401874408": {
-   "checked": "2026-12-19T09:33:51-05:00",
+   "checked": "2026-12-21T05:23:12-05:00",
    "verdict": "partly",
-   "why": "Western Michigan head coach Lance Taylor left for Maryland, so offensive coordinator Walt Bell coaches the bowl, which hurts the Broncos. Part of the difference is still unexplained.",
-   "story": "Western Michigan head coach Lance Taylor took the Maryland job on Dec. 2, so offensive coordinator Walt Bell is the interim coach for the Dec. 21 bowl, which hurts the Broncos. No opt-outs, injuries or transfers are listed yet for either team, and that is the thing to watch before kickoff.",
+   "why": "Western Michigan lost its head coach and five defensive starters to opt-outs, which hurts the Broncos. Part of the difference is still unexplained.",
+   "story": "Western Michigan head coach Lance Taylor took the Maryland job, so offensive coordinator Walt Bell is the interim coach, and five defensive starters, four in the secondary, are skipping the Idaho Potato Bowl. Both hurt the Broncos. Texas State receiver Chris Dawn Jr. is also skipping the game, which hurts the Bobcats. Texas State quarterback Brad Jackson is expected to play.",
    "basis": "reported",
    "numbers": {
-    "gap_left": 4.0
+    "gap_left": 3.0
    },
    "sources": [
     {
@@ -3263,6 +3289,11 @@
      "source": "SportsBettingDime bowl tracker",
      "url": "https://www.sportsbettingdime.com/news/college-football/2026-bowl-opt-out-tracker-players-injuries/",
      "date": "2026-12-14"
+    },
+    {
+     "source": "Yahoo Sports",
+     "url": "https://sports.yahoo.com/college-football/articles/famous-idaho-potato-bowl-preview-233752818.html",
+     "date": "2026-12-20"
     }
    ],
    "reasons": [
@@ -3271,21 +3302,31 @@
      "source": "The Daily Record",
      "url": "https://thedailyrecord.com/2026/12/02/umd-hires-lance-taylor-western-michigan-football-coach/",
      "date": "2026-12-02"
+    },
+    {
+     "text": "Five Western Michigan defensive starters, four of them in the secondary, are skipping the bowl.",
+     "source": "Yahoo Sports",
+     "url": "https://sports.yahoo.com/college-football/articles/famous-idaho-potato-bowl-preview-233752818.html",
+     "date": "2026-12-20"
     }
    ],
    "total": {
     "why": "Western Michigan's head coach left and its offensive coordinator is now interim coach, so the offense our total is built on may change. Which way that pushes scoring is unclear."
+   },
+   "update": {
+    "text": "Five Western Michigan defensive starters and Texas State receiver Chris Dawn Jr. are skipping the bowl.",
+    "at": "2026-12-21T05:23:12-05:00"
    }
   },
   "401874407": {
-   "checked": "2026-12-20T09:32:12-05:00",
+   "checked": "2026-12-21T05:23:12-05:00",
    "verdict": "partly",
    "basis": "reported",
    "why": "Middle Tennessee's starting quarterback Roman Gagliano is skipping the bowl for the transfer portal, which hurts the Blue Raiders. Part of the difference is still unexplained.",
-   "story": "Middle Tennessee quarterback Roman Gagliano is skipping the Myrtle Beach Bowl for the transfer portal, which hurts the Blue Raiders. Coach Derek Mason has not named a starter; the depth chart lists freshman Rocco Williams or graduate student Peter Costelli. No injury or opt-out news is reported for App State. Check final availability before kickoff.",
+   "story": "Middle Tennessee quarterback Roman Gagliano is skipping the Myrtle Beach Bowl for the transfer portal, which hurts the Blue Raiders. App State receiver Sam Pickett III is also skipping the game, which hurts the Mountaineers a little. Middle Tennessee has not named a starting quarterback; check final availability before kickoff.",
    "update": {
-    "text": "Middle Tennessee has not named a starter; depth chart lists Rocco Williams or Peter Costelli.",
-    "at": "2026-12-20T09:32:12-05:00"
+    "text": "App State receiver Sam Pickett III is skipping the bowl.",
+    "at": "2026-12-21T05:23:12-05:00"
    },
    "numbers": {
     "gap_left": 2.0
@@ -3300,6 +3341,11 @@
      "source": "MTSU Sidelines",
      "url": "https://mtsusidelines.com/2026/12/18/mtsu-football-vs-app-state-3-things-to-know-before-the-myrtle-beach-bowl/",
      "date": "2026-12-18"
+    },
+    {
+     "source": "MTSU Sidelines",
+     "url": "https://mtsusidelines.com/2026/12/20/the-other-sideline-previewing-mtsus-myrtle-beach-bowl-opponent-in-appalachian-state/",
+     "date": "2026-12-20"
     }
    ],
    "reasons": [
