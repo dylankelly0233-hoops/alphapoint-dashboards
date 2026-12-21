@@ -311,7 +311,8 @@ def if_out(sport, gid, team, wire_items=None):
             grp = NFL_GROUPS.get(str(r.get('pos', '')).upper())
             if r.get('status') == 'Questionable' and grp in vals and (r.get('pct') or 0) >= 0.6:
                 qb = grp == 'QB' and (r.get('qb1') or (r.get('pct') or 0) >= 0.4)
-                qpts = abs(float((NFL_QB.get(team) or {}).get('points') or 0)) if qb else 0
+                q_ = NFL_QB.get(team) or {}       # the flat size: who would replace him is not known (the per-QB value is for the switch already made)
+                qpts = abs(float(q_.get('flat') or q_.get('points') or 0)) if qb else 0
                 out.append({'player': r['name'], 'pos': r.get('pos'), 'status': 'questionable',
                             'pts': qpts or float(vals[grp]),
                             'basis': 'our proposed backup-QB adjustment' if qpts else
