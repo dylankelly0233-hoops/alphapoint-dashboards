@@ -132,6 +132,7 @@ def market_trend(sport, team):
 NFL_REST = {}     # {gid: {team: days since its last game}} from nflverse, set by nfl_dashboard (already in our NFL line)
 CBB_REST = {}     # {gid: {team: {'rest': days off, 'third_in_5': bool}}}, set by cbb_dashboard.schedule_facts
 _CFB_DAYS = None
+_CFB_KICK = {}    # {gid: Eastern date}: the card passes no kickoff
 
 
 def _cfb_days():
@@ -142,6 +143,7 @@ def _cfb_days():
         try:
             p = pd.read_csv('projections_cfb.csv', dtype={'game_id': str})
             p['d'] = pd.to_datetime(p['kickoff'], utc=True).dt.tz_convert(ET).dt.date
+            _CFB_KICK.update(zip(p['game_id'], p['d']))
             s = pd.read_csv('reports/scores_cfb.csv', dtype={'game_id': str})
             s = s[~s['game_id'].isin(set(p['game_id']))]
             s['d'] = pd.to_datetime(s['date']).dt.date
@@ -161,10 +163,16 @@ def rest(sport, gid, team, kick=None):
         return {'days': int(d)} if d is not None and d == d else None
     if sport == 'cbb':
         return (CBB_REST.get(str(gid)) or {}).get(team)
-    if sport == 'cfb' and kick is not None:
-        day = pd.Timestamp(kick)
-        day = (day.tz_localize(ET) if day.tzinfo is None else day.tz_convert(ET)).date()
-        before = [d for d in _cfb_days().get(team, ()) if d < day]
+    if sport == 'cfb':
+        days = _cfb_days()
+        if kick is not None:
+            day = pd.Timestamp(kick)
+            day = (day.tz_localize(ET) if day.tzinfo is None else day.tz_convert(ET)).date()
+        else:
+            day = _CFB_KICK.get(str(gid))
+        if day is None:
+            return None
+        before = [d for d in days.get(team, ()) if d < day]
         return {'last': max(before).isoformat(), 'days': (day - max(before)).days} if before else None
     return None
 
