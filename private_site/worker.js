@@ -199,6 +199,14 @@ export default {
   },
 };
 
+/** Umami visitor counts (Dylan, 2026-12-20): no cookies, one script on every page. The tag only says visitor / free / paid,
+ * never who. Off until UMAMI_ID (wrangler.jsonc) holds the site id from Umami. */
+function umami(env, level) {
+  if (!/^[0-9a-f-]{36}$/.test(env.UMAMI_ID || '')) return '';
+  const tag = level === 'paid' ? 'paid' : level === 'free' ? 'free' : 'visitor';
+  return `<script defer src="https://cloud.umami.is/script.js" data-website-id="${env.UMAMI_ID}" data-tag="${tag}"></script>`;
+}
+
 async function serve(request, env, url, { mode, member, whop, level, email, trial, preview }) {
   const ask = (next) => (whop ? joinPage(next, env, level, trial) : loginPage(next, false));
   const full = member || mode === 'open' || level === 'paid' || (mode === 'account' && level === 'free');
@@ -216,10 +224,10 @@ async function serve(request, env, url, { mode, member, whop, level, email, tria
     // the free copy's boxes carry both wordings (free_copy.box): 'join free' while accounts are free, 'members only' after
     const say = `<style>${mode === 'account' ? '.mo-paid' : '.mo-acct'}{display:none}</style>`;
     const nudge = browse && !full && !level ? NUDGE : '';      // visitors only: not free members, not signed-in-not-joined
-    return finish(page, url, say + top + nudge + (preview ? BAR : trial ? trialBar(mode, level) : ''), preview || trial);
+    return finish(page, url, say + top + nudge + (preview ? BAR : trial ? trialBar(mode, level) : '') + umami(env, level), preview || trial);
   }
   if (url.pathname === '/') url.pathname = '/index.html';
-  return finish(await env.ASSETS.fetch(new Request(url, request)), url, top + (trial ? trialBar(mode, level) : ''), member || level || trial);
+  return finish(await env.ASSETS.fetch(new Request(url, request)), url, top + (trial ? trialBar(mode, level) : '') + umami(env, level), member || level || trial);
 }
 
 /** Puts html right after <body>. Only the start of the page is searched; the rest streams through untouched. */

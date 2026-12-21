@@ -1527,10 +1527,15 @@ LEGAL_SECTIONS = [   # legal.html (Dylan, 2026-11-22: disclaimers before the sit
         'creates. The public source code is visible on GitHub so the site can be hosted there, but it is not licensed '
         'for reuse.']),
     ('Privacy', [
-        'The site has no accounts, no ads, no cookies and no tracking. A few conveniences are saved in your own browser '
-        'only: your favorite teams, the lines you saw on your last visit, and whether you have seen the card '
-        'walkthrough. They are never sent to us, and clearing your browser’s site data removes them. The site is hosted '
-        'on GitHub Pages, which may keep standard technical logs of visits. Fonts are served from this site, not from Google.']),
+        'The site has no ads. Accounts are handled by Whop: when you sign in, the site keeps one sign-in cookie so it '
+        'knows you are a member, and Whop’s own privacy policy covers the details you give Whop.',
+        'We count visits with Umami and Cloudflare Web Analytics. Neither uses cookies or follows you to other sites: '
+        'they record the page, where the visit came from (for example a link on X), the country and the type of device, '
+        'and Umami notes whether the visitor was signed in, not who they are. We use this only to see which pages help people.',
+        'A few conveniences are saved in your own browser only: your favorite teams, the lines you saw on your last '
+        'visit, and whether you have seen the card walkthrough. They are never sent to us, and clearing your browser’s '
+        'site data removes them. The site is hosted on Cloudflare, which keeps standard technical logs of visits. '
+        'Fonts are served from this site, not from Google.']),
 ]
 
 
