@@ -1,6 +1,6 @@
 {
  "sport": "cbb",
- "generated": "2026-12-21T08:23:16-05:00",
+ "generated": "2026-12-21T09:22:00-05:00",
  "teams": {
   "Dayton": {
    "checked": "2026-12-19T15:18:24-05:00",
@@ -776,15 +776,15 @@
    "watch": []
   },
   "Wichita State": {
-   "checked": "2026-12-21T08:23:16-05:00",
+   "checked": "2026-12-21T09:22:00-05:00",
    "watch": [
     {
      "direction": "too_high",
      "since": "2026-12-14",
-     "text": "Wichita State center William Berg (ankle) missed the last two games, and backup big man Emmanuel Okorafor is ineligible after a court ruling, so the Shockers are thinner inside than their results.",
-     "source": "KWCH",
-     "url": "https://www.kwch.com/2026/12/18/wichita-state-meets-sc-st-nonconference-basketball-schedule-winds-down/",
-     "date": "2026-12-18"
+     "text": "Wichita State center William Berg (ankle) missed the last two games and is out again, and backup big man Emmanuel Okorafor's eligibility is in doubt, so the Shockers are thinner inside than their results.",
+     "source": "BVM Sports",
+     "url": "http://bvmsports.com/2026/12/21/wichita-state-hosts-jacksonville-state-to-close-nonconference-slate/",
+     "date": "2026-12-21"
     }
    ]
   },
@@ -1379,7 +1379,7 @@
    "checked": "2026-12-20T15:14:03-05:00"
   },
   "Jacksonville State": {
-   "checked": "2026-12-21T08:23:16-05:00",
+   "checked": "2026-12-21T09:22:00-05:00",
    "watch": []
   },
   "Lindenwood": {
@@ -4724,20 +4724,50 @@
    "checked": "2026-12-20T19:25:46-05:00"
   },
   "401919038": {
-   "checked": "2026-12-20T19:25:46-05:00",
+   "checked": "2026-12-21T09:22:00-05:00",
    "swings": {
-    "Wichita State": "Center William Berg (ankle) missed the last two wins. Backup Emmanuel Okorafor is ineligible after a court ruling, which likely explains the market's lower view."
+    "Wichita State": "Center William Berg (ankle) missed the last two wins and is out again; backup Okorafor's eligibility is in doubt, which likely explains the market's lower view.",
+    "Jacksonville State": "Nothing found: the market moved on Jacksonville State without a clear reason, and its Dec. 21 preview lists no absences."
    },
    "total": {
-    "why": "Wichita State's top center is out and a backup big man is ineligible, so a thinner lineup likely means less scoring than we project."
+    "why": "Wichita State's top center is out and a backup big man's eligibility is in doubt, so a thinner lineup likely means less scoring than we project."
    },
    "sources": [
+    {
+     "source": "BVM Sports",
+     "url": "http://bvmsports.com/2026/12/21/wichita-state-hosts-jacksonville-state-to-close-nonconference-slate/",
+     "date": "2026-12-21"
+    },
+    {
+     "source": "KWCH",
+     "url": "https://www.kwch.com/2026/12/15/wichita-states-william-berg-out-against-cameron-with-apparent-ankle-injury/",
+     "date": "2026-12-15"
+    },
     {
      "source": "KWCH",
      "url": "https://www.kwch.com/2026/12/18/wichita-state-meets-sc-st-nonconference-basketball-schedule-winds-down/",
      "date": "2026-12-18"
     }
-   ]
+   ],
+   "verdict": "partly",
+   "basis": "reported",
+   "why": "Wichita State is without starting center William Berg (ankle), which likely explains part of why the market is lower than our line.",
+   "story": "Wichita State starting center William Berg is out with an ankle injury and backup big man Emmanuel Okorafor's eligibility is in doubt, so the Shockers are thinner inside. Jacksonville State has no reported absences. Wichita State won its last two games without Berg, so our rating has not yet lost anything for him.",
+   "numbers": {
+    "gap_left": 2.0
+   },
+   "reasons": [
+    {
+     "text": "Wichita State starting center William Berg is out with a right ankle injury on the day of the game.",
+     "source": "BVM Sports",
+     "url": "http://bvmsports.com/2026/12/21/wichita-state-hosts-jacksonville-state-to-close-nonconference-slate/",
+     "date": "2026-12-21"
+    }
+   ],
+   "update": {
+    "text": "Berg is still out for Wichita State.",
+    "at": "2026-12-21T09:22:00-05:00"
+   }
   }
  }
 }

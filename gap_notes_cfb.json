@@ -1,6 +1,6 @@
 {
  "sport": "cfb",
- "generated": "2026-12-21T05:23:12-05:00",
+ "generated": "2026-12-21T09:22:00-05:00",
  "teams": {
   "San José State": {
    "checked": "2026-11-26T09:42:42-05:00",
@@ -138,7 +138,7 @@
    "verified_numbers": []
   },
   "App State": {
-   "checked": "2026-12-21T05:23:06-05:00",
+   "checked": "2026-12-21T09:22:00-05:00",
    "watch": [
     {
      "direction": "too_high",
@@ -189,15 +189,15 @@
    ]
   },
   "Middle Tennessee": {
-   "checked": "2026-12-21T05:23:06-05:00",
+   "checked": "2026-12-21T09:22:00-05:00",
    "watch": [
     {
      "direction": "too_high",
      "since": "2026-12-14",
-     "text": "Middle Tennessee quarterback Roman Gagliano, who started its last three games, entered the transfer portal and will not play in the Myrtle Beach Bowl, so our rating is too high for this game.",
-     "source": "Rutherford Source",
-     "url": "https://rutherfordsource.com/roman-gagliano-enters-transfer-portal-before-myrtle-beach-bowl/",
-     "date": "2026-12-14"
+     "text": "Middle Tennessee quarterback Roman Gagliano, who started its last three games, entered the transfer portal; backup Peter Costelli (one pass this season) starts the Myrtle Beach Bowl, so our rating is too high.",
+     "source": "National Football Post",
+     "url": "https://www.nationalfootballpost.com/2026/12/20/middle-tennessee-turn-to-backup-qb-vs-app-state-in-myrtle-beach-bowl",
+     "date": "2026-12-20"
     }
    ]
   },
@@ -3319,14 +3319,14 @@
    }
   },
   "401874407": {
-   "checked": "2026-12-21T05:23:12-05:00",
+   "checked": "2026-12-21T09:22:00-05:00",
    "verdict": "partly",
    "basis": "reported",
-   "why": "Middle Tennessee's starting quarterback Roman Gagliano is skipping the bowl for the transfer portal, which hurts the Blue Raiders. Part of the difference is still unexplained.",
-   "story": "Middle Tennessee quarterback Roman Gagliano is skipping the Myrtle Beach Bowl for the transfer portal, which hurts the Blue Raiders. App State receiver Sam Pickett III is also skipping the game, which hurts the Mountaineers a little. Middle Tennessee has not named a starting quarterback; check final availability before kickoff.",
+   "why": "Middle Tennessee starts backup Peter Costelli after Roman Gagliano left for the transfer portal; part of the difference is still unexplained.",
+   "story": "Middle Tennessee starts sixth-year backup Peter Costelli, who has thrown one pass this season, after starter Roman Gagliano entered the transfer portal. Its line, backs and receivers are unchanged. App State receiver Sam Pickett III is skipping the bowl, which hurts the Mountaineers a little.",
    "update": {
-    "text": "App State receiver Sam Pickett III is skipping the bowl.",
-    "at": "2026-12-21T05:23:12-05:00"
+    "text": "Middle Tennessee confirmed backup Peter Costelli will start at quarterback.",
+    "at": "2026-12-21T09:22:00-05:00"
    },
    "numbers": {
     "gap_left": 2.0
@@ -3346,6 +3346,11 @@
      "source": "MTSU Sidelines",
      "url": "https://mtsusidelines.com/2026/12/20/the-other-sideline-previewing-mtsus-myrtle-beach-bowl-opponent-in-appalachian-state/",
      "date": "2026-12-20"
+    },
+    {
+     "source": "National Football Post",
+     "url": "https://www.nationalfootballpost.com/2026/12/20/middle-tennessee-turn-to-backup-qb-vs-app-state-in-myrtle-beach-bowl",
+     "date": "2026-12-20"
     }
    ],
    "reasons": [
@@ -3354,6 +3359,12 @@
      "source": "Rutherford Source",
      "url": "https://rutherfordsource.com/roman-gagliano-enters-transfer-portal-before-myrtle-beach-bowl/",
      "date": "2026-12-14"
+    },
+    {
+     "text": "Middle Tennessee will start backup quarterback Peter Costelli, who has thrown one pass this season; coach Derek Mason says the rest of the offense is unchanged.",
+     "source": "National Football Post",
+     "url": "https://www.nationalfootballpost.com/2026/12/20/middle-tennessee-turn-to-backup-qb-vs-app-state-in-myrtle-beach-bowl",
+     "date": "2026-12-20"
     }
    ]
   },

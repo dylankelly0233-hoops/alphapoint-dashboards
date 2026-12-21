@@ -1,6 +1,6 @@
 {
  "sport": "nhl",
- "generated": "2026-12-20T19:25:46-05:00",
+ "generated": "2026-12-21T09:22:00-05:00",
  "teams": {
   "NSH": {
    "checked": "2026-12-20T17:20:10-05:00",
@@ -257,22 +257,22 @@
    "injuries": "Sean Durzi is day-to-day; Igor Shesterkin, Joe Veleno, Oliver Bjorkstrand, Alberts Smits, Aidan Thompson and Eeli Tolvanen are out."
   },
   "WSH": {
-   "checked": "2026-12-19T14:22:26-05:00",
+   "checked": "2026-12-21T09:22:00-05:00",
    "tonight": {
-    "gid": "20261219_STL_WSH",
-    "text": "Capitals goalie Logan Thompson is confirmed in goal; defenseman Jakob Chychrun is out and Boone Jenner is out 3-4 weeks.",
-    "source": "Daily Faceoff / NHL.com",
-    "url": "https://www.dailyfaceoff.com/starting-goalies",
-    "date": "2026-12-19"
+    "gid": "20261221_WSH_TOR",
+    "text": "Capitals goalie Logan Thompson is the expected starter; defenseman Jakob Chychrun did not travel and Boone Jenner is out.",
+    "source": "NHL.com",
+    "url": "https://www.nhl.com/news/washington-capitals-toronto-maple-leafs-game-preview-december-21-2026",
+    "date": "2026-12-20"
    },
    "watch": [],
    "goalie": "Logan Thompson",
-   "goalie_status": "confirmed",
-   "injuries": "Jakob Chychrun (upper body) and Boone Jenner (finger, 3-4 weeks) are out.",
+   "goalie_status": "expected",
+   "injuries": "Jakob Chychrun (upper body) and Boone Jenner (finger) are out.",
    "injuries_source": {
     "source": "NHL.com",
-    "url": "https://nhl.com/news/nhl-status-report-news-and-notes-december-18-2026",
-    "date": "2026-12-19"
+    "url": "https://www.nhl.com/news/washington-capitals-toronto-maple-leafs-game-preview-december-21-2026",
+    "date": "2026-12-20"
    }
   },
   "VAN": {
@@ -464,22 +464,22 @@
    }
   },
   "TOR": {
-   "checked": "2026-12-19T14:22:26-05:00",
+   "checked": "2026-12-21T09:22:00-05:00",
    "tonight": {
-    "gid": "20261219_TB_TOR",
-    "text": "Maple Leafs goalie Anthony Stolarz is the likely starter; defenseman Christopher Tanev is out.",
-    "source": "Daily Faceoff / CBS Sports",
-    "url": "https://www.dailyfaceoff.com/starting-goalies",
-    "date": "2026-12-19"
+    "gid": "20261221_WSH_TOR",
+    "text": "Maple Leafs goalie Sergei Bobrovsky is expected to start after Anthony Stolarz sat out practice; not yet confirmed. Defenseman Chris Tanev is out.",
+    "source": "Toronto Hockey Daily",
+    "url": "https://www.torontohockeydaily.com/nhl-team/toronto-maple-leafs/maple-leafs-turn-to-another-goaltender-against-the-capitals",
+    "date": "2026-12-21"
    },
    "watch": [],
-   "goalie": "Anthony Stolarz",
+   "goalie": "Sergei Bobrovsky",
    "goalie_status": "expected",
-   "injuries": "Christopher Tanev is out until at least Dec. 26; William Villeneuve and Marshall Rifai are out.",
+   "injuries": "Chris Tanev (lower body), Max Domi and Marshall Rifai are out.",
    "injuries_source": {
-    "source": "CBS Sports",
-    "url": "https://www.cbssports.com/nhl/injuries/",
-    "date": "2026-12-19"
+    "source": "NHL.com",
+    "url": "https://www.nhl.com/news/washington-capitals-toronto-maple-leafs-game-preview-december-21-2026",
+    "date": "2026-12-20"
    }
   },
   "LA": {
