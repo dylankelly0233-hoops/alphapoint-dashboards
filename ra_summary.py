@@ -115,7 +115,7 @@ def _qb(sport, teams):
     rows = [(n, q) for k, n in teams for q in [gr.NFL_QB.get(k) or {}] if sport == 'nfl' and q.get('backup') and q.get('points')]
     if not rows:
         return ''
-    size = _pts(abs(float(rows[0][1]['points'])))
+    size = _pts(abs(float(rows[0][1]['flat'] if rows[0][1].get('flat') else rows[0][1]['points'])))
     out = []
     for name, q in rows:
         if settled(q):
@@ -128,7 +128,13 @@ def _qb(sport, teams):
             out.append(f'{q["name"]} has made only one recent start for the {name}{for_(q)}, so our ratings barely reflect the switch.')
     if len(rows) == 2 and not settled(rows[0][1]) and all(q.get('why') == 'wire' for _, q in rows):
         out = ["Both teams have a new starting quarterback, and our line does not adjust for either one."]
-    tail = f' Going to a backup typically costs a team about {size}, more or less depending on the player.'
+    # per quarterback where we can (nfl_qb_value_test.py, 2026-12-21): the line move the market usually makes for this switch
+    each = [f'from {q["regular"]} to {q["name"]} typically moves the line about {_pts(abs(float(q["points"])))}'
+            for _, q in rows if q.get('measured') and q.get('regular') and q.get('name') and q['regular'] != q['name']]
+    if len(each) == len(rows):
+        tail = ' Judging by how each quarterback has played, a switch ' + ', and one '.join(each) + '.'
+    else:
+        tail = f' Going to a backup typically costs a team about {size}, more or less depending on the player.'
     return (' '.join(out) if len(rows) == 2 else out[0]) + tail
 
 

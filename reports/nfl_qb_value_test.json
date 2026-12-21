@@ -1,0 +1,124 @@
+{
+ "n": 446,
+ "halves": {
+  "2012-2018": {
+   "n": 192,
+   "flat_miss": 2.968,
+   "qb_miss": 2.851
+  },
+  "2019-2026": {
+   "n": 254,
+   "flat_miss": 3.392,
+   "qb_miss": 3.083
+  }
+ },
+ "gain_mean": 0.226,
+ "gain_95": [
+  0.101,
+  0.35
+ ],
+ "passed": true,
+ "all_data_fit": {
+  "flat": -3.13,
+  "intercept": -2.47,
+  "per_0.1_epa": 1.65
+ },
+ "delta_spread": {
+  "p10": -0.168,
+  "p50": -0.041,
+  "p90": 0.082
+ },
+ "corr_delta_res": 0.387,
+ "fits_by_season": {
+  "2012": {
+   "flat": -3.08,
+   "intercept": -2.53,
+   "per_0.1_epa": 1.37,
+   "train_n": 117
+  },
+  "2013": {
+   "flat": -2.92,
+   "intercept": -2.4,
+   "per_0.1_epa": 1.5,
+   "train_n": 138
+  },
+  "2014": {
+   "flat": -3.05,
+   "intercept": -2.52,
+   "per_0.1_epa": 1.62,
+   "train_n": 166
+  },
+  "2015": {
+   "flat": -2.94,
+   "intercept": -2.46,
+   "per_0.1_epa": 1.38,
+   "train_n": 192
+  },
+  "2016": {
+   "flat": -2.89,
+   "intercept": -2.35,
+   "per_0.1_epa": 1.49,
+   "train_n": 224
+  },
+  "2017": {
+   "flat": -2.8,
+   "intercept": -2.19,
+   "per_0.1_epa": 1.49,
+   "train_n": 251
+  },
+  "2018": {
+   "flat": -2.8,
+   "intercept": -2.26,
+   "per_0.1_epa": 1.36,
+   "train_n": 282
+  },
+  "2019": {
+   "flat": -2.79,
+   "intercept": -2.28,
+   "per_0.1_epa": 1.33,
+   "train_n": 309
+  },
+  "2020": {
+   "flat": -2.9,
+   "intercept": -2.34,
+   "per_0.1_epa": 1.45,
+   "train_n": 340
+  },
+  "2021": {
+   "flat": -2.97,
+   "intercept": -2.35,
+   "per_0.1_epa": 1.6,
+   "train_n": 369
+  },
+  "2022": {
+   "flat": -2.97,
+   "intercept": -2.36,
+   "per_0.1_epa": 1.54,
+   "train_n": 404
+  },
+  "2023": {
+   "flat": -3.02,
+   "intercept": -2.41,
+   "per_0.1_epa": 1.59,
+   "train_n": 436
+  },
+  "2024": {
+   "flat": -3.03,
+   "intercept": -2.43,
+   "per_0.1_epa": 1.57,
+   "train_n": 469
+  },
+  "2025": {
+   "flat": -3.08,
+   "intercept": -2.45,
+   "per_0.1_epa": 1.59,
+   "train_n": 503
+  },
+  "2026": {
+   "flat": -3.12,
+   "intercept": -2.47,
+   "per_0.1_epa": 1.64,
+   "train_n": 538
+  }
+ }
+}

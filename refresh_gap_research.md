@@ -382,7 +382,9 @@ open-to-close moves). A starter = plays most snaps most weeks. Add them up for c
 "Cincinnati's two starting corners and a safety out (≈0.7) explain part of the 2-point gap." These are the typical
 market reaction, a floor: a star at his position (a top WR or edge rusher) can be worth more. **Quarterbacks (Dylan, 2026-11-30): our line is rated with each team's
 regular QB; a backup is NOT in `ours`.** `qb` gives, per team, the `starter`, the `regular`, whether a `backup` starts,
-and our `proposed_adjustment` for it (about −2.5, measured; not in our line). The build counts a backup in
+and our `proposed_adjustment` for it (not in our line). Since 2026-12-21 it is sized for these two quarterbacks when we
+can (nfl_qb_value.py: the line move the market usually makes for a switch like this, from how each has played; it passed
+a pre-registered test against the flat −2.5). The card writes the number; never restate or recompute it. The build counts a backup in
 `injury_pts` like any other absence (`injured_counted` starts with "QB ..."). So check `qb` first: when a backup starts
 and the market prices him, the adjustment is part of the explanation. When the regular is questionable (e.g. Purdy
 after an ankle sprain), our line is the with-regular number, and `if_out` gives the backup case.

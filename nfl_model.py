@@ -159,7 +159,8 @@ def _starters(year, asof=None):
         top = max(cnt.values())           # SEA Lock 4 / Darnold 4 made Lock 'regular' while Darnold had 3 of the last 4)
         last_idx = {q: i for i, q in enumerate(x.qb)}
         reg = max((q for q in cnt if cnt[q] == top), key=lambda q: last_idx[q])
-        out[team] = {'last': names[x.qb.iloc[-1]], 'regular': names[reg], 'auto': len(x) >= 3 and x.qb.iloc[-1] != reg, 'starts': cnt[x.qb.iloc[-1]],
+        out[team] = {'last': names[x.qb.iloc[-1]], 'regular': names[reg], 'last_id': x.qb.iloc[-1], 'regular_id': reg,
+                     'auto': len(x) >= 3 and x.qb.iloc[-1] != reg, 'starts': cnt[x.qb.iloc[-1]],
                      'streak': next((i for i, q in enumerate(x.qb.iloc[::-1]) if q != x.qb.iloc[-1]), len(x))}
     _ST[key] = out
     return out
@@ -189,7 +190,15 @@ def qb_table(year, wire_items=None, asof=None):
             wire_on = False
         out[t] = {'name': s.get('last'), 'regular': s.get('regular'), 'backup': wire_on or auto_on,
                   'why': 'wire' if wire_on else 'auto' if auto_on else None, 'wire': qbs[0] if qbs else None,
-                  'streak': s.get('streak'), 'starts': s.get('starts'), 'points': round(pts, 1)}
+                  'streak': s.get('streak'), 'starts': s.get('starts'), 'points': round(pts, 1), 'flat': round(pts, 1)}
+        if out[t]['backup']:      # by who the two quarterbacks are (nfl_qb_value_test.py passed 2026-12-21; explanation only)
+            try:
+                import nfl_qb_value
+                v = nfl_qb_value.value(year, s.get('last_id'), s.get('regular_id'))
+            except Exception:
+                v = None
+            if v is not None:
+                out[t].update(points=v, measured=True)
     return out
 
 
