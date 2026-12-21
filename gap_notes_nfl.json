@@ -1,17 +1,17 @@
 {
  "sport": "nfl",
- "generated": "2026-12-20T19:24:53-05:00",
+ "generated": "2026-12-20T21:21:04-05:00",
  "teams": {
   "JAX": {
-   "checked": "2026-12-20T06:20:36-05:00",
+   "checked": "2026-12-20T21:21:04-05:00",
    "watch": [
     {
-     "direction": "too_high",
+     "direction": "unclear",
      "since": "2026-12-15",
-     "text": "Jaguars quarterback Trevor Lawrence is out Sunday with a concussion, so backup Quinn Ewers starts and Jacksonville is weaker than our rating.",
-     "source": "Jaguars injury report",
-     "url": "https://www.jaguars.com/team/injury-report/week/REG-15",
-     "date": "2026-12-18"
+     "text": "Jaguars quarterback Trevor Lawrence is in the concussion protocol and missed Sunday's game; the team hopes he plays next week, and backup Quinn Ewers starts if he cannot.",
+     "source": "ESPN via NBC Sports",
+     "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-19/fowler-jags-hope-trevor-lawrence-returns-in-week-16",
+     "date": "2026-12-19"
     }
    ]
   },
@@ -20,15 +20,15 @@
    "watch": []
   },
   "ARI": {
-   "checked": "2026-12-20T09:37:15-05:00",
+   "checked": "2026-12-20T21:21:04-05:00",
    "watch": [
     {
-     "direction": "too_high",
-     "since": "2026-12-16",
-     "text": "Cardinals coach Mike LaFleur named Kedon Slovis the starting quarterback for Sunday; he threw three touchdowns in his first start, a 39-38 win over the Eagles.",
-     "source": "ESPN",
-     "url": "https://www.espn.com/nfl/story/_/id/50801827/cardinals-again-start-kedon-slovis-qb",
-     "date": "2026-12-16"
+     "direction": "unclear",
+     "since": "2026-12-20",
+     "text": "Cardinals quarterback Kedon Slovis left Sunday's loss to the Jets with an abdomen injury and Carson Beck, back after three missed games, finished it; who starts this week is undecided.",
+     "source": "NBC Sports",
+     "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-20/slovis-leaves-game-with-abdomen-injury",
+     "date": "2026-12-20"
     },
     {
      "direction": "unclear",
@@ -119,15 +119,15 @@
    ]
   },
   "SEA": {
-   "checked": "2026-12-19T10:30:00-05:00",
+   "checked": "2026-12-20T21:21:04-05:00",
    "watch": [
     {
      "direction": "too_high",
-     "since": "2026-12-17",
-     "text": "Seahawks pass rusher DeMarcus Lawrence (shoulder), safety Ty Okada and cornerback Nehemiah Pritchett are out at Philadelphia, so Seattle is weaker than usual; running back Zach Charbonnet is questionable.",
-     "source": "Seahawks injury report",
-     "url": "https://seahawks.com/news/week-15-injury-report-seahawks-at-eagles",
-     "date": "2026-12-17"
+     "since": "2026-12-19",
+     "text": "Seahawks pass rusher DeMarcus Lawrence (shoulder) missed Saturday's win at Philadelphia and his status for the Rams game is not yet known; safety Ty Okada and cornerback Nehemiah Pritchett are expected back.",
+     "source": "CBS Sports",
+     "url": "https://www.cbssports.com/nfl/teams/sea/seattle-seahawks/injuries/",
+     "date": "2026-12-20"
     }
    ]
   },
@@ -192,15 +192,15 @@
    ]
   },
   "PIT": {
-   "checked": "2026-12-20T06:20:36-05:00",
+   "checked": "2026-12-20T21:21:04-05:00",
    "watch": [
     {
      "direction": "too_high",
-     "since": "2026-11-30",
-     "text": "Steelers quarterback Mason Rudolph has started since Aaron Rodgers left; the offense has dropped off.",
-     "source": "SI",
-     "url": "https://www.si.com/nfl/steelers/onsi/mike-mccarthy-shuts-down-pittsburgh-steelers-quarterback-changes",
-     "date": "2026-12-16"
+     "since": "2026-12-20",
+     "text": "Steelers quarterback Mason Rudolph strained a hamstring in Sunday's tie with the Ravens and his status is undecided; if he is out, rookie Will Howard would start, which would make Pittsburgh weaker.",
+     "source": "Steelers Depot",
+     "url": "https://steelersdepot.com/2026/12/hamstring-injury-leaves-mason-rudolph-unsure-if-hell-play-against-panthers/",
+     "date": "2026-12-20"
     }
    ]
   },
@@ -273,15 +273,15 @@
    "checked": "2026-12-20T06:20:36-05:00"
   },
   "BUF": {
-   "checked": "2026-12-19T13:22:49-05:00",
+   "checked": "2026-12-20T21:21:04-05:00",
    "watch": [
     {
      "direction": "too_high",
      "since": "2026-12-13",
-     "text": "Bills pass rusher Greg Rousseau (knee) is questionable (may or may not play) after missing last week, and tight end Keleki Latu (thumb) is out, so Buffalo may be slightly weaker than usual.",
-     "source": "Bills injury report",
-     "url": "https://www.buffalobills.com/news/buffalo-bills-injury-report-vs-bears-week-15",
-     "date": "2026-12-17"
+     "text": "Bills tight end Keleki Latu (thumb) is listed out for Christmas Day at Denver, and one unofficial Dec. 20 report also lists pass rusher Greg Rousseau (knee) out; the official report will confirm.",
+     "source": "Wire Report",
+     "url": "https://wire.report/article/josh-allen-12-2-bills-set-for-christmas-matchup-with-11-3-br-2026-12-20",
+     "date": "2026-12-20"
     }
    ]
   },
@@ -783,28 +783,35 @@
   },
   "2026_16_JAX_DAL": {
    "verdict": "partly",
-   "why": "Jaguars quarterback Trevor Lawrence is in the concussion protocol, so Jacksonville may be weaker by next week. Part of the difference is still unexplained.",
-   "story": "Jaguars quarterback Trevor Lawrence is in the concussion protocol and missed practice Wednesday and Thursday; his status for this Sunday's game at Houston comes first. Next week's status depends on that.",
+   "why": "Jaguars quarterback Trevor Lawrence is in the concussion protocol, and the market is pricing the chance Quinn Ewers starts again. Part of the difference is still unexplained.",
+   "story": "Jaguars quarterback Trevor Lawrence missed Sunday's 16-10 win at Houston with a concussion, and Quinn Ewers started in his place. Jacksonville is hopeful Lawrence returns for this game, according to ESPN's Jeremy Fowler, but he is not yet cleared. If Ewers starts again, Jacksonville is weaker than our line.",
    "basis": "reported",
    "numbers": {
-    "gap_left": 1.5
+    "gap_left": 1.0
    },
    "sources": [
     {
-     "source": "NFL.com news roundup",
-     "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-thursday-dec-17",
-     "date": "2026-12-17"
+     "source": "ESPN via NBC Sports",
+     "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-19/fowler-jags-hope-trevor-lawrence-returns-in-week-16",
+     "date": "2026-12-19"
     }
    ],
    "reasons": [
     {
-     "text": "Lawrence has missed two straight practices in the concussion protocol.",
-     "source": "NFL.com",
-     "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-thursday-dec-17",
-     "date": "2026-12-17"
+     "text": "Lawrence is still in the concussion protocol; the Jaguars hope he can play against the Cowboys.",
+     "source": "ESPN via NBC Sports",
+     "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-19/fowler-jags-hope-trevor-lawrence-returns-in-week-16",
+     "date": "2026-12-19"
     }
    ],
-   "checked": "2026-12-18T10:37:18-05:00"
+   "checked": "2026-12-20T21:21:04-05:00",
+   "swings": {
+    "JAX": "Lawrence's concussion kept him out of Sunday's 16-10 win at Houston with Quinn Ewers starting; the Jaguars hope he returns for Dallas (ESPN, Dec. 19)."
+   },
+   "update": {
+    "text": "Trevor Lawrence is not yet cleared; Jaguars hope he plays this week.",
+    "at": "2026-12-20T21:21:04-05:00"
+   }
   },
   "2026_16_SF_KC": {
    "swings": {
@@ -840,13 +847,49 @@
    "total": {
     "why": "We found no news a week out that explains the difference; lineups and weather are not set yet."
    },
-   "checked": "2026-12-19T10:37:26-05:00"
+   "checked": "2026-12-20T21:21:04-05:00",
+   "basis": "reported",
+   "story": "Cardinals quarterback Kedon Slovis left Sunday's 35-14 loss to the Jets with an abdomen injury, and Carson Beck, back after three missed games with a back issue, finished it. Who starts this week is not decided. Saints quarterback Spencer Rattler led a 32-20 win at Tampa Bay Sunday, while Tyler Shough remains out with a shoulder injury.",
+   "swings": {
+    "ARI": "Quarterback Kedon Slovis left Sunday's loss to the Jets with an abdomen injury and Carson Beck, back from three missed games, took over (NBC Sports, Dec. 20)."
+   }
   },
   "2026_16_CAR_PIT": {
    "total": {
     "why": "We found no news a week out that explains the difference; lineups and weather are not set yet."
    },
-   "checked": "2026-12-19T10:37:26-05:00"
+   "checked": "2026-12-20T21:21:04-05:00",
+   "verdict": "partly",
+   "why": "Steelers quarterback Mason Rudolph strained a hamstring and may not play, which would make Pittsburgh weaker. Part of the difference is still unexplained.",
+   "story": "Steelers quarterback Mason Rudolph strained his hamstring in Sunday's 13-13 tie with the Ravens and will have scans, so his status is not decided. If he is out, rookie Will Howard would make his first start, which would hurt Pittsburgh. Panthers quarterback Bryce Young threw four touchdowns in Sunday's 45-20 win over the Bengals.",
+   "basis": "reported",
+   "numbers": {
+    "gap_left": 1.5
+   },
+   "sources": [
+    {
+     "source": "Steelers Depot",
+     "url": "https://steelersdepot.com/2026/12/hamstring-injury-leaves-mason-rudolph-unsure-if-hell-play-against-panthers/",
+     "date": "2026-12-20"
+    },
+    {
+     "source": "Pro Football Talk",
+     "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/mason-rudolphs-status-for-week-15-is-undetermined",
+     "date": "2026-12-20"
+    }
+   ],
+   "reasons": [
+    {
+     "text": "Rudolph hurt his hamstring Sunday against the Ravens; his status for next week is undetermined and Will Howard is the likely backup.",
+     "source": "Steelers Depot",
+     "url": "https://steelersdepot.com/2026/12/hamstring-injury-leaves-mason-rudolph-unsure-if-hell-play-against-panthers/",
+     "date": "2026-12-20"
+    }
+   ],
+   "update": {
+    "text": "Steelers quarterback Mason Rudolph strained a hamstring Sunday; his status is undecided.",
+    "at": "2026-12-20T21:21:04-05:00"
+   }
   },
   "2026_15_NO_TB": {
    "checked": "2026-12-20T12:17:09-05:00",
