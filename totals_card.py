@@ -138,6 +138,61 @@ def _conditions(sport, f):
     return out
 
 
+DRIVER = {'nfl': 3.0, 'cfb': 4.0, 'cbb': 4.0}       # a team's scoring or allowing vs average this big is worth naming
+RECENT = {'nfl': 3.0, 'cfb': 4.0, 'cbb': 5.0}       # recent game totals this far from our total
+PACE_STEP = {'nfl': 4.0, 'cfb': 5.0, 'cbb': 3.0}    # last 3 vs season, plays or possessions
+
+
+def _the(sport, n, cap=False):
+    return f'{"The" if cap else "the"} {n}' if sport == 'nfl' else n
+
+
+def _poss(sport, n, cap=False):
+    t = _the(sport, n, cap)
+    return t + ("'" if t.endswith('s') else "'s")
+
+
+def explain(sport, f):
+    """
+    Why our total and the market's differ, from what the total is made of (Dylan, 2026-12-21): what our number leans on,
+    how these teams' recent games actually scored, and pace changes our total does not use. Facts only; '' items dropped.
+    Only for a flagged gap.
+    """
+    if not f or not f.get('gap_flag') or f['market'] is None:
+        return []
+    g, out = f['gap'], []
+    comps = [(x[k], nm, k) for nm, x in f['teams'].items() for k in ('scores_vs_average', 'allows_vs_average')]
+    drv = sorted([c for c in comps if abs(c[0]) >= DRIVER[sport] and c[0] * g > 0], key=lambda c: -abs(c[0]))[:2]
+    bits = [(f'{_poss(sport, nm)} offense, which scores about {abs(v):g} points {"more" if v > 0 else "fewer"} than an average team'
+             if k == 'scores_vs_average' else
+             f'{_poss(sport, nm)} defense, which allows about {abs(v):g} points {"more" if v > 0 else "fewer"} than average') for v, nm, k in drv]
+    if bits:
+        out.append(f'Our total leans on {", and on ".join(bits)}.')
+    per = {nm: [y['total'] for y in x['last_games']] for nm, x in f['teams'].items()}
+    if all(len(v) >= 2 for v in per.values()):
+        r = sum(sum(v) for v in per.values()) / sum(len(v) for v in per.values())
+        a, b = abs(r - f['ours']), abs(r - f['market'])
+        if max(a, b) >= RECENT[sport] and abs(a - b) >= 1:
+            (n1, v1), (n2, v2) = per.items()
+            avg = lambda v: f'{sum(v) / len(v):.0f}'
+            near = "the market's number than ours" if b < a else "our number than the market's"
+            words = {2: 'two', 3: 'three'}
+            out.append(f'{_poss(sport, n1, True)} last {words.get(len(v1), len(v1))} games averaged {avg(v1)} total points and '
+                       f'{_poss(sport, n2)} averaged {avg(v2)}, closer to {near}.')
+    for nm, x in f['teams'].items():
+        p = x.get('pace')
+        if not p or p.get('games', 0) < 5 or abs(p['last3'] - p['season']) < PACE_STEP[sport]:
+            continue
+        up = p['last3'] > p['season']
+        if up != (g < 0):            # only a change that points toward the market's side
+            continue
+        verb = 'have run' if sport != 'cbb' and sport == 'nfl' else 'has run' if sport == 'cfb' else 'has played'
+        out.append(f'{_the(sport, nm, True)} {verb} about {p["last3"]:.0f} {PACE[sport]} a game over the last three, '
+                   f'{"up" if up else "down"} from {p["season"]:.0f} on the season, which points to {"more" if up else "less"} scoring. '
+                   'Our total does not use pace.')
+    return out
+
+
 def sentences(sport, gid, note):
     """(text for the paragraph, True if the note covers the total). '' when the two totals are close and nothing stands out."""
     f = get(sport, gid)
@@ -151,8 +206,10 @@ def sentences(sport, gid, note):
     live = f'For total points, we project {f["ours"]:g} and the market has {f["market"]:g}'
     live += '.' if abs(g) < 0.25 else f', so we are {abs(g):g} {"point" if abs(g) == 1 else "points"} {"higher" if g > 0 else "lower"}.'
     miss = 'injuries and coaching changes' if sport == 'cbb' else 'injuries, weather and coaching changes'
-    live += f' Our total is built on the points both teams have scored and allowed, so it can miss {miss}.'
-    return ' '.join([live] + cond), why, bool(why)
+    ex = explain(sport, f)
+    if not ex:          # the general reminder, only when we have nothing specific to say
+        live += f' Our total is built on the points both teams have scored and allowed, so it can miss {miss}.'
+    return ' '.join([live] + cond + ex), why, bool(why)
 
 
 def candidate(sport, gid):

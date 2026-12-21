@@ -296,7 +296,15 @@ find what has changed or is different for this game, and say which way it pushes
 game, season and last 3) and `last_games` (last 3 finals with the points scored and allowed). Read these first. Our total
 is past scoring only, so it is wrong when tonight's game will not be played like the games it was built on.
 
-**When:** every game with `total.gap_flag` true that you are already researching or re-checking. Also any game where you find big
+**What the card already says (Dylan, 2026-12-21), so don't repeat it:** for a flagged total the build writes, from the data,
+what our total leans on (a team whose scoring or allowing is far from average), how both teams' last three games actually
+scored against our number and the market's, and pace changes pointing the market's way. Your `total.why` adds what data
+can't see: who is playing, the weather beyond wind, a new play-caller, what the game means. When the data already explains
+it and you find no news, write `total.why` = "No news changes the picture." rather than restating the numbers.
+
+**When:** every game with `total.gap_flag` true that you are already researching or re-checking. **NFL and CFB: also every
+flagged total kicking off in the next 3 days, even when the spread is not flagged** (one search at most, often none: the
+injury and weather facts you already have usually answer it). CBB: games you are already researching only. Also any game where you find big
 scoring news (a starting quarterback out, 15+ mph wind, a new play-caller), flag or not. Create the game entry if it has none; it
 can hold only `total` and `checked`. **Keep usage low: write it from what you already found for this game**, plus at most one
 extra search when the list below leaves an obvious hole. Never start a run just for totals.
