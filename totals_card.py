@@ -155,7 +155,7 @@ def _poss(sport, n, cap=False):
 def explain(sport, f):
     """
     Why our total and the market's differ, from what the total is made of (Dylan, 2026-12-21): what our number leans on,
-    how these teams' recent games actually scored, and pace changes our total does not use. Facts only; '' items dropped.
+    how these teams' recent games actually scored, and recent pace changes our total has barely picked up (it sees pace only through scores). Facts only; '' items dropped.
     Only for a flagged gap.
     """
     if not f or not f.get('gap_flag') or f['market'] is None:
@@ -189,7 +189,7 @@ def explain(sport, f):
         verb = 'have run' if sport != 'cbb' and sport == 'nfl' else 'has run' if sport == 'cfb' else 'has played'
         out.append(f'{_the(sport, nm, True)} {verb} about {p["last3"]:.0f} {PACE[sport]} a game over the last three, '
                    f'{"up" if up else "down"} from {p["season"]:.0f} on the season, which points to {"more" if up else "less"} scoring. '
-                   'Our total does not use pace.')
+                   'Our total sees pace only through past scores, so this recent change is barely in it yet.')
     return out
 
 

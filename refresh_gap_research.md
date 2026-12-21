@@ -298,7 +298,8 @@ is past scoring only, so it is wrong when tonight's game will not be played like
 
 **What the card already says (Dylan, 2026-12-21), so don't repeat it:** for a flagged total the build writes, from the data,
 what our total leans on (a team whose scoring or allowing is far from average), how both teams' last three games actually
-scored against our number and the market's, and pace changes pointing the market's way. Your `total.why` adds what data
+scored against our number and the market's, and recent pace changes pointing the market's way (our total sees pace only
+through past scores, so a recent change is barely in it). Your `total.why` adds what data
 can't see: who is playing, the weather beyond wind, a new play-caller, what the game means. When the data already explains
 it and you find no news, write `total.why` = "No news changes the picture." rather than restating the numbers.
 
@@ -317,7 +318,8 @@ extra search when the list below leaves an obvious hole. Never start a run just 
 2. **Weather** (`weather` and `roof`; outdoor football only). Wind matters most, then heavy rain or snow. Indoors, skip it.
 3. **Coaching.** A new head coach, offensive or defensive coordinator, or play-caller (`coaching_changes.json`): say who runs it now and
    what the games since looked like in pace and points, only from `last_games` and `pace`. Too few games = say it is unclear.
-4. **Pace.** `last3` well off `season` (4+ plays or possessions), or one fast and one slow team. Our total does not use pace.
+4. **Pace.** `last3` well off `season` (4+ plays or possessions), or one fast and one slow team. Our total sees pace only
+   through past scores, so a recent change is barely in it.
 5. **How the recent scores happened.** Overtime, several defensive or return touchdowns, or one blowout in `last_games`
    can inflate our number. Only say it when a source shows it.
 6. **What the game is.** Bowl opt-outs, a team resting starters, a neutral or unusual site, a rematch.
