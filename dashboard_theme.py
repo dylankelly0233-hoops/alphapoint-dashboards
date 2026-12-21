@@ -1328,7 +1328,7 @@ h3.fxday { margin: 18px 0 0; font: 700 24px/1.1 var(--display); padding-bottom: 
 .lead .side .logo { display: none; } .lead .gx .gname { font: 800 44px/1 var(--display); } .lead .tlink:hover { color: inherit; } .lead .favbtn { color: inherit; opacity: .7; }
 .lead .gx > .gtags { grid-area: 3 / 1 / 4 / 3; padding: 0; } .lead .gtag { background: none; color: var(--muted); padding: 0; font: 600 14.5px/1.3 var(--body); }
 .lead .gfront { grid-area: 4 / 1 / 5 / 3; padding: 12px 0 0; } .lead .card.game .gfront > div { margin: 8px 0 0 !important; font-size: 16px !important; }
-.lead .card.game .gfront > .gra, .lead .card.game .gfront > .gsoon { margin: 0 !important; padding: 0 !important; border: 0; background: none; font: 700 26px/1.16 var(--display) !important; text-wrap: pretty; }
+.lead .card.game .gfront > .gra, .lead .card.game .gfront > .gsoon { margin: 0 !important; padding: 0 !important; border: 0; background: none; font: 400 18px/1.45 var(--body) !important; color: var(--ink); text-wrap: pretty; }   /* body text, not a headline (Dylan, 2026-12-21) */
 .lead .card.game .gfront .grh { display: block; margin: 2px 0 4px; font: 600 14.5px/1.3 var(--body); color: var(--accent); }
 .lead .card.game.gx > footer, .lead .gx > .gtot { grid-row: 5; margin: 16px 0 4px; padding: 11px 0 12px; border: 0; border-top: 1px solid var(--rule); border-bottom: 1px solid var(--line); background: none; } .lead .gx > footer { grid-column: 1; } .lead .gx > .gtot { grid-column: 2; padding-left: 20px !important; position: relative; } .lead .gtot::before { content: ""; position: absolute; left: 0; top: 10px; bottom: 10px; width: 1px; background: var(--line); }
 .lead .gx:not(:has(.gtot)) > footer { grid-column: 1 / 3; }
