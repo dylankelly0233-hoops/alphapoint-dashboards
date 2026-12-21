@@ -1,6 +1,6 @@
 {
  "sport": "cbb",
- "generated": "2026-12-21T09:22:00-05:00",
+ "generated": "2026-12-21T11:41:53-05:00",
  "teams": {
   "Dayton": {
    "checked": "2026-12-19T15:18:24-05:00",
@@ -369,8 +369,16 @@
    "watch": []
   },
   "UConn": {
-   "checked": "2026-12-20T13:22:02-05:00",
+   "checked": "2026-12-21T11:41:53-05:00",
    "watch": [
+    {
+     "direction": "too_high",
+     "since": "2026-12-15",
+     "text": "Starting center Na'jai Hines hurt his ankle on Dec. 15 against Delaware State and did not return; coach Dan Hurley gave no timeline, so UConn may be thinner inside.",
+     "source": "WFSB (AP)",
+     "url": "https://www.wfsb.com/2026/12/16/no-16-uconn-has-another-injury-concern-after-center-najai-hines-hurts-his-ankle/",
+     "date": "2026-12-16"
+    },
     {
      "direction": "too_high",
      "since": "2026-12-09",
@@ -432,7 +440,7 @@
    "checked": "2026-12-20T16:22:50-05:00"
   },
   "Duke": {
-   "checked": "2026-12-21T08:23:16-05:00",
+   "checked": "2026-12-21T11:41:53-05:00",
    "watch": [
     {
      "direction": "too_high",
@@ -4672,7 +4680,16 @@
    "basis": "reported"
   },
   "401909692": {
-   "checked": "2026-12-20T11:42:04-05:00"
+   "checked": "2026-12-21T11:41:53-05:00",
+   "story": "Duke center Patrick Ngongba II, the team leader in scoring, sprained his ankle on Dec. 15 and missed the Grambling State game. His status for Texas Tech was not known in the reports we found.",
+   "basis": "unclear",
+   "sources": [
+    {
+     "source": "Sports Illustrated",
+     "url": "https://www.si.com/college/duke/blue-devils-basketball-reveals-major-health-update-patrick-ngongba",
+     "date": "2026-12-17"
+    }
+   ]
   },
   "401911236": {
    "checked": "2026-12-20T19:25:46-05:00",
@@ -4768,6 +4785,18 @@
     "text": "Berg is still out for Wichita State.",
     "at": "2026-12-21T09:22:00-05:00"
    }
+  },
+  "401920578": {
+   "checked": "2026-12-21T11:41:53-05:00",
+   "story": "UConn starting center Na'jai Hines hurt his ankle on Dec. 15 and had no timeline as of Dec. 16. Forward Nik Khamenia is also out, and guard Solo Ball has a hamstring injury, so the Huskies are thin.",
+   "basis": "reported",
+   "sources": [
+    {
+     "source": "WFSB (AP)",
+     "url": "https://www.wfsb.com/2026/12/16/no-16-uconn-has-another-injury-concern-after-center-najai-hines-hurts-his-ankle/",
+     "date": "2026-12-16"
+    }
+   ]
   }
  }
 }
