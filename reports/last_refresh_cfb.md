@@ -1,4 +1,5 @@
-Date: 2026-12-21 09:31
+Date: 2026-12-22 09:40
 Status: pushed
-Week 15 (bowls); inputs built 2026-12-21 09:24 ET; Injury Wire: 17 items on 15 teams (carried from Dec 20, re-verified, no new changes found); top movers: Texas Tech QB Castellanos, Toledo QB Richter.
-Research Assistant: re-check of the laptop's 09:22 run; no gaps left to fill; searched Idaho Potato, Pinstripe, Cactus, Cure, Poinsettia bowls: nothing new (Chiles, Atkinson, Barnett still unconfirmed); 16 bowl games (0 explained, 12 partly, 2 unexplained, 2 no verdict).
+Week 15 (bowls); inputs built 2026-12-22 09:19 ET; Injury Wire: 17 items on 16 teams carried from Dec 21, no new injury changes found (not rewritten).
+Research Assistant: full run (last notes 4h old); added 4 coaching changes (Louisiana DC, Jacksonville State DC, Army OC, Virginia Tech DC) with watch items; wrote stories for Louisiana-Jacksonville State and Army-Virginia Tech; 16 bowl games (0 explained, 12 partly, 2 unexplained, 2 no verdict). Opt-out sweep skipped (checked Dec 21).
+Warnings: web search returned mostly old-season results; only the Covers tracker was read this run, other games' notes are from earlier checks.
