@@ -254,7 +254,8 @@ def generate_html(power, metrics, days, info):
             blurb = gr.blurb('nba', g['game_id'], margin, g['market'], bool(g['score']), names=short, kick=g['kick'],
                              teams=tuple((t, short.get(t, t)) for t in (g['away'], g['home'])))
             tot = info['sharp'].get(frozenset((g['home'], g['away'])), {}).get('now', (None, None))[1] if g['cold'] else None
-            coldl = sy.nba_cold_over(info['cold3'], g['home'], g['away'], bool(g['score']), tot) if g['cold'] else []
+            coldl = (sy.nba_cold_over(info['cold3'], g['home'], g['away'], bool(g['score']), tot)
+                     + sy.nba_cold_season(info['season3'], g['home'], g['away'], bool(g['score']), tot)) if g['cold'] else []
             move += sy.tag_html(coldl, theme.esc, k=theme.k)          # tracking only, not on Best spots
             mprof = info['mu_prof']
             if g['home'] in mprof and g['away'] in mprof:
@@ -377,10 +378,11 @@ def main():
 
     print('[2/3] Lines, ratings & value metrics...')
     days = mr.slate('nba', GAME_DAYS, done)
-    cold3, seen = sy.nba_cold3(box, done), set()
-    for _, gs in days:                  # Cold Snap Over (tracking): each team's next game only
+    cold3, season3, seen = sy.nba_cold3(box, done), sy.nba_season3(box, done), set()
+    for _, gs in days:                  # Cold Snap Over and Long Winter Over (tracking): each team's next game only
         for g in sorted(gs, key=lambda g: g['kick']):
-            g['cold'] = not seen & {g['home'], g['away']} and bool(sy.nba_cold_over(cold3, g['home'], g['away'], bool(g['score'])))
+            g['cold'] = not seen & {g['home'], g['away']} and bool(
+                sy.nba_cold_over(cold3, g['home'], g['away'], bool(g['score'])) or sy.nba_cold_season(season3, g['home'], g['away'], bool(g['score'])))
             if not g['score']:
                 seen |= {g['home'], g['away']}
     today = pd.Timestamp.now(tz=mr.ET).date()
@@ -438,7 +440,7 @@ def main():
         'sharp': oa.sharp_lines(oa.load('nba'), lambda n: mr._abbr('nba', n)),
         'futures': futures_html, 'history': ex.snapshot_ratings('nba', rating), 'freshness': freshness, 'wire': wire_data,
         'inj_cards': {t: d.get('card', []) for t, d in cands.get('teams', {}).items()}, 'records': recs, 'results': (box, spreads),
-        'cold3': cold3, 'mu_units': units, 'mu_games': mu.cover_log_box(box, spreads) if not box.empty else {},
+        'cold3': cold3, 'season3': season3, 'mu_units': units, 'mu_games': mu.cover_log_box(box, spreads) if not box.empty else {},
         'featured': fx.game_of_the_day(days, rating, dict(zip(power['abbr'], power['rank'])), HFA_POINTS),
         'mu_prof': mu.profiles(units, mu.BASKETBALL_CATS, mu.BASKETBALL_STYLES) if not units.empty else {},
         'opened': first_lines(days)})

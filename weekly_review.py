@@ -439,6 +439,9 @@ TRACKED = {   # key -> (name, backtest) for the weekly 'Tracking' section
     'nfl_div_under': ('NFL Family Feud Under', '53% of 1,195 vs the opener, near miss'),
     'nfl_off_sr': ('NFL Moving the Chains (better offensive success rate)', '53% of 4,030 vs the opener'),
     'nba_cold_over': ('NBA Cold Snap Over (both teams cold from three)', '57% of 294 vs the closing total'),
+    'nba_cold_season': ('NBA Long Winter Over (cold season from three)', '56% of 986 vs the closing total'),
+    'nfl_double': ('NFL Double Move (our line + better success rate)', '55% of 859 vs the opener'),
+    'nfl_total_gap': ('NFL Total Disagreement (our total 3+ off the opener)', '55% of 1,017 vs the opener'),
     'cfb_lag': ('CFB Scoreboard Lag (margins trail success rates)', '56% of 577 vs the opener'),
     'mlb_aces_under': ('MLB Aces Under (two strong starters, total 8.5+)', '+20% per bet over 194 vs the close'),
 }
@@ -454,23 +457,31 @@ def nba_points():
 def tracking_rows(scored):
     """Leans we track but have NOT proven (never on Best spots): graded vs the first-seen line and the last line.
     CFB logs context 'los' = [side, gap]; CBB and NFL log context 'track' = [[key, side], ...] (spreads only);
-    NBA logs Cold Snap Over with Pinnacle's last total in context 'total', graded on total points."""
+    NBA logs its two cold-shooting overs with Pinnacle's last total in context 'total', graded on total points; NFL logs
+    Total Disagreement in context 'track_total' = [[key, side, first total], ...]."""
     rows = []
     for sport in ('cfb', 'cbb', 'nfl', 'mlb', 'nba'):
         d = scored.get(sport)
         if d is None or d.empty or 'context' not in d:
             continue
-        pts = nba_points() if sport == 'nba' else {}
+        pts, nfl = nba_points() if sport == 'nba' else {}, None
         for g in d.itertuples():
             try:
                 ctx = json.loads(g.context) or {}
             except (TypeError, ValueError):
                 continue
+            for key, side, first in ctx.get('track_total') or []:         # NFL totals: our side vs the first and last total
+                if nfl is None:
+                    nfl = _nfl_scores()
+                t = (nfl.get(str(g.game_id)) or (None, None))[1]
+                for bench, line in (('first seen', first), ('last line', (ctx.get('total') or [None, None])[1])):
+                    if t is not None and line is not None and t != line:
+                        rows.append({'key': key, 'bench': bench, 'won': float((t > line) == (side == 'over')), 'gid': str(g.game_id), 'sport': sport, 'day': g.kickoff})
             picks = ([('los', ctx['los'][0])] if ctx.get('los') else []) + [tuple(x) for x in ctx.get('track') or []]
             if not picks or g.result != g.result:
                 continue
             for key, side in picks:
-                if key == 'nba_cold_over':
+                if key in ('nba_cold_over', 'nba_cold_season'):
                     line = (ctx.get('total') or [None, None])[1]
                     t = pts.get((g.kickoff.tz_convert(ET).strftime('%Y-%m-%d'), g.home, g.away))
                     if line and t is not None and t != line:

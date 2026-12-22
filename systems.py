@@ -309,6 +309,61 @@ def nfl_track(prof, market, home, away, completed, name=str, postseason=False):
     return out
 
 
+# cuts_research.py (2026-12-21, tracking since then on Dylan's OK). Rules exactly as tested: our number against the OPENER.
+CUT_SPREAD_GAP, CUT_TOTAL_GAP = 2, 3
+NBA_COLD_SEASON = 0.3484        # average of the four season 3P% numbers: the bottom quarter of 2019-20 to 2021-22
+CUT_TRACK = {
+    'nfl_double': ("Our line is 2+ points off the opener and the better success rate is on the same side", '55% of 859 vs the opener; 52% of 865 vs the close'),
+    'nfl_total_gap': ('Our total is 3+ points off the opening total', '55% of 1,017 vs the opening total; 49% of 1,049 vs the closing total'),
+    'nba_cold_season': ("Over when both teams' games have been cold from three all season", '56% of 986 vs the closing total'),
+}
+
+
+def nfl_double(prof, ours, opened, market, home, away, completed, name=str, postseason=False):
+    """TRACKING ONLY: Double Move. Our spread 2+ from the opener AND the better season-to-date offensive success rate
+    (Moving the Chains: both teams 3+ games, regular season) on that side."""
+    if ours is None or opened is None or ours != ours or opened != opened or abs(ours - opened) < CUT_SPREAD_GAP:
+        return []
+    side = 'home' if ours > opened else 'away'
+    if not any(x['key'] == 'nfl_off_sr' and x['side'] == side for x in nfl_track(prof, market, home, away, completed, name, postseason)):
+        return []
+    label, record = CUT_TRACK['nfl_double']
+    return [{'key': 'nfl_double', 'label': label, 'pick': _side(name(home if side == 'home' else away), market if side == 'home' else -market),
+             'record': record, 'side': side, 'line': float(market), 'kind': 'spread', 'tentative': True, 'tracking': True,
+             'why': f'our line is {abs(ours - opened):.1f} points off the opener, and the better offense by success rate is on the same side'}]
+
+
+def nfl_total_gap(ours, opened, total, completed):
+    """TRACKING ONLY: Total Disagreement. Our NFL total 3+ from the opening total -> our side of it."""
+    if completed or any(x is None or x != x for x in (ours, opened, total)) or abs(ours - opened) < CUT_TOTAL_GAP:
+        return []
+    side = 'over' if ours > opened else 'under'
+    label, record = CUT_TRACK['nfl_total_gap']
+    return [{'key': 'nfl_total_gap', 'label': label, 'pick': f'{side.title()} {total:g}', 'record': record, 'side': side, 'line': float(total),
+             'kind': 'total', 'tentative': True, 'tracking': True, 'why': f'our total is {ours:.1f}, {abs(ours - opened):.1f} points off the opener'}]
+
+
+def nba_season3(box, done):
+    """{team: (season average of its own 3P% + its opponents' 3P%, games)}; a team whose latest final has no box score is left out."""
+    if box is None or box.empty:
+        return {}
+    b = box.assign(s3=box.fg3m / box.fg3a + box.o_fg3m / box.o_fg3a)
+    return {t: (float(x.s3.mean()), len(x)) for t, x in b.groupby('team')
+            if ((done['home'] == t) | (done['away'] == t)).sum() == len(x)}
+
+
+def nba_cold_season(prof, home, away, completed, total=None):
+    """TRACKING ONLY: Long Winter Over. Both teams 10+ games, regular season; own and allowed 3P% of both teams average
+    34.84% or lower -> over. Only call it for each team's NEXT game, like Cold Snap Over."""
+    h, a = prof.get(home), prof.get(away)
+    if completed or not h or not a or min(h[1], a[1]) < 10 or max(h[1], a[1]) >= 82 or (h[0] + a[0]) / 4 > NBA_COLD_SEASON:
+        return []
+    label, record = CUT_TRACK['nba_cold_season']
+    return [{'key': 'nba_cold_season', 'label': label, 'pick': f'Over {total:g}' if total else 'Over', 'record': record, 'side': 'over', 'line': total,
+             'kind': 'total', 'tentative': True, 'tracking': True,
+             'why': f"threes have fallen at {50 * (h[0] + a[0]):.1f}% in these teams' games this season (both sides' shots); cold shooting tends to even out"}]
+
+
 # new_strategies_research.py (2026-12-06): the two near misses Dylan put on tracking. Cutoffs are the tested ones.
 CFB_LAG_SLOPE, CFB_LAG_GAP = 118.386, 9.12      # points of margin per 1.00 of success-rate edge; top-quarter gap (2016-20)
 NBA_COLD = 0.3417                               # bottom quarter of last-5-game combined 3P%, before 2022-09
@@ -406,6 +461,7 @@ NAMES = {   # the name each strategy goes by everywhere on the site (Dylan, 2026
     'watch': 'Early Bird Watch', 'cfb_los': 'Trench Warfare', 'cbb_b2b_fade': 'Tired Legs Fade',
     'cbb_tov_carry': 'Takeaway Carryover', 'nfl_off_sr': 'Moving the Chains', 'nfl_def_fade': 'Defense Discount',
     'mlb_aces_under': 'Aces Under', 'cfb_lag': 'Scoreboard Lag', 'nba_cold_over': 'Cold Snap Over',
+    'nfl_double': 'Double Move', 'nfl_total_gap': 'Total Disagreement', 'nba_cold_season': 'Long Winter Over',
 }
 
 
@@ -424,7 +480,7 @@ def hold_row(held, esc, k=None, name=str):
 
 
 BENCH_DEFAULT = {'cbb_3p_fade': 'close', 'nfl_wind_under': 'close', 'teaser': 'teaser', 'mlb_aces_under': 'close',
-                 'nba_cold_over': 'close'}
+                 'nba_cold_over': 'close', 'nba_cold_season': 'close'}
 
 
 def bench(key):
@@ -447,7 +503,7 @@ def bet_text(it, ctx):
     pts = lambda v: f'{v:g} pt{"" if v == 1 else "s"}'
     if b == 'teaser':
         return 'Tested at the closing line: applies while the underdog is +1.5 to +3'
-    if b == 'close' and it.get('name') == NAMES['nba_cold_over']:
+    if b == 'close' and it.get('name') in (NAMES['nba_cold_over'], NAMES['nba_cold_season']):
         return 'Tested vs the closing total, not proven yet'
     if b == 'close':
         return f'Tested angle: {what}. In past seasons this side beat the closing line.'

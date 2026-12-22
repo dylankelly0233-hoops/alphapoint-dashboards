@@ -969,6 +969,23 @@ STRATEGY_GUIDE = [   # (key, sports, what it does, why it can work) -- plain Eng
      'total is still high, the market may be leaning on ERA or the park. It returned 20% per bet over 194 games against '
      'the closing total from 2019 on, profitable in both halves and recently, but 194 games is short of our 300-game '
      'minimum, so it has to prove itself on new games. Graded against the closing total.'),
+    ('nfl_double', 'NFL (tracking only)',
+     'Two signals on the same side: our line is 2 or more points off the opener, and that team also has the better '
+     'offensive success rate (Moving the Chains). Regular season, week 4 on.',
+     'Our line alone won 52% of these games and Moving the Chains alone 53%, but when they agreed it was 55% of 859 against '
+     'the opener, in both halves and stronger lately. The catch: by kickoff it is 52%, so it depends on the opening '
+     'number. It came from a round of 302 tests, so it has to prove itself on new games.'),
+    ('nfl_total_gap', 'NFL (tracking only)',
+     'Our total is 3 or more points off the opening total. It takes our side, over or under.',
+     'Our total uses how efficient and how fast both teams have been, not just their scores. It won 55% of 1,017 against '
+     'the opening total, the same in both halves, and the line moved our way three times as often as it moved against us. By '
+     'kickoff the edge is gone (49%), and even one point worse than the opener leaves about a coin flip.'),
+    ('nba_cold_season', 'NBA (tracking only)',
+     'The over when threes have been missing all season in both teams\' games: 34.8% or lower, counting their own shots and '
+     'their opponents\'. Both teams need 10+ games; regular season only.',
+     'Three-point shooting has a lot of luck in it, so a cold start tends to even out, and totals can be slow to adjust. It '
+     'won 56% of 986 against the closing total. But it went 38 of 79 last season, and we have no totals for the two seasons '
+     'before that, so it has to prove itself on new games.'),
     ('nfl_off_sr', 'NFL (tracking only)',
      'Backs the team whose offense has the better success rate this season (how often a play gains enough: 40% of '
      'the yards needed on first down, 60% on second, all of it on third or fourth), from week 4 on. It tags most games.',
@@ -1040,6 +1057,9 @@ def strategy_record(key, sysr, sport=None):
             'cbb_tov_carry': '54% of 1,090 against the opener, 52% of 4,746 against the close (has not passed)',
             'cfb_lag': '56% of 577 against the opener, 54% of 1,131 against the close (has not passed)',
             'nba_cold_over': '57% of 294 against the closing total (has not passed: under 300 games)',
+            'nfl_double': '55% of 859 against the opener, 52% of 865 against the close',
+            'nfl_total_gap': '55% of 1,017 against the opening total, 49% of 1,049 against the closing total',
+            'nba_cold_season': '56% of 986 against the closing total, 2019-20 to this season (no totals for 2023-24 and 2024-25)',
             'nfl_off_sr': '53% of 4,030 against the opener, 52% of 4,227 against the close (has not passed)',
             'mlb_aces_under': '+20% per bet over 194 games against the closing total, 2019-26 (has not passed: under 300 games)',
             'nfl_def_fade': '54% of 1,061 against the close, 53% of 1,004 against the opener (retired)'}.get(key, '')
@@ -1068,7 +1088,7 @@ def strategy_cards(sport=None):
         sysr = {}
     timing = {'priced': 'early', 'teaser': 'range', 'watch': 'timing', 'cfb_los': None, 'cbb_b2b_fade': None,
               'cbb_tov_carry': None, 'nfl_off_sr': None, 'nfl_def_fade': None, 'mlb_aces_under': None,
-              'cfb_lag': None, 'nba_cold_over': None}
+              'cfb_lag': None, 'nba_cold_over': None, 'nfl_double': None, 'nfl_total_gap': None, 'nba_cold_season': None}
     def status(key):
         """(on Best spots?, why not) under the strict bar."""
         if key == 'watch':
@@ -1083,6 +1103,10 @@ def strategy_cards(sport=None):
         if key == 'nfl_off_sr':
             return False, ('It beats the luck bar, but the 2006-15 half came in at 52.1%, just under the 52.4% needed. '
                            'It has been stronger lately (56% since 2021), which it now has to show on new games.')
+        if key in ('nfl_double', 'nfl_total_gap'):
+            return False, 'It only works at the opening number, and it has no live record yet. It has to hold up on new games first.'
+        if key == 'nba_cold_season':
+            return False, 'It was weak last season and two seasons of totals are missing, so it has to hold up on new games first.'
         if key in ('cfb_los', 'cbb_b2b_fade', 'cbb_tov_carry', 'cfb_lag', 'nba_cold_over'):
             return False, 'Its record is within luck for how many ideas we tested.'
         if key == 'priced':
@@ -1124,7 +1148,7 @@ def strategy_cards(sport=None):
                   f'<p>{theme.esc(why.format(proven=proven_list(sport)))}</p>'
                   + (f'<p><b>Not on Best spots.</b> {theme.esc(why_not)}'
                      + ('' if key in ('nfl_def_fade', 'mlb_aces_under') else
-                        ' It shows on game cards (grey).' if key in ('cfb_lag', 'nba_cold_over') else
+                        ' It shows on game cards (grey).' if key in ('cfb_lag', 'nba_cold_over', 'nfl_double', 'nfl_total_gap', 'nba_cold_season') else
                         ' It still shows on game cards (grey), and is re-tested every month.')
                      + '</p>' if not on else '')
                   + (f'<p><b>Checks:</b> {theme.esc(criteria_text(key))}</p>' if criteria_text(key) else '')

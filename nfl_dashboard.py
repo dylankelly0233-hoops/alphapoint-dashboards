@@ -539,6 +539,11 @@ def generate_html(power, vals, sched, week, info):
                                  + ' · two-team teaser at −110 or better', 'tracking': False,
                           'title': 'Six-point two-team teaser leg; about 77% of legs won out of sample. Needs −110 pricing.'})
         t_ours = info['total_fn'](r.home, r.away, r.neutral) if info.get('total_fn') else np.nan
+        t_open = ex.first_total('nfl', r.game_id, r.total)
+        if not held:                                 # tracking only (2026-12-21): both measured from the opener
+            sysl += sy.nfl_double(info.get('sr') or {}, r.margin, info['opened'].get(str(r.game_id)), r.market, r.home, r.away, bool(r.score),
+                                  lambda t: nick(vm.full_name(t)), postseason=str(getattr(r, 'game_type', 'REG')) not in ('REG', 'nan'))
+            sysl += sy.nfl_total_gap(t_ours, t_open, r.total, bool(r.score))
         if not r.score:
             qbs = info.get('qb') or {}
             tcard.remember('nfl', r.game_id, info.get('total_fn'), r.home, r.away, nick(home), nick(away), r.neutral, r.total,
@@ -612,7 +617,8 @@ def generate_html(power, vals, sched, week, info):
                                  'tags': [[tag_label[0], r.away if tag_label[1] == nick(away) else r.home]] if tag_label else [],
                                  'mu_side': mu.headline_side(prof, MU_CATS, r.away, r.home) if r.home in prof and r.away in prof else None,
                                  'gap_verdict': gr.verdict('nfl', r.game_id),
-                                 'track': [[x['key'], x['side']] for x in sysl if x.get('tracking') and x['kind'] == 'spread'] or None}})
+                                 'track': [[x['key'], x['side']] for x in sysl if x.get('tracking') and x['kind'] == 'spread'] or None,
+                                 'track_total': [[x['key'], x['side'], t_open] for x in sysl if x.get('tracking') and x['key'] == 'nfl_total_gap'] or None}})
         if not r.score:
             gaps.append({'gid': str(r.game_id), 'kick': r.kick, 'home': r.home, 'away': r.away, 'home_name': home,
                          'away_name': away, 'ours': r.margin, 'market': r.market, 'opened': info['opened'].get(str(r.game_id)),

@@ -145,7 +145,7 @@ def main():
     print(r[r.status != 'failed'].sort_values('z', ascending=False)[c].round(3).to_string(index=False))
     print('best of the rest'); print(r[r.status == 'failed'].sort_values('z', ascending=False)[c].head(12).round(3).to_string(index=False))
     print('do conferences differ? (chi-square / tests; about 1.0 = only luck)')
-    for k, g in r.groupby(['sport', 'part', 'bench']):
+    for k, g in r.dropna(subset=['rate']).groupby(['sport', 'part', 'bench']):   # a league with one half only has no rate
         base = np.where(g.side == 'B', 1 - g.rate, g.rate)
         avg = np.average(base, weights=g.n)
         chi = ((base - avg) ** 2 * g.n / (avg * (1 - avg))).sum()
