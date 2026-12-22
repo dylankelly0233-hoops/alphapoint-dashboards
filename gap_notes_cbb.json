@@ -1,6 +1,6 @@
 {
  "sport": "cbb",
- "generated": "2026-12-21T18:05:43-05:00",
+ "generated": "2026-12-21T20:22:59-05:00",
  "teams": {
   "Dayton": {
    "checked": "2026-12-19T15:18:24-05:00",
@@ -564,7 +564,7 @@
    "checked": "2026-12-20T15:14:03-05:00"
   },
   "Penn State": {
-   "checked": "2026-12-21T18:05:43-05:00",
+   "checked": "2026-12-21T20:22:59-05:00",
    "watch": []
   },
   "Providence": {
@@ -1193,7 +1193,7 @@
   },
   "Saint Joseph's": {
    "watch": [],
-   "checked": "2026-12-21T18:05:43-05:00"
+   "checked": "2026-12-21T20:22:59-05:00"
   },
   "Houston": {
    "watch": [],
@@ -4915,6 +4915,39 @@
    "checked": "2026-12-21T18:05:43-05:00",
    "swings": {
     "Providence": "Nothing found: the market moved on Providence without a clear reason; our rating fell after the 20-point loss to Syracuse on Dec. 19."
+   }
+  },
+  "401917179": {
+   "checked": "2026-12-21T20:22:59-05:00",
+   "verdict": "unexplained",
+   "why": "We found no news that explains the difference. Neither team lists an injury, so Penn State's recent form is the only lead.",
+   "story": "Neither Penn State nor Saint Joseph's lists an injury on ESPN. Penn State freshman big man Ivan Juric, who averages about 27 minutes, sat out the Lafayette win on Saturday with no reason given. Penn State rebounded from a 63-115 loss at Illinois with two home wins, and our rating of the Nittany Lions rose after each.",
+   "basis": "unclear",
+   "numbers": {
+    "gap_left": 5.5
+   },
+   "sources": [
+    {
+     "source": "ESPN game page (DraftKings line)",
+     "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401917179",
+     "date": "2026-12-21"
+    },
+    {
+     "source": "ESPN Penn State injuries",
+     "url": "https://www.espn.com/mens-college-basketball/team/injuries/_/id/213",
+     "date": "2026-12-21"
+    }
+   ],
+   "reasons": [
+    {
+     "text": "Penn State has no injuries listed, but Ivan Juric did not play in the Dec. 19 win over Lafayette and his status is unknown.",
+     "source": "ESPN Penn State injuries",
+     "url": "https://www.espn.com/mens-college-basketball/team/injuries/_/id/213",
+     "date": "2026-12-21"
+    }
+   ],
+   "swings": {
+    "Saint Joseph's": "Nothing found: no injury news for Saint Joseph's; our gap on the Hawks shrank after two lopsided home wins."
    }
   }
  }

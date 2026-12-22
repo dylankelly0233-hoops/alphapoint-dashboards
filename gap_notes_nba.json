@@ -1,6 +1,6 @@
 {
  "sport": "nba",
- "generated": "2026-12-21T18:05:43-05:00",
+ "generated": "2026-12-21T20:22:59-05:00",
  "teams": {
   "CLE": {
    "checked": "2026-12-21T17:20:53-05:00",
@@ -142,7 +142,7 @@
    ]
   },
   "LAL": {
-   "checked": "2026-12-21T16:22:47-05:00",
+   "checked": "2026-12-21T20:22:59-05:00",
    "tonight": {
     "gid": "20261221_IND_LAL",
     "text": "Lakers star Luka Doncic is not on the injury report and is back after missing the Dec. 19 game at Denver. Forward Adou Thiero is out; Matisse Thybulle is questionable (may or may not play).",
@@ -173,7 +173,7 @@
    "watch": []
   },
   "IND": {
-   "checked": "2026-12-21T16:22:47-05:00",
+   "checked": "2026-12-21T20:22:59-05:00",
    "tonight": {
     "gid": "20261221_IND_LAL",
     "text": "Pacers guard Tyrese Haliburton (hamstring, out until at least Jan. 9), Quenton Jackson and Ben Sheppard are out; Braden Smith is out or doubtful and T.J. McConnell and Johnny Furphy are questionable.",
@@ -1124,15 +1124,20 @@
    }
   },
   "20261221_IND_LAL": {
-   "checked": "2026-12-21T16:22:47-05:00",
+   "checked": "2026-12-21T20:22:59-05:00",
    "verdict": "partly",
    "why": "Pacers star Tyrese Haliburton and three other Pacers are out, and Luka Doncic is back for the Lakers, which helps explain the market's view. Most of the difference is still unexplained.",
-   "story": "Pacers guard Tyrese Haliburton (hamstring) is still out, and three other Pacers are out with him, so Indiana is thin. Lakers star Luka Doncic returns after missing one game, which helps Los Angeles. Indiana also played Sunday night at the Clippers.",
-   "basis": "reported",
+   "story": "Pacers guard Tyrese Haliburton (hamstring) is out until at least Jan. 9, and guards Quenton Jackson, Ben Sheppard and Braden Smith (illness) are out too, with Johnny Furphy and T.J. McConnell questionable (may or may not play). That leaves Indiana thin, and it played Sunday night at the Clippers. Lakers star Luka Doncic returns after missing one game, and the Lakers are without only forward Adou Thiero (face) with Matisse Thybulle questionable.",
+   "basis": "official",
    "numbers": {
     "gap_left": 4.3
    },
    "sources": [
+    {
+     "source": "ESPN NBA injuries",
+     "url": "https://www.espn.com/nba/injuries",
+     "date": "2026-12-21"
+    },
     {
      "source": "RotoWire NBA lineups",
      "url": "https://www.rotowire.com/basketball/nba-lineups.php",
@@ -1146,7 +1151,7 @@
    ],
    "reasons": [
     {
-     "text": "Haliburton (hamstring) is out until at least Jan. 9, with Quenton Jackson, Ben Sheppard and Braden Smith also out.",
+     "text": "Haliburton (hamstring) is out until at least Jan. 9, with Quenton Jackson, Ben Sheppard and Braden Smith (illness) also out; Johnny Furphy and T.J. McConnell are questionable.",
      "source": "CBS Sports NBA injuries",
      "url": "https://www.cbssports.com/nba/injuries/",
      "date": "2026-12-21"
@@ -1157,7 +1162,11 @@
      "url": "https://www.rotowire.com/basketball/nba-lineups.php",
      "date": "2026-12-21"
     }
-   ]
+   ],
+   "update": {
+    "text": "Pacers guard Braden Smith is out with illness; Johnny Furphy and T.J. McConnell are questionable.",
+    "at": "2026-12-21T20:22:59-05:00"
+   }
   },
   "20261221_SAC_ORL": {
    "checked": "2026-12-21T17:20:53-05:00"
