@@ -53,6 +53,7 @@ import gap_research as gr
 import crowd
 import valuation as val
 import totals as tot
+import cfb_totals
 import totals_card as tcard
 import dashboard_theme as theme
 import extras as ex
@@ -966,6 +967,9 @@ def generate_html(p4, vals, sched, week, season_type, info):
                                    f'not strong enough to count as proven'})
         big = ex.lopsided(mkt_margin, r.margin)
         t_ours = info['total_fn'](r.home, r.away, r.neutral) if info.get('total_fn') else np.nan
+        # The Power 4 totals rule on Best spots was proven on the points-only total, so it keeps that number (2026-12-21)
+        t_rule = getattr(info.get('total_fn'), 'base', info.get('total_fn'))
+        t_rule = t_rule(r.home, r.away, r.neutral) if t_rule else np.nan
         t_mkt = getattr(r, 'total', np.nan)
         if not r.completed:
             tcard.remember('cfb', r.game_id, info.get('total_fn'), r.home, r.away, r.home, r.away, r.neutral, t_mkt,
@@ -978,7 +982,7 @@ def generate_html(p4, vals, sched, week, season_type, info):
         sp = ex.spot('CFB', 'cfb.html#sched', r.kick, r.away, r.home, r.margin, mk_t, labels,
                              [(r.away, sig(r.away_value)), (r.home, sig(r.home_value))],
                              info['opened'].get(str(r.game_id)), big, tbd=bool(getattr(r, 'tbd', False)),
-                             key='cfb', total=(t_ours, t_mkt), gid=r.game_id,
+                             key='cfb', total=(t_rule, t_mkt), gid=r.game_id,
                              # every game on this page has a Power 4 team (or Notre Dame): the Power 4 slice applies
                              ctx={'conf': str(getattr(r, 'conf', '')).lower() in ('true', '1'),
                                   'p4': r.home in p4n or r.away in p4n}, systems=sysl,
@@ -987,6 +991,8 @@ def generate_html(p4, vals, sched, week, season_type, info):
                                    'marquee': next(iter(info['featured'].get(r.game_id) or []), None),
                                    'tv': getattr(r, 'tv', None) if isinstance(getattr(r, 'tv', None), str) else None},
                              open_src='cfbd' if str(r.game_id) in info.get('open_cfbd', ()) else None, hold=nh)
+        if sp:
+            sp['total_ours'] = None if t_ours != t_ours else round(float(t_ours), 2)      # the number on the card
         if bowl and sp:                              # BOWL_NOTE: no bowl is priced or listed on Best spots
             sp.update(priced=[], watch=None, systems=[])
         if not held:
@@ -1368,6 +1374,11 @@ def main():
     except Exception as e:
         print(f'  ! totals model failed: {e}')
         total_fn = None
+    if total_fn:
+        try:
+            total_fn = cfb_totals.upgrade(total_fn, YEAR, vm.cfbd_get)
+        except Exception as e:
+            print(f'  ! CFB total: points-only version used ({type(e).__name__}: {e})')
     info = {'shadow': model, 'los': cfbm.los_net(YEAR), 'lag': cfbm.sr_lag(YEAR), 'held': cfbm.missing(YEAR, vm.fetch_games()), 'p4_names': p4_names, 'total_fn': total_fn, 'pace': tcard.cfb_pace(YEAR), 'val_live': val.live_records('cfb'), 'scale': scale_info, 'sag_asof': sag_asof, 'rating_sd': float(power['composite'].std()),   # FBS-wide spread, sets the rating chip colors
             'wire': wire_data, 'market_rows': market_rows, 'history': hist, 'freshness': freshness, 'results': results,
             'bowls': bowls, 'conf_raw': dict(zip(power['team'], power['conference'])), 'weeks': [(week, sched, last_now)]

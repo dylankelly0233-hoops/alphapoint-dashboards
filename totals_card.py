@@ -27,7 +27,8 @@ MODEL = {
     'not_in_it': ['weather', 'injuries and who is playing', 'coaching or play-calling changes', 'a change in pace',
                   'opt-outs and transfers', 'rest and travel', 'what is at stake'],
 }
-NFL_MODEL = {
+UPGRADED = ('nfl', 'cfb')          # nfl_totals.py, cfb_totals.py: efficiency, pace and pass share on top of points
+UP_MODEL = {
     'built_on': ("points each team has scored and allowed this season, plus how efficiently it moves the ball and stops others, how "
                  "many plays it runs and how often it passes, all adjusted for opponents; newer games count more, last season fills in "
                  "early in the year, and the result is pulled toward an average game because extreme totals rarely hold up"),
@@ -111,7 +112,7 @@ def details(sport, gid):
         return ''
     bits = [f'average {AVERAGE[sport]} game {f["average"]:.1f}']
     for nm, x in f['teams'].items():
-        bits.append(f'{theme.esc(nm)} {"projected to score" if sport == "nfl" else "score"} {_pts(x["scores_vs_average"], "more", "fewer")} than average and allow '
+        bits.append(f'{theme.esc(nm)} {"projected to score" if sport in UPGRADED else "score"} {_pts(x["scores_vs_average"], "more", "fewer")} than average and allow '
                     f'{_pts(x["allows_vs_average"], "more", "fewer")}')
     if abs(f['recent_level']) >= 0.05:
         bits.append(f'scoring across the sport lately {_pts(f["recent_level"], "higher", "lower")} than expected')
@@ -169,7 +170,7 @@ def explain(sport, f):
     g, out = f['gap'], []
     comps = [(x[k], nm, k) for nm, x in f['teams'].items() for k in ('scores_vs_average', 'allows_vs_average')]
     drv = sorted([c for c in comps if abs(c[0]) >= DRIVER[sport] and c[0] * g > 0], key=lambda c: -abs(c[0]))[:2]
-    does = {'nfl': ('we project to score', 'we project to allow')}.get(sport, ('scores', 'allows'))
+    does = ('we project to score', 'we project to allow') if sport in UPGRADED else ('scores', 'allows')
     bits = [(f'{_poss(sport, nm)} offense, which {does[0]} about {abs(v):g} points {"more" if v > 0 else "fewer"} than an average team'
              if k == 'scores_vs_average' else
              f'{_poss(sport, nm)} defense, which {does[1]} about {abs(v):g} points {"more" if v > 0 else "fewer"} than average') for v, nm, k in drv]
@@ -196,7 +197,7 @@ def explain(sport, f):
         verb = 'have run' if sport != 'cbb' and sport == 'nfl' else 'has run' if sport == 'cfb' else 'has played'
         out.append(f'{_the(sport, nm, True)} {verb} about {p["last3"]:.0f} {PACE[sport]} a game over the last three, '
                    f'{"up" if up else "down"} from {p["season"]:.0f} on the season, which points to {"more" if up else "less"} scoring. '
-                   + ('Our total uses pace from the whole season, so this recent change is only partly in it.' if sport == 'nfl' else
+                   + ('Our total uses pace from the whole season, so this recent change is only partly in it.' if sport in UPGRADED else
                       'Our total sees pace only through past scores, so this recent change is barely in it yet.'))
     return out
 
@@ -218,7 +219,7 @@ def sentences(sport, gid, note):
     miss = 'injuries and coaching changes' if sport == 'cbb' else 'injuries, weather and coaching changes'
     ex = explain(sport, f)
     if not ex:          # the general reminder, only when we have nothing specific to say
-        live += (f' Our total is built on the points both teams have scored and allowed{" and how efficiently they play" if sport == "nfl" else ""}, '
+        live += (f' Our total is built on the points both teams have scored and allowed{" and how efficiently they play" if sport in UPGRADED else ""}, '
                  f'so it can miss {miss}.')
     return ' '.join([live] + cond + ex), why, bool(why)
 
@@ -234,7 +235,7 @@ def candidate(sport, gid):
 def model_note(sport):
     """What the number is made of, once per candidates file."""
     import totals as t
-    out = {**(NFL_MODEL if sport == 'nfl' else MODEL), 'half_life_days': t.PARAMS[sport][0], 'gap_min': GAP_MIN[sport]}
+    out = {**(UP_MODEL if sport in UPGRADED else MODEL), 'half_life_days': t.PARAMS[sport][0], 'gap_min': GAP_MIN[sport]}
     if sport == 'nfl':
         out['measured_points_vs_our_total'] = NFL_MEASURED
     return out

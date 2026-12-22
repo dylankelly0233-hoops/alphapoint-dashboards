@@ -296,11 +296,11 @@ find what has changed or is different for this game, and say which way it pushes
 `measured_points_vs_our_total`) and `total` per game: `ours`, `market`, `gap` (ours − market), `gap_flag`, `opened`, `average`
 (an average game), and per team `scores_vs_average`, `allows_vs_average` (+ = allows more), `pace` (plays or possessions a
 game, season and last 3) and `last_games` (last 3 finals with the points scored and allowed). Read these first. Our total
-is past scoring only (the NFL's also uses efficiency and pace since 2026-12-21), so it is wrong when tonight's game will not be played like the games it was built on.
+is past scoring only (NFL and CFB also use efficiency and pace since 2026-12-21), so it is wrong when tonight's game will not be played like the games it was built on.
 
 **What the card already says (Dylan, 2026-12-21), so don't repeat it:** for a flagged total the build writes, from the data,
 what our total leans on (a team whose scoring or allowing is far from average), how both teams' last three games actually
-scored against our number and the market's, and recent pace changes pointing the market's way (our total sees pace only
+scored against our number and the market's, and recent pace changes pointing the market's way (the CBB total sees pace only
 through past scores, so a recent change is barely in it). Your `total.why` adds what data
 can't see: who is playing, the weather beyond wind, a new play-caller, what the game means. When the data already explains
 it and you find no news, write `total.why` = "No news changes the picture." rather than restating the numbers.
