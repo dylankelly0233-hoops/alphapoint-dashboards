@@ -1,6 +1,6 @@
 {
  "sport": "nhl",
- "generated": "2026-12-22T15:22:26-05:00",
+ "generated": "2026-12-22T17:35:00-05:00",
  "teams": {
   "NSH": {
    "checked": "2026-12-22T15:22:26-05:00",
@@ -1259,7 +1259,7 @@
    ]
   },
   "20261222_MTL_CBJ": {
-   "checked": "2026-12-22T15:22:26-05:00",
+   "checked": "2026-12-22T17:35:00-05:00",
    "verdict": "unexplained",
    "basis": "reported",
    "why": "Canadiens goalie Jacob Fowler is confirmed and neither team has a key new absence. We found no news that explains the difference.",
@@ -1289,11 +1289,11 @@
    ]
   },
   "20261222_STL_TB": {
-   "checked": "2026-12-22T15:22:26-05:00",
+   "checked": "2026-12-22T17:35:00-05:00",
    "verdict": "unexplained",
    "basis": "reported",
    "why": "Both goalies are confirmed, and Tampa Bay has more players out than St. Louis. We found no news that explains the difference.",
-   "story": "Joel Hofer starts in goal for the Blues and Andrei Vasilevskiy for the Lightning. Tampa Bay is missing several forwards, including Brandon Hagel and Yanni Gourde, while St. Louis is without center Dillon Dube.",
+   "story": "Joel Hofer starts in goal for the Blues, and Andrei Vasilevskiy returns for the Lightning after missing the past two games. Tampa Bay is missing several forwards, including Brandon Hagel and Yanni Gourde, while St. Louis is without center Dillon Dube.",
    "numbers": {
     "gap_left": 0.58
    },
@@ -1316,7 +1316,11 @@
      "url": "https://www.dailyfaceoff.com/starting-goalies",
      "date": "2026-12-22"
     }
-   ]
+   ],
+   "update": {
+    "text": "Vasilevskiy confirmed to return after missing two games.",
+    "at": "2026-12-22T17:35:00-05:00"
+   }
   }
  }
 }

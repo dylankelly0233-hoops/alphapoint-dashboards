@@ -1,6 +1,6 @@
 {
  "sport": "nba",
- "generated": "2026-12-22T15:22:26-05:00",
+ "generated": "2026-12-22T17:35:00-05:00",
  "teams": {
   "CLE": {
    "checked": "2026-12-21T17:20:53-05:00",
@@ -1230,11 +1230,11 @@
    "basis": "official"
   },
   "20261222_TOR_WSH": {
-   "checked": "2026-12-22T15:22:26-05:00",
+   "checked": "2026-12-22T17:35:00-05:00",
    "verdict": "partly",
    "basis": "reported",
    "why": "Raptors stars Scottie Barnes and Kawhi Leonard are out, which helps explain why the market has Washington higher. Part of the difference is still unexplained.",
-   "story": "Toronto is without Scottie Barnes (knee, out at least another week) and Kawhi Leonard (knee), and center Jakob Poeltl is questionable. The Raptors won their last two games without them, which flatters their results. Washington has forward Anthony Davis back after he missed a game earlier this week.",
+   "story": "Toronto is without Scottie Barnes (knee, out at least another week) and Kawhi Leonard (knee, out at least two more months). Backup center Trayce Jackson-Davis is also out with an ankle injury, and center Jakob Poeltl is questionable with an oblique injury. Washington lists guard Tre Johnson as questionable with a knee injury.",
    "numbers": {
     "injury_pts": {
      "Raptors": 0.6
@@ -1250,12 +1250,16 @@
    ],
    "reasons": [
     {
-     "text": "Barnes and Leonard are out for Toronto, and Poeltl is questionable; the Raptors won their last two games without them, so our rating may be too high.",
+     "text": "Barnes, Leonard and Jackson-Davis are out for Toronto, and Poeltl is questionable (oblique); the Raptors won their last two games without Barnes and Leonard, so our rating may be too high.",
      "source": "Covers NBA injuries",
      "url": "https://www.covers.com/sport/basketball/nba/injuries",
      "date": "2026-12-22"
     }
-   ]
+   ],
+   "update": {
+    "text": "Jackson-Davis is out (ankle) and Poeltl is questionable (oblique); Tre Johnson is questionable for Washington.",
+    "at": "2026-12-22T17:35:00-05:00"
+   }
   }
  }
 }
