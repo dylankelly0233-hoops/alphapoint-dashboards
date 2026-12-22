@@ -24,8 +24,9 @@ import dashboard_theme as theme
 import game_art
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-SPORTS = ('nfl',)
-KEEP_DAYS = 30
+SPORTS = ('nfl', 'cfb', 'cbb', 'nba', 'nhl')
+KEEP_DAYS = {'nfl': 30, 'cfb': 30, 'cbb': 2, 'nba': 7, 'nhl': 7}       # college basketball plays up to 150 games a day
+KIND = {'nba': ('Line & Injuries', 'our line'), 'nhl': ('Win Odds & Goalies', 'our win chances')}      # search title, description
 ROUNDS = {19: 'Wild Card', 20: 'Divisional Round', 21: 'Conference Championship', 22: 'Super Bowl'}
 PAGE_RE = re.compile(rf'^(?:{"|".join(SPORTS)})-[a-z0-9-]+-\d{{4}}(?:-\d\d-\d\d)?\.html$')
 NOTE = '<p class="gpnote">This game has started or is over. These are the numbers from before it began.</p>'
@@ -35,14 +36,15 @@ CSS = """
 .gprate { margin: 14px 0 2px; font: 700 18px/1.2 var(--display); }
 .gpmore { margin-top: 30px; } .gpmore ul.mq { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 380px), 1fr)); column-gap: 40px; }
 .gpnote { margin: 0 0 14px; padding: 11px 14px; border-left: 4px solid var(--accent); background: var(--surface-2); font-size: 15px; }
-.pagehead .wrap { padding-bottom: 12px; }
+.pagehead .wrap { padding-bottom: 12px; } h1.title { white-space: normal; text-wrap: balance; }
+.gphero .lead .side ~ .side .tlink { text-align: right; } .gdetail .mubtn { margin-left: 8px; }
 @media (max-width: 760px) { .gphero .lead .gx > .gtot { display: grid; grid-column: 1 / 3; grid-row: 6; margin: 10px 0 0; padding: 9px 0 10px !important; border-top: 1px solid var(--line); }
   .gphero .lead .gtot::before { display: none; } .gphero .lead .gtot > div > b, .gphero .lead .gtot > div > span:not(.k) { font-size: 21px; } }
 """
 
 
 def slug(s):
-    return re.sub(r'[^a-z0-9]+', '-', s.lower()).strip('-')
+    return re.sub(r'[^a-z0-9]+', '-', re.sub(r"['’&.]", '', s.lower())).strip('-')
 
 
 def when_label(g):
@@ -85,6 +87,8 @@ def page_html(g, card, tag, colors, badges, others, files, extra, when):
     title = f'{away} {"vs." if g["neutral"] else "at"} {home}'
     body = re.search(r'<div class="tbody">(.*)</div></dialog>', card, re.S).group(1)
     body = body[body.index('<div class="gteams">'):]              # the title and the numbers are in the band above
+    soon = re.search(r'<div class="gsoon">(?:<b class="grh">.*?</b>)?(.*?)</div>', card, re.S)      # this page has no card front to point to
+    body = body.replace('Not researched yet. The front of the card says when the notes arrive.', re.sub(r'<[^>]+>', '', soon.group(1)).strip() if soon else 'Not researched yet.')
     top = re.sub(r'<dialog class="tmodal gmodal".*?</dialog>', '', card, flags=re.S)
     top = re.sub(r'<(a|button)\b[^>]*class="gpop"[^>]*>.*?</\1>', f'<a class="gpop" href="{g["league"]}.html">All {g["league"].upper()} games</a>', top, flags=re.S)
     for cls, (bg, ink, _) in zip(g['cls'], colors):
@@ -168,7 +172,7 @@ def keep_played(site, last, made):
             s = fh.read()
         m = re.search(r'name="ap-kick" content="([^"]+)"', s)
         kick = datetime.fromisoformat(m.group(1)) if m else None
-        if not kick or datetime.now() - kick > timedelta(days=KEEP_DAYS):
+        if not kick or datetime.now() - kick > timedelta(days=KEEP_DAYS[f[:3]]):
             continue
         if kick <= datetime.now() and NOTE not in s:
             s = s.replace('<article class="card gp fx"', NOTE + '<article class="card gp fx"', 1)

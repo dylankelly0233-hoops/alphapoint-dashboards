@@ -1527,6 +1527,16 @@ function apDetails(dlg) {
   }
   if (!dlg.open) dlg.showModal();
   const body = dlg.querySelector('.tbody'); if (body) body.scrollTop = 0;
+  // while a game is open the address bar shows that game's own page, so copying the address shares the game
+  const own = (dlg.closest('.card') || document).querySelector('a.gpop[href]');
+  if (own && !document.querySelector('.gphero')) try {
+    if (!window.apBack) window.apBack = location.href;
+    history.replaceState(null, '', own.getAttribute('href'));
+    dlg.addEventListener('close', () => setTimeout(() => {
+      if (document.querySelector('dialog.gmodal[open]') || !window.apBack) return;
+      history.replaceState(null, '', window.apBack); window.apBack = null;
+    }), { once: true });
+  } catch (e) {}
 }
 function stickCols() {
   if (window.innerWidth > 560) return;
@@ -1881,87 +1891,14 @@ document.querySelectorAll('table.sortable').forEach(t => {
   if (sec) sec.insertBefore(bar, sec.firstChild);
 })();
 
-// Shareable game image (Dylan, 2026-11-24). Drawn in the browser from the card itself: our number vs the market,
-// never a pick. Phones get the share sheet (image + link to this game's card); desktops download the image and
-// copy the link.
+// Share button on every game (Dylan, 2026-11-24)
 (function () {
   const cards = Array.from(document.querySelectorAll('article.card.game[data-gid]:not(.final)'));
-  if (!cards.length || !document.createElement('canvas').getContext) return;
-  const css = getComputedStyle(document.documentElement);
-  const DISPLAY = (css.getPropertyValue('--display') || 'sans-serif').trim();
-  const SPORT = (document.querySelector('.pagehead') || {dataset: {}}).dataset.sport || '', fxOf = c => c.closest('article.fx[data-sport]');
+  if (!cards.length) return;
+  const fxOf = c => c.closest('article.fx[data-sport]');
   const clean = s => (s || '').replace(/\\s+/g, ' ').trim();
-  const foot = (c, label) => { const d = Array.from(c.querySelectorAll('footer > div')).find(x => x.textContent.indexOf(label) === 0);
-                               return d ? clean(d.textContent.slice(label.length)).replace(/^[?] */, '') : ''; };
   const toast = msg => { const t = document.createElement('div'); t.className = 'sharetoast'; t.textContent = msg;
                          document.body.appendChild(t); setTimeout(() => t.remove(), 2600); };
-  const badge = side => {
-    const lg = side.querySelector('.logo');
-    let abbr = '', fill = '#334155', ring = '#94a3b8', ink = '#ffffff';
-    if (lg) {
-      const st = getComputedStyle(lg), af = getComputedStyle(lg, '::after'), bf = getComputedStyle(lg, '::before');
-      abbr = (af.content || '').replace(/^["']|["']$/g, '');
-      if (!abbr || abbr === 'none' || abbr === 'normal') abbr = clean(lg.textContent);
-      fill = st.backgroundColor || fill; ring = bf.borderTopColor || ring; ink = af.color || st.color || ink;
-    }
-    const tl = side.querySelector('.gname .tlink'), gn = side.querySelector('.gname');
-    return { abbr: abbr, fill: fill, ring: ring, ink: ink, name: clean(tl ? tl.textContent : gn && gn.firstChild ? gn.firstChild.textContent : side.textContent) };
-  };
-  const fit = (ctx, text, max, size, weight) => {
-    let s = size;
-    do { ctx.font = weight + ' ' + s + 'px ' + DISPLAY; s -= 2; } while (ctx.measureText(text).width > max && s > 14);
-    return ctx.font;
-  };
-  function draw(c) {
-    const W = 1200, H = 675, cv = document.createElement('canvas');
-    cv.width = W; cv.height = H;
-    const x = cv.getContext('2d');
-    const g = x.createLinearGradient(0, 0, W, H); g.addColorStop(0, '#0b1424'); g.addColorStop(1, '#14233d');
-    x.fillStyle = g; x.fillRect(0, 0, W, H);
-    x.fillStyle = '#4b8dff'; x.fillRect(0, 0, W, 8);
-    x.textBaseline = 'alphabetic';
-    x.fillStyle = '#ffffff'; x.font = '700 34px ' + DISPLAY; x.fillText('ALPHAPOINT', 60, 78);
-    const aw = x.measureText('ALPHAPOINT').width;
-    x.fillStyle = '#4b8dff'; x.fillText(' SPORTS', 60 + aw, 78);
-    const when = clean((c.querySelector('header span') || {}).textContent);
-    x.fillStyle = '#93a0b2'; x.font = '600 26px ' + DISPLAY; x.textAlign = 'right';
-    const sp = fxOf(c) ? fxOf(c).dataset.sport : SPORT;
-    x.fillText((sp ? sp.toUpperCase() + '  ·  ' : '') + when.toUpperCase(), W - 60, 78); x.textAlign = 'left';
-    const sides = Array.from(c.querySelectorAll(':scope > .side')).map(badge);
-    sides.forEach((t, i) => {
-      const cy = 170 + i * 104, cx = 104, r = 40;
-      x.beginPath(); x.arc(cx, cy, r, 0, 2 * Math.PI); x.fillStyle = t.fill; x.fill();
-      x.lineWidth = 7; x.strokeStyle = t.ring; x.beginPath(); x.arc(cx, cy, r - 3.5, 0, 2 * Math.PI); x.stroke();
-      x.fillStyle = t.ink; x.textAlign = 'center'; x.font = fit(x, t.abbr, 58, 30, '700'); x.fillText(t.abbr, cx, cy + 10);
-      x.textAlign = 'left'; x.fillStyle = '#ffffff'; x.font = fit(x, t.name, 900, 52, '700');
-      x.fillText(t.name, 168, cy + 17);
-      x.fillStyle = '#93a0b2'; x.font = '600 22px ' + DISPLAY; x.fillText(i === 0 ? 'AWAY' : 'HOME', 168, cy - 30);
-    });
-    const edge = foot(c, 'Edge') || foot(c, 'Gap'), em = edge.match(/^(.*) ([0-9.]+)$/);
-    const lm = Array.from(c.querySelectorAll('.lmove')).find(d => { const k = d.querySelector('.k'); return k && clean(k.textContent).indexOf('Line') === 0; });
-    if (lm) {
-      const lc = lm.cloneNode(true); lc.querySelectorAll('.newsflag').forEach(n => n.remove());
-      const t = clean(lc.textContent).replace(/^Line[?]? */, '');
-      x.fillStyle = '#93a0b2'; x.font = '700 22px ' + DISPLAY; x.fillText('LINE', 60, 352);
-      x.fillStyle = '#e6ebf2'; x.font = fit(x, t, W - 190, 30, '600'); x.fillText(t, 130, 352);
-    }
-    const boxes = [['OUR NUMBER', (foot(c, 'Projected') || foot(c, 'Our line')), '#4b8dff'], ['MARKET', foot(c, 'Market'), '#e6ebf2'],
-                   ['GAP', em ? em[2] + (em[2] === '1' ? ' pt · ' : ' pts · ') + em[1] : (edge || '—'), '#f5b942']];
-    const bw = (W - 120 - 2 * 24) / 3;
-    boxes.forEach((b, i) => {
-      const bx = 60 + i * (bw + 24), by = 405;
-      x.fillStyle = 'rgba(255,255,255,0.06)'; x.fillRect(bx, by, bw, 150);
-      x.fillStyle = b[2]; x.fillRect(bx, by, 6, 150);
-      x.fillStyle = '#93a0b2'; x.font = '700 22px ' + DISPLAY; x.fillText(b[0], bx + 26, by + 40);
-      x.fillStyle = '#ffffff'; x.font = fit(x, b[1], bw - 48, 46, '700'); x.fillText(b[1], bx + 26, by + 108);
-    });
-    x.fillStyle = '#93a0b2'; x.font = '500 21px ' + DISPLAY;
-    x.fillText('Research, not a pick: our model\\'s number next to the market. Lines move; check your sportsbook.', 60, 604);
-    x.fillText('21+ · Gambling problem? Call or text 1-800-GAMBLER', 60, 636);
-    x.textAlign = 'right'; x.fillStyle = '#ffffff'; x.font = '700 24px ' + DISPLAY;
-    x.fillText(location.host || 'alphapoint', W - 60, 636); x.textAlign = 'left';
-    return cv;
-  }
   function link(c) {
     const sec = c.closest('section.page'), fx = fxOf(c), own = c.querySelector('a.gpop[href]');
     if (sec && sec.id === 'game') return location.origin + location.pathname;                                 // already on the game's own page
@@ -1969,22 +1906,14 @@ document.querySelectorAll('table.sortable').forEach(t => {
     if (fx && fx.dataset.href) return new URL(fx.dataset.href + '~g-' + c.dataset.gid, location.href).href;    // Featured: link to its sport's page
     return location.origin + location.pathname + '#' + (sec ? sec.id : 'games') + '~g-' + c.dataset.gid;
   }
+  // Share gives the link itself (Dylan, 2026-12-22: the saved photo hid it); the link brings its own picture (game_pages.py)
   async function share(c) {
-    const cv = draw(c);
-    const url = link(c);
-    const names = Array.from(c.querySelectorAll(':scope > .side')).map(s => badge(s).name);
-    const title = names.join(/Neutral/.test((c.querySelector('header') || c).textContent) ? ' vs ' : ' at ') + ': our number vs the market';
-    const blob = await new Promise(r => cv.toBlob(r, 'image/png'));
-    const file = new File([blob], 'alphapoint-' + c.dataset.gid + '.png', { type: 'image/png' });
-    try {
-      if (navigator.canShare && navigator.canShare({ files: [file] })) {
-        await navigator.share({ files: [file], title: title, text: title + ' (AlphaPoint Sports research) ' + url });
-        return;
-      }
-    } catch (e) { if (e && e.name === 'AbortError') return; }
-    const a = document.createElement('a');
-    a.href = URL.createObjectURL(blob); a.download = file.name; document.body.appendChild(a); a.click(); a.remove();
-    try { await navigator.clipboard.writeText(url); toast('Image saved · link to this game copied'); } catch (e) { toast('Image saved'); }
+    const url = link(c), names = Array.from(c.querySelectorAll(':scope > .side .gname')).map(s => clean((s.querySelector('.tlink') || s.firstChild || s).textContent));
+    const title = names.join(/Neutral/.test((c.querySelector('header') || c).textContent) ? ' vs. ' : ' at ') + ' | AlphaPoint Sports';
+    if (navigator.share && matchMedia('(pointer: coarse)').matches) {
+      try { await navigator.share({ title: title, url: url }); return; } catch (e) { if (e && e.name === 'AbortError') return; }
+    }
+    try { await navigator.clipboard.writeText(url); toast('Link copied. Paste it anywhere.'); } catch (e) { window.prompt('Copy this link:', url); }
   }
   cards.forEach(c => {
     const b = document.createElement('button');
@@ -1995,7 +1924,6 @@ document.querySelectorAll('table.sortable').forEach(t => {
     else if (chips) chips.insertBefore(b, chips.querySelector('.gmore'));
     else { const d = document.createElement('div'); d.className = 'gchips'; d.appendChild(b); c.appendChild(d); }
   });
-  window.apShareDraw = draw;            // for testing
 })();
 
 // Favorite teams (Dylan, 2026-11-24): a star next to each team name on the cards; games with a starred team move to

@@ -543,17 +543,19 @@ def collect_featured(page):
             f.write(s)
 
 
+_BADGES = {}     # team -> its badge rules
+
+
 def fx_css(cards):
     """The team badge rules these cards use, from the league pages (each league page only carries its own teams)."""
-    want, rules = set(re.findall(r'\btb-[\w-]+', cards)), {}
-    for page in sorted(ACTIVE):
-        path = os.path.join(SITE, page)
-        if os.path.exists(path):
-            with open(path, encoding='utf-8') as f:
-                for m in re.finditer(r'(?:\.logo)?\.(tb-[\w-]+)(?:::before|::after)?\{[^}]*\}', f.read()):
-                    if m.group(1) in want:
-                        rules[m.group(0)] = 1
-    return '\n'.join(rules)
+    if not _BADGES:                # read once: every game page asks (game_pages.py)
+        for page in sorted(ACTIVE):
+            path = os.path.join(SITE, page)
+            if os.path.exists(path):
+                with open(path, encoding='utf-8') as f:
+                    for m in re.finditer(r'(?:\.logo)?\.(tb-[\w-]+)(?:::before|::after)?\{[^}]*\}', f.read()):
+                        _BADGES.setdefault(m.group(1), {})[m.group(0)] = 1
+    return '\n'.join(r for t in sorted(set(re.findall(r'\btb-[\w-]+', cards))) for r in _BADGES.get(t, ()))
 
 
 def fx_extra():
@@ -1488,10 +1490,10 @@ def build_game_pages():
             try:
                 page, (week, _) = g['href'], gp.when_label(g)
                 near = [o for o in games if o is not g and (gp.when_label(o)[0] == week if week else o['kick'].date() == g['kick'].date())]
-                rows = marquee_list(near)
+                rows = marquee_list(marquee.pick(near, 12) if len(near) > 16 else near)      # a full college slate: the 12 biggest
                 colors = [css.get(c, ('#13263f', '#ffffff', '#4b8dff')) for c in g['cls']]
                 when = _when(g) + (f' · {week}' if week else '') + (' · Neutral site' if g['neutral'] else '')
-                out = gp.page_html(g, cards[g['gid']], tag, colors, fx_css(cards[g['gid']] + rows), (f'More {week or sport.upper()} games', rows), files, extra, when)
+                out = gp.page_html(g, cards[g['gid']], tag, colors, fx_css(cards[g['gid']] + rows), (f'More {week} games' if week else f'More games {g["kick"]:%A, %b} {g["kick"].day}', rows), files, extra, when)
             except Exception as e:                   # one bad card never stops the others: its links go back to the pop-up
                 print(f'  ! game page {g["gid"]}: {type(e).__name__}: {e}')
                 g['href'] = g['card_href']
@@ -1500,9 +1502,9 @@ def build_game_pages():
                 f.write(out)
             GAME_PAGES[page] = gp.picture_name(g, colors, page)
             jobs.append((g, colors, GAME_PAGES[page]))
-            a, h = g['names']
-            TITLES[page] = f'{a} vs. {h} {week + " " if week else ""}Line, Total & Injuries | AlphaPoint Sports'
-            DESCRIPTIONS[page] = (f'{a} {"vs." if g["neutral"] else "at"} {h}, {g["kick"].strftime("%A, %B")} {g["kick"].day}: our line and total next to the market, '
+            (a, h), (kind, ours) = g['names'], gp.KIND.get(sport, ('Line, Total & Injuries', 'our line and total'))
+            TITLES[page] = f'{a} vs. {h} {week + " " if week else ""}{kind}{"" if week else g["kick"].strftime(", %b ") + str(g["kick"].day)} | AlphaPoint Sports'
+            DESCRIPTIONS[page] = (f'{a} {"vs." if g["neutral"] else "at"} {h}, {g["kick"].strftime("%A, %B")} {g["kick"].day}: {ours} next to the market, '
                                   'injuries, matchups and the news behind the gap. Research, not picks.')
             # Full details is a real link to the page (search engines follow it); a plain click still opens the pop-up
             new = _details_link(cards[g['gid']], page)
