@@ -1,0 +1,65 @@
+{
+ "n": 5872,
+ "rows": {
+  "current": {
+   "miss": 13.034,
+   "early": 13.168,
+   "late": 12.921,
+   "gain": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "to_close": 3.24,
+   "share": 0.142,
+   "share_se": 0.074,
+   "pass": false
+  },
+  "recal": {
+   "miss": 13.005,
+   "early": 13.141,
+   "late": 12.889,
+   "gain": 0.029,
+   "lo": 0.001,
+   "hi": 0.058,
+   "to_close": 3.29,
+   "share": 0.162,
+   "share_se": 0.075,
+   "pass": true
+  },
+  "stats": {
+   "miss": 12.946,
+   "early": 13.08,
+   "late": 12.832,
+   "gain": 0.088,
+   "lo": 0.018,
+   "hi": 0.157,
+   "to_close": 3.09,
+   "share": 0.255,
+   "share_se": 0.077,
+   "pass": true
+  },
+  "close": {
+   "miss": 12.6,
+   "early": 12.645,
+   "late": 12.562,
+   "gain": 0.434,
+   "lo": 0.333,
+   "hi": 0.538,
+   "to_close": 0.0,
+   "share": 1.156,
+   "share_se": 0.112,
+   "pass": false
+  }
+ },
+ "weights": {
+  "recal": {
+   "ours": 5.82
+  },
+  "stats": {
+   "ours": 3.09,
+   "ppa": 2.03,
+   "sr": 0.54,
+   "plays": 2.28,
+   "pshare": 0.01
+  }
+ }
+}
