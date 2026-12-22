@@ -1,6 +1,6 @@
 {
  "sport": "cbb",
- "generated": "2026-12-22T18:18:28-05:00",
+ "generated": "2026-12-22T18:33:08-05:00",
  "teams": {
   "Dayton": {
    "checked": "2026-12-22T18:18:28-05:00",
@@ -118,8 +118,17 @@
    "checked": "2026-12-12T15:19:56-05:00"
   },
   "Creighton": {
-   "watch": [],
-   "checked": "2026-12-22T16:46:30-05:00"
+   "watch": [
+    {
+     "direction": "too_high",
+     "since": "2026-12-20",
+     "text": "Guard BJ Davis (ankle and back) is a game-time decision at Xavier after missing the Villanova win, so Creighton may be weaker than its rating.",
+     "source": "White and Blue Review",
+     "url": "https://whiteandbluereview.com/pregame-primer-creighton-hits-the-road-looking-for-a-2-0-start-to-big-east-play-takes-on-xavier-tonight",
+     "date": "2026-12-22"
+    }
+   ],
+   "checked": "2026-12-22T18:33:08-05:00"
   },
   "Temple": {
    "checked": "2026-12-01T16:50:00-05:00",
@@ -337,8 +346,16 @@
    "watch": []
   },
   "Oklahoma": {
-   "checked": "2026-12-22T16:46:30-05:00",
+   "checked": "2026-12-22T18:33:08-05:00",
    "watch": [
+    {
+     "direction": "too_high",
+     "since": "2026-12-21",
+     "text": "Guard Xzayvier Brown (turf toe) is questionable for SMU after missing the Jackson State win and having almost no practice reps since before Thanksgiving.",
+     "source": "Covers",
+     "url": "https://covers.com/ncaab/top-picks-dec-22-2026",
+     "date": "2026-12-22"
+    },
     {
      "direction": "too_high",
      "since": "2026-11-16",
@@ -594,7 +611,7 @@
   },
   "SMU": {
    "watch": [],
-   "checked": "2026-12-22T16:46:30-05:00"
+   "checked": "2026-12-22T18:33:08-05:00"
   },
   "Saint Louis": {
    "checked": "2026-12-11T20:20:46-05:00",
@@ -650,8 +667,17 @@
    "checked": "2026-12-21T23:20:53-05:00"
   },
   "Xavier": {
-   "checked": "2026-12-22T16:46:30-05:00",
-   "watch": []
+   "checked": "2026-12-22T18:33:08-05:00",
+   "watch": [
+    {
+     "direction": "too_high",
+     "since": "2026-12-22",
+     "text": "Forward Harrison Aligbe is out with an undisclosed injury, so Xavier may be weaker than its rating.",
+     "source": "White and Blue Review",
+     "url": "https://whiteandbluereview.com/pregame-primer-creighton-hits-the-road-looking-for-a-2-0-start-to-big-east-play-takes-on-xavier-tonight",
+     "date": "2026-12-22"
+    }
+   ]
   },
   "George Mason": {
    "watch": [],
@@ -4874,10 +4900,10 @@
    }
   },
   "401920574": {
-   "checked": "2026-12-22T16:46:30-05:00",
+   "checked": "2026-12-22T18:33:08-05:00",
    "verdict": "unexplained",
    "why": "We found no news that explains the market's higher number on Xavier. The market has rated Xavier above us for weeks.",
-   "story": "Creighton guard BJ Davis sat out the Villanova win, and we found no report on his status for Tuesday. Xavier lost 75-53 at Marquette on Saturday, but the market has rated the Musketeers higher than we have in each of their last six games, so this is not new this week.",
+   "story": "Creighton guard BJ Davis (ankle and back) sat out the Villanova win and is a game-time decision at Xavier; one outlet lists him as out. Xavier's Harrison Aligbe is also reported out. Xavier lost 75-53 at Marquette on Saturday, but the market has rated the Musketeers higher than we have in each of their last six games, so this is not new this week.",
    "basis": "unclear",
    "numbers": {
     "gap_left": 4.1
@@ -4899,14 +4925,32 @@
    ],
    "swings": {
     "Creighton": "Our Creighton rating rose 0.6 points after the 86-77 win over Villanova; guard BJ Davis did not play, and we found no word on his status."
+   },
+   "update": {
+    "text": "Pre-game check: BJ Davis is a game-time decision (one report says out); Xavier's Harrison Aligbe is out.",
+    "at": "2026-12-22T18:33:08-05:00"
    }
   },
   "401906813": {
-   "checked": "2026-12-21T16:50:17-05:00",
-   "story": "Oklahoma guard Xzayvier Brown has battled turf toe and, per coach Porter Moser, has had almost no practice reps since before Thanksgiving; he sat out the win over Jackson State. We found no update on his status for SMU.",
+   "checked": "2026-12-22T18:33:08-05:00",
+   "story": "Oklahoma guard Xzayvier Brown has battled turf toe and has had almost no practice reps since before Thanksgiving; he sat out the win over Jackson State and is listed as questionable for SMU. We found no confirmed final status.",
    "basis": "reported",
    "swings": {
     "Oklahoma": "Oklahoma's market line moved on star guard Xzayvier Brown's turf toe injury; he missed the Jackson State win and we found no update since."
+   },
+   "update": {
+    "text": "Pre-game check: Brown is listed questionable; no official update yet.",
+    "at": "2026-12-22T18:33:08-05:00"
+   },
+   "sources": [
+    {
+     "source": "Covers",
+     "url": "https://covers.com/ncaab/top-picks-dec-22-2026",
+     "date": "2026-12-22"
+    }
+   ],
+   "total": {
+    "why": "Our total is well above the market's, and Oklahoma's top guard Xzayvier Brown is questionable, so less scoring than we project is likely."
    }
   },
   "401918082": {

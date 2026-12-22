@@ -1,6 +1,6 @@
 {
  "sport": "cfb",
- "generated": "2026-12-22T18:18:28-05:00",
+ "generated": "2026-12-22T18:33:08-05:00",
  "teams": {
   "San José State": {
    "checked": "2026-11-26T09:42:42-05:00",
@@ -244,8 +244,17 @@
    ]
   },
   "Washington": {
-   "checked": "2026-12-20T09:32:12-05:00",
-   "watch": []
+   "checked": "2026-12-22T18:33:08-05:00",
+   "watch": [
+    {
+     "direction": "too_high",
+     "since": "2026-12-22",
+     "text": "Linebacker Jacob Manu and defensive tackle Derek Colman-Brusa are out for the bowl, and running back Quaid Carr is hurt, so Washington is weaker than its results.",
+     "source": "Athlon Sports final injury report",
+     "url": "https://athlonsports.com/college-football/final-injury-report-for-arizona-state-washington-independence-bowl-will-cutter-boley-omarion-miller-play",
+     "date": "2026-12-22"
+    }
+   ]
   },
   "San Diego State": {
    "checked": "2026-12-19T09:33:51-05:00",
@@ -1109,15 +1118,15 @@
    ]
   },
   "Arizona State": {
-   "checked": "2026-12-20T09:32:12-05:00",
+   "checked": "2026-12-22T18:33:08-05:00",
    "watch": [
     {
      "direction": "too_high",
      "since": "2026-12-19",
-     "text": "Receiver Omarion Miller is out for the bowl and offensive coordinator Marcus Arroyo has left, so Arizona State is weaker than its results.",
-     "source": "Sports Betting Dime bowl tracker",
-     "url": "https://www.sportsbettingdime.com/news/college-football/2026-bowl-opt-out-tracker-players-injuries/",
-     "date": "2026-12-19"
+     "text": "Receivers Reed Harris (NFL draft) and Omarion Miller are out for the bowl and offensive coordinator Marcus Arroyo has left, so Arizona State is weaker than its results.",
+     "source": "Athlon Sports final injury report",
+     "url": "https://athlonsports.com/college-football/final-injury-report-for-arizona-state-washington-independence-bowl-will-cutter-boley-omarion-miller-play",
+     "date": "2026-12-22"
     }
    ]
   },
@@ -3672,10 +3681,15 @@
    }
   },
   "401874411": {
-   "checked": "2026-12-20T09:32:12-05:00",
-   "story": "Arizona State receiver Omarion Miller is out and offensive coordinator Marcus Arroyo has left, which hurts Arizona State. Washington is missing running backs Quaid Carr and Julian McMahan, and Jedd Fisch does not expect opt-outs. Quarterback Demond Williams is returning next season.",
+   "checked": "2026-12-22T18:33:08-05:00",
+   "story": "Arizona State is without receivers Reed Harris (NFL draft) and Omarion Miller, and offensive coordinator Marcus Arroyo has left. Washington is missing linebacker Jacob Manu, lineman Derek Colman-Brusa and running back Quaid Carr, and coach Jedd Fisch does not expect opt-outs. Quarterback Demond Williams is playing.",
    "basis": "reported",
    "sources": [
+    {
+     "source": "Athlon Sports final injury report",
+     "url": "https://athlonsports.com/college-football/final-injury-report-for-arizona-state-washington-independence-bowl-will-cutter-boley-omarion-miller-play",
+     "date": "2026-12-22"
+    },
     {
      "source": "Sports Betting Dime bowl tracker",
      "url": "https://www.sportsbettingdime.com/news/college-football/2026-bowl-opt-out-tracker-players-injuries/",
@@ -3686,7 +3700,11 @@
      "url": "https://arizonasports.com/ncaa/arizona-state/asu-football/independence-bowl-jake-fette-demond-williams-washington",
      "date": "2026-12-17"
     }
-   ]
+   ],
+   "update": {
+    "text": "Pre-game check: Arizona State's Reed Harris is also out; Washington's Jacob Manu and Derek Colman-Brusa are out.",
+    "at": "2026-12-22T18:33:08-05:00"
+   }
   },
   "401874415": {
    "checked": "2026-12-20T09:32:12-05:00",
