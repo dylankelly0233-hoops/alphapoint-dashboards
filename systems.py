@@ -315,7 +315,7 @@ NBA_COLD_SEASON = 0.3484        # average of the four season 3P% numbers: the bo
 CUT_TRACK = {
     'nfl_double': ("Our line is 2+ points off the opener and the better success rate is on the same side", '55% of 859 vs the opener; 52% of 865 vs the close'),
     'nfl_total_gap': ('Our total is 3+ points off the opening total', '55% of 1,017 vs the opening total; 49% of 1,049 vs the closing total'),
-    'nba_cold_season': ("Over when both teams' games have been cold from three all season", '56% of 986 vs the closing total'),
+    'nba_cold_season': ("Over when both teams' games have been cold from three all season", '56% of 1,115 vs the closing total; 50% of 205 from 2023-24 to 2025-26'),
 }
 
 
@@ -369,7 +369,7 @@ CFB_LAG_SLOPE, CFB_LAG_GAP = 118.386, 9.12      # points of margin per 1.00 of s
 NBA_COLD = 0.3417                               # bottom quarter of last-5-game combined 3P%, before 2022-09
 NEW_TRACK = {
     'cfb_lag': ('Margins trail what its success rates imply (back)', '56% of 577 vs the opener; 54% of 1,131 vs the close'),
-    'nba_cold_over': ("Over when both teams' last 5 games were cold from three", '57% of 294 vs the closing total'),
+    'nba_cold_over': ("Over when both teams' last 5 games were cold from three", '56% of 395 vs the closing total'),
 }
 
 

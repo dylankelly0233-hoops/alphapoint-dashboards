@@ -959,9 +959,9 @@ STRATEGY_GUIDE = [   # (key, sports, what it does, why it can work) -- plain Eng
     ('nba_cold_over', 'NBA (tracking only)',
      'The over when threes have been missing in both teams\' last five games: 34.2% or lower, counting both sides\' '
      'shots. Both teams need 10+ games; regular season only.',
-     'Three-point shooting swings a lot from week to week, and a cold stretch can pull the total down too far. It won 57% '
-     'of 294 against the closing total, in both halves, but that is short of 300 games and within luck for a round of '
-     '106 ideas.'),
+     'Three-point shooting swings a lot from week to week, and a cold stretch can pull the total down too far. It won 56% '
+     'of 395 against the closing total, including 54% of 98 games it had never been tested on, but that is still within luck '
+     'for a round of 106 ideas.'),
     ('mlb_aces_under', 'MLB (tracking only, starts with the 2027 season)',
      'The under when both probable starters have a FIP of 3.50 or lower this season (5+ starts) but the total is still '
      '8.5 or more.',
@@ -984,8 +984,8 @@ STRATEGY_GUIDE = [   # (key, sports, what it does, why it can work) -- plain Eng
      'The over when threes have been missing all season in both teams\' games: 34.8% or lower, counting their own shots and '
      'their opponents\'. Both teams need 10+ games; regular season only.',
      'Three-point shooting has a lot of luck in it, so a cold start tends to even out, and totals can be slow to adjust. It '
-     'won 56% of 986 against the closing total. But it went 38 of 79 last season, and we have no totals for the two seasons '
-     'before that, so it has to prove itself on new games.'),
+     'won 56% of 1,115 against the closing total since 2019-20. But almost all of that came by 2022-23: over the three seasons '
+     'after that it won 103 of 205, a coin flip, so the market may have caught on. It has to prove itself on new games.'),
     ('nfl_off_sr', 'NFL (tracking only)',
      'Backs the team whose offense has the better success rate this season (how often a play gains enough: 40% of '
      'the yards needed on first down, 60% on second, all of it on third or fourth), from week 4 on. It tags most games.',
@@ -1056,10 +1056,10 @@ def strategy_record(key, sysr, sport=None):
             'cbb_b2b_fade': '55% of 559 against the opener, 52% of 1,710 against the close (has not passed)',
             'cbb_tov_carry': '54% of 1,090 against the opener, 52% of 4,746 against the close (has not passed)',
             'cfb_lag': '56% of 577 against the opener, 54% of 1,131 against the close (has not passed)',
-            'nba_cold_over': '57% of 294 against the closing total (has not passed: under 300 games)',
+            'nba_cold_over': '56% of 395 against the closing total (has not passed)',
             'nfl_double': '55% of 859 against the opener, 52% of 865 against the close',
             'nfl_total_gap': '55% of 1,017 against the opening total, 49% of 1,049 against the closing total',
-            'nba_cold_season': '56% of 986 against the closing total, 2019-20 to this season (no totals for 2023-24 and 2024-25)',
+            'nba_cold_season': '56% of 1,115 against the closing total since 2019-20, but 50% of 205 from 2023-24 to 2025-26 (has not passed)',
             'nfl_off_sr': '53% of 4,030 against the opener, 52% of 4,227 against the close (has not passed)',
             'mlb_aces_under': '+20% per bet over 194 games against the closing total, 2019-26 (has not passed: under 300 games)',
             'nfl_def_fade': '54% of 1,061 against the close, 53% of 1,004 against the opener (retired)'}.get(key, '')
@@ -1106,7 +1106,7 @@ def strategy_cards(sport=None):
         if key in ('nfl_double', 'nfl_total_gap'):
             return False, 'It only works at the opening number, and it has no live record yet. It has to hold up on new games first.'
         if key == 'nba_cold_season':
-            return False, 'It was weak last season and two seasons of totals are missing, so it has to hold up on new games first.'
+            return False, 'It has been a coin flip over the last three full seasons, so it has to hold up on new games first.'
         if key in ('cfb_los', 'cbb_b2b_fade', 'cbb_tov_carry', 'cfb_lag', 'nba_cold_over'):
             return False, 'Its record is within luck for how many ideas we tested.'
         if key == 'priced':
