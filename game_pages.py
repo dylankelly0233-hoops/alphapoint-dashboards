@@ -6,7 +6,7 @@ game_pages.py: a page of its own for every game (Dylan, 2026-12-22), so a search
 build_site.main() calls build() once the league pages are finished. Each page is the game's own card and Full details from
 the league page, laid out as a page, so the two can never disagree. The look and the scripts are shared files (theme.css,
 theme.js), which keeps each page small. After kickoff the last page stays up for KEEP_DAYS with a note saying so.
-Each page has its own link-preview picture (game_art.py: matchup, day and time only, nothing that can go stale), drawn with the Chrome
+Each page has its own link-preview picture (matchup, day and time only: nothing in it can go stale), drawn with the Chrome
 that GitHub's build machines already have. No Chrome = the sport's own picture. Other sports: add them to SPORTS.
 """
 import hashlib
@@ -21,7 +21,6 @@ from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timedelta
 
 import dashboard_theme as theme
-import game_art
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 SPORTS = ('nfl',)
@@ -81,7 +80,7 @@ def page_html(g, card, tag, colors, badges, others, files, extra, when):
     body = body[body.index('<div class="gteams">'):]              # the title and the numbers are in the band above
     top = re.sub(r'<dialog class="tmodal gmodal".*?</dialog>', '', card, flags=re.S)
     top = re.sub(r'<(a|button)\b[^>]*class="gpop"[^>]*>.*?</\1>', f'<a class="gpop" href="{g["league"]}.html">All {g["league"].upper()} games</a>', top, flags=re.S)
-    for cls, (bg, ink, _) in zip(g['cls'], colors):
+    for cls, (bg, ink) in zip(g['cls'], colors):
         top = re.sub(rf'<div class="side"(?: style="[^"]*")?>(?=<span class="logo md[^"]* {re.escape(cls or "-")}")',
                      f'<div class="side" style="--band2:{bg};--tink:{ink}">', top, count=1)
     inner = (f'<article class="card gp fx" data-sport="{g["league"]}" {tag}><div class="gphero"><div class="lead"><p class="d">{when}</p>{top}</div></div>'
@@ -98,6 +97,13 @@ def page_html(g, card, tag, colors, badges, others, files, extra, when):
 
 
 # ---- link-preview pictures -------------------------------------------------------------------------------------------
+PIC_CSS = '''*{box-sizing:border-box;margin:0}body{width:1200px;height:630px;background:#0b1a2e;color:#fff;font-family:Barlow;border-bottom:14px solid #1d6ff2;padding:44px 60px;overflow:hidden}
+.b{display:flex;align-items:center;gap:18px;font:700 44px "Barlow Condensed"}.b img{width:70px;border-radius:16px;border:3px solid #2a4266}.b i{font-style:normal;color:#4b8dff}
+.t{margin-left:auto;background:#1d6ff2;border-radius:8px;padding:6px 18px;font:700 32px "Barlow Condensed"}
+.m{display:flex;gap:6px;margin:34px 0 30px}.m div{flex:1;height:240px;display:flex;align-items:center;justify-content:center;padding:0 24px;text-align:center;font:700 92px/1 "Barlow Condensed"}
+h2{font:700 46px/1.2 "Barlow Condensed"}p{font-size:32px;margin-top:6px;color:#c5d0de}'''
+
+
 def chrome():
     for c in (os.environ.get('CHROME_BIN'), 'google-chrome', 'google-chrome-stable', 'chromium', 'chromium-browser'):
         if c and shutil.which(c):
@@ -107,8 +113,15 @@ def chrome():
 
 def picture(g, colors, out, exe):
     root = 'file:///' + HERE.replace('\\', '/').lstrip('/')
+    faces = ''.join(f'@font-face{{font-family:"{n}";font-weight:{w};src:url({root}/brand/fonts/{f}-{w}.woff2)}}'
+                    for n, f, w in (('Barlow', 'Barlow', 400), ('Barlow Condensed', 'BarlowCondensed', 700)))
+    e, size = html.escape, 92 if max(map(len, g['names'])) <= 11 else 70
     label = ' · '.join(x for x in (g['league'].upper(), when_label(g)[0]) if x)
-    s = game_art.page(g['names'], g['abbr'], colors, g['neutral'], label, g['kick'], root)
+    k = g['kick']
+    day = f'{k:%A, %B} {k.day}, {k.strftime("%I:%M %p").lstrip("0")} ET'
+    s = (f'<meta charset="utf-8"><style>{faces}{PIC_CSS}</style><div class="b"><img src="{root}/brand/icon-180.png"><span>ALPHA<i>POINT</i> SPORTS</span><span class="t">{label}</span></div>'
+         '<div class="m">' + ''.join(f'<div style="background:{bg};color:{ink};font-size:{size}px">{e(n)}</div>' for n, (bg, ink) in zip(g['names'], colors))
+         + f'</div><h2>{day}</h2><p>Our line next to the market, and the news behind the gap</p>')
     with tempfile.TemporaryDirectory(ignore_cleanup_errors=True) as tmp:
         src = os.path.join(tmp, 'c.html')
         with open(src, 'w', encoding='utf-8') as f:
@@ -144,8 +157,7 @@ def pictures(jobs, site, last):
 
 
 def picture_name(g, colors, page):
-    with open(game_art.__file__, encoding='utf-8') as f:          # a new design draws every picture again
-        key = json.dumps([g['names'], g['abbr'], g['kick'].isoformat(), g['neutral'], colors, f.read()])
+    key = json.dumps([g['names'], g['kick'].isoformat(), colors, PIC_CSS])
     return f'og-{page[:-5]}-{hashlib.sha1(key.encode()).hexdigest()[:6]}.png'
 
 
