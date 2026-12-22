@@ -1,6 +1,6 @@
 {
  "sport": "nhl",
- "generated": "2026-12-22T17:35:00-05:00",
+ "generated": "2026-12-22T17:55:01-05:00",
  "teams": {
   "NSH": {
    "checked": "2026-12-22T15:22:26-05:00",
@@ -121,7 +121,7 @@
    "injuries": "Jets forwards Nick Bjugstad and defenseman Dylan DeMelo are out; Kyle Connor, defenseman Elias Salomonsson and goalie Nico Daws are day-to-day."
   },
   "ANA": {
-   "checked": "2026-12-22T15:22:26-05:00",
+   "checked": "2026-12-22T17:55:01-05:00",
    "tonight": {
     "gid": "20261222_VGK_ANA",
     "text": "Ville Husso is confirmed in goal. Ducks forwards Troy Terry, Jeff Malott and Tim Washe are out; center Ryan Poehling is day-to-day.",
@@ -177,10 +177,10 @@
    "injuries": "Mackenzie Blackwood, Logan O'Connor, Josh Manson and Gavin Brindley are out. Nathan MacKinnon (lower body) has missed 15 games and could be back."
   },
   "NYI": {
-   "checked": "2026-12-22T15:22:26-05:00",
+   "checked": "2026-12-22T17:55:01-05:00",
    "tonight": {
     "gid": "20261222_BOS_NYI",
-    "text": "Semyon Varlamov is confirmed in goal. Islanders center Bo Horvat, forwards Mitchell Chaffee and Anthony Duclair and defensemen Ryan Pulock and Alexander Romanov are out; Kyle Palmieri is out for the season. Goalie Ilya Sorokin is day-to-day.",
+    "text": "Semyon Varlamov is confirmed in goal with Ilya Sorokin out. Islanders center Bo Horvat, forwards Mitchell Chaffee and Anthony Duclair and defensemen Ryan Pulock and Alexander Romanov are also out.",
     "source": "Daily Faceoff starting goalies",
     "url": "https://www.dailyfaceoff.com/starting-goalies",
     "date": "2026-12-22"
@@ -188,7 +188,7 @@
    "watch": [],
    "goalie": "Semyon Varlamov",
    "goalie_status": "confirmed",
-   "injuries": "Islanders center Bo Horvat, forwards Mitchell Chaffee and Anthony Duclair and defensemen Ryan Pulock and Alexander Romanov are out; Kyle Palmieri is out for the season. Goalie Ilya Sorokin is day-to-day."
+   "injuries": "Islanders goalie Ilya Sorokin, center Bo Horvat, forwards Mitchell Chaffee and Anthony Duclair and defensemen Ryan Pulock and Alexander Romanov are out; Kyle Palmieri is out for the season."
   },
   "CBJ": {
    "checked": "2026-12-22T15:22:26-05:00",
@@ -295,18 +295,18 @@
    }
   },
   "BOS": {
-   "checked": "2026-12-22T15:22:26-05:00",
+   "checked": "2026-12-22T17:55:01-05:00",
    "tonight": {
     "gid": "20261222_BOS_NYI",
-    "text": "Michael DiPietro is expected in goal. Bruins defensemen Hampus Lindholm and Nikita Zadorov and center Elias Lindholm (wrist) are out; defenseman Will Borgen is day-to-day.",
+    "text": "Jeremy Swayman is confirmed in goal. Bruins defensemen Hampus Lindholm and Nikita Zadorov and center Elias Lindholm are out; defenseman Will Borgen is out.",
     "source": "Daily Faceoff starting goalies",
     "url": "https://www.dailyfaceoff.com/starting-goalies",
     "date": "2026-12-22"
    },
    "watch": [],
-   "goalie": "Michael DiPietro",
-   "goalie_status": "expected",
-   "injuries": "Bruins defensemen Hampus Lindholm and Nikita Zadorov and center Elias Lindholm (wrist) are out; defenseman Will Borgen is day-to-day."
+   "goalie": "Jeremy Swayman",
+   "goalie_status": "confirmed",
+   "injuries": "Bruins defensemen Hampus Lindholm and Nikita Zadorov and center Elias Lindholm are out; defenseman Will Borgen is out."
   },
   "CAR": {
    "checked": "2026-12-21T16:22:47-05:00",
@@ -417,7 +417,7 @@
    }
   },
   "VGK": {
-   "checked": "2026-12-22T15:22:26-05:00",
+   "checked": "2026-12-22T17:55:01-05:00",
    "tonight": {
     "gid": "20261222_VGK_ANA",
     "text": "Carter Hart is expected in goal. Golden Knights center Brett Howden is out; forward Victor Olofsson is day-to-day.",
@@ -1321,6 +1321,66 @@
     "text": "Vasilevskiy confirmed to return after missing two games.",
     "at": "2026-12-22T17:35:00-05:00"
    }
+  },
+  "20261222_BOS_NYI": {
+   "checked": "2026-12-22T17:55:01-05:00",
+   "verdict": "partly",
+   "why": "Islanders starter Ilya Sorokin is out, so backup Semyon Varlamov starts; Bruins goalie Jeremy Swayman is confirmed. Part of the difference is still unexplained.",
+   "story": "Islanders starter Ilya Sorokin is out, so Semyon Varlamov is in goal, which hurts New York. Boston is confirmed to start Jeremy Swayman and is without three defensemen and center Elias Lindholm. The Islanders are also missing center Bo Horvat and three other skaters.",
+   "basis": "reported",
+   "numbers": {
+    "gap_left": 0.2
+   },
+   "sources": [
+    {
+     "source": "Daily Faceoff starting goalies",
+     "url": "https://www.dailyfaceoff.com/starting-goalies",
+     "date": "2026-12-22"
+    },
+    {
+     "source": "ESPN NHL injuries",
+     "url": "https://www.espn.com/nhl/injuries",
+     "date": "2026-12-22"
+    }
+   ],
+   "reasons": [
+    {
+     "text": "Sorokin is out (ESPN), so Varlamov starts for the Islanders; Swayman is confirmed for Boston.",
+     "source": "Daily Faceoff starting goalies",
+     "url": "https://www.dailyfaceoff.com/starting-goalies",
+     "date": "2026-12-22"
+    }
+   ]
+  },
+  "20261222_VGK_ANA": {
+   "checked": "2026-12-22T17:55:01-05:00",
+   "verdict": "unexplained",
+   "why": "We found no news that explains the difference. Vegas's Carter Hart is unconfirmed after the Golden Knights played last night.",
+   "story": "Vegas played last night and Carter Hart's start in goal is not yet confirmed. Anaheim confirmed Ville Husso and is missing Troy Terry and two other forwards, while Vegas lacks center Brett Howden and has Victor Olofsson day-to-day.",
+   "basis": "reported",
+   "numbers": {
+    "gap_left": 0.3
+   },
+   "sources": [
+    {
+     "source": "Daily Faceoff starting goalies",
+     "url": "https://www.dailyfaceoff.com/starting-goalies",
+     "date": "2026-12-22"
+    },
+    {
+     "source": "ESPN NHL injuries",
+     "url": "https://www.espn.com/nhl/injuries",
+     "date": "2026-12-22"
+    }
+   ],
+   "reasons": [
+    {
+     "text": "Hart is unconfirmed for Vegas; Husso is confirmed for Anaheim.",
+     "source": "Daily Faceoff starting goalies",
+     "url": "https://www.dailyfaceoff.com/starting-goalies",
+     "date": "2026-12-22"
+    }
+   ]
   }
  }
 }

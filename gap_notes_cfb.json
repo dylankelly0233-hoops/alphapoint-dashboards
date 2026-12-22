@@ -1,6 +1,6 @@
 {
  "sport": "cfb",
- "generated": "2026-12-22T16:36:05-05:00",
+ "generated": "2026-12-22T17:55:01-05:00",
  "teams": {
   "San José State": {
    "checked": "2026-11-26T09:42:42-05:00",
@@ -995,23 +995,15 @@
    ]
   },
   "Clemson": {
-   "checked": "2026-11-26T09:41:56-05:00",
+   "checked": "2026-12-22T17:55:01-05:00",
    "watch": [
     {
      "direction": "too_high",
-     "since": "2026-11-15",
-     "text": "QB Tait Reynolds is out for the season and backup Christopher Vizzina (concussion) 'definitely will not be back'; third-stringer Trent Pearman starts vs South Carolina.",
-     "source": "Heavy",
-     "url": "https://heavy.com/sports/college-football/clemson-tigers/dabo-swinney-drops-sobering-injury-update-ahead-of-south-carolina-showdown/",
-     "date": "2026-11-23"
-    },
-    {
-     "direction": "too_low",
-     "since": "2026-11-21",
-     "text": "Swinney expects LB Jeremiah Alexander back after missing Duke and hopes WR Tyler Brown and CB Elliot Washington II (upper body, didn't dress at Duke) return for South Carolina.",
-     "source": "Heavy",
-     "url": "https://heavy.com/sports/college-football/clemson-tigers/dabo-swinney-drops-sobering-injury-update-ahead-of-south-carolina-showdown/",
-     "date": "2026-11-23"
+     "since": "2026-12-15",
+     "text": "Cornerback Ashton Hampton and defensive end Will Heldt are opting out of the Pop-Tarts Bowl for the NFL draft, per Dabo Swinney.",
+     "source": "Fox Carolina",
+     "url": "https://www.foxcarolina.com/2026/12/15/clemson-coach-dabo-swinney-gives-roster-update-pop-tarts-bowl/",
+     "date": "2026-12-15"
     }
    ]
   },
@@ -1567,8 +1559,17 @@
    "watch": []
   },
   "Oklahoma State": {
-   "checked": "2026-11-26T09:41:56-05:00",
-   "watch": []
+   "checked": "2026-12-22T17:55:01-05:00",
+   "watch": [
+    {
+     "direction": "too_high",
+     "since": "2026-12-13",
+     "text": "Quarterback Drew Mestemaker, who led the Big 12 with 3,926 passing yards, is skipping the Pop-Tarts Bowl for the NFL draft; freshman Brodie Vehrs is expected to start.",
+     "source": "EssentiallySports",
+     "url": "https://www.essentiallysports.com/ncaa-college-football-news-football-team-loses-qb-to-nfl-draft-ahead-of-bowl-game/",
+     "date": "2026-12-13"
+    }
+   ]
   },
   "Kansas": {
    "checked": "2026-11-26T09:41:56-05:00",
@@ -3992,6 +3993,53 @@
    ],
    "total": {
     "why": "Three South Carolina defensive starters are skipping the bowl, and our total is built on games they played. That points to more scoring than we project."
+   }
+  },
+  "401874425": {
+   "checked": "2026-12-22T17:55:01-05:00",
+   "verdict": "explained",
+   "why": "Oklahoma State quarterback Drew Mestemaker is skipping the bowl for the NFL draft, and Clemson is also missing two defensive starters.",
+   "story": "Oklahoma State star quarterback Drew Mestemaker is skipping the bowl to prepare for the NFL draft, so freshman Brodie Vehrs is expected to start, which hurts the Cowboys. Clemson is without cornerback Ashton Hampton and edge rusher Will Heldt, who are also opting out. Both teams last played Nov. 28.",
+   "basis": "team",
+   "update": {
+    "text": "Mestemaker confirmed he will not play in the Pop-Tarts Bowl.",
+    "at": "2026-12-22T17:55:01-05:00"
+   },
+   "numbers": {
+    "gap_left": 2.0
+   },
+   "sources": [
+    {
+     "source": "EssentiallySports",
+     "url": "https://www.essentiallysports.com/ncaa-college-football-news-football-team-loses-qb-to-nfl-draft-ahead-of-bowl-game/",
+     "date": "2026-12-13"
+    },
+    {
+     "source": "Fox Carolina",
+     "url": "https://www.foxcarolina.com/2026/12/15/clemson-coach-dabo-swinney-gives-roster-update-pop-tarts-bowl/",
+     "date": "2026-12-15"
+    }
+   ],
+   "reasons": [
+    {
+     "text": "Mestemaker said he will not play and Brodie Vehrs will start.",
+     "source": "EssentiallySports",
+     "url": "https://www.essentiallysports.com/ncaa-college-football-news-football-team-loses-qb-to-nfl-draft-ahead-of-bowl-game/",
+     "date": "2026-12-13"
+    },
+    {
+     "text": "Clemson's Hampton and Heldt are opting out for the draft.",
+     "source": "Fox Carolina",
+     "url": "https://www.foxcarolina.com/2026/12/15/clemson-coach-dabo-swinney-gives-roster-update-pop-tarts-bowl/",
+     "date": "2026-12-15"
+    }
+   ],
+   "swings": {
+    "Oklahoma State": "The market now prices the Cowboys without quarterback Drew Mestemaker, who is skipping the bowl for the draft.",
+    "Clemson": "Clemson's gap moved because Oklahoma State lost Mestemaker; the Tigers are also without two defensive starters."
+   },
+   "total": {
+    "why": "Our total is built on games with Oklahoma State's Drew Mestemaker, who led the Big 12 in passing and is sitting out, so it likely runs high; Clemson's two defensive opt-outs pull the other way."
    }
   }
  }
