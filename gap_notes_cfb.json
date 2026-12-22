@@ -1,6 +1,6 @@
 {
  "sport": "cfb",
- "generated": "2026-12-22T09:32:21-05:00",
+ "generated": "2026-12-22T09:38:13-05:00",
  "teams": {
   "San José State": {
    "checked": "2026-11-26T09:42:42-05:00",
@@ -741,7 +741,7 @@
    ]
   },
   "New Mexico": {
-   "checked": "2026-12-19T09:33:51-05:00",
+   "checked": "2026-12-22T09:38:13-05:00",
    "watch": [
     {
      "direction": "too_high",
@@ -762,7 +762,7 @@
    ]
   },
   "Air Force": {
-   "checked": "2026-12-19T09:33:51-05:00",
+   "checked": "2026-12-22T09:38:13-05:00",
    "watch": [
     {
      "direction": "unclear",
@@ -809,7 +809,7 @@
    "watch": []
   },
   "UTSA": {
-   "checked": "2026-12-19T09:33:51-05:00",
+   "checked": "2026-12-22T09:38:13-05:00",
    "watch": [
     {
      "direction": "too_high",
@@ -1250,7 +1250,7 @@
    "watch": []
   },
   "Liberty": {
-   "checked": "2026-12-19T09:33:51-05:00",
+   "checked": "2026-12-22T09:38:13-05:00",
    "watch": [
     {
      "direction": "unclear",
@@ -3550,46 +3550,39 @@
    }
   },
   "401874413": {
-   "checked": "2026-12-19T09:33:51-05:00",
+   "checked": "2026-12-22T09:38:13-05:00",
    "verdict": "partly",
+   "why": "UTSA lost its head coach, offensive coordinator and a starting tackle, while Air Force is thin at quarterback. Part of the difference is still unexplained.",
+   "story": "UTSA is without coach Jeff Traylor, who left for Baylor, and offensive coordinator Rick Bowie, who took the Marshall job; Jess Loepp is interim coach. Left tackle A'Marion Breland is in the transfer portal and receivers David Amador II and DJ Allen are hurt. Air Force lost offensive coordinator Mike Thiessen to San Jose State and lists quarterbacks Liam Szarka and Kemper Hodges as injured.",
    "basis": "reported",
-   "why": "UTSA is playing under an interim coach and reportedly loses starting linemen to the transfer portal; Air Force's offensive coordinator is leaving. Part of the difference is still unexplained.",
-   "story": "UTSA coach Jeff Traylor left for Baylor, so defensive coordinator Jess Loepp is interim coach, and two starting linemen are reported headed to the portal, which hurts UTSA. UTSA quarterback Owen McCown is expected to play. Air Force offensive coordinator Mike Thiessen is leaving, and quarterback Kemper Hodges (foot) could return after missing the finale.",
    "numbers": {
-    "gap_left": 2.5
+    "gap_left": 3.0
    },
    "sources": [
     {
-     "source": "Sports Betting Dime bowl tracker",
-     "url": "https://www.sportsbettingdime.com/news/college-football/2026-bowl-opt-out-tracker-players-injuries/",
-     "date": "2026-12-19"
-    },
-    {
      "source": "Covers",
      "url": "https://www.covers.com/ncaaf/bowl-game-opt-out-tracker",
-     "date": "2026-12-16"
+     "date": "2026-12-22"
     }
    ],
    "reasons": [
     {
-     "text": "UTSA's head coach left for Baylor, and a defensive coordinator is interim coach; two starting offensive linemen are reported headed to the portal.",
+     "text": "UTSA coach Jeff Traylor was hired by Baylor and defensive coordinator Jess Loepp is interim coach; offensive coordinator Rick Bowie went to Marshall.",
      "source": "Covers",
      "url": "https://www.covers.com/ncaaf/bowl-game-opt-out-tracker",
-     "date": "2026-12-16"
+     "date": "2026-12-22"
     },
     {
-     "text": "Air Force offensive coordinator Mike Thiessen is leaving for San Jose State.",
+     "text": "Air Force offensive coordinator Mike Thiessen left for San Jose State, and quarterbacks Liam Szarka and Kemper Hodges are listed as injured.",
      "source": "Covers",
      "url": "https://www.covers.com/ncaaf/bowl-game-opt-out-tracker",
-     "date": "2026-12-16"
+     "date": "2026-12-22"
     }
    ],
    "swings": {
-    "UTSA": "UTSA's gap moved 7 points after its 39-38 win over North Texas; the market then moved toward Air Force on Dec. 15-16 as portal and coaching news came out (Covers, Dec. 16)."
-   },
-   "verified_numbers": [
-    "15-16"
-   ]
+    "UTSA": "UTSA lost coach Jeff Traylor to Baylor and left tackle A'Marion Breland to the portal since its last game (Covers, Dec. 22).",
+    "Air Force": "Nothing found beyond Air Force's coordinator change and quarterback injuries (Covers, Dec. 22)."
+   }
   },
   "401915245": {
    "checked": "2026-12-21T09:31:39-05:00",
@@ -3636,39 +3629,43 @@
    }
   },
   "401874414": {
-   "checked": "2026-12-19T09:33:51-05:00",
+   "checked": "2026-12-22T09:38:13-05:00",
    "verdict": "partly",
+   "why": "New Mexico has an interim coach, a new play-caller and injuries at running back and receiver. Part of the difference is still unexplained.",
+   "story": "New Mexico coach Jason Eck left for TCU, so Spence Nowinsky is interim coach and tight ends coach Zach Lujan calls the offense after Luke Schleusner left for Minnesota. Running back Scottre Humphrey and receivers Shawn Miller and Abraham Williams are out, but Luke Moga is the quarterback. Liberty running back Kam Davis (1,014 yards) has a chance to play after being hurt Dec. 4.",
    "basis": "reported",
-   "why": "New Mexico lost its head coach to TCU and its offensive coordinator to Minnesota, which could explain part of the difference.",
-   "story": "New Mexico head coach Jason Eck left for TCU, so Spence Nowinsky is interim coach, and offensive coordinator Luke Schleusner left for Minnesota, which hurts New Mexico. Quarterback Luke Moga should start with Toa Fa'avae headed to the portal. Liberty coach Jamey Chadwell hopes everyone plays, and no Liberty opt-outs are confirmed.",
    "numbers": {
-    "gap_left": 2.5
+    "gap_left": 3.0
    },
    "sources": [
     {
-     "source": "Yahoo Sports",
-     "url": "https://sports.yahoo.com/college-football/articles/2026-college-football-bowl-news-170047705.html",
-     "date": "2026-12-16"
+     "source": "Albuquerque Journal",
+     "url": "https://www.abqjournal.com/sports/everything-you-need-to-know-about-new-mexicos-frisco-bowl-matchup-against-liberty/3184371",
+     "date": "2026-12-19"
     },
     {
-     "source": "Liberty Athletics",
-     "url": "https://www.liberty.edu/news/2026/12/06/flames-selected-to-face-new-mexico-in-frisco-bowl-on-dec-23/",
-     "date": "2026-12-06"
+     "source": "Covers",
+     "url": "https://www.covers.com/ncaaf/bowl-game-opt-out-tracker",
+     "date": "2026-12-22"
     }
    ],
    "reasons": [
     {
-     "text": "New Mexico's head coach and offensive coordinator both left before the bowl; the defensive coordinator is interim coach.",
-     "source": "Yahoo Sports",
-     "url": "https://sports.yahoo.com/college-football/articles/2026-college-football-bowl-news-170047705.html",
-     "date": "2026-12-16"
+     "text": "New Mexico is led by interim coach Spence Nowinsky after Jason Eck left for TCU; Zach Lujan will call the offense.",
+     "source": "Albuquerque Journal",
+     "url": "https://www.abqjournal.com/sports/everything-you-need-to-know-about-new-mexicos-frisco-bowl-matchup-against-liberty/3184371",
+     "date": "2026-12-19"
+    },
+    {
+     "text": "Liberty running back Kam Davis, hurt in the Dec. 4 conference title game, has a chance to play.",
+     "source": "Albuquerque Journal",
+     "url": "https://www.abqjournal.com/sports/everything-you-need-to-know-about-new-mexicos-frisco-bowl-matchup-against-liberty/3184371",
+     "date": "2026-12-19"
     }
    ],
    "swings": {
-    "Liberty": "Liberty's gap against the market moved after its 20-17 loss to Jacksonville State in the title game; no new injury or lineup news explains it."
-   },
-   "total": {
-    "why": "New Mexico has an interim head coach, a new play-caller and a quarterback who may be leaving, and our total is built on games before those changes. That points to less scoring than we project."
+    "New Mexico": "Coach Jason Eck left for TCU and offensive coordinator Luke Schleusner for Minnesota since its last game (Albuquerque Journal, Dec. 19).",
+    "Liberty": "Nothing found beyond running back Kam Davis' injury; the swing is mostly a different bowl matchup (Albuquerque Journal, Dec. 19)."
    }
   },
   "401874411": {
