@@ -1,0 +1,199 @@
+{
+ "n": 4514,
+ "rows": {
+  "current": {
+   "miss": 10.905,
+   "early": 10.897,
+   "late": 10.912,
+   "gain": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "to_close": 2.58,
+   "share": 0.124,
+   "share_se": 0.06,
+   "pass": false
+  },
+  "recal": {
+   "miss": 10.754,
+   "early": 10.767,
+   "late": 10.744,
+   "gain": 0.15,
+   "lo": 0.088,
+   "hi": 0.213,
+   "to_close": 2.16,
+   "share": 0.215,
+   "share_se": 0.073,
+   "pass": true
+  },
+  "weather": {
+   "miss": 10.715,
+   "early": 10.75,
+   "late": 10.683,
+   "gain": 0.19,
+   "lo": 0.115,
+   "hi": 0.264,
+   "to_close": 2.25,
+   "share": 0.376,
+   "share_se": 0.067,
+   "pass": true
+  },
+  "qb": {
+   "miss": 10.717,
+   "early": 10.731,
+   "late": 10.704,
+   "gain": 0.188,
+   "lo": 0.12,
+   "hi": 0.257,
+   "to_close": 2.08,
+   "share": 0.309,
+   "share_se": 0.073,
+   "pass": true
+  },
+  "stats": {
+   "miss": 10.723,
+   "early": 10.71,
+   "late": 10.735,
+   "gain": 0.181,
+   "lo": 0.111,
+   "hi": 0.249,
+   "to_close": 2.05,
+   "share": 0.287,
+   "share_se": 0.074,
+   "pass": true
+  },
+  "all": {
+   "miss": 10.642,
+   "early": 10.658,
+   "late": 10.628,
+   "gain": 0.262,
+   "lo": 0.177,
+   "hi": 0.348,
+   "to_close": 2.07,
+   "share": 0.504,
+   "share_se": 0.068,
+   "pass": true
+  },
+  "chk_nowx": {
+   "miss": 10.693,
+   "early": 10.686,
+   "late": 10.7,
+   "gain": 0.211,
+   "lo": 0.137,
+   "hi": 0.284,
+   "to_close": 2.0,
+   "share": 0.363,
+   "share_se": 0.074,
+   "pass": true
+  },
+  "chk_fcst": {
+   "miss": 10.702,
+   "early": 10.691,
+   "late": 10.712,
+   "gain": 0.203,
+   "lo": 0.114,
+   "hi": 0.293,
+   "to_close": 2.19,
+   "share": 0.409,
+   "share_se": 0.065,
+   "pass": true
+  },
+  "nq_fcst": {
+   "miss": 10.733,
+   "early": 10.719,
+   "late": 10.746,
+   "gain": 0.172,
+   "lo": 0.086,
+   "hi": 0.258,
+   "to_close": 2.24,
+   "share": 0.352,
+   "share_se": 0.065,
+   "pass": true
+  },
+  "open": {
+   "miss": 10.628,
+   "early": 10.586,
+   "late": 10.665,
+   "gain": 0.291,
+   "lo": 0.198,
+   "hi": 0.383,
+   "to_close": 1.31,
+   "share": NaN,
+   "share_se": NaN,
+   "pass": false
+  },
+  "total_line": {
+   "miss": 10.47,
+   "early": 10.528,
+   "late": 10.417,
+   "gain": 0.435,
+   "lo": 0.35,
+   "hi": 0.522,
+   "to_close": 0.0,
+   "share": 1.089,
+   "share_se": 0.098,
+   "pass": false
+  }
+ },
+ "weights": {
+  "recal": {
+   "ours": 3.1
+  },
+  "weather": {
+   "ours": 2.99,
+   "indoor": 0.05,
+   "wind": -1.57,
+   "cold": -0.09
+  },
+  "qb": {
+   "ours": 2.96,
+   "backups": -1.18
+  },
+  "stats": {
+   "ours": 2.11,
+   "epa": 0.3,
+   "sr": 0.85,
+   "plays": 0.52,
+   "proe": 0.61
+  },
+  "all": {
+   "ours": 1.95,
+   "indoor": 0.09,
+   "wind": -1.54,
+   "cold": -0.09,
+   "backups": -1.02,
+   "epa": 0.51,
+   "sr": 0.54,
+   "plays": 0.5,
+   "proe": 0.56
+  },
+  "chk_nowx": {
+   "ours": 2.07,
+   "backups": -1.05,
+   "epa": 0.25,
+   "sr": 0.77,
+   "plays": 0.53,
+   "proe": 0.54
+  },
+  "chk_fcst": {
+   "ours": 1.95,
+   "indoor": 0.09,
+   "wind": -1.54,
+   "cold": -0.09,
+   "backups": -1.02,
+   "epa": 0.51,
+   "sr": 0.54,
+   "plays": 0.5,
+   "proe": 0.56
+  },
+  "nq_fcst": {
+   "ours": 1.98,
+   "indoor": 0.08,
+   "wind": -1.54,
+   "cold": -0.15,
+   "epa": 0.57,
+   "sr": 0.61,
+   "plays": 0.48,
+   "proe": 0.63
+  }
+ }
+}

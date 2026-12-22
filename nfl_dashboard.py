@@ -35,6 +35,7 @@ import valuation as val
 import futures as fut
 import totals as tot
 import totals_card as tcard
+import nfl_totals
 import ra_summary
 import systems as sy
 import gap_research as gr
@@ -846,6 +847,10 @@ def main():
         total_fn = tot.projector('nfl', pd.DataFrame({'date': fin['gameday'], 'home': fin['home_team'], 'away': fin['away_team'],
                                                       'hp': fin['home_score'], 'ap': fin['away_score'],
                                                       'neutral': fin['neutral'].astype(bool)}))
+        try:                                             # efficiency, pace and a pull toward average (2026-12-21)
+            total_fn = nfl_totals.upgrade(total_fn, vm.SEASON)
+        except Exception as e:
+            print(f'  ! NFL totals: points-only version used ({type(e).__name__}: {e})')
     except Exception as e:
         print(f'  ! totals model failed: {e}')
         total_fn = None

@@ -14,18 +14,24 @@ import pandas as pd
 
 import dashboard_theme as theme
 
-GAP_MIN = {'nfl': 4.0, 'cfb': 4.0, 'cbb': 6.0}     # about the biggest quarter to third of gaps; smaller ones are ordinary
+GAP_MIN = {'nfl': 3.0, 'cfb': 4.0, 'cbb': 6.0}     # about the biggest quarter to third of gaps; smaller ones are ordinary
 PACE = {'nfl': 'plays', 'cfb': 'plays', 'cbb': 'possessions'}
 AVERAGE = {'nfl': 'NFL', 'cfb': 'college football', 'cbb': 'college basketball'}
-# Actual points minus our projected total, NFL 2015-2026, our total built from earlier games only (3,237 games). Interim head
-# coaches: +0.4 over 116 games, +/-2.9, so no effect we can claim. Not measured for college.
-NFL_MEASURED = {'wind 10-14 mph, outdoors': -2.4, 'wind 15+ mph, outdoors': -4.3, 'indoors or roof closed': 1.4,
+# Actual points minus our projected total, NFL 2015-2026, our total (nfl_totals.py, 2026-12-21) built from earlier games only
+# (3,179 games). Interim head coaches: no effect we can claim (measured on the older total). Not measured for college.
+NFL_MEASURED = {'wind 10-14 mph, outdoors': -2.0, 'wind 15+ mph, outdoors': -3.4, 'indoors or roof closed': 2.2,
                 'one team starting a backup quarterback': -1.3}
 MODEL = {
     'built_on': ("points each team has scored and allowed this season, adjusted for the opponents it played; newer games count "
                  "more, and last season's ratings fill in early in the year"),
     'not_in_it': ['weather', 'injuries and who is playing', 'coaching or play-calling changes', 'a change in pace',
                   'opt-outs and transfers', 'rest and travel', 'what is at stake'],
+}
+NFL_MODEL = {
+    'built_on': ("points each team has scored and allowed this season, plus how efficiently it moves the ball and stops others, how "
+                 "many plays it runs and how often it passes, all adjusted for opponents; newer games count more, last season fills in "
+                 "early in the year, and the result is pulled toward an average game because extreme totals rarely hold up"),
+    'not_in_it': [x for x in MODEL['not_in_it'] if x != 'a change in pace'] + ['a pace change in the last game or two (only partly in)'],
 }
 MIN_GAMES = 4
 GAMES = {}                                         # (sport, gid) -> facts for this build
@@ -105,7 +111,7 @@ def details(sport, gid):
         return ''
     bits = [f'average {AVERAGE[sport]} game {f["average"]:.1f}']
     for nm, x in f['teams'].items():
-        bits.append(f'{theme.esc(nm)} score {_pts(x["scores_vs_average"], "more", "fewer")} than average and allow '
+        bits.append(f'{theme.esc(nm)} {"projected to score" if sport == "nfl" else "score"} {_pts(x["scores_vs_average"], "more", "fewer")} than average and allow '
                     f'{_pts(x["allows_vs_average"], "more", "fewer")}')
     if abs(f['recent_level']) >= 0.05:
         bits.append(f'scoring across the sport lately {_pts(f["recent_level"], "higher", "lower")} than expected')
@@ -127,7 +133,7 @@ def _conditions(sport, f):
     out, w = [], (f['weather'] or {}).get('wind')
     wind = round(w) if _ok(w) and f['roof'] == 'outdoor' else 0
     if wind >= 15:
-        out.append(f'The forecast has {wind} mph wind. ' + ('NFL games that windy have finished about 4 points below our totals.' if sport == 'nfl' else
+        out.append(f'The forecast has {wind} mph wind. ' + ('NFL games that windy have finished about 3 points below our totals.' if sport == 'nfl' else
                                                             'Wind that strong can make passing and kicking harder.'))
     elif wind >= 10 and sport == 'nfl' and f['gap_flag']:
         out.append(f'The forecast has {wind} mph wind. NFL games with 10 to 14 mph wind have finished about 2 points below our totals.')
@@ -138,7 +144,7 @@ def _conditions(sport, f):
     return out
 
 
-DRIVER = {'nfl': 3.0, 'cfb': 4.0, 'cbb': 4.0}       # a team's scoring or allowing vs average this big is worth naming
+DRIVER = {'nfl': 1.5, 'cfb': 4.0, 'cbb': 4.0}       # a team's scoring or allowing vs average this big is worth naming
 RECENT = {'nfl': 3.0, 'cfb': 4.0, 'cbb': 5.0}       # recent game totals this far from our total
 PACE_STEP = {'nfl': 4.0, 'cfb': 5.0, 'cbb': 3.0}    # last 3 vs season, plays or possessions
 
@@ -163,9 +169,10 @@ def explain(sport, f):
     g, out = f['gap'], []
     comps = [(x[k], nm, k) for nm, x in f['teams'].items() for k in ('scores_vs_average', 'allows_vs_average')]
     drv = sorted([c for c in comps if abs(c[0]) >= DRIVER[sport] and c[0] * g > 0], key=lambda c: -abs(c[0]))[:2]
-    bits = [(f'{_poss(sport, nm)} offense, which scores about {abs(v):g} points {"more" if v > 0 else "fewer"} than an average team'
+    does = {'nfl': ('we project to score', 'we project to allow')}.get(sport, ('scores', 'allows'))
+    bits = [(f'{_poss(sport, nm)} offense, which {does[0]} about {abs(v):g} points {"more" if v > 0 else "fewer"} than an average team'
              if k == 'scores_vs_average' else
-             f'{_poss(sport, nm)} defense, which allows about {abs(v):g} points {"more" if v > 0 else "fewer"} than average') for v, nm, k in drv]
+             f'{_poss(sport, nm)} defense, which {does[1]} about {abs(v):g} points {"more" if v > 0 else "fewer"} than average') for v, nm, k in drv]
     if bits:
         out.append(f'Our total leans on {", and on ".join(bits)}.')
     per = {nm: [y['total'] for y in x['last_games']] for nm, x in f['teams'].items()}
@@ -189,7 +196,8 @@ def explain(sport, f):
         verb = 'have run' if sport != 'cbb' and sport == 'nfl' else 'has run' if sport == 'cfb' else 'has played'
         out.append(f'{_the(sport, nm, True)} {verb} about {p["last3"]:.0f} {PACE[sport]} a game over the last three, '
                    f'{"up" if up else "down"} from {p["season"]:.0f} on the season, which points to {"more" if up else "less"} scoring. '
-                   'Our total sees pace only through past scores, so this recent change is barely in it yet.')
+                   + ('Our total uses pace from the whole season, so this recent change is only partly in it.' if sport == 'nfl' else
+                      'Our total sees pace only through past scores, so this recent change is barely in it yet.'))
     return out
 
 
@@ -199,6 +207,8 @@ def sentences(sport, gid, note):
     if not f or f['market'] is None:
         return '', '', False
     why = str((note.get('total') or {}).get('why') or '') if isinstance(note.get('total'), dict) else ''
+    if not f['gap_flag'] and ('no news' in why.lower() or 'the difference' in why.lower()):
+        why = ''            # written for a gap that has since closed: there is nothing left to explain
     cond = _conditions(sport, f)
     if not f['gap_flag'] and not why and not cond:
         return '', '', False
@@ -208,7 +218,8 @@ def sentences(sport, gid, note):
     miss = 'injuries and coaching changes' if sport == 'cbb' else 'injuries, weather and coaching changes'
     ex = explain(sport, f)
     if not ex:          # the general reminder, only when we have nothing specific to say
-        live += f' Our total is built on the points both teams have scored and allowed, so it can miss {miss}.'
+        live += (f' Our total is built on the points both teams have scored and allowed{" and how efficiently they play" if sport == "nfl" else ""}, '
+                 f'so it can miss {miss}.')
     return ' '.join([live] + cond + ex), why, bool(why)
 
 
@@ -223,7 +234,7 @@ def candidate(sport, gid):
 def model_note(sport):
     """What the number is made of, once per candidates file."""
     import totals as t
-    out = {**MODEL, 'half_life_days': t.PARAMS[sport][0], 'gap_min': GAP_MIN[sport]}
+    out = {**(NFL_MODEL if sport == 'nfl' else MODEL), 'half_life_days': t.PARAMS[sport][0], 'gap_min': GAP_MIN[sport]}
     if sport == 'nfl':
         out['measured_points_vs_our_total'] = NFL_MEASURED
     return out

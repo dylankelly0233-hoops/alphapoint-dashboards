@@ -296,7 +296,7 @@ find what has changed or is different for this game, and say which way it pushes
 `measured_points_vs_our_total`) and `total` per game: `ours`, `market`, `gap` (ours − market), `gap_flag`, `opened`, `average`
 (an average game), and per team `scores_vs_average`, `allows_vs_average` (+ = allows more), `pace` (plays or possessions a
 game, season and last 3) and `last_games` (last 3 finals with the points scored and allowed). Read these first. Our total
-is past scoring only, so it is wrong when tonight's game will not be played like the games it was built on.
+is past scoring only (the NFL's also uses efficiency and pace since 2026-12-21), so it is wrong when tonight's game will not be played like the games it was built on.
 
 **What the card already says (Dylan, 2026-12-21), so don't repeat it:** for a flagged total the build writes, from the data,
 what our total leans on (a team whose scoring or allowing is far from average), how both teams' last three games actually
