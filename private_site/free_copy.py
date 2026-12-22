@@ -38,6 +38,7 @@ NAME_OK = {'Fair Line Value'}      # strategy names the free "how we test" text 
 # The free 'Bowl news' row on college bowls: its items only, so the match can never run past the row's end.
 BOWL_ROW = re.compile(r'<div class="lmove bowlnews">(?:(?!</?div).)*((?:<div><b>(?:(?!</?div).)*</div>)+)</div>', re.S)
 
+GAME = re.compile(r'^[a-z]+-[a-z0-9-]+-\d{4}(-\d\d-\d\d)?\.html$')      # game_pages.py
 PAID_SETS = [(frozenset(k.split('.')), v) for k, v in PAID.items()]
 TOKEN = re.compile(r'<!--.*?-->|<(script|style)\b[^>]*>.*?</\1\s*>|<(/?)([a-zA-Z][\w-]*)((?:"[^"]*"|\'[^\']*\'|[^>"\'])*)>', re.S)
 VOID = {'area', 'base', 'br', 'col', 'embed', 'hr', 'img', 'input', 'link', 'meta', 'source', 'track', 'wbr'}
@@ -155,7 +156,7 @@ def check(free, secrets):
 def copy_site(src, dst):
     free, cut = {}, []
     for f in sorted(os.listdir(src)):
-        if f.endswith('.html') or re.fullmatch(r'[a-z]+_teams\.json', f) or f in ('robots.txt', 'sitemap.xml'):
+        if f.endswith('.html') or re.fullmatch(r'[a-z]+_teams\.json', f) or f in ('robots.txt', 'sitemap.xml', 'theme.css', 'theme.js'):
             with open(os.path.join(src, f), encoding='utf-8') as fh:
                 s = fh.read()
             if f.endswith('.html'):
@@ -177,7 +178,7 @@ def copy_site(src, dst):
     # A problem on one page leaves out that page only (visitors get its sign-up page), not the whole free site: on
     # 2026-12-17 a false alarm on the NHL page closed the home page to visitors for over two hours. Home must be clean.
     drop = {b.split(':')[0] for b in bad} - {'index.html'}
-    if bad and len(drop) <= 2:
+    if bad and len({'game' if GAME.match(d) else d for d in drop}) <= 2:         # game pages count as one
         print(('::error::Left out of the free copy: ' + ', '.join(sorted(drop)) + '\n  ' + '\n  '.join(bad[:20])).replace('\n', '%0A'))
         free = {f: s for f, s in free.items() if f not in drop}
         bad = check(free, secrets)

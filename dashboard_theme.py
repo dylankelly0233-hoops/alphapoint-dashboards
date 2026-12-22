@@ -1287,7 +1287,7 @@ details.method { border-width: 1px 0 0; border-radius: 0; background: none; } de
 .card.game .gfront .grh { display: inline; margin: 0 5px 0 0; font: 700 15px/1.4 var(--body); color: var(--ink); }
 .listed .gsoon .grh, .lead .gsoon .grh { display: none !important; } .listed .gsoon b { font-weight: 500; }
 .listed .gacts { padding: 0; } .card.game .gacts .gpop, .card.game .gacts .gshare { height: auto; min-height: 0; padding: 4px 0; border: 0; border-radius: 0; background: none; font: 600 15px/1.2 var(--body); color: var(--accent); }
-.card.game .gacts .gshare { color: var(--muted); } .card.game .gacts button:hover { text-decoration: underline; }
+.card.game .gacts .gshare { color: var(--muted); } .card.game .gacts a.gpop { text-decoration: none; } .card.game .gacts button:hover, .card.game .gacts a.gpop:hover { text-decoration: underline; }
 .listed .since { margin: 4px 0 0; }
 .listed .fx-top { padding: 12px 0 0; border: 0; background: none; } .fx .fx-top .fsport { border-radius: 0; }
 .fxfilter { gap: 18px; margin: 14px 0 6px; } .fxfilter button, .fxfilter button[aria-pressed="true"] { min-height: 36px; padding: 0; border: 0; border-radius: 0; background: none; color: var(--muted); font-size: 16px; } .fxfilter button[aria-pressed="true"] { color: var(--ink); box-shadow: 0 2px 0 var(--ink); }
@@ -1314,7 +1314,7 @@ h3.fxday { margin: 18px 0 0; font: 700 24px/1.1 var(--display); padding-bottom: 
   .listed .card.game.gx footer > div > .k, .listed .gtot > div > .k { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
   .listed .card.game.gx footer > .gfin { grid-column: 1 / -1; } .listed .card.game.gx footer > .gfin > .k { position: static; width: auto; height: auto; clip-path: none; margin: 0; }
   .listed .gx .side { padding: 3px 0; gap: 7px; }
-  .card.game .gacts button { min-height: 36px !important; }
+  .card.game .gacts button { min-height: 36px !important; } .card.game .gacts a.gpop { min-height: 36px !important; line-height: 28px; }
 }
 @media (min-width: 1000px) { .listed .fx .card.game.gx { grid-template-rows: auto auto auto auto auto 1fr; align-items: start; padding-top: 7px; } .listed .fx .gx > .gfront { margin-top: -30px; } }
 .listed .card.game.gx .gmkt.none > b, .listed .card.game.gx .gmkt.none > span:not(.k) { font: 500 14px/1.3 var(--body) !important; color: var(--muted); white-space: normal; }
@@ -1963,7 +1963,9 @@ document.querySelectorAll('table.sortable').forEach(t => {
     return cv;
   }
   function link(c) {
-    const sec = c.closest('section.page'), fx = fxOf(c);
+    const sec = c.closest('section.page'), fx = fxOf(c), own = c.querySelector('a.gpop[href]');
+    if (sec && sec.id === 'game') return location.origin + location.pathname;                                 // already on the game's own page
+    if (own) return new URL(own.getAttribute('href'), location.href).href;                                   // the game's own page (game_pages.py)
     if (fx && fx.dataset.href) return new URL(fx.dataset.href + '~g-' + c.dataset.gid, location.href).href;    // Featured: link to its sport's page
     return location.origin + location.pathname + '#' + (sec ? sec.id : 'games') + '~g-' + c.dataset.gid;
   }
@@ -2161,6 +2163,7 @@ document.querySelectorAll('table.sortable').forEach(t => {
   document.addEventListener('keydown', e => { if (e.key === 'Escape' && pop && pop.isConnected) end(); });
   let seen = true;
   try { seen = !!localStorage.getItem(SEEN); } catch (e) {}
+  if (document.querySelector('.gphero')) return;          // a game's own page: people come to read, so no tour on arrival
   // not on the home page (Dylan, 2026-12-20: it scrolled past the header), nor over a game someone followed a link to
   if (!seen && !document.querySelector('.pagehead.home') && location.hash.indexOf('~g-') < 0) start();
 })();

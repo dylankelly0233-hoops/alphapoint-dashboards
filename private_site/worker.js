@@ -263,5 +263,7 @@ async function finish(page, url, extra, hidden) {
     ? new Response(page.body.pipeThrough(afterBody(extra)), { headers: { 'Content-Type': 'text/html; charset=utf-8' } })
     : new Response(page.body, page);
   for (const [k, v] of Object.entries(HEADERS)) if (hidden || k !== 'X-Robots-Tag') r.headers.set(k, v);
+  // the shared look and scripts of the game pages (game_pages.py): the address changes when they do, so browsers may keep them
+  if (page.status === 200 && !html && /^\/theme\.(css|js)$/.test(url.pathname) && url.searchParams.get('v')) r.headers.set('Cache-Control', 'public, max-age=31536000, immutable');
   return r;
 }

@@ -1455,6 +1455,70 @@ def marquee_list(games):
     return f'<ul class="plain mq">{rows}</ul>'
 
 
+GAME_PAGES = {}      # game page -> its picture (game_pages.py); GAME_KEPT: pages of games already played
+GAME_KEPT = []
+
+
+def build_game_pages():
+    """A page for every upcoming game (game_pages.py), linked from its card, the home page and the strip of games."""
+    import game_pages as gp
+    css = {}
+    files, extra, jobs = gp.shared_files(SITE), fx_extra(), []
+    for sport in gp.SPORTS:
+        path = os.path.join(SITE, f'{sport}.html')
+        games = sorted((g for g in all_games() if g['league'] == sport), key=lambda g: g['kick'])
+        if not games:
+            continue
+        with open(path, encoding='utf-8') as f:
+            s = f.read()
+        attr = lambda el: (re.search(rf'id="{el}"[^>]*data-src="([^"]+)"', s) or [None, ''])[1]
+        tag = f'data-teams="{attr("team-data")}" data-mu="{attr("mu-src")}"'
+        cards = {m.group(1): m.group(0) for m in re.finditer(r'<article class="card game gx[^"]*"[^>]*data-gid="([^"]+)".*?</article>', s, re.S)}
+        for m in re.finditer(r'\.(tb-[\w-]+)\{background:(#\w+);color:(#\w+)\}', s):
+            css[m.group(1)] = (m.group(2), m.group(3))
+        for g in games:                              # before any page is written: the pages link to each other
+            if g['gid'] in cards:
+                g['card_href'], g['href'] = g['href'], gp.name_of(g)
+        for g in games:
+            if g['gid'] not in cards:
+                continue
+            try:
+                page, (week, _) = g['href'], gp.when_label(g)
+                near = [o for o in games if o is not g and (gp.when_label(o)[0] == week if week else o['kick'].date() == g['kick'].date())]
+                rows = marquee_list(near)
+                colors = [css.get(c, ('#13263f', '#ffffff')) for c in g['cls']]
+                when = _when(g) + (f' · {week}' if week else '') + (' · Neutral site' if g['neutral'] else '')
+                out = gp.page_html(g, cards[g['gid']], tag, colors, fx_css(cards[g['gid']] + rows), (f'More {week or sport.upper()} games', rows), files, extra, when)
+            except Exception as e:                   # one bad card never stops the others: its links go back to the pop-up
+                print(f'  ! game page {g["gid"]}: {type(e).__name__}: {e}')
+                g['href'] = g['card_href']
+                continue
+            with open(os.path.join(SITE, page), 'w', encoding='utf-8') as f:
+                f.write(out)
+            GAME_PAGES[page] = gp.picture_name(g, colors, page)
+            jobs.append((g, colors, GAME_PAGES[page]))
+            a, h = g['names']
+            TITLES[page] = f'{a} vs. {h} {week + " " if week else ""}Line, Total & Injuries | AlphaPoint Sports'
+            DESCRIPTIONS[page] = (f'{a} {"vs." if g["neutral"] else "at"} {h}, {g["kick"].strftime("%A, %B")} {g["kick"].day}: our line and total next to the market, '
+                                  'injuries, matchups and the news behind the gap. Research, not picks.')
+            # Full details is a real link to the page (search engines follow it); a plain click still opens the pop-up
+            new = _details_link(cards[g['gid']], page)
+            s = s.replace(cards[g['gid']], new, 1)
+            if g['gid'] in FX:
+                FX[g['gid']] = _details_link(FX[g['gid']], page)
+        with open(path, 'w', encoding='utf-8') as f:
+            f.write(s)
+    gp.pictures(jobs, SITE, LAST_SITE)
+    GAME_KEPT.extend(gp.keep_played(SITE, LAST_SITE, GAME_PAGES))
+    print(f'  Game pages: {len(GAME_PAGES)} upcoming, {len(GAME_KEPT)} played')
+
+
+def _details_link(card, page):
+    return re.sub(r'<(button|a)\b[^>]*class="gpop"[^>]*>(.*?)</\1>',
+                  lambda m: (f'<a class="gpop" href="{page}" onclick="if(event.ctrlKey||event.metaKey||event.shiftKey)return true;'
+                             f'apDetails(this.closest(\'.card\').querySelector(\'dialog.gmodal\'));return false">{m.group(2)}</a>'), card, count=1, flags=re.S)
+
+
 LEAD_GAP, LEAD_DAY = 20, 3
 LEAD_BIG = {'nfl': 2, 'cfb': 3, 'nba': 3, 'cbb': 4}       # a gap worth researching (gap_research.GAP_MIN)
 
@@ -1706,7 +1770,7 @@ def site_extras():
     robots.txt at the root of a domain, so it takes effect once the site has its own domain.
     """
     pages = (['index.html'] + [p for p, *_ in DASHBOARDS if p in ACTIVE]
-             + [p for p in ISSUE_PAGES if p not in STUBS] + ['legal.html'])
+             + [p for p in ISSUE_PAGES if p not in STUBS] + sorted(GAME_PAGES) + ['legal.html'])
     day = datetime.now().strftime('%Y-%m-%d')
     urls = ''.join(f'<url><loc>{LIVE_SITE}{"" if p == "index.html" else p}</loc><lastmod>{day}</lastmod></url>'
                    for p in pages if os.path.exists(os.path.join(SITE, p)))
@@ -1883,6 +1947,9 @@ def head_tags(page):
     desc = theme.esc(DESCRIPTIONS.get(page, DESCRIPTIONS['index.html']))
     img = (f'{LIVE_SITE}brand/og-'
            f'{stem if os.path.exists(os.path.join(HERE, "brand", f"og-{stem}.png")) else "newsletter" if page in ISSUE_PAGES else "index"}.png')
+    if page in GAME_PAGES:
+        pic = GAME_PAGES[page]
+        img = f'{LIVE_SITE}brand/{pic if os.path.exists(os.path.join(SITE, "brand", pic)) else f"og-{page[:3]}.png"}'
     url = LIVE_SITE + ('' if page == 'index.html' else page)
     pairs = [('name', 'description', desc), ('name', 'theme-color', '#0b1a2e'),
              ('name', 'apple-mobile-web-app-title', 'AlphaPoint'),
@@ -1971,6 +2038,10 @@ def main():
             collect_featured(page)
         except Exception as e:                      # never block publishing: the league page keeps its own Featured tab
             print(f'  ! {page}: featured games not moved: {e}')
+    try:
+        build_game_pages()
+    except Exception as e:                          # never block publishing: games keep their pop-ups
+        print(f'  ! game pages: {type(e).__name__}: {e}')
     for page, render in (('index.html', lambda: landing(results)), ('legal.html', legal_page)):
         try:
             html = render()
@@ -1998,7 +2069,7 @@ def main():
         site_extras()
     except Exception as e:                          # cosmetic: never block publishing
         print(f'  ! 404 / sitemap / robots: {e}')
-    for page in [p for p, *_ in DASHBOARDS] + ['index.html', 'legal.html', '404.html'] + ISSUE_PAGES:
+    for page in [p for p, *_ in DASHBOARDS] + ['index.html', 'legal.html', '404.html'] + ISSUE_PAGES + list(GAME_PAGES):
         if os.path.exists(os.path.join(SITE, page)):
             try:
                 head_tags(page)
