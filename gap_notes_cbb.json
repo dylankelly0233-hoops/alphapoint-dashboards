@@ -1,6 +1,6 @@
 {
  "sport": "cbb",
- "generated": "2026-12-22T15:22:26-05:00",
+ "generated": "2026-12-22T16:22:29-05:00",
  "teams": {
   "Dayton": {
    "checked": "2026-12-19T15:18:24-05:00",
@@ -610,7 +610,7 @@
   },
   "St. John's": {
    "watch": [],
-   "checked": "2026-12-18T18:23:08-05:00"
+   "checked": "2026-12-22T16:22:29-05:00"
   },
   "Texas A&M": {
    "watch": [
@@ -683,7 +683,7 @@
    ]
   },
   "Northeastern": {
-   "checked": "2026-12-21T18:05:43-05:00",
+   "checked": "2026-12-22T16:22:29-05:00",
    "watch": []
   },
   "Miami": {
@@ -1023,7 +1023,7 @@
    "checked": "2026-12-02T18:15:00-05:00"
   },
   "California": {
-   "checked": "2026-12-21T18:05:43-05:00",
+   "checked": "2026-12-22T16:22:29-05:00",
    "watch": [
     {
      "direction": "too_low",
@@ -1131,8 +1131,17 @@
    "checked": "2026-12-03T18:19:53-05:00"
   },
   "Seton Hall": {
-   "checked": "2026-12-22T09:38:13-05:00",
-   "watch": []
+   "checked": "2026-12-22T16:22:29-05:00",
+   "watch": [
+    {
+     "direction": "too_high",
+     "since": "2026-12-07",
+     "text": "Guard Simeon Wilcher (foot) has missed Seton Hall's last several games, and forward Theo Airhienbuwa (back) is also out; our ratings include games with Wilcher.",
+     "source": "The Setonian",
+     "url": "https://www.thesetonian.com/article/2026/12/seton-hall-mens-basketball-opens-big-east-play-with-hard-fought-win-over-georgetown",
+     "date": "2026-12-19"
+    }
+   ]
   },
   "Florida A&M": {
    "watch": [],
@@ -5023,6 +5032,43 @@
    "swings": {
     "Marquette": "Nothing found: the market moved on Marquette without a clear reason."
    }
+  },
+  "401918063": {
+   "checked": "2026-12-22T16:22:29-05:00",
+   "story": "California center Lee Dort, who missed the first seven games, is now in the rotation, so the Golden Bears are likely a bit stronger than their early results suggest. We found no new absences for either team before tip.",
+   "basis": "reported"
+  },
+  "401920577": {
+   "checked": "2026-12-22T16:22:29-05:00",
+   "verdict": "partly",
+   "why": "Seton Hall is missing guard Simeon Wilcher and forward Theo Airhienbuwa, which makes the Pirates weaker than our ratings. Part of the difference is still unexplained.",
+   "story": "Seton Hall has played without guard Simeon Wilcher (foot) for several games, and coach Shaheen Holloway said he will be out for a while; forward Theo Airhienbuwa (back) is also sidelined. Our Seton Hall rating still includes games with Wilcher, so we are likely too high on the Pirates. St. John's has no reported absences.",
+   "basis": "reported",
+   "update": {
+    "text": "Seton Hall's Wilcher (foot) and Airhienbuwa (back) were still out for the Georgetown win.",
+    "at": "2026-12-22T16:22:29-05:00"
+   },
+   "numbers": {
+    "injury_pts": {
+     "Seton Hall": 0.5
+    },
+    "gap_left": 3.5
+   },
+   "sources": [
+    {
+     "source": "The Setonian",
+     "url": "https://www.thesetonian.com/article/2026/12/seton-hall-mens-basketball-opens-big-east-play-with-hard-fought-win-over-georgetown",
+     "date": "2026-12-19"
+    }
+   ],
+   "reasons": [
+    {
+     "text": "Simeon Wilcher (foot) and Theo Airhienbuwa (back) were both out for Seton Hall's Big East opener against Georgetown.",
+     "source": "The Setonian",
+     "url": "https://www.thesetonian.com/article/2026/12/seton-hall-mens-basketball-opens-big-east-play-with-hard-fought-win-over-georgetown",
+     "date": "2026-12-19"
+    }
+   ]
   }
  }
 }
