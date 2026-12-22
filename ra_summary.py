@@ -273,7 +273,7 @@ def trend_text(sport, key, name, g):
     How the market priced a team against our ratings over its last three games, and whether that moved (Dylan, 2026-12-21).
     g: tonight's gap from this team's side (ours - market). '' when it is small.
     """
-    t = gr.market_trend(sport, key)
+    t = gr.market_trend(sport, key) if sport in gr.TREND else None      # NFL, CFB, CBB only (EPL page failed on this, 2026-12-21)
     if not t:
         return ''
     step, last, prev = gr.TREND[sport], t['last3'], t['prev3']
