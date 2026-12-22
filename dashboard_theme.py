@@ -1343,6 +1343,8 @@ h2.rule { margin: 0; padding-bottom: 9px; border-bottom: 3px solid var(--rule); 
 .home3 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 40px; margin-top: 30px; }
 .rk5 li { display: flex; align-items: center; gap: 10px; padding: 9px 0; font-weight: 600; } .rk5 .n { width: 14px; color: var(--muted); font-weight: 500; } .rk5 .rec { white-space: nowrap; color: var(--muted); font-weight: 500; } .rk5 b { margin-left: auto; font-variant-numeric: tabular-nums; }
 .inj3 li { padding: 9px 0 10px; font-size: 15px; line-height: 1.4; } .inj3 b { display: flex; align-items: center; gap: 8px; margin-bottom: 3px; font-size: 16px; }
+.hometag { margin: 0; padding: 4px 0 16px; font-size: 18px; line-height: 1.45; } .hometag a { color: var(--accent); font-weight: 600; text-decoration: none; white-space: nowrap; }
+@media (max-width: 760px) { .hometag { font-size: 16px; padding: 0 0 12px; } }
 .homenote { margin: 30px 0 0; padding: 16px 0 0; border-top: 1px solid var(--line); font-size: 15px; color: var(--muted); } .homenote a { color: var(--accent); font-weight: 600; text-decoration: none; }
 @media (max-width: 1120px) { .more-links { display: none; } div[aria-label=Account] nav > span:first-child { display: none; } }
 div[aria-label=Account] nav > span:first-child:has(+ span) { display: none; }
@@ -1398,6 +1400,7 @@ dialog.gmodal .gwhen { padding: 0 0 12px; margin: 0 !important; font-size: 13.5p
 .nlissue:first-of-type { margin-top: 18px; } .nlissue[open] { border-color: var(--rule); }
 .nlissue > summary { cursor: pointer; padding: 16px 18px; list-style: none; } .nlissue > summary::-webkit-details-marker { display: none; }
 .nlissue > summary:hover b { color: var(--accent); } .nlissue > summary b { display: block; font: 700 21px/1.25 var(--display); }
+.nlone .nlbody { padding: 0; } .nlone h2 { margin: 0 0 14px; font: 800 28px/1.15 var(--display); }
 .nldate { display: block; margin-bottom: 3px; font-size: 14px; color: var(--muted); }
 .nlteaser { display: block; margin-top: 6px; font-size: 15px; line-height: 1.45; color: var(--muted); }
 .nlmore { display: inline-block; margin-top: 10px; font-size: 15px; font-weight: 600; color: var(--accent); } .nlmore::after { content: 'Read the issue ›'; }
@@ -1886,7 +1889,7 @@ document.querySelectorAll('table.sortable').forEach(t => {
   if (!cards.length || !document.createElement('canvas').getContext) return;
   const css = getComputedStyle(document.documentElement);
   const DISPLAY = (css.getPropertyValue('--display') || 'sans-serif').trim();
-  const SPORT = (document.title.match(/AlphaPoint (.+?) Dashboard/) || [, ''])[1], fxOf = c => c.closest('article.fx[data-sport]');
+  const SPORT = (document.querySelector('.pagehead') || {dataset: {}}).dataset.sport || '', fxOf = c => c.closest('article.fx[data-sport]');
   const clean = s => (s || '').replace(/\\s+/g, ' ').trim();
   const foot = (c, label) => { const d = Array.from(c.querySelectorAll('footer > div')).find(x => x.textContent.indexOf(label) === 0);
                                return d ? clean(d.textContent.slice(label.length)).replace(/^[?] */, '') : ''; };
@@ -2229,7 +2232,7 @@ def render_page(*, title, league, headline, meta_items, tabs, footer, extra='', 
   <nav class="more-links" aria-label="Guides"><a href="index.html#spotsguide">Strategies</a><a href="index.html#guide">How it works</a></nav>
 </div></header>
 <div class="strip" hidden></div><i class="stripend" hidden></i>
-<div class="pagehead{' home' if league == 'Home' else ''}"><div class="wrap">
+<div class="pagehead{' home' if league == 'Home' else ''}"{f' data-sport="{esc(league)}"' if title.endswith(' Dashboard') else ''}><div class="wrap">
   <h1 class="title">{esc(PAGE_NAMES.get(league, headline))}</h1>
   <nav class="tabs" role="tablist">{nav}</nav>
   <button type="button" class="tabmore" aria-label="More tabs" tabindex="-1">&rsaquo;</button>

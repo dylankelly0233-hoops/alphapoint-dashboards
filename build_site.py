@@ -1295,7 +1295,27 @@ SECTION_PAGES = {   # share links for the home page's tabs: page -> (tab, title,
 }
 
 
-def issue_page(link, title, summary, tab=None):
+REAL_PAGES = {'strategies': 'Strategies', 'newsletter': 'Newsletter'}      # the rest of SECTION_PAGES only send people on
+
+
+def section_page(page, title, summary, body):
+    """A real page (strategies.html, newsletter.html, one newsletter issue): readable at its own address, with its own title."""
+    if page in DESCRIPTIONS and page not in ISSUE_PAGES or page in ('404.html', 'featured.html'):
+        raise ValueError(f'newsletter Link: {page} is already a page')
+    DESCRIPTIONS[page] = summary
+    if page not in ISSUE_PAGES:
+        ISSUE_PAGES.append(page)
+    name = REAL_PAGES.get(page[:-5], 'Newsletter')
+    out = theme.render_page(title=title, league=name, headline=name, meta_items=[], tabs=[('read', name, body)],
+                            footer='AlphaPoint Sports \u00b7 Not financial or gambling advice')
+    out = out.replace('</style>', LANDING_CSS + '.pagehead .wrap { padding-bottom: 12px; }</style>', 1)
+    with open(os.path.join(SITE, page), 'w', encoding='utf-8') as f:
+        f.write('<!DOCTYPE html>\n<html lang="en">\n<head>\n<meta charset="utf-8">\n'
+                '<meta name="viewport" content="width=device-width, initial-scale=1">\n'
+                f'</head>\n<body>\n{out}\n</body>\n</html>')
+
+
+def issue_page(link, title, summary, tab=None, body=''):
     """
     <link>.html: an address for sharing one newsletter issue (Dylan, 2026-12-21). Link previews (X, texts) ignore the part of
     an address after '#', so a link to the Newsletter tab always showed the home page's card. This page only carries the
@@ -1303,6 +1323,8 @@ def issue_page(link, title, summary, tab=None):
     the issue, or to a tab of the home page (tab: SECTION_PAGES).
     """
     page = f'{link}.html'
+    if tab is None or link in REAL_PAGES:                # its own page search engines can list (Dylan, 2026-12-22)
+        return section_page(page, title, summary, body)
     if page in DESCRIPTIONS and page not in ISSUE_PAGES or page in ('404.html', 'featured.html'):
         raise ValueError(f'newsletter Link: {link} is already a page')
     to = f'index.html?utm_source=share&amp;utm_campaign={link}#{tab or f'newsletter~{link}'}'
@@ -1338,7 +1360,9 @@ def newsletter_tab():
                                               if x.strip() and not x.lstrip().startswith(('#', '-', '!'))), '')
         link = meta.get('Link', '')
         if re.fullmatch(r'[a-z0-9-]+', link):
-            issue_page(link, title, teaser)
+            issue_page(link, f'{title} \u00b7 AlphaPoint Sports', teaser, body=(
+                f'<div class="nlpage nlone"><p class="nldate">{theme.esc(meta.get("Date", ""))}</p><h2>{theme.esc(title)}</h2>'
+                f'<div class="nlbody">{_md(chr(10).join(body))}</div><p><a href="newsletter.html">All issues</a></p></div>'))
         else:
             link = ''
         issues += (f'<details class="nlissue"{f" id={chr(34)}nl-{link}{chr(34)}" if link else ""}><summary><span class="nldate">{theme.esc(meta.get("Date", ""))}</span>'
@@ -1419,15 +1443,39 @@ def marquee_list(games):
     return f'<ul class="plain mq">{rows}</ul>'
 
 
+LEAD_GAP, LEAD_DAY = 20, 3
+LEAD_BIG = {'nfl': 2, 'cfb': 3, 'nba': 3, 'cbb': 4}       # a gap worth researching (gap_research.GAP_MIN)
+
+
+def _home_margin(g, txt):
+    """'Vikings \u22123.5' -> +3.5 for the home team, -3.5 for the visitors; None when there is no spread (hockey odds, no line)."""
+    m = re.search(r'^(.*?) ?(PK|[\u2212+-]?\d+(?:\.\d+)?)$', (txt or '').strip())
+    if g['league'] == 'nhl' or not m:
+        return 0.0 if (txt or '').strip().lower() in ('pick', 'pk') and g['league'] != 'nhl' else None
+    if m.group(2) == 'PK':
+        return 0.0
+    v = -float(m.group(2).replace('\u2212', '-'))
+    return v if m.group(1) == g['names'][1] else -v
+
+
 def lead_game():
-    """(game id, html) of the biggest featured game still to start today or tomorrow; the soonest one if there is none."""
+    """
+    (game id, html) of the game the home page leads with: a big featured game in the next week that is also worth reading
+    (Dylan, 2026-12-22: lead with an interesting game). marquee.score picks how big it is; LEAD_GAP points more for a
+    real gap with the market (LEAD_BIG) that the Research Assistant has looked into; LEAD_DAY off for each day away; no line yet = last.
+    """
     now = datetime.now()
-    have = [g for g in all_games() if g['gid'] in FX]
-    soon = [g for g in have if (g['kick'].date() - now.date()).days <= 1] or sorted(have, key=lambda g: g['kick'])[:1]
-    if not soon:
+    have = [g for g in all_games() if g['gid'] in FX and (g['kick'].date() - now.date()).days <= 7]
+    if not have:
         return '', ''
-    # tonight's game beats a slightly bigger one tomorrow
-    g = max(soon, key=lambda g: marquee.score(g, now) - 8 * (g['kick'].date() > now.date()))
+
+    def worth(g):
+        a, b = _home_margin(g, g['ours']), _home_margin(g, g['market'])
+        gap = abs(a - b) if a is not None and b is not None else 0
+        read = 'class="lmove gapwhy"' in FX[g['gid']]
+        return (b is not None, marquee.score(g, now) - LEAD_DAY * (g['kick'].date() - now.date()).days
+                + (LEAD_GAP if read and gap >= LEAD_BIG.get(g['league'], 3) else 0))
+    g = max(have, key=worth)
     card = FX[g['gid']]
     with open(os.path.join(SITE, f'{g["league"]}.html'), encoding='utf-8') as f:
         page = f.read()
@@ -1547,7 +1595,9 @@ def landing(results):
     stale = [SPORT_LABEL[p[:-5]] for p in sorted(ACTIVE) if not results.get(p, True)]
     rest = [g for g in games if g['gid'] != gid]
     picks = marquee.pick([g for g in rest if g['gid'] in FX] or rest, 6)
-    home = ('<div class="homehead"><h2>Featured games</h2><a href="featured.html">See all</a></div>'
+    home = ('<p class="hometag"><b>Our line, the market\u2019s line, and the news behind the gap.</b> Every game, free. '
+            '<a href="index.html#guide" onclick="if(showTab(&#39;guide&#39;)){scrollTo(0,0);return false}">How it works</a></p>'
+            '<div class="homehead"><h2>Featured games</h2><a href="featured.html">See all</a></div>'
             f'<div class="hometop{"" if lead else " nolead"}">{lead}<div>'
             f'{marquee_list(picks) if picks else "<p>No games in the next week.</p>"}</div></div>'
             f'<div class="home3">{"".join(ratings_list(x) for x in show)}{injury_list(games)}</div>'
@@ -1638,7 +1688,8 @@ def site_extras():
     asks AI crawlers to stay out (the copyright notice forbids scraping); search engines stay welcome. Crawlers only read
     robots.txt at the root of a domain, so it takes effect once the site has its own domain.
     """
-    pages = ['index.html', 'featured.html'] + [p for p, *_ in DASHBOARDS if p in ACTIVE] + ['legal.html']
+    pages = (['index.html', 'featured.html'] + [p for p, *_ in DASHBOARDS if p in ACTIVE]
+             + [p for p in ISSUE_PAGES if p != 'best-spots.html'] + ['legal.html'])
     day = datetime.now().strftime('%Y-%m-%d')
     urls = ''.join(f'<url><loc>{LIVE_SITE}{"" if p == "index.html" else p}</loc><lastmod>{day}</lastmod></url>'
                    for p in pages if os.path.exists(os.path.join(SITE, p)))
@@ -1762,8 +1813,8 @@ def perf_tab():
 
 DESCRIPTIONS = {   # <meta name="description"> and the link-preview text (Dylan, 2026-11-23: cosmetic pass)
     'featured.html': 'The games worth a closer look in every sport: our line next to the market, the gap, and the news behind it. Research, not picks.',
-    'index.html': 'Power ratings, fair lines, market data and daily injury and line research for the NFL, college '
-                  'football, college basketball, the NBA, NHL, MLB, Premier League and golf. Research, not picks.',
+    'index.html': 'Our line next to the market for every NFL, college football, college basketball, NBA and NHL game, with '
+                  'power ratings, injuries and the news behind the gap. Research, not picks.',
     'cfb.html': 'College football power ratings, fair lines and research for every FBS game: line moves, injuries and '
                 'why our number differs from the market.',
     'nfl.html': 'NFL power ratings, fair lines and research for every game: line moves, injuries, teasers and why our '
@@ -1780,6 +1831,27 @@ DESCRIPTIONS = {   # <meta name="description"> and the link-preview text (Dylan,
 }
 
 
+TITLES = {     # what people search for (Dylan, 2026-12-22); {week} is filled from the page's next NFL game
+    'index.html': 'AlphaPoint Sports: Power Ratings, Fair Lines & Game Research',
+    'featured.html': 'Featured Games: Our Line vs. the Market | AlphaPoint Sports',
+    'nfl.html': 'NFL Power Ratings & {week} Lines | AlphaPoint Sports',
+    'cfb.html': 'College Football Power Ratings & Lines | AlphaPoint Sports',
+    'cbb.html': 'College Basketball Power Ratings & Lines | AlphaPoint Sports',
+    'nba.html': 'NBA Power Ratings, Lines & Injuries | AlphaPoint Sports',
+    'nhl.html': 'NHL Win Probabilities, Fair Odds & Goalies | AlphaPoint Sports',
+}
+
+
+def page_title(page, s, old):
+    """The page's search title (TITLES), else its own."""
+    t = TITLES.get(page)
+    if not t:
+        return old
+    wk = re.search(r'<article class="card game gx(?![^"]*final)[^"]*"[^>]*data-gid="\d{4}_(\d\d)_', s)
+    n = int(wk.group(1)) if wk else 0
+    return t.replace('{week}', f'Week {n}' if 1 <= n <= 18 else 'Playoff' if n else 'Game')
+
+
 def head_tags(page):
     """
     Add the site icon, home-screen icon, search description and link-preview tags (Open Graph / X cards) to a
@@ -1792,7 +1864,7 @@ def head_tags(page):
         return
     stem = page[:-5]
     m = re.search(r'<title>(.*?)</title>', s, re.S)
-    title = theme.esc(html_lib.unescape(m.group(1)).strip()) if m else 'AlphaPoint Sports'
+    title = theme.esc(page_title(page, s, html_lib.unescape(m.group(1)).strip() if m else 'AlphaPoint Sports'))
     desc = theme.esc(DESCRIPTIONS.get(page, DESCRIPTIONS['index.html']))
     img = (f'{LIVE_SITE}brand/og-'
            f'{stem if os.path.exists(os.path.join(HERE, "brand", f"og-{stem}.png")) else "newsletter" if page in ISSUE_PAGES else "index"}.png')
@@ -1814,7 +1886,9 @@ def head_tags(page):
     s = re.sub(r'<!--[\s\S]*?-->', '', s)
     if m:   # the title belongs in <head> too (the theme puts it at the top of <body>)
         s = s.replace(m.group(0), '', 1)
-        tags.insert(0, m.group(0))
+        tags.insert(0, f'<title>{title}</title>')
+    if page != '404.html':
+        tags.append(f'<link rel="canonical" href="{LIVE_SITE if page == "best-spots.html" else url}">')
     tags = '\n'.join(tags) + '\n'
     s = s.replace('</head>', tags + '</head>', 1)
     with open(path, 'w', encoding='utf-8') as f:
@@ -1903,12 +1977,12 @@ def main():
             top_plays.run(TOP_ROWS)
         except Exception as e:
             print(f'  ! Top Plays skipped: {type(e).__name__}')
+    for link, (tab, title, summary) in SECTION_PAGES.items():
+        issue_page(link, title, summary, tab, {'strategies': spots_guide, 'newsletter': newsletter_tab}.get(link, str)())
     try:
         site_extras()
     except Exception as e:                          # cosmetic: never block publishing
         print(f'  ! 404 / sitemap / robots: {e}')
-    for link, (tab, title, summary) in SECTION_PAGES.items():
-        issue_page(link, title, summary, tab)
     for page in [p for p, *_ in DASHBOARDS] + ['index.html', 'featured.html', 'legal.html', '404.html'] + ISSUE_PAGES:
         if os.path.exists(os.path.join(SITE, page)):
             try:
