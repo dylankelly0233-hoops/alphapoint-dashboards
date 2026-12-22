@@ -1,6 +1,6 @@
 {
  "sport": "nfl",
- "generated": "2026-12-22T01:21:15-05:00",
+ "generated": "2026-12-22T04:30:00-05:00",
  "teams": {
   "JAX": {
    "checked": "2026-12-20T21:21:04-05:00",
@@ -243,15 +243,15 @@
    "watch": []
   },
   "KC": {
-   "checked": "2026-12-21T13:30:00-05:00",
+   "checked": "2026-12-22T04:30:00-05:00",
    "watch": [
     {
-     "direction": "unclear",
-     "since": "2026-12-14",
-     "text": "Chiefs quarterback Patrick Mahomes has a hamstring injury but practiced fully Thursday; his game status comes Friday.",
-     "source": "Patriots/Chiefs injury report",
-     "url": "https://www.chiefs.com/news/week-15-injury-report-patriots-vs-chiefs-2026",
-     "date": "2026-12-17"
+     "direction": "too_high",
+     "since": "2026-12-21",
+     "text": "Chiefs quarterback Patrick Mahomes played through a left hamstring strain and threw for only about 105 yards (13-of-27, no touchdowns) in Monday's 23-20 loss to the Patriots. Whether the leg limits him again Sunday is unclear.",
+     "source": "Arrowhead Pride recap",
+     "url": "https://www.arrowheadpride.com/kansas-city-chiefs-discussions/219947/chiefs-patriots-game-thread-live-updates-final-score",
+     "date": "2026-12-22"
     }
    ]
   },
@@ -828,9 +828,10 @@
   },
   "2026_16_SF_KC": {
    "swings": {
-    "SF": "Nothing found: the market moved on the 49ers without a clear reason beyond cornerback Deommodore Lenoir's injury this week."
+    "SF": "The 49ers beat the Chargers 31-21, so the move is mostly the Chiefs, who lost to the Patriots with Patrick Mahomes throwing for only about 105 yards while hurt.",
+    "KC": "Quarterback Patrick Mahomes played through a left hamstring strain and threw 13-of-27 for about 105 yards in the 23-20 home loss to the Patriots. The Chiefs fell 9-5, which hurts them and helps the 49ers."
    },
-   "checked": "2026-12-18T10:37:18-05:00"
+   "checked": "2026-12-22T04:30:00-05:00"
   },
   "2026_15_SEA_PHI": {
    "checked": "2026-12-19T10:30:00-05:00",
