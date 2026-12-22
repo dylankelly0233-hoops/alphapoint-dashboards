@@ -1475,10 +1475,13 @@ def build_game_pages():
         tag = f'data-teams="{attr("team-data")}" data-mu="{attr("mu-src")}"'
         cards = {m.group(1): m.group(0) for m in re.finditer(r'<article class="card game gx[^"]*"[^>]*data-gid="([^"]+)".*?</article>', s, re.S)}
         for m in re.finditer(r'\.(tb-[\w-]+)\{background:(#\w+);color:(#\w+)\}', s):
-            css[m.group(1)] = (m.group(2), m.group(3))
+            css[m.group(1)] = (m.group(2), m.group(3), m.group(3))
+        for m in re.finditer(r'\.(tb-[\w-]+)::before\{border-color:(#\w+)\}', s):       # the badge's line: the team's second color
+            if m.group(1) in css:
+                css[m.group(1)] = css[m.group(1)][:2] + (m.group(2),)
         for g in games:                              # before any page is written: the pages link to each other
             if g['gid'] in cards:
-                g['card_href'], g['href'] = g['href'], gp.name_of(g)
+                g['card_href'], g['href'], g['cities'] = g['href'], gp.name_of(g), gp.cities(cards[g['gid']])
         for g in games:
             if g['gid'] not in cards:
                 continue
@@ -1486,7 +1489,7 @@ def build_game_pages():
                 page, (week, _) = g['href'], gp.when_label(g)
                 near = [o for o in games if o is not g and (gp.when_label(o)[0] == week if week else o['kick'].date() == g['kick'].date())]
                 rows = marquee_list(near)
-                colors = [css.get(c, ('#13263f', '#ffffff')) for c in g['cls']]
+                colors = [css.get(c, ('#13263f', '#ffffff', '#4b8dff')) for c in g['cls']]
                 when = _when(g) + (f' · {week}' if week else '') + (' · Neutral site' if g['neutral'] else '')
                 out = gp.page_html(g, cards[g['gid']], tag, colors, fx_css(cards[g['gid']] + rows), (f'More {week or sport.upper()} games', rows), files, extra, when)
             except Exception as e:                   # one bad card never stops the others: its links go back to the pop-up
