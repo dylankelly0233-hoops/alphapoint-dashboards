@@ -1677,15 +1677,16 @@ LEGAL_SECTIONS = [   # legal.html (Dylan, 2026-11-22: disclaimers before the sit
 ]
 
 
-AI_CRAWLERS = ['GPTBot', 'ChatGPT-User', 'OAI-SearchBot', 'CCBot', 'ClaudeBot', 'Claude-Web', 'anthropic-ai',
-               'Google-Extended', 'PerplexityBot', 'Bytespider', 'Applebot-Extended', 'meta-externalagent',
+AI_CRAWLERS = ['GPTBot', 'CCBot', 'ClaudeBot', 'Claude-Web', 'anthropic-ai',
+               'Google-Extended', 'Bytespider', 'Applebot-Extended', 'meta-externalagent',
                'Amazonbot', 'cohere-ai', 'Diffbot', 'ImagesiftBot', 'Omgilibot', 'Timpibot']
 
 
 def site_extras():
     """
     404.html (GitHub Pages shows it for any missing page), sitemap.xml and robots.txt (Dylan, 2026-11-23). robots.txt
-    asks AI crawlers to stay out (the copyright notice forbids scraping); search engines stay welcome. Crawlers only read
+    asks AI training crawlers to stay out (the copyright notice forbids scraping); search engines stay welcome, and so do
+    AI search tools that link to pages (ChatGPT-User, OAI-SearchBot, PerplexityBot: Dylan, 2026-12-22). Crawlers only read
     robots.txt at the root of a domain, so it takes effect once the site has its own domain.
     """
     pages = (['index.html', 'featured.html'] + [p for p, *_ in DASHBOARDS if p in ACTIVE]
