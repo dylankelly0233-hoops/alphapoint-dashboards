@@ -972,7 +972,7 @@ STRATEGY_GUIDE = [   # (key, sports, what it does, why it can work) -- plain Eng
     ('nfl_double', 'NFL (tracking only)',
      'Two signals on the same side: our line is 2 or more points off the opener, and that team also has the better '
      'offensive success rate (Moving the Chains). Regular season, week 4 on.',
-     'Our line alone won 52% of these games and Moving the Chains alone 53%, but when they agreed it was 55% of 859 against '
+     'On its own our line won 52%, and Moving the Chains 53%. When they agreed it was 55% of 859 against '
      'the opener, in both halves and stronger lately. The catch: by kickoff it is 52%, so it depends on the opening '
      'number. It came from a round of 302 tests, so it has to prove itself on new games.'),
     ('nfl_total_gap', 'NFL (tracking only)',

@@ -361,7 +361,7 @@ def nba_cold_season(prof, home, away, completed, total=None):
     label, record = CUT_TRACK['nba_cold_season']
     return [{'key': 'nba_cold_season', 'label': label, 'pick': f'Over {total:g}' if total else 'Over', 'record': record, 'side': 'over', 'line': total,
              'kind': 'total', 'tentative': True, 'tracking': True,
-             'why': f"threes have fallen at {50 * (h[0] + a[0]):.1f}% in these teams' games this season (both sides' shots); cold shooting tends to even out"}]
+             'why': f"threes have fallen at {25 * (h[0] + a[0]):.1f}% in these teams' games this season (both sides' shots); cold shooting tends to even out"}]
 
 
 # new_strategies_research.py (2026-12-06): the two near misses Dylan put on tracking. Cutoffs are the tested ones.
