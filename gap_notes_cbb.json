@@ -1,6 +1,6 @@
 {
  "sport": "cbb",
- "generated": "2026-12-22T13:20:52-05:00",
+ "generated": "2026-12-22T15:22:26-05:00",
  "teams": {
   "Dayton": {
    "checked": "2026-12-19T15:18:24-05:00",
@@ -517,7 +517,7 @@
    "checked": "2026-12-18T18:23:08-05:00"
   },
   "Marquette": {
-   "checked": "2026-12-19T16:50:20-05:00",
+   "checked": "2026-12-22T15:22:26-05:00",
    "watch": [
     {
      "direction": "too_high",
@@ -721,7 +721,7 @@
   },
   "Georgetown": {
    "watch": [],
-   "checked": "2026-12-19T10:30:00-05:00"
+   "checked": "2026-12-22T15:22:26-05:00"
   },
   "UCLA": {
    "watch": [],
@@ -757,7 +757,7 @@
    ]
   },
   "Boise State": {
-   "checked": "2026-12-21T08:23:16-05:00",
+   "checked": "2026-12-22T15:22:26-05:00",
    "watch": []
   },
   "Eastern Washington": {
@@ -773,7 +773,7 @@
    "watch": []
   },
   "New Mexico": {
-   "checked": "2026-12-21T08:23:16-05:00",
+   "checked": "2026-12-22T15:22:26-05:00",
    "watch": []
   },
   "North Dakota State": {
@@ -4850,7 +4850,7 @@
    }
   },
   "401920578": {
-   "checked": "2026-12-21T11:41:53-05:00",
+   "checked": "2026-12-22T15:22:26-05:00",
    "story": "UConn starting center Na'jai Hines hurt his ankle on Dec. 15 and had no timeline as of Dec. 16. Forward Nik Khamenia is also out, and guard Solo Ball has a hamstring injury, so the Huskies are thin.",
    "basis": "reported",
    "sources": [
@@ -4859,7 +4859,10 @@
      "url": "https://www.wfsb.com/2026/12/16/no-16-uconn-has-another-injury-concern-after-center-najai-hines-hurts-his-ankle/",
      "date": "2026-12-16"
     }
-   ]
+   ],
+   "swings": {
+    "Georgetown": "Nothing found: the market moved on Georgetown without a clear reason."
+   }
   },
   "401920574": {
    "checked": "2026-12-21T16:50:17-05:00",
@@ -4989,6 +4992,37 @@
   },
   "401921759": {
    "checked": "2026-12-22T11:20:12-05:00"
+  },
+  "401929173": {
+   "checked": "2026-12-22T15:22:26-05:00",
+   "verdict": "unexplained",
+   "basis": "unclear",
+   "why": "New Mexico guard Hudson Mayes missed the last two games and his status is unknown. We found no news that explains the difference.",
+   "story": "New Mexico played its last two games without Hudson Mayes, who plays about 26 minutes a game, and no report gives his status for Boise State. If he returns, the Lobos are likely stronger than their recent results. Boise State lost at home to Santa Clara on Monday.",
+   "numbers": {
+    "gap_left": 4.8
+   },
+   "sources": [
+    {
+     "source": "Rotowire",
+     "url": "https://www.rotowire.com/cbasketball/player/hudson-mayes-27581",
+     "date": "2026-12-22"
+    }
+   ],
+   "reasons": [
+    {
+     "text": "Mayes missed New Mexico's losses at UC Irvine and win over Mercer; no injury report was found for him.",
+     "source": "Rotowire",
+     "url": "https://www.rotowire.com/cbasketball/player/hudson-mayes-27581",
+     "date": "2026-12-22"
+    }
+   ]
+  },
+  "401920576": {
+   "checked": "2026-12-22T15:22:26-05:00",
+   "swings": {
+    "Marquette": "Nothing found: the market moved on Marquette without a clear reason."
+   }
   }
  }
 }
