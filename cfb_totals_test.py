@@ -14,6 +14,13 @@ FIXED BEFORE THE FIRST RUN:
   PASS = smaller average miss than 'current' in BOTH halves, and the 95% range of the improvement (bootstrap by week) above zero.
   BUILD 'stats' only if it passes and also beats 'recal' in both halves; otherwise 'recal' if that passes.
   Left out from the start: weather (added nothing to the NFL total with a realistic forecast) and quarterbacks (Dylan's rule).
+
+SECOND ROUND, 2026-12-21 ("fix the college totals running high and retest"). 'stats' ran 0.87 high: its intercept holds the scoring
+level of the training seasons, and college scoring has fallen since. Same games as round one, so this is a second look at them.
+FIXED BEFORE THE RUN:
+  level     'stats' measured from the live model's own current average game (L): actual - L ~ (live - L) + the same stats, same ridge
+  PASS = round one's rule against 'current', AND average error within 0.5 points in both halves, AND smaller miss than 'recal' in
+  both halves, AND overall miss no worse than 'stats'. One version only; nothing else gets tried if it fails.
 Run: CFB_DATA=<folder with research_cache> python cfb_totals_test.py
 """
 import json
@@ -93,8 +100,22 @@ def ridge(X, y, Z):
 
 
 def _base(g):
-    return tt.walk_forward(pd.DataFrame({'id': g.id, 'date': g.date.dt.strftime('%Y-%m-%d'), 'season': g.season, 'home': g.homeTeam, 'away': g.awayTeam,
-                                         'hp': g.homePoints, 'ap': g.awayPoints, 'neutral': g.neutral}), 'cfb')[['id', 'ours']]
+    """The live points-only total plus L, the average game it assumes that day (the live card's 'average')."""
+    solve, seen = tt._solve, {}
+
+    def spy(past, idx, day, *a):
+        q, n = solve(past, idx, day, *a), len(idx)
+        seen[pd.Timestamp(day)] = (2 * (q[2 * n] + q[:n].mean() + q[n:2 * n].mean()), 2 * q[2 * n])
+        return q
+    tt._solve = spy
+    w = tt.walk_forward(pd.DataFrame({'id': g.id, 'date': g.date.dt.strftime('%Y-%m-%d'), 'season': g.season, 'home': g.homeTeam, 'away': g.awayTeam,
+                                         'hp': g.homePoints, 'ap': g.awayPoints, 'neutral': g.neutral}), 'cfb')
+    tt._solve = solve
+    days, L = sorted(seen), []
+    for day, season in zip(w.date, w.season):
+        k = max(x for x in days if x <= day)
+        L.append(seen[k][0] if k >= w.date[w.season == season].min() else seen[k][1])      # before the first fit: last season's level
+    return w.assign(L=L)[['id', 'ours', 'L']]
 
 
 def frame():
@@ -119,6 +140,14 @@ def main():
             tr, te = d[d.season < s], d.season == s
             d.loc[te, v], c = ridge(tr[['ours'] + cols].to_numpy(float), tr.y.to_numpy(float), d.loc[te, ['ours'] + cols].to_numpy(float))
         coef[v] = {k: round(float(b), 2) for k, b in zip(['ours'] + cols, c['b'][1:])}
+    d['level'], cols = np.nan, ['ours'] + STATS
+    z = d[cols].assign(ours=d.ours - d.L)
+    for s in range(FIRST, max(YEARS) + 1):
+        tr, te = d.season < s, d.season == s
+        d.loc[te, 'level'], c = ridge(z[tr].to_numpy(float), (d.y - d.L)[tr].to_numpy(float), z[te].to_numpy(float))
+        d.loc[te, 'level'] += d.L[te]
+    coef['level'] = {k: round(float(b), 2) for k, b in zip(cols, c['b'][1:])}
+    names = [*VARIANTS, 'level']
     d = d[(d.season >= FIRST) & d.close.notna()]
     rng, out, early = np.random.default_rng(7), {}, d.season < SPLIT
     boot = lambda x: (lambda s, k: np.percentile(s[k, 0].sum(1) / s[k, 1].sum(1), [2.5, 97.5]))(
@@ -127,32 +156,40 @@ def main():
     print(f'{len(d)} games {d.season.value_counts().sort_index().to_dict()}; openers for {d.open.notna().sum()}')
     print(f"{'':9}{'miss':>7}{'early':>7}{'late':>7}{'better by (95%)':>24}{'to close':>10}{'real share v open (se)':>24}")
     o = d[d.open.notna()]
-    for v in ['current', *VARIANTS, 'close']:
+    for v in ['current', *names, 'close']:
         e, gain = miss(v), miss('current') - miss(v)
         lo, hi = boot(gain)
         gap, res = o[v] - o.open, o.y - o.open
         b = float((gap * res).sum() / (gap ** 2).sum())
         se = float(np.sqrt(((res - b * gap) ** 2).sum() / (len(o) - 1) / (gap ** 2).sum()))
-        ok = v in VARIANTS and gain[early].mean() > 0 and gain[~early].mean() > 0 and lo > 0
+        ok = v in names and gain[early].mean() > 0 and gain[~early].mean() > 0 and lo > 0
         out[v] = {'miss': round(e.mean(), 3), 'early': round(e[early].mean(), 3), 'late': round(e[~early].mean(), 3), 'gain': round(gain.mean(), 3), 'lo': round(lo, 3),
                   'hi': round(hi, 3), 'to_close': round((d[v] - d.close).abs().mean(), 2), 'share': round(b, 3), 'share_se': round(se, 3), 'pass': bool(ok)}
         r = out[v]
         print(f"{v:9}{r['miss']:7.2f}{r['early']:7.2f}{r['late']:7.2f}{r['gain']:9.3f} ({r['lo']:+.3f}..{r['hi']:+.3f}){r['to_close']:8.2f}{r['share']:12.2f} ({r['share_se']:.2f}) {'PASS' if ok else ''}")
     x = miss('recal') - miss('stats')
     print('stats over recal: early %.3f late %.3f, 95%% %s' % (x[early].mean(), x[~early].mean(), boot(x).round(3)))
-    print(pd.DataFrame({v: miss(v).groupby(d.season).mean() for v in ['current', *VARIANTS, 'close']}).round(2).to_string())
-    print('opener miss (games with one):', round((o.open - o.y).abs().mean(), 2), {v: round((o[v] - o.y).abs().mean(), 2) for v in ['current', *VARIANTS, 'close']})
+    print(pd.DataFrame({v: miss(v).groupby(d.season).mean() for v in ['current', *names, 'close']}).round(2).to_string())
+    print('opener miss (games with one):', round((o.open - o.y).abs().mean(), 2), {v: round((o[v] - o.y).abs().mean(), 2) for v in ['current', *names, 'close']})
     wn = d.groupby('season').date.transform('min')
     ph = pd.cut((d.date - wn).dt.days, [-1, 34, 98, 200], labels=['weeks 1-5', 'weeks 6-14', 'late + bowls'])
-    print(pd.DataFrame({v: miss(v).groupby(ph, observed=True).mean() for v in ['current', *VARIANTS, 'close']}).assign(n=ph.value_counts()).round(2).to_string())
-    print('average error (ours - actual)', {v: round(float((d[v] - d.y).mean()), 2) for v in ['current', *VARIANTS, 'close']}, 'spread', {v: round(float(d[v].std()), 1) for v in ['current', *VARIANTS, 'close']})
-    for v in ('current', 'stats'):
+    print(pd.DataFrame({v: miss(v).groupby(ph, observed=True).mean() for v in ['current', *names, 'close']}).assign(n=ph.value_counts()).round(2).to_string())
+    print('average error (ours - actual)', {v: round(float((d[v] - d.y).mean()), 2) for v in ['current', *names, 'close']}, 'spread', {v: round(float(d[v].std()), 1) for v in ['current', *names, 'close']})
+    print('average error, early / late', {v: (round(float((d[v] - d.y)[early].mean()), 2), round(float((d[v] - d.y)[~early].mean()), 2)) for v in ['current', *names, 'close']})
+    print('average error by season', (d.level - d.y).groupby(d.season).mean().round(2).to_dict(), 'L', d.L.groupby(d.season).mean().round(1).to_dict())
+    b, x = {v: ((d[v] - d.y)[early].mean(), (d[v] - d.y)[~early].mean()) for v in names}, miss('stats') - miss('level')
+    print('level over stats: %.3f, 95%% %s' % (x.mean(), boot(x).round(3)))
+    r = out['level']
+    ok = r['pass'] and max(map(abs, b['level'])) <= 0.5 and r['early'] < out['recal']['early'] and r['late'] < out['recal']['late'] and r['miss'] <= out['stats']['miss']
+    out['level']['pass'] = bool(ok)
+    print('LEVEL', 'PASSES' if ok else 'FAILS', 'the second-round rule')
+    for v in ('current', 'stats', 'level'):
         q = d[((d[v] - d.close).abs() >= 4) & (d.y != d.close)]
         print(f'{v} side at 4+ pts from the close: {(np.sign(q[v] - q.close) == np.sign(q.y - q.close)).mean():.3f} of {len(q)}')
     print('weights, points per 1 sd:', coef)
     json.dump({'n': len(d), 'rows': out, 'weights': coef}, open('cfb_totals_test.json', 'w'), indent=1)
     if '--save' in sys.argv:
-        d[['id', 'season', 'wk', 'date', 'homeTeam', 'awayTeam', 'y', 'open', 'close', 'current', *VARIANTS]].to_csv(f'{DATA}/cfb_totals_preds.csv', index=False)
+        d[['id', 'season', 'wk', 'date', 'homeTeam', 'awayTeam', 'y', 'open', 'close', 'current', *names]].to_csv(f'{DATA}/cfb_totals_preds.csv', index=False)
 
 
 if __name__ == '__main__':

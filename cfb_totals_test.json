@@ -37,13 +37,25 @@
    "share_se": 0.077,
    "pass": true
   },
+  "level": {
+   "miss": 12.922,
+   "early": 13.076,
+   "late": 12.791,
+   "gain": 0.112,
+   "lo": 0.057,
+   "hi": 0.167,
+   "to_close": 2.86,
+   "share": 0.226,
+   "share_se": 0.079,
+   "pass": true
+  },
   "close": {
    "miss": 12.6,
    "early": 12.645,
    "late": 12.562,
    "gain": 0.434,
-   "lo": 0.333,
-   "hi": 0.538,
+   "lo": 0.33,
+   "hi": 0.54,
    "to_close": 0.0,
    "share": 1.156,
    "share_se": 0.112,
@@ -59,6 +71,13 @@
    "ppa": 2.03,
    "sr": 0.54,
    "plays": 2.28,
+   "pshare": 0.01
+  },
+  "level": {
+   "ours": 2.91,
+   "ppa": 2.06,
+   "sr": 0.56,
+   "plays": 2.29,
    "pshare": 0.01
   }
  }
