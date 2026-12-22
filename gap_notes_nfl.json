@@ -1,9 +1,9 @@
 {
  "sport": "nfl",
- "generated": "2026-12-22T04:30:00-05:00",
+ "generated": "2026-12-22T10:36:54-05:00",
  "teams": {
   "JAX": {
-   "checked": "2026-12-20T21:21:04-05:00",
+   "checked": "2026-12-22T10:36:54-05:00",
    "watch": [
     {
      "direction": "unclear",
@@ -145,7 +145,7 @@
    ]
   },
   "PHI": {
-   "checked": "2026-12-20T19:24:53-05:00",
+   "checked": "2026-12-22T10:36:54-05:00",
    "watch": [
     {
      "direction": "too_high",
@@ -192,7 +192,7 @@
    ]
   },
   "PIT": {
-   "checked": "2026-12-20T21:21:04-05:00",
+   "checked": "2026-12-22T10:36:54-05:00",
    "watch": [
     {
      "direction": "too_high",
@@ -322,6 +322,26 @@
      "date": "2026-12-20"
     }
    ]
+  },
+  "DAL": {
+   "checked": "2026-12-22T10:36:54-05:00",
+   "watch": []
+  },
+  "DEN": {
+   "checked": "2026-12-22T10:36:54-05:00",
+   "watch": []
+  },
+  "LA": {
+   "checked": "2026-12-22T10:36:54-05:00",
+   "watch": []
+  },
+  "LV": {
+   "checked": "2026-12-22T10:36:54-05:00",
+   "watch": []
+  },
+  "WAS": {
+   "checked": "2026-12-22T10:36:54-05:00",
+   "watch": []
   }
  },
  "games": {
@@ -817,13 +837,16 @@
      "date": "2026-12-19"
     }
    ],
-   "checked": "2026-12-20T21:21:04-05:00",
+   "checked": "2026-12-22T10:36:54-05:00",
    "swings": {
     "JAX": "Lawrence's concussion kept him out of Sunday's 16-10 win at Houston with Quinn Ewers starting; the Jaguars hope he returns for Dallas (ESPN, Dec. 19)."
    },
    "update": {
     "text": "Trevor Lawrence is not yet cleared; Jaguars hope he plays this week.",
     "at": "2026-12-20T21:21:04-05:00"
+   },
+   "total": {
+    "why": "Jaguars quarterback Trevor Lawrence is not yet cleared, and if backup Quinn Ewers starts again that points to less scoring than the market expects. That makes the difference harder to explain."
    }
   },
   "2026_16_SF_KC": {
@@ -872,10 +895,10 @@
    "total": {
     "why": "We found no news a week out that explains the difference; lineups and weather are not set yet."
    },
-   "checked": "2026-12-20T21:21:04-05:00",
+   "checked": "2026-12-22T10:36:54-05:00",
    "verdict": "partly",
-   "why": "Steelers quarterback Mason Rudolph strained a hamstring and may not play, which would make Pittsburgh weaker. Part of the difference is still unexplained.",
-   "story": "Steelers quarterback Mason Rudolph strained his hamstring in Sunday's 13-13 tie with the Ravens and will have scans, so his status is not decided. If he is out, rookie Will Howard would make his first start, which would hurt Pittsburgh. Panthers quarterback Bryce Young threw four touchdowns in Sunday's 45-20 win over the Bengals.",
+   "why": "Steelers quarterback Mason Rudolph is reported out with a hamstring injury, so Will Howard would start for Pittsburgh. Part of the difference is still unexplained.",
+   "story": "Steelers quarterback Mason Rudolph strained his hamstring in the 13-13 tie with the Ravens, and Dec. 21-22 headlines say rookie Will Howard starts in his place, which hurts Pittsburgh. Panthers quarterback Bryce Young threw four touchdowns in Sunday's 45-20 win over the Bengals.",
    "basis": "reported",
    "numbers": {
     "gap_left": 1.5
@@ -901,8 +924,8 @@
     }
    ],
    "update": {
-    "text": "Steelers quarterback Mason Rudolph strained a hamstring Sunday; his status is undecided.",
-    "at": "2026-12-20T21:21:04-05:00"
+    "text": "Dec. 21-22 headlines report Rudolph out and Will Howard starting; not yet on an official report.",
+    "at": "2026-12-22T10:36:54-05:00"
    }
   },
   "2026_15_NO_TB": {
@@ -942,7 +965,7 @@
    ]
   },
   "2026_16_HOU_PHI": {
-   "checked": "2026-12-21T01:19:53-05:00",
+   "checked": "2026-12-22T10:36:54-05:00",
    "verdict": "explained",
    "why": "Eagles quarterback Joe Milton III left Saturday's game with a high ankle sprain, so backup Tanner McKee would likely start for Philadelphia.",
    "story": "Eagles quarterback Joe Milton III was carted off Saturday against Seattle, and an MRI reportedly shows a high ankle sprain. Backup Tanner McKee finished that game and is the likely starter, which hurts Philadelphia. Texans guard Ed Ingram is out (ankle); Houston's other injuries are mostly questionable tags.",
@@ -966,6 +989,11 @@
     {
      "source": "Yahoo Sports (Heavy)",
      "url": "https://sports.yahoo.com/nfl/articles/eagles-qb-joe-milton-facing-191433675.html",
+     "date": "2026-12-20"
+    },
+    {
+     "source": "Fantasy Footballers (NFL Network)",
+     "url": "https://www.thefantasyfootballers.com/news/654242/joe-milton-iii-appears-unlikely-to-play-in-week-16/",
      "date": "2026-12-20"
     }
    ],
