@@ -1,6 +1,6 @@
 {
  "sport": "cbb",
- "generated": "2026-12-22T11:20:12-05:00",
+ "generated": "2026-12-22T11:53:26-05:00",
  "teams": {
   "Dayton": {
    "checked": "2026-12-19T15:18:24-05:00",
@@ -564,8 +564,17 @@
    "checked": "2026-12-20T15:14:03-05:00"
   },
   "Penn State": {
-   "checked": "2026-12-21T20:22:59-05:00",
-   "watch": []
+   "checked": "2026-12-22T11:53:26-05:00",
+   "watch": [
+    {
+     "direction": "too_high",
+     "since": "2026-12-17",
+     "text": "Center Ivan Juric, Penn State's leading scorer and rebounder, is out with a back injury and has missed the Lafayette game; our rating was built with him.",
+     "source": "Victory Bell Rings",
+     "url": "https://victorybellrings.com/how-to-watch-penn-state-men-s-basketball-vs-st-joe-s-odds-injuries-and-more",
+     "date": "2026-12-22"
+    }
+   ]
   },
   "Providence": {
    "checked": "2026-12-21T18:05:43-05:00",
@@ -1418,6 +1427,22 @@
      "date": "2026-11-24"
     }
    ]
+  },
+  "Bryant": {
+   "watch": [],
+   "checked": "2026-12-22T11:53:26-05:00"
+  },
+  "Harvard": {
+   "watch": [],
+   "checked": "2026-12-22T11:53:26-05:00"
+  },
+  "Idaho": {
+   "watch": [],
+   "checked": "2026-12-22T11:53:26-05:00"
+  },
+  "UC Davis": {
+   "watch": [],
+   "checked": "2026-12-22T11:53:26-05:00"
   }
  },
  "games": {
@@ -4909,36 +4934,38 @@
    }
   },
   "401917179": {
-   "checked": "2026-12-21T20:22:59-05:00",
-   "verdict": "unexplained",
-   "why": "We found no news that explains the difference. Neither team lists an injury, so Penn State's recent form is the only lead.",
-   "story": "Neither Penn State nor Saint Joseph's lists an injury on ESPN. Penn State freshman big man Ivan Juric, who averages about 27 minutes, sat out the Lafayette win on Saturday with no reason given. Penn State rebounded from a 63-115 loss at Illinois with two home wins, and our rating of the Nittany Lions rose after each.",
-   "basis": "unclear",
+   "checked": "2026-12-22T11:53:26-05:00",
+   "verdict": "partly",
+   "why": "Penn State's leading scorer and rebounder, center Ivan Juric, is out with a back injury, which helps explain why the market rates the Nittany Lions lower. Part of the difference is still unexplained.",
+   "story": "Penn State center Ivan Juric, the team's leading scorer and rebounder, is listed out with a lower back injury after leaving the UT Martin game early and missing the Lafayette win. Saint Joseph's has no injuries listed. Penn State's recent two wins came against weaker opponents, so they say little about the team without him.",
+   "basis": "reported",
    "numbers": {
-    "gap_left": 5.5
+    "injury_pts": {
+     "Penn State": 3.5
+    },
+    "gap_left": 2.0
    },
    "sources": [
     {
-     "source": "ESPN game page (DraftKings line)",
-     "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401917179",
-     "date": "2026-12-21"
-    },
-    {
-     "source": "ESPN Penn State injuries",
-     "url": "https://www.espn.com/mens-college-basketball/team/injuries/_/id/213",
-     "date": "2026-12-21"
+     "source": "Victory Bell Rings",
+     "url": "https://victorybellrings.com/how-to-watch-penn-state-men-s-basketball-vs-st-joe-s-odds-injuries-and-more",
+     "date": "2026-12-22"
     }
    ],
    "reasons": [
     {
-     "text": "Penn State has no injuries listed, but Ivan Juric did not play in the Dec. 19 win over Lafayette and his status is unknown.",
-     "source": "ESPN Penn State injuries",
-     "url": "https://www.espn.com/mens-college-basketball/team/injuries/_/id/213",
-     "date": "2026-12-21"
+     "text": "Penn State center Ivan Juric (about 27 minutes a game) is out with a lower back injury.",
+     "source": "Victory Bell Rings",
+     "url": "https://victorybellrings.com/how-to-watch-penn-state-men-s-basketball-vs-st-joe-s-odds-injuries-and-more",
+     "date": "2026-12-22"
     }
    ],
    "swings": {
     "Saint Joseph's": "Nothing found: no injury news for Saint Joseph's; our gap on the Hawks shrank after two lopsided home wins."
+   },
+   "update": {
+    "text": "Ivan Juric is listed out (back) for Tuesday's game.",
+    "at": "2026-12-22T11:53:26-05:00"
    }
   },
   "401920314": {
