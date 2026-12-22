@@ -223,9 +223,9 @@ def check_home(path):
         warns.append('no featured games on the home page')
     feat = os.path.join(os.path.dirname(path), 'featured.html')
     if not os.path.exists(feat):
-        fails.append('Featured page missing')
-    elif 'class="card fx"' not in open(feat, encoding='utf-8').read():
-        warns.append('no games on the Featured page')
+        fails.append('featured.html (old links) missing')
+    if 'id="featured"' not in page:
+        fails.append('the full featured list is missing from the home page')
     return fails, warns
 
 

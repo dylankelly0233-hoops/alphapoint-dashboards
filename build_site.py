@@ -508,9 +508,9 @@ FX = {}        # game id -> its featured card's HTML, with its sport's pop-up fi
 
 def collect_featured(page):
     """
-    Move a built league page's featured games to the Featured page (Dylan, 2026-12-15: one page for every sport): keep
+    Move a built league page's featured games to the home page (Dylan, 2026-12-22; a page of their own before that): keep
     each card in FX and take the tab off the league page. A page kept from the last good build has none left, so its
-    games come from the last Featured page.
+    games come from the last home page.
     """
     stem, path = page[:-5], os.path.join(SITE, page)
     with open(path, encoding='utf-8') as f:
@@ -524,12 +524,13 @@ def collect_featured(page):
         s = s.replace(sec.group(0), '', 1)
         s = re.sub(r'<button data-page="featured" role="tab">.*?</button>', '', s, count=1)
     else:
-        old = os.path.join(LAST_SITE, 'featured.html')
-        if not os.path.exists(old):
-            return
-        with open(old, encoding='utf-8') as f:
-            s0 = f.read()
-        html, tag = s0, ''
+        html, tag = '', ''
+        for name in ('index.html', 'featured.html'):        # featured.html: the last build before the two were merged
+            old = os.path.join(LAST_SITE, name)
+            if os.path.exists(old):
+                with open(old, encoding='utf-8') as f:
+                    s0 = f.read()
+                html += s0.split('<section class="page" id="spots">')[0] if name == 'index.html' else s0
     for part in html.split('<article class="card fx" ')[1:]:
         part = part[:part.rindex('</article>') + 10]
         if f'data-sport="{stem}"' not in part[:200 + len(tag) + 300]:
@@ -564,24 +565,36 @@ def fx_extra():
 
 FX_SCRIPT = """<script>
 (function () {
-  const bs = Array.from(document.querySelectorAll('.fxfilter button'));
+  const all = document.getElementById('featured'), top = document.querySelector('.hometop'), links = Array.from(document.querySelectorAll('.seeall'));
+  if (!all || !top) return;
+  const bs = Array.from(all.querySelectorAll('.fxfilter button')), lead = top.querySelector('.lead'), few = top.lastElementChild;
+  links.forEach(a => { a.dataset.more = a.textContent; });
+  const url = h => { try { history.replaceState(null, '', h || location.pathname); } catch (e) {} };
   const pick = v => {
     if (!bs.some(b => b.dataset.v === v)) v = '';
     bs.forEach(b => b.setAttribute('aria-pressed', b.dataset.v === v ? 'true' : 'false'));
-    document.querySelectorAll('#featured .fx').forEach(c => { c.hidden = !!v && c.dataset.sport !== v; });
-    document.querySelectorAll('#featured .fxgrid').forEach(g => {
-      const none = !Array.from(g.children).some(c => !c.hidden); g.hidden = none; g.previousElementSibling.hidden = none; g.style.display = none ? 'none' : '';
+    all.querySelectorAll('.fx').forEach(c => { c.hidden = !!v && c.dataset.sport !== v; });
+    all.querySelectorAll('.fxgrid').forEach(g => {
+      const none = !Array.from(g.querySelectorAll('.fx')).some(c => !c.hidden); g.hidden = none; g.previousElementSibling.hidden = none; g.style.display = none ? 'none' : '';
     });
+    top.hidden = !!all.offsetParent && (!lead || !!v && lead.querySelector('.fx').dataset.sport !== v);
   };
-  bs.forEach(b => b.addEventListener('click', () => { pick(b.dataset.v); try { history.replaceState(null, '', b.dataset.v ? '#' + b.dataset.v : location.pathname); } catch (e) {} }));
-  const h = location.hash.slice(1);
-  if (bs.some(b => b.dataset.v === h)) pick(h);
+  const show = (on, v) => {
+    all.hidden = !on; few.hidden = on; top.classList.toggle('allopen', on); if (!on) top.hidden = false;
+    links.forEach(a => { a.setAttribute('aria-expanded', on); if (a.closest('.homehead')) a.textContent = on ? 'Show less' : a.dataset.more; });
+    pick(v || '');
+  };
+  links.forEach(a => a.addEventListener('click', e => { e.preventDefault(); const on = all.hidden; show(on); url(on ? '#featured' : '');
+    if (on && !a.closest('.homehead')) { all.style.scrollMarginTop = '120px'; all.scrollIntoView(); } }));
+  bs.forEach(b => b.addEventListener('click', () => { pick(b.dataset.v); url('#featured' + (b.dataset.v ? '~' + b.dataset.v : '')); }));
+  const go = () => { const m = /^#featured(?:~([a-z]+))?$/.exec(location.hash); if (m) { showTab('home'); show(true, m[1]); } };
+  addEventListener('load', go); addEventListener('hashchange', go);
 })();
 </script>"""
 
 
-def featured_page():
-    """featured.html: every sport's featured games on one page, soonest first."""
+def all_featured(skip):
+    """(how many, html) of every featured game but the lead, soonest first: what "See all" opens on the home page (Dylan, 2026-12-22)."""
     now = datetime.now().astimezone()
     tv = {}
     for sport in BEST_SPORTS:
@@ -593,7 +606,7 @@ def featured_page():
     rows = []
     for gid, card in FX.items():
         m = re.search(r'data-kick="([^"]+)"', card)
-        if not m or 'class="card game gx final' in card:
+        if gid == skip or not m or 'class="card game gx final' in card:
             continue
         t = datetime.fromisoformat(m.group(1))
         t = t.astimezone() if t.tzinfo else t.replace(tzinfo=now.tzinfo)
@@ -620,14 +633,7 @@ def featured_page():
     body += theme.method_note(
         'The gap is how far apart our line and the market are. Featured games: prime time and showcase games in the NFL, ranked matchups and upset watches in '
         'college, and a Game of the Day in the NBA and NHL. Research, not picks.')
-    updated = now.strftime('%b %d, %I:%M %p').replace(' 0', ' ')
-    page = theme.render_page(title='Featured games · AlphaPoint Sports', league='Featured', headline='Featured games',
-                             meta_items=[('Updated', updated)], tabs=[('featured', 'Featured games', body)],
-                             extra=fx_extra() + FX_SCRIPT, footer='AlphaPoint Sports · Not financial or gambling advice')
-    page = page.replace('</style>', fx_css(body) + '</style>', 1)
-    return ('<!DOCTYPE html>\n<html lang="en">\n<head>\n<meta charset="utf-8">\n'
-            '<meta name="viewport" content="width=device-width, initial-scale=1">\n'
-            f'</head>\n<body>\n{page}\n</body>\n</html>')
+    return len(rows), body
 
 
 TOP_ROWS = None
@@ -1292,15 +1298,21 @@ SECTION_PAGES = {   # share links for the home page's tabs: page -> (tab, title,
                    'Games that match a strategy that passed our tests, with the reason for each. Research, not picks.'),
     'newsletter': ('newsletter', 'Newsletter · AlphaPoint Sports',
                    'What we tested, what we learned and what changed on the site.'),
+    'featured': ('featured', 'Featured games · AlphaPoint Sports',        # its own page until 2026-12-22; old links still work
+                 'The games worth a closer look in every sport: our line next to the market, the gap, and the news behind it. '
+                 'Research, not picks.'),
 }
 
 
 REAL_PAGES = {'strategies': 'Strategies', 'newsletter': 'Newsletter'}      # the rest of SECTION_PAGES only send people on
 
 
+STUBS = [f'{x}.html' for x in SECTION_PAGES if x not in REAL_PAGES]
+
+
 def section_page(page, title, summary, body):
     """A real page (strategies.html, newsletter.html, one newsletter issue): readable at its own address, with its own title."""
-    if page in DESCRIPTIONS and page not in ISSUE_PAGES or page in ('404.html', 'featured.html'):
+    if page in DESCRIPTIONS and page not in ISSUE_PAGES or page == '404.html':
         raise ValueError(f'newsletter Link: {page} is already a page')
     DESCRIPTIONS[page] = summary
     if page not in ISSUE_PAGES:
@@ -1325,7 +1337,7 @@ def issue_page(link, title, summary, tab=None, body=''):
     page = f'{link}.html'
     if tab is None or link in REAL_PAGES:                # its own page search engines can list (Dylan, 2026-12-22)
         return section_page(page, title, summary, body)
-    if page in DESCRIPTIONS and page not in ISSUE_PAGES or page in ('404.html', 'featured.html'):
+    if page in DESCRIPTIONS and page not in ISSUE_PAGES or page == '404.html':
         raise ValueError(f'newsletter Link: {link} is already a page')
     to = f'index.html?utm_source=share&amp;utm_campaign={link}#{tab or f'newsletter~{link}'}'
     DESCRIPTIONS[page] = summary
@@ -1335,7 +1347,7 @@ def issue_page(link, title, summary, tab=None, body=''):
         f.write(f'<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width">'
                 f'<title>{theme.esc(title)}</title></head><body style="font:16px system-ui,sans-serif;padding:24px">'
                 f'<p><a id="to" href="{to}">Read: {theme.esc(title)}</a></p>'
-                '<script>location.replace(document.getElementById("to").href)</script></body></html>')
+                '<script>location.replace(document.getElementById("to").href+(/^#[a-z]+$/.test(location.hash)?"~"+location.hash.slice(1):""))</script></body></html>')
 
 
 def newsletter_tab():
@@ -1558,7 +1570,7 @@ def add_strips():
     """The strip of games under the header: a sport page shows its own next games, every other page the biggest ones."""
     now = datetime.now()
     games = all_games()
-    for page in [p for p in sorted(ACTIVE)] + ['index.html', 'featured.html']:
+    for page in [p for p in sorted(ACTIVE)] + ['index.html']:
         path = os.path.join(SITE, page)
         if not os.path.exists(path):
             continue
@@ -1590,6 +1602,7 @@ def landing(results):
     n_proven = spots_html.count('<li data-sport')
     games = all_games()
     gid, lead = lead_game()
+    n_all, every = all_featured(gid)
     live = [x for x in LEAGUES if any(g['league'] == x for g in games)]
     show = [x for x in ('nfl', 'cbb', 'cfb', 'nba', 'nhl') if x in live][:2]
     stale = [SPORT_LABEL[p[:-5]] for p in sorted(ACTIVE) if not results.get(p, True)]
@@ -1597,9 +1610,12 @@ def landing(results):
     picks = marquee.pick([g for g in rest if g['gid'] in FX] or rest, 6)
     home = ('<p class="hometag"><b>Our line, the market\u2019s line, and the news behind the gap.</b> Every game, free. '
             '<a href="index.html#guide" onclick="if(showTab(&#39;guide&#39;)){scrollTo(0,0);return false}">How it works</a></p>'
-            '<div class="homehead"><h2>Featured games</h2><a href="featured.html">See all</a></div>'
+            '<div class="homehead"><h2>Featured games</h2>'
+            + (f'<a class="seeall" href="#featured" aria-expanded="false" aria-controls="featured">See all {n_all + bool(lead)}</a>' if n_all else '') + '</div>'
             f'<div class="hometop{"" if lead else " nolead"}">{lead}<div>'
-            f'{marquee_list(picks) if picks else "<p>No games in the next week.</p>"}</div></div>'
+            f'{marquee_list(picks) if picks else "<p>No games in the next week.</p>"}'
+            + (f'<a class="morelink seeall" href="#featured" aria-expanded="false" aria-controls="featured">All {n_all + bool(lead)} featured games</a>' if n_all else '')
+            + f'</div></div><div id="featured" hidden>{every}</div>'
             f'<div class="home3">{"".join(ratings_list(x) for x in show)}{injury_list(games)}</div>'
             '<p class="homenote">We rate every team, set our own line for each game and compare it with the betting market. The '
             'Research Assistant then looks for why they differ. Research and education, not picks. '
@@ -1619,7 +1635,7 @@ def landing(results):
                                    # Model performance is private since 2026-11-23 (Dylan: 'track it here, not publicly'):
                                    # performance.json still feeds the daily digest and weekly email; perf_tab() is kept
                                    ('guide', 'How to use', guide()), ('info', 'Info', info)],
-                             extra=fx_extra(), footer='AlphaPoint Sports · Not financial or gambling advice')
+                             extra=fx_extra() + FX_SCRIPT, footer='AlphaPoint Sports · Not financial or gambling advice')
     page = page.replace('</style>', fx_css(home) + LANDING_CSS + perf_page.PERF_CSS + '</style>', 1)
     return ('<!DOCTYPE html>\n<html lang="en">\n<head>\n<meta charset="utf-8">\n'
             '<meta name="viewport" content="width=device-width, initial-scale=1">\n'
@@ -1689,8 +1705,8 @@ def site_extras():
     AI search tools that link to pages (ChatGPT-User, OAI-SearchBot, PerplexityBot: Dylan, 2026-12-22). Crawlers only read
     robots.txt at the root of a domain, so it takes effect once the site has its own domain.
     """
-    pages = (['index.html', 'featured.html'] + [p for p, *_ in DASHBOARDS if p in ACTIVE]
-             + [p for p in ISSUE_PAGES if p != 'best-spots.html'] + ['legal.html'])
+    pages = (['index.html'] + [p for p, *_ in DASHBOARDS if p in ACTIVE]
+             + [p for p in ISSUE_PAGES if p not in STUBS] + ['legal.html'])
     day = datetime.now().strftime('%Y-%m-%d')
     urls = ''.join(f'<url><loc>{LIVE_SITE}{"" if p == "index.html" else p}</loc><lastmod>{day}</lastmod></url>'
                    for p in pages if os.path.exists(os.path.join(SITE, p)))
@@ -1813,7 +1829,6 @@ def perf_tab():
 
 
 DESCRIPTIONS = {   # <meta name="description"> and the link-preview text (Dylan, 2026-11-23: cosmetic pass)
-    'featured.html': 'The games worth a closer look in every sport: our line next to the market, the gap, and the news behind it. Research, not picks.',
     'index.html': 'Our line next to the market for every NFL, college football, college basketball, NBA and NHL game, with '
                   'power ratings, injuries and the news behind the gap. Research, not picks.',
     'cfb.html': 'College football power ratings, fair lines and research for every FBS game: line moves, injuries and '
@@ -1834,7 +1849,6 @@ DESCRIPTIONS = {   # <meta name="description"> and the link-preview text (Dylan,
 
 TITLES = {     # what people search for (Dylan, 2026-12-22); {week} is filled from the page's next NFL game
     'index.html': 'AlphaPoint Sports: Power Ratings, Fair Lines & Game Research',
-    'featured.html': 'Featured Games: Our Line vs. the Market | AlphaPoint Sports',
     'nfl.html': 'NFL Power Ratings & {week} Lines | AlphaPoint Sports',
     'cfb.html': 'College Football Power Ratings & Lines | AlphaPoint Sports',
     'cbb.html': 'College Basketball Power Ratings & Lines | AlphaPoint Sports',
@@ -1889,7 +1903,7 @@ def head_tags(page):
         s = s.replace(m.group(0), '', 1)
         tags.insert(0, f'<title>{title}</title>')
     if page != '404.html':
-        tags.append(f'<link rel="canonical" href="{LIVE_SITE if page == "best-spots.html" else url}">')
+        tags.append(f'<link rel="canonical" href="{LIVE_SITE if page in STUBS else url}">')
     tags = '\n'.join(tags) + '\n'
     s = s.replace('</head>', tags + '</head>', 1)
     with open(path, 'w', encoding='utf-8') as f:
@@ -1957,7 +1971,7 @@ def main():
             collect_featured(page)
         except Exception as e:                      # never block publishing: the league page keeps its own Featured tab
             print(f'  ! {page}: featured games not moved: {e}')
-    for page, render in (('featured.html', featured_page), ('index.html', lambda: landing(results)), ('legal.html', legal_page)):
+    for page, render in (('index.html', lambda: landing(results)), ('legal.html', legal_page)):
         try:
             html = render()
         except Exception:
@@ -1984,7 +1998,7 @@ def main():
         site_extras()
     except Exception as e:                          # cosmetic: never block publishing
         print(f'  ! 404 / sitemap / robots: {e}')
-    for page in [p for p, *_ in DASHBOARDS] + ['index.html', 'featured.html', 'legal.html', '404.html'] + ISSUE_PAGES:
+    for page in [p for p, *_ in DASHBOARDS] + ['index.html', 'legal.html', '404.html'] + ISSUE_PAGES:
         if os.path.exists(os.path.join(SITE, page)):
             try:
                 head_tags(page)

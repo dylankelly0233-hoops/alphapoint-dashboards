@@ -29,7 +29,7 @@ PAID = {
     'nlbody': 'This issue',                          # Newsletter tab: titles and dates free, the text for members
 }
 # Featured games are the teaser (Dylan, 2026-12-06): write-up and full Research Assistant are free on the home page and
-# on the Featured page (featured.html). Strategies and pricing stay members-only there too.
+# in its full featured list. Strategies and pricing stay members-only there too.
 FEATURED_FREE = {'gra', 'gapwhy'}
 # Row labels that must be gone. They catch a paid row whose class was renamed without updating PAID.
 LABELS = {'Research Assistant': 'gra', 'Strategies': 'strats', 'Our pricing': 'pricing'}

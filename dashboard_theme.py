@@ -1320,7 +1320,7 @@ h3.fxday { margin: 18px 0 0; font: 700 24px/1.1 var(--display); padding-bottom: 
 .listed .card.game.gx .gmkt.none > b, .listed .card.game.gx .gmkt.none > span:not(.k) { font: 500 14px/1.3 var(--body) !important; color: var(--muted); white-space: normal; }
 /* Home page */
 .homehead { display: flex; align-items: baseline; justify-content: space-between; gap: 16px; padding: 4px 0 9px; border-bottom: 3px solid var(--rule); } .homehead h2 { margin: 0; font: 800 30px/1.1 var(--display); } .homehead a { color: var(--accent); font-weight: 600; text-decoration: none; }
-.hometop { display: grid; grid-template-columns: minmax(0, 1fr) 404px; gap: 40px; } .hometop.nolead { grid-template-columns: 1fr; }
+.hometop { display: grid; grid-template-columns: minmax(0, 1fr) 404px; gap: 40px; } .hometop.nolead, .hometop.allopen { grid-template-columns: 1fr; } .hometop[hidden] { display: none; }
 .lead .d { margin: 0; padding: 9px 0 8px; font-size: 15px; line-height: 1.3; color: var(--muted); } .lead .d b { color: var(--ink); font-weight: 600; } .lead .fx-top, .lead .card.game.gx > header { display: none; }
 .lead .fx { margin: 0; }
 .lead .card.game.gx { display: grid; grid-template-columns: 1fr 1fr; border: 0; border-radius: 0; background: none; }
@@ -1475,8 +1475,8 @@ document.querySelectorAll('nav.tabs button').forEach(b => b.onclick = () => {
 // spots) also opens that game's card: switches to its week if needed, scrolls to it, expands it and highlights it.
 (function () {
   const [tab, card] = location.hash.slice(1).split('~');
-  // Featured moved to its own page (2026-12-15): old links to a sport's Featured tab still work
-  if (tab === 'featured' && !document.getElementById('featured')) { location.replace('featured.html#' + (location.pathname.split('/').pop() || '').replace('.html', '')); return; }
+  // Featured games are on the home page (2026-12-22): old links to a sport's Featured tab still work
+  if (tab === 'featured' && !document.getElementById('featured')) { location.replace('index.html#featured~' + (location.pathname.split('/').pop() || '').replace('.html', '')); return; }
   if (!showTab(tab)) showTab(document.querySelector('nav.tabs button').dataset.page);
   if (!card || !card.startsWith('g-')) return;
   const page = document.getElementById(tab);
@@ -2193,7 +2193,7 @@ LOGO_SVG = ('<svg class="logo-mk" viewBox="0 0 160 160" aria-hidden="true"><rect
 
 
 # One row of sport links on every page (2026-12-15: move between sports without going back to the home page)
-SITE_NAV = [('featured.html', 'Featured'), ('nfl.html', 'NFL'), ('cfb.html', 'CFB'), ('cbb.html', 'CBB'), ('nba.html', 'NBA'), ('nhl.html', 'NHL')]
+SITE_NAV = [('index.html', 'Home'), ('nfl.html', 'NFL'), ('cfb.html', 'CFB'), ('cbb.html', 'CBB'), ('nba.html', 'NBA'), ('nhl.html', 'NHL')]
 
 
 # The heading on each sport's page (its tabs say the rest)
