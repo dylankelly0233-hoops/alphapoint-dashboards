@@ -28,6 +28,9 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 SPORTS = ('nfl', 'cfb', 'cbb', 'nba', 'nhl')
 KEEP_DAYS = {'nfl': 30, 'cfb': 30, 'cbb': 2, 'nba': 7, 'nhl': 7}       # college basketball plays up to 150 games a day
 KIND = {'nba': ('Line & Injuries', 'our line'), 'nhl': ('Win Odds & Goalies', 'our win chances')}      # search title, description
+SITE = 'https://alphapointsports.com/'
+LEAGUE = {'cfb': 'College football', 'cbb': 'College basketball'}
+SPORT = {'nfl': 'American Football', 'cfb': 'American Football', 'cbb': 'Basketball', 'nba': 'Basketball', 'nhl': 'Ice Hockey'}
 ROUNDS = {19: 'Wild Card', 20: 'Divisional Round', 21: 'Conference Championship', 22: 'Super Bowl'}
 PAGE_RE = re.compile(rf'^(?:{"|".join(SPORTS)})-[a-z0-9-]+-\d{{4}}(?:-\d\d-\d\d)?\.html$')
 NOTE = '<p class="gpnote">This game has started or is over. These are the numbers from before it began.</p>'
@@ -86,6 +89,25 @@ def shared_files(site):
     return out
 
 
+def for_search(g, card):
+    """
+    The matchup, sport and start time in the form search engines read (schema.org; Dylan, 2026-12-22), and where the page sits
+    on the site. Only what the page itself shows: Google's rule. No venue, as the page has none, so no Google event listing.
+    """
+    from zoneinfo import ZoneInfo
+    away, home = [f'{c} {n}'.strip() for c, n in zip((*g['cities'], '', '')[:2], g['names'])]
+    team = lambda n: {'@type': 'SportsTeam', 'name': n, 'sport': SPORT[g['league']]}
+    url, league = SITE + name_of(g), LEAGUE.get(g['league'], g['league'].upper())
+    title = f'{g["names"][0]} {"vs." if g["neutral"] else "at"} {g["names"][1]}'
+    game = {'@type': 'SportsEvent', 'name': f'{away} {"vs." if g["neutral"] else "at"} {home}', 'sport': SPORT[g['league']], 'url': url,
+            'startDate': f'{g["kick"]:%Y-%m-%d}' if 'TBD' in card else g['kick'].replace(tzinfo=ZoneInfo('America/New_York')).isoformat(),
+            **({'competitor': [team(away), team(home)]} if g['neutral'] else {'awayTeam': team(away), 'homeTeam': team(home)})}
+    trail = [('Home', SITE), (league, f'{SITE}{g["league"]}.html'), (title, url)]
+    crumbs = {'@type': 'BreadcrumbList', 'itemListElement': [{'@type': 'ListItem', 'position': i, 'name': n, 'item': u} for i, (n, u) in enumerate(trail, 1)]}
+    text = json.dumps({'@context': 'https://schema.org', '@graph': [game, crumbs]}, ensure_ascii=False).replace('<', '\\u003c')
+    return f'<script type="application/ld+json">{text}</script>'
+
+
 def page_html(g, card, tag, colors, badges, others, files, extra, when):
     """The finished page (without head tags) for one game."""
     away, home = g['names']
@@ -109,11 +131,10 @@ def page_html(g, card, tag, colors, badges, others, files, extra, when):
     page = page.replace(f'<style>{theme.badge_css()}</style>', f'<style>{badges}</style>', 1)
     page = page.replace(f'<script>{theme.JS}</script>', f'<script src="{files[1]}"></script>', 1)
     return ('<!DOCTYPE html>\n<html lang="en">\n<head>\n<meta charset="utf-8">\n<meta name="viewport" content="width=device-width, initial-scale=1">\n'
-            f'<meta name="ap-kick" content="{g["kick"].isoformat()}">\n</head>\n<body>\n{page}\n</body>\n</html>')
+            f'<meta name="ap-kick" content="{g["kick"].isoformat()}">\n{for_search(g, card)}\n</head>\n<body>\n{page}\n</body>\n</html>')
 
 
 # ---- link-preview pictures -------------------------------------------------------------------------------------------
-LEAGUE = {'cfb': 'College football', 'cbb': 'College basketball'}
 
 
 def chrome():
