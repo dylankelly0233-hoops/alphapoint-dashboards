@@ -32,13 +32,13 @@ def _own_feed(sport, today, days):
     if sport == 'cbb':
         import cbb_value_metrics as vm
         for g in vm.cbbd_get('/games', {'season': vm.SEASON, 'startDateRange': (lo - timedelta(days=1)).isoformat(),
-                                        'endDateRange': (today + timedelta(days=1)).isoformat()}) or []:
+                                        'endDateRange': (today + timedelta(days=1)).isoformat()}, reuse_min=30) or []:
             if str(g.get('status', '')).lower() == 'final':
                 out.append((pd.Timestamp(g['startDate']).tz_convert('UTC'), g.get('homeTeam'), g.get('awayTeam'),
                             str(g.get('sourceId') or g.get('id'))))
     elif sport == 'cfb':
         import cfb_value_metrics as vm
-        for g in vm.cfbd_get('/scoreboard', params={'classification': 'fbs'}) or []:
+        for g in vm.cfbd_get('/scoreboard', params={'classification': 'fbs'}, reuse_min=30) or []:
             if str(g.get('status', '')).lower() == 'completed':
                 out.append((pd.Timestamp(g['startDate']).tz_convert('UTC'), (g.get('homeTeam') or {}).get('name'),
                             (g.get('awayTeam') or {}).get('name'), str(g.get('id'))))

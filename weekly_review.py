@@ -132,6 +132,10 @@ def results(sport, log):
         neu = started['neutral'].astype(str).str.lower().isin(['1', '1.0', 'true'])
         redo = started[neu & (started['game_id'].map(src).fillna('') != 'cbbd')]
         need = pd.concat([need, redo]).drop_duplicates('game_id')
+    if sport in ('cbb', 'cfb') and datetime.now(ET).hour != 6:
+        # games that never get a score (postponed, small-college opponents) were asked for twice on every update, about 8 of
+        # its 26 calls (2026-12-23): after 3 days, only the 6 AM update still asks
+        need = need[need['kickoff'] > datetime.now(timezone.utc) - timedelta(days=3)]
     if len(need):
         if sport == 'cfb':
             fetched = _cfb_scores()

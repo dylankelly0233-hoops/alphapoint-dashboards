@@ -73,11 +73,15 @@ def _stale(path):
 REFUSED = []      # endpoints refused for too many calls (429): the page then keeps its last good copy (cbb_dashboard.slate)
 
 
-def cbbd_get(endpoint, params):
-    try:
+def cbbd_get(endpoint, params, reuse_min=0):
+    import call_saver
+
+    def ask():
         r = requests.get(f'{CBBD_BASE}{endpoint}', headers=CBBD_HEADERS, params=params, timeout=60)
         r.raise_for_status()
         return r.json()
+    try:
+        return call_saver.get('cbbv', CBBD_BASE, endpoint, params, ask, reuse_min)
     except Exception as e:
         print(f'  ! CBBD {endpoint}: {e}')
         if getattr(getattr(e, 'response', None), 'status_code', None) == 429:
@@ -126,8 +130,9 @@ def mark_full(path):
 # 2. DATA
 # ==========================================
 def d1_teams():
+    import freshness as fr
     path = _cache('teams')
-    if not _stale(path):
+    if not fr.stale(path, 24):                # names and colors: once a day, not after every final
         old = pd.read_csv(path)
         if 'abbr' in old:                     # team badges need the abbreviation and second color (2026-11-23)
             return old

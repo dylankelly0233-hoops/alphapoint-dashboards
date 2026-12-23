@@ -46,11 +46,13 @@ import numpy as np
 import pandas as pd
 import requests
 
+import call_saver
 import cfb_value_metrics as vm
 import cfb_model as cfbm
 import systems as sy
 import gap_research as gr
 import crowd
+import freshness
 import valuation as val
 import totals as tot
 import cfb_totals
@@ -344,7 +346,7 @@ def value_signal(c):
 # ==========================================
 def current_week():
     """(week, season_type) for the first calendar week that hasn't ended yet."""
-    cal = vm.cfbd_get('/calendar', params={'year': YEAR})
+    cal = vm.cfbd_get('/calendar', params={'year': YEAR}, reuse_min=360)
     now = datetime.now(timezone.utc)
     for wk in cal:
         end = pd.Timestamp(wk.get('endDate') or wk.get('lastGameStart'))
@@ -362,7 +364,7 @@ def bowl_season():
     import time
     for wait in (0, 10, 20):     # a timeout here once built the page with Army-Navy only, no bowls (2026-12-07 test)
         time.sleep(wait)
-        cal = vm.cfbd_get('/calendar', params={'year': YEAR}) or []
+        cal = vm.cfbd_get('/calendar', params={'year': YEAR}, reuse_min=360) or []
         if cal:
             break
     else:
@@ -489,7 +491,7 @@ def fetch_week_lines(week, season_type):
     CFBD sometimes swaps a neutral-site game's home/away without re-orienting every book's stored line (Indiana-UCLA,
     Big Ten title game, 2026-12-02: Bovada kept +14 with Indiana now home), so openers that point the other way from
     the same book's current line are dropped, and pick_line() checks each book against the others."""
-    data = vm.cfbd_get('/lines', params={'year': YEAR, 'week': week, 'seasonType': season_type})
+    data = vm.cfbd_get('/lines', params={'year': YEAR, 'week': week, 'seasonType': season_type}, reuse_min=call_saver.REUSE_MIN)
     rank = {b: i for i, b in enumerate(vm.BOOK_PRIORITY)}
     out = {}
     for g in data:
@@ -621,7 +623,7 @@ def build_own_ratings(teams, model):
 
 
 def build_schedule(week, season_type, p4_names, power, fcs, metrics, model=None):
-    games = vm.cfbd_get('/games', params={'year': YEAR, 'week': week, 'seasonType': season_type})
+    games = vm.cfbd_get('/games', params={'year': YEAR, 'week': week, 'seasonType': season_type}, reuse_min=call_saver.REUSE_MIN)
     tv = week_tv(week, season_type)
     lines = fetch_week_lines(week, season_type)
     hist_last = _history_last()
@@ -770,7 +772,7 @@ def fetch_venues():
 
 def fetch_team_meta():
     """school → (ESPN team id, primary color, mascot) for every team CFBD lists this season, FBS and FCS."""
-    if not vm.cache_stale(META_CACHE):
+    if not freshness.stale(META_CACHE, 24):          # names and colors: once a day, not after every final
         df = pd.read_csv(META_CACHE)
     else:
         data = vm.cfbd_get('/teams', params={'year': YEAR})

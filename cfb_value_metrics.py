@@ -86,14 +86,15 @@ FBS_CACHE      = f'cfbv_fbs_teams_{YEAR}.csv'
 # ==========================================
 # 2. API UTILITIES
 # ==========================================
-def cfbd_get(endpoint, params=None, timeout=20):
-    try:
-        r = requests.get(
-            f'{CFBD_BASE}{endpoint}', headers=CFBD_HEADERS,
-            params=params, timeout=timeout
-        )
+def cfbd_get(endpoint, params=None, timeout=20, reuse_min=0):
+    import call_saver
+
+    def ask():
+        r = requests.get(f'{CFBD_BASE}{endpoint}', headers=CFBD_HEADERS, params=params, timeout=timeout)
         r.raise_for_status()
         return r.json()
+    try:
+        return call_saver.get('cfbv', CFBD_BASE, endpoint, params, ask, reuse_min)
     except Exception as e:
         print(f'  ! CFBD {endpoint}: {e}')
         return []
@@ -109,7 +110,8 @@ def cache_stale(path):
 # ==========================================
 def fetch_fbs_teams():
     """Return set of FBS team names for the season — used to filter out FCS games."""
-    if not cache_stale(FBS_CACHE):
+    import freshness
+    if not freshness.stale(FBS_CACHE, 24):         # the team list: once a day, not after every final
         return set(pd.read_csv(FBS_CACHE)['team'].tolist())
     data = cfbd_get('/teams/fbs', params={'year': YEAR})
     teams = [t['school'] for t in data if 'school' in t]
@@ -189,7 +191,8 @@ def fetch_ppa():
 def fetch_team_stats():
     """
     Compute per-game offensive success rate from play-by-play data.
-    ~17 API calls (one per week) — same pattern as /ppa/games.
+    One API call per week of play-by-play, kept in cfbv_srweek_{year}_{type}_{week}.csv: only the newest two weeks and the
+    bowls are asked again (late corrections), so a refresh is ~3 calls instead of 23 (2026-12-23).
 
     Standard CFB success rate thresholds:
       1st down  : gain >= 50% of yards to go (5 on 1st-and-10; scales on 1st-and-goal)
@@ -205,22 +208,41 @@ def fetch_team_stats():
         if not df.empty:
             return df
 
-    print('  Fetching play-by-play by week to compute success rate (~17 calls)...')
-    raw_plays = []
+    print('  Fetching play-by-play by week to compute success rate...')
+    kept = []
 
-    for week in range(1, 18):
-        data = cfbd_get('/plays', params={'year': YEAR, 'week': week, 'seasonType': 'regular'})
-        if data:
-            raw_plays.extend(data)
-            print(f'    Week {week:>2}: {len(data):>5} plays', flush=True)
+    try:         # weeks that have finished games, from the results just refreshed above
+        g = pd.read_csv(GAMES_CACHE)
+        played = {s: sorted(set(g[g['season_type'] == s]['week'].astype(int))) for s in ('regular', 'postseason')}
+    except (OSError, KeyError, ValueError):
+        played = {'regular': list(range(1, 18)), 'postseason': [1]}
+    path = lambda s, w: f'cfbv_srweek_{YEAR}_{s}_{w}.csv'
+    for s, weeks in played.items():
+        for w in weeks:
+            settled = s == 'regular' and (w not in weeks[-2:] or bool(played['postseason']))
+            if settled and os.path.exists(path(s, w)):
+                kept.append(pd.read_csv(path(s, w)))
+                continue
+            rows = _success_rows(cfbd_get('/plays', params={'year': YEAR, 'week': w, 'seasonType': s}) or [])
+            if not rows.empty:
+                rows.to_csv(path(s, w), index=False)
+            elif os.path.exists(path(s, w)):         # no answer this time: the saved week beats a hole
+                rows = pd.read_csv(path(s, w))
+            kept.append(rows)
 
-    for week in range(1, 7):
-        data = cfbd_get('/plays', params={'year': YEAR, 'week': week, 'seasonType': 'postseason'})
-        if data:
-            raw_plays.extend(data)
+    kept = [k for k in kept if not k.empty]
+    if not kept:
+        print('  ! No play data returned — success rate will be unavailable.')
+        pd.DataFrame(columns=['game_id', 'team', 'success_rate']).to_csv(ADV_BOX_CACHE, index=False)
+        return pd.DataFrame()
+    df = pd.concat(kept, ignore_index=True).drop_duplicates(['game_id', 'team'])
+    df.to_csv(ADV_BOX_CACHE, index=False)
+    print(f'  {len(df)} team-game success rates computed.')
+    return df
 
-    print(f'  {len(raw_plays):,} total plays fetched. Computing success rates...')
 
+def _success_rows(raw_plays):
+    """[game_id, team, success_rate] from one week's plays."""
     records = []
     for play in raw_plays:
         game_id = play.get('gameId')
@@ -256,19 +278,12 @@ def fetch_team_stats():
         records.append({'game_id': int(game_id), 'team': offense, 'success': int(success)})
 
     if not records:
-        print('  ! No play data returned — success rate will be unavailable.')
-        pd.DataFrame(columns=['game_id', 'team', 'success_rate']).to_csv(ADV_BOX_CACHE, index=False)
-        return pd.DataFrame()
-
-    df = (pd.DataFrame(records)
-            .groupby(['game_id', 'team'])['success']
-            .mean()
-            .reset_index()
-            .rename(columns={'success': 'success_rate'}))
-
-    df.to_csv(ADV_BOX_CACHE, index=False)
-    print(f'  {len(df)} team-game success rates computed.')
-    return df
+        return pd.DataFrame(columns=['game_id', 'team', 'success_rate'])
+    return (pd.DataFrame(records)
+              .groupby(['game_id', 'team'])['success']
+              .mean()
+              .reset_index()
+              .rename(columns={'success': 'success_rate'}))
 
 
 def fetch_lines():

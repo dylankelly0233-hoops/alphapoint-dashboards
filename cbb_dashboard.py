@@ -328,9 +328,10 @@ def slate(back=6):
     today = datetime.now().date()
     lo, hi = (today - timedelta(days=back)).isoformat(), (today + timedelta(days=LOOKAHEAD_DAYS + 1)).isoformat()
     q = {'season': SEASON, 'startDateRange': lo, 'endDateRange': hi}
-    games = vm.cbbd_get('/games', q) or []
-    lines = {x.get('gameId'): x.get('lines') or [] for x in (vm.cbbd_get('/lines', q) or [])}
-    media = {x.get('gameId'): x.get('broadcasts') or [] for x in (vm.cbbd_get('/games/media', q) or [])}
+    from call_saver import REUSE_MIN
+    games = vm.cbbd_get('/games', q, reuse_min=REUSE_MIN) or []
+    lines = {x.get('gameId'): x.get('lines') or [] for x in (vm.cbbd_get('/lines', q, reuse_min=REUSE_MIN) or [])}
+    media = {x.get('gameId'): x.get('broadcasts') or [] for x in (vm.cbbd_get('/games/media', q, reuse_min=360) or [])}
     # 2026-12-23: the month's calls ran out and the page went out with no games. Fail instead: build_site keeps the last good page.
     if {'/games', '/lines'} & set(vm.REFUSED) or (not games and (today.month in (11, 12, 1, 2, 3))):
         raise RuntimeError('CBBD sent no games or lines (monthly calls used up?): keeping the last good page')
