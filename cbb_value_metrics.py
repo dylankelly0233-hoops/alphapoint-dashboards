@@ -70,6 +70,9 @@ def _stale(path):
     return fr.stale(path, CACHE_HOURS, 'cbb')
 
 
+REFUSED = []      # endpoints refused for too many calls (429): the page then keeps its last good copy (cbb_dashboard.slate)
+
+
 def cbbd_get(endpoint, params):
     try:
         r = requests.get(f'{CBBD_BASE}{endpoint}', headers=CBBD_HEADERS, params=params, timeout=60)
@@ -77,6 +80,8 @@ def cbbd_get(endpoint, params):
         return r.json()
     except Exception as e:
         print(f'  ! CBBD {endpoint}: {e}')
+        if getattr(getattr(e, 'response', None), 'status_code', None) == 429:
+            REFUSED.append(endpoint)
         return []
 
 

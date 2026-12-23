@@ -331,6 +331,9 @@ def slate(back=6):
     games = vm.cbbd_get('/games', q) or []
     lines = {x.get('gameId'): x.get('lines') or [] for x in (vm.cbbd_get('/lines', q) or [])}
     media = {x.get('gameId'): x.get('broadcasts') or [] for x in (vm.cbbd_get('/games/media', q) or [])}
+    # 2026-12-23: the month's calls ran out and the page went out with no games. Fail instead: build_site keeps the last good page.
+    if {'/games', '/lines'} & set(vm.REFUSED) or (not games and (today.month in (11, 12, 1, 2, 3))):
+        raise RuntimeError('CBBD sent no games or lines (monthly calls used up?): keeping the last good page')
     logged = _log_sides()
     hist_last = _history_last()
     out = []

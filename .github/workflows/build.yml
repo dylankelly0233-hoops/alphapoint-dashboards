@@ -105,8 +105,17 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          id=$(gh run list -R "${{ github.repository }}" -w build.yml -s success -L 1 --json databaseId -q '.[0].databaseId')
-          [ -n "$id" ] && gh run download "$id" -R "${{ github.repository }}" -n site-full -D /tmp/last && mkdir -p site_last && tar -xf /tmp/last/artifact.tar -C site_last && echo "last good site from run $id" || echo "no last good site"
+          get() { rm -rf /tmp/last && gh run download "$1" -R "${{ github.repository }}" -n site-full -D /tmp/last && mkdir -p "$2" && tar -xf /tmp/last/artifact.tar -C "$2"; }
+          ids=$(gh run list -R "${{ github.repository }}" -w build.yml -s success -L 6 --json databaseId -q '.[].databaseId')
+          id=$(echo $ids | cut -d' ' -f1)
+          [ -n "$id" ] && get "$id" site_last && echo "last good site from run $id" || echo "no last good site"
+          # A CBB page with no games in season is not a good copy (2026-12-23, calls used up): take it from the newest build that has some.
+          case $(date +%m) in 11|12|01|02|03)
+            for i in $(echo $ids | cut -s -d' ' -f2-); do
+              grep -q '<article class="card game' site_last/cbb.html 2>/dev/null && break
+              get "$i" /tmp/older && grep -q '<article class="card game' /tmp/older/cbb.html && cp /tmp/older/cbb*.html site_last/ && echo "CBB page from run $i"
+            done;;
+          esac
 
       - name: Build dashboards
         env:
