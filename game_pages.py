@@ -213,8 +213,10 @@ def keep_played(site, last, made):
             note = final_note(s, scores.setdefault(f[:3], finals.load(f[:3]))) or NOTE
             if note != NOTE or 'class="gpnote"' not in s:
                 s = re.sub(r'<p class="gpnote">.*?</p>', '', s, flags=re.S).replace('<article class="card gp fx"', note + '<article class="card gp fx"', 1)
-        if theme.FOLLOW not in s:                                 # pages made before the X link (2026-12-23)
-            s = s.replace('</style>', theme.FOLLOW_CSS + '</style>', 1)
+        if theme.FOLLOW not in s:                                 # made before the links (2026-12-23), or before a handle changed
+            if 'class="follow"' not in s:
+                s = s.replace('</style>', theme.FOLLOW_CSS + '</style>', 1)
+            s = re.sub(r'<p class="follow">.*?</p>', '', s, flags=re.S)
             s = s.replace('<footer class="foot"><div class="wrap">', '<footer class="foot"><div class="wrap">' + theme.FOLLOW, 1)
         with open(os.path.join(site, f), 'w', encoding='utf-8') as fh:
             fh.write(s)

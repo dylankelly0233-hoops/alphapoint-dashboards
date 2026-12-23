@@ -2121,8 +2121,10 @@ document.querySelectorAll('table.sortable').forEach(t => {
 # On every page (Dylan, 2026-11-22: disclaimers before the site goes public). The full text is legal.html (build_site).
 # Dylan's X account (2026-12-23): one small link at the bottom of every page
 X_HANDLE = 'AlphaPointHQ'
-FOLLOW = (f'<p class="follow">Follow us on X: <a href="https://x.com/{X_HANDLE}" target="_blank" rel="me noopener" '
-          f'data-umami-event="follow-x">@{X_HANDLE}</a></p>')
+TIKTOK_HANDLE = 'alphapointsports'      # he plans to rename it to alphapointhq on 2027-01-15; change it here only
+FOLLOW = (f'<p class="follow">Follow us: <a href="https://x.com/{X_HANDLE}" target="_blank" rel="me noopener" '
+          f'data-umami-event="follow-x">X</a> <span aria-hidden="true">·</span> '
+          f'<a href="https://www.tiktok.com/@{TIKTOK_HANDLE}" target="_blank" rel="me noopener" data-umami-event="follow-tiktok">TikTok</a></p>')
 
 FOLLOW_CSS = '.foot .follow { margin: 0 0 6px; font-size: 14px; color: var(--ink); } .foot .follow a { display: inline-block; padding: 6px 2px; color: var(--accent); font-weight: 600; text-decoration: underline; text-underline-offset: 2px; }'      # same rule as in CSS, for finished game pages made before it
 
