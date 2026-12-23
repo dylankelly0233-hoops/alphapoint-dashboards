@@ -1,25 +1,43 @@
 {
  "sport": "nfl",
  "week": 16,
- "generated": "2026-12-23T10:36:42-05:00",
+ "generated": "2026-12-23T17:37:19-05:00",
  "movers": [
   {
-   "team": "PHI",
    "tag": "QB",
    "qb_status": "new_starter",
-   "text": "Eagles quarterback Joe Milton III (high ankle sprain) did not practice and is not expected to play Thursday; Tanner McKee is expected to start. Coach Nick Sirianni has not named him.",
-   "source": "NBC Sports Philadelphia / NFL Network",
-   "url": "https://www.thefantasyfootballers.com/news/654246/tanner-mckee-preparing-to-start-in-week-16/",
-   "date": "2026-12-22"
+   "text": "Eagles quarterback Joe Milton III (high ankle sprain) is out for the season and on injured reserve; Tanner McKee starts Thursday. Running back Saquon Barkley is also on injured reserve.",
+   "source": "Eagles injury report / NFL.com",
+   "url": "https://www.philadelphiaeagles.com/team/injury-report/",
+   "team": "PHI",
+   "date": "2026-12-23"
   },
   {
-   "team": "JAX",
    "tag": "QB",
    "qb_status": "uncertain",
-   "text": "Jaguars coach Liam Coen expects Trevor Lawrence (concussion) to clear the protocol and practice this week. He missed Week 15 and is not yet cleared; Quinn Ewers started last week.",
-   "source": "Fox Sports / AP (coach Coen)",
-   "url": "https://www.foxsports.com/articles/nfl/jaguars-expect-qb-trevor-lawrence-to-clear-concussion-protocol-and-play-at-the-cowboys",
-   "date": "2026-12-21"
+   "text": "Jaguars quarterback Trevor Lawrence (concussion) was a full practice participant Wednesday but remains in the concussion protocol; Quinn Ewers (hip) was limited.",
+   "source": "NFL.com news roundup",
+   "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-wednesday-dec-23",
+   "team": "JAX",
+   "date": "2026-12-23"
+  },
+  {
+   "tag": "QB",
+   "qb_status": "uncertain",
+   "text": "Bengals quarterback Joe Burrow (ribs) was limited in practice Wednesday; defensive tackle Jonathan Allen did not practice.",
+   "source": "NFL.com news roundup",
+   "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-wednesday-dec-23",
+   "team": "CIN",
+   "date": "2026-12-23"
+  },
+  {
+   "tag": "QB",
+   "qb_status": "uncertain",
+   "text": "Patriots quarterback Drake Maye (fibula) did not practice Wednesday; backup Tommy DeVito (chest) was limited.",
+   "source": "NFL.com news roundup",
+   "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-wednesday-dec-23",
+   "team": "NE",
+   "date": "2026-12-23"
   },
   {
    "team": "PIT",
@@ -29,24 +47,6 @@
    "source": "theScore (coach McCarthy)",
    "url": "https://www.thescore.com/nfl/news/3690262",
    "date": "2026-12-22"
-  },
-  {
-   "team": "ARI",
-   "tag": "QB",
-   "qb_status": "new_starter",
-   "text": "Cardinals coach Mike LaFleur said Carson Beck starts against the Saints; Kedon Slovis (abdomen) is day-to-day and held out of practice. Jeremiyah Love (ankle) was questionable last week.",
-   "source": "Fantasy Footballers (coach LaFleur)",
-   "url": "https://www.thefantasyfootballers.com/news/654521/carson-beck-locked-in-for-week-16-start/",
-   "date": "2026-12-22"
-  },
-  {
-   "team": "MIA",
-   "tag": "QB",
-   "text": "Dolphins quarterback Malik Willis (groin) was activated from injured reserve Saturday and is not on the inactive list; he is set to start. Kyle McCord is the backup.",
-   "source": "Yahoo Sports inactives",
-   "url": "https://sports.yahoo.com/nfl/live/nfl-scores-news-live-updates-week-15-schedule-inactives-highlights-stats-where-to-watch-141115471.html",
-   "date": "2026-12-20",
-   "qb_status": "returning"
   }
  ],
  "teams": {
@@ -59,6 +59,14 @@
     "source": "Fantasy Footballers (coach LaFleur)",
     "url": "https://www.thefantasyfootballers.com/news/654521/carson-beck-locked-in-for-week-16-start/",
     "date": "2026-12-22"
+   },
+   {
+    "team": "ARI",
+    "tag": "RETURNING",
+    "text": "Cardinals running back Jeremiyah Love (ankle) was limited Wednesday and is expected to be activated from injured reserve Thursday.",
+    "source": "NFL.com news roundup",
+    "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-wednesday-dec-23",
+    "date": "2026-12-23"
    }
   ],
   "GB": [
@@ -124,13 +132,21 @@
   ],
   "PHI": [
    {
-    "team": "PHI",
     "tag": "QB",
     "qb_status": "new_starter",
-    "text": "Eagles quarterback Joe Milton III (high ankle sprain) did not practice and is not expected to play Thursday; Tanner McKee is expected to start. Coach Nick Sirianni has not named him.",
-    "source": "NBC Sports Philadelphia / NFL Network",
-    "url": "https://www.thefantasyfootballers.com/news/654246/tanner-mckee-preparing-to-start-in-week-16/",
-    "date": "2026-12-22"
+    "text": "Eagles quarterback Joe Milton III (high ankle sprain) is out for the season and on injured reserve; Tanner McKee starts Thursday. Running back Saquon Barkley is also on injured reserve.",
+    "source": "Eagles injury report / NFL.com",
+    "url": "https://www.philadelphiaeagles.com/team/injury-report/",
+    "team": "PHI",
+    "date": "2026-12-23"
+   },
+   {
+    "team": "PHI",
+    "date": "2026-12-23",
+    "tag": "KEY",
+    "text": "Eagles defensive tackle Jalen Carter (neck) is questionable for Thursday after missing all three practices; cornerback Jonathan Jones (ankle) is also questionable.",
+    "source": "Eagles injury report",
+    "url": "https://www.philadelphiaeagles.com/team/injury-report/"
    }
   ],
   "SEA": [
@@ -155,6 +171,14 @@
    }
   ],
   "ATL": [
+   {
+    "tag": "KEY",
+    "text": "Falcons running back Bijan Robinson (knee) did not practice Wednesday.",
+    "source": "NFL.com news roundup",
+    "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-wednesday-dec-23",
+    "team": "ATL",
+    "date": "2026-12-23"
+   },
    {
     "team": "ATL",
     "tag": "QB",
@@ -189,13 +213,13 @@
   ],
   "JAX": [
    {
-    "team": "JAX",
     "tag": "QB",
     "qb_status": "uncertain",
-    "text": "Jaguars coach Liam Coen expects Trevor Lawrence (concussion) to clear the protocol and practice this week. He missed Week 15 and is not yet cleared; Quinn Ewers started last week.",
-    "source": "Fox Sports / AP (coach Coen)",
-    "url": "https://www.foxsports.com/articles/nfl/jaguars-expect-qb-trevor-lawrence-to-clear-concussion-protocol-and-play-at-the-cowboys",
-    "date": "2026-12-21"
+    "text": "Jaguars quarterback Trevor Lawrence (concussion) was a full practice participant Wednesday but remains in the concussion protocol; Quinn Ewers (hip) was limited.",
+    "source": "NFL.com news roundup",
+    "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-wednesday-dec-23",
+    "team": "JAX",
+    "date": "2026-12-23"
    }
   ],
   "PIT": [
@@ -207,6 +231,68 @@
     "source": "theScore (coach McCarthy)",
     "url": "https://www.thescore.com/nfl/news/3690262",
     "date": "2026-12-22"
+   }
+  ],
+  "CIN": [
+   {
+    "tag": "QB",
+    "qb_status": "uncertain",
+    "text": "Bengals quarterback Joe Burrow (ribs) was limited in practice Wednesday; defensive tackle Jonathan Allen did not practice.",
+    "source": "NFL.com news roundup",
+    "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-wednesday-dec-23",
+    "team": "CIN",
+    "date": "2026-12-23"
+   }
+  ],
+  "NE": [
+   {
+    "tag": "QB",
+    "qb_status": "uncertain",
+    "text": "Patriots quarterback Drake Maye (fibula) did not practice Wednesday; backup Tommy DeVito (chest) was limited.",
+    "source": "NFL.com news roundup",
+    "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-wednesday-dec-23",
+    "team": "NE",
+    "date": "2026-12-23"
+   }
+  ],
+  "DAL": [
+   {
+    "tag": "KEY",
+    "text": "Cowboys tight end Jake Ferguson will miss the rest of the season after knee surgery and is on injured reserve.",
+    "source": "NFL.com news roundup",
+    "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-wednesday-dec-23",
+    "team": "DAL",
+    "date": "2026-12-23"
+   }
+  ],
+  "TB": [
+   {
+    "tag": "KEY",
+    "text": "Buccaneers defensive tackle Vita Vea (knee) was placed on injured reserve.",
+    "source": "NFL.com news roundup",
+    "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-wednesday-dec-23",
+    "team": "TB",
+    "date": "2026-12-23"
+   }
+  ],
+  "LV": [
+   {
+    "tag": "KEY",
+    "text": "Raiders pass rusher Maxx Crosby (shoulder) is day to day.",
+    "source": "NFL.com news roundup",
+    "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-wednesday-dec-23",
+    "team": "LV",
+    "date": "2026-12-23"
+   }
+  ],
+  "HOU": [
+   {
+    "tag": "KEY",
+    "text": "Texans receiver Tank Dell (abdomen) is questionable for Thursday; guard Ed Ingram (ankle) and tight end Marlin Klein (concussion) are out.",
+    "source": "NFL.com news roundup",
+    "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-wednesday-dec-23",
+    "team": "HOU",
+    "date": "2026-12-23"
    }
   ]
  }
