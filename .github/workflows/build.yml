@@ -162,6 +162,7 @@ jobs:
           python -c "import model_performance as m; l, w = m.health_lines(); print('MODEL HEALTH'); [print('  ' + x) for x in l]; print('Warnings:' if w else 'Warnings: none'); [print('  ! ' + x) for x in w]" > /tmp/data/model_health.txt 2>&1 || true
           python gap_health.py > /tmp/data/gap_health.txt 2>&1 || true
           python rollover.py --health > /tmp/data/rollover.txt 2>&1 || true   # preseason files for the new season
+          python post_kit.py --site site > /tmp/data/post_kit.txt 2>/dev/null || echo 'The post kit did not run today.' > /tmp/data/post_kit.txt   # drafts for X, in the daily email
           cp /tmp/site_check.txt /tmp/data/site_check.txt 2>/dev/null || echo 'SITE CHECK did not run' > /tmp/data/site_check.txt
           grep -a "Site built:" /tmp/build.log > /tmp/data/pages.txt 2>/dev/null || echo "Site built: unknown" > /tmp/data/pages.txt
           date -Iseconds > /tmp/data/BUILT_AT.txt

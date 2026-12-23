@@ -12,7 +12,7 @@ All times are Eastern: `TZ=America/New_York date '+%Y-%m-%d %H:%M'`.
 ```
 git checkout main && git pull --rebase
 git fetch origin data
-for f in BUILT_AT.txt pages.txt model_health.txt gap_health.txt site_check.txt rollover.txt; do echo "== $f"; git show origin/data:$f; done
+for f in BUILT_AT.txt pages.txt model_health.txt gap_health.txt site_check.txt rollover.txt post_kit.txt; do echo "== $f"; git show origin/data:$f; done
 for s in cfb nfl cbb; do echo "== $s"; cat reports/last_refresh_$s.md 2>/dev/null || echo "(no report)"; done
 curl -s "https://api.github.com/repos/dylankelly0233-hoops/alphapoint-dashboards/actions/runs?per_page=30" \
   | python3 -c "import json,sys; d=json.load(sys.stdin); [print(r['name'], r['conclusion'] or r['status'], r['created_at']) for r in d.get('workflow_runs', [])]"
@@ -45,23 +45,27 @@ Body:
    - Preseason files: from `rollover.txt` (the new-season starting files the build makes itself, `rollover.py`); flag
      each line starting with `!` as written (a model has no ratings without its file). `all OK` = nothing to flag.
    If nothing is wrong, write the single line `Health: all OK`.
-2. One short section per published sport (CFB, NFL, CBB). NBA and NHL are live but have no daily report: their research shows in the
-   `gap_health.txt` lines of section 4. EPL is "coming soon": leave it out:
+2. **Posts for X** (Dylan, 2026-12-23): the heading `POSTS FOR X`, then `post_kit.txt` copied **exactly** as printed: every
+   draft, line break, number and full link. Don't rewrite, shorten, add to or reorder the drafts, and don't write your own;
+   he copies them straight from the email. If the file is missing, write `Posts for X: not available today`. Never post
+   anything yourself.
+3. One short section per published sport (CFB, NFL, CBB). NBA and NHL are live but have no daily report: their research shows in the
+   `gap_health.txt` lines of section 5. EPL is "coming soon": leave it out:
    a heading line like `CFB — Week 13 — refreshed 9:36 AM`; if the report's Date isn't today write
    `<sport> — did not run today` (CFB has no run scheduled on the 7th, 9th, 11th and 13th of a month: on those days write
    `CFB — no run scheduled today`, and leave out a CFB "notes are N hours old" warning under 60 hours); if its Status is failed write `<sport> — FAILED: <reason>`. Then up to 4 lines: the
    top Injury Wire movers, BUY/SELL teams, the Research Assistant line, and any warnings. Then the page link:
    `https://dylankelly0233-hoops.github.io/alphapoint-dashboards/<cfb|nfl|cbb>.html`.
-3. **Model health**: the lines of `model_health.txt` as printed (one per sport: yesterday, 7 and 30 days, our average
+4. **Model health**: the lines of `model_health.txt` as printed (one per sport: yesterday, 7 and 30 days, our average
    miss vs. the closing line's), then each warning on its own line starting with "Watch:", or "No warnings." Keep the
    numbers as printed; don't call games wins or losses.
-4. **Research Assistant**: one line from `reports/note_audit.md` first: `Fact-check: <n> sentences flagged (<time>)`,
+5. **Research Assistant**: one line from `reports/note_audit.md` first: `Fact-check: <n> sentences flagged (<time>)`,
    listing up to 3 of them if any (the 2-hourly catch-up fixes them), or `Fact-check: all confirmed`; then the lines of
    `gap_health.txt` as printed, including any "Watch:" lines (Dylan cares a lot
    about this feature; never drop the section).
-5. **Pages**: the `RESULT:` line of `site_check.txt` and each `FAIL` line as printed (or `Pages: all checks passed`);
+6. **Pages**: the `RESULT:` line of `site_check.txt` and each `FAIL` line as printed (or `Pages: all checks passed`);
    skip `info` lines.
-6. End with `— AlphaPoint Sports (automated)`.
+7. End with `— AlphaPoint Sports (automated)`.
 
 If the send fails, say so in your final message. Don't retry more than once. Finish with one line: whether the
 email was sent and whether any Health problem was flagged.
