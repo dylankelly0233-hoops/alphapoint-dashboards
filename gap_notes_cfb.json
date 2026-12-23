@@ -1,6 +1,6 @@
 {
  "sport": "cfb",
- "generated": "2026-12-23T09:35:00-05:00",
+ "generated": "2026-12-23T12:14:31-05:00",
  "teams": {
   "San José State": {
    "checked": "2026-11-26T09:42:42-05:00",
@@ -36,8 +36,25 @@
    ]
   },
   "Louisville": {
-   "checked": "2026-11-26T09:41:56-05:00",
-   "watch": []
+   "checked": "2026-12-23T12:14:18-05:00",
+   "watch": [
+    {
+     "direction": "too_high",
+     "since": "2026-11-28",
+     "text": "Louisville quarterback Lincoln Kienholz (33 touchdowns) is out for the Gator Bowl with an injury from the Kentucky game, and the starter is not named; running back Isaac Brown and tight end Jaleel Skinner are also out.",
+     "source": "Yahoo Sports",
+     "url": "https://sports.yahoo.com/college-football/articles/louisville-quarterback-lincoln-kienholz-miss-170141109.html",
+     "date": "2026-12-07"
+    },
+    {
+     "direction": "too_high",
+     "since": "2026-12-18",
+     "text": "Louisville pass rusher Clev Lubin and receiver Tre Richardson are skipping the Gator Bowl for the NFL Draft.",
+     "source": "SportsbookReview",
+     "url": "https://www.sportsbookreview.com/picks/college-football/opt-out-tracker-injuries-transfers-coaching-changes-bowl-games-2026-27/",
+     "date": "2026-12-22"
+    }
+   ]
   },
   "Delaware": {
    "checked": "2026-12-22T11:59:00-05:00",
@@ -62,7 +79,7 @@
      "date": "2026-12-22"
     }
    ],
-   "checked": "2026-12-23T09:35:00-05:00"
+   "checked": "2026-12-23T12:14:18-05:00"
   },
   "Colorado State": {
    "checked": "2026-11-26T09:42:42-05:00",
@@ -283,15 +300,15 @@
    ]
   },
   "Auburn": {
-   "checked": "2026-11-26T09:41:56-05:00",
+   "checked": "2026-12-23T12:14:18-05:00",
    "watch": [
     {
      "direction": "unclear",
-     "since": "2026-11-25",
-     "text": "QB Byrum Brown is questionable for Alabama on Wednesday's SEC availability report with no injury given; he played two snaps vs Samford, and Tristan Ti'a starts if he can't.",
-     "source": "AL.com (via Yahoo Sports)",
-     "url": "https://sports.yahoo.com/college-football/articles/auburn-starting-qb-listed-questionable-013343759.html",
-     "date": "2026-11-25"
+     "since": "2026-12-18",
+     "text": "Auburn loses starting right guard Cole Skinner and kicker Connor Gibbs to the transfer portal, and linebacker Bryce Deas is a game-time call after hand surgery; quarterback Byrum Brown played in the Alabama win.",
+     "source": "SportsbookReview",
+     "url": "https://www.sportsbookreview.com/picks/college-football/opt-out-tracker-injuries-transfers-coaching-changes-bowl-games-2026-27/",
+     "date": "2026-12-22"
     }
    ]
   },
@@ -1235,7 +1252,7 @@
    "watch": []
   },
   "Louisiana": {
-   "checked": "2026-12-23T09:35:00-05:00",
+   "checked": "2026-12-23T12:14:18-05:00",
    "watch": [
     {
      "direction": "unclear",
@@ -3557,7 +3574,7 @@
    "swings": {
     "Jacksonville State": "No injury, opt-out or coaching news found for Jacksonville State; the swing comes from the last game (a 20-17 win at Liberty) being replaced by a bowl matchup the market prices differently."
    },
-   "checked": "2026-12-23T09:35:00-05:00",
+   "checked": "2026-12-23T12:14:31-05:00",
    "story": "Jacksonville State quarterback Caden Creel, the conference's offensive player of the year, is out for the New Orleans Bowl after entering the transfer portal, so Jack Moran starts, which hurts the Gamecocks. Both teams also lose a defensive coordinator: Louisiana's Jim Salgado is leaving for Temple and Jacksonville State's Brian Williams for Memphis, and neither interim is named. Louisiana is also missing four players to the transfer portal, including cornerback Brent Gordon Jr.",
    "basis": "team",
    "sources": [
@@ -3575,7 +3592,26 @@
    "update": {
     "text": "Jacksonville State quarterback Caden Creel is out; Jack Moran starts.",
     "at": "2026-12-18T09:33:08-05:00"
-   }
+   },
+   "verdict": "partly",
+   "numbers": {
+    "gap_left": 1.5
+   },
+   "why": "Jacksonville State's star quarterback Caden Creel is out for the bowl, which makes the Gamecocks weaker. Part of the difference is still unexplained.",
+   "reasons": [
+    {
+     "text": "Jacksonville State quarterback Caden Creel, the conference's offensive player of the year, entered the transfer portal and is out; Jack Moran starts.",
+     "source": "Yahoo Sports",
+     "url": "https://sports.yahoo.com/college-football/articles/jacksonville-state-football-qb-caden-182004524.html",
+     "date": "2026-12-15"
+    },
+    {
+     "text": "Louisiana is also missing four portal transfers, including cornerback Brent Gordon Jr. and running back JJ Garner, which partly offsets that.",
+     "source": "SportsbookReview",
+     "url": "https://www.sportsbookreview.com/picks/college-football/opt-out-tracker-injuries-transfers-coaching-changes-bowl-games-2026-27/",
+     "date": "2026-12-22"
+    }
+   ]
   },
   "401874413": {
    "checked": "2026-12-23T09:35:00-05:00",
@@ -4083,6 +4119,49 @@
   },
   "401874426": {
    "checked": "2026-12-23T09:35:00-05:00"
+  },
+  "401874427": {
+   "checked": "2026-12-23T12:14:18-05:00",
+   "verdict": "partly",
+   "basis": "reported",
+   "why": "Louisville's starting quarterback and several top players are out for the bowl, while Auburn is mostly intact. Part of the difference is still unexplained.",
+   "story": "Louisville is without starting quarterback Lincoln Kienholz, who was hurt against Kentucky, and coach Jeff Brohm has not said whether Davin Wydner or Briggs Cherry starts. The Cardinals also lose running back Isaac Brown and tight end Jaleel Skinner to injury, and pass rusher Clev Lubin and receiver Tre Richardson to the NFL Draft. Auburn loses only a starting guard and its kicker to the portal, with linebacker Bryce Deas a game-time call, so it is closer to full strength.",
+   "numbers": {
+    "gap_left": 2.0
+   },
+   "sources": [
+    {
+     "source": "Yahoo Sports",
+     "url": "https://sports.yahoo.com/college-football/articles/louisville-quarterback-lincoln-kienholz-miss-170141109.html",
+     "date": "2026-12-07"
+    },
+    {
+     "source": "SportsbookReview",
+     "url": "https://www.sportsbookreview.com/picks/college-football/opt-out-tracker-injuries-transfers-coaching-changes-bowl-games-2026-27/",
+     "date": "2026-12-22"
+    }
+   ],
+   "reasons": [
+    {
+     "text": "Louisville quarterback Lincoln Kienholz is out with an injury, so a backup starts for the Cardinals.",
+     "source": "Yahoo Sports",
+     "url": "https://sports.yahoo.com/college-football/articles/louisville-quarterback-lincoln-kienholz-miss-170141109.html",
+     "date": "2026-12-07"
+    },
+    {
+     "text": "Louisville is also missing its top running back, a starting tight end, its best pass rusher and a starting receiver.",
+     "source": "SportsbookReview",
+     "url": "https://www.sportsbookreview.com/picks/college-football/opt-out-tracker-injuries-transfers-coaching-changes-bowl-games-2026-27/",
+     "date": "2026-12-22"
+    }
+   ],
+   "total": {
+    "why": "Louisville's backup quarterback, top running back and best receiver are out, and our total leans on games they played. That points to less scoring than we project, though losing its top pass rusher pushes the other way."
+   },
+   "update": {
+    "text": "Louisville's Kienholz, Brown and Skinner are out; Auburn is near full strength.",
+    "at": "2026-12-23T12:14:18-05:00"
+   }
   }
  }
 }
