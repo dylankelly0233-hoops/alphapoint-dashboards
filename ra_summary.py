@@ -27,7 +27,7 @@ def _the(sport, name, cap=False):
 def _whose(sport, name, cap=False):
     """"the Pistons'" / "the Heat's": every player named with his team (Dylan, 2026-12-13)."""
     t = _the(sport, name, cap)
-    return t + ("'" if t.endswith('s') else "'s")
+    return t if t.endswith("'s") else t + ("'" if t.endswith('s') else "'s")      # St. John's last three games
 
 
 def _num(x, d=1):
@@ -171,12 +171,12 @@ def _injuries(sport, gid, team, name, wire, notes_text=''):
         names = [(lambda t: t if t == w else t[0].lower() + t[1:])(gr.plain(w)) for w in who if w]
         names = names[:3] + ([f'{len(names) - 3} more'] if len(names) > 3 else [])
         # pts is only the part the line hasn't caught up with, not all he is worth
-        verb = 'are without'
+        verb = 'are without' if sport in PRO else 'is without'          # a school is singular
         if sport in gr.LEAN:            # doubtful is not out yet
             st = [str(x.get('status') or '').lower() for x in gr._pf(sport, team).get('out') or []]
             if st and any('doubtful' in s for s in st):
                 verb = 'will likely be without' if all('doubtful' in s for s in st) else 'are without, or likely without,'
-        out = (f'{_the(sport, name, True)} {verb} {_list(names)}, which our line does not fully count, so they are about {_pts(pts)} worse than it shows.'
+        out = (f'{_the(sport, name, True)} {verb} {_list(names)}, which our line does not fully count, so {"they are" if sport in PRO else name + " is"} about {_pts(pts)} worse than it shows.'
                if names else '')
     back = gr._pf(sport, team).get('back') or [] if sport in gr.LEAN else []
     # he may not play tonight (the feed or the notes say so): 'a game-time decision' and 'playing now' must not both show (2026-12-10)
