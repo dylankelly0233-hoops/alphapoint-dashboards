@@ -1,6 +1,6 @@
 {
  "sport": "cfb",
- "generated": "2026-12-23T16:01:13-05:00",
+ "generated": "2026-12-23T17:20:35-05:00",
  "teams": {
   "San Jos\u00e9 State": {
    "checked": "2026-11-26T09:42:42-05:00",
@@ -180,18 +180,17 @@
    "watch": []
   },
   "Central Michigan": {
-   "checked": "2026-12-20T16:22:50-05:00",
+   "checked": "2026-12-23T17:20:35-05:00",
    "watch": [
     {
      "direction": "too_high",
-     "since": "2026-12-19",
-     "text": "Central Michigan's starting quarterback Angel Flores is out for the year, and backup Marcus Beamon is expected to start the bowl; receiver Ryan Coleman-Williams and cornerback Zabien Brown are skipping the game.",
-     "source": "Rotowire / Action Network",
-     "url": "https://www.rotowire.com/cfootball/headlines/marcus-beamon-news-will-start-bowl-game-243051",
-     "date": "2026-12-19"
+     "since": "2026-12-18",
+     "text": "Central Michigan quarterback Jadyn Glasser is in the transfer portal and will not play, so Marcus Beamon makes his first college start; receiver Nasir Williams is also in the portal.",
+     "source": "Sports Betting Dime",
+     "url": "https://www.sportsbettingdime.com/news/college-football/2026-bowl-opt-out-tracker-players-injuries/",
+     "date": "2026-12-23"
     }
-   ],
-   "verified_numbers": []
+   ]
   },
   "Old Dominion": {
    "checked": "2026-11-25T09:48:54-05:00",
@@ -1509,7 +1508,7 @@
    "watch": []
   },
   "Marshall": {
-   "checked": "2026-12-19T18:09:04-05:00",
+   "checked": "2026-12-23T17:20:35-05:00",
    "watch": []
   },
   "Rice": {
@@ -3935,36 +3934,35 @@
    }
   },
   "401874420": {
-   "checked": "2026-12-20T16:22:50-05:00",
-   "verdict": "partly",
-   "why": "Central Michigan's starting quarterback Angel Flores is out for the year and two other Chippewas are skipping the bowl, which hurts them. Part of the difference is still unexplained.",
-   "story": "Central Michigan quarterback Angel Flores is out for the year, so Marcus Beamon is expected to start, which hurts the Chippewas. Receiver Ryan Coleman-Williams and cornerback Zabien Brown are skipping the bowl. Marshall's coach expects its core players to take part.",
+   "checked": "2026-12-23T17:20:35-05:00",
+   "verdict": "explained",
    "basis": "reported",
+   "why": "Central Michigan's starting quarterback Jadyn Glasser is in the transfer portal, so first-time starter Marcus Beamon plays for the Chippewas.",
+   "story": "Central Michigan quarterback Jadyn Glasser entered the transfer portal and will not play, so Marcus Beamon makes his first college start. That hurts the Chippewas, who are also without starting receiver Nasir Williams. Marshall has no reported absences, and Central Michigan has not played in four weeks.",
    "numbers": {
-    "gap_left": 3.0
+    "injury_pts": {
+     "Central Michigan": 4.5
+    },
+    "gap_left": 1.0
    },
    "sources": [
     {
-     "source": "Rotowire",
-     "url": "https://www.rotowire.com/cfootball/headlines/marcus-beamon-news-will-start-bowl-game-243051",
-     "date": "2026-12-19"
-    },
-    {
-     "source": "Action Network bowl tracker",
-     "url": "https://www.actionnetwork.com/ncaaf/2026-college-football-bowl-news-tracker-opt-outs-transfer-portal-injuries-coaching-changes-updates",
-     "date": "2026-12-19"
+     "source": "Sports Betting Dime",
+     "url": "https://www.sportsbettingdime.com/news/college-football/2026-bowl-opt-out-tracker-players-injuries/",
+     "date": "2026-12-23"
     }
    ],
    "reasons": [
     {
-     "text": "Central Michigan quarterback Angel Flores is out for the year and Marcus Beamon is expected to start the 68 Ventures Bowl.",
-     "source": "Rotowire",
-     "url": "https://www.rotowire.com/cfootball/headlines/marcus-beamon-news-will-start-bowl-game-243051",
-     "date": "2026-12-19"
+     "text": "Coach Matt Drinkall said players who announced transfer plans, including quarterback Jadyn Glasser, will not play against Marshall; Marcus Beamon is set for his first start.",
+     "source": "Sports Betting Dime",
+     "url": "https://www.sportsbettingdime.com/news/college-football/2026-bowl-opt-out-tracker-players-injuries/",
+     "date": "2026-12-23"
     }
    ],
-   "swings": {
-    "Central Michigan": "Central Michigan's starting quarterback Angel Flores is out for the year and backup Marcus Beamon starts, and two starters are skipping the bowl; the market lowered the Chippewas, and our ratings don't see it (Rotowire, Dec. 19)."
+   "update": {
+    "text": "Coach says Central Michigan's portal-bound players, including quarterback Glasser, will not play.",
+    "at": "2026-12-23T17:20:35-05:00"
    }
   },
   "401874422": {
