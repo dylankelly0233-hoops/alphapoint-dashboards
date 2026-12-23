@@ -56,6 +56,7 @@ import totals as tot
 import cfb_totals
 import totals_card as tcard
 import dashboard_theme as theme
+import finals
 import extras as ex
 import featured as fx
 import matchups as mu
@@ -661,6 +662,7 @@ def build_schedule(week, season_type, p4_names, power, fcs, metrics, model=None)
             'completed': bool(g.get('completed')),
             'score': f"{g.get('awayPoints')}-{g.get('homePoints')}" if g.get('completed') else '',
         })
+    finals.save('cfb', [(g.get('id'), g.get('awayTeam'), g.get('homeTeam'), g.get('awayPoints'), g.get('homePoints')) for g in games if g.get('completed')])
     df = pd.DataFrame(rows)
     if not df.empty:
         # Games with only a date (time TBD, stored as midnight) sort after that day's timed games

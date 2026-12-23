@@ -119,6 +119,8 @@ def slate(sport, n_days, scores):
     final = {} if scores is None or scores.empty else {
         (str(r.date), r.home, r.away): f'{int(r.away_pts)}-{int(r.home_pts)}' for r in
         scores.rename(columns={'home_goals': 'home_pts', 'away_goals': 'away_pts'}).itertuples()}
+    import finals
+    finals.save(sport, [(pf.game_id(d, a, h), a, h, *s.split('-')) for (d, h, a), s in final.items()])
     days = {}
     for kick, h, a, neutral in raw:
         k = pd.Timestamp(kick)

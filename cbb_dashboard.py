@@ -50,6 +50,7 @@ import valuation as val
 import totals as tot
 import totals_card as tcard
 import dashboard_theme as theme
+import finals
 import extras as ex
 import gap_research as gr
 import featured as fx
@@ -359,6 +360,7 @@ def slate(back=6):
                     'ncaa': g.get('tournament') == 'NCAA',                       # NCAA tournament (First Four on)
                     'city': g.get('city'), 'state': g.get('state')})      # venue: schedule facts (travel)
     _SLATE['games'] = out
+    finals.save('cbb', [(g['game_id'], g['away'], g['home'], *g['score'].split('-')) for g in out if g['final'] and 'None' not in g['score']])
     return out
 
 

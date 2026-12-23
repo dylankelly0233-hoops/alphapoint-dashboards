@@ -30,6 +30,7 @@ import pandas as pd
 import requests
 
 import dashboard_theme as theme
+import finals
 import extras as ex
 import valuation as val
 import futures as fut
@@ -325,6 +326,8 @@ def qb_row(qb, away, home):
 
 
 def build_schedule(full, week, power, metrics):
+    done = full[full['result'].notna()]
+    finals.save('nfl', zip(done['game_id'], done['away_team'], done['home_team'], done['away_score'], done['home_score']))
     games = full[full['week'] == week].copy()
     rating = dict(zip(power['abbr'], power['composite']))
     comp = dict(zip(metrics['Abbr'], metrics['Composite'])) if not metrics.empty else {}

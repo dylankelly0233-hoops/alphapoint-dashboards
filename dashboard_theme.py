@@ -1510,6 +1510,14 @@ document.querySelectorAll('nav.tabs button').forEach(b => b.onclick = () => {
   });
 })();
 // Full details with Previous / Next (2026-12-15: less clicking): steps through the games showing on the page, in order
+// Which games people open and share (Umami, no cookies; Dylan, 2026-12-22). Quiet when Umami is off or blocked.
+function apTrack(what, card) {
+  try {
+    const a = card.querySelector('a.gpop[href]'), page = document.querySelector('.gphero') ? location.pathname.slice(1) : a ? a.getAttribute('href') : card.dataset.gid;
+    const game = page.replace(/\\.html.*/, ''), sport = (/^(nfl|cfb|cbb|nba|nhl)-/.exec(game) || /\\/?(\\w+)\\.html/.exec(location.pathname) || [])[1] || 'other';
+    if (window.umami) umami.track(what, { sport: sport, game: game });
+  } catch (e) {}
+}
 function apDetails(dlg) {
   const here = dlg.closest('section.page') || document;
   const all = Array.from(here.querySelectorAll('article.card.game dialog.gmodal')).filter(d => d.parentNode.offsetParent);
@@ -1525,16 +1533,17 @@ function apDetails(dlg) {
     dlg.onkeydown = e => { if (e.target.matches('input, select, textarea')) return;
       if (e.key === 'ArrowRight' && i + 1 < all.length) go(i + 1); else if (e.key === 'ArrowLeft' && i > 0) go(i - 1); };
   }
-  if (!dlg.open) dlg.showModal();
+  if (!dlg.open) { dlg.showModal(); apTrack('game-open', dlg.closest('.card')); }
   const body = dlg.querySelector('.tbody'); if (body) body.scrollTop = 0;
   // while a game is open the address bar shows that game's own page, so copying the address shares the game
   const own = (dlg.closest('.card') || document).querySelector('a.gpop[href]');
   if (own && !document.querySelector('.gphero')) try {
     if (!window.apBack) window.apBack = location.href;
-    history.replaceState(null, '', own.getAttribute('href'));
+    const setUrl = u => History.prototype.replaceState.call(history, null, '', u);      // past Umami's hook: opening a pop-up isn't a page view
+    setUrl(own.getAttribute('href'));
     dlg.addEventListener('close', () => setTimeout(() => {
       if (document.querySelector('dialog.gmodal[open]') || !window.apBack) return;
-      history.replaceState(null, '', window.apBack); window.apBack = null;
+      setUrl(window.apBack); window.apBack = null;
     }), { once: true });
   } catch (e) {}
 }
@@ -1911,8 +1920,9 @@ document.querySelectorAll('table.sortable').forEach(t => {
     const url = link(c), names = Array.from(c.querySelectorAll(':scope > .side .gname')).map(s => clean((s.querySelector('.tlink') || s.firstChild || s).textContent));
     const title = names.join(/Neutral/.test((c.querySelector('header') || c).textContent) ? ' vs. ' : ' at ') + ' | AlphaPoint Sports';
     if (navigator.share && matchMedia('(pointer: coarse)').matches) {
-      try { await navigator.share({ title: title, url: url }); return; } catch (e) { if (e && e.name === 'AbortError') return; }
+      try { await navigator.share({ title: title, url: url }); apTrack('game-share', c); return; } catch (e) { if (e && e.name === 'AbortError') return; }
     }
+    apTrack('game-share', c);
     try { await navigator.clipboard.writeText(url); toast('Link copied. Paste it anywhere.'); } catch (e) { window.prompt('Copy this link:', url); }
   }
   cards.forEach(c => {

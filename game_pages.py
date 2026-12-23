@@ -21,6 +21,7 @@ from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timedelta
 
 import dashboard_theme as theme
+import finals
 import game_art
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -30,12 +31,16 @@ KIND = {'nba': ('Line & Injuries', 'our line'), 'nhl': ('Win Odds & Goalies', 'o
 ROUNDS = {19: 'Wild Card', 20: 'Divisional Round', 21: 'Conference Championship', 22: 'Super Bowl'}
 PAGE_RE = re.compile(rf'^(?:{"|".join(SPORTS)})-[a-z0-9-]+-\d{{4}}(?:-\d\d-\d\d)?\.html$')
 NOTE = '<p class="gpnote">This game has started or is over. These are the numbers from before it began.</p>'
+NEWS = ('<p class="gpnews">The weekly newsletter: what we tested, what we learned and what changed. <a href="newsletter.html" data-umami-event="newsletter-read">Read it</a> '
+        '<a href="/login" data-umami-event="newsletter-email">Get it by email</a></p>')
 CSS = """
 .gphero .card.game .gacts { border: 0; } .gphero .lead .gfront { display: none; }
 .gdetail { max-width: 860px; margin-top: 6px; } .gdetail .gteams { display: block; }
 .gprate { margin: 14px 0 2px; font: 700 18px/1.2 var(--display); }
 .gpmore { margin-top: 30px; } .gpmore ul.mq { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 380px), 1fr)); column-gap: 40px; }
 .gpnote { margin: 0 0 14px; padding: 11px 14px; border-left: 4px solid var(--accent); background: var(--surface-2); font-size: 15px; }
+.gpnote b { font: 700 24px/1.2 var(--display); display: block; margin-bottom: 3px; }
+.gpnews { margin: 28px 0 0; padding-top: 14px; border-top: 1px solid var(--line); font-size: 15px; color: var(--muted); } .gpnews a { margin-left: 8px; font-weight: 600; white-space: nowrap; }
 .pagehead .wrap { padding-bottom: 12px; } h1.title { white-space: normal; text-wrap: balance; }
 .gphero .lead .side ~ .side .tlink { text-align: right; } .gdetail .mubtn { margin-left: 8px; }
 @media (max-width: 760px) { .gphero .lead .gx > .gtot { display: grid; grid-column: 1 / 3; grid-row: 6; margin: 10px 0 0; padding: 9px 0 10px !important; border-top: 1px solid var(--line); }
@@ -96,7 +101,7 @@ def page_html(g, card, tag, colors, badges, others, files, extra, when):
                      f'<div class="side" style="--band2:{bg};--tink:{ink}">', top, count=1)
     inner = (f'<article class="card gp fx" data-sport="{g["league"]}" {tag}><div class="gphero"><div class="lead"><p class="d">{when}</p>{top}</div></div>'
              f'<div class="gdetail"><h2 class="gprate">Power ratings</h2>{body}</div></article>'
-             + (f'<section class="gpmore"><h2 class="rule">{others[0]}</h2>{others[1]}</section>' if others[1] else ''))
+             + (f'<section class="gpmore"><h2 class="rule">{others[0]}</h2>{others[1]}</section>' if others[1] else '') + NEWS)
     page = theme.render_page(title=title, league=g['league'].upper(), headline=title, meta_items=[('Updated', datetime.now().strftime('%b %d, %I:%M %p').replace(' 0', ' '))],
                              tabs=[('game', 'Game', inner)], extra=extra, footer='AlphaPoint Sports · Not financial or gambling advice')
     page = re.sub(r'<h1 class="title">.*?</h1>', f'<h1 class="title">{html.escape(title)}</h1>', page, count=1, flags=re.S)
@@ -162,9 +167,23 @@ def picture_name(g, colors, page):
     return f'og-{page[:-5]}-{hashlib.sha1(key.encode()).hexdigest()[:6]}.png'
 
 
+def final_note(page, scores):
+    """The note with the final score for a finished game's page; None until we have it."""
+    card = re.search(r'<article class="card game gx[^"]*"[^>]*data-gid="([^"]+)".*?</article>', page, re.S)
+    sides = re.findall(r'<span class="gname">(.*?)</span>', card.group(0), re.S)[:2] if card else []
+    if len(sides) != 2:
+        return None
+    names = [re.sub(r'<i class="fcity">.*?</i>|<[^>]+>', '', x).strip() for x in sides]
+    keys = [(re.search(r'data-team="([^"]+)"', x) or [None, n])[1] for x, n in zip(sides, names)]       # a small school has no team button
+    pts = finals.score(scores, card.group(1), *map(html.unescape, keys))
+    if not pts:
+        return None
+    return f'<p class="gpnote"><b>Final: {names[0]} {pts[0]}, {names[1]} {pts[1]}</b>The numbers below are from before the game.</p>'
+
+
 def keep_played(site, last, made):
     """Pages from the last build whose game is no longer upcoming: kept KEEP_DAYS after kickoff, with a note. Returns the names."""
-    kept = []
+    kept, scores = [], {}
     for f in sorted(os.listdir(last)) if os.path.isdir(last) else []:
         if not PAGE_RE.match(f) or f in made:
             continue
@@ -174,8 +193,10 @@ def keep_played(site, last, made):
         kick = datetime.fromisoformat(m.group(1)) if m else None
         if not kick or datetime.now() - kick > timedelta(days=KEEP_DAYS[f[:3]]):
             continue
-        if kick <= datetime.now() and NOTE not in s:
-            s = s.replace('<article class="card gp fx"', NOTE + '<article class="card gp fx"', 1)
+        if kick <= datetime.now():
+            note = final_note(s, scores.setdefault(f[:3], finals.load(f[:3]))) or NOTE
+            if note != NOTE or 'class="gpnote"' not in s:
+                s = re.sub(r'<p class="gpnote">.*?</p>', '', s, flags=re.S).replace('<article class="card gp fx"', note + '<article class="card gp fx"', 1)
         with open(os.path.join(site, f), 'w', encoding='utf-8') as fh:
             fh.write(s)
         pic = re.search(r'brand/(og-[\w-]+\.png)', s)
