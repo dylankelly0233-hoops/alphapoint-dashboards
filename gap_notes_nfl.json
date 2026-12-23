@@ -1,17 +1,17 @@
 {
  "sport": "nfl",
- "generated": "2026-12-22T18:18:28-05:00",
+ "generated": "2026-12-23T10:36:42-05:00",
  "teams": {
   "JAX": {
-   "checked": "2026-12-22T10:36:54-05:00",
+   "checked": "2026-12-23T10:36:42-05:00",
    "watch": [
     {
      "direction": "unclear",
      "since": "2026-12-15",
-     "text": "Jaguars quarterback Trevor Lawrence is in the concussion protocol and missed Sunday's game; the team hopes he plays next week, and backup Quinn Ewers starts if he cannot.",
-     "source": "ESPN via NBC Sports",
-     "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-19/fowler-jags-hope-trevor-lawrence-returns-in-week-16",
-     "date": "2026-12-19"
+     "text": "Jaguars quarterback Trevor Lawrence (concussion) missed Week 15; coach Liam Coen expects him to clear the protocol and practice this week, but he is not yet cleared.",
+     "source": "Fox Sports",
+     "url": "https://www.foxsports.com/articles/nfl/jaguars-expect-qb-trevor-lawrence-to-clear-concussion-protocol-and-play-at-the-cowboys",
+     "date": "2026-12-21"
     }
    ]
   },
@@ -20,23 +20,15 @@
    "watch": []
   },
   "ARI": {
-   "checked": "2026-12-20T21:21:04-05:00",
+   "checked": "2026-12-23T10:36:42-05:00",
    "watch": [
     {
-     "direction": "unclear",
-     "since": "2026-12-20",
-     "text": "Cardinals quarterback Kedon Slovis left Sunday's loss to the Jets with an abdomen injury and Carson Beck, back after three missed games, finished it; who starts this week is undecided.",
-     "source": "NBC Sports",
-     "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-20/slovis-leaves-game-with-abdomen-injury",
-     "date": "2026-12-20"
-    },
-    {
-     "direction": "unclear",
-     "since": "2026-12-17",
-     "text": "Cardinals running back Jeremiyah Love (ankle) is being handled carefully; coach Mike LaFleur says the team will be smart about it this week.",
-     "source": "The Big Lead",
-     "url": "https://www.thebiglead.com/trevor-lawrence-jeremiyah-love-injury-updates-thursday-nfl-week-15/",
-     "date": "2026-12-17"
+     "direction": "too_high",
+     "since": "2026-12-21",
+     "text": "Cardinals coach Mike LaFleur said Carson Beck starts over Kedon Slovis (abdomen), the team's latest quarterback change this season.",
+     "source": "Fantasy Footballers",
+     "url": "https://www.thefantasyfootballers.com/news/654521/carson-beck-locked-in-for-week-16-start/",
+     "date": "2026-12-22"
     }
    ]
   },
@@ -145,15 +137,15 @@
    ]
   },
   "PHI": {
-   "checked": "2026-12-22T10:36:54-05:00",
+   "checked": "2026-12-23T10:36:42-05:00",
    "watch": [
     {
      "direction": "too_high",
-     "since": "2026-12-19",
-     "text": "Eagles quarterback Joe Milton III has a high left ankle sprain from Saturday's loss to Seattle, so backup Tanner McKee would likely start, which makes Philadelphia weaker than our rating.",
-     "source": "Yardbarker",
-     "url": "https://www.yardbarker.com/nfl/articles/eagles_qb_joe_milton_iii_suffers_high_ankle_sprain/s1_17668_44740360",
-     "date": "2026-12-20"
+     "since": "2026-12-20",
+     "text": "Eagles quarterback Joe Milton III (high ankle sprain) did not practice, so Tanner McKee is expected to start; our rating comes from games with Milton.",
+     "source": "Fantasy Footballers",
+     "url": "https://www.thefantasyfootballers.com/news/654246/tanner-mckee-preparing-to-start-in-week-16/",
+     "date": "2026-12-22"
     }
    ]
   },
@@ -192,15 +184,15 @@
    ]
   },
   "PIT": {
-   "checked": "2026-12-22T10:36:54-05:00",
+   "checked": "2026-12-23T10:36:42-05:00",
    "watch": [
     {
      "direction": "too_high",
-     "since": "2026-12-20",
-     "text": "Steelers quarterback Mason Rudolph strained a hamstring in Sunday's tie with the Ravens and his status is undecided; if he is out, rookie Will Howard would start, which would make Pittsburgh weaker.",
-     "source": "Steelers Depot",
-     "url": "https://steelersdepot.com/2026/12/hamstring-injury-leaves-mason-rudolph-unsure-if-hell-play-against-panthers/",
-     "date": "2026-12-20"
+     "since": "2026-12-21",
+     "text": "Steelers quarterback Mason Rudolph (hamstring) is out multiple weeks and rookie Will Howard starts Sunday, so results with Rudolph overstate Pittsburgh now.",
+     "source": "theScore",
+     "url": "https://www.thescore.com/nfl/news/3690262",
+     "date": "2026-12-22"
     }
    ]
   },
@@ -817,16 +809,16 @@
   "2026_16_JAX_DAL": {
    "verdict": "partly",
    "why": "Jaguars quarterback Trevor Lawrence is in the concussion protocol, and the market is pricing the chance Quinn Ewers starts again. Part of the difference is still unexplained.",
-   "story": "Jaguars quarterback Trevor Lawrence missed Sunday's 16-10 win at Houston with a concussion, and Quinn Ewers started in his place. Jacksonville is hopeful Lawrence returns for this game, according to ESPN's Jeremy Fowler, but he is not yet cleared. If Ewers starts again, Jacksonville is weaker than our line.",
-   "basis": "reported",
+   "story": "Jaguars coach Liam Coen expects quarterback Trevor Lawrence to clear the concussion protocol and practice this week. If he does not, Quinn Ewers starts again, which would hurt Jacksonville. Lawrence missed last week's win over Houston.",
+   "basis": "team",
    "numbers": {
     "gap_left": 1.0
    },
    "sources": [
     {
-     "source": "ESPN via NBC Sports",
-     "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-19/fowler-jags-hope-trevor-lawrence-returns-in-week-16",
-     "date": "2026-12-19"
+     "source": "Fox Sports",
+     "url": "https://www.foxsports.com/articles/nfl/jaguars-expect-qb-trevor-lawrence-to-clear-concussion-protocol-and-play-at-the-cowboys",
+     "date": "2026-12-21"
     }
    ],
    "reasons": [
@@ -837,7 +829,7 @@
      "date": "2026-12-19"
     }
    ],
-   "checked": "2026-12-22T10:36:54-05:00",
+   "checked": "2026-12-23T10:36:42-05:00",
    "swings": {
     "JAX": "Lawrence's concussion kept him out of Sunday's 16-10 win at Houston with Quinn Ewers starting; the Jaguars hope he returns for Dallas (ESPN, Dec. 19)."
    },
@@ -884,35 +876,41 @@
    "total": {
     "why": "We found no news a week out that explains the difference; lineups and weather are not set yet."
    },
-   "checked": "2026-12-20T21:21:04-05:00",
-   "basis": "reported",
-   "story": "Cardinals quarterback Kedon Slovis left Sunday's 35-14 loss to the Jets with an abdomen injury, and Carson Beck, back after three missed games with a back issue, finished it. Who starts this week is not decided. Saints quarterback Spencer Rattler led a 32-20 win at Tampa Bay Sunday, while Tyler Shough remains out with a shoulder injury.",
+   "checked": "2026-12-23T10:36:42-05:00",
+   "basis": "team",
+   "story": "Cardinals coach Mike LaFleur said Carson Beck starts at quarterback, with Kedon Slovis (abdomen) day-to-day and held out of practice. Saints quarterback Spencer Rattler is expected to start again with Tyler Shough out (shoulder).",
    "swings": {
     "ARI": "Quarterback Kedon Slovis left Sunday's loss to the Jets with an abdomen injury and Carson Beck, back from three missed games, took over (NBC Sports, Dec. 20)."
-   }
+   },
+   "update": {
+    "text": "Coach LaFleur said Carson Beck starts for Arizona; Kedon Slovis is day-to-day.",
+    "at": "2026-12-23T10:36:42-05:00"
+   },
+   "sources": [
+    {
+     "source": "Fantasy Footballers",
+     "url": "https://www.thefantasyfootballers.com/news/654521/carson-beck-locked-in-for-week-16-start/",
+     "date": "2026-12-22"
+    }
+   ]
   },
   "2026_16_CAR_PIT": {
    "total": {
     "why": "We found no news a week out that explains the difference; lineups and weather are not set yet."
    },
-   "checked": "2026-12-22T18:18:28-05:00",
+   "checked": "2026-12-23T10:36:42-05:00",
    "verdict": "partly",
-   "why": "Steelers quarterback Mason Rudolph is reported out with a hamstring injury, so Will Howard would start for Pittsburgh. Part of the difference is still unexplained.",
-   "story": "Steelers quarterback Mason Rudolph strained his hamstring in the 13-13 tie with the Ravens, and Headlines on Dec. 21 and 22 say rookie Will Howard starts in his place, which hurts Pittsburgh. Panthers quarterback Bryce Young threw four touchdowns in Sunday's 45-20 win over the Bengals.",
-   "basis": "reported",
+   "why": "Steelers quarterback Mason Rudolph is out multiple weeks, so rookie Will Howard makes his first start for Pittsburgh. Part of the difference is still unexplained.",
+   "story": "Steelers coach Mike McCarthy said quarterback Mason Rudolph (hamstring) will miss multiple weeks, so rookie Will Howard makes his first NFL start, which hurts Pittsburgh. Rudolph was hurt in the 13-13 tie with Baltimore. Panthers quarterback Bryce Young threw four touchdowns in a 45-20 win over Cincinnati last Sunday.",
+   "basis": "team",
    "numbers": {
     "gap_left": 1.5
    },
    "sources": [
     {
-     "source": "Steelers Depot",
-     "url": "https://steelersdepot.com/2026/12/hamstring-injury-leaves-mason-rudolph-unsure-if-hell-play-against-panthers/",
-     "date": "2026-12-20"
-    },
-    {
-     "source": "Pro Football Talk",
-     "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/mason-rudolphs-status-for-week-15-is-undetermined",
-     "date": "2026-12-20"
+     "source": "theScore",
+     "url": "https://www.thescore.com/nfl/news/3690262",
+     "date": "2026-12-22"
     }
    ],
    "reasons": [
@@ -924,8 +922,8 @@
     }
    ],
    "update": {
-    "text": "Headlines on Dec. 21 and 22 report Rudolph out and Will Howard starting; not yet on an official report.",
-    "at": "2026-12-22T10:36:54-05:00"
+    "text": "Coach McCarthy said Rudolph is out multiple weeks and Will Howard starts.",
+    "at": "2026-12-23T10:36:42-05:00"
    }
   },
   "2026_15_NO_TB": {
@@ -965,14 +963,14 @@
    ]
   },
   "2026_16_HOU_PHI": {
-   "checked": "2026-12-22T10:36:54-05:00",
+   "checked": "2026-12-23T10:36:42-05:00",
    "verdict": "explained",
    "why": "Eagles quarterback Joe Milton III left Saturday's game with a high ankle sprain, so backup Tanner McKee would likely start for Philadelphia.",
-   "story": "Eagles quarterback Joe Milton III was carted off Saturday against Seattle, and an MRI reportedly shows a high ankle sprain. Backup Tanner McKee finished that game and is the likely starter, which hurts Philadelphia. Texans guard Ed Ingram is out (ankle); Houston's other injuries are mostly questionable tags.",
+   "story": "Eagles quarterback Joe Milton III has a high ankle sprain and did not practice, so backup Tanner McKee is expected to start Thursday, which hurts Philadelphia. Coach Nick Sirianni has not named a starter.",
    "basis": "reported",
    "update": {
-    "text": "Eagles quarterback Joe Milton III was hurt Saturday; an MRI reportedly shows a high ankle sprain.",
-    "at": "2026-12-20T19:24:53-05:00"
+    "text": "Milton did not practice; McKee is expected to start, but Sirianni has not said so.",
+    "at": "2026-12-23T10:36:42-05:00"
    },
    "numbers": {
     "gap_left": 0.5
@@ -982,19 +980,9 @@
    },
    "sources": [
     {
-     "source": "Yardbarker",
-     "url": "https://www.yardbarker.com/nfl/articles/eagles_qb_joe_milton_iii_suffers_high_ankle_sprain/s1_17668_44740360",
-     "date": "2026-12-20"
-    },
-    {
-     "source": "Yahoo Sports (Heavy)",
-     "url": "https://sports.yahoo.com/nfl/articles/eagles-qb-joe-milton-facing-191433675.html",
-     "date": "2026-12-20"
-    },
-    {
-     "source": "Fantasy Footballers (NFL Network)",
-     "url": "https://www.thefantasyfootballers.com/news/654242/joe-milton-iii-appears-unlikely-to-play-in-week-16/",
-     "date": "2026-12-20"
+     "source": "Fantasy Footballers",
+     "url": "https://www.thefantasyfootballers.com/news/654246/tanner-mckee-preparing-to-start-in-week-16/",
+     "date": "2026-12-22"
     }
    ],
    "reasons": [
