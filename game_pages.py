@@ -30,7 +30,6 @@ KEEP_DAYS = {'nfl': 30, 'cfb': 30, 'cbb': 2, 'nba': 7, 'nhl': 7}       # college
 KIND = {'nba': ('Line & Injuries', 'our line'), 'nhl': ('Win Odds & Goalies', 'our win chances')}      # search title, description
 SITE = 'https://alphapointsports.com/'
 LEAGUE = {'cfb': 'College football', 'cbb': 'College basketball'}
-SPORT = {'nfl': 'American Football', 'cfb': 'American Football', 'cbb': 'Basketball', 'nba': 'Basketball', 'nhl': 'Ice Hockey'}
 ROUNDS = {19: 'Wild Card', 20: 'Divisional Round', 21: 'Conference Championship', 22: 'Super Bowl'}
 PAGE_RE = re.compile(rf'^(?:{"|".join(SPORTS)})-[a-z0-9-]+-\d{{4}}(?:-\d\d-\d\d)?\.html$')
 NOTE = '<p class="gpnote">This game has started or is over. These are the numbers from before it began.</p>'
@@ -89,22 +88,15 @@ def shared_files(site):
     return out
 
 
-def for_search(g, card):
+def for_search(g):
     """
-    The matchup, sport and start time in the form search engines read (schema.org; Dylan, 2026-12-22), and where the page sits
-    on the site. Only what the page itself shows: Google's rule. No venue, as the page has none, so no Google event listing.
+    Where the page sits on the site (Home > NFL > Jaguars at Cowboys), in the form search engines read (schema.org). No
+    SportsEvent: Google marks one without a venue address invalid, and the page shows no venue (tried 2026-12-22).
     """
-    from zoneinfo import ZoneInfo
-    away, home = [f'{c} {n}'.strip() for c, n in zip((*g['cities'], '', '')[:2], g['names'])]
-    team = lambda n: {'@type': 'SportsTeam', 'name': n, 'sport': SPORT[g['league']]}
-    url, league = SITE + name_of(g), LEAGUE.get(g['league'], g['league'].upper())
     title = f'{g["names"][0]} {"vs." if g["neutral"] else "at"} {g["names"][1]}'
-    game = {'@type': 'SportsEvent', 'name': f'{away} {"vs." if g["neutral"] else "at"} {home}', 'sport': SPORT[g['league']], 'url': url,
-            'startDate': f'{g["kick"]:%Y-%m-%d}' if 'TBD' in card else g['kick'].replace(tzinfo=ZoneInfo('America/New_York')).isoformat(),
-            **({'competitor': [team(away), team(home)]} if g['neutral'] else {'awayTeam': team(away), 'homeTeam': team(home)})}
-    trail = [('Home', SITE), (league, f'{SITE}{g["league"]}.html'), (title, url)]
-    crumbs = {'@type': 'BreadcrumbList', 'itemListElement': [{'@type': 'ListItem', 'position': i, 'name': n, 'item': u} for i, (n, u) in enumerate(trail, 1)]}
-    text = json.dumps({'@context': 'https://schema.org', '@graph': [game, crumbs]}, ensure_ascii=False).replace('<', '\\u003c')
+    trail = [('Home', SITE), (LEAGUE.get(g['league'], g['league'].upper()), f'{SITE}{g["league"]}.html'), (title, SITE + name_of(g))]
+    text = json.dumps({'@context': 'https://schema.org', '@type': 'BreadcrumbList', 'itemListElement': [
+        {'@type': 'ListItem', 'position': i, 'name': n, 'item': u} for i, (n, u) in enumerate(trail, 1)]}, ensure_ascii=False).replace('<', '\\u003c')
     return f'<script type="application/ld+json">{text}</script>'
 
 
@@ -131,7 +123,7 @@ def page_html(g, card, tag, colors, badges, others, files, extra, when):
     page = page.replace(f'<style>{theme.badge_css()}</style>', f'<style>{badges}</style>', 1)
     page = page.replace(f'<script>{theme.JS}</script>', f'<script src="{files[1]}"></script>', 1)
     return ('<!DOCTYPE html>\n<html lang="en">\n<head>\n<meta charset="utf-8">\n<meta name="viewport" content="width=device-width, initial-scale=1">\n'
-            f'<meta name="ap-kick" content="{g["kick"].isoformat()}">\n{for_search(g, card)}\n</head>\n<body>\n{page}\n</body>\n</html>')
+            f'<meta name="ap-kick" content="{g["kick"].isoformat()}">\n{for_search(g)}\n</head>\n<body>\n{page}\n</body>\n</html>')
 
 
 # ---- link-preview pictures -------------------------------------------------------------------------------------------
@@ -212,6 +204,7 @@ def keep_played(site, last, made):
             s = fh.read()
         m = re.search(r'name="ap-kick" content="([^"]+)"', s)
         kick = datetime.fromisoformat(m.group(1)) if m else None
+        s = re.sub(r'<script type="application/ld\+json">(?:(?!</script>).)*"SportsEvent".*?</script>\n?', '', s, flags=re.S)      # made 2026-12-22, invalid; can go in February
         if not kick or datetime.now() - kick > timedelta(days=KEEP_DAYS[f[:3]]):
             continue
         if kick.date() != datetime.now().date():                  # 'Today' was written on the day of the game
