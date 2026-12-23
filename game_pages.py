@@ -40,7 +40,7 @@ CSS = """
 .gpmore { margin-top: 30px; } .gpmore ul.mq { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 380px), 1fr)); column-gap: 40px; }
 .gpnote { margin: 0 0 14px; padding: 11px 14px; border-left: 4px solid var(--accent); background: var(--surface-2); font-size: 15px; }
 .gpnote b { font: 700 24px/1.2 var(--display); display: block; margin-bottom: 3px; }
-.gpnews { margin: 28px 0 0; padding-top: 14px; border-top: 1px solid var(--line); font-size: 15px; color: var(--muted); } .gpnews a { margin-left: 8px; font-weight: 600; white-space: nowrap; }
+.gpnews { margin: 28px 0 0; padding-top: 14px; border-top: 1px solid var(--line); font-size: 15px; color: var(--muted); } .gpnews a { margin-left: 8px; color: var(--accent); text-decoration: none; font-weight: 600; white-space: nowrap; }
 .pagehead .wrap { padding-bottom: 12px; } h1.title { white-space: normal; text-wrap: balance; }
 .gphero .lead .side ~ .side .tlink { text-align: right; } .gdetail .mubtn { margin-left: 8px; }
 @media (max-width: 760px) { .gphero .lead .gx > .gtot { display: grid; grid-column: 1 / 3; grid-row: 6; margin: 10px 0 0; padding: 9px 0 10px !important; border-top: 1px solid var(--line); }
@@ -193,6 +193,8 @@ def keep_played(site, last, made):
         kick = datetime.fromisoformat(m.group(1)) if m else None
         if not kick or datetime.now() - kick > timedelta(days=KEEP_DAYS[f[:3]]):
             continue
+        if kick.date() != datetime.now().date():                  # 'Today' was written on the day of the game
+            s = re.sub(r'(<p class="d"><b>)(?:Today|Tomorrow)(</b>)', lambda m: f'{m[1]}{kick:%a, %b} {kick.day}{m[2]}', s, count=1)
         if kick <= datetime.now():
             note = final_note(s, scores.setdefault(f[:3], finals.load(f[:3]))) or NOTE
             if note != NOTE or 'class="gpnote"' not in s:
