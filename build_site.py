@@ -1600,7 +1600,7 @@ def _lead_note(card, words=70):
     the full note from Full details, without its opening line of numbers (the card shows those just below).
     Other cards keep the one-liner.
     """
-    m = re.search(r'<div class="lmove gapwhy">(.*?)</div>', card, re.S)
+    m = re.search(r'<div class="lmove gapwhy">(.*?)(?:<details|</div>)', card, re.S)      # not what is under Read more
     front = re.search(r'(<div class="gra"><b class="grh">Research Assistant</b>(?:<b>[^<]*</b> )?)([^<]*)(</div>)', card)
     if not (m and front):
         return card

@@ -295,10 +295,17 @@ def edge_text(proj_margin, market_margin, home, away):
     return f'<span class="{cls}">{esc(home if e > 0 else away)} {spread_num(abs(e))}</span>'
 
 
+SENTENCE_END = re.compile(r'(?<!\bSt\.)(?<!\bNo\.)(?<!\bJr\.)(?<!\bSr\.)(?<!\bvs\.)(?<!\b[A-Z]\.)(?<!\b(?:Jan|Feb|Mar|Apr|Aug|Sep|Oct|Nov|Dec|Mon|Tue|Wed|Thu|Fri|Sat|Sun)\.)(?<!\bSept\.)(?<=[.!?])\s+(?=[A-Z0-9])')
+
+
+def sentences(text):
+    return [p for p in SENTENCE_END.split(str(text or '').strip()) if p]
+
+
 def short_text(text, words=26):
     """The first whole sentences of a note, up to about this many words (always at least one): the card front's one-liner."""
     out = []
-    for p in re.split(r'(?<!\bSt\.)(?<!\bNo\.)(?<!\bJr\.)(?<!\bSr\.)(?<!\bvs\.)(?<!\b[A-Z]\.)(?<!\b(?:Jan|Feb|Mar|Apr|Aug|Sep|Oct|Nov|Dec|Mon|Tue|Wed|Thu|Fri|Sat|Sun)\.)(?<!\bSept\.)(?<=[.!?])\s+(?=[A-Z0-9])', str(text or '').strip()):
+    for p in sentences(text):
         if out and len(' '.join(out + [p]).split()) > words:
             break
         out.append(p)
@@ -1388,6 +1395,8 @@ dialog.gmodal .gmhead { font: 700 23px/1.15 var(--display); margin: 0 44px 12px 
 dialog.gmodal .gteams { margin: 0; border: 0; border-bottom: 1px solid var(--line); border-radius: 0; } dialog.gmodal .gteams > div { padding: 7px 0; } dialog.gmodal .gteams .ha { display: none; } dialog.gmodal .gteams .pill { margin-left: 8px; }
 dialog.gmodal .lmove { padding: 11px 0; font-size: 14.5px; line-height: 1.5; } dialog.gmodal .lmove .k { font-size: 14px; }
 dialog.gmodal .lmove.gapwhy { border-top: 0; padding: 14px 0 4px; } dialog.gmodal .lmove.gapwhy > .k { display: block; margin-bottom: 8px; font: 700 18px/1.2 var(--display); color: var(--ink); }
+dialog.gmodal .gapwhy details.ramore { margin: 0 0 10px; } dialog.gmodal .gapwhy .ramore summary { cursor: pointer; list-style: none; padding: 4px 0; font: 600 15px/1.4 var(--body); color: var(--accent); }
+dialog.gmodal .gapwhy .ramore summary::-webkit-details-marker { display: none; } dialog.gmodal .gapwhy .ramore summary::after { content: ' +'; } dialog.gmodal .gapwhy .ramore[open] summary::after { content: ' \\2212'; } dialog.gmodal .gapwhy .ramore[open] summary { margin-bottom: 6px; }
 dialog.gmodal .gapwhy p { margin: 0 0 10px; font-size: 16px; line-height: 1.55; max-width: 68ch; } dialog.gmodal .gapwhy .hint { font-size: 13.5px; }
 dialog.gmodal .gwhen { padding: 0 0 12px; margin: 0 !important; font-size: 13.5px; }
 @media (min-width: 700px) {

@@ -444,6 +444,67 @@ def newest(sport, gid, note, teams):
     return None
 
 
+def gap_text(sport, ours, market, home, away, probs=None, big=False):
+    """The gap in one short sentence: the card's numbers sit right above the write-up, so it doesn't repeat them."""
+    lean = sport in gr.LEAN
+    if sport == 'nhl':
+        if not probs or any(x is None or x != x or not x for x in probs[:2]):
+            return ''
+        d = probs[0] - probs[1]
+        return (f'The current line gives the {away if d > 0 else home} a better chance than these teams\' recent lines suggest.' if big else
+                'The current line is close to what these teams\' recent lines suggest.')
+    if sport == 'epl' or market is None or market != market:
+        return ''
+    g = ours - market
+    if lean:
+        return (f'The current line is {_pts(g)} higher on {_the(sport, away if g > 0 else home)} than these teams\' recent lines suggest.' if big else
+                'The current line is close to what these teams\' recent lines suggest.' if abs(g) < 2 else
+                f'The current line is {_pts(g)} away from what these teams\' recent lines suggest, not a big difference.')
+    if big:
+        return f'We are {_pts(g)} higher on {_the(sport, home if g > 0 else away)} than the market.'
+    return ('We and the market have the same line.' if not g else 'We and the market mostly agree on this game.' if abs(g) < 2 else
+            f'We and the market are {_pts(g)} apart, not a big difference.')
+
+
+SHORT, LEAD = 75, 45       # words: a write-up up to SHORT is shown whole; a longer one leads with about LEAD words of news
+
+
+def _count(xs):
+    return len(re.sub(r'<[^>]+>', '', ' '.join(xs)).split())
+
+
+def compose(new, gap, full, news, worth, look, left, more, total):
+    """
+    The write-up's paragraphs (Dylan, 2026-12-22: shorter). Up front: what is new, the gap in a sentence, the main news and
+    whether it explains the gap. The rest is one tap away under "Read more", each part labeled. Nothing is dropped except
+    the opening line that repeated the card's numbers.
+    new, gap, full, left, total: HTML ('' when there is none); full: the opening line with every number, used when the
+    write-up is short. news, worth (what the absences are worth), look (the early look): sentences; more: recent games, rest, line moves.
+    """
+    p = lambda xs: f'<p>{" ".join(x for x in xs if x)}</p>' if any(xs) else ''
+    body, gap = [*news, *worth, *look], gap or full
+    if _count([full, *body, left, *more, total]) <= SHORT:
+        return p([new]) + p([full]) + p([*body, left]) + p(more) + p([total])
+    # 'Factor that in' needs the number it points to next to it; with several absences the verdict stands on its own
+    size = worth[-1:] if 'Factor that in' in left and news and (len(worth) == 1 or worth[-1:] and 'Judging by how' in worth[-1]) else []
+    first = [x for x in body if x not in size]
+    n = 1
+    while n < len(first) and (_count(first[:n + 1] + size) <= LEAD or re.match(r'(?:<[^>]+>)?(?:That|This|It|He|She|They|His|Her|Their) ', first[n]) and _count(first[:n + 1] + size) <= LEAD + 20):
+        n += 1              # a sentence that leans on the one before stays with it
+    rest = first[n:]
+    alone = left if size or not rest else re.sub(r'>Factor that in, and ', '>Counting the lineup news, ', re.sub(r'>That (?=accounts|covers|likely|cuts|explains)', '>The news ', left))
+    lead = p([new]) + p([gap, *first[:n], *size, alone])
+    total = re.sub(r'>For total points, (\w)', lambda m: '>' + m[1].upper(), total)          # its label says so
+    more = more if any(re.search(r'the market|The line has moved', x) for x in more) else [x.replace('>Worth watching: ', '>') for x in more]
+    trend = re.search(r'the market|The line has moved', ' '.join(more))
+    parts = [(a, b, xs) for a, b, xs in (('news', 'More news', rest), ('market trend' if trend else 'also worth knowing', 'Market trend' if trend else 'Also worth knowing', more),
+                                         ('totals', 'Total points', [total] if total else [])) if xs]
+    if _count([x for _, _, xs in parts for x in xs]) < 25:
+        return lead + ''.join(p(xs) for _, _, xs in parts)
+    return (lead + f'<details class="ramore"><summary><span class="ranum">Read more: {", ".join(a for a, _, _ in parts)}</span></summary>'
+            + ''.join(p([f'<b class="ranum">{b}:</b>', *xs]) for _, b, xs in parts) + '</details>')
+
+
 def block(sport, gid, ours, market, home, away, home_name, away_name, wire=None, opened=None, probs=None, kick=None):
     """The whole block, or '' when there is nothing beyond the two lines to say."""
     no_line = market is None or market != market
@@ -464,18 +525,15 @@ def block(sport, gid, ours, market, home, away, home_name, away_name, wire=None,
         inj += [f'The {n} played yesterday, so their backup goalie is more likely to start.' for k, n in teams
                 if gr._pf(sport, k).get('played_yesterday') and gr._today_game(gid)
                 and not gr.team_note(sport, gid, k, n).get('goalie')]      # the notes already name tonight's goalie
-    worth = [t for t in (opt_text(sport, teams),) if t] + qb + inj
+    worth, left = [t for t in (opt_text(sport, teams),) if t] + qb + inj, ''
     look = early(sport, gid, teams, kick)[1]
     if big:
         net = lambda t: gr.lineup_net(sport, gid, t, wire) if sport in gr.LEAN else gr.injury_points(sport, gid, t, wire)[0]
         hp, ap = net(home), net(away)
         left = _left(sport, shown - market, shown - market - hp + ap if hp or ap else None, note.get('verdict'),
                      any(settled(gr.NFL_QB.get(k) or {}) and (gr.NFL_QB.get(k) or {}).get('backup') for k, _ in teams) if sport == 'nfl' else False)
-        if left:
-            worth.append(left)
-        if not note.get('verdict'):
-            if not look:
-                worth.append('Not researched yet. The front of the card says when the notes arrive.')
+        if not note.get('verdict') and not look:
+            left = 'Not researched yet. The front of the card says when the notes arrive.'
     more, swings = [], []
     for k, n, g in ((away, away_name, -raw), (home, home_name, raw)):
         h = None if no_line else gr.history(sport, k, g)
@@ -509,16 +567,18 @@ def block(sport, gid, ours, market, home, away, home_name, away_name, wire=None,
     if maybe:
         more.append(f'Worth watching: {_list(maybe)} {"is" if len(maybe) == 1 else "are"} questionable, and the line could move if {"he sits" if len(maybe) == 1 else "either sits"}.')
     checked = note.get('verdict') or told or all(gr.team_note(sport, gid, k, n) for k, n in teams)
-    if not (look or told or worth or swings or maybe or checked or newest(sport, gid, note, teams) or totals_card.sentences(sport, gid, note)[0]):      # a line move alone is on the card's Line row
+    if not (look or told or worth or left or swings or maybe or checked or newest(sport, gid, note, teams) or totals_card.sentences(sport, gid, note)[0]):      # a line move alone is on the card's Line row
         return ''
     if not told and not note.get('verdict') and checked:
         told = ['We found no other big news on either team.' if sport == 'nhl' else 'We checked both teams and found no big news.']
     t_live, t_why, _ = totals_card.sentences(sport, gid, note)
     new = newest(sport, gid, note, teams)
     goalies = [t for t in (gr.goalie_text(k, n, gr.team_note(sport, gid, k, n)) for k, n in teams) if t] if sport == 'nhl' and checked else []
-    paras = [f'<b>{theme.esc(new[0])}:</b> {theme.esc(new[1])}' if new else '', live('Early look, before our full research.') if look else '', live(line_text(sport, shown, market, home_name, away_name, probs, big)), ' '.join(live(t) for t in goalies), ' '.join(live(t) for t in look), ' '.join(theme.esc(t) for t in told) + ' ' + ' '.join(live(t) for t in worth),
-             ' '.join(swings + [live(t) for t in more]),
-             ' '.join(x for x in (live(t_live) if t_live else '', theme.esc(_end(gr.plain(t_why))) if t_why else '') if x)]
+    each = lambda ts, f: [f(x) for t in ts for x in theme.sentences(t)]
+    text = compose(f'<b>{theme.esc(new[0])}:</b> {theme.esc(new[1])}' if new else '', live(gap_text(sport, shown, market, home_name, away_name, probs, big)),
+                   ' '.join(live(t) for t in (['Early look, before our full research.'] if look else []) + [line_text(sport, shown, market, home_name, away_name, probs, big)]),
+                   each(goalies, live) + each(told, theme.esc), each(worth, live), each(look, live), live(left) if left else '', swings + [live(t) for t in more],
+                   ' '.join(x for x in (live(t_live) if t_live else '', theme.esc(_end(gr.plain(t_why))) if t_why else '') if x))
     gen = gr.last_verified(sport, gid, (home, home_name), (away, away_name)) if checked else None
     sure = SURE.get(note.get('basis')) if note.get('story') else None
     foot = ' · '.join(([f'How sure: {sure}'] if sure else []) + ([f'Sources: {", ".join(links)}'] if links else []) + ([f'Checked {theme.esc(gr.when_text(gen))}'] if gen else []))
@@ -526,6 +586,6 @@ def block(sport, gid, ours, market, home, away, home_name, away_name, wire=None,
         when = gr.check_text(sport, gid, kick, teams)[1].replace('Research Assistant notes arrive', 'Full research arrives').replace('Research Assistant notes', 'Full research')
         foot = f'Written automatically from the injury list, scores and stats we have now. {when}'.strip().rstrip('.')
     foot = (foot + '. ' if foot else '') + ('Written with AI, so check the sources before relying on it. News does not change our line.' if links else '')
-    paras = [re.sub(r'(\b(?:Jr|Sr|St|[A-Z])\.)\.(?=\s|<|$)', r'\1', p) for p in paras]
-    return (f'<div class="lmove gapwhy">{theme.k("Research Assistant")}' + ''.join(f'<p>{p.strip()}</p>' for p in paras if re.sub('<[^>]+>', '', p).strip())
+    text = re.sub(r'(\b(?:Jr|Sr|St|[A-Z])\.)\.(?=\s|<|$)', r'\1', text)
+    return (f'<div class="lmove gapwhy">{theme.k("Research Assistant")}' + text
             + (f'<div><span class="hint">{foot.strip()}</span></div>' if foot else '') + '</div>')
