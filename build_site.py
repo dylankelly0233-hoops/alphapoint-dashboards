@@ -1515,7 +1515,32 @@ def build_game_pages():
             f.write(s)
     gp.pictures(jobs, SITE, LAST_SITE)
     GAME_KEPT.extend(gp.keep_played(SITE, LAST_SITE, GAME_PAGES))
+    link_started()
     print(f'  Game pages: {len(GAME_PAGES)} upcoming, {len(GAME_KEPT)} played')
+
+
+def link_started():
+    """A game keeps its own link while it is being played (Dylan, 2026-12-22): its card points at the kept page, so Share does too."""
+    kept = {}
+    for page in GAME_KEPT:
+        with open(os.path.join(SITE, page), encoding='utf-8') as f:
+            m = re.search(r'<article class="card game gx[^"]*"[^>]*data-gid="([^"]+)"', f.read())
+        if m:
+            kept[page.split('-')[0], m.group(1)] = page
+    for sport in {k[0] for k in kept}:
+        path = os.path.join(SITE, f'{sport}.html')
+        if not os.path.exists(path):
+            continue
+        with open(path, encoding='utf-8') as f:
+            s = f.read()
+
+        def fix(m):
+            page = kept.get((sport, m.group(1)))
+            return _details_link(m.group(0), page) if page and not re.search(r'class="gpop" href="[^"#]+-\d', m.group(0)) else m.group(0)
+        new = re.sub(r'<article class="card game gx(?![^"]*final)[^"]*"[^>]*data-gid="([^"]+)".*?</article>', fix, s, flags=re.S)
+        if new != s:
+            with open(path, 'w', encoding='utf-8') as f:
+                f.write(new)
 
 
 def _details_link(card, page):
