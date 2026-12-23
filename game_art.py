@@ -40,6 +40,6 @@ def page(names, cities, abbr, teams, label, kick, root):
     """The picture as an HTML page. cities: 'Jacksonville' above 'Jaguars', '' for colleges; teams: ((background, text, ring), ...)."""
     e = html.escape
     d = {'names': [e(n) for n in names], 'city': [e(c) for c in cities], 'abbr': [e(a) for a in abbr], 'teams': teams, 'label': e(label), 'root': root,
-         'line': 'Our line next to the market', 'day': f'{kick:%A, %B} {kick.day}, {kick.strftime("%I:%M %p").lstrip("0")} ET'}
+         'line': 'Sharper research, every game', 'day': f'{kick:%A, %B} {kick.day}, {kick.strftime("%I:%M %p").lstrip("0")} ET'}
     faces = ''.join(f'@font-face{{font-family:"Barlow Condensed";font-weight:{w};src:url({root}/brand/fonts/BarlowCondensed-{w}.woff2)}}' for w in (600, 700))
     return f'<!doctype html><meta charset="utf-8"><style>{faces}{CSS}</style>{paper(d)}'
