@@ -1,52 +1,72 @@
 {
  "sport": "cbb",
- "week": 20261222,
- "generated": "2026-12-22T16:46:30-05:00",
+ "week": 20261223,
+ "generated": "2026-12-23T11:50:00-05:00",
  "movers": [
   {
-   "team": "Penn State",
+   "team": "UConn",
    "tag": "KEY",
-   "player": "Ivan Juric",
+   "player": "Silas Demary Jr.",
    "status": "out",
-   "text": "Penn State center Ivan Juric (lower back) is listed out for the Saint Joseph's game; he left the UT Martin game early and missed the Lafayette win. He leads the team in scoring and rebounding.",
-   "source": "Victory Bell Rings",
-   "url": "https://victorybellrings.com/how-to-watch-penn-state-men-s-basketball-vs-st-joe-s-odds-injuries-and-more",
-   "date": "2026-12-22"
+   "text": "UConn starting point guard Silas Demary Jr. (left hand) is out for the Georgetown game and will have surgery; he will be re-evaluated in 4-6 weeks. He averages 15.3 points and 6.4 assists.",
+   "source": "ESPN",
+   "url": "https://www.espn.com/mens-college-basketball/story/_/id/50866480/uconn-silas-demary-jr-suffers-hand-injury-practice",
+   "date": "2026-12-23"
+  },
+  {
+   "team": "St. John's",
+   "tag": "KEY",
+   "player": "Ian Jackson",
+   "status": "out",
+   "text": "St. John's starting guard Ian Jackson (bone bruise) will miss the Seton Hall game and is expected back Dec. 30 at Providence. Lefteris Liotopoulos is expected to start in his place.",
+   "source": "Storm The Paint",
+   "url": "https://stormthepaint.com/ian-jackson-will-miss-st-johns-basketball-game-against-seton-hall-with-bone-bruise",
+   "date": "2026-12-23"
   },
   {
    "team": "UConn",
    "tag": "KEY",
    "player": "Na'jai Hines",
    "status": "questionable",
-   "text": "UConn starting center Na'jai Hines (right lower leg) was a game-time decision for Virginia on Dec. 20; coach Dan Hurley said he would likely be available for Georgetown. No newer report found.",
+   "text": "UConn starting center Na'jai Hines (ankle, hurt Dec. 15) was a game-time call for Virginia; coach Dan Hurley said he would likely be available for Georgetown. No newer report found.",
    "source": "Yahoo Sports",
    "url": "https://sports.yahoo.com/mens-college-basketball/articles/uconn-men-end-nonconference-play-204600483.html",
    "date": "2026-12-20"
   }
  ],
  "teams": {
-  "Penn State": [
-   {
-    "team": "Penn State",
-    "tag": "KEY",
-    "player": "Ivan Juric",
-    "status": "out",
-    "text": "Penn State center Ivan Juric (lower back) is listed out for the Saint Joseph's game; he left the UT Martin game early and missed the Lafayette win. He leads the team in scoring and rebounding.",
-    "source": "Victory Bell Rings",
-    "url": "https://victorybellrings.com/how-to-watch-penn-state-men-s-basketball-vs-st-joe-s-odds-injuries-and-more",
-    "date": "2026-12-22"
-   }
-  ],
   "UConn": [
+   {
+    "team": "UConn",
+    "tag": "KEY",
+    "player": "Silas Demary Jr.",
+    "status": "out",
+    "text": "UConn starting point guard Silas Demary Jr. (left hand) is out for the Georgetown game and will have surgery; he will be re-evaluated in 4-6 weeks. He averages 15.3 points and 6.4 assists.",
+    "source": "ESPN",
+    "url": "https://www.espn.com/mens-college-basketball/story/_/id/50866480/uconn-silas-demary-jr-suffers-hand-injury-practice",
+    "date": "2026-12-23"
+   },
    {
     "team": "UConn",
     "tag": "KEY",
     "player": "Na'jai Hines",
     "status": "questionable",
-    "text": "UConn starting center Na'jai Hines (right lower leg) was a game-time decision for Virginia on Dec. 20; coach Dan Hurley said he would likely be available for Georgetown. No newer report found.",
+    "text": "UConn starting center Na'jai Hines (ankle, hurt Dec. 15) was a game-time call for Virginia; coach Dan Hurley said he would likely be available for Georgetown. No newer report found.",
     "source": "Yahoo Sports",
     "url": "https://sports.yahoo.com/mens-college-basketball/articles/uconn-men-end-nonconference-play-204600483.html",
     "date": "2026-12-20"
+   }
+  ],
+  "St. John's": [
+   {
+    "team": "St. John's",
+    "tag": "KEY",
+    "player": "Ian Jackson",
+    "status": "out",
+    "text": "St. John's starting guard Ian Jackson (bone bruise) will miss the Seton Hall game and is expected back Dec. 30 at Providence. Lefteris Liotopoulos is expected to start in his place.",
+    "source": "Storm The Paint",
+    "url": "https://stormthepaint.com/ian-jackson-will-miss-st-johns-basketball-game-against-seton-hall-with-bone-bruise",
+    "date": "2026-12-23"
    }
   ]
  }

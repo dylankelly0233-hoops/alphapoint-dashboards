@@ -1,5 +1,5 @@
-Date: 2026-12-22 16:46
+Date: 2026-12-23 11:55
 Status: pushed
-Week 20261222; inputs built 2026-12-22 16:39 ET. Injury Wire: 2 items (Penn State's Ivan Juric out; UConn's Na'jai Hines questionable); no changes at the 4 PM check.
-Research Assistant: 4 PM re-check of tonight's flagged games (Penn State, Creighton at Xavier, New Mexico); searches for Creighton's BJ Davis, Oklahoma's Xzayvier Brown, Juric and New Mexico's Hudson Mayes found no newer status.
-Morning run kept; stamped what was re-checked. CBB coaching list not refreshed.
+Week 20261223; inputs built 2026-12-23 11:35 ET. Injury Wire: 3 items (UConn Silas Demary Jr. out with hand surgery; St. John's Ian Jackson out, bone bruise; UConn Na'jai Hines questionable).
+Research Assistant: 16 watch teams (UConn and St. John's updated); 2 gap games (0 explained, 2 partly/unexplained: Seton Hall-St. John's partly, Boise State-New Mexico unexplained).
+Re-check of the laptop's 11:17 notes for gap games; Injury Wire was a full run. Warning: Hines and Hudson Mayes (New Mexico) statuses not found.

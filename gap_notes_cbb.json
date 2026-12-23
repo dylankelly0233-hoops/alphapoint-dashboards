@@ -1,6 +1,6 @@
 {
  "sport": "cbb",
- "generated": "2026-12-23T11:17:14-05:00",
+ "generated": "2026-12-23T11:50:00-05:00",
  "teams": {
   "Dayton": {
    "checked": "2026-12-22T18:18:28-05:00",
@@ -395,8 +395,16 @@
    "watch": []
   },
   "UConn": {
-   "checked": "2026-12-21T11:41:53-05:00",
+   "checked": "2026-12-23T11:50:00-05:00",
    "watch": [
+    {
+     "direction": "too_high",
+     "since": "2026-12-23",
+     "text": "UConn starting point guard Silas Demary Jr. (15.3 points, 6.4 assists a game) is out after hand surgery was announced Dec. 23; he will be re-evaluated in 4-6 weeks.",
+     "source": "ESPN",
+     "url": "https://www.espn.com/mens-college-basketball/story/_/id/50866480/uconn-silas-demary-jr-suffers-hand-injury-practice",
+     "date": "2026-12-23"
+    },
     {
      "direction": "too_high",
      "since": "2026-12-15",
@@ -409,14 +417,6 @@
      "direction": "too_high",
      "since": "2026-12-09",
      "text": "Guard Solo Ball pulled a hamstring in practice, two games after coming back from wrist surgery, and will not play against Kansas.",
-     "source": "Through the Phog",
-     "url": "https://throughthephog.com/no-5-kansas-isn-t-the-only-team-dealing-with-injuries-heading-into-matchup-with-no-20-uconn",
-     "date": "2026-12-09"
-    },
-    {
-     "direction": "too_high",
-     "since": "2026-11-25",
-     "text": "Forward Nik Khamenia is out for a while with a foot injury, which thins UConn's frontcourt.",
      "source": "Through the Phog",
      "url": "https://throughthephog.com/no-5-kansas-isn-t-the-only-team-dealing-with-injuries-heading-into-matchup-with-no-20-uconn",
      "date": "2026-12-09"
@@ -626,8 +626,17 @@
    "checked": "2026-12-18T18:23:08-05:00"
   },
   "St. John's": {
-   "watch": [],
-   "checked": "2026-12-22T22:20:40-05:00"
+   "checked": "2026-12-23T11:50:00-05:00",
+   "watch": [
+    {
+     "direction": "too_high",
+     "since": "2026-12-23",
+     "text": "St. John's guard Ian Jackson (bone bruise) is out for the Seton Hall game and expected back Dec. 30; forward Zsombor Maronka is out four to six more weeks (foot).",
+     "source": "Storm The Paint",
+     "url": "https://stormthepaint.com/ian-jackson-will-miss-st-johns-basketball-game-against-seton-hall-with-bone-bruise",
+     "date": "2026-12-23"
+    }
+   ]
   },
   "Texas A&M": {
    "watch": [
@@ -747,7 +756,7 @@
   },
   "Georgetown": {
    "watch": [],
-   "checked": "2026-12-22T15:22:26-05:00"
+   "checked": "2026-12-23T11:50:00-05:00"
   },
   "UCLA": {
    "watch": [],
@@ -1157,7 +1166,7 @@
    "checked": "2026-12-03T18:19:53-05:00"
   },
   "Seton Hall": {
-   "checked": "2026-12-22T16:22:29-05:00",
+   "checked": "2026-12-23T11:50:00-05:00",
    "watch": [
     {
      "direction": "too_high",
@@ -4885,22 +4894,31 @@
    }
   },
   "401920578": {
-   "checked": "2026-12-23T11:17:14-05:00",
-   "story": "UConn starting center Na'jai Hines hurt his ankle on Dec. 15 and had no timeline as of Dec. 16. Forward Nik Khamenia is also out, and guard Solo Ball has a hamstring injury, so the Huskies are thin.",
+   "checked": "2026-12-23T11:50:00-05:00",
+   "story": "UConn starting point guard Silas Demary Jr. is out after hand surgery was announced Wednesday, and he will be re-evaluated in 4-6 weeks. That makes the Huskies weaker than our ratings, which still include games with him. Forward Nik Khamenia and guard Solo Ball are also out, and center Na'jai Hines (ankle) was expected to be available.",
    "basis": "reported",
    "sources": [
     {
-     "source": "WFSB (AP)",
-     "url": "https://www.wfsb.com/2026/12/16/no-16-uconn-has-another-injury-concern-after-center-najai-hines-hurts-his-ankle/",
-     "date": "2026-12-16"
+     "source": "ESPN",
+     "url": "https://www.espn.com/mens-college-basketball/story/_/id/50866480/uconn-silas-demary-jr-suffers-hand-injury-practice",
+     "date": "2026-12-23"
+    },
+    {
+     "source": "Yahoo Sports",
+     "url": "https://sports.yahoo.com/mens-college-basketball/articles/silas-demary-jr-undergo-hand-141902658.html",
+     "date": "2026-12-23"
     }
    ],
    "swings": {
     "Georgetown": "Nothing found: the market moved on Georgetown without a clear reason.",
-    "UConn": "The market gives UConn less credit than our ratings do. Solo Ball is out 4 to 6 weeks and Na'jai Hines is day to day (WFSB, Dec. 19)."
+    "UConn": "The market gives UConn less credit than our ratings do. Starting point guard Silas Demary Jr. is out after hand surgery was announced Wednesday (ESPN, Dec. 23); Solo Ball and Nik Khamenia are also out."
    },
    "total": {
-    "why": "We cannot see that Solo Ball is out and Na'jai Hines is day to day, which can slow UConn's scoring."
+    "why": "UConn's starting point guard Silas Demary Jr. is out, and our total is built on games he played. That points to less scoring than we project."
+   },
+   "update": {
+    "text": "UConn guard Silas Demary Jr. is out after hand surgery was announced Wednesday.",
+    "at": "2026-12-23T11:50:00-05:00"
    }
   },
   "401920574": {
@@ -5090,22 +5108,27 @@
    "basis": "reported"
   },
   "401920577": {
-   "checked": "2026-12-22T22:20:40-05:00",
+   "checked": "2026-12-23T11:50:00-05:00",
    "verdict": "partly",
-   "why": "Seton Hall is missing guard Simeon Wilcher and forward Theo Airhienbuwa, which makes the Pirates weaker than our ratings. Part of the difference is still unexplained.",
-   "story": "Seton Hall has played without guard Simeon Wilcher (foot) for several games, and coach Shaheen Holloway said he will be out for a while; forward Theo Airhienbuwa (back) is also sidelined. Our Seton Hall rating still includes games with Wilcher, so we are likely too high on the Pirates. St. John's has no reported absences.",
+   "why": "Seton Hall is missing guard Simeon Wilcher and forward Theo Airhienbuwa, which makes the Pirates weaker than our ratings. St. John's is also without guard Ian Jackson, which works against that. Part of the difference is still unexplained.",
+   "story": "Seton Hall has played without guard Simeon Wilcher (foot) for several games, and forward Theo Airhienbuwa (back) is also out, so we are likely too high on the Pirates. St. John's is also without starting guard Ian Jackson (bone bruise), who is expected back Dec. 30, and forward Zsombor Maronka is out four to six more weeks.",
    "basis": "reported",
    "update": {
-    "text": "Seton Hall's Wilcher (foot) and Airhienbuwa (back) were still out for the Georgetown win.",
-    "at": "2026-12-22T16:22:29-05:00"
+    "text": "St. John's guard Ian Jackson will miss Wednesday's game with a bone bruise.",
+    "at": "2026-12-23T11:50:00-05:00"
    },
    "numbers": {
     "injury_pts": {
      "Seton Hall": 0.5
     },
-    "gap_left": 3.5
+    "gap_left": 4.0
    },
    "sources": [
+    {
+     "source": "Storm The Paint",
+     "url": "https://stormthepaint.com/ian-jackson-will-miss-st-johns-basketball-game-against-seton-hall-with-bone-bruise",
+     "date": "2026-12-23"
+    },
     {
      "source": "The Setonian",
      "url": "https://www.thesetonian.com/article/2026/12/seton-hall-mens-basketball-opens-big-east-play-with-hard-fought-win-over-georgetown",
@@ -5118,10 +5141,16 @@
      "source": "The Setonian",
      "url": "https://www.thesetonian.com/article/2026/12/seton-hall-mens-basketball-opens-big-east-play-with-hard-fought-win-over-georgetown",
      "date": "2026-12-19"
+    },
+    {
+     "text": "St. John's guard Ian Jackson (bone bruise) will miss this game and is expected back Dec. 30; Lefteris Liotopoulos is expected to start.",
+     "source": "Storm The Paint",
+     "url": "https://stormthepaint.com/ian-jackson-will-miss-st-johns-basketball-game-against-seton-hall-with-bone-bruise",
+     "date": "2026-12-23"
     }
    ],
    "swings": {
-    "St. John's": "St. John's forward Zsombor Maronka (foot stress fracture, out since Dec. 2) had a setback and will miss about six more weeks, but he averaged only 4.4 points, so it explains little of the change (SB Nation, Dec. 22)."
+    "St. John's": "St. John's starting guard Ian Jackson (bone bruise) is out Wednesday, and forward Zsombor Maronka is out four to six more weeks (Storm The Paint, Dec. 23)."
    }
   },
   "401918990": {
