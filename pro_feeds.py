@@ -4,7 +4,7 @@ AlphaPoint Sports: commercially licensed feeds for the pro leagues (Dylan, 2026-
   NBA schedule, scores             balldontlie (BALLDONTLIE_API_KEY)
   NBA player stats, injuries       balldontlie NBA ALL-STAR plan, $9.99 a month (Dylan, 2026-12-06), same key
   NHL scores, 5v5 xG, goalie GSAx  PuckAPI free plan (PUCKAPI_API_KEY, 500 credits a month)
-PuckAPI budget: scores 5 + standings 2 once a day, goalies 10 every other day, skaters 20 every 2 weeks = about 415 a month,
+PuckAPI budget: scores 5 + standings 2 once a night (after 1:10 AM ET), goalies 10 every other day, skaters 20 every 2 weeks = about 415 a month,
 plus 5 for each hurt skater whose last game has to be looked up (last_game; stops below LOOKUP_FLOOR credits).
 Their terms don't allow passing the data on as files, and this repo and its 'data' branch are public: the saved copies
 (nbav_feed_*.csv, nhl_feed_*.csv) are git-ignored and live only in the Actions cache. Never commit or print them.
@@ -20,6 +20,7 @@ import requests
 
 ET = 'America/New_York'
 PUCK_FLOOR = 25
+NIGHTLY = pd.Timedelta(hours=1, minutes=10)      # NHL games are over by then, West Coast included
 LOOKUP_FLOOR = 110       # about 8 days of scores and goalies
 TO_OURS = {'TBL': 'TB', 'LAK': 'LA', 'NJD': 'NJ', 'SJS': 'SJ', 'UTA': 'UTAH', 'WAS': 'WSH', 'GSW': 'GS', 'NOP': 'NO', 'NYK': 'NY', 'SAS': 'SA', 'UTH': 'UTAH'}
 MORE = ['fgm', 'dreb', 'ast', 'stl', 'blk', 'pf']      # nba_shadow.py's player values
@@ -42,6 +43,21 @@ def _saved(path, hours):
     except (OSError, ValueError):
         return None, False
     return df, (time.time() - os.path.getmtime(path)) / 3600 < hours
+
+
+def _saved_nightly(path, now=None):
+    """
+    _saved, but new once a night: fresh when saved since the last NIGHTLY time (Eastern). The 1:17 AM build then has the whole
+    night's NHL finals for one request a day (Dylan, 2026-12-22); if that build is missed or fails, the next one asks.
+    """
+    df, _ = _saved(path, 0)
+    if df is None:
+        return None, False
+    now = (now or _today()).tz_localize(None)                     # wall-clock time, so clock changes don't move it
+    last = now.normalize() + NIGHTLY
+    last = last if now >= last else last - pd.Timedelta(days=1)
+    saved = pd.Timestamp(os.path.getmtime(path), unit='s', tz='UTC').tz_convert(ET).tz_localize(None)
+    return df, saved >= last
 
 
 def puck(tool, **args):
@@ -276,7 +292,7 @@ def _ended(v):
 def nhl_scores():
     """Finished regular-season NHL games: game_id, date, home, away, home_goals, away_goals, end (REG / OT / SO)."""
     path = 'nhl_feed_scores.csv'
-    old, fresh = _saved(path, 20)
+    old, fresh = _saved_nightly(path)
     if old is not None and str(old['date'].min()) < season_start():
         old, fresh = None, False                       # last season's file
     if fresh:
@@ -301,7 +317,7 @@ def nhl_scores():
 def nhl_teams():
     """Per team this season: abbr, gp, gf, ga, xgf_raw, xga_raw (expected goals at 5-on-5 only). None without data."""
     path = 'nhl_feed_teams.csv'
-    old, fresh = _saved(path, 20)
+    old, fresh = _saved_nightly(path)           # with the scores, so the two cover the same games
     fresh = fresh and 'corsi' in old            # a file saved before 2026-12-10 has no shot share: ask again
     d = None if fresh else puck('get_standings')
     rows = (d or {}).get('standings') or []
