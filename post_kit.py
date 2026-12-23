@@ -1,8 +1,8 @@
 """
 post_kit.py: ready-to-post drafts for X (Dylan, 2026-12-23: 'driving site traffic is very important', 'Build the post kit').
 
-Every build writes 3 to 5 drafts to the data branch (post_kit.txt) and the 12:20 PM email shows them (refresh_digest_cloud.md).
-Dylan picks, edits and posts; nothing here posts anything. Every number and sentence is read from the finished site, so a draft
+Every build writes up to 5 drafts to the data branch (post_kit.txt). A Claude cloud task shows them at 7 AM, 11 AM and 5 PM ET, so Dylan
+can copy them on his phone (his ask, 2026-12-23); he can reply 'refresh' for the newest. He picks, edits and posts; nothing here posts anything. Every number and sentence is read from the finished site, so a draft
 can't say what the page doesn't. The link shows the game's own picture, and its utm tags show in Umami as source 'x'.
 
 Research, never picks: no strategies, records, bets or how our numbers did. A game on hold (our line misses a quarterback change)
@@ -21,7 +21,9 @@ import marquee
 LEAGUES = ('nfl', 'cfb', 'cbb', 'nba', 'nhl')
 GAP = {'nfl': 2, 'cfb': 3, 'cbb': 3, 'nba': 2.5}             # a line gap worth a post
 TOTAL_GAP = {'nfl': 3, 'cfb': 4, 'cbb': 5}
-MOST, AIM, VARIETY = 5, 3, 12
+MOST, VARIETY = 5, 12
+LEAD = timedelta(hours=1, minutes=45)                          # the build is up to 45 minutes older than the run that shows it
+RUNS, REPEAT, TONIGHT = (6, 10, 16), 25, 5                                  # the builds behind the 7 AM, 11 AM and 5 PM runs (ET)
 NEWS_MAX = 120                                                  # a news post is one short sentence
 LIMIT, URL_LEN = 280, 23                                       # X counts every link as 23 characters
 TAGS = '?utm_source=x&utm_medium=social&utm_campaign=kit'
@@ -144,8 +146,11 @@ def the(lg, name):
     return name if lg in ('cfb', 'cbb') else f'the {name}'
 
 
-def pick(site, now):
-    games = [g for g in marquee.load(site, LEAGUES, now=now) if g['kick'] >= now + timedelta(hours=3)]         # time to read the email and post
+def pick(site, now, seen=()):
+    """seen: games already drafted in an earlier run today; they come back only when they beat the fresh ones by REPEAT points
+    (tonight's games by less in the evening run: that is when people look for them)."""
+    games = [g for g in marquee.load(site, LEAGUES, now=now) if g['kick'] >= now + LEAD]
+    again = lambda g: 0 if g['gid'] not in seen else TONIGHT if now.hour >= RUNS[-1] and g['kick'].date() == now.date() else REPEAT
     best = []
     for last in (1, 2, 4):                                    # today and tomorrow first; further ahead only on a thin day
         best = []
@@ -153,8 +158,8 @@ def pick(site, now):
             if (g['kick'].date() - now.date()).days > last:
                 continue
             x = read(site, g)
-            best += [(marquee.score(g, now) + p + (8 if g['kick'].date() == now.date() else 0), k, t, g) for k, p, t in (drafts(g, x, now) if x else [])]
-        if len({b[3]['gid'] for b in best}) >= AIM:
+            best += [(marquee.score(g, now) + p + (8 if g['kick'].date() == now.date() else 0) - again(g), k, t, g) for k, p, t in (drafts(g, x, now) if x else [])]
+        if len({b[3]['gid'] for b in best} - set(seen)) >= MOST:
             break
     out, leagues, kinds = [], {}, {}
     while best and len(out) < MOST:                           # one draft a game; each repeat of a sport or a kind counts a little less
@@ -169,16 +174,27 @@ def pick(site, now):
     return done
 
 
-def render(picks, now):
+def today(site, now):
+    """This run's drafts. The runs read the builds of 6:17, 10:17 and 4:17, so the same games' earlier picks are worked out for those times."""
+    seen = set()
+    for hour in RUNS:
+        t = now.replace(hour=hour, minute=17, second=0, microsecond=0)
+        if t.hour < now.hour and any(r > hour and r <= now.hour for r in RUNS):
+            seen |= {p[3]['gid'] for p in pick(site, t, seen)}
+    return pick(site, now, seen), seen
+
+
+def render(picks, now, seen=()):
     if not picks:
         return 'No drafts today: no upcoming game has fresh news yet.'
     out = [f'Numbers as of {now.strftime("%a %I:%M %p").replace(" 0", " ")} ET. Lines move: glance at the page before you post.']
     for i, (_, kind, t, g) in enumerate(picks, 1):
-        out.append(f'--- Draft {i} · {g["league"].upper()} · post before {g["kick"].strftime("%a %I:%M %p").replace(" 0", " ")} ET · {length(t)} of {LIMIT} characters ---\n{t}')
+        out.append(f'--- Draft {i} · {g["league"].upper()} · post before {g["kick"].strftime("%a %I:%M %p").replace(" 0", " ")} ET · {length(t)} of {LIMIT} characters{" · also drafted earlier today" if g["gid"] in seen else ""} ---\n{t}')
     return '\n\n'.join(out)
 
 
 if __name__ == '__main__':
     arg = lambda n, d: sys.argv[sys.argv.index(n) + 1] if n in sys.argv else d
     t = datetime.fromisoformat(arg('--now', datetime.now().isoformat()))
-    print(render(pick(arg('--site', 'site'), t), t))
+    got, before = today(arg('--site', 'site'), t)
+    print(render(got, t, before))
