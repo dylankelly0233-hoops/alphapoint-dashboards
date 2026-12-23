@@ -1,5 +1,5 @@
-Date: 2026-12-22 09:40
+Date: 2026-12-23 09:40
 Status: pushed
-Week 15 (bowls); inputs built 2026-12-22 09:19 ET; Injury Wire: 17 items on 16 teams carried from Dec 21, no new injury changes found (not rewritten).
-Research Assistant: full run (last notes 4h old); added 4 coaching changes (Louisiana DC, Jacksonville State DC, Army OC, Virginia Tech DC) with watch items; wrote stories for Louisiana-Jacksonville State and Army-Virginia Tech; 16 bowl games (0 explained, 12 partly, 2 unexplained, 2 no verdict). Opt-out sweep skipped (checked Dec 21).
-Warnings: web search returned mostly old-season results; only the Covers tracker was read this run, other games' notes are from earlier checks.
+Week 15 (bowls); inputs built 2026-12-23 09:25 ET; Injury Wire: 16 items carried (no new changes found in the Covers tracker, Dec. 23 8:25 AM).
+Research Assistant: light full run from the Covers tracker only; added coaching changes (Oregon State OC Dahlen, Houston OC Nagle), refreshed the Oregon State-Stanford story; re-stamped today's and Dec. 24 bowl games and the Houston-Oregon teams. Other notes are from earlier checks. Opt-out sweep skipped (checked Dec. 21).
+Warnings: only one tracker plus one search read this run; Oregon QB Dante Moore's status was not verified.
