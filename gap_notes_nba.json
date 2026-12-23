@@ -1,12 +1,12 @@
 {
  "sport": "nba",
- "generated": "2026-12-23T17:20:35-05:00",
+ "generated": "2026-12-23T17:41:11-05:00",
  "teams": {
   "CLE": {
-   "checked": "2026-12-23T17:20:35-05:00",
+   "checked": "2026-12-23T17:41:11-05:00",
    "tonight": {
     "gid": "20261223_CLE_WSH",
-    "text": "Cavaliers forwards Nae'Qwan Tomlin and Jaylon Tyson are out; Peyton Watson is questionable (may or may not play).",
+    "text": "Cavaliers Nae'Qwan Tomlin and Jaylon Tyson are out; Peyton Watson is questionable.",
     "source": "RotoWire NBA lineups",
     "url": "https://www.rotowire.com/basketball/nba-lineups.php",
     "date": "2026-12-23"
@@ -36,10 +36,10 @@
    "watch": []
   },
   "MIL": {
-   "checked": "2026-12-23T14:04:09-05:00",
+   "checked": "2026-12-23T17:41:11-05:00",
    "tonight": {
     "gid": "20261223_MIN_MIL",
-    "text": "Bucks Myles Turner, Jaime Jaquez and Caris LeVert are out; Tyler Herro is questionable.",
+    "text": "Bucks Tyler Herro, Myles Turner, Jaime Jaquez and Caris LeVert are out; Nate Ament is questionable.",
     "source": "RotoWire NBA lineups",
     "url": "https://www.rotowire.com/basketball/nba-lineups.php",
     "date": "2026-12-23"
@@ -58,10 +58,10 @@
    "watch": []
   },
   "WSH": {
-   "checked": "2026-12-23T17:20:35-05:00",
+   "checked": "2026-12-23T17:41:11-05:00",
    "tonight": {
     "gid": "20261223_CLE_WSH",
-    "text": "Wizards star Anthony Davis is questionable (may or may not play); Justin Champagnie, Tristan Vukcevic and Jamir Watkins are out.",
+    "text": "Wizards Anthony Davis (back) is questionable; Champagnie, Vukcevic and Watkins are out.",
     "source": "RotoWire NBA lineups",
     "url": "https://www.rotowire.com/basketball/nba-lineups.php",
     "date": "2026-12-23"
@@ -78,10 +78,10 @@
    ]
   },
   "MIN": {
-   "checked": "2026-12-23T14:04:09-05:00",
+   "checked": "2026-12-23T17:41:11-05:00",
    "tonight": {
     "gid": "20261223_MIN_MIL",
-    "text": "Timberwolves star Anthony Edwards is out, along with Donte DiVincenzo, Terrence Shannon and Joan Beringer; Bones Hyland is questionable.",
+    "text": "Timberwolves Anthony Edwards, Terrence Shannon and Joan Beringer are out; Bones Hyland is questionable.",
     "source": "RotoWire NBA lineups",
     "url": "https://www.rotowire.com/basketball/nba-lineups.php",
     "date": "2026-12-23"
@@ -206,10 +206,10 @@
    "watch": []
   },
   "BKN": {
-   "checked": "2026-12-23T14:04:09-05:00",
+   "checked": "2026-12-23T17:41:11-05:00",
    "tonight": {
     "gid": "20261223_SA_BKN",
-    "text": "Nets guard Nolan Traore is out.",
+    "text": "Nets Nolan Traore is out; no other absences listed.",
     "source": "RotoWire NBA lineups",
     "url": "https://www.rotowire.com/basketball/nba-lineups.php",
     "date": "2026-12-23"
@@ -286,10 +286,10 @@
    "watch": []
   },
   "SA": {
-   "checked": "2026-12-23T14:04:09-05:00",
+   "checked": "2026-12-23T17:41:11-05:00",
    "tonight": {
     "gid": "20261223_SA_BKN",
-    "text": "Spurs guard De'Aaron Fox is out, along with Keldon Johnson and Jayden Quaintance.",
+    "text": "Spurs De'Aaron Fox, Keldon Johnson and Jayden Quaintance are out; Victor Wembanyama is not listed.",
     "source": "RotoWire NBA lineups",
     "url": "https://www.rotowire.com/basketball/nba-lineups.php",
     "date": "2026-12-23"
@@ -1355,7 +1355,7 @@
    ]
   },
   "20261223_SA_BKN": {
-   "checked": "2026-12-23T14:04:09-05:00",
+   "checked": "2026-12-23T17:41:11-05:00",
    "verdict": "partly",
    "basis": "reported",
    "why": "Victor Wembanyama is playing after missing the Spurs' last game, which helps explain why the market is higher on San Antonio. Part of the difference is still unexplained.",
@@ -1417,7 +1417,54 @@
    ]
   },
   "20261223_CLE_WSH": {
-   "checked": "2026-12-23T17:20:35-05:00"
+   "checked": "2026-12-23T17:41:11-05:00",
+   "verdict": "partly",
+   "why": "Anthony Davis is questionable for Washington, which would move the line toward Cleveland if he sits. Most of the difference is still unexplained.",
+   "numbers": {
+    "gap_left": 3.3
+   },
+   "sources": [
+    {
+     "source": "RotoWire NBA lineups",
+     "url": "https://www.rotowire.com/basketball/nba-lineups.php",
+     "date": "2026-12-23"
+    }
+   ],
+   "reasons": [
+    {
+     "text": "Anthony Davis (back soreness) is questionable for Washington. Cleveland is missing Nae'Qwan Tomlin and Jaylon Tyson, with Peyton Watson questionable.",
+     "source": "RotoWire NBA lineups",
+     "url": "https://www.rotowire.com/basketball/nba-lineups.php",
+     "date": "2026-12-23"
+    }
+   ],
+   "story": "Washington's Anthony Davis is questionable with back soreness; Washington is also without Julian Champagnie and Tristan Vukcevic. Cleveland is without Nae'Qwan Tomlin and Jaylon Tyson.",
+   "basis": "official"
+  },
+  "20261223_MIN_MIL": {
+   "checked": "2026-12-23T17:41:11-05:00",
+   "verdict": "partly",
+   "why": "Minnesota is without Anthony Edwards and Milwaukee is without Tyler Herro, Myles Turner and Jaime Jaquez, but Milwaukee's absences are mostly already in our line. About 3 points are still unexplained.",
+   "numbers": {
+    "gap_left": 3.7
+   },
+   "sources": [
+    {
+     "source": "RotoWire NBA lineups",
+     "url": "https://www.rotowire.com/basketball/nba-lineups.php",
+     "date": "2026-12-23"
+    }
+   ],
+   "reasons": [
+    {
+     "text": "Anthony Edwards, DiVincenzo, Shannon and Beringer are out for Minnesota; Milwaukee is missing Herro, Turner, Jaquez and LeVert, with Nate Ament questionable. Milwaukee has played its last three games without Herro, Turner and Jaquez, so our rating already reflects that.",
+     "source": "RotoWire NBA lineups",
+     "url": "https://www.rotowire.com/basketball/nba-lineups.php",
+     "date": "2026-12-23"
+    }
+   ],
+   "story": "Minnesota is without Anthony Edwards, Terrence Shannon and Joan Beringer. Milwaukee is without Tyler Herro, Myles Turner, Jaime Jaquez and Caris LeVert.",
+   "basis": "official"
   }
  }
 }
