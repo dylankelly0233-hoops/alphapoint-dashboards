@@ -1,28 +1,36 @@
 {
- "generated": "2026-12-22T21:41:43+00:00",
+ "generated": "2026-12-23T06:33:33+00:00",
  "items": [
   {
-   "sport": "nfl",
-   "where": "games/2026_16_CAR_PIT/story",
-   "text": "Steelers quarterback Mason Rudolph strained his hamstring in the 13-13 tie with the Ravens, and Dec. 21-22 headlines say rookie Will Howard starts in his place, which hurts Pittsburgh. Panthers quarterback Bryce Young threw four touchdowns in Sunday's 45-20 win over the Bengals.",
-   "issues": [
-    "21-22: not found as a score or record in nflverse results"
-   ]
-  },
-  {
-   "sport": "cfb",
-   "where": "teams/Georgia/watch[0]",
-   "text": "Center Drew Bobo (back) returned for the 34-17 SEC title win over Texas after missing three games; RB Nate Frazier (left ankle) sat out that game and is questionable for the Peach Bowl, with weeks to rest.",
+   "sport": "cbb",
+   "where": "teams/BYU/watch[0]",
+   "text": "BYU guard Collin Chandler (19.9 points a game) had wrist surgery and is out 4-6 weeks; he has missed three games, and our rating still includes earlier games with him.",
    "issues": [
     "games-missed count (\"missed three games\") last verified 3 days ago: re-count it from the game log"
    ]
   },
   {
    "sport": "cbb",
-   "where": "teams/Dayton/watch[0]",
-   "text": "Wing Zaide Lowery (ankle) missed four games (Nov. 8 through Nov. 18) and has been back since Nov. 20 (26 and 30 min); ratings still carry those four games.",
+   "where": "teams/BYU/watch[1]",
+   "text": "Point guard Rob Wright III missed four games from Nov. 19 to Nov. 25 and is back, scoring 14 points with eight assists against Northwestern; our BYU rating still includes those games without him.",
    "issues": [
     "games-missed count (\"missed four games\") last verified 3 days ago: re-count it from the game log"
+   ]
+  },
+  {
+   "sport": "cbb",
+   "where": "teams/Washington/watch[0]",
+   "text": "Washington guard Wesley Yates III (calf) has missed eight straight games with no return date, and forward Mamadou Traore is out 4-6 weeks; our rating carries games without them.",
+   "issues": [
+    "games-missed count (\"missed eight games\") last verified 3 days ago: re-count it from the game log"
+   ]
+  },
+  {
+   "sport": "cbb",
+   "where": "teams/Syracuse/watch[0]",
+   "text": "Syracuse guards Garwey Dual and Aiden Tobiason missed recent games; if they return our rating is likely too low. Guard Gavin Doty is out indefinitely.",
+   "issues": [
+    "games-missed count (\"missed recent games\") last verified 3 days ago: re-count it from the game log"
    ]
   }
  ]
