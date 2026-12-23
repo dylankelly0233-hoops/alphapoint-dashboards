@@ -1069,6 +1069,7 @@ details.method summary { cursor: pointer; padding: 11px 14px; font: 600 14px/1.2
 details.method div { padding: 0 14px 12px; font-size: 13.5px; color: var(--muted); max-width: 90ch; }
 details.method b { color: var(--ink); }
 .foot { color: var(--muted); font-size: 12px; text-align: center; padding-block: 18px 26px; }
+.foot .follow { margin: 0 0 6px; font-size: 14px; color: var(--ink); } .foot .follow a { display: inline-block; padding: 6px 2px; color: var(--accent); font-weight: 600; text-decoration: underline; text-underline-offset: 2px; }
 .foot .legal { max-width: 760px; margin: 10px auto 0; font-size: 11.5px; line-height: 1.5; }
 .foot .legal a { color: inherit; text-decoration: underline; }
 @media (max-width: 560px) { table.data td, table.data th { padding: 7px 4px; } table.data .pill { font-size: 10px; padding: 4px 5px; } .logo.md { width: 26px; height: 26px; } }
@@ -2118,6 +2119,13 @@ document.querySelectorAll('table.sortable').forEach(t => {
 
 
 # On every page (Dylan, 2026-11-22: disclaimers before the site goes public). The full text is legal.html (build_site).
+# Dylan's X account (2026-12-23): one small link at the bottom of every page
+X_HANDLE = 'AlphaPointHQ'
+FOLLOW = (f'<p class="follow">Follow us on X: <a href="https://x.com/{X_HANDLE}" target="_blank" rel="me noopener" '
+          f'data-umami-event="follow-x">@{X_HANDLE}</a></p>')
+
+FOLLOW_CSS = '.foot .follow { margin: 0 0 6px; font-size: 14px; color: var(--ink); } .foot .follow a { display: inline-block; padding: 6px 2px; color: var(--accent); font-weight: 600; text-decoration: underline; text-underline-offset: 2px; }'      # same rule as in CSS, for finished game pages made before it
+
 LEGAL = ('Research and education only: not betting, financial or legal advice, and no result is guaranteed. 21+ '
          '(or the legal age where you live); bet only where it is legal. Research Assistant and Injury Wire notes '
          'are written with AI from the linked sources and can contain errors. Gambling problem? Call or text '
@@ -2189,7 +2197,7 @@ def render_page(*, title, league, headline, meta_items, tabs, footer, extra='', 
   <div class="meta">{meta}</div>
 </div></div>
 <main><div class="wrap">{pages}</div></main>
-<footer class="foot"><div class="wrap">{footer}<p class="legal">{LEGAL}</p></div></footer>
+<footer class="foot"><div class="wrap">{FOLLOW}<div class="fline">{footer}</div><p class="legal">{LEGAL}</p></div></footer>
 {extra}
 <script>{JS}</script>"""
 

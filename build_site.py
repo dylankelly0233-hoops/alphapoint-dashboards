@@ -1986,7 +1986,7 @@ def head_tags(page):
              ('property', 'og:type', 'website'), ('property', 'og:site_name', 'AlphaPoint Sports'),
              ('property', 'og:title', title), ('property', 'og:description', desc), ('property', 'og:url', url),
              ('property', 'og:image', img), ('property', 'og:image:width', '1200'), ('property', 'og:image:height', '630'),
-             ('name', 'twitter:card', 'summary_large_image'), ('name', 'twitter:title', title),
+             ('name', 'twitter:card', 'summary_large_image'), ('name', 'twitter:site', '@' + theme.X_HANDLE), ('name', 'twitter:title', title),
              ('name', 'twitter:description', desc), ('name', 'twitter:image', img)]
     tags = [f'<meta {k}="{n}" content="{v}">' for k, n, v in pairs]
     tags += ['<link rel="icon" type="image/png" sizes="32x32" href="brand/favicon-32.png">',
