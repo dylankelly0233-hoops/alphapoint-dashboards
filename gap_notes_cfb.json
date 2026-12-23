@@ -2,7 +2,7 @@
  "sport": "cfb",
  "generated": "2026-12-23T17:20:35-05:00",
  "teams": {
-  "San Jos\u00e9 State": {
+  "San José State": {
    "checked": "2026-11-26T09:42:42-05:00",
    "watch": []
   },
@@ -12,7 +12,7 @@
     {
      "direction": "too_low",
      "since": "2026-11-27",
-     "text": "QB Nathan Hayes (oblique) missed the win at San Jos\u00e9 State; he is questionable for the title game and says he will play. Preston Brown started that game.",
+     "text": "QB Nathan Hayes (oblique) missed the win at San José State; he is questionable for the title game and says he will play. Preston Brown started that game.",
      "source": "Rotowire",
      "url": "https://www.rotowire.com/cfootball/headlines/nathan-hayes-injury-says-hell-play-in-mwc-title-game-242556",
      "date": "2026-12-03",
@@ -23,15 +23,15 @@
    ]
   },
   "Kentucky": {
-   "checked": "2026-12-23T16:01:13-05:00",
+   "checked": "2026-12-23T17:22:32-05:00",
    "watch": [
     {
      "direction": "too_high",
-     "since": "2026-12-17",
-     "text": "Kentucky running back CJ Baxter, its leading rusher, is questionable for the bowl with an ankle injury.",
-     "source": "The Game Haus",
-     "url": "https://thegamehaus.com/college-football/2026-liberty-mutual-music-city-bowl-preview/2026/12/17/",
-     "date": "2026-12-17"
+     "since": "2026-11-28",
+     "text": "Kentucky's top two running backs, CJ Baxter and Jason Patterson, are both listed as injured, which would hurt Kentucky if they miss the bowl.",
+     "source": "Covers",
+     "url": "https://www.covers.com/ncaaf/bowl-game-opt-out-tracker",
+     "date": "2026-12-23"
     }
    ]
   },
@@ -234,15 +234,23 @@
    "watch": []
   },
   "Penn State": {
-   "checked": "2026-12-23T16:01:13-05:00",
+   "checked": "2026-12-23T17:22:32-05:00",
    "watch": [
     {
      "direction": "too_high",
-     "since": "2026-12-17",
-     "text": "Penn State is without linebacker Tony Rojas, tight end Andrew Rappleyea and cornerback Audavion Collins (opt-outs) and receiver Koby Howard (injury); receiver Chase Sowell is a game-time decision.",
-     "source": "Heavy.com",
-     "url": "https://heavy.com/sports/penn-states-koby-howard-out-for-music-city-bowl/",
-     "date": "2026-12-17"
+     "since": "2026-12-15",
+     "text": "Penn State is likely without three starting offensive linemen: center Brock Riker, right guard Cooper Cousins and right tackle Anthony Donkoh. Our rating comes from games they mostly played.",
+     "source": "Nittany Sports Now",
+     "url": "https://nittanysportsnow.com/2026/12/penn-state-roster-tracker-psus-ol-will-look-different-in-nashville/",
+     "date": "2026-12-16"
+    },
+    {
+     "direction": "too_high",
+     "since": "2026-12-15",
+     "text": "Penn State linebacker Tony Rojas, tight end Andrew Rappleyea and cornerback Audavion Collins, all starters, are skipping the bowl for the NFL draft.",
+     "source": "Nittany Sports Now",
+     "url": "https://nittanysportsnow.com/2026/12/penn-state-roster-tracker-psus-ol-will-look-different-in-nashville/",
+     "date": "2026-12-16"
     }
    ]
   },
@@ -1715,13 +1723,13 @@
      "date": "2026-11-24"
     },
     {
-     "text": "NDSU (9-2) needs to beat San Jos\u00e9 State to most likely earn a top-two spot for the Dec. 4 title game; a Nevada win over UNLV would put the Bison in regardless.",
+     "text": "NDSU (9-2) needs to beat San José State to most likely earn a top-two spot for the Dec. 4 title game; a Nevada win over UNLV would put the Bison in regardless.",
      "source": "InForum",
      "url": "https://www.inforum.com/sports/bison-media-zone/mens-sports/bison-looking-to-make-history-in-first-fbs-season",
      "date": "2026-11-24"
     },
     {
-     "text": "San Jos\u00e9 State (5-7) fell 24-22 to UNLV on Nov. 22 when Luke Weaver's tying 2-point pass fell incomplete; Weaver played the whole game.",
+     "text": "San José State (5-7) fell 24-22 to UNLV on Nov. 22 when Luke Weaver's tying 2-point pass fell incomplete; Weaver played the whole game.",
      "source": "SJSU Athletics",
      "url": "https://sjsuspartans.com/news/2026/11/21/spartans-drop-game-to-unlv-after-late-rally-falls-short",
      "date": "2026-11-21"
@@ -3058,7 +3066,7 @@
      "date": "2026-11-29"
     },
     {
-     "text": "NDSU QB Nathan Hayes (oblique) missed the win at San Jos\u00e9 State; Tim Polasek expected him back running by Monday. If Hayes plays, NDSU is near full strength.",
+     "text": "NDSU QB Nathan Hayes (oblique) missed the win at San José State; Tim Polasek expected him back running by Monday. If Hayes plays, NDSU is near full strength.",
      "source": "InForum",
      "url": "https://inforum.com/sports/bison-media-zone/mens-sports/its-official-bison-new-mexico-to-vie-for-mwc-title",
      "date": "2026-11-29"
@@ -4167,35 +4175,53 @@
    }
   },
   "401874428": {
-   "checked": "2026-12-23T16:01:13-05:00",
+   "checked": "2026-12-23T17:22:32-05:00",
    "verdict": "partly",
-   "why": "Penn State is missing three starters to opt-outs and receiver Koby Howard to injury, while Kentucky's top runner CJ Baxter is questionable. Part of the difference is still unexplained.",
-   "story": "Penn State opted out linebacker Tony Rojas, tight end Andrew Rappleyea and cornerback Audavion Collins, and receiver Koby Howard is out with an injury; receiver Chase Sowell is a game-time decision. Kentucky's top running back, CJ Baxter, is questionable with an ankle injury. Both teams have been off since Nov. 28.",
    "basis": "reported",
+   "why": "Penn State is likely without three starting offensive linemen, and three other starters are skipping the bowl for the NFL draft. Part of the difference is still unexplained.",
+   "story": "Penn State is likely missing three starters on its offensive line: center Brock Riker and right guard Cooper Cousins are hurt, and right tackle Anthony Donkoh is headed to the NFL draft. A tight end, a linebacker and a cornerback who all started are skipping the game too. Penn State quarterback Rocco Becht plans to play. Kentucky is waiting on decisions from its left tackle and a starting defensive tackle.",
    "numbers": {
-    "gap_left": 3.5
+    "gap_left": 2.0
    },
    "sources": [
     {
-     "source": "Heavy.com",
-     "url": "https://heavy.com/sports/penn-states-koby-howard-out-for-music-city-bowl/",
-     "date": "2026-12-17"
+     "source": "Nittany Sports Now",
+     "url": "https://nittanysportsnow.com/2026/12/penn-state-roster-tracker-psus-ol-will-look-different-in-nashville/",
+     "date": "2026-12-16"
+    },
+    {
+     "source": "Onward State",
+     "url": "https://onwardstate.com/2026/12/16/penn-state-football-offensive-lineman-anthony-donkoh-declares-for-the-2027-nfl-draft/",
+     "date": "2026-12-16"
+    },
+    {
+     "source": "Yahoo Sports",
+     "url": "https://sports.yahoo.com/nfl/articles/kentucky-defensive-lineman-headed-nfl-211346556.html",
+     "date": "2026-12-22"
     }
    ],
    "reasons": [
     {
-     "text": "Penn State coach Matt Campbell said receiver Koby Howard is out for the bowl; linebacker Tony Rojas, tight end Andrew Rappleyea and cornerback Audavion Collins are opting out.",
-     "source": "Heavy.com",
-     "url": "https://heavy.com/sports/penn-states-koby-howard-out-for-music-city-bowl/",
-     "date": "2026-12-17"
+     "text": "Penn State center Brock Riker is out with an injury, and right guard Cooper Cousins is likely out after surgery, coach Matt Campbell said. That weakens the line in front of quarterback Rocco Becht.",
+     "source": "Nittany Sports Now",
+     "url": "https://nittanysportsnow.com/2026/12/penn-state-roster-tracker-psus-ol-will-look-different-in-nashville/",
+     "date": "2026-12-16"
+    },
+    {
+     "text": "Penn State right tackle Anthony Donkoh, who started every game this season, declared for the NFL draft and is not expected to play.",
+     "source": "Onward State",
+     "url": "https://onwardstate.com/2026/12/16/penn-state-football-offensive-lineman-anthony-donkoh-declares-for-the-2027-nfl-draft/",
+     "date": "2026-12-16"
+    },
+    {
+     "text": "Kentucky defensive tackle Tavion Gadson declared for the NFL draft and has not said if he will play. Losing him would hurt Kentucky.",
+     "source": "Yahoo Sports",
+     "url": "https://sports.yahoo.com/nfl/articles/kentucky-defensive-lineman-headed-nfl-211346556.html",
+     "date": "2026-12-22"
     }
    ],
    "total": {
-    "why": "Penn State's opt-outs are on defense and at tight end, and a questionable Kentucky running back could slow its offense. The direction for total scoring is unclear."
-   },
-   "update": {
-    "text": "Penn State receiver Koby Howard is out for the Music City Bowl.",
-    "at": "2026-12-23T16:01:13-05:00"
+    "why": "Our total does not know that Penn State could start three backup linemen, which would likely slow its offense. Missing a starting linebacker and cornerback pushes the other way."
    }
   }
  }
