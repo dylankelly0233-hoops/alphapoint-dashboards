@@ -140,6 +140,34 @@ def _nearest(before, games):
     return max(hits)[1] if hits else None
 
 
+_CLAUSE = re.compile(r'(?<=;)\s+|(?<=[a-z)\d]\.)\s+')
+
+
+def report_fix(text, rows):
+    """
+    (text, [players changed]). rows: starters on this week's official NFL report. A note that has a player 'out' while the
+    report lists him with no game status is usually last week's news ('Ed Ingram is out' next to 'returning', Dylan, 2026-12-23),
+    so the sentence says what the report says. Quarterbacks and Questionable players are left alone: reporters know first.
+    """
+    out, hit = [], []
+    for c in _CLAUSE.split(str(text or '')):
+        for r in rows:
+            if r.get('status') != 'Active' or r.get('pos') == 'QB' or not (r.get('missed_last') or not r.get('pending')):
+                continue
+            m = re.search(re.escape(r['name']) + r"(?: \([^)]*\))? (?:is|remains|was ruled|is ruled|has been ruled) out\b(?! (?:for the|indefinitely))( \([^)]*\))?", c)
+            if not m:
+                continue
+            now = ('missed the last game and ' if r.get('missed_last') else '') + (
+                'has no game status yet' if r.get('pending') else 'has no injury status for this game')
+            tail = c[m.end():]
+            if re.match(r', (?:which|so|hurting|weakening|leaving)\b', tail):
+                tail = tail[-1] if tail[-1] in '.;' else ''
+            c = c[:m.start()] + f"{r['name']} {now}{m.group(1) or ''}" + tail
+            hit.append(r['name'])
+        out.append(c)
+    return (' '.join(out), hit) if hit else (text, [])
+
+
 def blocks(sport, teams, text):
     """Why this sentence must not be shown, or None. teams: the team keys it is about."""
     text = str(text or '')

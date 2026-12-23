@@ -231,7 +231,7 @@ def nfl_candidates(season, week, games, team_names):
             if r['status'] != 'Active':
                 items.append(it(abbr, 'QB', f"QB {r['name']} {r['status'].lower()}"
                                    f"{' (' + r['injury'].lower() + ')' if r['injury'] else ''} — {r['note']}", r))
-            elif r['days_old'] <= RETURN_DAYS and r['missed_last']:
+            elif r['days_old'] <= RETURN_DAYS and r['missed_last'] and not r.get('pending'):
                 items.append(it(abbr, 'RETURNING', f"QB {r['name']} back after missing time — {r['note']}", r))
 
         # CLUSTER: 2+ starters out in one unit
@@ -254,7 +254,7 @@ def nfl_candidates(season, week, games, team_names):
 
         # RETURNING: starter who sat out the last game and is now active or questionable
         rets = [r for r in rows if r['name'] not in used and r['status'] in ('Active', 'Questionable')
-                and r['days_old'] <= RETURN_DAYS and r['missed_last'] and r['pct'] >= STARTER_PCT]
+                and r['days_old'] <= RETURN_DAYS and r['missed_last'] and r['pct'] >= STARTER_PCT and not r.get('pending')]
         for r in sorted(rets, key=lambda r: -r['pct'])[:2]:
             items.append(it(abbr, 'RETURNING', f"{r['pos']} {r['name']} trending back — {r['note']}", r))
 
@@ -308,6 +308,10 @@ def _nfl_report_rows(season, week, playing):
             n += 1
         return n
 
+    # a team's game statuses come out near the end of the week; until then 'no status' says nothing (Dylan, 2026-12-23:
+    # Ed Ingram, not practicing, was shown as 'returning')
+    final = set(rep[(rep.week == week) & rep.report_status.ne('Active')].team)
+
     rows, have = [], set()
     rw = int(ros[ros.week <= week + 1].week.max()) if not ros.empty else week
     res = ros[ros.status.eq('RES')]
@@ -322,7 +326,8 @@ def _nfl_report_rows(season, week, playing):
         if r.gsis_id in on_res:
             status, note, old = 'Injured Reserve', f'on injured reserve ({note})', 0 if rw > week else old
         rows.append({'team': r.team, 'name': r.full_name, 'pos': r.position or '', 'status': status,
-                     'injury': injury, 'note': note, 'detail': '', 'days_old': old})
+                     'injury': injury, 'note': note, 'detail': '', 'days_old': old, 'practice': prac,
+                     'pending': status == 'Active' and (r.team not in final or prac == PRACTICE['Did Not Participate In Practice'])})
         have.add(r.gsis_id)
     if not ros.empty:
         first = res.groupby('gsis_id').week.min()
@@ -363,7 +368,8 @@ def card_entries(rows, is_key, is_regular, out_statuses, maybe_statuses, is_retu
             out.append({'kind': 'cluster', 'unit': unit, 'players': [entry('out', r) for r in hits]})
     for r in rows:
         if r['name'] not in used and is_returning(r):
-            out.append(entry('returning', r))
+            # pending: missed the last game and the team has not said yet whether he plays
+            out.append({**entry('waiting', r), 'practice': r.get('practice', '')} if r.get('pending') else entry('returning', r))
     return out[:limit]
 
 

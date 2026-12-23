@@ -19,7 +19,7 @@ import json
 import os
 import re
 import unicodedata
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 
 import pandas as pd
 
@@ -888,11 +888,30 @@ def notes(sport):
     return _NOTES[sport]
 
 
+def _report_rows(sport, gid, note):
+    """Starters on this week's official report for this game's two teams (note_check.report_fix); [] outside the NFL, and for a
+    note checked in the last 6 hours before kickoff, when it knows the inactive list and the report doesn't."""
+    d = _nfl_inj()[0] if sport == 'nfl' else {}
+    p, g = str(gid).split('_'), (note_fresh._games(sport)[0].get(str(gid)) if sport == 'nfl' else None)
+    if not d or not g or len(p) < 2 or str(d.get('week')) != str(int(p[1])):
+        return []
+    c = note_fresh.stamp(note.get('checked'))
+    if c and g[0] - c < timedelta(hours=6):
+        return []
+    return [r for t in g[1:] for r in ((d.get('teams') or {}).get(t) or {}).get('starters_on_report') or []]
+
+
 def game_note(sport, gid):
     """This game's note, or {} when there is none or it is out of date (note_fresh.py)."""
     n = (notes(sport).get('games') or {}).get(str(gid)) or {}
     if not n or not note_fresh.fresh(sport, gid, n.get('checked')):
         return {}
+    rows = _report_rows(sport, gid, n)
+    if rows:
+        fix = lambda t: note_check.report_fix(t, rows)[0]
+        n = {**n, **{f: fix(n[f]) for f in ('why', 'summary', 'story') if n.get(f)},
+             **{f: {**n[f], k: fix(n[f][k])} for f, k in (('update', 'text'), ('total', 'why')) if isinstance(n.get(f), dict) and n[f].get(k)},
+             'reasons': [{**r, 'text': fix(r.get('text'))} for r in n.get('reasons') or []]}
     ids = [t for t in (note_fresh._games(sport)[0].get(str(gid)) or ())[1:]] if sport in note_fresh.SPORTS else []
     bad = lambda t: note_check.blocks(sport, ids, t)             # wrong facts and advice never show (note_check.py)
     if any(bad(n.get(f)) for f in ('why', 'summary')):
@@ -911,6 +930,8 @@ def team_note(sport, gid, key, name=None):
     if not ok or sport in LEAN or not x.get('watch'):
         return x if ok else {}
     keep = [i for i in x['watch'] if not note_fresh.outdated(sport, gid, key, i) and not note_check.blocks(sport, [key], i.get('text'))]
+    rows = _report_rows(sport, gid, x)
+    keep = [{**i, 'text': note_check.report_fix(i.get('text'), rows)[0]} for i in keep] if rows else keep
     return {**x, 'watch': keep} if keep else {}      # all outdated: the team counts as not checked yet
 
 

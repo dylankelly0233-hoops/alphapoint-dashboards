@@ -808,6 +808,7 @@ def main():
     print('  Injury Wire...')
     cands = wire.nfl_candidates(SEASON, week, list(zip(sched['away'], sched['home'])), vm.NFL_TEAMS)
     wire.write_candidates('nfl', cands)
+    gr._NFL_INJ.clear()      # nfl_recent above read the last build's file: from here on use this one
     wire_data = wire.load_wire('nfl', week, cands)
     print(f"  Injury Wire: {sum(len(v) for v in wire_data['items'].values())} items ({wire_data['mode']}).")
 

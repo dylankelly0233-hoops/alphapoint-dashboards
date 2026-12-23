@@ -105,6 +105,15 @@ def _disagree(market, pin):
     return f'{d:g} points apart: market {market}, Pinnacle {tb or "PK"} {nb:+g}' if d >= 3 else ''
 
 
+def _mixed(card):
+    """Mixed messages on one card (Dylan, 2026-12-23): a player 'out' in the write-up and 'returning' in the injury list, or
+    a second total of ours next to 'Our total'."""
+    t = _text(card)
+    back = re.findall(r"([A-Z][\w.'’-]+(?: [A-Z][\w.'’-]+)+) \([A-Z]{1,4}\) returning \(", t)
+    out = [f'{p} is out and returning' for p in dict.fromkeys(back) if re.search(re.escape(p) + r"(?: \([^)]*\))? (?:is|remains|was ruled|has been ruled) out\b", t)]
+    return out + (['two totals of ours'] if re.search(r'\bTotal ?Fair \d', t) else [])
+
+
 def check_page(sport, path):
     fails, warns, stats = [], [], {}
     if not os.path.exists(path) or os.path.getsize(path) < 20000:
@@ -170,6 +179,9 @@ def check_page(sport, path):
                 disagree.append(f'{gid} ({dv})')
         if gid in owed and ('class="gra' not in c or 'Not researched yet' in c):
             unresearched.append(gid)
+    mixed = [f"{(re.search(r'data-gid=.([^ ]+?).[ >]', c) or [None, '?'])[1]}: {x}" for c in up for x in _mixed(c)]
+    if mixed:
+        warns.append(f'{len(mixed)} cards contradict themselves ({"; ".join(mixed[:3])})')
     if no_line:
         fails.append(f'{len(no_line)} cards missing our line / market / edge (e.g. {no_line[0]})')
     if no_pop:

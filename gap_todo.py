@@ -178,6 +178,14 @@ def todo(sport, cand_dir='.', now=None):
            for t in (g.get('away'), g.get('home')) for i in (teams.get(t) or {}).get('watch') or [] if note_fresh.outdated(sport, g['gid'], t, i) or note_check.blocks(sport, [t], i.get('text'))]
     old += [{'team': f, 'game': f"{g.get('away')} @ {g.get('home')}", 'text': str(x)} for g in games.values() if upcoming(g, win)
             for f in ('why', 'story') for x in [(every.get(str(g['gid'])) or {}).get(f)] if x and note_check.blocks(sport, [g.get('home'), g.get('away')], x)]
+    inj = (_load(os.path.join(cand_dir, 'injury_candidates_nfl.json')) or {}) if sport == 'nfl' else {}
+    for g in games.values():                          # 'is out' in a note, no game status on the official report: look again
+        p = str(g['gid']).split('_')
+        if inj and upcoming(g, win) and len(p) > 1 and p[1].isdigit() and int(p[1]) == inj.get('week'):
+            rows = [r for t in (g.get('away'), g.get('home')) for r in ((inj.get('teams') or {}).get(t) or {}).get('starters_on_report') or []]
+            e = every.get(str(g['gid'])) or {}
+            old += [{'team': 'story', 'game': f"{g.get('away')} @ {g.get('home')}", 'text': str(e[f]), 'report': f"{', '.join(hit)}: no game status on the official report"}
+                    for f in ('why', 'story') if e.get(f) for hit in [note_check.report_fix(e[f], rows)[1]] if hit]
     return {'outdated': old, 'audit': audit, 'gaps': [{'gid': g['gid'], 'game': f"{g.get('away')} @ {g.get('home')}", 'kick': g.get('kick'),
                       'gap': g.get('gap')} for g in sorted(gaps, key=lambda g: -abs(g.get('gap') or 0))],
             'nowhy': [{'gid': g['gid'], 'game': f"{g.get('away')} @ {g.get('home')}", 'kick': g.get('kick')} for g in nowhy],

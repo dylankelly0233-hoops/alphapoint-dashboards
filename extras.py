@@ -129,6 +129,9 @@ def _inj_text(e):
         return f"{len(e['players'])} {e['unit']} out: " + ', '.join(parts)
     m, tg = e.get('missed'), e.get('team_games')
     who = f"{e['name']}" + (f" ({e['pos']})" if e.get('pos') else '')
+    if e['kind'] == 'waiting':
+        return (f"{who} missed the last {'game' if m == 1 else f'{m} games'} · no game status yet"
+                + (f" ({e['practice']})" if e.get('practice') else ''))
     if e['kind'] == 'returning':
         return f"{who} returning ({e['status'].lower()}) after missing {m} game{'s' if m != 1 else ''}"
     status = e['status'].lower().replace('injured reserve', 'on IR')

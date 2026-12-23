@@ -414,8 +414,9 @@ def assess(sport, ours, market, b=None, sigma=None):
 
 def card_row(sport, ours, market):
     """
-    Total line for the 'Our pricing' block, only when notable: it clears −110 at our fair total, or ours sits
-    NOTABLE+ points from the market. 'Total 42.5 vs 38.5 · Over 51.6%' (ours rounded to a half point like spreads).
+    Total line for the 'Our pricing' block. It never shows the fair total: next to 'Our total' it read as a second, different
+    total of ours (Dylan, 2026-12-23). Only when notable: it clears −110 at our fair total, or ours sits
+    NOTABLE+ points from the market. 'Total Over 36.5 wins 52.3% (needs 52.4% at −110)'; why it is close to a coin flip follows.
     """
     import dashboard_theme as theme
     t = table(sport)
@@ -438,10 +439,12 @@ def card_row(sport, ours, market):
         return ''
     cls = 'pos' if ev > 0 else ''
     side = 'Over' if over else 'Under'
-    tip = (f'Our model says {half(ours):g}. Only part of past gaps with the market showed up in results, so our fair '
-           f'total is {half(fair):g}. {side} {market:g} at −110: {ev * 100:+.1f}¢ per $1.')
-    return (f'<span class="pline" title="{theme.esc(tip)}"><span class="tag">Total</span>Fair {half(fair):g} · '
-            f'{side} {market:g} <span class="{cls}">{p:.1%}</span> · lean {side}</span>')
+    tip = (f'Our total is {half(ours):g}. Only {b:.0%} of past gaps with the market showed up in results, so that is all we '
+           f'count here. {side} {market:g} at −110: {ev * 100:+.1f}¢ per $1.')
+    need = 110 / 210                # of the games that don't push (as on the spread line)
+    return (f'<span class="pline" title="{theme.esc(tip)}"><span class="tag">Total</span>{side} {market:g} wins '
+            f'<span class="{cls}">{p / (p + q):.1%}</span> (needs {need:.1%} at −110). '
+            f'<span class="hint">Close to even, because only {b:.0%} of past gaps with the market showed up in results.</span></span>')
 
 
 if __name__ == '__main__':
