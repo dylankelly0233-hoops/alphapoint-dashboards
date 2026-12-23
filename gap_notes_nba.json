@@ -1,6 +1,6 @@
 {
  "sport": "nba",
- "generated": "2026-12-23T17:41:11-05:00",
+ "generated": "2026-12-23T18:30:00-05:00",
  "teams": {
   "CLE": {
    "checked": "2026-12-23T17:41:11-05:00",
@@ -36,7 +36,7 @@
    "watch": []
   },
   "MIL": {
-   "checked": "2026-12-23T17:41:11-05:00",
+   "checked": "2026-12-23T18:30:00-05:00",
    "tonight": {
     "gid": "20261223_MIN_MIL",
     "text": "Bucks Tyler Herro, Myles Turner, Jaime Jaquez and Caris LeVert are out; Nate Ament is questionable.",
@@ -78,7 +78,7 @@
    ]
   },
   "MIN": {
-   "checked": "2026-12-23T17:41:11-05:00",
+   "checked": "2026-12-23T18:30:00-05:00",
    "tonight": {
     "gid": "20261223_MIN_MIL",
     "text": "Timberwolves Anthony Edwards, Terrence Shannon and Joan Beringer are out; Bones Hyland is questionable.",
@@ -100,10 +100,10 @@
    "watch": []
   },
   "OKC": {
-   "checked": "2026-12-23T14:04:09-05:00",
+   "checked": "2026-12-23T18:30:00-05:00",
    "tonight": {
     "gid": "20261223_OKC_NO",
-    "text": "Thunder stars Chet Holmgren and Jalen Williams are out, along with Cason Wallace and Thomas Sorber; Alex Caruso and Jaylin Williams are questionable.",
+    "text": "Thunder stars Chet Holmgren and Jalen Williams are out, along with Cason Wallace, Thomas Sorber, Alex Caruso and Jaylin Williams.",
     "source": "RotoWire NBA lineups",
     "url": "https://www.rotowire.com/basketball/nba-lineups.php",
     "date": "2026-12-23"
@@ -239,7 +239,7 @@
    "watch": []
   },
   "NO": {
-   "checked": "2026-12-23T14:04:09-05:00",
+   "checked": "2026-12-23T18:30:00-05:00",
    "tonight": {
     "gid": "20261223_OKC_NO",
     "text": "Pelicans forward Zion Williamson is out (personal), along with Bennedict Mathurin and Karlo Matkovic.",
@@ -1324,11 +1324,11 @@
    ]
   },
   "20261223_OKC_NO": {
-   "checked": "2026-12-23T14:04:09-05:00",
+   "checked": "2026-12-23T18:30:00-05:00",
    "verdict": "explained",
    "basis": "reported",
-   "why": "Oklahoma City is missing stars Chet Holmgren and Jalen Williams plus Cason Wallace, which helps explain why the market is lower on the Thunder.",
-   "story": "Oklahoma City is without Chet Holmgren, Jalen Williams and Cason Wallace, and Alex Caruso is questionable, so the market has cut the Thunder well below their season level. New Orleans is also thin: Zion Williamson is out for personal reasons, along with Bennedict Mathurin.",
+   "why": "Oklahoma City is missing stars Chet Holmgren and Jalen Williams plus Cason Wallace and Alex Caruso, which helps explain why the market is lower on the Thunder.",
+   "story": "Oklahoma City is without Chet Holmgren, Jalen Williams, Cason Wallace and Alex Caruso, so the market has cut the Thunder well below their season level. New Orleans is also thin: Zion Williamson is out for personal reasons, along with Bennedict Mathurin.",
    "numbers": {
     "gap_left": 0.5
    },
@@ -1341,7 +1341,7 @@
    ],
    "reasons": [
     {
-     "text": "Thunder out: Chet Holmgren, Jalen Williams, Cason Wallace, Thomas Sorber; Caruso and Jaylin Williams questionable.",
+     "text": "Thunder out: Chet Holmgren, Jalen Williams, Cason Wallace, Alex Caruso, Jaylin Williams, Thomas Sorber.",
      "source": "RotoWire NBA lineups",
      "url": "https://www.rotowire.com/basketball/nba-lineups.php",
      "date": "2026-12-23"
@@ -1352,7 +1352,11 @@
      "url": "https://www.rotowire.com/basketball/nba-lineups.php",
      "date": "2026-12-23"
     }
-   ]
+   ],
+   "update": {
+    "text": "Alex Caruso and Jaylin Williams are now listed out for Oklahoma City.",
+    "at": "2026-12-23T18:30:00-05:00"
+   }
   },
   "20261223_SA_BKN": {
    "checked": "2026-12-23T17:41:11-05:00",
@@ -1442,7 +1446,7 @@
    "basis": "official"
   },
   "20261223_MIN_MIL": {
-   "checked": "2026-12-23T17:41:11-05:00",
+   "checked": "2026-12-23T18:30:00-05:00",
    "verdict": "partly",
    "why": "Minnesota is without Anthony Edwards and Milwaukee is without Tyler Herro, Myles Turner and Jaime Jaquez, but Milwaukee's absences are mostly already in our line. About 3 points are still unexplained.",
    "numbers": {
