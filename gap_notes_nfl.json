@@ -1,6 +1,6 @@
 {
  "sport": "nfl",
- "generated": "2026-12-23T17:37:19-05:00",
+ "generated": "2026-12-24T06:20:12-05:00",
  "teams": {
   "JAX": {
    "checked": "2026-12-23T17:37:19-05:00",
@@ -16,8 +16,17 @@
    ]
   },
   "HOU": {
-   "checked": "2026-12-23T17:37:19-05:00",
-   "watch": []
+   "checked": "2026-12-24T06:20:12-05:00",
+   "watch": [
+    {
+     "direction": "too_high",
+     "since": "2026-12-23",
+     "text": "Texans guard Ed Ingram (ankle) did not practice Wednesday, and he was already inactive last Sunday; Tank Dell (abdomen) was limited. Our rating comes from games with Ingram in the lineup.",
+     "source": "Eagles injury report",
+     "url": "https://www.philadelphiaeagles.com/news/texans-vs-eagles-injury-report-2026-week-16-christmas-eve",
+     "date": "2026-12-23"
+    }
+   ]
   },
   "ARI": {
    "checked": "2026-12-23T17:37:19-05:00",
@@ -137,7 +146,7 @@
    ]
   },
   "PHI": {
-   "checked": "2026-12-23T17:37:19-05:00",
+   "checked": "2026-12-24T06:20:12-05:00",
    "watch": [
     {
      "direction": "too_high",
@@ -973,7 +982,7 @@
    ]
   },
   "2026_16_HOU_PHI": {
-   "checked": "2026-12-23T17:37:19-05:00",
+   "checked": "2026-12-24T06:20:12-05:00",
    "verdict": "explained",
    "why": "Eagles quarterback Joe Milton III is out for the season, so backup Tanner McKee starts for Philadelphia on Thursday.",
    "story": "Eagles quarterback Joe Milton III (high ankle sprain) is out for the season, so Tanner McKee starts Thursday, which hurts Philadelphia. The Eagles are also without running back Saquon Barkley (injured reserve), and defensive tackle Jalen Carter (neck) is questionable (may or may not play). Houston receiver Tank Dell (abdomen) is questionable.",
