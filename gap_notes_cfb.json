@@ -1,8 +1,8 @@
 {
  "sport": "cfb",
- "generated": "2026-12-23T20:20:45-05:00",
+ "generated": "2026-12-24T01:04:18-05:00",
  "teams": {
-  "San Jos\u00e9 State": {
+  "San José State": {
    "checked": "2026-11-26T09:42:42-05:00",
    "watch": []
   },
@@ -12,7 +12,7 @@
     {
      "direction": "too_low",
      "since": "2026-11-27",
-     "text": "QB Nathan Hayes (oblique) missed the win at San Jos\u00e9 State; he is questionable for the title game and says he will play. Preston Brown started that game.",
+     "text": "QB Nathan Hayes (oblique) missed the win at San José State; he is questionable for the title game and says he will play. Preston Brown started that game.",
      "source": "Rotowire",
      "url": "https://www.rotowire.com/cfootball/headlines/nathan-hayes-injury-says-hell-play-in-mwc-title-game-242556",
      "date": "2026-12-03",
@@ -701,7 +701,7 @@
    "watch": []
   },
   "Tulane": {
-   "checked": "2026-12-23T09:35:00-05:00",
+   "checked": "2026-12-24T01:04:18-05:00",
    "watch": []
   },
   "South Florida": {
@@ -752,7 +752,7 @@
    ]
   },
   "Wyoming": {
-   "checked": "2026-12-23T09:35:00-05:00",
+   "checked": "2026-12-24T01:04:18-05:00",
    "watch": [
     {
      "direction": "too_low",
@@ -1707,13 +1707,13 @@
      "date": "2026-11-24"
     },
     {
-     "text": "NDSU (9-2) needs to beat San Jos\u00e9 State to most likely earn a top-two spot for the Dec. 4 title game; a Nevada win over UNLV would put the Bison in regardless.",
+     "text": "NDSU (9-2) needs to beat San José State to most likely earn a top-two spot for the Dec. 4 title game; a Nevada win over UNLV would put the Bison in regardless.",
      "source": "InForum",
      "url": "https://www.inforum.com/sports/bison-media-zone/mens-sports/bison-looking-to-make-history-in-first-fbs-season",
      "date": "2026-11-24"
     },
     {
-     "text": "San Jos\u00e9 State (5-7) fell 24-22 to UNLV on Nov. 22 when Luke Weaver's tying 2-point pass fell incomplete; Weaver played the whole game.",
+     "text": "San José State (5-7) fell 24-22 to UNLV on Nov. 22 when Luke Weaver's tying 2-point pass fell incomplete; Weaver played the whole game.",
      "source": "SJSU Athletics",
      "url": "https://sjsuspartans.com/news/2026/11/21/spartans-drop-game-to-unlv-after-late-rally-falls-short",
      "date": "2026-11-21"
@@ -3050,7 +3050,7 @@
      "date": "2026-11-29"
     },
     {
-     "text": "NDSU QB Nathan Hayes (oblique) missed the win at San Jos\u00e9 State; Tim Polasek expected him back running by Monday. If Hayes plays, NDSU is near full strength.",
+     "text": "NDSU QB Nathan Hayes (oblique) missed the win at San José State; Tim Polasek expected him back running by Monday. If Hayes plays, NDSU is near full strength.",
      "source": "InForum",
      "url": "https://inforum.com/sports/bison-media-zone/mens-sports/its-official-bison-new-mexico-to-vie-for-mwc-title",
      "date": "2026-11-29"
@@ -3766,23 +3766,46 @@
    }
   },
   "401874415": {
-   "checked": "2026-12-23T09:35:00-05:00",
-   "story": "Wyoming quarterback Tyler Hughes, who missed the last three regular-season games with a forearm fracture, has returned to practice and is set to start the New Mexico Bowl, which would help Wyoming. Trackers disagree on Tulane's injuries and on who from either team is transferring, so check the final reports.",
-   "basis": "team",
+   "checked": "2026-12-24T01:04:18-05:00",
+   "story": "Wyoming quarterback Tyler Hughes, who missed the last three games with a forearm fracture, is expected back, which helps Wyoming. But three Wyoming starters who entered the transfer portal will sit out: sack leader Esaia Bogar, running back Samuel Harris and right tackle Braylon Jenkins. Tulane is without left tackle Ryan Mickow (out for the season), and several more Tulane starters are listed as questionable. Bowl games have no official injury report, so a late opt-out could still change this.",
+   "basis": "reported",
    "sources": [
+    {
+     "source": "Predictem",
+     "url": "https://www.predictem.com/college-football/wyoming-vs-tulane-prediction-new-mexico-bowl-preview/",
+     "date": "2026-12-23"
+    },
     {
      "source": "RotoWire",
      "url": "https://www.rotowire.com/cfootball/headlines/tyler-hughes-injury-expected-to-play-in-bowl-game-242562",
      "date": "2026-12-11"
-    },
-    {
-     "source": "Wyoming Athletics",
-     "url": "https://gowyo.com/news/2026/12/16/football-cowboys-set-to-face-tulane-in-2026-isleta-new-mexico-bowl",
-     "date": "2026-12-16"
     }
    ],
    "total": {
     "why": "Wyoming quarterback Tyler Hughes missed the last three regular-season games and is expected back, and our total includes those games without him. That points to more scoring than we project."
+   },
+   "verdict": "partly",
+   "why": "Wyoming is missing three starters who are transferring, and Tulane is without its left tackle. Part of the difference is still unexplained.",
+   "reasons": [
+    {
+     "text": "Wyoming coach Jay Sawvel said players who announced they are transferring will not play, including sack leader Esaia Bogar and running back Samuel Harris.",
+     "source": "Predictem",
+     "url": "https://www.predictem.com/college-football/wyoming-vs-tulane-prediction-new-mexico-bowl-preview/",
+     "date": "2026-12-23"
+    },
+    {
+     "text": "Tulane left tackle Ryan Mickow is out for the season, and center John Bock is questionable after missing the last three games.",
+     "source": "Predictem",
+     "url": "https://www.predictem.com/college-football/wyoming-vs-tulane-prediction-new-mexico-bowl-preview/",
+     "date": "2026-12-23"
+    }
+   ],
+   "numbers": {
+    "gap_left": 2.0
+   },
+   "update": {
+    "text": "Trackers list three Wyoming starters out to the transfer portal.",
+    "at": "2026-12-24T01:04:18-05:00"
    }
   },
   "401874416": {
