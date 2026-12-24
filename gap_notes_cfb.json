@@ -1,6 +1,6 @@
 {
  "sport": "cfb",
- "generated": "2026-12-24T09:32:19-05:00",
+ "generated": "2026-12-24T12:22:37-05:00",
  "teams": {
   "San José State": {
    "checked": "2026-11-26T09:42:42-05:00",
@@ -341,7 +341,7 @@
    ]
   },
   "Florida": {
-   "checked": "2026-11-26T09:41:56-05:00",
+   "checked": "2026-12-24T12:22:37-05:00",
    "watch": []
   },
   "Florida Atlantic": {
@@ -507,7 +507,7 @@
    "watch": []
   },
   "Nebraska": {
-   "checked": "2026-11-26T09:41:56-05:00",
+   "checked": "2026-12-24T12:22:37-05:00",
    "watch": []
   },
   "Northern Illinois": {
@@ -4278,6 +4278,46 @@
    ],
    "total": {
     "why": "Both teams score well above average and the game is in a dome, which our total counts; we found no news that explains the gap."
+   }
+  },
+  "401874429": {
+   "checked": "2026-12-24T12:22:37-05:00",
+   "verdict": "partly",
+   "basis": "reported",
+   "why": "Florida loses a starting tackle and cornerback to the transfer portal, and Nebraska has a new offensive coordinator. Part of the difference is still unexplained.",
+   "story": "Gators quarterback Aaron Philo is set to start, but Florida is without starting right tackle Caden Jones and cornerback Dijon Johnson, who are in the transfer portal. Nebraska says no one has opted out, though new offensive coordinator Pryce Tracy takes over while Glenn Thomas keeps calling plays. Both teams last played Nov. 27, so each has had about a month off.",
+   "numbers": {
+    "gap_left": 8.0
+   },
+   "sources": [
+    {
+     "source": "SportsbookReview",
+     "url": "https://www.sportsbookreview.com/picks/college-football/opt-out-tracker-injuries-transfers-coaching-changes-bowl-games-2026-27/",
+     "date": "2026-12-18"
+    },
+    {
+     "source": "WOWT",
+     "url": "https://www.wowt.com/2026/12/11/rhule-praises-bowl-accommodations-outlines-huskers-plans-florida-matchup/",
+     "date": "2026-12-11"
+    }
+   ],
+   "reasons": [
+    {
+     "text": "Florida's starting right tackle Caden Jones and cornerback Dijon Johnson are listed as transfer-portal departures.",
+     "source": "SportsbookReview",
+     "url": "https://www.sportsbookreview.com/picks/college-football/opt-out-tracker-injuries-transfers-coaching-changes-bowl-games-2026-27/",
+     "date": "2026-12-18"
+    },
+    {
+     "text": "Nebraska coach Matt Rhule said no Huskers have opted out of the ReliaQuest Bowl; Pryce Tracy was named offensive coordinator and Glenn Thomas will call plays in the bowl.",
+     "source": "WOWT",
+     "url": "https://www.wowt.com/2026/12/11/rhule-praises-bowl-accommodations-outlines-huskers-plans-florida-matchup/",
+     "date": "2026-12-11"
+    }
+   ],
+   "swings": {
+    "Florida": "Our Florida line is lower than before its last game; the loss of two starters to the portal may be part of it, and the market has not moved much.",
+    "Nebraska": "Our Nebraska line is higher than before its last game even after the 31-7 loss at Iowa; no Huskers have opted out, which the market may not weigh."
    }
   }
  }
