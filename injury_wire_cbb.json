@@ -1,94 +1,52 @@
 {
  "sport": "cbb",
- "week": 20261223,
- "generated": "2026-12-23T16:46:36-05:00",
+ "week": 20261224,
+ "generated": "2026-12-24T11:41:46-05:00",
  "movers": [
   {
-   "team": "UConn",
+   "team": "Oklahoma State",
    "tag": "KEY",
-   "player": "Silas Demary Jr.",
+   "player": "Jordan Burks",
    "status": "out",
-   "text": "UConn starting point guard Silas Demary Jr. (left hand) is out for the Georgetown game and will have surgery; he will be re-evaluated in 4-6 weeks. He averages 15.3 points and 6.4 assists.",
-   "source": "ESPN",
-   "url": "https://www.espn.com/mens-college-basketball/story/_/id/50866480/uconn-silas-demary-jr-suffers-hand-injury-practice",
-   "date": "2026-12-23"
+   "text": "Oklahoma State forward Jordan Burks had knee scope surgery and is out an expected 3-6 weeks, coach Steve Lutz said. Freshman Latrell Allmond has started in his place the last two games.",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/mens-college-basketball/articles/oklahoma-states-jordan-burks-undergoes-170038628.html",
+   "date": "2026-12-22"
   },
   {
-   "team": "St. John's",
+   "team": "Kansas",
    "tag": "KEY",
-   "player": "Ian Jackson",
-   "status": "out",
-   "text": "St. John's starting guard Ian Jackson (bone bruise) will miss the Seton Hall game and is expected back Dec. 30 at Providence. Lefteris Liotopoulos is expected to start in his place.",
-   "source": "Storm The Paint",
-   "url": "https://stormthepaint.com/ian-jackson-will-miss-st-johns-basketball-game-against-seton-hall-with-bone-bruise",
-   "date": "2026-12-23"
-  },
-  {
-   "team": "UConn",
-   "tag": "KEY",
-   "player": "Na'jai Hines",
+   "player": "Tyran Stokes",
    "status": "questionable",
-   "text": "UConn starting center Na'jai Hines (ankle, hurt Dec. 15) was a game-time call for Virginia; coach Dan Hurley said he would likely be available for Georgetown. No newer report found.",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/mens-college-basketball/articles/uconn-men-end-nonconference-play-204600483.html",
-   "date": "2026-12-20"
-  },
-  {
-   "team": "Marquette",
-   "tag": "KEY",
-   "player": "Nigel James Jr.",
-   "status": "out",
-   "text": "Marquette starting guard Nigel James Jr. (right hand) is out for the Butler game and will be re-evaluated in the coming weeks. He averages 9.8 points and 5.8 assists.",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/mens-college-basketball/articles/marquette-loses-james-hand-injury-204558318.html",
-   "date": "2026-12-23"
+   "text": "Kansas forward Tyran Stokes (knee bone bruise) missed his third game against Indiana State on Dec. 22. Coach Bill Self said the plan is to play him in the next game, Dec. 29.",
+   "source": "WIBW",
+   "url": "https://www.wibw.com/2026/12/22/ku-hold-tyran-stokes-out-against-indiana-state-due-knee-soreness/",
+   "date": "2026-12-22"
   }
  ],
  "teams": {
-  "UConn": [
+  "Oklahoma State": [
    {
-    "team": "UConn",
+    "team": "Oklahoma State",
     "tag": "KEY",
-    "player": "Silas Demary Jr.",
+    "player": "Jordan Burks",
     "status": "out",
-    "text": "UConn starting point guard Silas Demary Jr. (left hand) is out for the Georgetown game and will have surgery; he will be re-evaluated in 4-6 weeks. He averages 15.3 points and 6.4 assists.",
-    "source": "ESPN",
-    "url": "https://www.espn.com/mens-college-basketball/story/_/id/50866480/uconn-silas-demary-jr-suffers-hand-injury-practice",
-    "date": "2026-12-23"
-   },
+    "text": "Oklahoma State forward Jordan Burks had knee scope surgery and is out an expected 3-6 weeks, coach Steve Lutz said. Freshman Latrell Allmond has started in his place the last two games.",
+    "source": "Yahoo Sports",
+    "url": "https://sports.yahoo.com/mens-college-basketball/articles/oklahoma-states-jordan-burks-undergoes-170038628.html",
+    "date": "2026-12-22"
+   }
+  ],
+  "Kansas": [
    {
-    "team": "UConn",
+    "team": "Kansas",
     "tag": "KEY",
-    "player": "Na'jai Hines",
+    "player": "Tyran Stokes",
     "status": "questionable",
-    "text": "UConn starting center Na'jai Hines (ankle, hurt Dec. 15) was a game-time call for Virginia; coach Dan Hurley said he would likely be available for Georgetown. No newer report found.",
-    "source": "Yahoo Sports",
-    "url": "https://sports.yahoo.com/mens-college-basketball/articles/uconn-men-end-nonconference-play-204600483.html",
-    "date": "2026-12-20"
-   }
-  ],
-  "St. John's": [
-   {
-    "team": "St. John's",
-    "tag": "KEY",
-    "player": "Ian Jackson",
-    "status": "out",
-    "text": "St. John's starting guard Ian Jackson (bone bruise) will miss the Seton Hall game and is expected back Dec. 30 at Providence. Lefteris Liotopoulos is expected to start in his place.",
-    "source": "Storm The Paint",
-    "url": "https://stormthepaint.com/ian-jackson-will-miss-st-johns-basketball-game-against-seton-hall-with-bone-bruise",
-    "date": "2026-12-23"
-   }
-  ],
-  "Marquette": [
-   {
-    "team": "Marquette",
-    "tag": "KEY",
-    "player": "Nigel James Jr.",
-    "status": "out",
-    "text": "Marquette starting guard Nigel James Jr. (right hand) is out for the Butler game and will be re-evaluated in the coming weeks. He averages 9.8 points and 5.8 assists.",
-    "source": "Yahoo Sports",
-    "url": "https://sports.yahoo.com/mens-college-basketball/articles/marquette-loses-james-hand-injury-204558318.html",
-    "date": "2026-12-23"
+    "text": "Kansas forward Tyran Stokes (knee bone bruise) missed his third game against Indiana State on Dec. 22. Coach Bill Self said the plan is to play him in the next game, Dec. 29.",
+    "source": "WIBW",
+    "url": "https://www.wibw.com/2026/12/22/ku-hold-tyran-stokes-out-against-indiana-state-due-knee-soreness/",
+    "date": "2026-12-22"
    }
   ]
  }
