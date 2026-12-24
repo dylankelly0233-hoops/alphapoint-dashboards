@@ -1,225 +1,151 @@
 {
  "sport": "nfl",
  "week": 16,
- "generated": "2026-12-23T17:37:19-05:00",
+ "generated": "2026-12-24T17:38:22-05:00",
  "movers": [
   {
+   "team": "JAX",
+   "tag": "QB",
+   "qb_status": "returning",
+   "text": "Jaguars quarterback Trevor Lawrence cleared the concussion protocol and will start Sunday night at Dallas, the team announced; he missed Week 15. Quinn Ewers started last week.",
+   "source": "NFL.com news roundup",
+   "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-thursday-dec-24",
+   "date": "2026-12-24"
+  },
+  {
+   "team": "PHI",
    "tag": "QB",
    "qb_status": "new_starter",
-   "text": "Eagles quarterback Joe Milton III (high ankle sprain) is out for the season and on injured reserve; Tanner McKee starts Thursday. Running back Saquon Barkley is also on injured reserve.",
-   "source": "Eagles injury report / NFL.com",
-   "url": "https://www.philadelphiaeagles.com/team/injury-report/",
-   "team": "PHI",
-   "date": "2026-12-23"
-  },
-  {
-   "tag": "QB",
-   "qb_status": "uncertain",
-   "text": "Jaguars quarterback Trevor Lawrence (concussion) was a full practice participant Wednesday but remains in the concussion protocol; Quinn Ewers (hip) was limited.",
-   "source": "NFL.com news roundup",
-   "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-wednesday-dec-23",
-   "team": "JAX",
-   "date": "2026-12-23"
-  },
-  {
-   "tag": "QB",
-   "qb_status": "uncertain",
-   "text": "Bengals quarterback Joe Burrow (ribs) was limited in practice Wednesday; defensive tackle Jonathan Allen did not practice.",
-   "source": "NFL.com news roundup",
-   "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-wednesday-dec-23",
-   "team": "CIN",
-   "date": "2026-12-23"
-  },
-  {
-   "tag": "QB",
-   "qb_status": "uncertain",
-   "text": "Patriots quarterback Drake Maye (fibula) did not practice Wednesday; backup Tommy DeVito (chest) was limited.",
-   "source": "NFL.com news roundup",
-   "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-wednesday-dec-23",
-   "team": "NE",
-   "date": "2026-12-23"
+   "text": "Eagles quarterback Joe Milton III (ankle) is out for the season on injured reserve, so Tanner McKee starts Thursday. Running back Saquon Barkley is also out.",
+   "source": "NFL.com injury report",
+   "url": "https://www.nfl.com/injuries/",
+   "date": "2026-12-24"
   },
   {
    "team": "PIT",
    "tag": "QB",
    "qb_status": "new_starter",
-   "text": "Steelers coach Mike McCarthy said Mason Rudolph (hamstring) is out multiple weeks; rookie Will Howard makes his first NFL start Sunday against Carolina.",
-   "source": "theScore (coach McCarthy)",
-   "url": "https://www.thescore.com/nfl/news/3690262",
-   "date": "2026-12-22"
+   "text": "Steelers quarterback Mason Rudolph (grade 3 hamstring strain) is out and expected to miss the rest of the regular season; rookie Will Howard starts Sunday against Carolina.",
+   "source": "DK Network / coach McCarthy",
+   "url": "https://dknetwork.draftkings.com/2026/12/22/nfl-injury-report-week-16/",
+   "date": "2026-12-24"
+  },
+  {
+   "team": "NE",
+   "tag": "QB",
+   "qb_status": "settled",
+   "text": "Patriots quarterback Drake Maye (fractured fibula) is out again and did not practice; Tommy DeVito (chest, ribs) was limited Wednesday and starts if healthy.",
+   "source": "DK Network / NFL.com",
+   "url": "https://dknetwork.draftkings.com/2026/12/22/nfl-injury-report-week-16/",
+   "date": "2026-12-24"
+  },
+  {
+   "team": "LA",
+   "tag": "KEY",
+   "text": "Rams receiver Davante Adams (hamstring) and linebacker Omar Speights (knee) are out Friday; pass rusher Myles Garrett (knee) is questionable after a limited Thursday.",
+   "source": "Rams injury report",
+   "url": "https://www.therams.com/team/injury-report/",
+   "date": "2026-12-24"
   }
  ],
  "teams": {
-  "ARI": [
-   {
-    "team": "ARI",
-    "tag": "QB",
-    "qb_status": "new_starter",
-    "text": "Cardinals coach Mike LaFleur said Carson Beck starts against the Saints; Kedon Slovis (abdomen) is day-to-day and held out of practice. Jeremiyah Love (ankle) was questionable last week.",
-    "source": "Fantasy Footballers (coach LaFleur)",
-    "url": "https://www.thefantasyfootballers.com/news/654521/carson-beck-locked-in-for-week-16-start/",
-    "date": "2026-12-22"
-   },
-   {
-    "team": "ARI",
-    "tag": "RETURNING",
-    "text": "Cardinals running back Jeremiyah Love (ankle) was limited Wednesday and is expected to be activated from injured reserve Thursday.",
-    "source": "NFL.com news roundup",
-    "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-wednesday-dec-23",
-    "date": "2026-12-23"
-   }
-  ],
-  "GB": [
-   {
-    "team": "GB",
-    "tag": "KEY",
-    "text": "Packers tight end Tucker Kraft has a torn MCL (left knee) and is on injured reserve; coach Matt LaFleur expects season-ending surgery.",
-    "source": "NBC Sports",
-    "url": "https://www.nbcsports.com/fantasy/football/news/nfl-week-15-injury-report-tucker-kraft-tears-mcl-judkins-still-in-protocol-trevor-lawrence-concussed",
-    "date": "2026-12-15"
-   }
-  ],
-  "IND": [
-   {
-    "team": "IND",
-    "tag": "KEY",
-    "text": "Colts cornerback Sauce Gardner (fractured neck vertebra) is on injured reserve for the rest of the season, per coach Shane Steichen; cornerback Charvarius Ward sat out Wednesday (rest).",
-    "source": "SI",
-    "url": "https://www.si.com/nfl/colts/onsi/week-15-injury-report-sauce-gardner-out-for-the-year-as-cluster-of-colts-veterans-miss-practice",
-    "date": "2026-12-16"
-   }
-  ],
-  "DET": [
-   {
-    "team": "DET",
-    "tag": "CLUSTER",
-    "text": "Lions ruled out tackles Devin Cochran and Blake Miller, lineman Giovanni Manu and running back Isiah Pacheco; Jahmyr Gibbs (ankle) is limited.",
-    "source": "Lions injury report",
-    "url": "https://www.vikings.com/team/injury-report/week/REG-15",
-    "date": "2026-12-18"
-   }
-  ],
-  "MIN": [
-   {
-    "team": "MIN",
-    "tag": "KEY",
-    "text": "Vikings pass rusher Andrew Van Ginkel and tight end Gavin Bartholomew were placed on injured reserve Tuesday.",
-    "source": "Vikings.com",
-    "url": "https://www.vikings.com/news/andrew-van-ginkel-outside-linebacker-injured-reserve-2026-nfl-season",
-    "date": "2026-12-15"
-   }
-  ],
-  "BAL": [
-   {
-    "team": "BAL",
-    "tag": "QB",
-    "text": "Ravens quarterback Lamar Jackson (thumb) is on injured reserve and Tyler Huntley is out for the season; Jacoby Brissett starts, and a Jackson return later is not ruled out.",
-    "source": "SI",
-    "url": "https://www.si.com/betting/ravens-vs-steelers-prediction-odds-spread-injuries-trends-for-nfl-week-15-2026",
-    "date": "2026-12-15",
-    "qb_status": "settled"
-   }
-  ],
-  "CHI": [
-   {
-    "team": "CHI",
-    "tag": "RETURNING",
-    "text": "Bears running back D'Andre Swift practiced fully Tuesday; tight end Colston Loveland did not practice.",
-    "source": "NFL injury report",
-    "url": "https://www.nfl.com/injuries/",
-    "date": "2026-12-16"
-   }
-  ],
   "PHI": [
    {
+    "team": "PHI",
     "tag": "QB",
     "qb_status": "new_starter",
-    "text": "Eagles quarterback Joe Milton III (high ankle sprain) is out for the season and on injured reserve; Tanner McKee starts Thursday. Running back Saquon Barkley is also on injured reserve.",
-    "source": "Eagles injury report / NFL.com",
-    "url": "https://www.philadelphiaeagles.com/team/injury-report/",
-    "team": "PHI",
-    "date": "2026-12-23"
+    "text": "Eagles quarterback Joe Milton III (ankle) is out for the season on injured reserve, so Tanner McKee starts Thursday. Running back Saquon Barkley is also out.",
+    "source": "NFL.com injury report",
+    "url": "https://www.nfl.com/injuries/",
+    "date": "2026-12-24"
    },
    {
     "team": "PHI",
-    "date": "2026-12-23",
     "tag": "KEY",
-    "text": "Eagles defensive tackle Jalen Carter (neck) is questionable for Thursday after missing all three practices; cornerback Jonathan Jones (ankle) is also questionable.",
-    "source": "Eagles injury report",
-    "url": "https://www.philadelphiaeagles.com/team/injury-report/"
+    "text": "Eagles cornerback Riq Woolen (quad) is out; defensive tackle Jalen Carter (neck) and cornerback Jonathan Jones (ankle) are questionable for Thursday night.",
+    "source": "DK Network (Eagles report)",
+    "url": "https://dknetwork.draftkings.com/2026/12/22/nfl-injury-report-week-16/",
+    "date": "2026-12-24"
    }
   ],
-  "SEA": [
+  "HOU": [
    {
-    "team": "SEA",
+    "team": "HOU",
     "tag": "KEY",
-    "text": "Seahawks receiver Jaxon Smith-Njigba, guard Quenton Nelson and pass rusher DeMarcus Lawrence did not practice Tuesday (estimated report).",
-    "source": "NFL injury report",
-    "url": "https://www.nfl.com/injuries/",
-    "date": "2026-12-16"
+    "text": "Texans receiver Tank Dell (abdomen) is questionable for Thursday; guard Ed Ingram, linebacker Henry To'oTo'o and tight end Marlin Klein are out.",
+    "source": "DK Network (Texans report)",
+    "url": "https://dknetwork.draftkings.com/2026/12/22/nfl-injury-report-week-16/",
+    "date": "2026-12-24"
    }
   ],
-  "CLE": [
+  "JAX": [
    {
-    "team": "CLE",
+    "team": "JAX",
     "tag": "QB",
-    "text": "Browns quarterback Deshaun Watson is on injured reserve; Shedeur Sanders starts.",
-    "source": "NFL injury report",
-    "url": "https://www.nfl.com/injuries/",
-    "date": "2026-12-16",
-    "qb_status": "new_starter"
-   }
-  ],
-  "ATL": [
-   {
-    "tag": "KEY",
-    "text": "Falcons running back Bijan Robinson (knee) did not practice Wednesday.",
+    "qb_status": "returning",
+    "text": "Jaguars quarterback Trevor Lawrence cleared the concussion protocol and will start Sunday night at Dallas, the team announced; he missed Week 15. Quinn Ewers started last week.",
     "source": "NFL.com news roundup",
-    "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-wednesday-dec-23",
-    "team": "ATL",
-    "date": "2026-12-23"
+    "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-thursday-dec-24",
+    "date": "2026-12-24"
    },
    {
-    "team": "ATL",
+    "team": "JAX",
+    "tag": "KEY",
+    "text": "Jaguars receiver Travis Hunter (thumb) missed Wednesday's practice and did not take part in Thursday's viewing window.",
+    "source": "DK Network",
+    "url": "https://dknetwork.draftkings.com/2026/12/22/nfl-injury-report-week-16/",
+    "date": "2026-12-24"
+   }
+  ],
+  "CIN": [
+   {
+    "team": "CIN",
+    "tag": "KEY",
+    "text": "Bengals coach Zac Taylor said quarterback Joe Burrow (ribs) is sore but 'will be good to go' Saturday at Indianapolis; Burrow has been limited in practice.",
+    "source": "NFL.com news roundup",
+    "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-thursday-dec-24",
+    "date": "2026-12-24"
+   }
+  ],
+  "NE": [
+   {
+    "team": "NE",
     "tag": "QB",
-    "text": "Falcons quarterback Michael Penix Jr. is on injured reserve; Andy Dalton starts.",
-    "source": "NFL injury report",
-    "url": "https://www.nfl.com/injuries/",
-    "date": "2026-12-16",
-    "qb_status": "new_starter"
+    "qb_status": "settled",
+    "text": "Patriots quarterback Drake Maye (fractured fibula) is out again and did not practice; Tommy DeVito (chest, ribs) was limited Wednesday and starts if healthy.",
+    "source": "DK Network / NFL.com",
+    "url": "https://dknetwork.draftkings.com/2026/12/22/nfl-injury-report-week-16/",
+    "date": "2026-12-24"
    }
   ],
   "NO": [
    {
     "team": "NO",
     "tag": "QB",
-    "qb_status": "new_starter",
-    "text": "Saints quarterback Tyler Shough (right shoulder) is inactive on the final list; Spencer Rattler starts his third straight game.",
-    "source": "Yahoo Sports inactives",
-    "url": "https://sports.yahoo.com/nfl/live/nfl-scores-news-live-updates-week-15-schedule-inactives-highlights-stats-where-to-watch-141115471.html",
-    "date": "2026-12-20"
-   }
-  ],
-  "MIA": [
-   {
-    "team": "MIA",
-    "tag": "QB",
-    "text": "Dolphins quarterback Malik Willis (groin) was activated from injured reserve Saturday and is not on the inactive list; he is set to start. Kyle McCord is the backup.",
-    "source": "Yahoo Sports inactives",
-    "url": "https://sports.yahoo.com/nfl/live/nfl-scores-news-live-updates-week-15-schedule-inactives-highlights-stats-where-to-watch-141115471.html",
-    "date": "2026-12-20",
-    "qb_status": "returning"
-   }
-  ],
-  "JAX": [
-   {
-    "tag": "QB",
-    "qb_status": "uncertain",
-    "text": "Jaguars quarterback Trevor Lawrence (concussion) was a full practice participant Wednesday but remains in the concussion protocol; Quinn Ewers (hip) was limited.",
+    "qb_status": "settled",
+    "text": "Saints quarterback Tyler Shough (right shoulder) is out and did not practice Thursday; Spencer Rattler is set for a fourth straight start against Arizona.",
     "source": "NFL.com news roundup",
-    "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-wednesday-dec-23",
-    "team": "JAX",
-    "date": "2026-12-23"
+    "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-thursday-dec-24",
+    "date": "2026-12-24"
+   }
+  ],
+  "ARI": [
+   {
+    "team": "ARI",
+    "tag": "QB",
+    "qb_status": "new_starter",
+    "text": "Cardinals coach Mike LaFleur said Carson Beck starts at New Orleans; Kedon Slovis (chest) is day-to-day and did not practice Thursday.",
+    "source": "NFL.com news roundup",
+    "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-thursday-dec-24",
+    "date": "2026-12-24"
+   },
+   {
+    "team": "ARI",
+    "tag": "RETURNING",
+    "text": "Cardinals running back Jeremiyah Love (ankle) was activated from injured reserve Thursday and was limited in practice.",
+    "source": "NFL.com news roundup",
+    "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-thursday-dec-24",
+    "date": "2026-12-24"
    }
   ],
   "PIT": [
@@ -227,72 +153,247 @@
     "team": "PIT",
     "tag": "QB",
     "qb_status": "new_starter",
-    "text": "Steelers coach Mike McCarthy said Mason Rudolph (hamstring) is out multiple weeks; rookie Will Howard makes his first NFL start Sunday against Carolina.",
-    "source": "theScore (coach McCarthy)",
-    "url": "https://www.thescore.com/nfl/news/3690262",
-    "date": "2026-12-22"
+    "text": "Steelers quarterback Mason Rudolph (grade 3 hamstring strain) is out and expected to miss the rest of the regular season; rookie Will Howard starts Sunday against Carolina.",
+    "source": "DK Network / coach McCarthy",
+    "url": "https://dknetwork.draftkings.com/2026/12/22/nfl-injury-report-week-16/",
+    "date": "2026-12-24"
    }
   ],
-  "CIN": [
+  "CLE": [
    {
+    "team": "CLE",
     "tag": "QB",
-    "qb_status": "uncertain",
-    "text": "Bengals quarterback Joe Burrow (ribs) was limited in practice Wednesday; defensive tackle Jonathan Allen did not practice.",
-    "source": "NFL.com news roundup",
-    "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-wednesday-dec-23",
-    "team": "CIN",
-    "date": "2026-12-23"
+    "qb_status": "new_starter",
+    "text": "Browns quarterback Deshaun Watson is on injured reserve; Shedeur Sanders starts at Baltimore.",
+    "source": "NFL injury report",
+    "url": "https://www.nfl.com/injuries/",
+    "date": "2026-12-16"
+   },
+   {
+    "team": "CLE",
+    "tag": "CLUSTER",
+    "text": "Browns cornerback Tyson Campbell is week-to-week (knee); center Elgton Jenkins, tackle Tytus Howard and linebacker Quincy Williams (concussion) missed Wednesday.",
+    "source": "DK Network",
+    "url": "https://dknetwork.draftkings.com/2026/12/22/nfl-injury-report-week-16/",
+    "date": "2026-12-24"
    }
   ],
-  "NE": [
+  "BAL": [
    {
+    "team": "BAL",
     "tag": "QB",
-    "qb_status": "uncertain",
-    "text": "Patriots quarterback Drake Maye (fibula) did not practice Wednesday; backup Tommy DeVito (chest) was limited.",
-    "source": "NFL.com news roundup",
-    "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-wednesday-dec-23",
-    "team": "NE",
-    "date": "2026-12-23"
+    "qb_status": "settled",
+    "text": "Ravens quarterback Lamar Jackson (thumb) is on injured reserve and Tyler Huntley is out for the season; Jacoby Brissett starts.",
+    "source": "SI",
+    "url": "https://www.si.com/betting/ravens-vs-steelers-prediction-odds-spread-injuries-trends-for-nfl-week-15-2026",
+    "date": "2026-12-15"
+   },
+   {
+    "team": "BAL",
+    "tag": "CLUSTER",
+    "text": "Ravens safety Kyle Hamilton and cornerbacks Marlon Humphrey and Nate Wiggins (concussion) did not practice Wednesday or Thursday.",
+    "source": "NFL.com / DK Network",
+    "url": "https://dknetwork.draftkings.com/2026/12/22/nfl-injury-report-week-16/",
+    "date": "2026-12-24"
    }
   ],
-  "DAL": [
+  "ATL": [
    {
+    "team": "ATL",
+    "tag": "QB",
+    "qb_status": "new_starter",
+    "text": "Falcons quarterback Michael Penix Jr. is on injured reserve; Andy Dalton starts.",
+    "source": "NFL injury report",
+    "url": "https://www.nfl.com/injuries/",
+    "date": "2026-12-16"
+   },
+   {
+    "team": "ATL",
     "tag": "KEY",
-    "text": "Cowboys tight end Jake Ferguson will miss the rest of the season after knee surgery and is on injured reserve.",
-    "source": "NFL.com news roundup",
-    "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-wednesday-dec-23",
-    "team": "DAL",
-    "date": "2026-12-23"
+    "text": "Falcons running back Bijan Robinson (knee) missed Wednesday and Thursday and is day-to-day; receiver Drake London (concussion protocol) and tight end Kyle Pitts (foot) were limited.",
+    "source": "DK Network",
+    "url": "https://dknetwork.draftkings.com/2026/12/22/nfl-injury-report-week-16/",
+    "date": "2026-12-24"
    }
   ],
   "TB": [
    {
-    "tag": "KEY",
-    "text": "Buccaneers defensive tackle Vita Vea (knee) was placed on injured reserve.",
-    "source": "NFL.com news roundup",
-    "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-wednesday-dec-23",
     "team": "TB",
-    "date": "2026-12-23"
+    "tag": "KEY",
+    "text": "Buccaneers defensive tackle Vita Vea (knee) is on injured reserve; running back Bucky Irving and linebacker Alex Anzalone missed practice.",
+    "source": "NFL.com / DK Network",
+    "url": "https://dknetwork.draftkings.com/2026/12/22/nfl-injury-report-week-16/",
+    "date": "2026-12-24"
+   }
+  ],
+  "CAR": [
+   {
+    "team": "CAR",
+    "tag": "RETURNING",
+    "text": "Panthers cornerback Jaycee Horn (quad) is designated to return from injured reserve and was limited Wednesday.",
+    "source": "DK Network",
+    "url": "https://dknetwork.draftkings.com/2026/12/22/nfl-injury-report-week-16/",
+    "date": "2026-12-24"
+   }
+  ],
+  "LA": [
+   {
+    "team": "LA",
+    "tag": "KEY",
+    "text": "Rams receiver Davante Adams (hamstring) and linebacker Omar Speights (knee) are out Friday; pass rusher Myles Garrett (knee) is questionable after a limited Thursday.",
+    "source": "Rams injury report",
+    "url": "https://www.therams.com/team/injury-report/",
+    "date": "2026-12-24"
+   }
+  ],
+  "SEA": [
+   {
+    "team": "SEA",
+    "tag": "KEY",
+    "text": "Seahawks running back Zach Charbonnet (concussion) and cornerback Josh Jobe (knee) are out Friday; guard Quenton Nelson (knee) practiced fully Thursday.",
+    "source": "Seahawks injury report",
+    "url": "https://www.seahawks.com/team/injury-report/",
+    "date": "2026-12-24"
+   }
+  ],
+  "GB": [
+   {
+    "team": "GB",
+    "tag": "CLUSTER",
+    "text": "Packers cornerbacks Brandon Cisse and Kamal Hadden are out Friday; receiver Christian Watson and running back Josh Jacobs were limited. Tight end Tucker Kraft is on injured reserve.",
+    "source": "Packers injury report",
+    "url": "https://www.packers.com/team/injury-report/",
+    "date": "2026-12-24"
+   }
+  ],
+  "CHI": [
+   {
+    "team": "CHI",
+    "tag": "CLUSTER",
+    "text": "Bears cornerbacks Kyler Gordon and Clark Phillips III and linebacker Buddy Johnson are out Friday; safety Dillon Thieneman (concussion) is questionable.",
+    "source": "Bears injury report",
+    "url": "https://www.chicagobears.com/team/injury-report/",
+    "date": "2026-12-24"
+   }
+  ],
+  "DEN": [
+   {
+    "team": "DEN",
+    "tag": "KEY",
+    "text": "Broncos linebacker Alex Singleton (ankle) is out for the rest of the regular season; linebacker Jonathon Cooper missed Tuesday and Wednesday and several linemen had illnesses.",
+    "source": "NFL.com news roundup",
+    "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-thursday-dec-24",
+    "date": "2026-12-24"
+   }
+  ],
+  "BUF": [
+   {
+    "team": "BUF",
+    "tag": "KEY",
+    "text": "Bills pass rusher Greg Rousseau (knee) is questionable and limited; linemen Greg Gaines (injured reserve) and Landon Jackson (concussion) are out.",
+    "source": "Bills injury report",
+    "url": "https://www.buffalobills.com/team/injury-report/",
+    "date": "2026-12-24"
+   }
+  ],
+  "IND": [
+   {
+    "team": "IND",
+    "tag": "KEY",
+    "text": "Colts cornerback Sauce Gardner (fractured neck vertebra) is on injured reserve; cornerback Justin Walley (concussion) is out Saturday.",
+    "source": "SI / DK Network",
+    "url": "https://www.si.com/nfl/colts/onsi/week-15-injury-report-sauce-gardner-out-for-the-year-as-cluster-of-colts-veterans-miss-practice",
+    "date": "2026-12-24"
+   }
+  ],
+  "WAS": [
+   {
+    "team": "WAS",
+    "tag": "KEY",
+    "text": "Commanders receivers Treylon Burks (out) and Stefon Diggs (limited, knee), guard Sam Cosmi and linebacker Frankie Luvu (limited, ankles) and safety Quan Martin (out) top the Saturday list.",
+    "source": "DK Network",
+    "url": "https://dknetwork.draftkings.com/2026/12/22/nfl-injury-report-week-16/",
+    "date": "2026-12-24"
+   }
+  ],
+  "MIN": [
+   {
+    "team": "MIN",
+    "tag": "KEY",
+    "text": "Vikings pass rusher Andrew Van Ginkel is on injured reserve; linebacker Kyle Van Noy (hamstring) is week-to-week; running back Aaron Jones Sr. (knee) was limited.",
+    "source": "Vikings.com / DK Network",
+    "url": "https://www.vikings.com/news/andrew-van-ginkel-outside-linebacker-injured-reserve-2026-nfl-season",
+    "date": "2026-12-24"
    }
   ],
   "LV": [
    {
-    "tag": "KEY",
-    "text": "Raiders pass rusher Maxx Crosby (shoulder) is day to day.",
-    "source": "NFL.com news roundup",
-    "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-wednesday-dec-23",
     "team": "LV",
-    "date": "2026-12-23"
+    "tag": "KEY",
+    "text": "Raiders pass rusher Maxx Crosby (shoulder) missed Wednesday and Thursday and is awaiting further imaging; tight end Brock Bowers (ankle) was limited.",
+    "source": "NFL.com news roundup / DK Network",
+    "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-thursday-dec-24",
+    "date": "2026-12-24"
    }
   ],
-  "HOU": [
+  "TEN": [
    {
+    "team": "TEN",
     "tag": "KEY",
-    "text": "Texans receiver Tank Dell (abdomen) is questionable for Thursday; guard Ed Ingram (ankle) and tight end Marlin Klein (concussion) are out.",
+    "text": "Titans receiver Carnell Tate (low ankle sprain) is week-to-week and 'a little bit iffy' for Sunday per the coach.",
+    "source": "DK Network",
+    "url": "https://dknetwork.draftkings.com/2026/12/22/nfl-injury-report-week-16/",
+    "date": "2026-12-24"
+   }
+  ],
+  "SF": [
+   {
+    "team": "SF",
+    "tag": "CLUSTER",
+    "text": "49ers running back Christian McCaffrey, receiver Mike Evans and tackle Trent Williams did not practice Thursday; receiver Deebo Samuel (shoulder) also missed Wednesday.",
+    "source": "NFL.com injury report",
+    "url": "https://www.nfl.com/injuries/",
+    "date": "2026-12-24"
+   }
+  ],
+  "KC": [
+   {
+    "team": "KC",
+    "tag": "KEY",
+    "text": "Chiefs center Creed Humphrey (knee) missed Wednesday; quarterback Patrick Mahomes (knee, hamstring) was a full participant Thursday.",
+    "source": "NFL.com / DK Network",
+    "url": "https://www.nfl.com/injuries/",
+    "date": "2026-12-24"
+   }
+  ],
+  "DAL": [
+   {
+    "team": "DAL",
+    "tag": "KEY",
+    "text": "Cowboys tight end Jake Ferguson will miss the rest of the season after knee surgery and is on injured reserve; cornerback Cobie Durant is in the concussion protocol.",
     "source": "NFL.com news roundup",
-    "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-wednesday-dec-23",
-    "team": "HOU",
-    "date": "2026-12-23"
+    "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-thursday-dec-24",
+    "date": "2026-12-24"
+   }
+  ],
+  "DET": [
+   {
+    "team": "DET",
+    "tag": "KEY",
+    "text": "Lions receiver Amon-Ra St. Brown (ribs) did not practice Thursday and his Monday status may come down to pain tolerance; running back Isiah Pacheco (ankle) is also in doubt.",
+    "source": "NFL.com news roundup",
+    "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-thursday-dec-24",
+    "date": "2026-12-24"
+   }
+  ],
+  "NYG": [
+   {
+    "team": "NYG",
+    "tag": "KEY",
+    "text": "Giants cornerbacks Paulson Adebo (shoulder, more tests) and Deonte Banks (concussion protocol) are uncertain; guard Jon Runyan (ankle) is testing it Monday.",
+    "source": "DK Network",
+    "url": "https://dknetwork.draftkings.com/2026/12/22/nfl-injury-report-week-16/",
+    "date": "2026-12-24"
    }
   ]
  }
