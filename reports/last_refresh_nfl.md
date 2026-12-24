@@ -1,5 +1,5 @@
-Date: 2026-12-23 17:55
+Date: 2026-12-24 10:36
 Status: pushed
-Week 16; inputs built 17:27 ET. Injury Wire: 15 teams with items; top movers PHI (Milton out for season, McKee starts Thursday), JAX Lawrence (full practice, still in protocol), CIN Burrow (ribs, limited), NE Maye (DNP) / DeVito (limited).
-Research Assistant: 32 teams stamped; Week 16 games re-checked from official Eagles report and NFL.com roundup (Week 17 notes untouched); evening re-check was a full run (last run 10:36 AM).
-Warning: Thursday-game only team report read in full for PHI; other teams from the NFL.com roundup and injury page, not each team site.
+Week 16/17; inputs built 2026-12-24 10:21 ET.
+Re-check only: web search found no 2026 Dec 24 updates (only older seasons); Injury Wire (Dec 23 17:37) and notes (Dec 24 06:20) left unchanged, nothing re-stamped.
+  ! Full run not completed: no fresh sources reachable.
