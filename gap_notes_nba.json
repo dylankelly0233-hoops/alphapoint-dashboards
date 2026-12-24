@@ -1,6 +1,6 @@
 {
  "sport": "nba",
- "generated": "2026-12-23T18:30:00-05:00",
+ "generated": "2026-12-23T19:27:00-05:00",
  "teams": {
   "CLE": {
    "checked": "2026-12-23T17:41:11-05:00",
@@ -173,7 +173,7 @@
    "watch": []
   },
   "IND": {
-   "checked": "2026-12-23T14:04:09-05:00",
+   "checked": "2026-12-23T19:27:00-05:00",
    "tonight": {
     "gid": "20261223_IND_PHX",
     "text": "Pacers guard Tyrese Haliburton is out, along with Quenton Jackson and Ben Sheppard; Ivica Zubac, T.J. McConnell, Braden Smith and Johnny Furphy are questionable.",
@@ -341,7 +341,7 @@
    "watch": []
   },
   "PHX": {
-   "checked": "2026-12-23T14:04:09-05:00",
+   "checked": "2026-12-23T19:27:00-05:00",
    "tonight": {
     "gid": "20261223_IND_PHX",
     "text": "Suns forward Dillon Brooks, Mark Williams and Koa Peat are out; Miles Bridges and Collin Gillespie are questionable.",
@@ -1390,11 +1390,11 @@
    ]
   },
   "20261223_IND_PHX": {
-   "checked": "2026-12-23T14:04:09-05:00",
+   "checked": "2026-12-23T19:27:00-05:00",
    "verdict": "unexplained",
    "basis": "reported",
    "why": "We found no news that explains the difference. Indiana has four questionable players, led by Ivica Zubac.",
-   "story": "Indiana is without Tyrese Haliburton, and Ivica Zubac, T.J. McConnell and Braden Smith are all questionable. Phoenix is missing Dillon Brooks and Mark Williams, with Miles Bridges questionable. Both teams were already short in their recent games.",
+   "story": "Indiana is without Tyrese Haliburton, and Ivica Zubac, T.J. McConnell, Kelly Oubre and Braden Smith are all questionable. Phoenix is missing Dillon Brooks and Mark Williams, with Miles Bridges questionable. Both teams were already short in their recent games.",
    "numbers": {
     "gap_left": 3.0
    },
@@ -1407,7 +1407,7 @@
    ],
    "reasons": [
     {
-     "text": "Indiana lists Tyrese Haliburton as out and four questionable players, Ivica Zubac among them.",
+     "text": "Indiana lists Tyrese Haliburton as out and Ivica Zubac, T.J. McConnell, Kelly Oubre, Braden Smith and Johnny Furphy questionable.",
      "source": "RotoWire NBA lineups",
      "url": "https://www.rotowire.com/basketball/nba-lineups.php",
      "date": "2026-12-23"
