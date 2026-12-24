@@ -1,6 +1,6 @@
 {
  "sport": "nba",
- "generated": "2026-12-23T20:20:45-05:00",
+ "generated": "2026-12-23T21:20:32-05:00",
  "teams": {
   "CLE": {
    "checked": "2026-12-23T17:41:11-05:00",
@@ -89,7 +89,7 @@
    "watch": []
   },
   "LAC": {
-   "checked": "2026-12-23T14:04:09-05:00",
+   "checked": "2026-12-23T21:20:32-05:00",
    "tonight": {
     "gid": "20261223_GS_LAC",
     "text": "Clippers guard Bradley Beal, Isaiah Jackson, Jordan Miller and Keaton Wagler are out.",
@@ -228,10 +228,10 @@
    "watch": []
   },
   "GS": {
-   "checked": "2026-12-23T14:04:09-05:00",
+   "checked": "2026-12-23T21:20:32-05:00",
    "tonight": {
     "gid": "20261223_GS_LAC",
-    "text": "Warriors Jimmy Butler, Kristaps Porzingis and Moses Moody are out; Stephen Curry, Draymond Green, Al Horford and De'Anthony Melton are questionable.",
+    "text": "Warriors Jimmy Butler, Kristaps Porzingis, Moses Moody and De'Anthony Melton are out; Stephen Curry and Draymond Green are questionable.",
     "source": "RotoWire NBA lineups",
     "url": "https://www.rotowire.com/basketball/nba-lineups.php",
     "date": "2026-12-23"
@@ -1297,11 +1297,11 @@
    }
   },
   "20261223_GS_LAC": {
-   "checked": "2026-12-23T14:04:09-05:00",
+   "checked": "2026-12-23T21:20:32-05:00",
    "verdict": "partly",
    "basis": "reported",
    "why": "Stephen Curry is only questionable and missed the Warriors' last game, which helps explain why the market is higher on Golden State. Part of the difference is still unexplained.",
-   "story": "Stephen Curry is questionable after sitting out Golden State's Dec. 22 loss, and the Warriors are also without Jimmy Butler and Kristaps Porzingis. The market is still treating Curry as a likely player. The Clippers are missing Bradley Beal and three reserves.",
+   "story": "Stephen Curry and Draymond Green are still questionable for Golden State, and the Warriors are also without Jimmy Butler, Kristaps Porzingis, Moses Moody and De'Anthony Melton. The market is still treating Curry as a likely player. The Clippers are missing Bradley Beal and three reserves.",
    "numbers": {
     "gap_left": 2.0
    },
@@ -1314,7 +1314,7 @@
    ],
    "reasons": [
     {
-     "text": "Stephen Curry, Draymond Green, Al Horford and De'Anthony Melton are questionable for Golden State; Butler, Porzingis and Moody are out.",
+     "text": "Stephen Curry and Draymond Green are questionable for Golden State; Butler, Porzingis, Moody and Melton are out.",
      "source": "RotoWire NBA lineups",
      "url": "https://www.rotowire.com/basketball/nba-lineups.php",
      "date": "2026-12-23"
@@ -1325,7 +1325,11 @@
      "url": "https://www.rotowire.com/basketball/nba-lineups.php",
      "date": "2026-12-23"
     }
-   ]
+   ],
+   "update": {
+    "text": "De'Anthony Melton is now listed out for Golden State; Curry and Green remain questionable.",
+    "at": "2026-12-23T21:20:32-05:00"
+   }
   },
   "20261223_OKC_NO": {
    "checked": "2026-12-23T18:30:00-05:00",
