@@ -1,6 +1,6 @@
 {
  "sport": "nba",
- "generated": "2026-12-23T19:27:00-05:00",
+ "generated": "2026-12-23T20:20:45-05:00",
  "teams": {
   "CLE": {
    "checked": "2026-12-23T17:41:11-05:00",
@@ -111,10 +111,10 @@
    "watch": []
   },
   "DEN": {
-   "checked": "2026-12-23T14:04:09-05:00",
+   "checked": "2026-12-23T20:20:45-05:00",
    "tonight": {
     "gid": "20261223_DEN_LAL",
-    "text": "Nuggets forward Trevon Brazile is out; no one else is listed.",
+    "text": "Nuggets forward Trevon Brazile is out; Nikola Jokic and Jamal Murray are expected to start.",
     "source": "RotoWire NBA lineups",
     "url": "https://www.rotowire.com/basketball/nba-lineups.php",
     "date": "2026-12-23"
@@ -122,10 +122,10 @@
    "watch": []
   },
   "SAC": {
-   "checked": "2026-12-23T14:04:09-05:00",
+   "checked": "2026-12-23T20:20:45-05:00",
    "tonight": {
     "gid": "20261223_DAL_SAC",
-    "text": "Kings forward Keegan Murray is out and Leaky Black is doubtful; Domantas Sabonis is questionable (thigh).",
+    "text": "Kings forward Keegan Murray and Leaky Black are out; Domantas Sabonis is expected to start.",
     "source": "RotoWire NBA lineups",
     "url": "https://www.rotowire.com/basketball/nba-lineups.php",
     "date": "2026-12-23"
@@ -142,10 +142,10 @@
    ]
   },
   "LAL": {
-   "checked": "2026-12-23T14:04:09-05:00",
+   "checked": "2026-12-23T20:20:45-05:00",
    "tonight": {
     "gid": "20261223_DEN_LAL",
-    "text": "Lakers forward Adou Thiero is questionable; no one else is listed.",
+    "text": "Lakers guards Jordan Clarkson, Miles McBride and Landry Shamet and forward Mohamed Diawara are out; Luka Doncic is expected to start.",
     "source": "RotoWire NBA lineups",
     "url": "https://www.rotowire.com/basketball/nba-lineups.php",
     "date": "2026-12-23"
@@ -297,10 +297,10 @@
    "watch": []
   },
   "DAL": {
-   "checked": "2026-12-23T14:04:09-05:00",
+   "checked": "2026-12-23T20:20:45-05:00",
    "tonight": {
     "gid": "20261223_DAL_SAC",
-    "text": "Mavericks guard Kyrie Irving, Dereck Lively and PJ Washington are out; Tarik Biberovic and Jett Howard are questionable.",
+    "text": "Mavericks guard Kyrie Irving, forward P.J. Washington and center Dereck Lively are out; Naji Marshall and Tarik Biberovic are questionable.",
     "source": "RotoWire NBA lineups",
     "url": "https://www.rotowire.com/basketball/nba-lineups.php",
     "date": "2026-12-23"
@@ -1262,11 +1262,11 @@
    }
   },
   "20261223_DEN_LAL": {
-   "checked": "2026-12-23T14:04:09-05:00",
+   "checked": "2026-12-23T20:20:45-05:00",
    "verdict": "partly",
    "basis": "reported",
-   "why": "Luka Doncic missed Los Angeles's last game against Denver and is not listed as out now, which helps explain why the market is higher on the Lakers. Part of the difference is still unexplained.",
-   "story": "Luka Doncic is not on the injury report after missing the Lakers' Dec. 19 win in Denver, which lifts Los Angeles over what its recent games show. Denver lists only Trevon Brazile out. Adou Thiero is the only Laker listed, as questionable.",
+   "why": "Luka Doncic is expected to play for the Lakers after missing their last game against Denver, which helps explain why the market is higher on Los Angeles. Part of the difference is still unexplained.",
+   "story": "Luka Doncic is expected to start for the Lakers after sitting out their Dec. 19 win in Denver, which lifts Los Angeles above what its recent games show. The Lakers are still without guards Jordan Clarkson, Miles McBride and Landry Shamet. Denver is missing only forward Trevon Brazile.",
    "numbers": {
     "gap_left": 1.5
    },
@@ -1279,18 +1279,22 @@
    ],
    "reasons": [
     {
-     "text": "Los Angeles lists only Adou Thiero (questionable); Luka Doncic missed the Lakers' game at Denver on Dec. 19 and is not listed now.",
+     "text": "Luka Doncic is expected to start for the Lakers; he missed their Dec. 19 game at Denver.",
      "source": "RotoWire NBA lineups",
      "url": "https://www.rotowire.com/basketball/nba-lineups.php",
      "date": "2026-12-23"
     },
     {
-     "text": "Denver lists only Trevon Brazile as out.",
+     "text": "Denver lists only Trevon Brazile as out; the Lakers list four players out.",
      "source": "RotoWire NBA lineups",
      "url": "https://www.rotowire.com/basketball/nba-lineups.php",
      "date": "2026-12-23"
     }
-   ]
+   ],
+   "update": {
+    "text": "Lakers guards Clarkson, McBride and Shamet are out; Adou Thiero is no longer listed.",
+    "at": "2026-12-23T20:20:45-05:00"
+   }
   },
   "20261223_GS_LAC": {
    "checked": "2026-12-23T14:04:09-05:00",
@@ -1469,6 +1473,11 @@
    ],
    "story": "Minnesota is without Anthony Edwards, Terrence Shannon and Joan Beringer. Milwaukee is without Tyler Herro, Myles Turner, Jaime Jaquez and Caris LeVert.",
    "basis": "official"
+  },
+  "20261223_DAL_SAC": {
+   "checked": "2026-12-23T20:20:45-05:00",
+   "story": "Kyrie Irving, P.J. Washington and Dereck Lively are out for Dallas, so the Mavericks play short in Sacramento. Kings forward Keegan Murray is out too.",
+   "basis": "reported"
   }
  }
 }
