@@ -1,5 +1,5 @@
-Date: 2026-12-23 09:40
+Date: 2026-12-24 09:40
 Status: pushed
-Week 15 (bowls); inputs built 2026-12-23 09:25 ET; Injury Wire: 16 items carried (no new changes found in the Covers tracker, Dec. 23 8:25 AM).
-Research Assistant: light full run from the Covers tracker only; added coaching changes (Oregon State OC Dahlen, Houston OC Nagle), refreshed the Oregon State-Stanford story; re-stamped today's and Dec. 24 bowl games and the Houston-Oregon teams. Other notes are from earlier checks. Opt-out sweep skipped (checked Dec. 21).
-Warnings: only one tracker plus one search read this run; Oregon QB Dante Moore's status was not verified.
+Week 15 (bowls); inputs built 2026-12-24 09:23 ET; Injury Wire: rebuilt to 20 items for this week's 15 games (old CFP/earlier-bowl items dropped); movers: Illinois QB Houser out, Oklahoma State QB Mestemaker opted out.
+Research Assistant: re-check of the 09:20 catch-up run; all 15 games and 30 teams re-stamped, added Houston-Oregon story (Oregon QB Moore out since September, Raiola already in ratings; Houston QB Weigman shoulder open), Tulane receiver absence, Northwestern total note.
+Warnings: tracker (Sports Betting Dime, updated 1:59 AM) and searches only; opt-out sweep skipped (checked Dec. 21); Northwestern QB Chiles status unresolved.

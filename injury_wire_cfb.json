@@ -1,86 +1,55 @@
 {
  "sport": "cfb",
  "week": 15,
- "generated": "2026-12-23T09:35:00-05:00",
+ "generated": "2026-12-24T09:32:19-05:00",
  "movers": [
   {
-   "team": "Texas Tech",
+   "team": "Illinois",
    "tag": "QB",
-   "qb_status": "uncertain",
-   "text": "Quarterback Thomas Castellanos can play against Miami: a Texas appeals court on Friday denied the NCAA's emergency request to stop the restraining order. Will Hammond is the fallback.",
-   "source": "ESPN",
-   "url": "https://www.espn.com/college-football/story/_/id/50819983/ncaa-files-emergency-request-keep-castellanos-playing",
-   "date": "2026-12-18"
-  },
-  {
-   "team": "Toledo",
-   "tag": "QB",
-   "qb_status": "uncertain",
-   "text": "Quarterback John Alan Richter (3,153 passing yards) will miss the Cure Bowl and enter the transfer portal; Toledo has not named a starter. Offensive coordinator Cris Reisert is leaving for Georgia Tech.",
-   "source": "Toledo Blade",
-   "url": "https://www.toledoblade.com/sports/ut/2026/12/16/quarterback-richter-miss-bowl-game-enter-transfer-portal/stories/20261216094",
-   "date": "2026-12-16"
-  },
-  {
-   "team": "Oregon State",
-   "tag": "QB",
-   "qb_status": "uncertain",
-   "text": "Quarterback Braden Atkinson (hand, missed three games) plans to enter the transfer portal, his agent says; whether he plays in the Poinsettia Bowl is unclear. Maalik Murphy is the fallback.",
-   "source": "ESPN",
-   "url": "https://www.espn.com/college-football/story/_/id/50822695/oregon-state-qb-braden-atkinson-plans-enter-college-football-transfer-portal",
-   "date": "2026-12-18"
-  },
-  {
-   "team": "Jacksonville State",
-   "tag": "QB",
-   "qb_status": "new_starter",
-   "text": "Quarterback Caden Creel, the Conference USA offensive player of the year, is out for the New Orleans Bowl after entering the transfer portal; Jack Moran starts, per coach Charles Kelly.",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/college-football/articles/jacksonville-state-football-qb-caden-182004524.html",
-   "date": "2026-12-15"
-  },
-  {
-   "team": "Middle Tennessee",
-   "tag": "QB",
-   "qb_status": "new_starter",
-   "text": "Quarterback Roman Gagliano, who started the last games, opted out of the Myrtle Beach Bowl and is entering the transfer portal.",
+   "text": "Illinois quarterback Katin Houser is out with a hand injury, and backup Michael Clayton II entered the transfer portal.",
    "source": "Sports Betting Dime bowl tracker",
    "url": "https://www.sportsbettingdime.com/news/college-football/2026-bowl-opt-out-tracker-players-injuries/",
-   "date": "2026-12-15"
+   "date": "2026-12-24",
+   "qb_status": "new_starter"
+  },
+  {
+   "team": "Oklahoma State",
+   "tag": "QB",
+   "text": "Oklahoma State quarterback Drew Mestemaker opted out for the NFL Draft; freshman Brodie Vehrs is expected to start.",
+   "source": "Sports Betting Dime bowl tracker",
+   "url": "https://www.sportsbettingdime.com/news/college-football/2026-bowl-opt-out-tracker-players-injuries/",
+   "date": "2026-12-24",
+   "qb_status": "new_starter"
+  },
+  {
+   "team": "Louisville",
+   "tag": "QB",
+   "text": "Louisville starting quarterback Lincoln Kienholz is out with an injury; starting tight end Jaleel Skinner is also out.",
+   "source": "Sports Betting Dime bowl tracker",
+   "url": "https://www.sportsbettingdime.com/news/college-football/2026-bowl-opt-out-tracker-players-injuries/",
+   "date": "2026-12-24",
+   "qb_status": "new_starter"
+  },
+  {
+   "team": "Central Michigan",
+   "tag": "QB",
+   "text": "Central Michigan quarterbacks Jadyn Glasser and Daniel Gomez entered the transfer portal and are out.",
+   "source": "Sports Betting Dime bowl tracker",
+   "url": "https://www.sportsbettingdime.com/news/college-football/2026-bowl-opt-out-tracker-players-injuries/",
+   "date": "2026-12-24",
+   "qb_status": "new_starter"
+  },
+  {
+   "team": "Northwestern",
+   "tag": "QB",
+   "text": "Northwestern quarterback Aidan Chiles returned to practice but has missed four games, and his Pinstripe Bowl status is unresolved; Nicco Marchiol is the backup.",
+   "source": "SI",
+   "url": "https://www.si.com/college/virginia/three-key-storylines-for-virginia-vs-northwestern-01maf6eqwzy5",
+   "date": "2026-12-19",
+   "qb_status": "uncertain"
   }
  ],
  "teams": {
-  "Tennessee": [
-   {
-    "team": "Tennessee",
-    "tag": "QB",
-    "qb_status": "settled",
-    "text": "Quarterback Faizon Brandon is out after knee surgery; George MacIntyre, who started the last games, is expected to start. Seven Vols are out, including tight end Ethan Davis.",
-    "source": "Rocky Top Insider (CFP reports)",
-    "url": "https://www.rockytopinsider.com/2026/12/16/tennessee-football-vs-iowa-wednesday-cfp-availability-report/",
-    "date": "2026-12-16"
-   }
-  ],
-  "Texas": [
-   {
-    "team": "Texas",
-    "tag": "KEY",
-    "text": "Running back Hollywood Smothers, left tackle Trevor Goosby, safety Kobe Black and defensive tackle Hero Kanu are among six Longhorns out on Wednesday's CFP report; none are listed questionable.",
-    "source": "Burnt Orange Nation (CFP report)",
-    "url": "https://www.burntorangenation.com/general/109050/texas-longhorns-injury-report-boise-state-broncos",
-    "date": "2026-12-17"
-   }
-  ],
-  "Iowa": [
-   {
-    "team": "Iowa",
-    "tag": "KEY",
-    "text": "Running back Kamari Moulton (surgery), receiver KJ Parker and defensive back Tyler Brown are out on Wednesday's CFP report; receiver Brody Schaffer is questionable.",
-    "source": "Rocky Top Insider (CFP reports)",
-    "url": "https://www.rockytopinsider.com/2026/12/16/tennessee-football-vs-iowa-wednesday-cfp-availability-report/",
-    "date": "2026-12-16"
-   }
-  ],
   "Miami": [
    {
     "team": "Miami",
@@ -89,103 +58,6 @@
     "source": "Yahoo Sports",
     "url": "https://sports.yahoo.com/college-football/articles/miami-hurricanes-luka-gilbert-full-213327949.html",
     "date": "2026-12-14"
-   }
-  ],
-  "Middle Tennessee": [
-   {
-    "team": "Middle Tennessee",
-    "tag": "QB",
-    "qb_status": "uncertain",
-    "text": "Quarterback Roman Gagliano opted out of the Myrtle Beach Bowl for the portal. Coach Derek Mason hasn't named a starter; depth chart lists Rocco Williams or Peter Costelli.",
-    "source": "MTSU Sidelines",
-    "url": "https://mtsusidelines.com/2026/12/18/mtsu-football-vs-app-state-3-things-to-know-before-the-myrtle-beach-bowl/",
-    "date": "2026-12-18"
-   }
-  ],
-  "Western Michigan": [
-   {
-    "team": "Western Michigan",
-    "tag": "KEY",
-    "text": "Walt Bell, the offensive coordinator, is interim head coach for the bowl after Lance Taylor left for Maryland.",
-    "source": "Sports Betting Dime bowl tracker",
-    "url": "https://www.sportsbettingdime.com/news/college-football/2026-bowl-opt-out-tracker-players-injuries/",
-    "date": "2026-12-15"
-   }
-  ],
-  "Texas Tech": [
-   {
-    "team": "Texas Tech",
-    "tag": "QB",
-    "qb_status": "uncertain",
-    "text": "Quarterback Thomas Castellanos can play against Miami: a Texas appeals court on Friday denied the NCAA's emergency request to stop the restraining order. Will Hammond is the fallback.",
-    "source": "ESPN",
-    "url": "https://www.espn.com/college-football/story/_/id/50819983/ncaa-files-emergency-request-keep-castellanos-playing",
-    "date": "2026-12-18"
-   }
-  ],
-  "Boise State": [
-   {
-    "team": "Boise State",
-    "tag": "KEY",
-    "text": "Defensive tackle Mikaio Edward, guard Carson Rasmussen (started four games) and defensive back Josiah Alanis are out on Wednesday's report; defensive back Demetrius Freeney Jr. is questionable.",
-    "source": "Here Rock Hill",
-    "url": "https://www.hererockhill.com/2026/12/17/boise-state-loses-dt-mikaio-edward-for-playoff-at-texas/",
-    "date": "2026-12-17"
-   }
-  ],
-  "New Mexico": [
-   {
-    "team": "New Mexico",
-    "tag": "QB",
-    "qb_status": "uncertain",
-    "text": "Quarterback Toa Fa'avae plans to enter the transfer portal and it is unclear if he plays in the Frisco Bowl; Luke Moga is expected to start.",
-    "source": "Albuquerque Journal",
-    "url": "https://www.abqjournal.com/sports/lobos-qb-faavae-plans-to-enter-transfer-portal/3179892",
-    "date": "2026-12-12"
-   }
-  ],
-  "Jacksonville State": [
-   {
-    "team": "Jacksonville State",
-    "tag": "QB",
-    "qb_status": "new_starter",
-    "text": "Quarterback Caden Creel, the Conference USA offensive player of the year, is out for the New Orleans Bowl after entering the transfer portal; Jack Moran starts, per coach Charles Kelly.",
-    "source": "Yahoo Sports",
-    "url": "https://sports.yahoo.com/college-football/articles/jacksonville-state-football-qb-caden-182004524.html",
-    "date": "2026-12-15"
-   }
-  ],
-  "Toledo": [
-   {
-    "team": "Toledo",
-    "tag": "QB",
-    "qb_status": "uncertain",
-    "text": "Quarterback John Alan Richter (3,153 passing yards) will miss the Cure Bowl and enter the transfer portal; Toledo has not named a starter. Offensive coordinator Cris Reisert is leaving for Georgia Tech.",
-    "source": "Toledo Blade",
-    "url": "https://www.toledoblade.com/sports/ut/2026/12/16/quarterback-richter-miss-bowl-game-enter-transfer-portal/stories/20261216094",
-    "date": "2026-12-16"
-   }
-  ],
-  "Oregon State": [
-   {
-    "team": "Oregon State",
-    "tag": "QB",
-    "qb_status": "uncertain",
-    "text": "Quarterback Braden Atkinson (hand, missed three games) plans to enter the transfer portal, his agent says; whether he plays in the Poinsettia Bowl is unclear. Maalik Murphy is the fallback.",
-    "source": "ESPN",
-    "url": "https://www.espn.com/college-football/story/_/id/50822695/oregon-state-qb-braden-atkinson-plans-enter-college-football-transfer-portal",
-    "date": "2026-12-18"
-   }
-  ],
-  "Miami (OH)": [
-   {
-    "team": "Miami (OH)",
-    "tag": "QB",
-    "qb_status": "settled",
-    "text": "Quarterback David McComb is out for the season; true freshman Drew Bellisari has started the last three games and is expected to lead the offense in the Puerto Rico Bowl.",
-    "source": "Sports Betting Dime bowl tracker",
-    "url": "https://www.sportsbettingdime.com/news/college-football/2026-bowl-opt-out-tracker-players-injuries/",
-    "date": "2026-12-19"
    }
   ],
   "Wyoming": [
@@ -199,16 +71,6 @@
     "date": "2026-12-11"
    }
   ],
-  "Arizona State": [
-   {
-    "team": "Arizona State",
-    "tag": "KEY",
-    "text": "Receiver Omarion Miller is out for the Independence Bowl, and offensive coordinator Marcus Arroyo has left; Sean Brophy was hired.",
-    "source": "Sports Betting Dime bowl tracker",
-    "url": "https://www.sportsbettingdime.com/news/college-football/2026-bowl-opt-out-tracker-players-injuries/",
-    "date": "2026-12-19"
-   }
-  ],
   "UNLV": [
    {
     "team": "UNLV",
@@ -217,6 +79,113 @@
     "source": "Sports Betting Dime bowl tracker",
     "url": "https://www.sportsbettingdime.com/news/college-football/2026-bowl-opt-out-tracker-players-injuries/",
     "date": "2026-12-19"
+   }
+  ],
+  "Illinois": [
+   {
+    "team": "Illinois",
+    "tag": "QB",
+    "text": "Illinois quarterback Katin Houser is out with a hand injury, and backup Michael Clayton II entered the transfer portal.",
+    "source": "Sports Betting Dime bowl tracker",
+    "url": "https://www.sportsbettingdime.com/news/college-football/2026-bowl-opt-out-tracker-players-injuries/",
+    "date": "2026-12-24",
+    "qb_status": "new_starter"
+   }
+  ],
+  "Oklahoma State": [
+   {
+    "team": "Oklahoma State",
+    "tag": "QB",
+    "text": "Oklahoma State quarterback Drew Mestemaker opted out for the NFL Draft; freshman Brodie Vehrs is expected to start.",
+    "source": "Sports Betting Dime bowl tracker",
+    "url": "https://www.sportsbettingdime.com/news/college-football/2026-bowl-opt-out-tracker-players-injuries/",
+    "date": "2026-12-24",
+    "qb_status": "new_starter"
+   }
+  ],
+  "Louisville": [
+   {
+    "team": "Louisville",
+    "tag": "QB",
+    "text": "Louisville starting quarterback Lincoln Kienholz is out with an injury; starting tight end Jaleel Skinner is also out.",
+    "source": "Sports Betting Dime bowl tracker",
+    "url": "https://www.sportsbettingdime.com/news/college-football/2026-bowl-opt-out-tracker-players-injuries/",
+    "date": "2026-12-24",
+    "qb_status": "new_starter"
+   }
+  ],
+  "Central Michigan": [
+   {
+    "team": "Central Michigan",
+    "tag": "QB",
+    "text": "Central Michigan quarterbacks Jadyn Glasser and Daniel Gomez entered the transfer portal and are out.",
+    "source": "Sports Betting Dime bowl tracker",
+    "url": "https://www.sportsbettingdime.com/news/college-football/2026-bowl-opt-out-tracker-players-injuries/",
+    "date": "2026-12-24",
+    "qb_status": "new_starter"
+   }
+  ],
+  "Northwestern": [
+   {
+    "team": "Northwestern",
+    "tag": "QB",
+    "text": "Northwestern quarterback Aidan Chiles returned to practice but has missed four games, and his Pinstripe Bowl status is unresolved; Nicco Marchiol is the backup.",
+    "source": "SI",
+    "url": "https://www.si.com/college/virginia/three-key-storylines-for-virginia-vs-northwestern-01maf6eqwzy5",
+    "date": "2026-12-19",
+    "qb_status": "uncertain"
+   }
+  ],
+  "Clemson": [
+   {
+    "team": "Clemson",
+    "tag": "KEY",
+    "text": "Clemson quarterback Tait Reynolds is out with a knee injury; Trent Pearman started the last two games. Nickelback Corian Gipson is also out.",
+    "source": "Sports Betting Dime bowl tracker",
+    "url": "https://www.sportsbettingdime.com/news/college-football/2026-bowl-opt-out-tracker-players-injuries/",
+    "date": "2026-12-24",
+    "qb_status": "settled"
+   }
+  ],
+  "South Carolina": [
+   {
+    "team": "South Carolina",
+    "tag": "CLUSTER",
+    "text": "South Carolina is without edge rusher Dylan Stewart, cornerback Vicari Swain, linebacker Fred Johnson and tackle Jacarrius Peak, who opted out for the NFL Draft.",
+    "source": "Sports Betting Dime bowl tracker",
+    "url": "https://www.sportsbettingdime.com/news/college-football/2026-bowl-opt-out-tracker-players-injuries/",
+    "date": "2026-12-24"
+   }
+  ],
+  "Penn State": [
+   {
+    "team": "Penn State",
+    "tag": "KEY",
+    "text": "Penn State tight end Andrew Rappleyea opted out for the NFL Draft; other starters are reported out or hurt.",
+    "source": "Sports Betting Dime bowl tracker",
+    "url": "https://www.sportsbettingdime.com/news/college-football/2026-bowl-opt-out-tracker-players-injuries/",
+    "date": "2026-12-24"
+   }
+  ],
+  "Virginia Tech": [
+   {
+    "team": "Virginia Tech",
+    "tag": "KEY",
+    "text": "Virginia Tech defensive tackle Kemari Copeland, who started all 12 games, is out to prepare for the NFL Draft.",
+    "source": "Sports Betting Dime bowl tracker",
+    "url": "https://www.sportsbettingdime.com/news/college-football/2026-bowl-opt-out-tracker-players-injuries/",
+    "date": "2026-12-24"
+   }
+  ],
+  "Houston": [
+   {
+    "team": "Houston",
+    "tag": "QB",
+    "text": "Houston quarterback Conner Weigman has a shoulder injury and his Alamo Bowl status is open.",
+    "source": "Sports Betting Dime bowl tracker",
+    "url": "https://www.sportsbettingdime.com/news/college-football/2026-bowl-opt-out-tracker-players-injuries/",
+    "date": "2026-12-24",
+    "qb_status": "uncertain"
    }
   ]
  }
