@@ -1,6 +1,6 @@
 {
  "sport": "cfb",
- "generated": "2026-12-24T13:20:27-05:00",
+ "generated": "2026-12-24T15:20:38-05:00",
  "teams": {
   "San José State": {
    "checked": "2026-11-26T09:42:42-05:00",
@@ -1038,26 +1038,15 @@
    ]
   },
   "UCLA": {
-   "checked": "2026-12-05T18:45:00-05:00",
+   "checked": "2026-12-24T15:20:38-05:00",
    "watch": [
     {
-     "direction": "too_high",
-     "since": "2026-12-03",
-     "text": "LB Jalen Woods is doubtful and RT Hall Schmidt is out on the first Big Ten report; QB Ty Dieffenbach is not listed.",
-     "source": "247Sports",
-     "url": "https://247sports.com/college/ucla/article/ucla-football-injury-report-jalen-woods-doubtful-for-big-ten-championship-game-293803007/",
-     "date": "2026-12-03"
-    },
-    {
-     "direction": "too_high",
+     "direction": "unclear",
      "since": "2026-11-21",
-     "text": "QB Ty Dieffenbach (hip), the backup since Nico Iamaleava's season-ending knee injury, played hurt in the 45-10 loss to USC on Nov. 28; he is expected to start vs Indiana but may not be 100%.",
-     "source": "AP",
-     "url": "https://www.dailygazette.com/ap/sports/no-10-indiana-and-no-15-ucla-are-relying-on-quarterbacks-fighting-through-late-season/article_f8ac40bd-4ad2-51f4-a8a2-64194bb61681.html",
-     "date": "2026-12-01",
-     "verified_numbers": [
-      "45-10"
-     ]
+     "text": "Quarterback Ty Dieffenbach, who played through a hip injury late in the season, is expected to start the Sun Bowl; we found no new report on his health or on linebacker Jalen Woods.",
+     "source": "SI",
+     "url": "https://www.si.com/college/ucla/bruins-receives-timely-boost-before-upcoming-bowl-game",
+     "date": "2026-12-17"
     }
    ]
   },
@@ -1286,15 +1275,23 @@
    ]
   },
   "SMU": {
-   "checked": "2026-11-26T09:41:56-05:00",
+   "checked": "2026-12-24T15:20:38-05:00",
    "watch": [
     {
      "direction": "too_high",
+     "since": "2026-12-17",
+     "text": "Leading rusher Kendrick Raphael is entering the transfer portal and is not expected to play; five other starters have announced transfers, and a tight end is skipping the game for the draft.",
+     "source": "Roundtable",
+     "url": "https://roundtable.io/sports/ncaa/smu/football/smu-faces-sun-bowl-roster-shakeup-with-kevin-jennings-uncertain",
+     "date": "2026-12-21"
+    },
+    {
+     "direction": "unclear",
      "since": "2026-11-21",
-     "text": "QB Kevin Jennings rolled his ankle in the 2nd quarter of the Nov. 21 loss at Notre Dame and was limited, per Lashlee; no status update found yet for Stanford.",
-     "source": "Yahoo Sports",
-     "url": "https://sports.yahoo.com/articles/defense-powers-no-3-notre-065611575.html",
-     "date": "2026-11-22"
+     "text": "Quarterback Kevin Jennings hurt both ankles against Notre Dame and is back at practice, but coach Rhett Lashlee has not said he will play; backup Ty Hawkins starts if he sits.",
+     "source": "Roundtable",
+     "url": "https://roundtable.io/sports/ncaa/smu/football/smu-faces-sun-bowl-roster-shakeup-with-kevin-jennings-uncertain",
+     "date": "2026-12-21"
     }
    ]
   },
@@ -4318,6 +4315,45 @@
    "swings": {
     "Florida": "Our Florida line is lower than before its last game; the loss of two starters to the portal may be part of it, and the market has not moved much.",
     "Nebraska": "Our Nebraska line is higher than before its last game even after the 31-7 loss at Iowa; no Huskers have opted out, which the market may not weigh."
+   }
+  },
+  "401874396": {
+   "checked": "2026-12-24T15:20:38-05:00",
+   "verdict": "unexplained",
+   "why": "SMU is missing its leading rusher and several starters, which points the other way. We found no news that explains the difference.",
+   "story": "SMU has lost running back Kendrick Raphael to the transfer portal, along with a center, three defensive players and a receiver who announced transfers, and tight end Theo Melin Öhrström is skipping the game. Quarterback Kevin Jennings is back at practice after a two-ankle injury, but coach Rhett Lashlee has not committed to playing him. UCLA's quarterback Ty Dieffenbach is expected to start.",
+   "basis": "reported",
+   "numbers": {
+    "gap_left": 8.8
+   },
+   "sources": [
+    {
+     "source": "Roundtable",
+     "url": "https://roundtable.io/sports/ncaa/smu/football/smu-faces-sun-bowl-roster-shakeup-with-kevin-jennings-uncertain",
+     "date": "2026-12-21"
+    },
+    {
+     "source": "SI",
+     "url": "https://www.si.com/college/ucla/bruins-receives-timely-boost-before-upcoming-bowl-game",
+     "date": "2026-12-17"
+    }
+   ],
+   "reasons": [
+    {
+     "text": "SMU's leading rusher Kendrick Raphael is entering the portal and is not expected to play, which weakens SMU.",
+     "source": "SI",
+     "url": "https://www.si.com/college/ucla/bruins-receives-timely-boost-before-upcoming-bowl-game",
+     "date": "2026-12-17"
+    },
+    {
+     "text": "SMU quarterback Kevin Jennings is practicing after a two-ankle injury, but his bowl status is not confirmed.",
+     "source": "Roundtable",
+     "url": "https://roundtable.io/sports/ncaa/smu/football/smu-faces-sun-bowl-roster-shakeup-with-kevin-jennings-uncertain",
+     "date": "2026-12-21"
+    }
+   ],
+   "swings": {
+    "SMU": "The market rated SMU higher than our line did over its last three games, and its late-season losses pulled our rating down; we found no news that explains the market's move on SMU."
    }
   }
  }
