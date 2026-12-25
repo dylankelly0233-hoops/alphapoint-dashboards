@@ -1,5 +1,5 @@
-Date: 2026-12-25 11:41
+Date: 2026-12-25 16:55
 Status: pushed
-Week 20261225; inputs built 2026-12-25 11:19 ET; full run (thin, no web injury tables available)
-Injury Wire: 2 items (Oklahoma State Burks out, Kansas Stokes questionable); Washington's Avery Howell story is the women's team, excluded
-Research Assistant: 1 team re-checked (UCLA); 0 gap games flagged; UCLA swing logged as nothing found; other notes carried from earlier runs
+Week 20261225; inputs built 2026-12-25 16:20 ET; late check: no CBB games today (Christmas), next tip-offs Dec 28
+Injury Wire: 3 items (Oklahoma State Burks out, Kansas Stokes questionable, Syracuse Doty out for months, added late)
+Research Assistant: no new notes; morning notes carried (no gap games flagged; next games Dec 28-29)
