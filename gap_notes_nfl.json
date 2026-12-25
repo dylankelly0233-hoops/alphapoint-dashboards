@@ -1,6 +1,6 @@
 {
  "sport": "nfl",
- "generated": "2026-12-25T06:21:03-05:00",
+ "generated": "2026-12-25T09:50:00-05:00",
  "teams": {
   "JAX": {
    "checked": "2026-12-24T17:40:31-05:00",
@@ -274,7 +274,7 @@
    "checked": "2026-12-24T17:40:31-05:00"
   },
   "BUF": {
-   "checked": "2026-12-25T06:21:03-05:00",
+   "checked": "2026-12-25T09:50:00-05:00",
    "watch": [
     {
      "direction": "too_high",
@@ -338,7 +338,7 @@
    "watch": []
   },
   "DEN": {
-   "checked": "2026-12-25T06:21:03-05:00",
+   "checked": "2026-12-25T09:50:00-05:00",
    "watch": [
     {
      "direction": "too_high",
@@ -347,6 +347,14 @@
      "source": "NFL.com news roundup",
      "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-thursday-dec-24",
      "date": "2026-12-24"
+    },
+    {
+     "direction": "too_high",
+     "since": "2026-12-24",
+     "text": "Several Broncos defensive linemen, including D.J. Jones, Tyler Onyedim and Malcolm Roach, did not practice with an illness, and no game status is posted yet. That would weaken Denver's defense.",
+     "source": "Broncos injury report",
+     "url": "https://www.denverbroncos.com/team/injury-report/",
+     "date": "2026-12-25"
     }
    ]
   },
@@ -1205,8 +1213,8 @@
    }
   },
   "2026_16_BUF_DEN": {
-   "checked": "2026-12-25T06:21:03-05:00",
-   "story": "Broncos linebacker Alex Singleton (ankle) is out for the rest of the regular season, and linebacker Jonathon Cooper missed Wednesday. Bills pass rusher Greg Rousseau (knee) is questionable and was limited, and defensive linemen Greg Gaines and Landon Jackson are out.",
+   "checked": "2026-12-25T09:50:00-05:00",
+   "story": "Broncos linebacker Alex Singleton (ankle) is out for the rest of the regular season, and linebacker Jonathon Cooper missed Wednesday. Bills pass rusher Greg Rousseau (knee) is questionable and was limited, and defensive linemen Greg Gaines and Landon Jackson are out. Several Broncos defensive linemen also missed practice with an illness, with no game status posted yet.",
    "basis": "reported",
    "sources": [
     {
