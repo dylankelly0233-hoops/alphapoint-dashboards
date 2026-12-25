@@ -1,6 +1,6 @@
 {
  "sport": "nba",
- "generated": "2026-12-25T09:50:00-05:00",
+ "generated": "2026-12-25T12:21:01-05:00",
  "teams": {
   "CLE": {
    "checked": "2026-12-23T17:41:11-05:00",
@@ -142,24 +142,15 @@
    ]
   },
   "LAL": {
-   "checked": "2026-12-23T20:20:45-05:00",
+   "checked": "2026-12-25T12:21:01-05:00",
    "tonight": {
-    "gid": "20261223_DEN_LAL",
-    "text": "Lakers guards Jordan Clarkson, Miles McBride and Landry Shamet and forward Mohamed Diawara are out; Luka Doncic is expected to start.",
-    "source": "RotoWire NBA lineups",
-    "url": "https://www.rotowire.com/basketball/nba-lineups.php",
-    "date": "2026-12-23"
+    "gid": "20261225_PHI_LAL",
+    "text": "Luka Doncic is out with a right quadriceps contusion; Quentin Grimes is available.",
+    "source": "NBA official injury report (12:00 PM ET)",
+    "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-25_12_00PM.pdf",
+    "date": "2026-12-25"
    },
-   "watch": [
-    {
-     "direction": "too_low",
-     "since": "2026-12-21",
-     "text": "Lakers star Luka Doncic missed the Dec. 19 game at Denver and is not on tonight's injury report, so the Lakers are likely stronger than that game suggests.",
-     "source": "RotoWire NBA lineups",
-     "url": "https://www.rotowire.com/basketball/nba-lineups.php",
-     "date": "2026-12-21"
-    }
-   ]
+   "watch": []
   },
   "MIA": {
    "checked": "2026-12-25T09:50:00-05:00",
@@ -330,15 +321,24 @@
    "watch": []
   },
   "PHI": {
-   "checked": "2026-12-23T14:04:09-05:00",
+   "checked": "2026-12-25T12:21:01-05:00",
    "tonight": {
-    "gid": "20261223_HOU_PHI",
-    "text": "76ers Joel Embiid and LeBron James are both out.",
-    "source": "RotoWire NBA lineups",
-    "url": "https://www.rotowire.com/basketball/nba-lineups.php",
-    "date": "2026-12-23"
+    "gid": "20261225_PHI_LAL",
+    "text": "Joel Embiid and Ariel Hukporti are out; LeBron James is probable (back management) and Adem Bona is probable.",
+    "source": "NBA official injury report (12:00 PM ET)",
+    "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-25_12_00PM.pdf",
+    "date": "2026-12-25"
    },
-   "watch": []
+   "watch": [
+    {
+     "direction": "too_high",
+     "since": "2026-12-25",
+     "text": "Joel Embiid is out with a left ankle sprain, so the 76ers are likely weaker than their rating suggests while LeBron James is only probable.",
+     "source": "NBA official injury report (12:00 PM ET)",
+     "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-25_12_00PM.pdf",
+     "date": "2026-12-25"
+    }
+   ]
   },
   "PHX": {
    "checked": "2026-12-23T19:27:00-05:00",
@@ -1482,6 +1482,31 @@
    "checked": "2026-12-23T20:20:45-05:00",
    "story": "Kyrie Irving, P.J. Washington and Dereck Lively are out for Dallas, so the Mavericks play short in Sacramento. Kings forward Keegan Murray is out too.",
    "basis": "reported"
+  },
+  "20261225_PHI_LAL": {
+   "checked": "2026-12-25T12:21:01-05:00",
+   "verdict": "partly",
+   "why": "Lakers star Luka Doncic is out, which helps explain why the market moved to the 76ers, but our number already counts him and Embiid, so most of the gap is still unexplained.",
+   "story": "Doncic is out for the Lakers and Embiid is out for the 76ers; LeBron James is probable for Philadelphia. The line moved about 4.5 points toward the 76ers since Dec. 22. Our number already counts both stars, so about 3 points of the gap remain.",
+   "numbers": {
+    "gap_left": 3.2
+   },
+   "sources": [
+    {
+     "source": "NBA official injury report (12:00 PM ET)",
+     "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-25_12_00PM.pdf",
+     "date": "2026-12-25"
+    }
+   ],
+   "reasons": [
+    {
+     "text": "Doncic (right quadriceps contusion) is out for the Lakers and Embiid (left ankle sprain) is out for the 76ers; LeBron James is probable with back management.",
+     "source": "NBA official injury report (12:00 PM ET)",
+     "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-25_12_00PM.pdf",
+     "date": "2026-12-25"
+    }
+   ],
+   "basis": "official"
   }
  }
 }
