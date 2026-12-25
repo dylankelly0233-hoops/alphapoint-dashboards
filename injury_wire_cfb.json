@@ -1,7 +1,7 @@
 {
  "sport": "cfb",
  "week": 15,
- "generated": "2026-12-24T09:32:19-05:00",
+ "generated": "2026-12-25T09:32:38-05:00",
  "movers": [
   {
    "team": "Illinois",
@@ -31,22 +31,22 @@
    "qb_status": "new_starter"
   },
   {
-   "team": "Central Michigan",
+   "team": "Missouri",
    "tag": "QB",
-   "text": "Central Michigan quarterbacks Jadyn Glasser and Daniel Gomez entered the transfer portal and are out.",
-   "source": "Sports Betting Dime bowl tracker",
-   "url": "https://www.sportsbettingdime.com/news/college-football/2026-bowl-opt-out-tracker-players-injuries/",
-   "date": "2026-12-24",
+   "text": "Missouri quarterback Austin Simmons is skipping the Texas Bowl for the NFL Draft; Matt Zollers starts. Left tackle Cayden Green also opted out.",
+   "source": "Field Level Media",
+   "url": "https://www.newstribune.com/news/2026/dec/09/missouri-qb-zollers-to-start-against-baylor-in-texas-bowl/",
+   "date": "2026-12-09",
    "qb_status": "new_starter"
   },
   {
-   "team": "Northwestern",
+   "team": "Baylor",
    "tag": "QB",
-   "text": "Northwestern quarterback Aidan Chiles returned to practice but has missed four games, and his Pinstripe Bowl status is unresolved; Nicco Marchiol is the backup.",
-   "source": "SI",
-   "url": "https://www.si.com/college/virginia/three-key-storylines-for-virginia-vs-northwestern-01maf6eqwzy5",
-   "date": "2026-12-19",
-   "qb_status": "uncertain"
+   "text": "Baylor quarterback D.J. Lagway is in the transfer portal and is reported out for the Texas Bowl; a backup starts.",
+   "source": "SportsbookReview opt-out tracker",
+   "url": "https://www.sportsbookreview.com/picks/college-football/opt-out-tracker-injuries-transfers-coaching-changes-bowl-games-2026-27/",
+   "date": "2026-12-23",
+   "qb_status": "new_starter"
   }
  ],
  "teams": {
@@ -186,6 +186,28 @@
     "url": "https://www.sportsbettingdime.com/news/college-football/2026-bowl-opt-out-tracker-players-injuries/",
     "date": "2026-12-24",
     "qb_status": "uncertain"
+   }
+  ],
+  "Missouri": [
+   {
+    "team": "Missouri",
+    "tag": "QB",
+    "text": "Missouri quarterback Austin Simmons is skipping the Texas Bowl for the NFL Draft; Matt Zollers starts. Left tackle Cayden Green also opted out.",
+    "source": "Field Level Media",
+    "url": "https://www.newstribune.com/news/2026/dec/09/missouri-qb-zollers-to-start-against-baylor-in-texas-bowl/",
+    "date": "2026-12-09",
+    "qb_status": "new_starter"
+   }
+  ],
+  "Baylor": [
+   {
+    "team": "Baylor",
+    "tag": "QB",
+    "text": "Baylor quarterback D.J. Lagway is in the transfer portal and is reported out for the Texas Bowl; a backup starts.",
+    "source": "SportsbookReview opt-out tracker",
+    "url": "https://www.sportsbookreview.com/picks/college-football/opt-out-tracker-injuries-transfers-coaching-changes-bowl-games-2026-27/",
+    "date": "2026-12-23",
+    "qb_status": "new_starter"
    }
   ]
  }

@@ -1,6 +1,6 @@
 {
  "sport": "cfb",
- "generated": "2026-12-25T00:20:43-05:00",
+ "generated": "2026-12-25T09:32:38-05:00",
  "teams": {
   "San José State": {
    "checked": "2026-11-26T09:42:42-05:00",
@@ -180,7 +180,7 @@
    "watch": []
   },
   "Central Michigan": {
-   "checked": "2026-12-24T09:32:19-05:00",
+   "checked": "2026-12-25T09:32:38-05:00",
    "watch": [
     {
      "direction": "too_high",
@@ -255,7 +255,7 @@
    ]
   },
   "Oregon": {
-   "checked": "2026-12-24T09:32:19-05:00",
+   "checked": "2026-12-25T09:32:38-05:00",
    "watch": [
     {
      "direction": "too_high",
@@ -431,7 +431,7 @@
    ]
   },
   "Illinois": {
-   "checked": "2026-12-24T09:32:19-05:00",
+   "checked": "2026-12-25T09:32:38-05:00",
    "watch": [
     {
      "direction": "too_high",
@@ -465,7 +465,7 @@
    ]
   },
   "James Madison": {
-   "checked": "2026-12-24T09:32:19-05:00",
+   "checked": "2026-12-25T09:32:38-05:00",
    "watch": [
     {
      "direction": "too_high",
@@ -515,7 +515,7 @@
    "watch": []
   },
   "Northwestern": {
-   "checked": "2026-12-24T09:32:19-05:00",
+   "checked": "2026-12-25T09:32:38-05:00",
    "watch": [
     {
      "direction": "too_high",
@@ -603,7 +603,7 @@
    ]
   },
   "Minnesota": {
-   "checked": "2026-12-24T09:32:19-05:00",
+   "checked": "2026-12-25T09:32:38-05:00",
    "watch": [
     {
      "direction": "too_high",
@@ -667,7 +667,7 @@
    ]
   },
   "UCF": {
-   "checked": "2026-12-24T09:32:19-05:00",
+   "checked": "2026-12-25T09:32:38-05:00",
    "watch": [
     {
      "direction": "too_high",
@@ -697,7 +697,7 @@
    ]
   },
   "Virginia": {
-   "checked": "2026-12-24T09:32:19-05:00",
+   "checked": "2026-12-25T09:32:38-05:00",
    "watch": []
   },
   "Tulane": {
@@ -1064,8 +1064,17 @@
    ]
   },
   "Missouri": {
-   "checked": "2026-11-26T09:41:56-05:00",
-   "watch": []
+   "checked": "2026-12-25T09:32:38-05:00",
+   "watch": [
+    {
+     "direction": "too_high",
+     "since": "2026-12-09",
+     "text": "Missouri quarterback Austin Simmons is skipping the bowl for the NFL Draft and left tackle Cayden Green opted out; Matt Zollers starts. Our rating is built on games with both players.",
+     "source": "Field Level Media (Columbia Daily Tribune)",
+     "url": "https://www.newstribune.com/news/2026/dec/09/missouri-qb-zollers-to-start-against-baylor-in-texas-bowl/",
+     "date": "2026-12-09"
+    }
+   ]
   },
   "Oklahoma": {
    "checked": "2026-11-26T09:41:56-05:00",
@@ -1111,7 +1120,7 @@
    "watch": []
   },
   "Arizona": {
-   "checked": "2026-12-24T09:32:19-05:00",
+   "checked": "2026-12-25T09:32:38-05:00",
    "watch": [
     {
      "direction": "too_high",
@@ -1171,7 +1180,7 @@
    ]
   },
   "North Carolina": {
-   "checked": "2026-12-24T09:32:19-05:00",
+   "checked": "2026-12-25T09:32:38-05:00",
    "watch": [
     {
      "direction": "unclear",
@@ -1297,7 +1306,7 @@
    ]
   },
   "Duke": {
-   "checked": "2026-12-24T09:32:19-05:00",
+   "checked": "2026-12-25T09:32:38-05:00",
    "watch": [
     {
      "direction": "too_high",
@@ -1363,7 +1372,7 @@
    ]
   },
   "Pittsburgh": {
-   "checked": "2026-12-24T09:32:19-05:00",
+   "checked": "2026-12-25T09:32:38-05:00",
    "watch": [
     {
      "direction": "too_high",
@@ -1387,7 +1396,7 @@
    ]
   },
   "Houston": {
-   "checked": "2026-12-24T09:32:19-05:00",
+   "checked": "2026-12-25T09:32:38-05:00",
    "watch": [
     {
      "direction": "unclear",
@@ -1408,15 +1417,23 @@
    ]
   },
   "Baylor": {
-   "checked": "2026-11-26T09:41:56-05:00",
+   "checked": "2026-12-25T09:32:38-05:00",
    "watch": [
+    {
+     "direction": "too_high",
+     "since": "2026-12-18",
+     "text": "Baylor quarterback D.J. Lagway is in the transfer portal and reported out for the bowl; offensive coordinator Jake Spavital left for Arkansas. Our rating counts games with both.",
+     "source": "SportsbookReview opt-out tracker",
+     "url": "https://www.sportsbookreview.com/picks/college-football/opt-out-tracker-injuries-transfers-coaching-changes-bowl-games-2026-27/",
+     "date": "2026-12-23"
+    },
     {
      "direction": "unclear",
      "since": "2026-10-25",
-     "text": "Baylor fired Dave Aranda after the Oct. 24 loss at Kansas; interim coach Joe Klanderman is 2-2.",
-     "source": "Yahoo Sports",
-     "url": "https://sports.yahoo.com/articles/baylor-fires-dave-aranda-kansas-190105334.html",
-     "date": "2026-10-25"
+     "text": "Baylor fired Dave Aranda after the Oct. 24 loss at Kansas; interim coach Joe Klanderman leads the bowl and Jeff Traylor was hired from UTSA.",
+     "source": "CBS Sports",
+     "url": "https://cbssports.com/college-football/news/baylor-hires-jeff-traylor-utsa-coaching-carousel",
+     "date": "2026-12-06"
     }
    ],
    "verified_numbers": [
@@ -1498,7 +1515,7 @@
    "watch": []
   },
   "Marshall": {
-   "checked": "2026-12-24T09:32:19-05:00",
+   "checked": "2026-12-25T09:32:38-05:00",
    "watch": []
   },
   "Rice": {
@@ -3822,7 +3839,7 @@
    ]
   },
   "401874417": {
-   "checked": "2026-12-24T09:32:19-05:00",
+   "checked": "2026-12-25T09:32:38-05:00",
    "verdict": "partly",
    "basis": "reported",
    "why": "Northwestern quarterback Aidan Chiles is banged up and may miss the bowl, and the team lost its offensive coordinator. No Virginia news was found.",
@@ -3864,7 +3881,7 @@
    }
   },
   "401874418": {
-   "checked": "2026-12-24T09:32:19-05:00",
+   "checked": "2026-12-25T09:32:38-05:00",
    "verdict": "partly",
    "basis": "reported",
    "why": "Pitt will be without five players who are skipping the bowl, which helps explain why the market likes James Madison more than we do. Part of the difference is still unexplained.",
@@ -3912,7 +3929,7 @@
    }
   },
   "401874419": {
-   "checked": "2026-12-24T09:32:19-05:00",
+   "checked": "2026-12-25T09:32:38-05:00",
    "verdict": "partly",
    "why": "Illinois quarterback Katin Houser is out, plus two starting defensive backs and two receivers, which hurts Illinois. Part of the difference is still unexplained.",
    "story": "Illinois quarterback Katin Houser is out with a hand injury, so freshman Dane Eisenmenger or sophomore Carson Boyd will play, which hurts Illinois. Defensive backs Matthew Bailey and Xavier Scott are sitting out, and receivers Hudson Clement and Collin Dixon are also gone. North Carolina lists no opt-outs, but its quarterback, Billy Edwards Jr. or Travis Burgess, is not settled.",
@@ -3959,7 +3976,7 @@
    }
   },
   "401874420": {
-   "checked": "2026-12-24T09:32:19-05:00",
+   "checked": "2026-12-25T09:32:38-05:00",
    "verdict": "explained",
    "basis": "reported",
    "why": "Central Michigan's starting quarterback Jadyn Glasser is in the transfer portal, so first-time starter Marcus Beamon plays for the Chippewas.",
@@ -3991,7 +4008,7 @@
    }
   },
   "401874422": {
-   "checked": "2026-12-24T09:32:19-05:00",
+   "checked": "2026-12-25T09:32:38-05:00",
    "verdict": "partly",
    "why": "UCF is missing its top cornerback and a starting end, and Minnesota's starting quarterback has left. Part of the difference is still unexplained.",
    "story": "UCF cornerback Antione Jackson and defensive end Isaiah Nixon are out, and quarterback Alonza Barnett III is a possible opt-out, which hurts UCF. Minnesota quarterback Drake Lindsey is in the transfer portal and will not play, so a backup starts. That hurts Minnesota.",
@@ -4034,7 +4051,7 @@
    }
   },
   "401915453": {
-   "checked": "2026-12-25T00:20:43-05:00",
+   "checked": "2026-12-25T09:32:38-05:00",
    "verdict": "partly",
    "basis": "reported",
    "why": "Arizona is missing three starting skill players to the portal or other reasons, which likely explains part of why the market rates the Wildcats lower. Part of the difference is still unexplained.",
@@ -4149,7 +4166,7 @@
    }
   },
   "401874426": {
-   "checked": "2026-12-24T09:32:19-05:00",
+   "checked": "2026-12-25T09:32:38-05:00",
    "story": "Oregon has played without quarterback Dante Moore since a September concussion, and Dylan Raiola has started since, so the Ducks' ratings already reflect that. Houston quarterback Conner Weigman has a shoulder injury, and his status for the Alamo Bowl is open.",
    "basis": "reported",
    "sources": [
@@ -4364,6 +4381,46 @@
    "checked": "2026-12-24T17:22:42-05:00",
    "swings": {
     "USC": "USC's gap moved a lot since its last game. Left tackle Elijah Paige is opting out and two defensive starters are in the transfer portal, so we have likely been too high on the Trojans (SportsbookReview tracker, Dec. 23)."
+   }
+  },
+  "401874431": {
+   "checked": "2026-12-25T09:32:38-05:00",
+   "verdict": "unexplained",
+   "basis": "reported",
+   "why": "Both starting quarterbacks are gone: Missouri's Austin Simmons is skipping the bowl and Baylor's D.J. Lagway is entering the transfer portal. The news points both ways.",
+   "story": "Missouri quarterback Austin Simmons is skipping the bowl for the NFL Draft, so Matt Zollers starts, and left tackle Cayden Green has also opted out. Baylor quarterback D.J. Lagway is entering the transfer portal and is reported out, and Baylor is still led by interim coach Joe Klanderman after Dave Aranda's firing in October.",
+   "numbers": {
+    "gap_left": 1.4
+   },
+   "sources": [
+    {
+     "source": "SportsbookReview opt-out tracker",
+     "url": "https://www.sportsbookreview.com/picks/college-football/opt-out-tracker-injuries-transfers-coaching-changes-bowl-games-2026-27/",
+     "date": "2026-12-23"
+    },
+    {
+     "source": "Field Level Media (Columbia Daily Tribune)",
+     "url": "https://www.newstribune.com/news/2026/dec/09/missouri-qb-zollers-to-start-against-baylor-in-texas-bowl/",
+     "date": "2026-12-09"
+    }
+   ],
+   "reasons": [
+    {
+     "text": "Missouri quarterback Austin Simmons and left tackle Cayden Green opted out for the NFL Draft; Matt Zollers starts at quarterback.",
+     "source": "Field Level Media (Columbia Daily Tribune)",
+     "url": "https://www.newstribune.com/news/2026/dec/09/missouri-qb-zollers-to-start-against-baylor-in-texas-bowl/",
+     "date": "2026-12-09"
+    },
+    {
+     "text": "Baylor quarterback D.J. Lagway is listed in the transfer portal and is reported out for the bowl; offensive coordinator Jake Spavital left for Arkansas.",
+     "source": "SportsbookReview opt-out tracker",
+     "url": "https://www.sportsbookreview.com/picks/college-football/opt-out-tracker-injuries-transfers-coaching-changes-bowl-games-2026-27/",
+     "date": "2026-12-23"
+    }
+   ],
+   "returning": [],
+   "total": {
+    "why": "Both teams start backup quarterbacks, and Missouri also lost its left tackle, so our total is built on games with better offenses. That likely points to less scoring than we project."
    }
   }
  }
