@@ -1,6 +1,6 @@
 {
  "sport": "nba",
- "generated": "2026-12-25T12:21:01-05:00",
+ "generated": "2026-12-25T15:21:09-05:00",
  "teams": {
   "CLE": {
    "checked": "2026-12-23T17:41:11-05:00",
@@ -78,15 +78,24 @@
    ]
   },
   "MIN": {
-   "checked": "2026-12-23T18:30:00-05:00",
+   "checked": "2026-12-25T15:21:09-05:00",
    "tonight": {
-    "gid": "20261223_MIN_MIL",
-    "text": "Timberwolves Anthony Edwards, Terrence Shannon and Joan Beringer are out; Bones Hyland is questionable.",
-    "source": "RotoWire NBA lineups",
-    "url": "https://www.rotowire.com/basketball/nba-lineups.php",
-    "date": "2026-12-23"
+    "gid": "20261225_OKC_MIN",
+    "text": "Timberwolves Anthony Edwards, Jonathan Kuminga, Bones Hyland, Terrence Shannon and Joan Beringer are out; Donte DiVincenzo is questionable.",
+    "source": "NBA official injury report (3:00 PM ET)",
+    "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-25_03_00PM.pdf",
+    "date": "2026-12-25"
    },
-   "watch": []
+   "watch": [
+    {
+     "direction": "too_high",
+     "since": "2026-12-25",
+     "text": "Jonathan Kuminga (foot/heel) is out and Anthony Edwards remains out, so the Timberwolves are likely weaker than their rating suggests.",
+     "source": "NBA official injury report (3:00 PM ET)",
+     "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-25_03_00PM.pdf",
+     "date": "2026-12-25"
+    }
+   ]
   },
   "LAC": {
    "checked": "2026-12-23T21:20:32-05:00",
@@ -100,24 +109,24 @@
    "watch": []
   },
   "OKC": {
-   "checked": "2026-12-23T18:30:00-05:00",
+   "checked": "2026-12-25T15:21:09-05:00",
    "tonight": {
-    "gid": "20261223_OKC_NO",
-    "text": "Thunder stars Chet Holmgren and Jalen Williams are out, along with Cason Wallace, Thomas Sorber, Alex Caruso and Jaylin Williams.",
-    "source": "RotoWire NBA lineups",
-    "url": "https://www.rotowire.com/basketball/nba-lineups.php",
-    "date": "2026-12-23"
+    "gid": "20261225_OKC_MIN",
+    "text": "Thunder stars Chet Holmgren and Jalen Williams are out, along with Ajay Mitchell (torn ACL and MCL), Cason Wallace, Thomas Sorber and Jaylin Williams.",
+    "source": "NBA official injury report (3:00 PM ET)",
+    "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-25_03_00PM.pdf",
+    "date": "2026-12-25"
    },
    "watch": []
   },
   "DEN": {
-   "checked": "2026-12-23T20:20:45-05:00",
+   "checked": "2026-12-25T15:21:09-05:00",
    "tonight": {
-    "gid": "20261223_DEN_LAL",
-    "text": "Nuggets forward Trevon Brazile is out; Nikola Jokic and Jamal Murray are expected to start.",
-    "source": "RotoWire NBA lineups",
-    "url": "https://www.rotowire.com/basketball/nba-lineups.php",
-    "date": "2026-12-23"
+    "gid": "20261225_DEN_GS",
+    "text": "Nuggets Trevon Brazile, DeMar DeRozan (personal reasons) and Spencer Jones are out.",
+    "source": "NBA official injury report (3:00 PM ET)",
+    "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-25_03_00PM.pdf",
+    "date": "2026-12-25"
    },
    "watch": []
   },
@@ -142,12 +151,12 @@
    ]
   },
   "LAL": {
-   "checked": "2026-12-25T12:21:01-05:00",
+   "checked": "2026-12-25T15:21:09-05:00",
    "tonight": {
     "gid": "20261225_PHI_LAL",
     "text": "Luka Doncic is out with a right quadriceps contusion; Quentin Grimes is available.",
-    "source": "NBA official injury report (12:00 PM ET)",
-    "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-25_12_00PM.pdf",
+    "source": "NBA official injury report (3:00 PM ET)",
+    "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-25_03_00PM.pdf",
     "date": "2026-12-25"
    },
    "watch": []
@@ -219,13 +228,13 @@
    "watch": []
   },
   "GS": {
-   "checked": "2026-12-23T21:20:32-05:00",
+   "checked": "2026-12-25T15:21:09-05:00",
    "tonight": {
-    "gid": "20261223_GS_LAC",
-    "text": "Warriors Jimmy Butler, Kristaps Porzingis, Moses Moody and De'Anthony Melton are out; Stephen Curry and Draymond Green are questionable.",
-    "source": "RotoWire NBA lineups",
-    "url": "https://www.rotowire.com/basketball/nba-lineups.php",
-    "date": "2026-12-23"
+    "gid": "20261225_DEN_GS",
+    "text": "Warriors Jimmy Butler, De'Anthony Melton and Moses Moody are out and Kristaps Porzingis is not with the team; Stephen Curry is questionable and Draymond Green is probable.",
+    "source": "NBA official injury report (3:00 PM ET)",
+    "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-25_03_00PM.pdf",
+    "date": "2026-12-25"
    },
    "watch": []
   },
@@ -321,12 +330,12 @@
    "watch": []
   },
   "PHI": {
-   "checked": "2026-12-25T12:21:01-05:00",
+   "checked": "2026-12-25T15:21:09-05:00",
    "tonight": {
     "gid": "20261225_PHI_LAL",
     "text": "Joel Embiid and Ariel Hukporti are out; LeBron James is probable (back management) and Adem Bona is probable.",
-    "source": "NBA official injury report (12:00 PM ET)",
-    "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-25_12_00PM.pdf",
+    "source": "NBA official injury report (3:00 PM ET)",
+    "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-25_03_00PM.pdf",
     "date": "2026-12-25"
    },
    "watch": [
@@ -334,8 +343,8 @@
      "direction": "too_high",
      "since": "2026-12-25",
      "text": "Joel Embiid is out with a left ankle sprain, so the 76ers are likely weaker than their rating suggests while LeBron James is only probable.",
-     "source": "NBA official injury report (12:00 PM ET)",
-     "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-25_12_00PM.pdf",
+     "source": "NBA official injury report (3:00 PM ET)",
+     "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-25_03_00PM.pdf",
      "date": "2026-12-25"
     }
    ]
@@ -1484,25 +1493,53 @@
    "basis": "reported"
   },
   "20261225_PHI_LAL": {
-   "checked": "2026-12-25T12:21:01-05:00",
+   "checked": "2026-12-25T15:21:09-05:00",
    "verdict": "partly",
    "why": "Lakers star Luka Doncic is out, which helps explain why the market moved to the 76ers, but our number already counts him and Embiid, so most of the gap is still unexplained.",
-   "story": "Doncic is out for the Lakers and Embiid is out for the 76ers; LeBron James is probable for Philadelphia. The line moved about 4.5 points toward the 76ers since Dec. 22. Our number already counts both stars, so about 3 points of the gap remain.",
+   "story": "Doncic is out for the Lakers and Embiid is out for the 76ers; LeBron James is probable for Philadelphia. Our number already counts both stars, and the official 3 PM report changed nothing.",
    "numbers": {
     "gap_left": 3.2
    },
    "sources": [
     {
-     "source": "NBA official injury report (12:00 PM ET)",
-     "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-25_12_00PM.pdf",
+     "source": "NBA official injury report (3:00 PM ET)",
+     "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-25_03_00PM.pdf",
      "date": "2026-12-25"
     }
    ],
    "reasons": [
     {
-     "text": "Doncic (right quadriceps contusion) is out for the Lakers and Embiid (left ankle sprain) is out for the 76ers; LeBron James is probable with back management.",
-     "source": "NBA official injury report (12:00 PM ET)",
-     "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-25_12_00PM.pdf",
+     "text": "Doncic (right quadriceps contusion) and Embiid (left ankle sprain) are out; LeBron James is probable with back management, per the 3 PM report.",
+     "source": "NBA official injury report (3:00 PM ET)",
+     "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-25_03_00PM.pdf",
+     "date": "2026-12-25"
+    }
+   ],
+   "basis": "official"
+  },
+  "20261225_OKC_MIN": {
+   "checked": "2026-12-25T15:21:09-05:00",
+   "verdict": "unexplained",
+   "why": "Both teams are badly short-handed: Oklahoma City is without Holmgren, Jalen Williams and Mitchell, and Minnesota is without Edwards and Kuminga. Nothing found explains why the market rates Minnesota so much higher than we do.",
+   "story": "The Thunder have missed Holmgren, Jalen Williams and Ajay Mitchell for several games, so their rating already reflects that. Minnesota is without Anthony Edwards (knee, mid-to-late January return) and now Jonathan Kuminga (foot/heel). The official 3 PM report shows no new Thunder absences. Most of the gap is unexplained.",
+   "numbers": {
+    "injury_pts": {
+     "Timberwolves": 0.4
+    },
+    "gap_left": 3.0
+   },
+   "sources": [
+    {
+     "source": "NBA official injury report (3:00 PM ET)",
+     "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-25_03_00PM.pdf",
+     "date": "2026-12-25"
+    }
+   ],
+   "reasons": [
+    {
+     "text": "Edwards, Kuminga, Hyland, Shannon and Beringer are out for Minnesota; Holmgren, Jalen Williams, Mitchell, Wallace and Sorber are out for Oklahoma City.",
+     "source": "NBA official injury report (3:00 PM ET)",
+     "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-25_03_00PM.pdf",
      "date": "2026-12-25"
     }
    ],
