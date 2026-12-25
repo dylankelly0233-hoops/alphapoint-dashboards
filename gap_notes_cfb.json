@@ -1,6 +1,6 @@
 {
  "sport": "cfb",
- "generated": "2026-12-25T12:21:01-05:00",
+ "generated": "2026-12-25T17:25:00-05:00",
  "teams": {
   "San José State": {
    "checked": "2026-11-26T09:42:42-05:00",
@@ -390,7 +390,7 @@
    ]
   },
   "Georgia": {
-   "checked": "2026-12-22T18:18:28-05:00",
+   "checked": "2026-12-25T17:25:00-05:00",
    "watch": [
     {
      "direction": "too_high",
@@ -1547,7 +1547,7 @@
    ]
   },
   "BYU": {
-   "checked": "2026-12-18T18:23:08-05:00",
+   "checked": "2026-12-25T17:25:00-05:00",
    "watch": [
     {
      "direction": "too_low",
@@ -4403,6 +4403,38 @@
    "returning": [],
    "total": {
     "why": "Both teams start backup quarterbacks, and Missouri also lost its left tackle, so our total is built on games with better offenses. That likely points to less scoring than we project."
+   }
+  },
+  "401874342": {
+   "checked": "2026-12-25T17:25:00-05:00",
+   "verdict": "unexplained",
+   "why": "Georgia running back Nate Frazier is still a question mark, but we found no news that explains the difference.",
+   "story": "Georgia running back Nate Frazier has an ankle injury and has not carried the ball since the Georgia Tech game. Coach Kirby Smart would not say whether he plays. BYU has no new injury or opt-out news.",
+   "basis": "reported",
+   "update": {
+    "text": "Kirby Smart declined to say whether Nate Frazier plays on Jan. 1.",
+    "at": "2026-12-25T17:25:00-05:00"
+   },
+   "numbers": {
+    "gap_left": 3.0
+   },
+   "sources": [
+    {
+     "source": "Heavy",
+     "url": "https://heavy.com/sports/college-football/georgia-bulldogs/kirby-smart-shares-vague-nate-frazier-update-before-byu-game-in-cfp/",
+     "date": "2026-12-22"
+    }
+   ],
+   "reasons": [
+    {
+     "text": "Georgia running back Nate Frazier (ankle) has not carried the ball since the Georgia Tech game; Kirby Smart said Dec. 22 his ankle keeps progressing but gave no status.",
+     "source": "Heavy",
+     "url": "https://heavy.com/sports/college-football/georgia-bulldogs/kirby-smart-shares-vague-nate-frazier-update-before-byu-game-in-cfp/",
+     "date": "2026-12-22"
+    }
+   ],
+   "total": {
+    "why": "No news changes the picture."
    }
   }
  }
