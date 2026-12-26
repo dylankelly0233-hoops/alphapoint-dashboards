@@ -1,6 +1,6 @@
 {
  "sport": "nhl",
- "generated": "2026-12-22T19:57:25-05:00",
+ "generated": "2026-12-26T13:20:25-05:00",
  "teams": {
   "NSH": {
    "checked": "2026-12-22T15:22:26-05:00",
@@ -210,23 +210,18 @@
    }
   },
   "TB": {
-   "checked": "2026-12-22T15:22:26-05:00",
+   "checked": "2026-12-26T13:20:25-05:00",
    "tonight": {
-    "gid": "20261222_STL_TB",
-    "text": "Andrei Vasilevskiy is confirmed in goal. Lightning forwards Yanni Gourde, Brandon Hagel, Pontus Holmberg and Conor Geekie and defenseman Emil Lilleberg are out.",
+    "gid": "20261226_TB_FLA",
+    "text": "Andrei Vasilevskiy is the usual starter; his start is not confirmed yet.",
     "source": "Daily Faceoff starting goalies",
     "url": "https://www.dailyfaceoff.com/starting-goalies",
-    "date": "2026-12-22"
+    "date": "2026-12-26"
    },
    "watch": [],
    "goalie": "Andrei Vasilevskiy",
-   "goalie_status": "confirmed",
-   "injuries": "Lightning forwards Yanni Gourde, Brandon Hagel, Pontus Holmberg and Conor Geekie and defenseman Emil Lilleberg are out.",
-   "injuries_source": {
-    "source": "CBS Sports",
-    "url": "https://www.cbssports.com/nhl/injuries/",
-    "date": "2026-12-19"
-   }
+   "goalie_status": "expected",
+   "injuries": "Yanni Gourde is day-to-day. None other reported out."
   },
   "NJ": {
    "checked": "2026-12-22T15:22:26-05:00",
@@ -337,18 +332,18 @@
    "injuries": "Flames defensemen Zayne Parekh and Kevin Bahl and forward Brennan Othmann are out; Bahl is out for the season."
   },
   "FLA": {
-   "checked": "2026-12-21T17:20:53-05:00",
+   "checked": "2026-12-26T13:20:25-05:00",
    "tonight": {
-    "gid": "20261221_STL_FLA",
-    "text": "Goalie Jacob Markstrom is confirmed in goal.",
+    "gid": "20261226_TB_FLA",
+    "text": "Jacob Markstrom is confirmed in goal. No new absences reported.",
     "source": "Daily Faceoff starting goalies",
     "url": "https://www.dailyfaceoff.com/starting-goalies",
-    "date": "2026-12-21"
+    "date": "2026-12-26"
    },
    "watch": [],
    "goalie": "Jacob Markstrom",
    "goalie_status": "confirmed",
-   "injuries": "Jonah Gadjovich is out."
+   "injuries": "None reported."
   },
   "MIN": {
    "checked": "2026-12-22T15:22:26-05:00",
