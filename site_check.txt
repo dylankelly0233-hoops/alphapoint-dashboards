@@ -1,0 +1,14 @@
+SITE CHECK 2026-12-26T15:19
+  NFL  PASS  32 cards (28 upcoming), updated 0.0 h ago
+       info  16 of 28 priced games have no Pinnacle line yet
+  CFB  PASS  45 cards (24 upcoming), updated 0.0 h ago
+  CBB  PASS  118 cards (118 upcoming), updated 0.0 h ago
+       info  114 of 118 upcoming games have no market posted yet
+       info  4 of 4 priced games have no Pinnacle line yet
+  NBA  PASS  24 cards (24 upcoming), updated 0.0 h ago
+  NHL  PASS  18 cards (18 upcoming), updated 0.0 h ago
+  HOME PASS
+  BUILD LOG: 2 source warnings
+       ! Pinnacle missing from a whole fetch in 1 sport(s) (source change? cards lose the Sharp market row and the Research Assistant loses line moves): Sharp market (
+       ! api.clubelo.com: HTTPConnectionPool(host='api.clubelo.com', port=80): Max retries exceeded with url: /2026-12-26 (Caused by ConnectTimeoutError(<HTTPConnectio
+RESULT: OK

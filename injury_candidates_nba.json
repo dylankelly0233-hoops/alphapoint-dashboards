@@ -1,0 +1,529 @@
+{
+ "sport": "nba",
+ "week": 20261226,
+ "collected": "2026-12-26T20:18+00:00",
+ "games": [
+  [
+   "POR",
+   "WSH"
+  ],
+  [
+   "CHA",
+   "ATL"
+  ],
+  [
+   "IND",
+   "UTAH"
+  ],
+  [
+   "NO",
+   "BKN"
+  ],
+  [
+   "TOR",
+   "ORL"
+  ],
+  [
+   "DET",
+   "CHI"
+  ],
+  [
+   "PHX",
+   "DAL"
+  ],
+  [
+   "MEM",
+   "LAC"
+  ],
+  [
+   "OKC",
+   "HOU"
+  ],
+  [
+   "WSH",
+   "CLE"
+  ],
+  [
+   "CHA",
+   "MIA"
+  ],
+  [
+   "BKN",
+   "NY"
+  ],
+  [
+   "MIL",
+   "ORL"
+  ],
+  [
+   "UTAH",
+   "SAC"
+  ],
+  [
+   "POR",
+   "DET"
+  ],
+  [
+   "ATL",
+   "SA"
+  ],
+  [
+   "IND",
+   "DEN"
+  ],
+  [
+   "MIN",
+   "GS"
+  ],
+  [
+   "PHI",
+   "LAC"
+  ],
+  [
+   "MEM",
+   "LAL"
+  ],
+  [
+   "NO",
+   "TOR"
+  ],
+  [
+   "CLE",
+   "BOS"
+  ],
+  [
+   "GS",
+   "PHX"
+  ],
+  [
+   "MIN",
+   "DEN"
+  ]
+ ],
+ "teams": {
+  "ATL": {
+   "name": "Atlanta Hawks",
+   "items": [
+    {
+     "team": "ATL",
+     "tag": "KEY",
+     "text": "Jalen Johnson (F, 33 min/game) out — Injury/Illness - Left Ankle Sprain (2026-12-26, CHA@ATL). Prior reporting (2026-12-14): Johnson will be re-evaluated in approximately 10-14 days due to a sprained left ankle, Kevin Chouinard of the Hawks' official site…",
+     "source": "balldontlie",
+     "url": "https://www.nba.com/players/injury-report",
+     "date": ""
+    },
+    {
+     "team": "ATL",
+     "tag": "CLUSTER",
+     "text": "2 rotation players out: CJ McCollum (26 min), Aaron Wiggins (25 min)",
+     "source": "balldontlie",
+     "url": "https://www.nba.com/players/injury-report",
+     "date": ""
+    }
+   ]
+  },
+  "BKN": {
+   "name": "Brooklyn Nets",
+   "items": []
+  },
+  "BOS": {
+   "name": "Boston Celtics",
+   "items": []
+  },
+  "CHA": {
+   "name": "Charlotte Hornets",
+   "items": [
+    {
+     "team": "CHA",
+     "tag": "KEY",
+     "text": "Moussa Diabate (F, 29 min/game) out — Injury/Illness - Concussion-Like Symptoms (2026-12-26, CHA@ATL). Prior reporting (2026-12-25): Diabate (concussion) has been ruled out for Saturday's game against the Hawks. Diabate will miss at least the first half of…",
+     "source": "balldontlie",
+     "url": "https://www.nba.com/players/injury-report",
+     "date": ""
+    },
+    {
+     "team": "CHA",
+     "tag": "CLUSTER",
+     "text": "2 rotation players out: Grayson Allen (28 min), Coby White (25 min)",
+     "source": "balldontlie",
+     "url": "https://www.nba.com/players/injury-report",
+     "date": ""
+    }
+   ]
+  },
+  "CHI": {
+   "name": "Chicago Bulls",
+   "items": [
+    {
+     "team": "CHI",
+     "tag": "KEY",
+     "text": "Caleb Wilson (F, 30 min/game) probable — Injury/Illness - Right Metacarpal Fracture (2026-12-26, DET@CHI). Prior reporting (2026-12-26): Wilson (hand) has been upgraded to probable for Saturday's game against the Pistons. Wilson hasn't played since suffering…",
+     "source": "balldontlie",
+     "url": "https://www.nba.com/players/injury-report",
+     "date": ""
+    }
+   ]
+  },
+  "CLE": {
+   "name": "Cleveland Cavaliers",
+   "items": []
+  },
+  "DAL": {
+   "name": "Dallas Mavericks",
+   "items": [
+    {
+     "team": "DAL",
+     "tag": "KEY",
+     "text": "Kyrie Irving (G, 30 min/game) out — Injury/Illness - Left Knee Injury Management (2026-12-26, PHX@DAL). Prior reporting (2026-12-25): Irving (knee) has been ruled out for Saturday's game against the Suns. Irving will miss a fifth consecutive game with a…",
+     "source": "balldontlie",
+     "url": "https://www.nba.com/players/injury-report",
+     "date": ""
+    },
+    {
+     "team": "DAL",
+     "tag": "KEY",
+     "text": "P.J. Washington (F, 30 min/game) out — Injury/Illness - Left Fourth Finger Sprain (2026-12-26, PHX@DAL). Prior reporting (2026-12-16): Washington (finger) will miss at least one week, Mike Curtis of The Dallas Morning News reports. After being diagnosed…",
+     "source": "balldontlie",
+     "url": "https://www.nba.com/players/injury-report",
+     "date": ""
+    }
+   ]
+  },
+  "DEN": {
+   "name": "Denver Nuggets",
+   "items": [
+    {
+     "team": "DEN",
+     "tag": "KEY",
+     "text": "Rui Hachimura (F, 28 min/game) day-to-day — Hachimura (illness) has been ruled out for Friday's game against the Warriors. Hachimura popped up on Friday's injury report due to an illness, which is severe enough for him to not play against Golden State.…",
+     "source": "balldontlie",
+     "url": "https://www.nba.com/players/injury-report",
+     "date": ""
+    }
+   ]
+  },
+  "DET": {
+   "name": "Detroit Pistons",
+   "items": [
+    {
+     "team": "DET",
+     "tag": "KEY",
+     "text": "Cade Cunningham (G-F, 34 min/game) out — Injury/Illness - Right Knee Tendinopathy (2026-12-26, DET@CHI). Prior reporting (2026-12-10): Cunningham (knee) will miss at least two more weeks, per Shams Charania of ESPN. Cunningham has already piled up seven…",
+     "source": "balldontlie",
+     "url": "https://www.nba.com/players/injury-report",
+     "date": ""
+    }
+   ]
+  },
+  "GS": {
+   "name": "Golden State Warriors",
+   "items": []
+  },
+  "HOU": {
+   "name": "Houston Rockets",
+   "items": [
+    {
+     "team": "HOU",
+     "tag": "KEY",
+     "text": "Jabari Smith Jr. (F, 31 min/game) day-to-day — Head coach Ime Udoka said Saturday that Smith (ankle) was a full participant in practice and will likely be listed as probable for Sunday's game against the Thunder, Ben DuBose of USA Today reports. Smith is…",
+     "source": "balldontlie",
+     "url": "https://www.nba.com/players/injury-report",
+     "date": ""
+    }
+   ]
+  },
+  "IND": {
+   "name": "Indiana Pacers",
+   "items": [
+    {
+     "team": "IND",
+     "tag": "CLUSTER",
+     "text": "2 rotation players out: Tyrese Haliburton (26 min), Quenton Jackson (21 min)",
+     "source": "balldontlie",
+     "url": "https://www.nba.com/players/injury-report",
+     "date": ""
+    }
+   ]
+  },
+  "LAC": {
+   "name": "LA Clippers",
+   "items": [
+    {
+     "team": "LAC",
+     "tag": "KEY",
+     "text": "Darius Garland (G, 31 min/game) out — Injury/Illness - Left Ankle Sprain (2026-12-26, MEM@LAC). Prior reporting (2026-12-26): Garland (ankle) is listed as out for Saturday's game versus Memphis. Garland tweaked his ankle in Wednesday's 114-109 victory over…",
+     "source": "balldontlie",
+     "url": "https://www.nba.com/players/injury-report",
+     "date": ""
+    }
+   ]
+  },
+  "LAL": {
+   "name": "Los Angeles Lakers",
+   "items": [
+    {
+     "team": "LAL",
+     "tag": "KEY",
+     "text": "Luka Doncic (F-G, 35 min/game) day-to-day — Doncic (quadriceps) has been ruled out for Friday's game against the 76ers. Doncic suffered a right quadriceps contusion in Wednesday's loss to the Nuggets and will be held out of action Christmas Day. In the star…",
+     "source": "balldontlie",
+     "url": "https://www.nba.com/players/injury-report",
+     "date": ""
+    }
+   ]
+  },
+  "MEM": {
+   "name": "Memphis Grizzlies",
+   "items": [
+    {
+     "team": "MEM",
+     "tag": "KEY",
+     "text": "Ty Jerome (G, 29 min/game) out — Injury/Illness - Right Hamstring Strain (2026-12-26, MEM@LAC). Prior reporting (2026-12-10): Jerome will miss at least three weeks due to a moderate right hamstring strain, NBA reporter Marc Stein reports. The upstart…",
+     "source": "balldontlie",
+     "url": "https://www.nba.com/players/injury-report",
+     "date": ""
+    }
+   ]
+  },
+  "MIA": {
+   "name": "Miami Heat",
+   "items": []
+  },
+  "MIL": {
+   "name": "Milwaukee Bucks",
+   "items": [
+    {
+     "team": "MIL",
+     "tag": "KEY",
+     "text": "Tyler Herro (G, 31 min/game) out — Herro (lumbar spine spasm) is out for Wednesday's game against the Timberwolves. The lowly Bucks are without the star guard for a fourth consecutive contest Wednesday. Herro's continued absence should keep rookie…",
+     "source": "balldontlie",
+     "url": "https://www.nba.com/players/injury-report",
+     "date": ""
+    },
+    {
+     "team": "MIL",
+     "tag": "CLUSTER",
+     "text": "2 rotation players out: Jaime Jaquez Jr. (27 min), Myles Turner (26 min)",
+     "source": "balldontlie",
+     "url": "https://www.nba.com/players/injury-report",
+     "date": ""
+    }
+   ]
+  },
+  "MIN": {
+   "name": "Minnesota Timberwolves",
+   "items": [
+    {
+     "team": "MIN",
+     "tag": "KEY",
+     "text": "Anthony Edwards (G, 34 min/game) out — Edwards (knee) is aiming for a mid-to-late January return, Shams Charania of ESPN reports. Minnesota has been without its franchise cornerstone since late October, but a rough timetable for his return has come to…",
+     "source": "balldontlie",
+     "url": "https://www.nba.com/players/injury-report",
+     "date": ""
+    },
+    {
+     "team": "MIN",
+     "tag": "KEY",
+     "text": "Jonathan Kuminga (F, 32 min/game) day-to-day — Kuminga (foot/heel) has been ruled out for Friday's game against the Thunder. Kuminga will miss his first game since Nov. 17 as Minnesota manages his right foot and heel injury. Trey Lyles and Jaden McDaniels…",
+     "source": "balldontlie",
+     "url": "https://www.nba.com/players/injury-report",
+     "date": ""
+    }
+   ]
+  },
+  "NO": {
+   "name": "New Orleans Pelicans",
+   "items": []
+  },
+  "NY": {
+   "name": "New York Knicks",
+   "items": [
+    {
+     "team": "NY",
+     "tag": "KEY",
+     "text": "Landry Shamet (G, 28 min/game) out — Shamet (calf) won't play Friday against the Spurs. Shamet will miss his fourth consecutive outing due to a right calf strain and carries no timetable for a return. Jose Alvarado should maintain a significant role in…",
+     "source": "balldontlie",
+     "url": "https://www.nba.com/players/injury-report",
+     "date": ""
+    }
+   ]
+  },
+  "OKC": {
+   "name": "Oklahoma City Thunder",
+   "items": [
+    {
+     "team": "OKC",
+     "tag": "KEY",
+     "text": "Jalen Williams (G-F, 31 min/game) out — Williams (ankle) has been ruled out for Monday's game against the Pacers, according to the NBA's official injury report. Williams remains sidelined following left ankle surgery, with no confirmed return date. His…",
+     "source": "balldontlie",
+     "url": "https://www.nba.com/players/injury-report",
+     "date": ""
+    },
+    {
+     "team": "OKC",
+     "tag": "KEY",
+     "text": "Chet Holmgren (C-F, 29 min/game) out — Holmgren underwent a biological treatment Friday to address a small patellar tendon tear and will miss at least 8-10 weeks, Nick Crain of Slam reports. This is another massive blow to an Oklahoma City squad that's…",
+     "source": "balldontlie",
+     "url": "https://www.nba.com/players/injury-report",
+     "date": ""
+    },
+    {
+     "team": "OKC",
+     "tag": "KEY",
+     "text": "Ajay Mitchell (G, 28 min/game) out — The Thunder announced that Mitchell suffered a torn ACL and MCL in his left knee and will miss the remainder of the season, Shams Charania of ESPN reports. Mitchell sustained the injury in Friday's 121-109 loss to…",
+     "source": "balldontlie",
+     "url": "https://www.nba.com/players/injury-report",
+     "date": ""
+    }
+   ]
+  },
+  "ORL": {
+   "name": "Orlando Magic",
+   "items": [
+    {
+     "team": "ORL",
+     "tag": "KEY",
+     "text": "Franz Wagner (F, 35 min/game) out — Injury/Illness - Left Ankle Sprain (2026-12-26, TOR@ORL). Prior reporting (2026-12-23): Wagner (ankle) is progressing well in his recovery and is expected to be back on the court some time next week, Philip…",
+     "source": "balldontlie",
+     "url": "https://www.nba.com/players/injury-report",
+     "date": ""
+    },
+    {
+     "team": "ORL",
+     "tag": "KEY",
+     "text": "Paolo Banchero (F, 34 min/game) out — Injury/Illness - Right High Ankle Sprain (2026-12-26, TOR@ORL). Prior reporting (2026-12-21): Banchero (ankle) has been ruled out for Monday's game against the Kings. Banchero hasn't played since Oct. 23 due to a…",
+     "source": "balldontlie",
+     "url": "https://www.nba.com/players/injury-report",
+     "date": ""
+    }
+   ]
+  },
+  "PHI": {
+   "name": "Philadelphia 76ers",
+   "items": [
+    {
+     "team": "PHI",
+     "tag": "KEY",
+     "text": "Joel Embiid (F-C, 31 min/game) out — Embiid (ankle) has been ruled out for Friday's game against the Lakers, per the official NBA injury report. Embiid will miss his third consecutive contest due to a left ankle sprain and bone bruise and is expected to…",
+     "source": "balldontlie",
+     "url": "https://www.nba.com/players/injury-report",
+     "date": ""
+    }
+   ]
+  },
+  "PHX": {
+   "name": "Phoenix Suns",
+   "items": [
+    {
+     "team": "PHX",
+     "tag": "KEY",
+     "text": "Dillon Brooks (G-F, 29 min/game) out — Injury/Illness - Left Knee Tendon Strain (2026-12-26, PHX@DAL). Prior reporting (2026-12-24): Brooks remains week-to-week in his recovery from a left knee strain, Hayden Cilley of ClutchPoints.com reports. Brooks has…",
+     "source": "balldontlie",
+     "url": "https://www.nba.com/players/injury-report",
+     "date": ""
+    }
+   ]
+  },
+  "POR": {
+   "name": "Portland Trail Blazers",
+   "items": [
+    {
+     "team": "POR",
+     "tag": "KEY",
+     "text": "Damian Lillard (G, 29 min/game) out — Injury/Illness - Right Calf Injury Management (2026-12-26, POR@WAS). Prior reporting (2026-12-15): Lillard (calf) is under review by the NBA's fitness-to-play panel over the possibility of a new blood clot in the same…",
+     "source": "balldontlie",
+     "url": "https://www.nba.com/players/injury-report",
+     "date": ""
+    },
+    {
+     "team": "POR",
+     "tag": "KEY",
+     "text": "Ja Morant (G, 29 min/game) available — Injury/Illness - Face Mask (2026-12-26, POR@WAS).",
+     "source": "balldontlie",
+     "url": "https://www.nba.com/players/injury-report",
+     "date": ""
+    }
+   ]
+  },
+  "SA": {
+   "name": "San Antonio Spurs",
+   "items": [
+    {
+     "team": "SA",
+     "tag": "KEY",
+     "text": "De'Aaron Fox (G, 29 min/game) out — Fox is expected to miss several weeks due to a right hamstring strain, Shams Charania of ESPN reports. Fox suffered the hamstring injury in Friday's NBA Cup Championship loss to the Celtics and is now set for an…",
+     "source": "balldontlie",
+     "url": "https://www.nba.com/players/injury-report",
+     "date": ""
+    }
+   ]
+  },
+  "SAC": {
+   "name": "Sacramento Kings",
+   "items": [
+    {
+     "team": "SAC",
+     "tag": "KEY",
+     "text": "Keegan Murray (F, 30 min/game) out — Murray will miss at least one more week as he continues to recover from a left ankle injury, Sean Cunningham of Fox 40 Sacramento reports. An MRI revealed no structural damage to Murray's left ankle, but he continues…",
+     "source": "balldontlie",
+     "url": "https://www.nba.com/players/injury-report",
+     "date": ""
+    }
+   ]
+  },
+  "TOR": {
+   "name": "Toronto Raptors",
+   "items": [
+    {
+     "team": "TOR",
+     "tag": "KEY",
+     "text": "Scottie Barnes (G-F, 34 min/game) out — Injury/Illness - Right Knee Strain (2026-12-26, TOR@ORL). Prior reporting (2026-12-20): Head coach Darko Rajakovic said Sunday that Barnes will miss at least one more week due to a right knee hyperextension, though he…",
+     "source": "balldontlie",
+     "url": "https://www.nba.com/players/injury-report",
+     "date": ""
+    }
+   ]
+  },
+  "UTAH": {
+   "name": "Utah Jazz",
+   "items": [
+    {
+     "team": "UTAH",
+     "tag": "KEY",
+     "text": "Lauri Markkanen (F, 30 min/game) questionable — Injury/Illness - Left Calf Contusion (2026-12-26, IND@UTA). Prior reporting (2026-12-26): Markkanen (calf) is listed as questionable for Saturday's game versus Indiana. Markkanen is battling a calf injury, so…",
+     "source": "balldontlie",
+     "url": "https://www.nba.com/players/injury-report",
+     "date": ""
+    },
+    {
+     "team": "UTAH",
+     "tag": "KEY",
+     "text": "Darryn Peterson (G, 30 min/game) out — Injury/Illness - Right Adductor Strain (2026-12-26, IND@UTA). Prior reporting (2026-12-15): Peterson is expected to miss one to two weeks with a strained groin, Tim MacMahon of ESPN.com reports. Peterson suffered the…",
+     "source": "balldontlie",
+     "url": "https://www.nba.com/players/injury-report",
+     "date": ""
+    }
+   ]
+  },
+  "WSH": {
+   "name": "Washington Wizards",
+   "items": [
+    {
+     "team": "WSH",
+     "tag": "KEY",
+     "text": "Anthony Davis (F-C, 34 min/game) out — Injury/Illness - Mid back soreness (2026-12-26, POR@WAS). Prior reporting (2026-12-26): Davis (back) has been ruled out for Saturday's game against the Trail Blazers. Davis will miss a second consecutive game due to…",
+     "source": "balldontlie",
+     "url": "https://www.nba.com/players/injury-report",
+     "date": ""
+    },
+    {
+     "team": "WSH",
+     "tag": "KEY",
+     "text": "KyShawn George (F, 33 min/game) out — Injury/Illness - Right Groin Soreness (2026-12-26, POR@WAS). Prior reporting (2026-12-26): George (groin) has been ruled out for Saturday's game against Portland. George will miss his first game of the season due to…",
+     "source": "balldontlie",
+     "url": "https://www.nba.com/players/injury-report",
+     "date": ""
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,1956 @@
+{
+ "sport": "nba",
+ "generated": "2026-12-26T20:18:27+00:00",
+ "audit": [],
+ "gap_min": 3.0,
+ "swing_min": 4.0,
+ "watch_teams": [
+  "ATL",
+  "BKN",
+  "BOS",
+  "CHA",
+  "CHI",
+  "CLE",
+  "DAL",
+  "DEN",
+  "DET",
+  "GS",
+  "HOU",
+  "IND",
+  "LAC",
+  "LAL",
+  "MEM",
+  "MIA",
+  "MIL",
+  "MIN",
+  "NO",
+  "NY",
+  "OKC",
+  "ORL",
+  "PHI",
+  "PHX",
+  "POR",
+  "SA",
+  "SAC",
+  "TOR",
+  "UTAH",
+  "WSH"
+ ],
+ "swings_to_explain": [],
+ "games": [
+  {
+   "gid": "20261226_CHA_ATL",
+   "home": "ATL",
+   "away": "CHA",
+   "home_name": "Hawks",
+   "away_name": "Hornets",
+   "weather": null,
+   "kick": "2026-12-26T15:30:00-05:00",
+   "ours": 4.9,
+   "market": 5.5,
+   "opened": 5.5,
+   "gap": -0.6,
+   "gap_flag": false,
+   "ours_text": "Hawks −5",
+   "market_text": "Hawks −5.5",
+   "unit": "pts",
+   "sources": {},
+   "injury_wire": {
+    "ATL": [
+     "Jalen Johnson (F, 33 min/game) out — Injury/Illness - Left Ankle Sprain (2026-12-26, CHA@ATL). Prior reporting (2026-12-14): Johnson will be re-evaluated in approximately 10-14 days due to a sprained left ankle, Kevin Chouinard of the Hawks' official site…",
+     "2 rotation players out: CJ McCollum (26 min), Aaron Wiggins (25 min)"
+    ],
+    "CHA": [
+     "Moussa Diabate (F, 29 min/game) out — Injury/Illness - Concussion-Like Symptoms (2026-12-26, CHA@ATL). Prior reporting (2026-12-25): Diabate (concussion) has been ruled out for Saturday's game against the Hawks. Diabate will miss at least the first half of…",
+     "2 rotation players out: Grayson Allen (28 min), Coby White (25 min)"
+    ]
+   },
+   "history": {
+    "Hawks": {
+     "n": 6,
+     "higher": 1,
+     "lower": 1,
+     "avg": -0.0,
+     "last": 0.5
+    },
+    "Hornets": {
+     "n": 6,
+     "higher": 1,
+     "lower": 1,
+     "avg": -0.2,
+     "last": -0.7
+    }
+   },
+   "what_changed": {
+    "Hawks": {
+     "out": [
+      {
+       "player": "Jalen Johnson",
+       "status": "out",
+       "pts": 0.6,
+       "missed": 5
+      }
+     ]
+    },
+    "Hornets": {
+     "out": [
+      {
+       "player": "Moussa Diabate",
+       "status": "out",
+       "pts": 1.1,
+       "missed": 1
+      },
+      {
+       "player": "Grayson Allen",
+       "status": "out",
+       "pts": 0.4,
+       "missed": 0
+      }
+     ]
+    }
+   },
+   "rating_change": {
+    "Hawks": {
+     "from_date": "2026-12-19",
+     "from": 2.0,
+     "to_date": "2026-12-26",
+     "to": 2.6,
+     "change": 0.6
+    },
+    "Hornets": {
+     "from_date": "2026-12-19",
+     "from": -2.0,
+     "to_date": "2026-12-26",
+     "to": -1.3,
+     "change": 0.7
+    }
+   },
+   "injury_pts": {
+    "Hawks": 0.6,
+    "Hornets": 1.5
+   },
+   "injured_counted": {
+    "Hawks": [
+     "Jalen Johnson"
+    ],
+    "Hornets": [
+     "Moussa Diabate",
+     "Grayson Allen"
+    ]
+   },
+   "gap_after_injuries": 0.3,
+   "pinnacle": {
+    "first": {
+     "spread_home": -5.5,
+     "total": null,
+     "seen": "2026-12-26T10:18:03-05:00"
+    },
+    "now": {
+     "spread_home": -5.5,
+     "total": null,
+     "as_of": "2026-12-26T11:45:15-05:00"
+    },
+    "spread_move": 0.0,
+    "gap_vs_pinnacle_now": -0.6,
+    "changes": []
+   }
+  },
+  {
+   "gid": "20261226_IND_UTAH",
+   "home": "UTAH",
+   "away": "IND",
+   "home_name": "Jazz",
+   "away_name": "Pacers",
+   "weather": null,
+   "kick": "2026-12-26T17:00:00-05:00",
+   "ours": -4.1,
+   "market": -2.5,
+   "opened": -2.5,
+   "gap": -1.6,
+   "gap_flag": false,
+   "ours_text": "Pacers −4",
+   "market_text": "Pacers −2.5",
+   "unit": "pts",
+   "sources": {},
+   "injury_wire": {
+    "UTAH": [
+     "Lauri Markkanen (F, 30 min/game) questionable — Injury/Illness - Left Calf Contusion (2026-12-26, IND@UTA). Prior reporting (2026-12-26): Markkanen (calf) is listed as questionable for Saturday's game versus Indiana. Markkanen is battling a calf injury, so…",
+     "Darryn Peterson (G, 30 min/game) out — Injury/Illness - Right Adductor Strain (2026-12-26, IND@UTA). Prior reporting (2026-12-15): Peterson is expected to miss one to two weeks with a strained groin, Tim MacMahon of ESPN.com reports. Peterson suffered the…"
+    ],
+    "IND": [
+     "2 rotation players out: Tyrese Haliburton (26 min), Quenton Jackson (21 min)"
+    ]
+   },
+   "history": {
+    "Jazz": {
+     "n": 6,
+     "higher": 2,
+     "lower": 3,
+     "avg": -0.4,
+     "last": -2.2
+    },
+    "Pacers": {
+     "n": 6,
+     "higher": 3,
+     "lower": 1,
+     "avg": 0.9,
+     "last": 2.2
+    }
+   },
+   "what_changed": {
+    "Jazz": {
+     "back": [
+      {
+       "player": "Lauri Markkanen",
+       "status": "questionable",
+       "pts": 0.4,
+       "missed": 0
+      },
+      {
+       "player": "Jaren Jackson Jr.",
+       "status": "played the last game",
+       "pts": 0.4,
+       "missed": 0
+      }
+     ],
+     "maybe": [
+      {
+       "player": "Jusuf Nurkic",
+       "status": "questionable",
+       "pts": 1.2,
+       "missed": 0
+      },
+      {
+       "player": "Lauri Markkanen",
+       "status": "questionable",
+       "pts": 1.0,
+       "missed": 0
+      }
+     ]
+    },
+    "Pacers": {
+     "market_lately": -3.5
+    }
+   },
+   "rating_change": {
+    "Jazz": {
+     "from_date": "2026-12-19",
+     "from": -5.0,
+     "to_date": "2026-12-26",
+     "to": -4.0,
+     "change": 1.0
+    }
+   },
+   "gap_after_injuries": -0.8,
+   "if_out": [
+    {
+     "player": "Jusuf Nurkic",
+     "pos": null,
+     "status": "questionable",
+     "pts": 1.2,
+     "basis": "our player value",
+     "team": "UTAH",
+     "line_if_out": -5.3
+    },
+    {
+     "player": "Lauri Markkanen",
+     "pos": null,
+     "status": "questionable",
+     "pts": 1.0,
+     "basis": "our player value",
+     "team": "UTAH",
+     "line_if_out": -5.1
+    }
+   ],
+   "pinnacle": {
+    "first": {
+     "spread_home": 2.5,
+     "total": null,
+     "seen": "2026-12-26T10:18:03-05:00"
+    },
+    "now": {
+     "spread_home": 2.5,
+     "total": null,
+     "as_of": "2026-12-26T11:45:15-05:00"
+    },
+    "spread_move": 0.0,
+    "gap_vs_pinnacle_now": -1.6,
+    "changes": []
+   }
+  },
+  {
+   "gid": "20261226_NO_BKN",
+   "home": "BKN",
+   "away": "NO",
+   "home_name": "Nets",
+   "away_name": "Pelicans",
+   "weather": null,
+   "kick": "2026-12-26T18:00:00-05:00",
+   "ours": 2.4,
+   "market": 2.0,
+   "opened": 2.0,
+   "gap": 0.4,
+   "gap_flag": false,
+   "ours_text": "Nets −2.5",
+   "market_text": "Nets −2",
+   "unit": "pts",
+   "sources": {},
+   "injury_wire": {
+    "BKN": [],
+    "NO": []
+   },
+   "history": {
+    "Nets": {
+     "n": 6,
+     "higher": 2,
+     "lower": 0,
+     "avg": 1.0,
+     "last": 2.4
+    },
+    "Pelicans": {
+     "n": 6,
+     "higher": 1,
+     "lower": 3,
+     "avg": -1.2,
+     "last": -2.8
+    }
+   },
+   "what_changed": {
+    "Nets": {
+     "market_lately": -1.9,
+     "out": [
+      {
+       "player": "Michael Porter Jr.",
+       "status": "no longer on the team",
+       "pts": 0.5,
+       "missed": 7
+      }
+     ],
+     "back": [
+      {
+       "player": "Trey Murphy III",
+       "status": "played the last game",
+       "pts": 0.7,
+       "missed": 0
+      }
+     ]
+    },
+    "Pelicans": {
+     "market_lately": 1.2,
+     "back": [
+      {
+       "player": "Michael Porter Jr.",
+       "status": "played the last game",
+       "pts": 0.5,
+       "missed": 0
+      },
+      {
+       "player": "Karlo Matkovic",
+       "status": "available",
+       "pts": 0.5,
+       "missed": 10
+      }
+     ]
+    }
+   },
+   "rating_change": {
+    "Nets": {
+     "from_date": "2026-12-19",
+     "from": -4.6,
+     "to_date": "2026-12-26",
+     "to": -4.0,
+     "change": 0.6
+    }
+   },
+   "injury_pts": {
+    "Nets": 0.5,
+    "Pelicans": 0
+   },
+   "injured_counted": {
+    "Nets": [
+     "Michael Porter Jr."
+    ],
+    "Pelicans": []
+   },
+   "gap_after_injuries": -0.4,
+   "pinnacle": {
+    "first": {
+     "spread_home": -2.0,
+     "total": null,
+     "seen": "2026-12-26T10:18:03-05:00"
+    },
+    "now": {
+     "spread_home": -2.0,
+     "total": null,
+     "as_of": "2026-12-26T11:45:15-05:00"
+    },
+    "spread_move": 0.0,
+    "gap_vs_pinnacle_now": 0.4,
+    "changes": []
+   }
+  },
+  {
+   "gid": "20261226_TOR_ORL",
+   "home": "ORL",
+   "away": "TOR",
+   "home_name": "Magic",
+   "away_name": "Raptors",
+   "weather": null,
+   "kick": "2026-12-26T19:00:00-05:00",
+   "ours": 4.1,
+   "market": 3.5,
+   "opened": 3.5,
+   "gap": 0.6,
+   "gap_flag": false,
+   "ours_text": "Magic −4",
+   "market_text": "Magic −3.5",
+   "unit": "pts",
+   "sources": {},
+   "injury_wire": {
+    "ORL": [
+     "Franz Wagner (F, 35 min/game) out — Injury/Illness - Left Ankle Sprain (2026-12-26, TOR@ORL). Prior reporting (2026-12-23): Wagner (ankle) is progressing well in his recovery and is expected to be back on the court some time next week, Philip…",
+     "Paolo Banchero (F, 34 min/game) out — Injury/Illness - Right High Ankle Sprain (2026-12-26, TOR@ORL). Prior reporting (2026-12-21): Banchero (ankle) has been ruled out for Monday's game against the Kings. Banchero hasn't played since Oct. 23 due to a…"
+    ],
+    "TOR": [
+     "Scottie Barnes (G-F, 34 min/game) out — Injury/Illness - Right Knee Strain (2026-12-26, TOR@ORL). Prior reporting (2026-12-20): Head coach Darko Rajakovic said Sunday that Barnes will miss at least one more week due to a right knee hyperextension, though he…"
+    ]
+   },
+   "history": {
+    "Magic": {
+     "n": 6,
+     "higher": 3,
+     "lower": 0,
+     "avg": 2.2,
+     "last": 0.7
+    },
+    "Raptors": {
+     "n": 6,
+     "higher": 4,
+     "lower": 2,
+     "avg": 1.3,
+     "last": 2.6
+    }
+   },
+   "what_changed": {
+    "Magic": {
+     "out": [
+      {
+       "player": "Goga Bitadze",
+       "status": "out",
+       "pts": 1.3,
+       "missed": 2
+      }
+     ]
+    },
+    "Raptors": {
+     "market_lately": -1.2,
+     "out": [
+      {
+       "player": "Scottie Barnes",
+       "status": "out",
+       "pts": 0.5,
+       "missed": 4
+      }
+     ]
+    }
+   },
+   "rating_change": {
+    "Raptors": {
+     "from_date": "2026-12-19",
+     "from": 0.0,
+     "to_date": "2026-12-26",
+     "to": -1.9,
+     "change": -1.9
+    }
+   },
+   "injury_pts": {
+    "Magic": 1.3,
+    "Raptors": 0.5
+   },
+   "injured_counted": {
+    "Magic": [
+     "Goga Bitadze"
+    ],
+    "Raptors": [
+     "Scottie Barnes"
+    ]
+   },
+   "gap_after_injuries": -0.2,
+   "pinnacle": {
+    "first": {
+     "spread_home": -3.5,
+     "total": null,
+     "seen": "2026-12-26T10:18:03-05:00"
+    },
+    "now": {
+     "spread_home": -3.5,
+     "total": null,
+     "as_of": "2026-12-26T11:45:15-05:00"
+    },
+    "spread_move": 0.0,
+    "gap_vs_pinnacle_now": 0.6,
+    "changes": []
+   }
+  },
+  {
+   "gid": "20261226_DET_CHI",
+   "home": "CHI",
+   "away": "DET",
+   "home_name": "Bulls",
+   "away_name": "Pistons",
+   "weather": null,
+   "kick": "2026-12-26T20:00:00-05:00",
+   "ours": -3.7,
+   "market": -4.5,
+   "opened": -4.5,
+   "gap": 0.8,
+   "gap_flag": false,
+   "ours_text": "Pistons −3.5",
+   "market_text": "Pistons −4.5",
+   "unit": "pts",
+   "sources": {},
+   "injury_wire": {
+    "CHI": [
+     "Caleb Wilson (F, 30 min/game) probable — Injury/Illness - Right Metacarpal Fracture (2026-12-26, DET@CHI). Prior reporting (2026-12-26): Wilson (hand) has been upgraded to probable for Saturday's game against the Pistons. Wilson hasn't played since suffering…"
+    ],
+    "DET": [
+     "Cade Cunningham (G-F, 34 min/game) out — Injury/Illness - Right Knee Tendinopathy (2026-12-26, DET@CHI). Prior reporting (2026-12-10): Cunningham (knee) will miss at least two more weeks, per Shams Charania of ESPN. Cunningham has already piled up seven…"
+    ]
+   },
+   "history": {
+    "Bulls": {
+     "n": 6,
+     "higher": 1,
+     "lower": 0,
+     "avg": 1.0,
+     "last": 0.9
+    },
+    "Pistons": {
+     "n": 6,
+     "higher": 2,
+     "lower": 1,
+     "avg": 0.1,
+     "last": -0.5
+    }
+   },
+   "what_changed": {
+    "Bulls": {
+     "market_lately": -2.1,
+     "out": [
+      {
+       "player": "Jalen Smith",
+       "status": "out",
+       "pts": 1.3,
+       "missed": 3
+      }
+     ],
+     "back": [
+      {
+       "player": "Caleb Wilson",
+       "status": "probable",
+       "pts": 0.5,
+       "missed": 20
+      }
+     ]
+    },
+    "Pistons": {
+     "back": [
+      {
+       "player": "Paul Reed",
+       "status": "played the last game",
+       "pts": 0.7,
+       "missed": 0
+      }
+     ]
+    }
+   },
+   "rating_change": {
+    "Bulls": {
+     "from_date": "2026-12-19",
+     "from": -3.7,
+     "to_date": "2026-12-26",
+     "to": -3.1,
+     "change": 0.6
+    }
+   },
+   "injury_pts": {
+    "Bulls": 1.3,
+    "Pistons": 0
+   },
+   "injured_counted": {
+    "Bulls": [
+     "Jalen Smith"
+    ],
+    "Pistons": []
+   },
+   "gap_after_injuries": -0.7,
+   "pinnacle": {
+    "first": {
+     "spread_home": 4.5,
+     "total": null,
+     "seen": "2026-12-26T10:18:03-05:00"
+    },
+    "now": {
+     "spread_home": 4.5,
+     "total": null,
+     "as_of": "2026-12-26T11:45:15-05:00"
+    },
+    "spread_move": 0.0,
+    "gap_vs_pinnacle_now": 0.8,
+    "changes": []
+   }
+  },
+  {
+   "gid": "20261226_PHX_DAL",
+   "home": "DAL",
+   "away": "PHX",
+   "home_name": "Mavericks",
+   "away_name": "Suns",
+   "weather": null,
+   "kick": "2026-12-26T20:00:00-05:00",
+   "ours": 3.3,
+   "market": 3.0,
+   "opened": 3.0,
+   "gap": 0.3,
+   "gap_flag": false,
+   "ours_text": "Mavericks −3.5",
+   "market_text": "Mavericks −3",
+   "unit": "pts",
+   "sources": {},
+   "injury_wire": {
+    "DAL": [
+     "Kyrie Irving (G, 30 min/game) out — Injury/Illness - Left Knee Injury Management (2026-12-26, PHX@DAL). Prior reporting (2026-12-25): Irving (knee) has been ruled out for Saturday's game against the Suns. Irving will miss a fifth consecutive game with a…",
+     "P.J. Washington (F, 30 min/game) out — Injury/Illness - Left Fourth Finger Sprain (2026-12-26, PHX@DAL). Prior reporting (2026-12-16): Washington (finger) will miss at least one week, Mike Curtis of The Dallas Morning News reports. After being diagnosed…"
+    ],
+    "PHX": [
+     "Dillon Brooks (G-F, 29 min/game) out — Injury/Illness - Left Knee Tendon Strain (2026-12-26, PHX@DAL). Prior reporting (2026-12-24): Brooks remains week-to-week in his recovery from a left knee strain, Hayden Cilley of ClutchPoints.com reports. Brooks has…"
+    ]
+   },
+   "history": {
+    "Mavericks": {
+     "n": 6,
+     "higher": 2,
+     "lower": 1,
+     "avg": 1.0,
+     "last": 0.2
+    },
+    "Suns": {
+     "n": 6,
+     "higher": 2,
+     "lower": 2,
+     "avg": 0.5,
+     "last": -2.2
+    }
+   },
+   "what_changed": {
+    "Mavericks": {},
+    "Suns": {}
+   },
+   "rating_change": {
+    "Mavericks": {
+     "from_date": "2026-12-19",
+     "from": 0.5,
+     "to_date": "2026-12-26",
+     "to": 1.2,
+     "change": 0.7
+    }
+   },
+   "pinnacle": {
+    "first": {
+     "spread_home": -3.0,
+     "total": null,
+     "seen": "2026-12-26T10:18:03-05:00"
+    },
+    "now": {
+     "spread_home": -3.0,
+     "total": null,
+     "as_of": "2026-12-26T11:45:15-05:00"
+    },
+    "spread_move": 0.0,
+    "gap_vs_pinnacle_now": 0.3,
+    "changes": []
+   }
+  },
+  {
+   "gid": "20261226_MEM_LAC",
+   "home": "LAC",
+   "away": "MEM",
+   "home_name": "Clippers",
+   "away_name": "Grizzlies",
+   "weather": null,
+   "kick": "2026-12-26T22:30:00-05:00",
+   "ours": -6.0,
+   "market": -8.5,
+   "opened": -8.5,
+   "gap": 2.5,
+   "gap_flag": false,
+   "ours_text": "Grizzlies −6",
+   "market_text": "Grizzlies −8.5",
+   "unit": "pts",
+   "sources": {},
+   "injury_wire": {
+    "LAC": [
+     "Darius Garland (G, 31 min/game) out — Injury/Illness - Left Ankle Sprain (2026-12-26, MEM@LAC). Prior reporting (2026-12-26): Garland (ankle) is listed as out for Saturday's game versus Memphis. Garland tweaked his ankle in Wednesday's 114-109 victory over…"
+    ],
+    "MEM": [
+     "Ty Jerome (G, 29 min/game) out — Injury/Illness - Right Hamstring Strain (2026-12-26, MEM@LAC). Prior reporting (2026-12-10): Jerome will miss at least three weeks due to a moderate right hamstring strain, NBA reporter Marc Stein reports. The upstart…"
+    ]
+   },
+   "history": {
+    "Clippers": {
+     "n": 6,
+     "higher": 4,
+     "lower": 1,
+     "avg": 0.6,
+     "last": 3.4
+    },
+    "Grizzlies": {
+     "n": 6,
+     "higher": 1,
+     "lower": 3,
+     "avg": -0.6,
+     "last": -2.6
+    }
+   },
+   "what_changed": {
+    "Clippers": {
+     "out": [
+      {
+       "player": "Isaiah Jackson",
+       "status": "out",
+       "pts": 0.7,
+       "missed": 2
+      }
+     ]
+    },
+    "Grizzlies": {}
+   },
+   "rating_change": {
+    "Clippers": {
+     "from_date": "2026-12-19",
+     "from": -4.2,
+     "to_date": "2026-12-26",
+     "to": -5.7,
+     "change": -1.6
+    },
+    "Grizzlies": {
+     "from_date": "2026-12-19",
+     "from": -0.1,
+     "to_date": "2026-12-26",
+     "to": 1.3,
+     "change": 1.4
+    }
+   },
+   "injury_pts": {
+    "Clippers": 0.7,
+    "Grizzlies": 0
+   },
+   "injured_counted": {
+    "Clippers": [
+     "Isaiah Jackson"
+    ],
+    "Grizzlies": []
+   },
+   "gap_after_injuries": 1.8,
+   "pinnacle": {
+    "first": {
+     "spread_home": 8.5,
+     "total": null,
+     "seen": "2026-12-26T10:18:03-05:00"
+    },
+    "now": {
+     "spread_home": 8.5,
+     "total": null,
+     "as_of": "2026-12-26T11:45:15-05:00"
+    },
+    "spread_move": 0.0,
+    "gap_vs_pinnacle_now": 2.5,
+    "changes": []
+   }
+  },
+  {
+   "gid": "20261227_OKC_HOU",
+   "home": "HOU",
+   "away": "OKC",
+   "home_name": "Rockets",
+   "away_name": "Thunder",
+   "weather": null,
+   "kick": "2026-12-27T15:30:00-05:00",
+   "ours": 6.3,
+   "market": null,
+   "opened": null,
+   "gap": null,
+   "gap_flag": false,
+   "ours_text": "Rockets −6.5",
+   "market_text": null,
+   "unit": "pts",
+   "sources": {},
+   "injury_wire": {
+    "HOU": [
+     "Jabari Smith Jr. (F, 31 min/game) day-to-day — Head coach Ime Udoka said Saturday that Smith (ankle) was a full participant in practice and will likely be listed as probable for Sunday's game against the Thunder, Ben DuBose of USA Today reports. Smith is…"
+    ],
+    "OKC": [
+     "Jalen Williams (G-F, 31 min/game) out — Williams (ankle) has been ruled out for Monday's game against the Pacers, according to the NBA's official injury report. Williams remains sidelined following left ankle surgery, with no confirmed return date. His…",
+     "Chet Holmgren (C-F, 29 min/game) out — Holmgren underwent a biological treatment Friday to address a small patellar tendon tear and will miss at least 8-10 weeks, Nick Crain of Slam reports. This is another massive blow to an Oklahoma City squad that's…",
+     "Ajay Mitchell (G, 28 min/game) out — The Thunder announced that Mitchell suffered a torn ACL and MCL in his left knee and will miss the remainder of the season, Shams Charania of ESPN reports. Mitchell sustained the injury in Friday's 121-109 loss to…"
+    ]
+   },
+   "history": {
+    "Rockets": {
+     "n": 6,
+     "higher": 2,
+     "lower": 1,
+     "avg": -0.4,
+     "last": -0.8
+    },
+    "Thunder": {
+     "n": 6,
+     "higher": 3,
+     "lower": 0,
+     "avg": 1.4,
+     "last": 3.6
+    }
+   },
+   "what_changed": {
+    "Rockets": {},
+    "Thunder": {
+     "market_lately": -2.0,
+     "back": [
+      {
+       "player": "Alex Caruso",
+       "status": "played the last game",
+       "pts": 0.6,
+       "missed": 0
+      }
+     ]
+    }
+   },
+   "rating_change": {
+    "Thunder": {
+     "from_date": "2026-12-19",
+     "from": 3.0,
+     "to_date": "2026-12-26",
+     "to": 2.1,
+     "change": -0.8
+    }
+   },
+   "gap_after_injuries": -0.6
+  },
+  {
+   "gid": "20261227_WSH_CLE",
+   "home": "CLE",
+   "away": "WSH",
+   "home_name": "Cavaliers",
+   "away_name": "Wizards",
+   "weather": null,
+   "kick": "2026-12-27T18:00:00-05:00",
+   "ours": 8.7,
+   "market": null,
+   "opened": null,
+   "gap": null,
+   "gap_flag": false,
+   "ours_text": "Cavaliers −8.5",
+   "market_text": null,
+   "unit": "pts",
+   "sources": {},
+   "injury_wire": {
+    "CLE": [],
+    "WSH": [
+     "Anthony Davis (F-C, 34 min/game) out — Injury/Illness - Mid back soreness (2026-12-26, POR@WAS). Prior reporting (2026-12-26): Davis (back) has been ruled out for Saturday's game against the Trail Blazers. Davis will miss a second consecutive game due to…",
+     "KyShawn George (F, 33 min/game) out — Injury/Illness - Right Groin Soreness (2026-12-26, POR@WAS). Prior reporting (2026-12-26): George (groin) has been ruled out for Saturday's game against Portland. George will miss his first game of the season due to…"
+    ]
+   },
+   "history": {
+    "Cavaliers": {
+     "n": 6,
+     "higher": 0,
+     "lower": 6,
+     "avg": -2.9,
+     "last": -3.3
+    },
+    "Wizards": {
+     "n": 6,
+     "higher": 2,
+     "lower": 2,
+     "avg": -0.3,
+     "last": 1.2
+    }
+   },
+   "what_changed": {
+    "Cavaliers": {
+     "market_lately": 2.1,
+     "back": [
+      {
+       "player": "Evan Mobley",
+       "status": "played the last game",
+       "pts": 0.5,
+       "missed": 0
+      }
+     ]
+    },
+    "Wizards": {
+     "out": [
+      {
+       "player": "Anthony Davis",
+       "status": "out",
+       "pts": 2.6,
+       "missed": 1
+      }
+     ]
+    }
+   },
+   "rating_change": {
+    "Cavaliers": {
+     "from_date": "2026-12-19",
+     "from": 0.2,
+     "to_date": "2026-12-26",
+     "to": 1.4,
+     "change": 1.1
+    }
+   },
+   "injury_pts": {
+    "Cavaliers": 0,
+    "Wizards": 2.6
+   },
+   "injured_counted": {
+    "Cavaliers": [],
+    "Wizards": [
+     "Anthony Davis"
+    ]
+   },
+   "gap_after_injuries": 3.1
+  },
+  {
+   "gid": "20261227_CHA_MIA",
+   "home": "MIA",
+   "away": "CHA",
+   "home_name": "Heat",
+   "away_name": "Hornets",
+   "weather": null,
+   "kick": "2026-12-27T18:00:00-05:00",
+   "ours": 5.8,
+   "market": null,
+   "opened": null,
+   "gap": null,
+   "gap_flag": false,
+   "ours_text": "Heat −6",
+   "market_text": null,
+   "unit": "pts",
+   "sources": {},
+   "injury_wire": {
+    "MIA": [],
+    "CHA": [
+     "Moussa Diabate (F, 29 min/game) out — Injury/Illness - Concussion-Like Symptoms (2026-12-26, CHA@ATL). Prior reporting (2026-12-25): Diabate (concussion) has been ruled out for Saturday's game against the Hawks. Diabate will miss at least the first half of…",
+     "2 rotation players out: Grayson Allen (28 min), Coby White (25 min)"
+    ]
+   },
+   "history": {
+    "Heat": {
+     "n": 6,
+     "higher": 0,
+     "lower": 1,
+     "avg": -0.7,
+     "last": 0.4
+    },
+    "Hornets": {
+     "n": 6,
+     "higher": 1,
+     "lower": 1,
+     "avg": -0.2,
+     "last": -0.7
+    }
+   },
+   "what_changed": {
+    "Heat": {
+     "market_lately": 2.9
+    },
+    "Hornets": {
+     "out": [
+      {
+       "player": "Moussa Diabate",
+       "status": "out",
+       "pts": 1.1,
+       "missed": 1
+      },
+      {
+       "player": "Grayson Allen",
+       "status": "out",
+       "pts": 0.4,
+       "missed": 0
+      }
+     ]
+    }
+   },
+   "rating_change": {
+    "Heat": {
+     "from_date": "2026-12-19",
+     "from": 3.2,
+     "to_date": "2026-12-26",
+     "to": 1.5,
+     "change": -1.7
+    },
+    "Hornets": {
+     "from_date": "2026-12-19",
+     "from": -2.0,
+     "to_date": "2026-12-26",
+     "to": -1.3,
+     "change": 0.7
+    }
+   },
+   "injury_pts": {
+    "Heat": 0,
+    "Hornets": 1.5
+   },
+   "injured_counted": {
+    "Heat": [],
+    "Hornets": [
+     "Moussa Diabate",
+     "Grayson Allen"
+    ]
+   },
+   "gap_after_injuries": 1.5
+  },
+  {
+   "gid": "20261227_BKN_NY",
+   "home": "NY",
+   "away": "BKN",
+   "home_name": "Knicks",
+   "away_name": "Nets",
+   "weather": null,
+   "kick": "2026-12-27T18:00:00-05:00",
+   "ours": 8.1,
+   "market": null,
+   "opened": null,
+   "gap": null,
+   "gap_flag": false,
+   "ours_text": "Knicks −8",
+   "market_text": null,
+   "unit": "pts",
+   "sources": {},
+   "injury_wire": {
+    "NY": [
+     "Landry Shamet (G, 28 min/game) out — Shamet (calf) won't play Friday against the Spurs. Shamet will miss his fourth consecutive outing due to a right calf strain and carries no timetable for a return. Jose Alvarado should maintain a significant role in…"
+    ],
+    "BKN": []
+   },
+   "history": {
+    "Knicks": {
+     "n": 6,
+     "higher": 2,
+     "lower": 1,
+     "avg": 0.8,
+     "last": 1.0
+    },
+    "Nets": {
+     "n": 6,
+     "higher": 2,
+     "lower": 0,
+     "avg": 1.0,
+     "last": 2.4
+    }
+   },
+   "what_changed": {
+    "Knicks": {},
+    "Nets": {
+     "market_lately": -1.9,
+     "out": [
+      {
+       "player": "Michael Porter Jr.",
+       "status": "no longer on the team",
+       "pts": 0.5,
+       "missed": 7
+      }
+     ],
+     "back": [
+      {
+       "player": "Trey Murphy III",
+       "status": "played the last game",
+       "pts": 0.7,
+       "missed": 0
+      }
+     ]
+    }
+   },
+   "rating_change": {
+    "Knicks": {
+     "from_date": "2026-12-19",
+     "from": 3.0,
+     "to_date": "2026-12-26",
+     "to": 1.2,
+     "change": -1.8
+    },
+    "Nets": {
+     "from_date": "2026-12-19",
+     "from": -4.6,
+     "to_date": "2026-12-26",
+     "to": -4.0,
+     "change": 0.6
+    }
+   },
+   "injury_pts": {
+    "Knicks": 0,
+    "Nets": 0.5
+   },
+   "injured_counted": {
+    "Knicks": [],
+    "Nets": [
+     "Michael Porter Jr."
+    ]
+   },
+   "gap_after_injuries": -0.2
+  },
+  {
+   "gid": "20261227_MIL_ORL",
+   "home": "ORL",
+   "away": "MIL",
+   "home_name": "Magic",
+   "away_name": "Bucks",
+   "weather": null,
+   "kick": "2026-12-27T18:00:00-05:00",
+   "ours": 8.1,
+   "market": null,
+   "opened": null,
+   "gap": null,
+   "gap_flag": false,
+   "ours_text": "Magic −8",
+   "market_text": null,
+   "unit": "pts",
+   "sources": {},
+   "injury_wire": {
+    "ORL": [
+     "Franz Wagner (F, 35 min/game) out — Injury/Illness - Left Ankle Sprain (2026-12-26, TOR@ORL). Prior reporting (2026-12-23): Wagner (ankle) is progressing well in his recovery and is expected to be back on the court some time next week, Philip…",
+     "Paolo Banchero (F, 34 min/game) out — Injury/Illness - Right High Ankle Sprain (2026-12-26, TOR@ORL). Prior reporting (2026-12-21): Banchero (ankle) has been ruled out for Monday's game against the Kings. Banchero hasn't played since Oct. 23 due to a…"
+    ],
+    "MIL": [
+     "Tyler Herro (G, 31 min/game) out — Herro (lumbar spine spasm) is out for Wednesday's game against the Timberwolves. The lowly Bucks are without the star guard for a fourth consecutive contest Wednesday. Herro's continued absence should keep rookie…",
+     "2 rotation players out: Jaime Jaquez Jr. (27 min), Myles Turner (26 min)"
+    ]
+   },
+   "history": {
+    "Magic": {
+     "n": 6,
+     "higher": 3,
+     "lower": 0,
+     "avg": 2.2,
+     "last": 0.7
+    },
+    "Bucks": {
+     "n": 6,
+     "higher": 2,
+     "lower": 3,
+     "avg": -0.6,
+     "last": 3.7
+    }
+   },
+   "what_changed": {
+    "Magic": {
+     "out": [
+      {
+       "player": "Goga Bitadze",
+       "status": "out",
+       "pts": 1.3,
+       "missed": 2
+      }
+     ]
+    },
+    "Bucks": {}
+   },
+   "injury_pts": {
+    "Magic": 1.3,
+    "Bucks": 0
+   },
+   "injured_counted": {
+    "Magic": [
+     "Goga Bitadze"
+    ],
+    "Bucks": []
+   },
+   "gap_after_injuries": -1.3
+  },
+  {
+   "gid": "20261227_UTAH_SAC",
+   "home": "SAC",
+   "away": "UTAH",
+   "home_name": "Kings",
+   "away_name": "Jazz",
+   "weather": null,
+   "kick": "2026-12-27T18:00:00-05:00",
+   "ours": -2.7,
+   "market": null,
+   "opened": null,
+   "gap": null,
+   "gap_flag": false,
+   "ours_text": "Jazz −2.5",
+   "market_text": null,
+   "unit": "pts",
+   "sources": {},
+   "injury_wire": {
+    "SAC": [
+     "Keegan Murray (F, 30 min/game) out — Murray will miss at least one more week as he continues to recover from a left ankle injury, Sean Cunningham of Fox 40 Sacramento reports. An MRI revealed no structural damage to Murray's left ankle, but he continues…"
+    ],
+    "UTAH": [
+     "Lauri Markkanen (F, 30 min/game) questionable — Injury/Illness - Left Calf Contusion (2026-12-26, IND@UTA). Prior reporting (2026-12-26): Markkanen (calf) is listed as questionable for Saturday's game versus Indiana. Markkanen is battling a calf injury, so…",
+     "Darryn Peterson (G, 30 min/game) out — Injury/Illness - Right Adductor Strain (2026-12-26, IND@UTA). Prior reporting (2026-12-15): Peterson is expected to miss one to two weeks with a strained groin, Tim MacMahon of ESPN.com reports. Peterson suffered the…"
+    ]
+   },
+   "history": {
+    "Kings": {
+     "n": 6,
+     "higher": 2,
+     "lower": 1,
+     "avg": 0.6,
+     "last": -0.2
+    },
+    "Jazz": {
+     "n": 6,
+     "higher": 2,
+     "lower": 3,
+     "avg": -0.4,
+     "last": -2.2
+    }
+   },
+   "what_changed": {
+    "Kings": {},
+    "Jazz": {
+     "back": [
+      {
+       "player": "Lauri Markkanen",
+       "status": "questionable",
+       "pts": 0.4,
+       "missed": 0
+      },
+      {
+       "player": "Jaren Jackson Jr.",
+       "status": "played the last game",
+       "pts": 0.4,
+       "missed": 0
+      }
+     ],
+     "maybe": [
+      {
+       "player": "Jusuf Nurkic",
+       "status": "questionable",
+       "pts": 1.2,
+       "missed": 0
+      },
+      {
+       "player": "Lauri Markkanen",
+       "status": "questionable",
+       "pts": 1.0,
+       "missed": 0
+      }
+     ]
+    }
+   },
+   "rating_change": {
+    "Kings": {
+     "from_date": "2026-12-19",
+     "from": -8.9,
+     "to_date": "2026-12-26",
+     "to": -9.6,
+     "change": -0.7
+    },
+    "Jazz": {
+     "from_date": "2026-12-19",
+     "from": -5.0,
+     "to_date": "2026-12-26",
+     "to": -4.0,
+     "change": 1.0
+    }
+   },
+   "gap_after_injuries": -0.8,
+   "if_out": [
+    {
+     "player": "Jusuf Nurkic",
+     "pos": null,
+     "status": "questionable",
+     "pts": 1.2,
+     "basis": "our player value",
+     "team": "UTAH",
+     "line_if_out": -1.5
+    },
+    {
+     "player": "Lauri Markkanen",
+     "pos": null,
+     "status": "questionable",
+     "pts": 1.0,
+     "basis": "our player value",
+     "team": "UTAH",
+     "line_if_out": -1.7
+    }
+   ]
+  },
+  {
+   "gid": "20261227_POR_DET",
+   "home": "DET",
+   "away": "POR",
+   "home_name": "Pistons",
+   "away_name": "Trail Blazers",
+   "weather": null,
+   "kick": "2026-12-27T19:00:00-05:00",
+   "ours": 1.2,
+   "market": null,
+   "opened": null,
+   "gap": null,
+   "gap_flag": false,
+   "ours_text": "Pistons −1",
+   "market_text": null,
+   "unit": "pts",
+   "sources": {},
+   "injury_wire": {
+    "DET": [
+     "Cade Cunningham (G-F, 34 min/game) out — Injury/Illness - Right Knee Tendinopathy (2026-12-26, DET@CHI). Prior reporting (2026-12-10): Cunningham (knee) will miss at least two more weeks, per Shams Charania of ESPN. Cunningham has already piled up seven…"
+    ],
+    "POR": [
+     "Damian Lillard (G, 29 min/game) out — Injury/Illness - Right Calf Injury Management (2026-12-26, POR@WAS). Prior reporting (2026-12-15): Lillard (calf) is under review by the NBA's fitness-to-play panel over the possibility of a new blood clot in the same…",
+     "Ja Morant (G, 29 min/game) available — Injury/Illness - Face Mask (2026-12-26, POR@WAS)."
+    ]
+   },
+   "history": {
+    "Pistons": {
+     "n": 6,
+     "higher": 2,
+     "lower": 1,
+     "avg": 0.1,
+     "last": -0.5
+    },
+    "Trail Blazers": {
+     "n": 6,
+     "higher": 2,
+     "lower": 3,
+     "avg": -0.5,
+     "last": -1.2
+    }
+   },
+   "what_changed": {
+    "Pistons": {
+     "back": [
+      {
+       "player": "Paul Reed",
+       "status": "played the last game",
+       "pts": 0.7,
+       "missed": 0
+      }
+     ]
+    },
+    "Trail Blazers": {}
+   },
+   "gap_after_injuries": 0.7
+  },
+  {
+   "gid": "20261227_ATL_SA",
+   "home": "SA",
+   "away": "ATL",
+   "home_name": "Spurs",
+   "away_name": "Hawks",
+   "weather": null,
+   "kick": "2026-12-27T19:00:00-05:00",
+   "ours": 6.3,
+   "market": null,
+   "opened": null,
+   "gap": null,
+   "gap_flag": false,
+   "ours_text": "Spurs −6.5",
+   "market_text": null,
+   "unit": "pts",
+   "sources": {},
+   "injury_wire": {
+    "SA": [
+     "De'Aaron Fox (G, 29 min/game) out — Fox is expected to miss several weeks due to a right hamstring strain, Shams Charania of ESPN reports. Fox suffered the hamstring injury in Friday's NBA Cup Championship loss to the Celtics and is now set for an…"
+    ],
+    "ATL": [
+     "Jalen Johnson (F, 33 min/game) out — Injury/Illness - Left Ankle Sprain (2026-12-26, CHA@ATL). Prior reporting (2026-12-14): Johnson will be re-evaluated in approximately 10-14 days due to a sprained left ankle, Kevin Chouinard of the Hawks' official site…",
+     "2 rotation players out: CJ McCollum (26 min), Aaron Wiggins (25 min)"
+    ]
+   },
+   "history": {
+    "Spurs": {
+     "n": 6,
+     "higher": 2,
+     "lower": 1,
+     "avg": 1.3,
+     "last": -1.0
+    },
+    "Hawks": {
+     "n": 6,
+     "higher": 1,
+     "lower": 1,
+     "avg": -0.0,
+     "last": 0.5
+    }
+   },
+   "what_changed": {
+    "Spurs": {
+     "back": [
+      {
+       "player": "Victor Wembanyama",
+       "status": "played the last game",
+       "pts": 0.7,
+       "missed": 0
+      }
+     ]
+    },
+    "Hawks": {
+     "out": [
+      {
+       "player": "Jalen Johnson",
+       "status": "out",
+       "pts": 0.6,
+       "missed": 5
+      }
+     ]
+    }
+   },
+   "rating_change": {
+    "Hawks": {
+     "from_date": "2026-12-19",
+     "from": 2.0,
+     "to_date": "2026-12-26",
+     "to": 2.6,
+     "change": 0.6
+    }
+   },
+   "injury_pts": {
+    "Spurs": 0,
+    "Hawks": 0.6
+   },
+   "injured_counted": {
+    "Spurs": [],
+    "Hawks": [
+     "Jalen Johnson"
+    ]
+   },
+   "gap_after_injuries": 1.3
+  },
+  {
+   "gid": "20261227_IND_DEN",
+   "home": "DEN",
+   "away": "IND",
+   "home_name": "Nuggets",
+   "away_name": "Pacers",
+   "weather": null,
+   "kick": "2026-12-27T20:00:00-05:00",
+   "ours": 6.0,
+   "market": null,
+   "opened": null,
+   "gap": null,
+   "gap_flag": false,
+   "ours_text": "Nuggets −6",
+   "market_text": null,
+   "unit": "pts",
+   "sources": {},
+   "injury_wire": {
+    "DEN": [
+     "Rui Hachimura (F, 28 min/game) day-to-day — Hachimura (illness) has been ruled out for Friday's game against the Warriors. Hachimura popped up on Friday's injury report due to an illness, which is severe enough for him to not play against Golden State.…"
+    ],
+    "IND": [
+     "2 rotation players out: Tyrese Haliburton (26 min), Quenton Jackson (21 min)"
+    ]
+   },
+   "history": {
+    "Nuggets": {
+     "n": 6,
+     "higher": 1,
+     "lower": 4,
+     "avg": -1.1,
+     "last": -0.3
+    },
+    "Pacers": {
+     "n": 6,
+     "higher": 3,
+     "lower": 1,
+     "avg": 0.9,
+     "last": 2.2
+    }
+   },
+   "what_changed": {
+    "Nuggets": {
+     "market_lately": -1.7
+    },
+    "Pacers": {
+     "market_lately": -3.5
+    }
+   },
+   "rating_change": {
+    "Nuggets": {
+     "from_date": "2026-12-19",
+     "from": 3.5,
+     "to_date": "2026-12-26",
+     "to": 4.3,
+     "change": 0.8
+    }
+   }
+  },
+  {
+   "gid": "20261227_MIN_GS",
+   "home": "GS",
+   "away": "MIN",
+   "home_name": "Warriors",
+   "away_name": "Timberwolves",
+   "weather": null,
+   "kick": "2026-12-27T20:30:00-05:00",
+   "ours": -2.5,
+   "market": null,
+   "opened": null,
+   "gap": null,
+   "gap_flag": false,
+   "ours_text": "Timberwolves −2.5",
+   "market_text": null,
+   "unit": "pts",
+   "sources": {},
+   "injury_wire": {
+    "GS": [],
+    "MIN": [
+     "Anthony Edwards (G, 34 min/game) out — Edwards (knee) is aiming for a mid-to-late January return, Shams Charania of ESPN reports. Minnesota has been without its franchise cornerstone since late October, but a rough timetable for his return has come to…",
+     "Jonathan Kuminga (F, 32 min/game) day-to-day — Kuminga (foot/heel) has been ruled out for Friday's game against the Thunder. Kuminga will miss his first game since Nov. 17 as Minnesota manages his right foot and heel injury. Trey Lyles and Jaden McDaniels…"
+    ]
+   },
+   "history": {
+    "Warriors": {
+     "n": 6,
+     "higher": 3,
+     "lower": 2,
+     "avg": -0.3,
+     "last": 0.3
+    },
+    "Timberwolves": {
+     "n": 6,
+     "higher": 0,
+     "lower": 4,
+     "avg": -1.9,
+     "last": -3.6
+    }
+   },
+   "what_changed": {
+    "Warriors": {},
+    "Timberwolves": {
+     "market_lately": 2.8
+    }
+   },
+   "rating_change": {
+    "Warriors": {
+     "from_date": "2026-12-19",
+     "from": -0.8,
+     "to_date": "2026-12-26",
+     "to": -1.3,
+     "change": -0.5
+    }
+   }
+  },
+  {
+   "gid": "20261227_PHI_LAC",
+   "home": "LAC",
+   "away": "PHI",
+   "home_name": "Clippers",
+   "away_name": "76ers",
+   "weather": null,
+   "kick": "2026-12-27T21:00:00-05:00",
+   "ours": -7.8,
+   "market": null,
+   "opened": null,
+   "gap": null,
+   "gap_flag": false,
+   "ours_text": "76ers −8",
+   "market_text": null,
+   "unit": "pts",
+   "sources": {},
+   "injury_wire": {
+    "LAC": [
+     "Darius Garland (G, 31 min/game) out — Injury/Illness - Left Ankle Sprain (2026-12-26, MEM@LAC). Prior reporting (2026-12-26): Garland (ankle) is listed as out for Saturday's game versus Memphis. Garland tweaked his ankle in Wednesday's 114-109 victory over…"
+    ],
+    "PHI": [
+     "Joel Embiid (F-C, 31 min/game) out — Embiid (ankle) has been ruled out for Friday's game against the Lakers, per the official NBA injury report. Embiid will miss his third consecutive contest due to a left ankle sprain and bone bruise and is expected to…"
+    ]
+   },
+   "history": {
+    "Clippers": {
+     "n": 6,
+     "higher": 4,
+     "lower": 1,
+     "avg": 0.6,
+     "last": 3.4
+    },
+    "76ers": {
+     "n": 6,
+     "higher": 0,
+     "lower": 3,
+     "avg": -2.6,
+     "last": -5.2
+    }
+   },
+   "what_changed": {
+    "Clippers": {
+     "out": [
+      {
+       "player": "Isaiah Jackson",
+       "status": "out",
+       "pts": 0.7,
+       "missed": 2
+      }
+     ]
+    },
+    "76ers": {
+     "out": [
+      {
+       "player": "Joel Embiid",
+       "status": "out",
+       "pts": 0.5,
+       "missed": 3
+      }
+     ]
+    }
+   },
+   "rating_change": {
+    "Clippers": {
+     "from_date": "2026-12-19",
+     "from": -4.2,
+     "to_date": "2026-12-26",
+     "to": -5.7,
+     "change": -1.6
+    }
+   },
+   "injury_pts": {
+    "Clippers": 0.7,
+    "76ers": 0.5
+   },
+   "injured_counted": {
+    "Clippers": [
+     "Isaiah Jackson"
+    ],
+    "76ers": [
+     "Joel Embiid"
+    ]
+   },
+   "gap_after_injuries": -0.2
+  },
+  {
+   "gid": "20261227_MEM_LAL",
+   "home": "LAL",
+   "away": "MEM",
+   "home_name": "Lakers",
+   "away_name": "Grizzlies",
+   "weather": null,
+   "kick": "2026-12-27T21:00:00-05:00",
+   "ours": 3.5,
+   "market": null,
+   "opened": null,
+   "gap": null,
+   "gap_flag": false,
+   "ours_text": "Lakers −3.5",
+   "market_text": null,
+   "unit": "pts",
+   "sources": {},
+   "injury_wire": {
+    "LAL": [
+     "Luka Doncic (F-G, 35 min/game) day-to-day — Doncic (quadriceps) has been ruled out for Friday's game against the 76ers. Doncic suffered a right quadriceps contusion in Wednesday's loss to the Nuggets and will be held out of action Christmas Day. In the star…"
+    ],
+    "MEM": [
+     "Ty Jerome (G, 29 min/game) out — Injury/Illness - Right Hamstring Strain (2026-12-26, MEM@LAC). Prior reporting (2026-12-10): Jerome will miss at least three weeks due to a moderate right hamstring strain, NBA reporter Marc Stein reports. The upstart…"
+    ]
+   },
+   "history": {
+    "Lakers": {
+     "n": 6,
+     "higher": 3,
+     "lower": 2,
+     "avg": 0.2,
+     "last": 5.2
+    },
+    "Grizzlies": {
+     "n": 6,
+     "higher": 1,
+     "lower": 3,
+     "avg": -0.6,
+     "last": -2.6
+    }
+   },
+   "what_changed": {
+    "Lakers": {
+     "market_lately": 2.9
+    },
+    "Grizzlies": {}
+   },
+   "rating_change": {
+    "Grizzlies": {
+     "from_date": "2026-12-19",
+     "from": -0.1,
+     "to_date": "2026-12-26",
+     "to": 1.3,
+     "change": 1.4
+    }
+   }
+  },
+  {
+   "gid": "20261228_NO_TOR",
+   "home": "TOR",
+   "away": "NO",
+   "home_name": "Raptors",
+   "away_name": "Pelicans",
+   "weather": null,
+   "kick": "2026-12-28T19:30:00-05:00",
+   "ours": 4.5,
+   "market": null,
+   "opened": null,
+   "gap": null,
+   "gap_flag": false,
+   "ours_text": "Raptors −4.5",
+   "market_text": null,
+   "unit": "pts",
+   "sources": {},
+   "injury_wire": {
+    "TOR": [
+     "Scottie Barnes (G-F, 34 min/game) out — Injury/Illness - Right Knee Strain (2026-12-26, TOR@ORL). Prior reporting (2026-12-20): Head coach Darko Rajakovic said Sunday that Barnes will miss at least one more week due to a right knee hyperextension, though he…"
+    ],
+    "NO": []
+   },
+   "history": {
+    "Raptors": {
+     "n": 6,
+     "higher": 4,
+     "lower": 2,
+     "avg": 1.3,
+     "last": 2.6
+    },
+    "Pelicans": {
+     "n": 6,
+     "higher": 1,
+     "lower": 3,
+     "avg": -1.2,
+     "last": -2.8
+    }
+   },
+   "what_changed": {
+    "Raptors": {
+     "market_lately": -1.2,
+     "out": [
+      {
+       "player": "Scottie Barnes",
+       "status": "out",
+       "pts": 0.5,
+       "missed": 4
+      }
+     ]
+    },
+    "Pelicans": {
+     "market_lately": 1.2,
+     "back": [
+      {
+       "player": "Michael Porter Jr.",
+       "status": "played the last game",
+       "pts": 0.5,
+       "missed": 0
+      },
+      {
+       "player": "Karlo Matkovic",
+       "status": "available",
+       "pts": 0.5,
+       "missed": 10
+      }
+     ]
+    }
+   },
+   "rating_change": {
+    "Raptors": {
+     "from_date": "2026-12-19",
+     "from": 0.0,
+     "to_date": "2026-12-26",
+     "to": -1.9,
+     "change": -1.9
+    }
+   },
+   "injury_pts": {
+    "Raptors": 0.5,
+    "Pelicans": 0
+   },
+   "injured_counted": {
+    "Raptors": [
+     "Scottie Barnes"
+    ],
+    "Pelicans": []
+   },
+   "gap_after_injuries": -1.5
+  },
+  {
+   "gid": "20261228_CLE_BOS",
+   "home": "BOS",
+   "away": "CLE",
+   "home_name": "Celtics",
+   "away_name": "Cavaliers",
+   "weather": null,
+   "kick": "2026-12-28T20:00:00-05:00",
+   "ours": 10.3,
+   "market": null,
+   "opened": null,
+   "gap": null,
+   "gap_flag": false,
+   "ours_text": "Celtics −10.5",
+   "market_text": null,
+   "unit": "pts",
+   "sources": {},
+   "injury_wire": {
+    "BOS": [],
+    "CLE": []
+   },
+   "history": {
+    "Celtics": {
+     "n": 6,
+     "higher": 3,
+     "lower": 2,
+     "avg": 0.6,
+     "last": -0.4
+    },
+    "Cavaliers": {
+     "n": 6,
+     "higher": 0,
+     "lower": 6,
+     "avg": -2.9,
+     "last": -3.3
+    }
+   },
+   "what_changed": {
+    "Celtics": {},
+    "Cavaliers": {
+     "market_lately": 2.1,
+     "back": [
+      {
+       "player": "Evan Mobley",
+       "status": "played the last game",
+       "pts": 0.5,
+       "missed": 0
+      }
+     ]
+    }
+   },
+   "rating_change": {
+    "Celtics": {
+     "from_date": "2026-12-19",
+     "from": 7.1,
+     "to_date": "2026-12-26",
+     "to": 8.7,
+     "change": 1.6
+    },
+    "Cavaliers": {
+     "from_date": "2026-12-19",
+     "from": 0.2,
+     "to_date": "2026-12-26",
+     "to": 1.4,
+     "change": 1.1
+    }
+   },
+   "gap_after_injuries": -0.5
+  },
+  {
+   "gid": "20261228_GS_PHX",
+   "home": "PHX",
+   "away": "GS",
+   "home_name": "Suns",
+   "away_name": "Warriors",
+   "weather": null,
+   "kick": "2026-12-28T21:00:00-05:00",
+   "ours": 3.2,
+   "market": null,
+   "opened": null,
+   "gap": null,
+   "gap_flag": false,
+   "ours_text": "Suns −3",
+   "market_text": null,
+   "unit": "pts",
+   "sources": {},
+   "injury_wire": {
+    "PHX": [
+     "Dillon Brooks (G-F, 29 min/game) out — Injury/Illness - Left Knee Tendon Strain (2026-12-26, PHX@DAL). Prior reporting (2026-12-24): Brooks remains week-to-week in his recovery from a left knee strain, Hayden Cilley of ClutchPoints.com reports. Brooks has…"
+    ],
+    "GS": []
+   },
+   "history": {
+    "Suns": {
+     "n": 6,
+     "higher": 2,
+     "lower": 2,
+     "avg": 0.5,
+     "last": -2.2
+    },
+    "Warriors": {
+     "n": 6,
+     "higher": 3,
+     "lower": 2,
+     "avg": -0.3,
+     "last": 0.3
+    }
+   },
+   "what_changed": {
+    "Suns": {},
+    "Warriors": {}
+   },
+   "rating_change": {
+    "Warriors": {
+     "from_date": "2026-12-19",
+     "from": -0.8,
+     "to_date": "2026-12-26",
+     "to": -1.3,
+     "change": -0.5
+    }
+   }
+  },
+  {
+   "gid": "20261228_MIN_DEN",
+   "home": "DEN",
+   "away": "MIN",
+   "home_name": "Nuggets",
+   "away_name": "Timberwolves",
+   "weather": null,
+   "kick": "2026-12-28T22:30:00-05:00",
+   "ours": 3.3,
+   "market": null,
+   "opened": null,
+   "gap": null,
+   "gap_flag": false,
+   "ours_text": "Nuggets −3.5",
+   "market_text": null,
+   "unit": "pts",
+   "sources": {},
+   "injury_wire": {
+    "DEN": [
+     "Rui Hachimura (F, 28 min/game) day-to-day — Hachimura (illness) has been ruled out for Friday's game against the Warriors. Hachimura popped up on Friday's injury report due to an illness, which is severe enough for him to not play against Golden State.…"
+    ],
+    "MIN": [
+     "Anthony Edwards (G, 34 min/game) out — Edwards (knee) is aiming for a mid-to-late January return, Shams Charania of ESPN reports. Minnesota has been without its franchise cornerstone since late October, but a rough timetable for his return has come to…",
+     "Jonathan Kuminga (F, 32 min/game) day-to-day — Kuminga (foot/heel) has been ruled out for Friday's game against the Thunder. Kuminga will miss his first game since Nov. 17 as Minnesota manages his right foot and heel injury. Trey Lyles and Jaden McDaniels…"
+    ]
+   },
+   "history": {
+    "Nuggets": {
+     "n": 6,
+     "higher": 1,
+     "lower": 4,
+     "avg": -1.1,
+     "last": -0.3
+    },
+    "Timberwolves": {
+     "n": 6,
+     "higher": 0,
+     "lower": 4,
+     "avg": -1.9,
+     "last": -3.6
+    }
+   },
+   "what_changed": {
+    "Nuggets": {
+     "market_lately": -1.7
+    },
+    "Timberwolves": {
+     "market_lately": 2.8
+    }
+   },
+   "rating_change": {
+    "Nuggets": {
+     "from_date": "2026-12-19",
+     "from": 3.5,
+     "to_date": "2026-12-26",
+     "to": 4.3,
+     "change": 0.8
+    }
+   }
+  }
+ ]
+}
