@@ -1,6 +1,6 @@
 {
  "sport": "cbb",
- "generated": "2026-12-26T02:22:32-05:00",
+ "generated": "2026-12-26T11:42:25-05:00",
  "teams": {
   "Dayton": {
    "checked": "2026-12-26T02:22:32-05:00",
@@ -272,7 +272,7 @@
    ]
   },
   "Washington": {
-   "checked": "2026-12-23T02:18:02-05:00",
+   "checked": "2026-12-26T11:42:25-05:00",
    "watch": [
     {
      "direction": "too_high",
@@ -449,15 +449,15 @@
    "checked": "2026-12-19T20:20:44-05:00"
   },
   "Clemson": {
-   "checked": "2026-12-22T12:02:07-05:00",
+   "checked": "2026-12-26T11:42:25-05:00",
    "watch": [
     {
      "direction": "too_high",
      "since": "2026-12-15",
-     "text": "Clemson is without center Carter Welling (knee), guards Zac Foster (torn ACL) and Harris Reynolds, and transfer guard Honor Huff did not play at TCU on Dec. 12 and is still listed questionable (eligibility), so its backcourt is thin.",
-     "source": "Covers injury report",
-     "url": "https://www.covers.com/sport/basketball/ncaab/injuries",
-     "date": "2026-12-22"
+     "text": "Clemson's backcourt is thin: guard Zac Foster has a torn ACL and center Carter Welling has a knee injury.",
+     "source": "Post and Courier",
+     "url": "https://www.postandcourier.com/sports/clemson/clemson-mens-basketball-honor-huff-tcu-debut-advance/article_cd83ccd2-846e-4600-994f-44837c8e52ee.html",
+     "date": "2026-12-15"
     }
    ]
   },
@@ -523,15 +523,15 @@
   "LSU": {
    "watch": [
     {
-     "direction": "too_high",
+     "direction": "unclear",
      "since": "2026-12-18",
-     "text": "LSU guard Skyy Clark is reported out after a court ruling left him ineligible, and guard Austin Nunez is out after foot surgery; LSU's line fell about a point after the Clark news.",
-     "source": "Predictem",
-     "url": "https://www.predictem.com/college-basketball/high-point-vs-lsu-odds-picks-preview-dec-18-2026/",
-     "date": "2026-12-18"
+     "text": "Skyy Clark was ruled ineligible, then a Louisiana court order restored his eligibility, and he scored 22 against High Point on Dec. 18. The order runs to a Jan. 5 hearing.",
+     "source": "ESPN",
+     "url": "https://www.espn.com/mens-college-basketball/story/_/id/50822066/lsu-tigers-basketball-skyy-clark-cleared-play-judge-grants-temporary-injunction",
+     "date": "2026-12-19"
     }
    ],
-   "checked": "2026-12-18T18:23:08-05:00"
+   "checked": "2026-12-26T11:42:25-05:00"
   },
   "Marquette": {
    "checked": "2026-12-23T16:46:36-05:00",
@@ -767,8 +767,17 @@
    "checked": "2026-12-23T13:20:33-05:00"
   },
   "UCLA": {
-   "watch": [],
-   "checked": "2026-12-25T11:41:33-05:00"
+   "watch": [
+    {
+     "direction": "too_high",
+     "since": "2026-12-22",
+     "text": "UCLA's Trent Perry has missed the last two games (Quinnipiac and UC Riverside) with a groin injury. Coach Mick Cronin said \"I hope so\" when asked if he plays against San Diego State, so his status is undecided.",
+     "source": "Sports Illustrated",
+     "url": "https://www.si.com/college/ucla/bruins-what-mick-cronin-update-trent-perry-means",
+     "date": "2026-12-23"
+    }
+   ],
+   "checked": "2026-12-26T11:42:25-05:00"
   },
   "Saint Mary's": {
    "watch": [],
@@ -879,15 +888,15 @@
    "checked": "2026-12-19T18:09:04-05:00"
   },
   "Syracuse": {
-   "checked": "2026-12-23T02:18:02-05:00",
+   "checked": "2026-12-26T11:42:25-05:00",
    "watch": [
     {
      "direction": "too_low",
      "since": "2026-12-08",
-     "text": "Syracuse guard Aiden Tobiason is out with a hamstring problem and guard Gavin Doty is out indefinitely; Garwey Dual is playing again after an ankle injury. If Tobiason returns our rating is likely too low.",
-     "source": "Yahoo Sports",
-     "url": "https://sports.yahoo.com/mens-college-basketball/articles/syracuse-dealt-injury-updates-garwey-211426172.html",
-     "date": "2026-12-17"
+     "text": "Syracuse beat Binghamton 92-44 without Gavin Doty (knee surgery, hopes to return mid-February), Sadiq White Jr., Francis Folefac and Aiden Tobiason. Tobiason, White and Folefac could return by the end of the month.",
+     "source": "The Daily Orange",
+     "url": "https://dailyorange.com/2026/12/acc-tuneup-syracuse-binghamton-win-weakened-rotation/",
+     "date": "2026-12-22"
     }
    ]
   },
@@ -909,14 +918,14 @@
    ]
   },
   "Florida State": {
-   "checked": "2026-12-20T11:42:04-05:00",
+   "checked": "2026-12-26T11:42:25-05:00",
    "watch": [
     {
      "direction": "too_high",
      "since": "2026-11-24",
-     "text": "Forward Shon Abaev is out for the season (ankle) and guard Anthony Robinson II is out (shoulder), so Florida State is weaker than its season results. Guard Martay Barnes is questionable.",
-     "source": "Covers",
-     "url": "https://www.covers.com/sport/basketball/ncaab/injuries",
+     "text": "Florida State forward Shon Abaev is out for the season (ankle), so the Seminoles are weaker than their season results. Guard Anthony Robinson II is back from his shoulder injury.",
+     "source": "Yahoo Sports",
+     "url": "https://sports.yahoo.com/mens-college-basketball/articles/fsu-mens-basketball-injury-shon-180146803.html",
      "date": "2026-12-20"
     }
    ]
@@ -977,15 +986,15 @@
    "checked": "2026-12-20T19:25:46-05:00"
   },
   "NC State": {
-   "checked": "2026-12-19T17:30:00-05:00",
+   "checked": "2026-12-26T11:42:25-05:00",
    "watch": [
     {
      "direction": "too_high",
      "since": "2026-12-06",
-     "text": "Center Kyle Evans (16.4 minutes a game) has a rib-cartilage injury and was ruled out for the Dec. 19 game at Ole Miss by coach Justin Gainey, after missing the UNC loss.",
+     "text": "NC State center Kyle Evans missed three games with a rib injury, then played 16 minutes off the bench in the Dec. 19 loss at Ole Miss. Coach Justin Gainey has said his workload is still building.",
      "source": "Pack Insider",
      "url": "https://packinsider.com/2026/12/13/gainey-rules-out-kyle-evans-for-unc-and-ole-miss-heres-what-the-numbers-say-that-costs-nc-state/",
-     "date": "2026-12-13"
+     "date": "2026-12-19"
     }
    ]
   },
@@ -5178,10 +5187,42 @@
    "checked": "2026-12-22T18:18:28-05:00"
   },
   "401926140": {
-   "checked": "2026-12-25T11:41:33-05:00",
+   "checked": "2026-12-26T11:42:25-05:00",
    "swings": {
-    "UCLA": "Nothing found: the market moved on UCLA without a clear reason; no men's team injury or lineup news turned up in searches on Dec. 25."
-   }
+    "UCLA": "Nothing found in the market's move except Trent Perry's groin injury: he missed the last two games and Cronin only 'hopes' he plays (Dec. 23)."
+   },
+   "story": "UCLA guard Trent Perry has missed two games with a groin injury, and coach Mick Cronin says only that he hopes Perry plays. If he sits, UCLA is weaker than its recent results.",
+   "basis": "team"
+  },
+  "401921814": {
+   "checked": "2026-12-26T11:42:25-05:00",
+   "story": "LSU keeps guard Skyy Clark for now: a Louisiana court order restored his eligibility until a Jan. 5 hearing, and he scored 22 against High Point. Guard Austin Nunez remains out after foot surgery. Washington State has questions about forward Dominik Robinson and guard Sebastian Akins.",
+   "basis": "reported"
+  },
+  "401924726": {
+   "checked": "2026-12-26T11:42:25-05:00",
+   "story": "Washington guard Wesley Yates III (calf) and forward Mamadou Traore are the main absences for the Huskies, and our rating includes games played without them. We found no newer update on either. Cornell has nothing to report.",
+   "basis": "reported"
+  },
+  "401918095": {
+   "checked": "2026-12-26T11:42:25-05:00",
+   "story": "Clemson's backcourt is thin, with guard Zac Foster out for the season (torn ACL) and center Carter Welling hurt. Virginia has nothing to report.",
+   "basis": "unclear"
+  },
+  "401918093": {
+   "checked": "2026-12-26T11:42:25-05:00",
+   "story": "Syracuse is missing Gavin Doty (knee surgery, back in February) and was without three other rotation players for its last win; Aiden Tobiason, Sadiq White Jr. and Francis Folefac could return by month's end. Florida State loses forward Shon Abaev for the season but has guard Anthony Robinson II back.",
+   "basis": "reported"
+  },
+  "401909770": {
+   "checked": "2026-12-26T11:42:25-05:00",
+   "story": "Colorado forwards Noah Feddersen (practice fall) and Justin Neely (knee) played limited minutes on Dec. 15. We found no newer update. Denver has nothing to report.",
+   "basis": "reported"
+  },
+  "401918094": {
+   "checked": "2026-12-26T11:42:25-05:00",
+   "story": "NC State center Kyle Evans is back after three missed games but played only 16 minutes at Ole Miss. Miami has nothing to report.",
+   "basis": "reported"
   }
  }
 }

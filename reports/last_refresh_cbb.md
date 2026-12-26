@@ -1,5 +1,5 @@
-Date: 2026-12-25 16:55
+Date: 2026-12-26 11:55
 Status: pushed
-Week 20261225; inputs built 2026-12-25 16:20 ET; late check: no CBB games today (Christmas), next tip-offs Dec 28
-Injury Wire: 3 items (Oklahoma State Burks out, Kansas Stokes questionable, Syracuse Doty out for months, added late)
-Research Assistant: no new notes; morning notes carried (no gap games flagged; next games Dec 28-29)
+Week 20261226 (slate Dec 28-29, 12 games); inputs built 11:24 ET. Injury Wire: 3 items carried (Oklahoma State Burks out, Kansas Stokes, Syracuse Doty); Washington "Howell" story is women's basketball, skipped.
+Research Assistant: 8 teams re-checked with rating-watch items; 0 gap games flagged (no gaps >= 4); UCLA swing explained (Trent Perry groin, status undecided); LSU Skyy Clark ruling updated (eligibility restored to Jan. 5 hearing).
+Full run (last notes were not from the laptop within 90 min). Warning: searches were noisy; many teams not individually re-checked.
