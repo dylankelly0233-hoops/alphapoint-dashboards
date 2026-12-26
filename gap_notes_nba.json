@@ -1,1550 +1,1575 @@
 {
- "sport": "nba",
- "generated": "2026-12-26T14:23:43-05:00",
- "teams": {
-  "CLE": {
-   "checked": "2026-12-23T17:41:11-05:00",
-   "tonight": {
-    "gid": "20261223_CLE_WSH",
-    "text": "Cavaliers Nae'Qwan Tomlin and Jaylon Tyson are out; Peyton Watson is questionable.",
-    "source": "RotoWire NBA lineups",
-    "url": "https://www.rotowire.com/basketball/nba-lineups.php",
-    "date": "2026-12-23"
-   },
-   "watch": []
-  },
-  "ORL": {
-   "checked": "2026-12-26T14:23:43-05:00",
-   "tonight": {
-    "gid": "20261226_TOR_ORL",
-    "text": "Magic Paolo Banchero, Jonathan Isaac, Noah Penda, Jett Richardson, Franz Wagner and Isaiah Nelson are out.",
-    "source": "RotoWire NBA lineups",
-    "url": "https://www.rotowire.com/basketball/nba-lineups.php",
-    "date": "2026-12-26"
-   },
-   "watch": []
-  },
-  "UTAH": {
-   "checked": "2026-12-26T12:20:54-05:00",
-   "tonight": {
-    "gid": "20261226_IND_UTAH",
-    "text": "Jazz guard Darryn Peterson and Josh Green are out; Lauri Markkanen and Jusuf Nurkic are questionable.",
-    "source": "RotoWire NBA lineups",
-    "url": "https://www.rotowire.com/basketball/nba-lineups.php",
-    "date": "2026-12-26"
-   },
-   "watch": []
-  },
-  "MIL": {
-   "checked": "2026-12-23T18:30:00-05:00",
-   "tonight": {
-    "gid": "20261223_MIN_MIL",
-    "text": "Bucks Tyler Herro, Myles Turner, Jaime Jaquez and Caris LeVert are out; Nate Ament is questionable.",
-    "source": "RotoWire NBA lineups",
-    "url": "https://www.rotowire.com/basketball/nba-lineups.php",
-    "date": "2026-12-23"
-   },
-   "watch": []
-  },
-  "NY": {
-   "checked": "2026-12-25T08:20:45-05:00",
-   "tonight": {
-    "gid": "20261225_SA_NY",
-    "text": "Knicks guard Jordan Clarkson is questionable; Miles McBride, Landry Shamet and Mohamed Diawara are out.",
-    "source": "RotoWire NBA lineups",
-    "url": "https://www.rotowire.com/basketball/nba-lineups.php",
-    "date": "2026-12-25"
-   },
-   "watch": []
-  },
-  "WSH": {
-   "checked": "2026-12-26T11:21:09-05:00",
-   "tonight": {
-    "gid": "20261226_POR_WSH",
-    "text": "Wizards Anthony Davis (mid-back soreness) and KyShawn George (groin) are questionable; Champagnie, Vukcevic and Watkins are out.",
-    "source": "FantasyPros",
-    "url": "https://www.fantasypros.com/nba/news/629179/anthony-davis-back-listed-questionable-saturday.php",
-    "date": "2026-12-26"
-   },
-   "watch": [
-    {
-     "direction": "unclear",
-     "since": "2026-11-28",
-     "text": "The Wizards fired head coach Brian Keefe on Nov. 28; Adam Caporn is interim coach for the rest of the season.",
-     "source": "Eurohoops",
-     "url": "https://www.eurohoops.net/en/nba-news/2042441/the-washington-wizards-part-ways-with-brian-keefe/",
-     "date": "2026-11-28"
+  "sport": "nba",
+  "generated": "2026-12-26T16:51:37-05:00",
+  "teams": {
+    "CLE": {
+      "checked": "2026-12-23T17:41:11-05:00",
+      "tonight": {
+        "gid": "20261223_CLE_WSH",
+        "text": "Cavaliers Nae'Qwan Tomlin and Jaylon Tyson are out; Peyton Watson is questionable.",
+        "source": "RotoWire NBA lineups",
+        "url": "https://www.rotowire.com/basketball/nba-lineups.php",
+        "date": "2026-12-23"
+      },
+      "watch": []
+    },
+    "ORL": {
+      "checked": "2026-12-26T14:23:43-05:00",
+      "tonight": {
+        "gid": "20261226_TOR_ORL",
+        "text": "Magic Paolo Banchero, Jonathan Isaac, Noah Penda, Jett Richardson, Franz Wagner and Isaiah Nelson are out.",
+        "source": "RotoWire NBA lineups",
+        "url": "https://www.rotowire.com/basketball/nba-lineups.php",
+        "date": "2026-12-26"
+      },
+      "watch": []
+    },
+    "UTAH": {
+      "checked": "2026-12-26T12:20:54-05:00",
+      "tonight": {
+        "gid": "20261226_IND_UTAH",
+        "text": "Jazz guard Darryn Peterson and Josh Green are out; Lauri Markkanen and Jusuf Nurkic are questionable.",
+        "source": "RotoWire NBA lineups",
+        "url": "https://www.rotowire.com/basketball/nba-lineups.php",
+        "date": "2026-12-26"
+      },
+      "watch": []
+    },
+    "MIL": {
+      "checked": "2026-12-23T18:30:00-05:00",
+      "tonight": {
+        "gid": "20261223_MIN_MIL",
+        "text": "Bucks Tyler Herro, Myles Turner, Jaime Jaquez and Caris LeVert are out; Nate Ament is questionable.",
+        "source": "RotoWire NBA lineups",
+        "url": "https://www.rotowire.com/basketball/nba-lineups.php",
+        "date": "2026-12-23"
+      },
+      "watch": []
+    },
+    "NY": {
+      "checked": "2026-12-25T08:20:45-05:00",
+      "tonight": {
+        "gid": "20261225_SA_NY",
+        "text": "Knicks guard Jordan Clarkson is questionable; Miles McBride, Landry Shamet and Mohamed Diawara are out.",
+        "source": "RotoWire NBA lineups",
+        "url": "https://www.rotowire.com/basketball/nba-lineups.php",
+        "date": "2026-12-25"
+      },
+      "watch": []
+    },
+    "WSH": {
+      "checked": "2026-12-26T11:21:09-05:00",
+      "tonight": {
+        "gid": "20261226_POR_WSH",
+        "text": "Wizards Anthony Davis (mid-back soreness) and KyShawn George (groin) are questionable; Champagnie, Vukcevic and Watkins are out.",
+        "source": "FantasyPros",
+        "url": "https://www.fantasypros.com/nba/news/629179/anthony-davis-back-listed-questionable-saturday.php",
+        "date": "2026-12-26"
+      },
+      "watch": [
+        {
+          "direction": "unclear",
+          "since": "2026-11-28",
+          "text": "The Wizards fired head coach Brian Keefe on Nov. 28; Adam Caporn is interim coach for the rest of the season.",
+          "source": "Eurohoops",
+          "url": "https://www.eurohoops.net/en/nba-news/2042441/the-washington-wizards-part-ways-with-brian-keefe/",
+          "date": "2026-11-28"
+        }
+      ]
+    },
+    "MIN": {
+      "checked": "2026-12-25T18:21:00-05:00",
+      "tonight": {
+        "gid": "20261225_OKC_MIN",
+        "text": "Timberwolves Anthony Edwards, Jonathan Kuminga, Bones Hyland, Terrence Shannon and Joan Beringer are out; Donte DiVincenzo is questionable.",
+        "source": "NBA official injury report (6:00 PM ET)",
+        "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-25_06_00PM.pdf",
+        "date": "2026-12-25"
+      },
+      "watch": [
+        {
+          "direction": "too_high",
+          "since": "2026-12-25",
+          "text": "Jonathan Kuminga (foot/heel) is out and Anthony Edwards remains out, so the Timberwolves are likely weaker than their rating suggests.",
+          "source": "NBA official injury report (6:00 PM ET)",
+          "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-25_06_00PM.pdf",
+          "date": "2026-12-25"
+        }
+      ]
+    },
+    "LAC": {
+      "checked": "2026-12-26T16:51:37-05:00",
+      "tonight": {
+        "gid": "20261226_MEM_LAC",
+        "text": "Darius Garland (ankle), Isaiah Jackson (illness) and Bradley Beal (knee) are out.",
+        "source": "CBS Sports NBA injuries",
+        "url": "https://www.cbssports.com/nba/injuries/",
+        "date": "2026-12-26"
+      },
+      "watch": []
+    },
+    "OKC": {
+      "checked": "2026-12-25T18:21:00-05:00",
+      "tonight": {
+        "gid": "20261225_OKC_MIN",
+        "text": "Thunder stars Chet Holmgren and Jalen Williams are out, along with Ajay Mitchell (torn ACL and MCL), Cason Wallace, Thomas Sorber and Jaylin Williams.",
+        "source": "NBA official injury report (6:00 PM ET)",
+        "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-25_06_00PM.pdf",
+        "date": "2026-12-25"
+      },
+      "watch": []
+    },
+    "DEN": {
+      "checked": "2026-12-25T15:21:09-05:00",
+      "tonight": {
+        "gid": "20261225_DEN_GS",
+        "text": "Nuggets Trevon Brazile, DeMar DeRozan (personal reasons) and Spencer Jones are out.",
+        "source": "NBA official injury report (3:00 PM ET)",
+        "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-25_03_00PM.pdf",
+        "date": "2026-12-25"
+      },
+      "watch": []
+    },
+    "SAC": {
+      "checked": "2026-12-23T20:20:45-05:00",
+      "tonight": {
+        "gid": "20261223_DAL_SAC",
+        "text": "Kings forward Keegan Murray and Leaky Black are out; Domantas Sabonis is expected to start.",
+        "source": "RotoWire NBA lineups",
+        "url": "https://www.rotowire.com/basketball/nba-lineups.php",
+        "date": "2026-12-23"
+      },
+      "watch": [
+        {
+          "direction": "unclear",
+          "since": "2026-12-03",
+          "text": "The Kings fired head coach Doug Christie on Dec. 3, and Mike Woodson is now interim coach. Our ratings include games under both coaches.",
+          "source": "Eurohoops",
+          "url": "https://www.eurohoops.net/en/nba-news/2044289/sacramento-kings-fire-head-coach-doug-christie/",
+          "date": "2026-12-03"
+        }
+      ]
+    },
+    "LAL": {
+      "checked": "2026-12-25T15:21:09-05:00",
+      "tonight": {
+        "gid": "20261225_PHI_LAL",
+        "text": "Luka Doncic is out with a right quadriceps contusion; Quentin Grimes is available.",
+        "source": "NBA official injury report (3:00 PM ET)",
+        "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-25_03_00PM.pdf",
+        "date": "2026-12-25"
+      },
+      "watch": []
+    },
+    "MIA": {
+      "checked": "2026-12-25T09:50:00-05:00",
+      "tonight": {
+        "gid": "20261225_MIA_BOS",
+        "text": "No Heat players are listed on the injury report.",
+        "source": "RotoWire NBA lineups",
+        "url": "https://www.rotowire.com/basketball/nba-lineups.php",
+        "date": "2026-12-25"
+      },
+      "watch": []
+    },
+    "IND": {
+      "checked": "2026-12-26T12:20:54-05:00",
+      "tonight": {
+        "gid": "20261226_IND_UTAH",
+        "text": "Pacers guard Tyrese Haliburton is out, along with Quenton Jackson and Ben Sheppard; no one is listed questionable.",
+        "source": "RotoWire NBA lineups",
+        "url": "https://www.rotowire.com/basketball/nba-lineups.php",
+        "date": "2026-12-26"
+      },
+      "watch": []
+    },
+    "CHA": {
+      "checked": "2026-12-26T11:21:09-05:00",
+      "tonight": {
+        "gid": "20261226_CHA_ATL",
+        "text": "Hornets Coby White (groin), Kon Knueppel (hamstring) and Moussa Diabate (concussion symptoms) are out; Grayson Allen (knee) is questionable.",
+        "source": "Yahoo Sports",
+        "url": "https://sports.yahoo.com/nba/articles/hornets-vs-hawks-injury-report-223019224.html",
+        "date": "2026-12-26"
+      },
+      "watch": []
+    },
+    "TOR": {
+      "checked": "2026-12-26T14:23:43-05:00",
+      "tonight": {
+        "gid": "20261226_TOR_ORL",
+        "text": "Raptors Scottie Barnes, Trayce Jackson-Davis and Kawhi Leonard are out; Jamal Battle and Jakob Poeltl are questionable.",
+        "source": "RotoWire NBA lineups",
+        "url": "https://www.rotowire.com/basketball/nba-lineups.php",
+        "date": "2026-12-26"
+      },
+      "watch": []
+    },
+    "BKN": {
+      "checked": "2026-12-26T13:20:25-05:00",
+      "tonight": {
+        "gid": "20261226_NO_BKN",
+        "text": "Nets guard Nolan Traore is out; no one else is listed.",
+        "source": "RotoWire NBA lineups",
+        "url": "https://www.rotowire.com/basketball/nba-lineups.php",
+        "date": "2026-12-26"
+      },
+      "watch": []
+    },
+    "CHI": {
+      "checked": "2026-12-26T14:23:43-05:00",
+      "tonight": {
+        "gid": "20261226_DET_CHI",
+        "text": "Bulls forward Jalen Smith and Patrick Williams are out; Noa Essengue and Caleb Wilson are probable.",
+        "source": "RotoWire NBA lineups",
+        "url": "https://www.rotowire.com/basketball/nba-lineups.php",
+        "date": "2026-12-26"
+      },
+      "watch": []
+    },
+    "GS": {
+      "checked": "2026-12-25T15:21:09-05:00",
+      "tonight": {
+        "gid": "20261225_DEN_GS",
+        "text": "Warriors Jimmy Butler, De'Anthony Melton and Moses Moody are out and Kristaps Porzingis is not with the team; Stephen Curry is questionable and Draymond Green is probable.",
+        "source": "NBA official injury report (3:00 PM ET)",
+        "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-25_03_00PM.pdf",
+        "date": "2026-12-25"
+      },
+      "watch": []
+    },
+    "NO": {
+      "checked": "2026-12-26T13:20:25-05:00",
+      "tonight": {
+        "gid": "20261226_NO_BKN",
+        "text": "No Pelicans players are listed out or questionable.",
+        "source": "RotoWire NBA lineups",
+        "url": "https://www.rotowire.com/basketball/nba-lineups.php",
+        "date": "2026-12-26"
+      },
+      "watch": []
+    },
+    "ATL": {
+      "checked": "2026-12-26T11:21:09-05:00",
+      "tonight": {
+        "gid": "20261226_CHA_ATL",
+        "text": "Hawks forward Jalen Johnson (ankle), CJ McCollum (calf), Aaron Wiggins, Mouhamed Gueye, Asa Newell and Henri Veesaar are out.",
+        "source": "Yahoo Sports",
+        "url": "https://sports.yahoo.com/nba/articles/hornets-vs-hawks-injury-report-223019224.html",
+        "date": "2026-12-26"
+      },
+      "watch": []
+    },
+    "BOS": {
+      "checked": "2026-12-25T09:50:00-05:00",
+      "tonight": {
+        "gid": "20261225_MIA_BOS",
+        "text": "Celtics list only center Amari Williams as out.",
+        "source": "RotoWire NBA lineups",
+        "url": "https://www.rotowire.com/basketball/nba-lineups.php",
+        "date": "2026-12-25"
+      },
+      "watch": []
+    },
+    "MEM": {
+      "checked": "2026-12-26T16:51:37-05:00",
+      "tonight": {
+        "gid": "20261226_MEM_LAC",
+        "text": "Ty Jerome (hamstring), Quinten Post (ankle), Karim Lopez (hamstring) and Gregory Jackson are out.",
+        "source": "CBS Sports NBA injuries",
+        "url": "https://www.cbssports.com/nba/injuries/",
+        "date": "2026-12-26"
+      },
+      "watch": []
+    },
+    "SA": {
+      "checked": "2026-12-25T08:20:45-05:00",
+      "tonight": {
+        "gid": "20261225_SA_NY",
+        "text": "Spurs De'Aaron Fox, Keldon Johnson and Jayden Quaintance are out; Victor Wembanyama is expected to start.",
+        "source": "RotoWire NBA lineups",
+        "url": "https://www.rotowire.com/basketball/nba-lineups.php",
+        "date": "2026-12-25"
+      },
+      "watch": []
+    },
+    "DAL": {
+      "checked": "2026-12-26T14:23:43-05:00",
+      "tonight": {
+        "gid": "20261226_PHX_DAL",
+        "text": "Mavericks Kyrie Irving, Dereck Lively, P.J. Washington and Jaden Howard are out; Tyson Lawal is doubtful.",
+        "source": "RotoWire NBA lineups",
+        "url": "https://www.rotowire.com/basketball/nba-lineups.php",
+        "date": "2026-12-26"
+      },
+      "watch": []
+    },
+    "DET": {
+      "checked": "2026-12-26T14:23:43-05:00",
+      "tonight": {
+        "gid": "20261226_DET_CHI",
+        "text": "Pistons guard Cade Cunningham, center Jalen Duren and Taurean Prince are out.",
+        "source": "RotoWire NBA lineups",
+        "url": "https://www.rotowire.com/basketball/nba-lineups.php",
+        "date": "2026-12-26"
+      },
+      "watch": []
+    },
+    "HOU": {
+      "checked": "2026-12-23T14:04:09-05:00",
+      "tonight": {
+        "gid": "20261223_HOU_PHI",
+        "text": "Rockets forward Jabari Smith Jr. is out; Tari Eason and Marcus Smart are questionable.",
+        "source": "RotoWire NBA lineups",
+        "url": "https://www.rotowire.com/basketball/nba-lineups.php",
+        "date": "2026-12-23"
+      },
+      "watch": []
+    },
+    "PHI": {
+      "checked": "2026-12-25T15:21:09-05:00",
+      "tonight": {
+        "gid": "20261225_PHI_LAL",
+        "text": "Joel Embiid and Ariel Hukporti are out; LeBron James is probable (back management) and Adem Bona is probable.",
+        "source": "NBA official injury report (3:00 PM ET)",
+        "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-25_03_00PM.pdf",
+        "date": "2026-12-25"
+      },
+      "watch": [
+        {
+          "direction": "too_high",
+          "since": "2026-12-25",
+          "text": "Joel Embiid is out with a left ankle sprain, so the 76ers are likely weaker than their rating suggests while LeBron James is only probable.",
+          "source": "NBA official injury report (3:00 PM ET)",
+          "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-25_03_00PM.pdf",
+          "date": "2026-12-25"
+        }
+      ]
+    },
+    "PHX": {
+      "checked": "2026-12-26T14:23:43-05:00",
+      "tonight": {
+        "gid": "20261226_PHX_DAL",
+        "text": "Suns Dillon Brooks, Koa Peat and Mark Williams are out; Collin Gillespie is questionable.",
+        "source": "RotoWire NBA lineups",
+        "url": "https://www.rotowire.com/basketball/nba-lineups.php",
+        "date": "2026-12-26"
+      },
+      "watch": []
+    },
+    "POR": {
+      "checked": "2026-12-26T11:21:09-05:00",
+      "tonight": {
+        "gid": "20261226_POR_WSH",
+        "text": "Trail Blazers guard Damian Lillard (calf), Vit Krejci and Shaedon Sharpe are out; Ja Morant is available.",
+        "source": "RotoWire NBA lineups",
+        "url": "https://www.rotowire.com/basketball/nba-lineups.php",
+        "date": "2026-12-26",
+        "checked": "2026-12-26T11:21:09-05:00"
+      },
+      "watch": []
     }
-   ]
   },
-  "MIN": {
-   "checked": "2026-12-25T18:21:00-05:00",
-   "tonight": {
-    "gid": "20261225_OKC_MIN",
-    "text": "Timberwolves Anthony Edwards, Jonathan Kuminga, Bones Hyland, Terrence Shannon and Joan Beringer are out; Donte DiVincenzo is questionable.",
-    "source": "NBA official injury report (6:00 PM ET)",
-    "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-25_06_00PM.pdf",
-    "date": "2026-12-25"
-   },
-   "watch": [
-    {
-     "direction": "too_high",
-     "since": "2026-12-25",
-     "text": "Jonathan Kuminga (foot/heel) is out and Anthony Edwards remains out, so the Timberwolves are likely weaker than their rating suggests.",
-     "source": "NBA official injury report (6:00 PM ET)",
-     "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-25_06_00PM.pdf",
-     "date": "2026-12-25"
+  "games": {
+    "20261207_MIA_IND": {
+      "checked": "2026-12-07T17:23:07-05:00",
+      "verdict": "partly",
+      "why": "Heat star Giannis Antetokounmpo is questionable (may or may not play), which helps explain why the market is higher on Indiana. Most of the difference is still unexplained.",
+      "numbers": {
+        "gap_left": 4.5
+      },
+      "sources": [
+        {
+          "source": "NBA official injury report (5:00 PM ET)",
+          "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-07_05_00PM.pdf",
+          "date": "2026-12-07"
+        }
+      ],
+      "reasons": [
+        {
+          "text": "Giannis Antetokounmpo is still questionable (may or may not play) with toe soreness on the 5:00 PM report. Indiana's Quenton Jackson, Ben Sheppard and Johnny Furphy are out; Tyrese Haliburton is not listed.",
+          "source": "NBA official injury report",
+          "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-07_05_00PM.pdf",
+          "date": "2026-12-07"
+        }
+      ]
+    },
+    "20261208_SA_MEM": {
+      "checked": "2026-12-08T20:19:56-05:00",
+      "verdict": "partly",
+      "why": "Memphis is missing Ty Jerome and rookie Cameron Boozer, with three more players game-time decisions, which hurts the Grizzlies. About 2 points are still unexplained.",
+      "numbers": {
+        "injury_pts": {
+          "Grizzlies": 0.6,
+          "Spurs": 0.6
+        },
+        "gap_left": 2.0
+      },
+      "sources": [
+        {
+          "source": "CBS Sports NBA injuries",
+          "url": "https://www.cbssports.com/nba/injuries/",
+          "date": "2026-12-08"
+        }
+      ],
+      "reasons": [
+        {
+          "text": "Jerome (hamstring) is out and Coward, Grant and Pippen are game-time decisions; Boozer has missed Memphis's last three games, so our rating already reflects his absence.",
+          "source": "CBS Sports NBA injuries",
+          "url": "https://www.cbssports.com/nba/injuries/",
+          "date": "2026-12-08"
+        }
+      ],
+      "story": "Memphis is missing guard Ty Jerome and rookie Cameron Boozer, with three more players game-time decisions, which hurts the Grizzlies. San Antonio is without Luke Kornet and Tobias Harris.",
+      "basis": "official"
+    },
+    "20261210_DET_PHI": {
+      "checked": "2026-12-10T15:21:20-05:00",
+      "verdict": "partly",
+      "basis": "reported",
+      "why": "Pistons star Cade Cunningham and big man Jalen Duren are both out, which helps the 76ers, though 76ers stars Jaylen Brown and Dean Wade are out too. Most of the difference is still unexplained.",
+      "story": "Detroit is without star guard Cade Cunningham and center Jalen Duren, who was added to the injury list on Wednesday. That hurts the Pistons. Philadelphia is missing Jaylen Brown and Dean Wade, so both teams are thin. Cunningham has missed Detroit's last three games, so those results already show up in our rating.",
+      "numbers": {
+        "gap_left": 3.0
+      },
+      "sources": [
+        {
+          "source": "CBS Sports NBA injuries",
+          "url": "https://www.cbssports.com/nba/injuries/",
+          "date": "2026-12-10"
+        }
+      ],
+      "reasons": [
+        {
+          "text": "Duren (ankle) is out through at least Dec. 16 and Cunningham (knee) through Dec. 13; Brown and Wade (both hamstring) are out for Philadelphia.",
+          "source": "CBS Sports NBA injuries",
+          "url": "https://www.cbssports.com/nba/injuries/",
+          "date": "2026-12-10"
+        }
+      ]
+    },
+    "20261210_POR_DAL": {
+      "checked": "2026-12-10T19:25:00-05:00",
+      "verdict": "partly",
+      "basis": "reported",
+      "why": "Trail Blazers guards Damian Lillard and Jrue Holiday are both out, which hurts Portland. The market has also been rating Dallas higher than we do lately. Part of the difference is still unexplained.",
+      "story": "Portland is without guards Damian Lillard and Jrue Holiday, which hurts the Trail Blazers. Lillard has missed Portland's last three games, so our rating already reflects much of that. Dallas's P.J. Washington and Walter Clayton Jr. are no longer on the injury report; Dereck Lively II is out.",
+      "numbers": {
+        "gap_left": 2.5
+      },
+      "sources": [
+        {
+          "source": "CBS Sports NBA injuries",
+          "url": "https://www.cbssports.com/nba/injuries/",
+          "date": "2026-12-10"
+        }
+      ],
+      "reasons": [
+        {
+          "text": "Lillard (calf) and Holiday (shoulder) are out through at least Dec. 12; Dallas's Washington and Clayton are no longer listed.",
+          "source": "CBS Sports NBA injuries",
+          "url": "https://www.cbssports.com/nba/injuries/",
+          "date": "2026-12-10"
+        }
+      ],
+      "update": {
+        "text": "Dallas's Washington and Clayton came off the injury report; Portland's guards remain out.",
+        "at": "2026-12-10T19:25:00-05:00"
+      }
+    },
+    "20261210_OKC_PHX": {
+      "checked": "2026-12-10T19:25:00-05:00",
+      "verdict": "unexplained",
+      "basis": "reported",
+      "why": "Nothing new on the injury report explains why the market is so much higher on Oklahoma City than our line is.",
+      "story": "Oklahoma City is again without Chet Holmgren and Jalen Williams, who also missed its last three games, so our rating already reflects that. Big man Jaylin Williams is also out, which hurts the Thunder. Phoenix guard Luke Kennard (back) is a game-time decision.",
+      "numbers": {
+        "gap_left": 3.1
+      },
+      "sources": [
+        {
+          "source": "CBS Sports NBA injuries",
+          "url": "https://www.cbssports.com/nba/injuries/",
+          "date": "2026-12-10"
+        }
+      ],
+      "reasons": [
+        {
+          "text": "The market has been rating Oklahoma City about 2 points higher than our rating in its last three games. The new absence, Jaylin Williams (back), points the other way.",
+          "source": "CBS Sports NBA injuries",
+          "url": "https://www.cbssports.com/nba/injuries/",
+          "date": "2026-12-10"
+        },
+        {
+          "text": "Phoenix's Luke Kennard (back) is a game-time decision.",
+          "source": "CBS Sports NBA injuries",
+          "url": "https://www.cbssports.com/nba/injuries/",
+          "date": "2026-12-10"
+        }
+      ],
+      "update": {
+        "text": "Phoenix's Luke Kennard is now a game-time decision with a back issue.",
+        "at": "2026-12-10T19:25:00-05:00"
+      }
+    },
+    "20261210_DEN_GS": {
+      "checked": "2026-12-10T20:19:51-05:00",
+      "verdict": "unexplained",
+      "basis": "reported",
+      "why": "The injury reports show nothing that explains why the market has Golden State slightly ahead of Denver.",
+      "story": "Denver has only Spencer Jones listed out, so it is healthier than in its loss at Detroit on Nov. 30, when Jamal Murray, Aaron Gordon and Christian Braun were out. Golden State is without Moses Moody, Kristaps Porzingis and Jimmy Butler. Gary Payton II and Stephen Curry are not on the report.",
+      "numbers": {
+        "gap_left": 5.0
+      },
+      "sources": [
+        {
+          "source": "CBS Sports NBA injuries",
+          "url": "https://www.cbssports.com/nba/injuries/",
+          "date": "2026-12-10"
+        }
+      ],
+      "reasons": [
+        {
+          "text": "Denver's only listed absence is Spencer Jones (thumb). Golden State's Moody, Porzingis and Butler are out; Payton II is no longer listed.",
+          "source": "CBS Sports NBA injuries",
+          "url": "https://www.cbssports.com/nba/injuries/",
+          "date": "2026-12-10"
+        }
+      ]
+    },
+    "20261210_UTAH_LAL": {
+      "checked": "2026-12-10T20:19:51-05:00",
+      "verdict": "explained",
+      "basis": "reported",
+      "why": "Lakers star Luka Doncic is out with a calf injury, which makes the Lakers weaker than our line assumes.",
+      "story": "Lakers star Luka Doncic is out with a calf injury, which hurts Los Angeles. Utah's Lauri Markkanen (hand) may or may not play, and Jaren Jackson Jr., Svi Mykhailiuk and Josh Green are out. Jackson and Mykhailiuk have missed Utah's recent games, so those are already in our rating.",
+      "numbers": {
+        "injury_pts": {
+          "Lakers": 3.2
+        },
+        "gap_left": 0.7
+      },
+      "sources": [
+        {
+          "source": "CBS Sports NBA injuries",
+          "url": "https://www.cbssports.com/nba/injuries/",
+          "date": "2026-12-10"
+        }
+      ],
+      "reasons": [
+        {
+          "text": "Doncic (calf) is out through at least Dec. 14; Markkanen (hand) is a game-time decision for Utah.",
+          "source": "CBS Sports NBA injuries",
+          "url": "https://www.cbssports.com/nba/injuries/",
+          "date": "2026-12-10"
+        }
+      ]
+    },
+    "20261213_BOS_BKN": {
+      "checked": "2026-12-13T14:21:51-05:00",
+      "verdict": "partly",
+      "basis": "reported",
+      "why": "Brooklyn added Trey Murphy III and Jordan Poole in a trade, and Celtics stars Paul George and Neemias Queta may rest. Part of the difference is still unexplained.",
+      "story": "Brooklyn added forward Trey Murphy III and guard Jordan Poole in a trade with New Orleans, which makes the Nets stronger than the games behind our rating. Celtics forward Paul George and center Neemias Queta (both rest) are game-time decisions, which would hurt Boston if both sit. Brooklyn is without Grant Nelson, Moe Wagner and Nolan Traore.",
+      "numbers": {
+        "gap_left": 1.5
+      },
+      "sources": [
+        {
+          "source": "Associated Press",
+          "url": "https://www.yourvalley.net/stories/murphy-and-poole-to-nets-porter-jr-and-mann-to-pelicans-in-trade-along-with-picks,748773",
+          "date": "2026-12-11"
+        },
+        {
+          "source": "CBS Sports NBA injuries",
+          "url": "https://www.cbssports.com/nba/injuries/",
+          "date": "2026-12-13"
+        }
+      ],
+      "reasons": [
+        {
+          "text": "Brooklyn's roster changed in the Dec. 10-11 trade; George and Queta are rest game-time decisions.",
+          "source": "Associated Press",
+          "url": "https://www.yourvalley.net/stories/murphy-and-poole-to-nets-porter-jr-and-mann-to-pelicans-in-trade-along-with-picks,748773",
+          "date": "2026-12-11"
+        }
+      ],
+      "update": {
+        "text": "Brooklyn added Trey Murphy III and Jordan Poole in a trade with New Orleans.",
+        "at": "2026-12-13T14:21:51-05:00"
+      }
+    },
+    "20261213_LAC_SA": {
+      "verdict": "partly",
+      "basis": "reported",
+      "why": "Spurs guard De'Aaron Fox is out and star Victor Wembanyama is a game-time decision, which weakens San Antonio. Part of the difference is still unexplained.",
+      "story": "Spurs guard De'Aaron Fox is out with a hamstring injury, and Victor Wembanyama (hip), Dylan Harper (ankle) and Tobias Harris (calf) are game-time decisions (may or may not play). That hurts San Antonio if they sit. The Clippers are without Bradley Beal; watch the final report before tip.",
+      "numbers": {
+        "gap_left": 3.0
+      },
+      "sources": [
+        {
+          "source": "CBS Sports NBA injuries",
+          "url": "https://www.cbssports.com/nba/injuries/",
+          "date": "2026-12-13"
+        },
+        {
+          "source": "ESPN NBA injuries",
+          "url": "https://www.espn.com/nba/injuries",
+          "date": "2026-12-13"
+        }
+      ],
+      "reasons": [
+        {
+          "text": "Fox is out and Wembanyama is a game-time decision; if he sits, San Antonio is weaker by about 4.8 points.",
+          "source": "CBS Sports NBA injuries",
+          "url": "https://www.cbssports.com/nba/injuries/",
+          "date": "2026-12-13"
+        }
+      ],
+      "checked": "2026-12-13T17:20:04-05:00",
+      "update": {
+        "text": "Checked 5:20 PM ET: the injury page still lists Fox out and Wembanyama, Harper and Harris as game-time decisions.",
+        "at": "2026-12-13T17:20:04-05:00"
+      }
+    },
+    "20261213_NO_SAC": {
+      "verdict": "partly",
+      "basis": "reported",
+      "why": "Kings forward Keegan Murray is out with an ankle injury, and the Pelicans just added Michael Porter Jr. in a trade. Most of the difference is still unexplained.",
+      "story": "Kings forward Keegan Murray is out tonight with an ankle injury, which hurts Sacramento. The Pelicans traded Trey Murphy III and Jordan Poole to Brooklyn for Michael Porter Jr. and Terance Mann on Dec. 10-11, so New Orleans is not the team behind our rating. Pelicans guard Bennedict Mathurin (foot) and center Karlo Matkovic (Achilles) are game-time decisions (may or may not play).",
+      "numbers": {
+        "injury_pts": {
+          "Kings": 1.5
+        },
+        "gap_left": 2.0
+      },
+      "sources": [
+        {
+          "source": "Associated Press",
+          "url": "https://www.yourvalley.net/stories/murphy-and-poole-to-nets-porter-jr-and-mann-to-pelicans-in-trade-along-with-picks,748773",
+          "date": "2026-12-11"
+        },
+        {
+          "source": "CBS Sports NBA injuries",
+          "url": "https://www.cbssports.com/nba/injuries/",
+          "date": "2026-12-13"
+        }
+      ],
+      "reasons": [
+        {
+          "text": "Kings forward Keegan Murray is out with an ankle injury; the Pelicans traded for Michael Porter Jr. and Terance Mann this week.",
+          "source": "CBS Sports NBA injuries",
+          "url": "https://www.cbssports.com/nba/injuries/",
+          "date": "2026-12-13"
+        },
+        {
+          "text": "The Pelicans' roster changed in a trade after our rating's recent games; the effect on this line is unclear.",
+          "source": "Associated Press",
+          "url": "https://www.yourvalley.net/stories/murphy-and-poole-to-nets-porter-jr-and-mann-to-pelicans-in-trade-along-with-picks,748773",
+          "date": "2026-12-11"
+        }
+      ],
+      "checked": "2026-12-13T20:20:18-05:00",
+      "verified_numbers": [
+        "10-11"
+      ],
+      "update": {
+        "text": "Kings forward Keegan Murray is now out for tonight's game.",
+        "at": "2026-12-13T20:20:18-05:00"
+      }
+    },
+    "20261213_DET_IND": {
+      "verdict": "explained",
+      "basis": "reported",
+      "why": "Detroit is missing Cade Cunningham, Jalen Duren, Paul Reed and Javonte Green, which weakens the Pistons and covers most of the difference.",
+      "story": "Pistons star Cade Cunningham is out at least two more weeks (knee). Centers Jalen Duren and Paul Reed and forward Javonte Green are also out, which hurts Detroit. Pacers guard Tyrese Haliburton (calf) is a game-time decision, which would hurt Indiana if he sits.",
+      "numbers": {
+        "gap_left": 0.6
+      },
+      "sources": [
+        {
+          "source": "CBS Sports NBA injuries",
+          "url": "https://www.cbssports.com/nba/injuries/",
+          "date": "2026-12-13"
+        },
+        {
+          "source": "ESPN NBA injuries",
+          "url": "https://www.espn.com/nba/injuries",
+          "date": "2026-12-13"
+        }
+      ],
+      "reasons": [
+        {
+          "text": "Reed and Green are newly out; with Cunningham and Duren also out, Detroit is short-handed.",
+          "source": "CBS Sports NBA injuries",
+          "url": "https://www.cbssports.com/nba/injuries/",
+          "date": "2026-12-13"
+        }
+      ],
+      "checked": "2026-12-13T15:19:39-05:00"
+    },
+    "20261214_WSH_BOS": {
+      "checked": "2026-12-14T19:14:23-05:00",
+      "verdict": "explained",
+      "basis": "reported",
+      "why": "Boston is without Jayson Tatum (rest on the second night of a back-to-back) and Mitchell Robinson, which covers most of the difference.",
+      "story": "Celtics star Jayson Tatum is sitting for rest on the second night of a back-to-back, and center Mitchell Robinson is also out. Guard Payton Pritchard is out for personal reasons. Those absences make Boston weaker than our rating, which explains most of the difference.",
+      "numbers": {
+        "injury_pts": {
+          "Celtics": 3.6
+        },
+        "gap_left": 1.0
+      },
+      "sources": [
+        {
+          "source": "CBS Sports NBA injuries",
+          "url": "https://www.cbssports.com/nba/injuries/",
+          "date": "2026-12-14"
+        }
+      ],
+      "reasons": [
+        {
+          "text": "Tatum (rest) and Robinson (rest) are out for Monday; both are listed out through at least Dec 16.",
+          "source": "CBS Sports NBA injuries",
+          "url": "https://www.cbssports.com/nba/injuries/",
+          "date": "2026-12-14"
+        }
+      ]
+    },
+    "20261214_NO_LAL": {
+      "checked": "2026-12-14T20:05:46-05:00",
+      "verdict": "partly",
+      "basis": "reported",
+      "why": "Luka Doncic (calf) is out for a second straight game, which weakens the Lakers; part of the difference is still unexplained.",
+      "story": "Lakers star Luka Doncic is out with a calf contusion for a second straight game, and guard Bronny James is out ill. Pelicans guards Bennedict Mathurin (foot) and center Karlo Matkovic (Achilles) are also out. Doncic explains much of the difference, but not all of it.",
+      "numbers": {
+        "injury_pts": {
+          "Lakers": 2.6,
+          "Pelicans": 0.8
+        },
+        "gap_left": 1.1
+      },
+      "sources": [
+        {
+          "source": "CBS Sports NBA injuries",
+          "url": "https://www.cbssports.com/nba/injuries/",
+          "date": "2026-12-14"
+        }
+      ],
+      "reasons": [
+        {
+          "text": "Doncic is out through at least Dec 16; Mathurin and Matkovic are out for New Orleans.",
+          "source": "CBS Sports NBA injuries",
+          "url": "https://www.cbssports.com/nba/injuries/",
+          "date": "2026-12-14"
+        }
+      ]
+    },
+    "20261214_MIL_DAL": {
+      "checked": "2026-12-14T19:14:23-05:00",
+      "verdict": "unexplained",
+      "basis": "reported",
+      "why": "Kyrie Irving (thumb) is out for Dallas and Milwaukee is missing three rotation players, yet the news does not explain the market being lower on Dallas.",
+      "story": "Mavericks guard Kyrie Irving is out with a thumb injury. That hurts Dallas, but our line already moves the opposite way from the market. Bucks forwards Kyle Kuzma and Jaime Jaquez Jr. are out, and center Myles Turner remains out until at least Jan 12. Nothing found makes Dallas weaker enough to justify the market.",
+      "numbers": {
+        "injury_pts": {
+          "Bucks": 0.4
+        },
+        "gap_left": 3.0
+      },
+      "sources": [
+        {
+          "source": "CBS Sports NBA injuries",
+          "url": "https://www.cbssports.com/nba/injuries/",
+          "date": "2026-12-14"
+        }
+      ],
+      "reasons": [
+        {
+          "text": "Irving is out through at least Dec 16; Kuzma and Jaquez are out, Turner out until at least Jan 12.",
+          "source": "CBS Sports NBA injuries",
+          "url": "https://www.cbssports.com/nba/injuries/",
+          "date": "2026-12-14"
+        }
+      ]
+    },
+    "20261215_SA_CLE": {
+      "checked": "2026-12-15T18:21:29-05:00",
+      "verdict": "partly",
+      "why": "Spurs guard De'Aaron Fox is out for several weeks and Dylan Harper is questionable, which could explain part of why the market is lower on San Antonio.",
+      "story": "Spurs guard De'Aaron Fox is out with a hamstring strain, and guard Dylan Harper is questionable with an ankle problem. Both missed San Antonio's last game, a win over the Clippers. Cleveland's Evan Mobley is questionable with an illness and Nae'Qwan Tomlin is out. Check the final injury report before tip-off.",
+      "basis": "reported",
+      "numbers": {
+        "gap_left": 2.5
+      },
+      "sources": [
+        {
+          "source": "iHeart Spurs vs. Cavaliers injury report",
+          "url": "https://sports.iheart.com/content/2026-12-15-spurs-vs-cavaliers-injury-report-dec-15/",
+          "date": "2026-12-15"
+        }
+      ],
+      "reasons": [
+        {
+          "text": "De'Aaron Fox is out and Dylan Harper is questionable for San Antonio; Evan Mobley is questionable for Cleveland.",
+          "source": "iHeart injury report",
+          "url": "https://sports.iheart.com/content/2026-12-15-spurs-vs-cavaliers-injury-report-dec-15/",
+          "date": "2026-12-15"
+        }
+      ]
+    },
+    "20261216_SA_TOR": {
+      "checked": "2026-12-16T17:42:27-05:00",
+      "verdict": "partly",
+      "basis": "reported",
+      "why": "San Antonio is without De'Aaron Fox and four others, and Victor Wembanyama and Dylan Harper are questionable; Toronto is without Kawhi Leonard. Most of the difference is still unexplained.",
+      "story": "Spurs guard De'Aaron Fox, Tobias Harris, Keldon Johnson, Luke Kornet and Jayden Quaintance are out, and Victor Wembanyama (glute) and Dylan Harper (ankle) are questionable (may or may not play). Raptors forward Kawhi Leonard and Trayce Jackson-Davis are out; Jamison Battle and Collin Murray-Boyles are questionable. The market moved toward Toronto today. Watch the final status of Wembanyama.",
+      "numbers": {
+        "gap_left": 3.5
+      },
+      "sources": [
+        {
+          "source": "RotoWire NBA lineups",
+          "url": "https://www.rotowire.com/basketball/nba-lineups.php",
+          "date": "2026-12-16"
+        }
+      ],
+      "reasons": [
+        {
+          "text": "Wembanyama (glute) and Harper (ankle) are questionable and five Spurs are out; Toronto is without Kawhi Leonard.",
+          "source": "RotoWire NBA lineups",
+          "url": "https://www.rotowire.com/basketball/nba-lineups.php",
+          "date": "2026-12-16"
+        }
+      ],
+      "update": {
+        "text": "Spurs add Tobias Harris and Jayden Quaintance to the out list; Wembanyama still questionable.",
+        "at": "2026-12-16T17:42:27-05:00"
+      }
+    },
+    "20261216_LAC_CHA": {
+      "checked": "2026-12-16T17:30:00-05:00",
+      "verdict": "unexplained",
+      "basis": "reported",
+      "why": "No news explains the difference: Charlotte is without Kon Knueppel and the Clippers without Bradley Beal, neither a new absence.",
+      "story": "RotoWire lists Kon Knueppel out for Charlotte and Bradley Beal, Jordan Miller and Yvan Niederhauser out for the Clippers. Our feeds show no new returns or trades that explain why the market is higher on Charlotte. The gap is unexplained.",
+      "numbers": {
+        "gap_left": 3.0
+      },
+      "sources": [
+        {
+          "source": "RotoWire NBA lineups",
+          "url": "https://www.rotowire.com/basketball/nba-lineups.php",
+          "date": "2026-12-16"
+        }
+      ],
+      "reasons": [
+        {
+          "text": "Knueppel is out for Charlotte; Beal, Miller and Niederhauser are out for the Clippers.",
+          "source": "RotoWire NBA lineups",
+          "url": "https://www.rotowire.com/basketball/nba-lineups.php",
+          "date": "2026-12-16"
+        }
+      ]
+    },
+    "20261216_GS_IND": {
+      "checked": "2026-12-16T17:42:27-05:00",
+      "verdict": "partly",
+      "basis": "reported",
+      "why": "Warriors star Stephen Curry is out along with three other Golden State players, which the market prices more heavily than our line does. Part of the difference is still unexplained.",
+      "story": "Warriors guard Stephen Curry is out, as are Jimmy Butler, Moses Moody and Kristaps Porzingis; Draymond Green is questionable (may or may not play). The market moved toward Indiana today after the news. Pacers guards Quenton Jackson and Ben Sheppard and forward Johnny Furphy are out.",
+      "numbers": {
+        "gap_left": 3.0
+      },
+      "sources": [
+        {
+          "source": "RotoWire NBA lineups",
+          "url": "https://www.rotowire.com/basketball/nba-lineups.php",
+          "date": "2026-12-16"
+        }
+      ],
+      "reasons": [
+        {
+          "text": "Warriors guard Stephen Curry and three other Warriors are out, which hurts Golden State.",
+          "source": "RotoWire NBA lineups",
+          "url": "https://www.rotowire.com/basketball/nba-lineups.php",
+          "date": "2026-12-16"
+        }
+      ]
+    },
+    "20261216_CLE_ORL": {
+      "checked": "2026-12-16T17:42:27-05:00",
+      "verdict": "partly",
+      "basis": "reported",
+      "why": "Magic stars Paolo Banchero and Franz Wagner are both out, which the market prices more than our line. Part of the difference is still unexplained.",
+      "story": "Orlando forwards Paolo Banchero and Franz Wagner are both out, along with Jonathan Isaac, Izaiyah Nelson and Noah Penda, which hurts the Magic. Cavaliers forward Nae'Qwan Tomlin is the only Cleveland player out. The market moved toward Cleveland today.",
+      "numbers": {
+        "gap_left": 2.3
+      },
+      "sources": [
+        {
+          "source": "RotoWire NBA lineups",
+          "url": "https://www.rotowire.com/basketball/nba-lineups.php",
+          "date": "2026-12-16"
+        }
+      ],
+      "reasons": [
+        {
+          "text": "Magic forwards Paolo Banchero and Franz Wagner are out; Wagner's absence is not yet in our line.",
+          "source": "RotoWire NBA lineups",
+          "url": "https://www.rotowire.com/basketball/nba-lineups.php",
+          "date": "2026-12-16"
+        }
+      ]
+    },
+    "20261216_WSH_BOS": {
+      "checked": "2026-12-16T17:42:27-05:00",
+      "verdict": "unexplained",
+      "basis": "reported",
+      "why": "Celtics guard Derrick White is resting, which does not explain why the market is lower on Boston than our line. The news doesn't show a reason.",
+      "story": "Celtics guard Derrick White is out for rest, and Wizards Justin Champagnie, Tristan Vukcevic and Jamir Watkins are out. No other news points to why the market is lower on Boston.",
+      "numbers": {
+        "gap_left": 3.5
+      },
+      "sources": [
+        {
+          "source": "RotoWire NBA lineups",
+          "url": "https://www.rotowire.com/basketball/nba-lineups.php",
+          "date": "2026-12-16"
+        }
+      ],
+      "reasons": [
+        {
+          "text": "Only Celtics guard Derrick White (rest) and three Wizards reserves are out; nothing found explains the difference.",
+          "source": "RotoWire NBA lineups",
+          "url": "https://www.rotowire.com/basketball/nba-lineups.php",
+          "date": "2026-12-16"
+        }
+      ]
+    },
+    "20261217_DAL_PHI": {
+      "checked": "2026-12-17T17:06:00-05:00",
+      "verdict": "partly",
+      "why": "Dallas is without Kyrie Irving and P.J. Washington, and 76ers star Jaylen Brown may return; our line still reflects 76ers games without him.",
+      "story": "Dallas is without guard Kyrie Irving and forward P.J. Washington. Philadelphia's Jaylen Brown and Dean Wade are questionable after missing the last three games, which our line is built on. If they play, the 76ers are better than those results show.",
+      "basis": "reported",
+      "numbers": {
+        "injury_pts": {
+          "Mavericks": 0.7
+        },
+        "gap_left": 3.5
+      },
+      "sources": [
+        {
+          "source": "Rotowire NBA lineups",
+          "url": "https://www.rotowire.com/basketball/nba-lineups.php",
+          "date": "2026-12-17"
+        },
+        {
+          "source": "CBS Sports NBA injuries",
+          "url": "https://www.cbssports.com/nba/injuries/",
+          "date": "2026-12-17"
+        }
+      ],
+      "reasons": [
+        {
+          "text": "Kyrie Irving (knee) and P.J. Washington (finger) are out for Dallas, per Rotowire's lineups page.",
+          "source": "Rotowire NBA lineups",
+          "url": "https://www.rotowire.com/basketball/nba-lineups.php",
+          "date": "2026-12-17"
+        },
+        {
+          "text": "Jaylen Brown (hamstring) and Dean Wade are questionable for Philadelphia; both missed its last three games, so our rating reflects them out.",
+          "source": "CBS Sports NBA injuries",
+          "url": "https://www.cbssports.com/nba/injuries/",
+          "date": "2026-12-17"
+        }
+      ]
+    },
+    "20261218_GS_TOR": {
+      "checked": "2026-12-18T17:16:20-05:00",
+      "verdict": "partly",
+      "basis": "reported",
+      "why": "Raptors stars Scottie Barnes and Kawhi Leonard are out, and Warriors Stephen Curry and Draymond Green are questionable. Part of the difference is still unexplained.",
+      "story": "Raptors forward Scottie Barnes is out with a knee bruise, and Kawhi Leonard is also out, which hurts Toronto. Warriors Jimmy Butler, Moses Moody and Kristaps Porzingis are out. Stephen Curry (elbow) and Draymond Green are questionable (may or may not play), and Curry's status is the thing to watch.",
+      "numbers": {
+        "injury_pts": {
+          "Raptors": 0.9
+        },
+        "gap_left": 2.1
+      },
+      "sources": [
+        {
+          "source": "RotoWire NBA lineups",
+          "url": "https://www.rotowire.com/basketball/nba-lineups.php",
+          "date": "2026-12-18"
+        }
+      ],
+      "reasons": [
+        {
+          "text": "Raptors Scottie Barnes is out with a right knee bone bruise.",
+          "source": "RotoWire NBA lineups",
+          "url": "https://www.rotowire.com/basketball/nba-lineups.php",
+          "date": "2026-12-18"
+        },
+        {
+          "text": "Warriors Butler, Green, Moody and Porzingis are out; Curry is questionable.",
+          "source": "RotoWire NBA lineups",
+          "url": "https://www.rotowire.com/basketball/nba-lineups.php",
+          "date": "2026-12-18"
+        }
+      ],
+      "update": {
+        "text": "Draymond Green is now questionable; Stephen Curry (elbow) is expected to try to play.",
+        "at": "2026-12-18T17:16:20-05:00"
+      }
+    },
+    "20261219_LAL_DEN": {
+      "checked": "2026-12-19T19:40:00-05:00",
+      "verdict": "explained",
+      "basis": "reported",
+      "why": "Lakers star Luka Doncic is out with a right calf contusion, which explains why the market favors Denver more than our line does.",
+      "story": "Lakers guard Luka Doncic is out with a right calf contusion, according to ESPN. That hurts Los Angeles. Guard Quentin Grimes is available with a finger splint. Watch the official injury report for Matisse Thybulle, who is questionable.",
+      "update": {
+        "text": "Lakers guard Luka Doncic is ruled out for Saturday's game at Denver.",
+        "at": "2026-12-19T16:50:20-05:00"
+      },
+      "numbers": {
+        "injury_pts": {
+          "Lakers": 2.4
+        },
+        "gap_left": -1.2
+      },
+      "sources": [
+        {
+          "source": "ESPN (Dave McMenamin, via injury wire)",
+          "url": "https://www.espn.com/nba/injuries",
+          "date": "2026-12-19"
+        }
+      ],
+      "reasons": [
+        {
+          "text": "Doncic is out with a right calf contusion; Grimes is available.",
+          "source": "ESPN (Dave McMenamin, via injury wire)",
+          "url": "https://www.espn.com/nba/injuries",
+          "date": "2026-12-19"
+        }
+      ]
+    },
+    "20261220_PHX_MEM": {
+      "checked": "2026-12-20T14:22:28-05:00",
+      "verdict": "unexplained",
+      "why": "Grizzlies forward Cameron Boozer, guard Ty Jerome and three others are out, and that does not explain a Memphis price this high. Nothing found explains the difference.",
+      "story": "Grizzlies forward Cameron Boozer, guard Ty Jerome and three other players are out. Suns forward Dillon Brooks is doubtful (unlikely to play), and Mark Williams and two others are out. Suns guard Luke Kennard is questionable (may or may not play). Both teams are thin, so lineup news does not clearly point to a reason for the market's view.",
+      "basis": "reported",
+      "numbers": {
+        "gap_left": 3.5
+      },
+      "sources": [
+        {
+          "source": "RotoWire NBA lineups",
+          "url": "https://www.rotowire.com/basketball/nba-lineups.php",
+          "date": "2026-12-20"
+        }
+      ],
+      "reasons": [
+        {
+          "text": "Memphis has played its last three games without Boozer and Jerome, so its recent results already include those absences.",
+          "source": "RotoWire NBA lineups",
+          "url": "https://www.rotowire.com/basketball/nba-lineups.php",
+          "date": "2026-12-20"
+        }
+      ]
+    },
+    "20261220_WSH_BKN": {
+      "checked": "2026-12-20T13:22:02-05:00"
+    },
+    "20261220_SAC_MIA": {
+      "checked": "2026-12-20T16:22:50-05:00",
+      "story": "The Kings fired head coach Doug Christie on Dec. 3, and Mike Woodson is interim coach. Kings forward Keegan Murray is out with a left ankle injury, and Ben Simmons is out for the season. Heat guard Davion Mitchell is probable, and forward Andrew Wiggins is questionable for personal reasons.",
+      "basis": "reported"
+    },
+    "20261221_NY_CLE": {
+      "checked": "2026-12-21T17:20:53-05:00",
+      "verdict": "partly",
+      "why": "Knicks guard Jalen Brunson and four other Knicks rotation players are out, which helps explain why the market favors Cleveland. Most of the difference is still unexplained.",
+      "story": "Knicks star Jalen Brunson is out with a sore wrist, and four more Knicks guards and forwards are out with him. That hurts New York badly. Cleveland is mostly healthy, with forward Peyton Watson questionable (may or may not play).",
+      "basis": "reported",
+      "numbers": {
+        "gap_left": 3.7
+      },
+      "sources": [
+        {
+          "source": "RotoWire NBA lineups",
+          "url": "https://www.rotowire.com/basketball/nba-lineups.php",
+          "date": "2026-12-21"
+        },
+        {
+          "source": "CBS Sports NBA injuries",
+          "url": "https://www.cbssports.com/nba/injuries/",
+          "date": "2026-12-21"
+        }
+      ],
+      "reasons": [
+        {
+          "text": "Brunson (wrist) is out, along with Miles McBride, Landry Shamet, Jordan Clarkson and Mohamed Diawara.",
+          "source": "RotoWire NBA lineups",
+          "url": "https://www.rotowire.com/basketball/nba-lineups.php",
+          "date": "2026-12-21"
+        },
+        {
+          "text": "Cavaliers forward Peyton Watson (back) is questionable (may or may not play); Evan Mobley played the last game.",
+          "source": "CBS Sports NBA injuries",
+          "url": "https://www.cbssports.com/nba/injuries/",
+          "date": "2026-12-21"
+        }
+      ],
+      "update": {
+        "text": "Brunson is ruled out for Monday's game.",
+        "at": "2026-12-21T16:22:47-05:00"
+      }
+    },
+    "20261221_IND_LAL": {
+      "checked": "2026-12-21T20:22:59-05:00",
+      "verdict": "partly",
+      "why": "Pacers star Tyrese Haliburton and three other Pacers are out, and Luka Doncic is back for the Lakers, which helps explain the market's view. Most of the difference is still unexplained.",
+      "story": "Pacers guard Tyrese Haliburton (hamstring) is out until at least Jan. 9, and guards Quenton Jackson, Ben Sheppard and Braden Smith (illness) are out too, with Johnny Furphy and T.J. McConnell questionable (may or may not play). That leaves Indiana thin, and it played Sunday night at the Clippers. Lakers star Luka Doncic returns after missing one game, and the Lakers are without only forward Adou Thiero (face) with Matisse Thybulle questionable.",
+      "basis": "official",
+      "numbers": {
+        "gap_left": 4.3
+      },
+      "sources": [
+        {
+          "source": "ESPN NBA injuries",
+          "url": "https://www.espn.com/nba/injuries",
+          "date": "2026-12-21"
+        },
+        {
+          "source": "RotoWire NBA lineups",
+          "url": "https://www.rotowire.com/basketball/nba-lineups.php",
+          "date": "2026-12-21"
+        },
+        {
+          "source": "CBS Sports NBA injuries",
+          "url": "https://www.cbssports.com/nba/injuries/",
+          "date": "2026-12-21"
+        }
+      ],
+      "reasons": [
+        {
+          "text": "Haliburton (hamstring) is out until at least Jan. 9, with Quenton Jackson, Ben Sheppard and Braden Smith (illness) also out; Johnny Furphy and T.J. McConnell are questionable.",
+          "source": "CBS Sports NBA injuries",
+          "url": "https://www.cbssports.com/nba/injuries/",
+          "date": "2026-12-21"
+        },
+        {
+          "text": "Doncic is not on the Lakers' report after missing the Dec. 19 game at Denver; the Pacers also play a second game in two nights after Sunday at the Clippers.",
+          "source": "RotoWire NBA lineups",
+          "url": "https://www.rotowire.com/basketball/nba-lineups.php",
+          "date": "2026-12-21"
+        }
+      ],
+      "update": {
+        "text": "Pacers guard Braden Smith is out with illness; Johnny Furphy and T.J. McConnell are questionable.",
+        "at": "2026-12-21T20:22:59-05:00"
+      }
+    },
+    "20261221_SAC_ORL": {
+      "checked": "2026-12-21T17:20:53-05:00"
+    },
+    "20261221_MIL_SA": {
+      "checked": "2026-12-21T18:05:43-05:00",
+      "verdict": "explained",
+      "why": "Spurs star Victor Wembanyama is sitting out for rest, and Devin Vassell is out too, so the market cut the Spurs' line from 15.5 to 11 points. That covers most of the difference.",
+      "story": "San Antonio is without Victor Wembanyama (rest), Devin Vassell, De'Aaron Fox and Keldon Johnson. Milwaukee is also short: Tyler Herro, Myles Turner, Kyle Kuzma, Jaime Jaquez Jr. and Caris LeVert are all out.",
+      "numbers": {
+        "injury_pts": {
+          "Spurs": 5.8,
+          "Bucks": 0
+        },
+        "gap_left": 1.3
+      },
+      "sources": [
+        {
+          "source": "NBA official injury report (5:30 PM ET)",
+          "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-21_05_30PM.pdf",
+          "date": "2026-12-21"
+        }
+      ],
+      "reasons": [
+        {
+          "text": "Wembanyama (rest) and Vassell (right hip tightness) are out for the Spurs, on top of Fox and Johnson. Milwaukee is missing Herro, Turner, Kuzma, Jaquez Jr. and LeVert. ESPN's injury list matches.",
+          "source": "NBA official injury report",
+          "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-21_05_30PM.pdf",
+          "date": "2026-12-21"
+        }
+      ],
+      "basis": "official"
+    },
+    "20261221_DEN_LAC": {
+      "checked": "2026-12-21T20:54:21-05:00",
+      "verdict": "partly",
+      "why": "Clippers guard Darius Garland is out for rest, and Bradley Beal is also out, which helps explain why the market has Denver by 11. About 2 points are still unexplained.",
+      "story": "The Clippers are without Darius Garland (rest), Bradley Beal, Isaiah Jackson and Jordan Miller. Denver is missing only Trevon Brazile, plus two-way and assignment players.",
+      "numbers": {
+        "injury_pts": {
+          "Clippers": 0.9,
+          "Nuggets": 0.6
+        },
+        "gap_left": 2.0
+      },
+      "sources": [
+        {
+          "source": "NBA official injury report (8:30 PM ET)",
+          "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-21_08_30PM.pdf",
+          "date": "2026-12-21"
+        }
+      ],
+      "reasons": [
+        {
+          "text": "Garland (rest) and Beal (right knee injury management) are out for the Clippers, along with Jackson (illness) and Miller (shoulder surgery). Denver lists only Brazile (thumb) out.",
+          "source": "NBA official injury report (8:30 PM ET)",
+          "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-21_08_30PM.pdf",
+          "date": "2026-12-21"
+        }
+      ],
+      "basis": "official"
+    },
+    "20261222_TOR_WSH": {
+      "checked": "2026-12-22T17:35:00-05:00",
+      "verdict": "partly",
+      "basis": "reported",
+      "why": "Raptors stars Scottie Barnes and Kawhi Leonard are out, which helps explain why the market has Washington higher. Part of the difference is still unexplained.",
+      "story": "Toronto is without Scottie Barnes (knee, out at least another week) and Kawhi Leonard (knee, out at least two more months). Backup center Trayce Jackson-Davis is also out with an ankle injury, and center Jakob Poeltl is questionable with an oblique injury. Washington lists guard Tre Johnson as questionable with a knee injury.",
+      "numbers": {
+        "injury_pts": {
+          "Raptors": 0.6
+        },
+        "gap_left": 2.9
+      },
+      "sources": [
+        {
+          "source": "Covers NBA injuries",
+          "url": "https://www.covers.com/sport/basketball/nba/injuries",
+          "date": "2026-12-22"
+        }
+      ],
+      "reasons": [
+        {
+          "text": "Barnes, Leonard and Jackson-Davis are out for Toronto, and Poeltl is questionable (oblique); the Raptors won their last two games without Barnes and Leonard, so our rating may be too high.",
+          "source": "Covers NBA injuries",
+          "url": "https://www.covers.com/sport/basketball/nba/injuries",
+          "date": "2026-12-22"
+        }
+      ],
+      "update": {
+        "text": "Jackson-Davis is out (ankle) and Poeltl is questionable (oblique); Tre Johnson is questionable for Washington.",
+        "at": "2026-12-22T17:35:00-05:00"
+      }
+    },
+    "20261223_DEN_LAL": {
+      "checked": "2026-12-23T20:20:45-05:00",
+      "verdict": "partly",
+      "basis": "reported",
+      "why": "Luka Doncic is expected to play for the Lakers after missing their last game against Denver, which helps explain why the market is higher on Los Angeles. Part of the difference is still unexplained.",
+      "story": "Luka Doncic is expected to start for the Lakers after sitting out their Dec. 19 win in Denver, which lifts Los Angeles above what its recent games show. The Lakers are still without guards Jordan Clarkson, Miles McBride and Landry Shamet. Denver is missing only forward Trevon Brazile.",
+      "numbers": {
+        "gap_left": 1.5
+      },
+      "sources": [
+        {
+          "source": "RotoWire NBA lineups",
+          "url": "https://www.rotowire.com/basketball/nba-lineups.php",
+          "date": "2026-12-23"
+        }
+      ],
+      "reasons": [
+        {
+          "text": "Luka Doncic is expected to start for the Lakers; he missed their Dec. 19 game at Denver.",
+          "source": "RotoWire NBA lineups",
+          "url": "https://www.rotowire.com/basketball/nba-lineups.php",
+          "date": "2026-12-23"
+        },
+        {
+          "text": "Denver lists only Trevon Brazile as out; the Lakers list four players out.",
+          "source": "RotoWire NBA lineups",
+          "url": "https://www.rotowire.com/basketball/nba-lineups.php",
+          "date": "2026-12-23"
+        }
+      ],
+      "update": {
+        "text": "Lakers guards Clarkson, McBride and Shamet are out; Adou Thiero is no longer listed.",
+        "at": "2026-12-23T20:20:45-05:00"
+      }
+    },
+    "20261223_GS_LAC": {
+      "checked": "2026-12-23T21:20:32-05:00",
+      "verdict": "partly",
+      "basis": "reported",
+      "why": "Stephen Curry is only questionable and missed the Warriors' last game, which helps explain why the market is higher on Golden State. Part of the difference is still unexplained.",
+      "story": "Stephen Curry and Draymond Green are still questionable for Golden State, and the Warriors are also without Jimmy Butler, Kristaps Porzingis, Moses Moody and De'Anthony Melton. The market is still treating Curry as a likely player. The Clippers are missing Bradley Beal and three reserves.",
+      "numbers": {
+        "gap_left": 2.0
+      },
+      "sources": [
+        {
+          "source": "RotoWire NBA lineups",
+          "url": "https://www.rotowire.com/basketball/nba-lineups.php",
+          "date": "2026-12-23"
+        }
+      ],
+      "reasons": [
+        {
+          "text": "Stephen Curry and Draymond Green are questionable for Golden State; Butler, Porzingis, Moody and Melton are out.",
+          "source": "RotoWire NBA lineups",
+          "url": "https://www.rotowire.com/basketball/nba-lineups.php",
+          "date": "2026-12-23"
+        },
+        {
+          "text": "Los Angeles is without Bradley Beal, Isaiah Jackson, Jordan Miller and Keaton Wagler.",
+          "source": "RotoWire NBA lineups",
+          "url": "https://www.rotowire.com/basketball/nba-lineups.php",
+          "date": "2026-12-23"
+        }
+      ],
+      "update": {
+        "text": "De'Anthony Melton is now listed out for Golden State; Curry and Green remain questionable.",
+        "at": "2026-12-23T21:20:32-05:00"
+      }
+    },
+    "20261223_OKC_NO": {
+      "checked": "2026-12-23T18:30:00-05:00",
+      "verdict": "explained",
+      "basis": "reported",
+      "why": "Oklahoma City is missing stars Chet Holmgren and Jalen Williams plus Cason Wallace and Alex Caruso, which helps explain why the market is lower on the Thunder.",
+      "story": "Oklahoma City is without Chet Holmgren, Jalen Williams, Cason Wallace and Alex Caruso, so the market has cut the Thunder well below their season level. New Orleans is also thin: Zion Williamson is out for personal reasons, along with Bennedict Mathurin.",
+      "numbers": {
+        "gap_left": 0.5
+      },
+      "sources": [
+        {
+          "source": "RotoWire NBA lineups",
+          "url": "https://www.rotowire.com/basketball/nba-lineups.php",
+          "date": "2026-12-23"
+        }
+      ],
+      "reasons": [
+        {
+          "text": "Thunder out: Chet Holmgren, Jalen Williams, Cason Wallace, Alex Caruso, Jaylin Williams, Thomas Sorber.",
+          "source": "RotoWire NBA lineups",
+          "url": "https://www.rotowire.com/basketball/nba-lineups.php",
+          "date": "2026-12-23"
+        },
+        {
+          "text": "Pelicans out: Zion Williamson (personal), Bennedict Mathurin, Karlo Matkovic.",
+          "source": "RotoWire NBA lineups",
+          "url": "https://www.rotowire.com/basketball/nba-lineups.php",
+          "date": "2026-12-23"
+        }
+      ],
+      "update": {
+        "text": "Alex Caruso and Jaylin Williams are now listed out for Oklahoma City.",
+        "at": "2026-12-23T18:30:00-05:00"
+      }
+    },
+    "20261223_SA_BKN": {
+      "checked": "2026-12-23T17:41:11-05:00",
+      "verdict": "partly",
+      "basis": "reported",
+      "why": "Victor Wembanyama is playing after missing the Spurs' last game, which helps explain why the market is higher on San Antonio. Part of the difference is still unexplained.",
+      "story": "Victor Wembanyama is not on the injury report after missing San Antonio's Dec. 21 win, and the Spurs keep winning without De'Aaron Fox, who is out. Brooklyn lists only Nolan Traore. The market is rating the Spurs above their recent games.",
+      "numbers": {
+        "gap_left": 1.5
+      },
+      "sources": [
+        {
+          "source": "RotoWire NBA lineups",
+          "url": "https://www.rotowire.com/basketball/nba-lineups.php",
+          "date": "2026-12-23"
+        }
+      ],
+      "reasons": [
+        {
+          "text": "San Antonio lists De'Aaron Fox, Keldon Johnson and Jayden Quaintance as out; Victor Wembanyama is not listed.",
+          "source": "RotoWire NBA lineups",
+          "url": "https://www.rotowire.com/basketball/nba-lineups.php",
+          "date": "2026-12-23"
+        },
+        {
+          "text": "Brooklyn lists only Nolan Traore as out.",
+          "source": "RotoWire NBA lineups",
+          "url": "https://www.rotowire.com/basketball/nba-lineups.php",
+          "date": "2026-12-23"
+        }
+      ]
+    },
+    "20261223_IND_PHX": {
+      "checked": "2026-12-23T19:27:00-05:00",
+      "verdict": "unexplained",
+      "basis": "reported",
+      "why": "We found no news that explains the difference. Indiana has four questionable players, led by Ivica Zubac.",
+      "story": "Indiana is without Tyrese Haliburton, and Ivica Zubac, T.J. McConnell, Kelly Oubre and Braden Smith are all questionable. Phoenix is missing Dillon Brooks and Mark Williams, with Miles Bridges questionable. Both teams were already short in their recent games.",
+      "numbers": {
+        "gap_left": 3.0
+      },
+      "sources": [
+        {
+          "source": "RotoWire NBA lineups",
+          "url": "https://www.rotowire.com/basketball/nba-lineups.php",
+          "date": "2026-12-23"
+        }
+      ],
+      "reasons": [
+        {
+          "text": "Indiana lists Tyrese Haliburton as out and Ivica Zubac, T.J. McConnell, Kelly Oubre, Braden Smith and Johnny Furphy questionable.",
+          "source": "RotoWire NBA lineups",
+          "url": "https://www.rotowire.com/basketball/nba-lineups.php",
+          "date": "2026-12-23"
+        },
+        {
+          "text": "Phoenix lists Dillon Brooks, Mark Williams and Koa Peat out; Miles Bridges and Collin Gillespie questionable.",
+          "source": "RotoWire NBA lineups",
+          "url": "https://www.rotowire.com/basketball/nba-lineups.php",
+          "date": "2026-12-23"
+        }
+      ]
+    },
+    "20261223_CLE_WSH": {
+      "checked": "2026-12-23T17:41:11-05:00",
+      "verdict": "partly",
+      "why": "Anthony Davis is questionable for Washington, which would move the line toward Cleveland if he sits. Most of the difference is still unexplained.",
+      "numbers": {
+        "gap_left": 3.3
+      },
+      "sources": [
+        {
+          "source": "RotoWire NBA lineups",
+          "url": "https://www.rotowire.com/basketball/nba-lineups.php",
+          "date": "2026-12-23"
+        }
+      ],
+      "reasons": [
+        {
+          "text": "Anthony Davis (back soreness) is questionable for Washington. Cleveland is missing Nae'Qwan Tomlin and Jaylon Tyson, with Peyton Watson questionable.",
+          "source": "RotoWire NBA lineups",
+          "url": "https://www.rotowire.com/basketball/nba-lineups.php",
+          "date": "2026-12-23"
+        }
+      ],
+      "story": "Washington's Anthony Davis is questionable with back soreness; Washington is also without Julian Champagnie and Tristan Vukcevic. Cleveland is without Nae'Qwan Tomlin and Jaylon Tyson.",
+      "basis": "official"
+    },
+    "20261223_MIN_MIL": {
+      "checked": "2026-12-23T18:30:00-05:00",
+      "verdict": "partly",
+      "why": "Minnesota is without Anthony Edwards and Milwaukee is without Tyler Herro, Myles Turner and Jaime Jaquez, but Milwaukee's absences are mostly already in our line. About 3 points are still unexplained.",
+      "numbers": {
+        "gap_left": 3.7
+      },
+      "sources": [
+        {
+          "source": "RotoWire NBA lineups",
+          "url": "https://www.rotowire.com/basketball/nba-lineups.php",
+          "date": "2026-12-23"
+        }
+      ],
+      "reasons": [
+        {
+          "text": "Anthony Edwards, DiVincenzo, Shannon and Beringer are out for Minnesota; Milwaukee is missing Herro, Turner, Jaquez and LeVert, with Nate Ament questionable. Milwaukee has played its last three games without Herro, Turner and Jaquez, so our rating already reflects that.",
+          "source": "RotoWire NBA lineups",
+          "url": "https://www.rotowire.com/basketball/nba-lineups.php",
+          "date": "2026-12-23"
+        }
+      ],
+      "story": "Minnesota is without Anthony Edwards, Terrence Shannon and Joan Beringer. Milwaukee is without Tyler Herro, Myles Turner, Jaime Jaquez and Caris LeVert.",
+      "basis": "official"
+    },
+    "20261223_DAL_SAC": {
+      "checked": "2026-12-23T20:20:45-05:00",
+      "story": "Kyrie Irving, P.J. Washington and Dereck Lively are out for Dallas, so the Mavericks play short in Sacramento. Kings forward Keegan Murray is out too.",
+      "basis": "reported"
+    },
+    "20261225_PHI_LAL": {
+      "checked": "2026-12-25T15:21:09-05:00",
+      "verdict": "partly",
+      "why": "Lakers star Luka Doncic is out, which helps explain why the market moved to the 76ers, but our number already counts him and Embiid, so most of the gap is still unexplained.",
+      "story": "Doncic is out for the Lakers and Embiid is out for the 76ers; LeBron James is probable for Philadelphia. Our number already counts both stars, and the official 3 PM report changed nothing.",
+      "numbers": {
+        "gap_left": 3.2
+      },
+      "sources": [
+        {
+          "source": "NBA official injury report (3:00 PM ET)",
+          "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-25_03_00PM.pdf",
+          "date": "2026-12-25"
+        }
+      ],
+      "reasons": [
+        {
+          "text": "Doncic (right quadriceps contusion) and Embiid (left ankle sprain) are out; LeBron James is probable with back management, per the 3 PM report.",
+          "source": "NBA official injury report (3:00 PM ET)",
+          "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-25_03_00PM.pdf",
+          "date": "2026-12-25"
+        }
+      ],
+      "basis": "official"
+    },
+    "20261225_OKC_MIN": {
+      "checked": "2026-12-25T18:21:00-05:00",
+      "verdict": "unexplained",
+      "why": "Both teams are badly short-handed: Oklahoma City is without Holmgren, Jalen Williams and Mitchell, and Minnesota is without Edwards and Kuminga. Nothing found explains why the market rates Minnesota so much higher than we do.",
+      "story": "The Thunder have missed Holmgren, Jalen Williams and Ajay Mitchell for several games, so their rating already reflects that. Minnesota is without Anthony Edwards (knee, mid-to-late January return) and now Jonathan Kuminga (foot/heel). The official 6 PM report shows no new Thunder absences. Most of the gap is unexplained.",
+      "numbers": {
+        "injury_pts": {
+          "Timberwolves": 0.4
+        },
+        "gap_left": 3.0
+      },
+      "sources": [
+        {
+          "source": "NBA official injury report (6:00 PM ET)",
+          "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-25_06_00PM.pdf",
+          "date": "2026-12-25"
+        }
+      ],
+      "reasons": [
+        {
+          "text": "Edwards, Kuminga, Hyland, Shannon and Beringer are out for Minnesota; Holmgren, Jalen Williams, Mitchell, Wallace and Sorber are out for Oklahoma City.",
+          "source": "NBA official injury report (6:00 PM ET)",
+          "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-25_06_00PM.pdf",
+          "date": "2026-12-25"
+        }
+      ],
+      "basis": "official"
+    },
+    "20261226_POR_WSH": {
+      "checked": "2026-12-26T11:21:09-05:00"
+    },
+    "20261226_MEM_LAC": {
+      "checked": "2026-12-26T16:51:37-05:00",
+      "verdict": "partly",
+      "why": "Clippers guard Darius Garland is out with an ankle sprain, and he played Wednesday. Part of the difference is still unexplained.",
+      "story": "Clippers guard Darius Garland is out with an ankle sprain after playing Wednesday, so Los Angeles is missing its lead guard along with Isaiah Jackson and Bradley Beal. Memphis is without guard Ty Jerome, who has been out for weeks, so the Grizzlies' recent games already reflect that.",
+      "basis": "reported",
+      "numbers": {
+        "gap_left": 2.0
+      },
+      "sources": [
+        {
+          "source": "CBS Sports NBA injuries",
+          "url": "https://www.cbssports.com/nba/injuries/",
+          "date": "2026-12-26"
+        }
+      ],
+      "reasons": [
+        {
+          "text": "Garland is out with an ankle sprain after playing Wednesday; our line counts Isaiah Jackson's absence but not Garland's.",
+          "source": "CBS Sports",
+          "url": "https://www.cbssports.com/nba/injuries/",
+          "date": "2026-12-26"
+        }
+      ]
     }
-   ]
-  },
-  "LAC": {
-   "checked": "2026-12-26T14:23:43-05:00",
-   "tonight": {
-    "gid": "20261226_MEM_LAC",
-    "text": "Clippers Bradley Beal, Darius Garland, Isaiah Jackson and Jordan Miller are out.",
-    "source": "RotoWire NBA lineups",
-    "url": "https://www.rotowire.com/basketball/nba-lineups.php",
-    "date": "2026-12-26"
-   },
-   "watch": []
-  },
-  "OKC": {
-   "checked": "2026-12-25T18:21:00-05:00",
-   "tonight": {
-    "gid": "20261225_OKC_MIN",
-    "text": "Thunder stars Chet Holmgren and Jalen Williams are out, along with Ajay Mitchell (torn ACL and MCL), Cason Wallace, Thomas Sorber and Jaylin Williams.",
-    "source": "NBA official injury report (6:00 PM ET)",
-    "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-25_06_00PM.pdf",
-    "date": "2026-12-25"
-   },
-   "watch": []
-  },
-  "DEN": {
-   "checked": "2026-12-25T15:21:09-05:00",
-   "tonight": {
-    "gid": "20261225_DEN_GS",
-    "text": "Nuggets Trevon Brazile, DeMar DeRozan (personal reasons) and Spencer Jones are out.",
-    "source": "NBA official injury report (3:00 PM ET)",
-    "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-25_03_00PM.pdf",
-    "date": "2026-12-25"
-   },
-   "watch": []
-  },
-  "SAC": {
-   "checked": "2026-12-23T20:20:45-05:00",
-   "tonight": {
-    "gid": "20261223_DAL_SAC",
-    "text": "Kings forward Keegan Murray and Leaky Black are out; Domantas Sabonis is expected to start.",
-    "source": "RotoWire NBA lineups",
-    "url": "https://www.rotowire.com/basketball/nba-lineups.php",
-    "date": "2026-12-23"
-   },
-   "watch": [
-    {
-     "direction": "unclear",
-     "since": "2026-12-03",
-     "text": "The Kings fired head coach Doug Christie on Dec. 3, and Mike Woodson is now interim coach. Our ratings include games under both coaches.",
-     "source": "Eurohoops",
-     "url": "https://www.eurohoops.net/en/nba-news/2044289/sacramento-kings-fire-head-coach-doug-christie/",
-     "date": "2026-12-03"
-    }
-   ]
-  },
-  "LAL": {
-   "checked": "2026-12-25T15:21:09-05:00",
-   "tonight": {
-    "gid": "20261225_PHI_LAL",
-    "text": "Luka Doncic is out with a right quadriceps contusion; Quentin Grimes is available.",
-    "source": "NBA official injury report (3:00 PM ET)",
-    "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-25_03_00PM.pdf",
-    "date": "2026-12-25"
-   },
-   "watch": []
-  },
-  "MIA": {
-   "checked": "2026-12-25T09:50:00-05:00",
-   "tonight": {
-    "gid": "20261225_MIA_BOS",
-    "text": "No Heat players are listed on the injury report.",
-    "source": "RotoWire NBA lineups",
-    "url": "https://www.rotowire.com/basketball/nba-lineups.php",
-    "date": "2026-12-25"
-   },
-   "watch": []
-  },
-  "IND": {
-   "checked": "2026-12-26T12:20:54-05:00",
-   "tonight": {
-    "gid": "20261226_IND_UTAH",
-    "text": "Pacers guard Tyrese Haliburton is out, along with Quenton Jackson and Ben Sheppard; no one is listed questionable.",
-    "source": "RotoWire NBA lineups",
-    "url": "https://www.rotowire.com/basketball/nba-lineups.php",
-    "date": "2026-12-26"
-   },
-   "watch": []
-  },
-  "CHA": {
-   "checked": "2026-12-26T11:21:09-05:00",
-   "tonight": {
-    "gid": "20261226_CHA_ATL",
-    "text": "Hornets Coby White (groin), Kon Knueppel (hamstring) and Moussa Diabate (concussion symptoms) are out; Grayson Allen (knee) is questionable.",
-    "source": "Yahoo Sports",
-    "url": "https://sports.yahoo.com/nba/articles/hornets-vs-hawks-injury-report-223019224.html",
-    "date": "2026-12-26"
-   },
-   "watch": []
-  },
-  "TOR": {
-   "checked": "2026-12-26T14:23:43-05:00",
-   "tonight": {
-    "gid": "20261226_TOR_ORL",
-    "text": "Raptors Scottie Barnes, Trayce Jackson-Davis and Kawhi Leonard are out; Jamal Battle and Jakob Poeltl are questionable.",
-    "source": "RotoWire NBA lineups",
-    "url": "https://www.rotowire.com/basketball/nba-lineups.php",
-    "date": "2026-12-26"
-   },
-   "watch": []
-  },
-  "BKN": {
-   "checked": "2026-12-26T13:20:25-05:00",
-   "tonight": {
-    "gid": "20261226_NO_BKN",
-    "text": "Nets guard Nolan Traore is out; no one else is listed.",
-    "source": "RotoWire NBA lineups",
-    "url": "https://www.rotowire.com/basketball/nba-lineups.php",
-    "date": "2026-12-26"
-   },
-   "watch": []
-  },
-  "CHI": {
-   "checked": "2026-12-26T14:23:43-05:00",
-   "tonight": {
-    "gid": "20261226_DET_CHI",
-    "text": "Bulls forward Jalen Smith and Patrick Williams are out; Noa Essengue and Caleb Wilson are probable.",
-    "source": "RotoWire NBA lineups",
-    "url": "https://www.rotowire.com/basketball/nba-lineups.php",
-    "date": "2026-12-26"
-   },
-   "watch": []
-  },
-  "GS": {
-   "checked": "2026-12-25T15:21:09-05:00",
-   "tonight": {
-    "gid": "20261225_DEN_GS",
-    "text": "Warriors Jimmy Butler, De'Anthony Melton and Moses Moody are out and Kristaps Porzingis is not with the team; Stephen Curry is questionable and Draymond Green is probable.",
-    "source": "NBA official injury report (3:00 PM ET)",
-    "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-25_03_00PM.pdf",
-    "date": "2026-12-25"
-   },
-   "watch": []
-  },
-  "NO": {
-   "checked": "2026-12-26T13:20:25-05:00",
-   "tonight": {
-    "gid": "20261226_NO_BKN",
-    "text": "No Pelicans players are listed out or questionable.",
-    "source": "RotoWire NBA lineups",
-    "url": "https://www.rotowire.com/basketball/nba-lineups.php",
-    "date": "2026-12-26"
-   },
-   "watch": []
-  },
-  "ATL": {
-   "checked": "2026-12-26T11:21:09-05:00",
-   "tonight": {
-    "gid": "20261226_CHA_ATL",
-    "text": "Hawks forward Jalen Johnson (ankle), CJ McCollum (calf), Aaron Wiggins, Mouhamed Gueye, Asa Newell and Henri Veesaar are out.",
-    "source": "Yahoo Sports",
-    "url": "https://sports.yahoo.com/nba/articles/hornets-vs-hawks-injury-report-223019224.html",
-    "date": "2026-12-26"
-   },
-   "watch": []
-  },
-  "BOS": {
-   "checked": "2026-12-25T09:50:00-05:00",
-   "tonight": {
-    "gid": "20261225_MIA_BOS",
-    "text": "Celtics list only center Amari Williams as out.",
-    "source": "RotoWire NBA lineups",
-    "url": "https://www.rotowire.com/basketball/nba-lineups.php",
-    "date": "2026-12-25"
-   },
-   "watch": []
-  },
-  "MEM": {
-   "checked": "2026-12-26T14:23:43-05:00",
-   "tonight": {
-    "gid": "20261226_MEM_LAC",
-    "text": "Grizzlies GG Jackson, Ty Jerome, Kyle Lopez and Quincy Post are out.",
-    "source": "RotoWire NBA lineups",
-    "url": "https://www.rotowire.com/basketball/nba-lineups.php",
-    "date": "2026-12-26"
-   },
-   "watch": []
-  },
-  "SA": {
-   "checked": "2026-12-25T08:20:45-05:00",
-   "tonight": {
-    "gid": "20261225_SA_NY",
-    "text": "Spurs De'Aaron Fox, Keldon Johnson and Jayden Quaintance are out; Victor Wembanyama is expected to start.",
-    "source": "RotoWire NBA lineups",
-    "url": "https://www.rotowire.com/basketball/nba-lineups.php",
-    "date": "2026-12-25"
-   },
-   "watch": []
-  },
-  "DAL": {
-   "checked": "2026-12-26T14:23:43-05:00",
-   "tonight": {
-    "gid": "20261226_PHX_DAL",
-    "text": "Mavericks Kyrie Irving, Dereck Lively, P.J. Washington and Jaden Howard are out; Tyson Lawal is doubtful.",
-    "source": "RotoWire NBA lineups",
-    "url": "https://www.rotowire.com/basketball/nba-lineups.php",
-    "date": "2026-12-26"
-   },
-   "watch": []
-  },
-  "DET": {
-   "checked": "2026-12-26T14:23:43-05:00",
-   "tonight": {
-    "gid": "20261226_DET_CHI",
-    "text": "Pistons guard Cade Cunningham, center Jalen Duren and Taurean Prince are out.",
-    "source": "RotoWire NBA lineups",
-    "url": "https://www.rotowire.com/basketball/nba-lineups.php",
-    "date": "2026-12-26"
-   },
-   "watch": []
-  },
-  "HOU": {
-   "checked": "2026-12-23T14:04:09-05:00",
-   "tonight": {
-    "gid": "20261223_HOU_PHI",
-    "text": "Rockets forward Jabari Smith Jr. is out; Tari Eason and Marcus Smart are questionable.",
-    "source": "RotoWire NBA lineups",
-    "url": "https://www.rotowire.com/basketball/nba-lineups.php",
-    "date": "2026-12-23"
-   },
-   "watch": []
-  },
-  "PHI": {
-   "checked": "2026-12-25T15:21:09-05:00",
-   "tonight": {
-    "gid": "20261225_PHI_LAL",
-    "text": "Joel Embiid and Ariel Hukporti are out; LeBron James is probable (back management) and Adem Bona is probable.",
-    "source": "NBA official injury report (3:00 PM ET)",
-    "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-25_03_00PM.pdf",
-    "date": "2026-12-25"
-   },
-   "watch": [
-    {
-     "direction": "too_high",
-     "since": "2026-12-25",
-     "text": "Joel Embiid is out with a left ankle sprain, so the 76ers are likely weaker than their rating suggests while LeBron James is only probable.",
-     "source": "NBA official injury report (3:00 PM ET)",
-     "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-25_03_00PM.pdf",
-     "date": "2026-12-25"
-    }
-   ]
-  },
-  "PHX": {
-   "checked": "2026-12-26T14:23:43-05:00",
-   "tonight": {
-    "gid": "20261226_PHX_DAL",
-    "text": "Suns Dillon Brooks, Koa Peat and Mark Williams are out; Collin Gillespie is questionable.",
-    "source": "RotoWire NBA lineups",
-    "url": "https://www.rotowire.com/basketball/nba-lineups.php",
-    "date": "2026-12-26"
-   },
-   "watch": []
-  },
-  "POR": {
-   "checked": "2026-12-26T11:21:09-05:00",
-   "tonight": {
-    "gid": "20261226_POR_WSH",
-    "text": "Trail Blazers guard Damian Lillard (calf), Vit Krejci and Shaedon Sharpe are out; Ja Morant is available.",
-    "source": "RotoWire NBA lineups",
-    "url": "https://www.rotowire.com/basketball/nba-lineups.php",
-    "date": "2026-12-26",
-    "checked": "2026-12-26T11:21:09-05:00"
-   },
-   "watch": []
   }
- },
- "games": {
-  "20261207_MIA_IND": {
-   "checked": "2026-12-07T17:23:07-05:00",
-   "verdict": "partly",
-   "why": "Heat star Giannis Antetokounmpo is questionable (may or may not play), which helps explain why the market is higher on Indiana. Most of the difference is still unexplained.",
-   "numbers": {
-    "gap_left": 4.5
-   },
-   "sources": [
-    {
-     "source": "NBA official injury report (5:00 PM ET)",
-     "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-07_05_00PM.pdf",
-     "date": "2026-12-07"
-    }
-   ],
-   "reasons": [
-    {
-     "text": "Giannis Antetokounmpo is still questionable (may or may not play) with toe soreness on the 5:00 PM report. Indiana's Quenton Jackson, Ben Sheppard and Johnny Furphy are out; Tyrese Haliburton is not listed.",
-     "source": "NBA official injury report",
-     "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-07_05_00PM.pdf",
-     "date": "2026-12-07"
-    }
-   ]
-  },
-  "20261208_SA_MEM": {
-   "checked": "2026-12-08T20:19:56-05:00",
-   "verdict": "partly",
-   "why": "Memphis is missing Ty Jerome and rookie Cameron Boozer, with three more players game-time decisions, which hurts the Grizzlies. About 2 points are still unexplained.",
-   "numbers": {
-    "injury_pts": {
-     "Grizzlies": 0.6,
-     "Spurs": 0.6
-    },
-    "gap_left": 2.0
-   },
-   "sources": [
-    {
-     "source": "CBS Sports NBA injuries",
-     "url": "https://www.cbssports.com/nba/injuries/",
-     "date": "2026-12-08"
-    }
-   ],
-   "reasons": [
-    {
-     "text": "Jerome (hamstring) is out and Coward, Grant and Pippen are game-time decisions; Boozer has missed Memphis's last three games, so our rating already reflects his absence.",
-     "source": "CBS Sports NBA injuries",
-     "url": "https://www.cbssports.com/nba/injuries/",
-     "date": "2026-12-08"
-    }
-   ],
-   "story": "Memphis is missing guard Ty Jerome and rookie Cameron Boozer, with three more players game-time decisions, which hurts the Grizzlies. San Antonio is without Luke Kornet and Tobias Harris.",
-   "basis": "official"
-  },
-  "20261210_DET_PHI": {
-   "checked": "2026-12-10T15:21:20-05:00",
-   "verdict": "partly",
-   "basis": "reported",
-   "why": "Pistons star Cade Cunningham and big man Jalen Duren are both out, which helps the 76ers, though 76ers stars Jaylen Brown and Dean Wade are out too. Most of the difference is still unexplained.",
-   "story": "Detroit is without star guard Cade Cunningham and center Jalen Duren, who was added to the injury list on Wednesday. That hurts the Pistons. Philadelphia is missing Jaylen Brown and Dean Wade, so both teams are thin. Cunningham has missed Detroit's last three games, so those results already show up in our rating.",
-   "numbers": {
-    "gap_left": 3.0
-   },
-   "sources": [
-    {
-     "source": "CBS Sports NBA injuries",
-     "url": "https://www.cbssports.com/nba/injuries/",
-     "date": "2026-12-10"
-    }
-   ],
-   "reasons": [
-    {
-     "text": "Duren (ankle) is out through at least Dec. 16 and Cunningham (knee) through Dec. 13; Brown and Wade (both hamstring) are out for Philadelphia.",
-     "source": "CBS Sports NBA injuries",
-     "url": "https://www.cbssports.com/nba/injuries/",
-     "date": "2026-12-10"
-    }
-   ]
-  },
-  "20261210_POR_DAL": {
-   "checked": "2026-12-10T19:25:00-05:00",
-   "verdict": "partly",
-   "basis": "reported",
-   "why": "Trail Blazers guards Damian Lillard and Jrue Holiday are both out, which hurts Portland. The market has also been rating Dallas higher than we do lately. Part of the difference is still unexplained.",
-   "story": "Portland is without guards Damian Lillard and Jrue Holiday, which hurts the Trail Blazers. Lillard has missed Portland's last three games, so our rating already reflects much of that. Dallas's P.J. Washington and Walter Clayton Jr. are no longer on the injury report; Dereck Lively II is out.",
-   "numbers": {
-    "gap_left": 2.5
-   },
-   "sources": [
-    {
-     "source": "CBS Sports NBA injuries",
-     "url": "https://www.cbssports.com/nba/injuries/",
-     "date": "2026-12-10"
-    }
-   ],
-   "reasons": [
-    {
-     "text": "Lillard (calf) and Holiday (shoulder) are out through at least Dec. 12; Dallas's Washington and Clayton are no longer listed.",
-     "source": "CBS Sports NBA injuries",
-     "url": "https://www.cbssports.com/nba/injuries/",
-     "date": "2026-12-10"
-    }
-   ],
-   "update": {
-    "text": "Dallas's Washington and Clayton came off the injury report; Portland's guards remain out.",
-    "at": "2026-12-10T19:25:00-05:00"
-   }
-  },
-  "20261210_OKC_PHX": {
-   "checked": "2026-12-10T19:25:00-05:00",
-   "verdict": "unexplained",
-   "basis": "reported",
-   "why": "Nothing new on the injury report explains why the market is so much higher on Oklahoma City than our line is.",
-   "story": "Oklahoma City is again without Chet Holmgren and Jalen Williams, who also missed its last three games, so our rating already reflects that. Big man Jaylin Williams is also out, which hurts the Thunder. Phoenix guard Luke Kennard (back) is a game-time decision.",
-   "numbers": {
-    "gap_left": 3.1
-   },
-   "sources": [
-    {
-     "source": "CBS Sports NBA injuries",
-     "url": "https://www.cbssports.com/nba/injuries/",
-     "date": "2026-12-10"
-    }
-   ],
-   "reasons": [
-    {
-     "text": "The market has been rating Oklahoma City about 2 points higher than our rating in its last three games. The new absence, Jaylin Williams (back), points the other way.",
-     "source": "CBS Sports NBA injuries",
-     "url": "https://www.cbssports.com/nba/injuries/",
-     "date": "2026-12-10"
-    },
-    {
-     "text": "Phoenix's Luke Kennard (back) is a game-time decision.",
-     "source": "CBS Sports NBA injuries",
-     "url": "https://www.cbssports.com/nba/injuries/",
-     "date": "2026-12-10"
-    }
-   ],
-   "update": {
-    "text": "Phoenix's Luke Kennard is now a game-time decision with a back issue.",
-    "at": "2026-12-10T19:25:00-05:00"
-   }
-  },
-  "20261210_DEN_GS": {
-   "checked": "2026-12-10T20:19:51-05:00",
-   "verdict": "unexplained",
-   "basis": "reported",
-   "why": "The injury reports show nothing that explains why the market has Golden State slightly ahead of Denver.",
-   "story": "Denver has only Spencer Jones listed out, so it is healthier than in its loss at Detroit on Nov. 30, when Jamal Murray, Aaron Gordon and Christian Braun were out. Golden State is without Moses Moody, Kristaps Porzingis and Jimmy Butler. Gary Payton II and Stephen Curry are not on the report.",
-   "numbers": {
-    "gap_left": 5.0
-   },
-   "sources": [
-    {
-     "source": "CBS Sports NBA injuries",
-     "url": "https://www.cbssports.com/nba/injuries/",
-     "date": "2026-12-10"
-    }
-   ],
-   "reasons": [
-    {
-     "text": "Denver's only listed absence is Spencer Jones (thumb). Golden State's Moody, Porzingis and Butler are out; Payton II is no longer listed.",
-     "source": "CBS Sports NBA injuries",
-     "url": "https://www.cbssports.com/nba/injuries/",
-     "date": "2026-12-10"
-    }
-   ]
-  },
-  "20261210_UTAH_LAL": {
-   "checked": "2026-12-10T20:19:51-05:00",
-   "verdict": "explained",
-   "basis": "reported",
-   "why": "Lakers star Luka Doncic is out with a calf injury, which makes the Lakers weaker than our line assumes.",
-   "story": "Lakers star Luka Doncic is out with a calf injury, which hurts Los Angeles. Utah's Lauri Markkanen (hand) may or may not play, and Jaren Jackson Jr., Svi Mykhailiuk and Josh Green are out. Jackson and Mykhailiuk have missed Utah's recent games, so those are already in our rating.",
-   "numbers": {
-    "injury_pts": {
-     "Lakers": 3.2
-    },
-    "gap_left": 0.7
-   },
-   "sources": [
-    {
-     "source": "CBS Sports NBA injuries",
-     "url": "https://www.cbssports.com/nba/injuries/",
-     "date": "2026-12-10"
-    }
-   ],
-   "reasons": [
-    {
-     "text": "Doncic (calf) is out through at least Dec. 14; Markkanen (hand) is a game-time decision for Utah.",
-     "source": "CBS Sports NBA injuries",
-     "url": "https://www.cbssports.com/nba/injuries/",
-     "date": "2026-12-10"
-    }
-   ]
-  },
-  "20261213_BOS_BKN": {
-   "checked": "2026-12-13T14:21:51-05:00",
-   "verdict": "partly",
-   "basis": "reported",
-   "why": "Brooklyn added Trey Murphy III and Jordan Poole in a trade, and Celtics stars Paul George and Neemias Queta may rest. Part of the difference is still unexplained.",
-   "story": "Brooklyn added forward Trey Murphy III and guard Jordan Poole in a trade with New Orleans, which makes the Nets stronger than the games behind our rating. Celtics forward Paul George and center Neemias Queta (both rest) are game-time decisions, which would hurt Boston if both sit. Brooklyn is without Grant Nelson, Moe Wagner and Nolan Traore.",
-   "numbers": {
-    "gap_left": 1.5
-   },
-   "sources": [
-    {
-     "source": "Associated Press",
-     "url": "https://www.yourvalley.net/stories/murphy-and-poole-to-nets-porter-jr-and-mann-to-pelicans-in-trade-along-with-picks,748773",
-     "date": "2026-12-11"
-    },
-    {
-     "source": "CBS Sports NBA injuries",
-     "url": "https://www.cbssports.com/nba/injuries/",
-     "date": "2026-12-13"
-    }
-   ],
-   "reasons": [
-    {
-     "text": "Brooklyn's roster changed in the Dec. 10-11 trade; George and Queta are rest game-time decisions.",
-     "source": "Associated Press",
-     "url": "https://www.yourvalley.net/stories/murphy-and-poole-to-nets-porter-jr-and-mann-to-pelicans-in-trade-along-with-picks,748773",
-     "date": "2026-12-11"
-    }
-   ],
-   "update": {
-    "text": "Brooklyn added Trey Murphy III and Jordan Poole in a trade with New Orleans.",
-    "at": "2026-12-13T14:21:51-05:00"
-   }
-  },
-  "20261213_LAC_SA": {
-   "verdict": "partly",
-   "basis": "reported",
-   "why": "Spurs guard De'Aaron Fox is out and star Victor Wembanyama is a game-time decision, which weakens San Antonio. Part of the difference is still unexplained.",
-   "story": "Spurs guard De'Aaron Fox is out with a hamstring injury, and Victor Wembanyama (hip), Dylan Harper (ankle) and Tobias Harris (calf) are game-time decisions (may or may not play). That hurts San Antonio if they sit. The Clippers are without Bradley Beal; watch the final report before tip.",
-   "numbers": {
-    "gap_left": 3.0
-   },
-   "sources": [
-    {
-     "source": "CBS Sports NBA injuries",
-     "url": "https://www.cbssports.com/nba/injuries/",
-     "date": "2026-12-13"
-    },
-    {
-     "source": "ESPN NBA injuries",
-     "url": "https://www.espn.com/nba/injuries",
-     "date": "2026-12-13"
-    }
-   ],
-   "reasons": [
-    {
-     "text": "Fox is out and Wembanyama is a game-time decision; if he sits, San Antonio is weaker by about 4.8 points.",
-     "source": "CBS Sports NBA injuries",
-     "url": "https://www.cbssports.com/nba/injuries/",
-     "date": "2026-12-13"
-    }
-   ],
-   "checked": "2026-12-13T17:20:04-05:00",
-   "update": {
-    "text": "Checked 5:20 PM ET: the injury page still lists Fox out and Wembanyama, Harper and Harris as game-time decisions.",
-    "at": "2026-12-13T17:20:04-05:00"
-   }
-  },
-  "20261213_NO_SAC": {
-   "verdict": "partly",
-   "basis": "reported",
-   "why": "Kings forward Keegan Murray is out with an ankle injury, and the Pelicans just added Michael Porter Jr. in a trade. Most of the difference is still unexplained.",
-   "story": "Kings forward Keegan Murray is out tonight with an ankle injury, which hurts Sacramento. The Pelicans traded Trey Murphy III and Jordan Poole to Brooklyn for Michael Porter Jr. and Terance Mann on Dec. 10-11, so New Orleans is not the team behind our rating. Pelicans guard Bennedict Mathurin (foot) and center Karlo Matkovic (Achilles) are game-time decisions (may or may not play).",
-   "numbers": {
-    "injury_pts": {
-     "Kings": 1.5
-    },
-    "gap_left": 2.0
-   },
-   "sources": [
-    {
-     "source": "Associated Press",
-     "url": "https://www.yourvalley.net/stories/murphy-and-poole-to-nets-porter-jr-and-mann-to-pelicans-in-trade-along-with-picks,748773",
-     "date": "2026-12-11"
-    },
-    {
-     "source": "CBS Sports NBA injuries",
-     "url": "https://www.cbssports.com/nba/injuries/",
-     "date": "2026-12-13"
-    }
-   ],
-   "reasons": [
-    {
-     "text": "Kings forward Keegan Murray is out with an ankle injury; the Pelicans traded for Michael Porter Jr. and Terance Mann this week.",
-     "source": "CBS Sports NBA injuries",
-     "url": "https://www.cbssports.com/nba/injuries/",
-     "date": "2026-12-13"
-    },
-    {
-     "text": "The Pelicans' roster changed in a trade after our rating's recent games; the effect on this line is unclear.",
-     "source": "Associated Press",
-     "url": "https://www.yourvalley.net/stories/murphy-and-poole-to-nets-porter-jr-and-mann-to-pelicans-in-trade-along-with-picks,748773",
-     "date": "2026-12-11"
-    }
-   ],
-   "checked": "2026-12-13T20:20:18-05:00",
-   "verified_numbers": [
-    "10-11"
-   ],
-   "update": {
-    "text": "Kings forward Keegan Murray is now out for tonight's game.",
-    "at": "2026-12-13T20:20:18-05:00"
-   }
-  },
-  "20261213_DET_IND": {
-   "verdict": "explained",
-   "basis": "reported",
-   "why": "Detroit is missing Cade Cunningham, Jalen Duren, Paul Reed and Javonte Green, which weakens the Pistons and covers most of the difference.",
-   "story": "Pistons star Cade Cunningham is out at least two more weeks (knee). Centers Jalen Duren and Paul Reed and forward Javonte Green are also out, which hurts Detroit. Pacers guard Tyrese Haliburton (calf) is a game-time decision, which would hurt Indiana if he sits.",
-   "numbers": {
-    "gap_left": 0.6
-   },
-   "sources": [
-    {
-     "source": "CBS Sports NBA injuries",
-     "url": "https://www.cbssports.com/nba/injuries/",
-     "date": "2026-12-13"
-    },
-    {
-     "source": "ESPN NBA injuries",
-     "url": "https://www.espn.com/nba/injuries",
-     "date": "2026-12-13"
-    }
-   ],
-   "reasons": [
-    {
-     "text": "Reed and Green are newly out; with Cunningham and Duren also out, Detroit is short-handed.",
-     "source": "CBS Sports NBA injuries",
-     "url": "https://www.cbssports.com/nba/injuries/",
-     "date": "2026-12-13"
-    }
-   ],
-   "checked": "2026-12-13T15:19:39-05:00"
-  },
-  "20261214_WSH_BOS": {
-   "checked": "2026-12-14T19:14:23-05:00",
-   "verdict": "explained",
-   "basis": "reported",
-   "why": "Boston is without Jayson Tatum (rest on the second night of a back-to-back) and Mitchell Robinson, which covers most of the difference.",
-   "story": "Celtics star Jayson Tatum is sitting for rest on the second night of a back-to-back, and center Mitchell Robinson is also out. Guard Payton Pritchard is out for personal reasons. Those absences make Boston weaker than our rating, which explains most of the difference.",
-   "numbers": {
-    "injury_pts": {
-     "Celtics": 3.6
-    },
-    "gap_left": 1.0
-   },
-   "sources": [
-    {
-     "source": "CBS Sports NBA injuries",
-     "url": "https://www.cbssports.com/nba/injuries/",
-     "date": "2026-12-14"
-    }
-   ],
-   "reasons": [
-    {
-     "text": "Tatum (rest) and Robinson (rest) are out for Monday; both are listed out through at least Dec 16.",
-     "source": "CBS Sports NBA injuries",
-     "url": "https://www.cbssports.com/nba/injuries/",
-     "date": "2026-12-14"
-    }
-   ]
-  },
-  "20261214_NO_LAL": {
-   "checked": "2026-12-14T20:05:46-05:00",
-   "verdict": "partly",
-   "basis": "reported",
-   "why": "Luka Doncic (calf) is out for a second straight game, which weakens the Lakers; part of the difference is still unexplained.",
-   "story": "Lakers star Luka Doncic is out with a calf contusion for a second straight game, and guard Bronny James is out ill. Pelicans guards Bennedict Mathurin (foot) and center Karlo Matkovic (Achilles) are also out. Doncic explains much of the difference, but not all of it.",
-   "numbers": {
-    "injury_pts": {
-     "Lakers": 2.6,
-     "Pelicans": 0.8
-    },
-    "gap_left": 1.1
-   },
-   "sources": [
-    {
-     "source": "CBS Sports NBA injuries",
-     "url": "https://www.cbssports.com/nba/injuries/",
-     "date": "2026-12-14"
-    }
-   ],
-   "reasons": [
-    {
-     "text": "Doncic is out through at least Dec 16; Mathurin and Matkovic are out for New Orleans.",
-     "source": "CBS Sports NBA injuries",
-     "url": "https://www.cbssports.com/nba/injuries/",
-     "date": "2026-12-14"
-    }
-   ]
-  },
-  "20261214_MIL_DAL": {
-   "checked": "2026-12-14T19:14:23-05:00",
-   "verdict": "unexplained",
-   "basis": "reported",
-   "why": "Kyrie Irving (thumb) is out for Dallas and Milwaukee is missing three rotation players, yet the news does not explain the market being lower on Dallas.",
-   "story": "Mavericks guard Kyrie Irving is out with a thumb injury. That hurts Dallas, but our line already moves the opposite way from the market. Bucks forwards Kyle Kuzma and Jaime Jaquez Jr. are out, and center Myles Turner remains out until at least Jan 12. Nothing found makes Dallas weaker enough to justify the market.",
-   "numbers": {
-    "injury_pts": {
-     "Bucks": 0.4
-    },
-    "gap_left": 3.0
-   },
-   "sources": [
-    {
-     "source": "CBS Sports NBA injuries",
-     "url": "https://www.cbssports.com/nba/injuries/",
-     "date": "2026-12-14"
-    }
-   ],
-   "reasons": [
-    {
-     "text": "Irving is out through at least Dec 16; Kuzma and Jaquez are out, Turner out until at least Jan 12.",
-     "source": "CBS Sports NBA injuries",
-     "url": "https://www.cbssports.com/nba/injuries/",
-     "date": "2026-12-14"
-    }
-   ]
-  },
-  "20261215_SA_CLE": {
-   "checked": "2026-12-15T18:21:29-05:00",
-   "verdict": "partly",
-   "why": "Spurs guard De'Aaron Fox is out for several weeks and Dylan Harper is questionable, which could explain part of why the market is lower on San Antonio.",
-   "story": "Spurs guard De'Aaron Fox is out with a hamstring strain, and guard Dylan Harper is questionable with an ankle problem. Both missed San Antonio's last game, a win over the Clippers. Cleveland's Evan Mobley is questionable with an illness and Nae'Qwan Tomlin is out. Check the final injury report before tip-off.",
-   "basis": "reported",
-   "numbers": {
-    "gap_left": 2.5
-   },
-   "sources": [
-    {
-     "source": "iHeart Spurs vs. Cavaliers injury report",
-     "url": "https://sports.iheart.com/content/2026-12-15-spurs-vs-cavaliers-injury-report-dec-15/",
-     "date": "2026-12-15"
-    }
-   ],
-   "reasons": [
-    {
-     "text": "De'Aaron Fox is out and Dylan Harper is questionable for San Antonio; Evan Mobley is questionable for Cleveland.",
-     "source": "iHeart injury report",
-     "url": "https://sports.iheart.com/content/2026-12-15-spurs-vs-cavaliers-injury-report-dec-15/",
-     "date": "2026-12-15"
-    }
-   ]
-  },
-  "20261216_SA_TOR": {
-   "checked": "2026-12-16T17:42:27-05:00",
-   "verdict": "partly",
-   "basis": "reported",
-   "why": "San Antonio is without De'Aaron Fox and four others, and Victor Wembanyama and Dylan Harper are questionable; Toronto is without Kawhi Leonard. Most of the difference is still unexplained.",
-   "story": "Spurs guard De'Aaron Fox, Tobias Harris, Keldon Johnson, Luke Kornet and Jayden Quaintance are out, and Victor Wembanyama (glute) and Dylan Harper (ankle) are questionable (may or may not play). Raptors forward Kawhi Leonard and Trayce Jackson-Davis are out; Jamison Battle and Collin Murray-Boyles are questionable. The market moved toward Toronto today. Watch the final status of Wembanyama.",
-   "numbers": {
-    "gap_left": 3.5
-   },
-   "sources": [
-    {
-     "source": "RotoWire NBA lineups",
-     "url": "https://www.rotowire.com/basketball/nba-lineups.php",
-     "date": "2026-12-16"
-    }
-   ],
-   "reasons": [
-    {
-     "text": "Wembanyama (glute) and Harper (ankle) are questionable and five Spurs are out; Toronto is without Kawhi Leonard.",
-     "source": "RotoWire NBA lineups",
-     "url": "https://www.rotowire.com/basketball/nba-lineups.php",
-     "date": "2026-12-16"
-    }
-   ],
-   "update": {
-    "text": "Spurs add Tobias Harris and Jayden Quaintance to the out list; Wembanyama still questionable.",
-    "at": "2026-12-16T17:42:27-05:00"
-   }
-  },
-  "20261216_LAC_CHA": {
-   "checked": "2026-12-16T17:30:00-05:00",
-   "verdict": "unexplained",
-   "basis": "reported",
-   "why": "No news explains the difference: Charlotte is without Kon Knueppel and the Clippers without Bradley Beal, neither a new absence.",
-   "story": "RotoWire lists Kon Knueppel out for Charlotte and Bradley Beal, Jordan Miller and Yvan Niederhauser out for the Clippers. Our feeds show no new returns or trades that explain why the market is higher on Charlotte. The gap is unexplained.",
-   "numbers": {
-    "gap_left": 3.0
-   },
-   "sources": [
-    {
-     "source": "RotoWire NBA lineups",
-     "url": "https://www.rotowire.com/basketball/nba-lineups.php",
-     "date": "2026-12-16"
-    }
-   ],
-   "reasons": [
-    {
-     "text": "Knueppel is out for Charlotte; Beal, Miller and Niederhauser are out for the Clippers.",
-     "source": "RotoWire NBA lineups",
-     "url": "https://www.rotowire.com/basketball/nba-lineups.php",
-     "date": "2026-12-16"
-    }
-   ]
-  },
-  "20261216_GS_IND": {
-   "checked": "2026-12-16T17:42:27-05:00",
-   "verdict": "partly",
-   "basis": "reported",
-   "why": "Warriors star Stephen Curry is out along with three other Golden State players, which the market prices more heavily than our line does. Part of the difference is still unexplained.",
-   "story": "Warriors guard Stephen Curry is out, as are Jimmy Butler, Moses Moody and Kristaps Porzingis; Draymond Green is questionable (may or may not play). The market moved toward Indiana today after the news. Pacers guards Quenton Jackson and Ben Sheppard and forward Johnny Furphy are out.",
-   "numbers": {
-    "gap_left": 3.0
-   },
-   "sources": [
-    {
-     "source": "RotoWire NBA lineups",
-     "url": "https://www.rotowire.com/basketball/nba-lineups.php",
-     "date": "2026-12-16"
-    }
-   ],
-   "reasons": [
-    {
-     "text": "Warriors guard Stephen Curry and three other Warriors are out, which hurts Golden State.",
-     "source": "RotoWire NBA lineups",
-     "url": "https://www.rotowire.com/basketball/nba-lineups.php",
-     "date": "2026-12-16"
-    }
-   ]
-  },
-  "20261216_CLE_ORL": {
-   "checked": "2026-12-16T17:42:27-05:00",
-   "verdict": "partly",
-   "basis": "reported",
-   "why": "Magic stars Paolo Banchero and Franz Wagner are both out, which the market prices more than our line. Part of the difference is still unexplained.",
-   "story": "Orlando forwards Paolo Banchero and Franz Wagner are both out, along with Jonathan Isaac, Izaiyah Nelson and Noah Penda, which hurts the Magic. Cavaliers forward Nae'Qwan Tomlin is the only Cleveland player out. The market moved toward Cleveland today.",
-   "numbers": {
-    "gap_left": 2.3
-   },
-   "sources": [
-    {
-     "source": "RotoWire NBA lineups",
-     "url": "https://www.rotowire.com/basketball/nba-lineups.php",
-     "date": "2026-12-16"
-    }
-   ],
-   "reasons": [
-    {
-     "text": "Magic forwards Paolo Banchero and Franz Wagner are out; Wagner's absence is not yet in our line.",
-     "source": "RotoWire NBA lineups",
-     "url": "https://www.rotowire.com/basketball/nba-lineups.php",
-     "date": "2026-12-16"
-    }
-   ]
-  },
-  "20261216_WSH_BOS": {
-   "checked": "2026-12-16T17:42:27-05:00",
-   "verdict": "unexplained",
-   "basis": "reported",
-   "why": "Celtics guard Derrick White is resting, which does not explain why the market is lower on Boston than our line. The news doesn't show a reason.",
-   "story": "Celtics guard Derrick White is out for rest, and Wizards Justin Champagnie, Tristan Vukcevic and Jamir Watkins are out. No other news points to why the market is lower on Boston.",
-   "numbers": {
-    "gap_left": 3.5
-   },
-   "sources": [
-    {
-     "source": "RotoWire NBA lineups",
-     "url": "https://www.rotowire.com/basketball/nba-lineups.php",
-     "date": "2026-12-16"
-    }
-   ],
-   "reasons": [
-    {
-     "text": "Only Celtics guard Derrick White (rest) and three Wizards reserves are out; nothing found explains the difference.",
-     "source": "RotoWire NBA lineups",
-     "url": "https://www.rotowire.com/basketball/nba-lineups.php",
-     "date": "2026-12-16"
-    }
-   ]
-  },
-  "20261217_DAL_PHI": {
-   "checked": "2026-12-17T17:06:00-05:00",
-   "verdict": "partly",
-   "why": "Dallas is without Kyrie Irving and P.J. Washington, and 76ers star Jaylen Brown may return; our line still reflects 76ers games without him.",
-   "story": "Dallas is without guard Kyrie Irving and forward P.J. Washington. Philadelphia's Jaylen Brown and Dean Wade are questionable after missing the last three games, which our line is built on. If they play, the 76ers are better than those results show.",
-   "basis": "reported",
-   "numbers": {
-    "injury_pts": {
-     "Mavericks": 0.7
-    },
-    "gap_left": 3.5
-   },
-   "sources": [
-    {
-     "source": "Rotowire NBA lineups",
-     "url": "https://www.rotowire.com/basketball/nba-lineups.php",
-     "date": "2026-12-17"
-    },
-    {
-     "source": "CBS Sports NBA injuries",
-     "url": "https://www.cbssports.com/nba/injuries/",
-     "date": "2026-12-17"
-    }
-   ],
-   "reasons": [
-    {
-     "text": "Kyrie Irving (knee) and P.J. Washington (finger) are out for Dallas, per Rotowire's lineups page.",
-     "source": "Rotowire NBA lineups",
-     "url": "https://www.rotowire.com/basketball/nba-lineups.php",
-     "date": "2026-12-17"
-    },
-    {
-     "text": "Jaylen Brown (hamstring) and Dean Wade are questionable for Philadelphia; both missed its last three games, so our rating reflects them out.",
-     "source": "CBS Sports NBA injuries",
-     "url": "https://www.cbssports.com/nba/injuries/",
-     "date": "2026-12-17"
-    }
-   ]
-  },
-  "20261218_GS_TOR": {
-   "checked": "2026-12-18T17:16:20-05:00",
-   "verdict": "partly",
-   "basis": "reported",
-   "why": "Raptors stars Scottie Barnes and Kawhi Leonard are out, and Warriors Stephen Curry and Draymond Green are questionable. Part of the difference is still unexplained.",
-   "story": "Raptors forward Scottie Barnes is out with a knee bruise, and Kawhi Leonard is also out, which hurts Toronto. Warriors Jimmy Butler, Moses Moody and Kristaps Porzingis are out. Stephen Curry (elbow) and Draymond Green are questionable (may or may not play), and Curry's status is the thing to watch.",
-   "numbers": {
-    "injury_pts": {
-     "Raptors": 0.9
-    },
-    "gap_left": 2.1
-   },
-   "sources": [
-    {
-     "source": "RotoWire NBA lineups",
-     "url": "https://www.rotowire.com/basketball/nba-lineups.php",
-     "date": "2026-12-18"
-    }
-   ],
-   "reasons": [
-    {
-     "text": "Raptors Scottie Barnes is out with a right knee bone bruise.",
-     "source": "RotoWire NBA lineups",
-     "url": "https://www.rotowire.com/basketball/nba-lineups.php",
-     "date": "2026-12-18"
-    },
-    {
-     "text": "Warriors Butler, Green, Moody and Porzingis are out; Curry is questionable.",
-     "source": "RotoWire NBA lineups",
-     "url": "https://www.rotowire.com/basketball/nba-lineups.php",
-     "date": "2026-12-18"
-    }
-   ],
-   "update": {
-    "text": "Draymond Green is now questionable; Stephen Curry (elbow) is expected to try to play.",
-    "at": "2026-12-18T17:16:20-05:00"
-   }
-  },
-  "20261219_LAL_DEN": {
-   "checked": "2026-12-19T19:40:00-05:00",
-   "verdict": "explained",
-   "basis": "reported",
-   "why": "Lakers star Luka Doncic is out with a right calf contusion, which explains why the market favors Denver more than our line does.",
-   "story": "Lakers guard Luka Doncic is out with a right calf contusion, according to ESPN. That hurts Los Angeles. Guard Quentin Grimes is available with a finger splint. Watch the official injury report for Matisse Thybulle, who is questionable.",
-   "update": {
-    "text": "Lakers guard Luka Doncic is ruled out for Saturday's game at Denver.",
-    "at": "2026-12-19T16:50:20-05:00"
-   },
-   "numbers": {
-    "injury_pts": {
-     "Lakers": 2.4
-    },
-    "gap_left": -1.2
-   },
-   "sources": [
-    {
-     "source": "ESPN (Dave McMenamin, via injury wire)",
-     "url": "https://www.espn.com/nba/injuries",
-     "date": "2026-12-19"
-    }
-   ],
-   "reasons": [
-    {
-     "text": "Doncic is out with a right calf contusion; Grimes is available.",
-     "source": "ESPN (Dave McMenamin, via injury wire)",
-     "url": "https://www.espn.com/nba/injuries",
-     "date": "2026-12-19"
-    }
-   ]
-  },
-  "20261220_PHX_MEM": {
-   "checked": "2026-12-20T14:22:28-05:00",
-   "verdict": "unexplained",
-   "why": "Grizzlies forward Cameron Boozer, guard Ty Jerome and three others are out, and that does not explain a Memphis price this high. Nothing found explains the difference.",
-   "story": "Grizzlies forward Cameron Boozer, guard Ty Jerome and three other players are out. Suns forward Dillon Brooks is doubtful (unlikely to play), and Mark Williams and two others are out. Suns guard Luke Kennard is questionable (may or may not play). Both teams are thin, so lineup news does not clearly point to a reason for the market's view.",
-   "basis": "reported",
-   "numbers": {
-    "gap_left": 3.5
-   },
-   "sources": [
-    {
-     "source": "RotoWire NBA lineups",
-     "url": "https://www.rotowire.com/basketball/nba-lineups.php",
-     "date": "2026-12-20"
-    }
-   ],
-   "reasons": [
-    {
-     "text": "Memphis has played its last three games without Boozer and Jerome, so its recent results already include those absences.",
-     "source": "RotoWire NBA lineups",
-     "url": "https://www.rotowire.com/basketball/nba-lineups.php",
-     "date": "2026-12-20"
-    }
-   ]
-  },
-  "20261220_WSH_BKN": {
-   "checked": "2026-12-20T13:22:02-05:00"
-  },
-  "20261220_SAC_MIA": {
-   "checked": "2026-12-20T16:22:50-05:00",
-   "story": "The Kings fired head coach Doug Christie on Dec. 3, and Mike Woodson is interim coach. Kings forward Keegan Murray is out with a left ankle injury, and Ben Simmons is out for the season. Heat guard Davion Mitchell is probable, and forward Andrew Wiggins is questionable for personal reasons.",
-   "basis": "reported"
-  },
-  "20261221_NY_CLE": {
-   "checked": "2026-12-21T17:20:53-05:00",
-   "verdict": "partly",
-   "why": "Knicks guard Jalen Brunson and four other Knicks rotation players are out, which helps explain why the market favors Cleveland. Most of the difference is still unexplained.",
-   "story": "Knicks star Jalen Brunson is out with a sore wrist, and four more Knicks guards and forwards are out with him. That hurts New York badly. Cleveland is mostly healthy, with forward Peyton Watson questionable (may or may not play).",
-   "basis": "reported",
-   "numbers": {
-    "gap_left": 3.7
-   },
-   "sources": [
-    {
-     "source": "RotoWire NBA lineups",
-     "url": "https://www.rotowire.com/basketball/nba-lineups.php",
-     "date": "2026-12-21"
-    },
-    {
-     "source": "CBS Sports NBA injuries",
-     "url": "https://www.cbssports.com/nba/injuries/",
-     "date": "2026-12-21"
-    }
-   ],
-   "reasons": [
-    {
-     "text": "Brunson (wrist) is out, along with Miles McBride, Landry Shamet, Jordan Clarkson and Mohamed Diawara.",
-     "source": "RotoWire NBA lineups",
-     "url": "https://www.rotowire.com/basketball/nba-lineups.php",
-     "date": "2026-12-21"
-    },
-    {
-     "text": "Cavaliers forward Peyton Watson (back) is questionable (may or may not play); Evan Mobley played the last game.",
-     "source": "CBS Sports NBA injuries",
-     "url": "https://www.cbssports.com/nba/injuries/",
-     "date": "2026-12-21"
-    }
-   ],
-   "update": {
-    "text": "Brunson is ruled out for Monday's game.",
-    "at": "2026-12-21T16:22:47-05:00"
-   }
-  },
-  "20261221_IND_LAL": {
-   "checked": "2026-12-21T20:22:59-05:00",
-   "verdict": "partly",
-   "why": "Pacers star Tyrese Haliburton and three other Pacers are out, and Luka Doncic is back for the Lakers, which helps explain the market's view. Most of the difference is still unexplained.",
-   "story": "Pacers guard Tyrese Haliburton (hamstring) is out until at least Jan. 9, and guards Quenton Jackson, Ben Sheppard and Braden Smith (illness) are out too, with Johnny Furphy and T.J. McConnell questionable (may or may not play). That leaves Indiana thin, and it played Sunday night at the Clippers. Lakers star Luka Doncic returns after missing one game, and the Lakers are without only forward Adou Thiero (face) with Matisse Thybulle questionable.",
-   "basis": "official",
-   "numbers": {
-    "gap_left": 4.3
-   },
-   "sources": [
-    {
-     "source": "ESPN NBA injuries",
-     "url": "https://www.espn.com/nba/injuries",
-     "date": "2026-12-21"
-    },
-    {
-     "source": "RotoWire NBA lineups",
-     "url": "https://www.rotowire.com/basketball/nba-lineups.php",
-     "date": "2026-12-21"
-    },
-    {
-     "source": "CBS Sports NBA injuries",
-     "url": "https://www.cbssports.com/nba/injuries/",
-     "date": "2026-12-21"
-    }
-   ],
-   "reasons": [
-    {
-     "text": "Haliburton (hamstring) is out until at least Jan. 9, with Quenton Jackson, Ben Sheppard and Braden Smith (illness) also out; Johnny Furphy and T.J. McConnell are questionable.",
-     "source": "CBS Sports NBA injuries",
-     "url": "https://www.cbssports.com/nba/injuries/",
-     "date": "2026-12-21"
-    },
-    {
-     "text": "Doncic is not on the Lakers' report after missing the Dec. 19 game at Denver; the Pacers also play a second game in two nights after Sunday at the Clippers.",
-     "source": "RotoWire NBA lineups",
-     "url": "https://www.rotowire.com/basketball/nba-lineups.php",
-     "date": "2026-12-21"
-    }
-   ],
-   "update": {
-    "text": "Pacers guard Braden Smith is out with illness; Johnny Furphy and T.J. McConnell are questionable.",
-    "at": "2026-12-21T20:22:59-05:00"
-   }
-  },
-  "20261221_SAC_ORL": {
-   "checked": "2026-12-21T17:20:53-05:00"
-  },
-  "20261221_MIL_SA": {
-   "checked": "2026-12-21T18:05:43-05:00",
-   "verdict": "explained",
-   "why": "Spurs star Victor Wembanyama is sitting out for rest, and Devin Vassell is out too, so the market cut the Spurs' line from 15.5 to 11 points. That covers most of the difference.",
-   "story": "San Antonio is without Victor Wembanyama (rest), Devin Vassell, De'Aaron Fox and Keldon Johnson. Milwaukee is also short: Tyler Herro, Myles Turner, Kyle Kuzma, Jaime Jaquez Jr. and Caris LeVert are all out.",
-   "numbers": {
-    "injury_pts": {
-     "Spurs": 5.8,
-     "Bucks": 0
-    },
-    "gap_left": 1.3
-   },
-   "sources": [
-    {
-     "source": "NBA official injury report (5:30 PM ET)",
-     "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-21_05_30PM.pdf",
-     "date": "2026-12-21"
-    }
-   ],
-   "reasons": [
-    {
-     "text": "Wembanyama (rest) and Vassell (right hip tightness) are out for the Spurs, on top of Fox and Johnson. Milwaukee is missing Herro, Turner, Kuzma, Jaquez Jr. and LeVert. ESPN's injury list matches.",
-     "source": "NBA official injury report",
-     "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-21_05_30PM.pdf",
-     "date": "2026-12-21"
-    }
-   ],
-   "basis": "official"
-  },
-  "20261221_DEN_LAC": {
-   "checked": "2026-12-21T20:54:21-05:00",
-   "verdict": "partly",
-   "why": "Clippers guard Darius Garland is out for rest, and Bradley Beal is also out, which helps explain why the market has Denver by 11. About 2 points are still unexplained.",
-   "story": "The Clippers are without Darius Garland (rest), Bradley Beal, Isaiah Jackson and Jordan Miller. Denver is missing only Trevon Brazile, plus two-way and assignment players.",
-   "numbers": {
-    "injury_pts": {
-     "Clippers": 0.9,
-     "Nuggets": 0.6
-    },
-    "gap_left": 2.0
-   },
-   "sources": [
-    {
-     "source": "NBA official injury report (8:30 PM ET)",
-     "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-21_08_30PM.pdf",
-     "date": "2026-12-21"
-    }
-   ],
-   "reasons": [
-    {
-     "text": "Garland (rest) and Beal (right knee injury management) are out for the Clippers, along with Jackson (illness) and Miller (shoulder surgery). Denver lists only Brazile (thumb) out.",
-     "source": "NBA official injury report (8:30 PM ET)",
-     "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-21_08_30PM.pdf",
-     "date": "2026-12-21"
-    }
-   ],
-   "basis": "official"
-  },
-  "20261222_TOR_WSH": {
-   "checked": "2026-12-22T17:35:00-05:00",
-   "verdict": "partly",
-   "basis": "reported",
-   "why": "Raptors stars Scottie Barnes and Kawhi Leonard are out, which helps explain why the market has Washington higher. Part of the difference is still unexplained.",
-   "story": "Toronto is without Scottie Barnes (knee, out at least another week) and Kawhi Leonard (knee, out at least two more months). Backup center Trayce Jackson-Davis is also out with an ankle injury, and center Jakob Poeltl is questionable with an oblique injury. Washington lists guard Tre Johnson as questionable with a knee injury.",
-   "numbers": {
-    "injury_pts": {
-     "Raptors": 0.6
-    },
-    "gap_left": 2.9
-   },
-   "sources": [
-    {
-     "source": "Covers NBA injuries",
-     "url": "https://www.covers.com/sport/basketball/nba/injuries",
-     "date": "2026-12-22"
-    }
-   ],
-   "reasons": [
-    {
-     "text": "Barnes, Leonard and Jackson-Davis are out for Toronto, and Poeltl is questionable (oblique); the Raptors won their last two games without Barnes and Leonard, so our rating may be too high.",
-     "source": "Covers NBA injuries",
-     "url": "https://www.covers.com/sport/basketball/nba/injuries",
-     "date": "2026-12-22"
-    }
-   ],
-   "update": {
-    "text": "Jackson-Davis is out (ankle) and Poeltl is questionable (oblique); Tre Johnson is questionable for Washington.",
-    "at": "2026-12-22T17:35:00-05:00"
-   }
-  },
-  "20261223_DEN_LAL": {
-   "checked": "2026-12-23T20:20:45-05:00",
-   "verdict": "partly",
-   "basis": "reported",
-   "why": "Luka Doncic is expected to play for the Lakers after missing their last game against Denver, which helps explain why the market is higher on Los Angeles. Part of the difference is still unexplained.",
-   "story": "Luka Doncic is expected to start for the Lakers after sitting out their Dec. 19 win in Denver, which lifts Los Angeles above what its recent games show. The Lakers are still without guards Jordan Clarkson, Miles McBride and Landry Shamet. Denver is missing only forward Trevon Brazile.",
-   "numbers": {
-    "gap_left": 1.5
-   },
-   "sources": [
-    {
-     "source": "RotoWire NBA lineups",
-     "url": "https://www.rotowire.com/basketball/nba-lineups.php",
-     "date": "2026-12-23"
-    }
-   ],
-   "reasons": [
-    {
-     "text": "Luka Doncic is expected to start for the Lakers; he missed their Dec. 19 game at Denver.",
-     "source": "RotoWire NBA lineups",
-     "url": "https://www.rotowire.com/basketball/nba-lineups.php",
-     "date": "2026-12-23"
-    },
-    {
-     "text": "Denver lists only Trevon Brazile as out; the Lakers list four players out.",
-     "source": "RotoWire NBA lineups",
-     "url": "https://www.rotowire.com/basketball/nba-lineups.php",
-     "date": "2026-12-23"
-    }
-   ],
-   "update": {
-    "text": "Lakers guards Clarkson, McBride and Shamet are out; Adou Thiero is no longer listed.",
-    "at": "2026-12-23T20:20:45-05:00"
-   }
-  },
-  "20261223_GS_LAC": {
-   "checked": "2026-12-23T21:20:32-05:00",
-   "verdict": "partly",
-   "basis": "reported",
-   "why": "Stephen Curry is only questionable and missed the Warriors' last game, which helps explain why the market is higher on Golden State. Part of the difference is still unexplained.",
-   "story": "Stephen Curry and Draymond Green are still questionable for Golden State, and the Warriors are also without Jimmy Butler, Kristaps Porzingis, Moses Moody and De'Anthony Melton. The market is still treating Curry as a likely player. The Clippers are missing Bradley Beal and three reserves.",
-   "numbers": {
-    "gap_left": 2.0
-   },
-   "sources": [
-    {
-     "source": "RotoWire NBA lineups",
-     "url": "https://www.rotowire.com/basketball/nba-lineups.php",
-     "date": "2026-12-23"
-    }
-   ],
-   "reasons": [
-    {
-     "text": "Stephen Curry and Draymond Green are questionable for Golden State; Butler, Porzingis, Moody and Melton are out.",
-     "source": "RotoWire NBA lineups",
-     "url": "https://www.rotowire.com/basketball/nba-lineups.php",
-     "date": "2026-12-23"
-    },
-    {
-     "text": "Los Angeles is without Bradley Beal, Isaiah Jackson, Jordan Miller and Keaton Wagler.",
-     "source": "RotoWire NBA lineups",
-     "url": "https://www.rotowire.com/basketball/nba-lineups.php",
-     "date": "2026-12-23"
-    }
-   ],
-   "update": {
-    "text": "De'Anthony Melton is now listed out for Golden State; Curry and Green remain questionable.",
-    "at": "2026-12-23T21:20:32-05:00"
-   }
-  },
-  "20261223_OKC_NO": {
-   "checked": "2026-12-23T18:30:00-05:00",
-   "verdict": "explained",
-   "basis": "reported",
-   "why": "Oklahoma City is missing stars Chet Holmgren and Jalen Williams plus Cason Wallace and Alex Caruso, which helps explain why the market is lower on the Thunder.",
-   "story": "Oklahoma City is without Chet Holmgren, Jalen Williams, Cason Wallace and Alex Caruso, so the market has cut the Thunder well below their season level. New Orleans is also thin: Zion Williamson is out for personal reasons, along with Bennedict Mathurin.",
-   "numbers": {
-    "gap_left": 0.5
-   },
-   "sources": [
-    {
-     "source": "RotoWire NBA lineups",
-     "url": "https://www.rotowire.com/basketball/nba-lineups.php",
-     "date": "2026-12-23"
-    }
-   ],
-   "reasons": [
-    {
-     "text": "Thunder out: Chet Holmgren, Jalen Williams, Cason Wallace, Alex Caruso, Jaylin Williams, Thomas Sorber.",
-     "source": "RotoWire NBA lineups",
-     "url": "https://www.rotowire.com/basketball/nba-lineups.php",
-     "date": "2026-12-23"
-    },
-    {
-     "text": "Pelicans out: Zion Williamson (personal), Bennedict Mathurin, Karlo Matkovic.",
-     "source": "RotoWire NBA lineups",
-     "url": "https://www.rotowire.com/basketball/nba-lineups.php",
-     "date": "2026-12-23"
-    }
-   ],
-   "update": {
-    "text": "Alex Caruso and Jaylin Williams are now listed out for Oklahoma City.",
-    "at": "2026-12-23T18:30:00-05:00"
-   }
-  },
-  "20261223_SA_BKN": {
-   "checked": "2026-12-23T17:41:11-05:00",
-   "verdict": "partly",
-   "basis": "reported",
-   "why": "Victor Wembanyama is playing after missing the Spurs' last game, which helps explain why the market is higher on San Antonio. Part of the difference is still unexplained.",
-   "story": "Victor Wembanyama is not on the injury report after missing San Antonio's Dec. 21 win, and the Spurs keep winning without De'Aaron Fox, who is out. Brooklyn lists only Nolan Traore. The market is rating the Spurs above their recent games.",
-   "numbers": {
-    "gap_left": 1.5
-   },
-   "sources": [
-    {
-     "source": "RotoWire NBA lineups",
-     "url": "https://www.rotowire.com/basketball/nba-lineups.php",
-     "date": "2026-12-23"
-    }
-   ],
-   "reasons": [
-    {
-     "text": "San Antonio lists De'Aaron Fox, Keldon Johnson and Jayden Quaintance as out; Victor Wembanyama is not listed.",
-     "source": "RotoWire NBA lineups",
-     "url": "https://www.rotowire.com/basketball/nba-lineups.php",
-     "date": "2026-12-23"
-    },
-    {
-     "text": "Brooklyn lists only Nolan Traore as out.",
-     "source": "RotoWire NBA lineups",
-     "url": "https://www.rotowire.com/basketball/nba-lineups.php",
-     "date": "2026-12-23"
-    }
-   ]
-  },
-  "20261223_IND_PHX": {
-   "checked": "2026-12-23T19:27:00-05:00",
-   "verdict": "unexplained",
-   "basis": "reported",
-   "why": "We found no news that explains the difference. Indiana has four questionable players, led by Ivica Zubac.",
-   "story": "Indiana is without Tyrese Haliburton, and Ivica Zubac, T.J. McConnell, Kelly Oubre and Braden Smith are all questionable. Phoenix is missing Dillon Brooks and Mark Williams, with Miles Bridges questionable. Both teams were already short in their recent games.",
-   "numbers": {
-    "gap_left": 3.0
-   },
-   "sources": [
-    {
-     "source": "RotoWire NBA lineups",
-     "url": "https://www.rotowire.com/basketball/nba-lineups.php",
-     "date": "2026-12-23"
-    }
-   ],
-   "reasons": [
-    {
-     "text": "Indiana lists Tyrese Haliburton as out and Ivica Zubac, T.J. McConnell, Kelly Oubre, Braden Smith and Johnny Furphy questionable.",
-     "source": "RotoWire NBA lineups",
-     "url": "https://www.rotowire.com/basketball/nba-lineups.php",
-     "date": "2026-12-23"
-    },
-    {
-     "text": "Phoenix lists Dillon Brooks, Mark Williams and Koa Peat out; Miles Bridges and Collin Gillespie questionable.",
-     "source": "RotoWire NBA lineups",
-     "url": "https://www.rotowire.com/basketball/nba-lineups.php",
-     "date": "2026-12-23"
-    }
-   ]
-  },
-  "20261223_CLE_WSH": {
-   "checked": "2026-12-23T17:41:11-05:00",
-   "verdict": "partly",
-   "why": "Anthony Davis is questionable for Washington, which would move the line toward Cleveland if he sits. Most of the difference is still unexplained.",
-   "numbers": {
-    "gap_left": 3.3
-   },
-   "sources": [
-    {
-     "source": "RotoWire NBA lineups",
-     "url": "https://www.rotowire.com/basketball/nba-lineups.php",
-     "date": "2026-12-23"
-    }
-   ],
-   "reasons": [
-    {
-     "text": "Anthony Davis (back soreness) is questionable for Washington. Cleveland is missing Nae'Qwan Tomlin and Jaylon Tyson, with Peyton Watson questionable.",
-     "source": "RotoWire NBA lineups",
-     "url": "https://www.rotowire.com/basketball/nba-lineups.php",
-     "date": "2026-12-23"
-    }
-   ],
-   "story": "Washington's Anthony Davis is questionable with back soreness; Washington is also without Julian Champagnie and Tristan Vukcevic. Cleveland is without Nae'Qwan Tomlin and Jaylon Tyson.",
-   "basis": "official"
-  },
-  "20261223_MIN_MIL": {
-   "checked": "2026-12-23T18:30:00-05:00",
-   "verdict": "partly",
-   "why": "Minnesota is without Anthony Edwards and Milwaukee is without Tyler Herro, Myles Turner and Jaime Jaquez, but Milwaukee's absences are mostly already in our line. About 3 points are still unexplained.",
-   "numbers": {
-    "gap_left": 3.7
-   },
-   "sources": [
-    {
-     "source": "RotoWire NBA lineups",
-     "url": "https://www.rotowire.com/basketball/nba-lineups.php",
-     "date": "2026-12-23"
-    }
-   ],
-   "reasons": [
-    {
-     "text": "Anthony Edwards, DiVincenzo, Shannon and Beringer are out for Minnesota; Milwaukee is missing Herro, Turner, Jaquez and LeVert, with Nate Ament questionable. Milwaukee has played its last three games without Herro, Turner and Jaquez, so our rating already reflects that.",
-     "source": "RotoWire NBA lineups",
-     "url": "https://www.rotowire.com/basketball/nba-lineups.php",
-     "date": "2026-12-23"
-    }
-   ],
-   "story": "Minnesota is without Anthony Edwards, Terrence Shannon and Joan Beringer. Milwaukee is without Tyler Herro, Myles Turner, Jaime Jaquez and Caris LeVert.",
-   "basis": "official"
-  },
-  "20261223_DAL_SAC": {
-   "checked": "2026-12-23T20:20:45-05:00",
-   "story": "Kyrie Irving, P.J. Washington and Dereck Lively are out for Dallas, so the Mavericks play short in Sacramento. Kings forward Keegan Murray is out too.",
-   "basis": "reported"
-  },
-  "20261225_PHI_LAL": {
-   "checked": "2026-12-25T15:21:09-05:00",
-   "verdict": "partly",
-   "why": "Lakers star Luka Doncic is out, which helps explain why the market moved to the 76ers, but our number already counts him and Embiid, so most of the gap is still unexplained.",
-   "story": "Doncic is out for the Lakers and Embiid is out for the 76ers; LeBron James is probable for Philadelphia. Our number already counts both stars, and the official 3 PM report changed nothing.",
-   "numbers": {
-    "gap_left": 3.2
-   },
-   "sources": [
-    {
-     "source": "NBA official injury report (3:00 PM ET)",
-     "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-25_03_00PM.pdf",
-     "date": "2026-12-25"
-    }
-   ],
-   "reasons": [
-    {
-     "text": "Doncic (right quadriceps contusion) and Embiid (left ankle sprain) are out; LeBron James is probable with back management, per the 3 PM report.",
-     "source": "NBA official injury report (3:00 PM ET)",
-     "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-25_03_00PM.pdf",
-     "date": "2026-12-25"
-    }
-   ],
-   "basis": "official"
-  },
-  "20261225_OKC_MIN": {
-   "checked": "2026-12-25T18:21:00-05:00",
-   "verdict": "unexplained",
-   "why": "Both teams are badly short-handed: Oklahoma City is without Holmgren, Jalen Williams and Mitchell, and Minnesota is without Edwards and Kuminga. Nothing found explains why the market rates Minnesota so much higher than we do.",
-   "story": "The Thunder have missed Holmgren, Jalen Williams and Ajay Mitchell for several games, so their rating already reflects that. Minnesota is without Anthony Edwards (knee, mid-to-late January return) and now Jonathan Kuminga (foot/heel). The official 6 PM report shows no new Thunder absences. Most of the gap is unexplained.",
-   "numbers": {
-    "injury_pts": {
-     "Timberwolves": 0.4
-    },
-    "gap_left": 3.0
-   },
-   "sources": [
-    {
-     "source": "NBA official injury report (6:00 PM ET)",
-     "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-25_06_00PM.pdf",
-     "date": "2026-12-25"
-    }
-   ],
-   "reasons": [
-    {
-     "text": "Edwards, Kuminga, Hyland, Shannon and Beringer are out for Minnesota; Holmgren, Jalen Williams, Mitchell, Wallace and Sorber are out for Oklahoma City.",
-     "source": "NBA official injury report (6:00 PM ET)",
-     "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-25_06_00PM.pdf",
-     "date": "2026-12-25"
-    }
-   ],
-   "basis": "official"
-  },
-  "20261226_POR_WSH": {
-   "checked": "2026-12-26T11:21:09-05:00"
-  }
- }
 }
