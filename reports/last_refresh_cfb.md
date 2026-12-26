@@ -1,5 +1,5 @@
-Date: 2026-12-25 09:45
+Date: 2026-12-26 09:40
 Status: pushed
-Week 15 (bowls); inputs built 2026-12-25 09:19 ET; Injury Wire: 15 items (added Missouri QB Simmons opt-out / Zollers starts, Baylor QB Lagway out); movers: Illinois, Oklahoma State, Missouri, Baylor.
-Research Assistant: 1 new game (Baylor-Missouri: unexplained, with total note); 14 teams and 7 games re-stamped against the Dec. 23 tracker (nothing newer found); Northwestern QB Chiles still unresolved.
-Full run (previous work was from yesterday); search was light, tracker and searches only; opt-out sweep not rerun (checked Dec. 21, under 3 days... now 4 days: skipped).
+Week 15 (bowls); inputs built 2026-12-26 09:19 ET. Injury Wire: 15 items, kept from yesterday's run (not re-curated).
+Research Assistant: 5 of today's bowl games re-checked (Chiles ruled out, Illinois and UCF starters updated); rest left as the overnight run wrote them; gap_todo had nothing open.
+Re-check of the earlier run (notes were 9h old, so not a full redo; bowl opt-out sweep not due); note_check ALL CLEAR.

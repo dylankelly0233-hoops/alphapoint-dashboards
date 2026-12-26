@@ -1,6 +1,6 @@
 {
  "sport": "cfb",
- "generated": "2026-12-26T00:20:17-05:00",
+ "generated": "2026-12-26T09:32:08-05:00",
  "teams": {
   "San José State": {
    "checked": "2026-11-26T09:42:42-05:00",
@@ -3821,15 +3821,20 @@
    ]
   },
   "401874417": {
-   "checked": "2026-12-25T09:32:38-05:00",
+   "checked": "2026-12-26T09:32:08-05:00",
    "verdict": "partly",
-   "basis": "reported",
-   "why": "Northwestern quarterback Aidan Chiles is banged up and may miss the bowl, and the team lost its offensive coordinator. No Virginia news was found.",
-   "story": "Northwestern quarterback Aidan Chiles is banged up and may not play in the Pinstripe Bowl, so backup Nicco Marchiol would start. That would hurt Northwestern. Offensive coordinator Chip Kelly left for Oregon in early December, and Jerry Neuheisel now runs the offense. No Virginia injuries or opt-outs have been reported yet; that is the thing to watch.",
+   "basis": "team",
+   "why": "Northwestern quarterback Aidan Chiles is out and the team lost its offensive coordinator, which hurts the Wildcats. No Virginia news was found. Part of the difference is still unexplained.",
+   "story": "Northwestern quarterback Aidan Chiles is out for the Pinstripe Bowl, coach David Braun said Dec. 24, so Nicco Marchiol is the expected starter. That hurts Northwestern. Offensive coordinator Chip Kelly left for Oregon in early December, and Jerry Neuheisel now runs the offense. No Virginia injuries or opt-outs have been reported.",
    "numbers": {
     "gap_left": 3.0
    },
    "sources": [
+    {
+     "source": "Roundtable",
+     "url": "https://roundtable.io/sports/ncaa/northwestern/football/aidan-chiles-ruled-out-for-northwestern-s-pinstripe-bowl-against-virginia",
+     "date": "2026-12-24"
+    },
     {
      "source": "The Game Haus",
      "url": "https://thegamehaus.com/college-football/2026-bad-boy-mowers-pinstripe-bowl-preview/2026/12/15/",
@@ -3859,11 +3864,15 @@
     "Virginia": "Nothing found: the market moved on Virginia without a clear reason, and no Virginia injuries or opt-outs have been reported yet (The Game Haus, Dec. 15)."
    },
    "total": {
-    "why": "Northwestern's quarterback Aidan Chiles may miss the game, and his backup, Nicco Marchiol, would start. That points to less scoring than we project."
+    "why": "Northwestern's quarterback Aidan Chiles is out and backup Nicco Marchiol starts. That points to less scoring than we project."
+   },
+   "update": {
+    "text": "Coach David Braun ruled out Northwestern quarterback Aidan Chiles for the bowl.",
+    "at": "2026-12-26T09:32:08-05:00"
    }
   },
   "401874418": {
-   "checked": "2026-12-25T09:32:38-05:00",
+   "checked": "2026-12-26T09:32:08-05:00",
    "verdict": "partly",
    "basis": "reported",
    "why": "Pitt will be without five players who are skipping the bowl, which helps explain why the market likes James Madison more than we do. Part of the difference is still unexplained.",
@@ -3911,11 +3920,11 @@
    }
   },
   "401874419": {
-   "checked": "2026-12-25T09:32:38-05:00",
+   "checked": "2026-12-26T09:32:08-05:00",
    "verdict": "partly",
    "why": "Illinois quarterback Katin Houser is out, plus two starting defensive backs and two receivers, which hurts Illinois. Part of the difference is still unexplained.",
-   "story": "Illinois quarterback Katin Houser is out with a hand injury, so freshman Dane Eisenmenger or sophomore Carson Boyd will play, which hurts Illinois. Defensive backs Matthew Bailey and Xavier Scott are sitting out, and receivers Hudson Clement and Collin Dixon are also gone. North Carolina lists no opt-outs, but its quarterback, Billy Edwards Jr. or Travis Burgess, is not settled.",
-   "basis": "reported",
+   "story": "Illinois quarterback Katin Houser is out with a hand injury, so true freshman Dane Eisenmenger starts (coach Bret Bielema announced it Dec. 22) and Carson Boyd also plays, which hurts Illinois. Defensive backs Matthew Bailey and Xavier Scott are sitting out, and receivers Hudson Clement and Collin Dixon are also gone. North Carolina lists no opt-outs, but its quarterback, Billy Edwards Jr. or Travis Burgess, is not settled.",
+   "basis": "team",
    "update": {
     "text": "Illinois quarterback Katin Houser and two defensive backs are confirmed out for the bowl.",
     "at": "2026-12-19T16:25:00-05:00"
@@ -3924,6 +3933,11 @@
     "gap_left": 2.0
    },
    "sources": [
+    {
+     "source": "Roundtable",
+     "url": "https://roundtable.io/sports/ncaa/illinois/football/bret-bielema-names-illinois-starting-quarterback-for-dukes-mayo-bowl",
+     "date": "2026-12-22"
+    },
     {
      "source": "The Daily Illini",
      "url": "https://dailyillini.com/sports-stories/mens-sports/football/2026/12/09/houser-bailey-scott-out-mayo-bowl/",
@@ -3958,7 +3972,7 @@
    }
   },
   "401874420": {
-   "checked": "2026-12-26T00:20:17-05:00",
+   "checked": "2026-12-26T09:32:08-05:00",
    "verdict": "explained",
    "basis": "reported",
    "why": "Central Michigan's starting quarterback Jadyn Glasser is in the transfer portal, so first-time starter Marcus Beamon plays for the Chippewas.",
@@ -3993,15 +4007,20 @@
    }
   },
   "401874422": {
-   "checked": "2026-12-25T09:32:38-05:00",
+   "checked": "2026-12-26T09:32:08-05:00",
    "verdict": "partly",
    "why": "UCF is missing its top cornerback and a starting end, and Minnesota's starting quarterback has left. Part of the difference is still unexplained.",
-   "story": "UCF cornerback Antione Jackson and defensive end Isaiah Nixon are out, and quarterback Alonza Barnett III is a possible opt-out, which hurts UCF. Minnesota quarterback Drake Lindsey is in the transfer portal and will not play, so a backup starts. That hurts Minnesota.",
+   "story": "UCF cornerback Antione Jackson and defensive end Isaiah Nixon are out, which hurts UCF; quarterback Alonza Barnett III is the announced starter. Minnesota quarterback Drake Lindsey is in the transfer portal and will not play, and Max Shikenjanski is the likely starter, though coach P.J. Fleck had not named one. That hurts Minnesota.",
    "basis": "reported",
    "numbers": {
     "gap_left": 2.5
    },
    "sources": [
+    {
+     "source": "Yardbarker",
+     "url": "https://www.yardbarker.com/college_football/articles/minnesota_vs_ucf_prediction_cactus_bowl/s1_17620_44751132",
+     "date": "2026-12-25"
+    },
     {
      "source": "Yahoo Sports (Action Network)",
      "url": "https://sports.yahoo.com/college-football/articles/2026-college-football-bowl-news-170047705.html",
