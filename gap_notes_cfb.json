@@ -1,6 +1,6 @@
 {
  "sport": "cfb",
- "generated": "2026-12-26T11:21:09-05:00",
+ "generated": "2026-12-26T12:20:54-05:00",
  "teams": {
   "San José State": {
    "checked": "2026-11-26T09:42:42-05:00",
@@ -456,7 +456,7 @@
    "watch": []
   },
   "James Madison": {
-   "checked": "2026-12-26T11:21:09-05:00",
+   "checked": "2026-12-26T12:20:54-05:00",
    "watch": [
     {
      "direction": "too_high",
@@ -589,23 +589,15 @@
    ]
   },
   "Wisconsin": {
-   "checked": "2026-11-26T09:41:56-05:00",
+   "checked": "2026-12-26T12:20:54-05:00",
    "watch": [
-    {
-     "direction": "unclear",
-     "since": "2026-11-14",
-     "text": "Fickell again would not name a starter for Minnesota ('no declarations right this minute'); Colton Joseph started the 42-10 win at Purdue after Ryan Hopkins was hurt Nov. 14.",
-     "source": "WXSM (AP)",
-     "url": "https://www.640wxsm.com/2026/11/24/wisconsin-tries-to-take-paul-bunyans-axe-back-from-minnesota/",
-     "date": "2026-11-24"
-    },
     {
      "direction": "too_high",
      "since": "2026-11-14",
-     "text": "Starting S Matt Jung (season, surgery) and starting CB Javan Robinson were hurt at Maryland Nov. 14; Jung is out and Robinson doubtful again for Minnesota.",
-     "source": "Milwaukee Journal Sentinel",
-     "url": "https://sports.yahoo.com/college-football/articles/look-availability-report-wisconsin-vs-030620547.html",
-     "date": "2026-11-25"
+     "text": "Starting safety Matt Jung is out for the season and outside linebacker Sebastian Cheeks is sitting out the bowl for the draft, which weakens Wisconsin's defense.",
+     "source": "Roundtable",
+     "url": "https://roundtable.io/sports/ncaa/oklahoma/football/oklahoma-sooners-citrus-bowl-opt-outs-who-is-playing-against-wisconsin",
+     "date": "2026-12-24"
     }
    ]
   },
@@ -1076,8 +1068,17 @@
    ]
   },
   "Oklahoma": {
-   "checked": "2026-11-26T09:41:56-05:00",
-   "watch": []
+   "checked": "2026-12-26T12:20:54-05:00",
+   "watch": [
+    {
+     "direction": "too_high",
+     "since": "2026-12-18",
+     "text": "Safety Peyton Bowen is skipping the bowl for the draft, and several backups are expected to sit out after entering the transfer portal; tackle David Stone is undecided.",
+     "source": "Roundtable",
+     "url": "https://roundtable.io/sports/ncaa/oklahoma/football/oklahoma-sooners-citrus-bowl-opt-outs-who-is-playing-against-wisconsin",
+     "date": "2026-12-24"
+    }
+   ]
   },
   "Indiana": {
    "checked": "2026-12-18T18:23:08-05:00",
@@ -1371,7 +1372,7 @@
    ]
   },
   "Pittsburgh": {
-   "checked": "2026-12-25T09:32:38-05:00",
+   "checked": "2026-12-26T12:20:54-05:00",
    "watch": [
     {
      "direction": "too_high",
@@ -1384,10 +1385,10 @@
     {
      "direction": "too_high",
      "since": "2026-10-02",
-     "text": "Quarterback Mason Heintschel tore his ACL on Oct. 2, and Pitt is 1-5 since; trackers still list Holden Geriner or freshman Corey Dailey as the bowl starter.",
-     "source": "Covers",
-     "url": "https://www.covers.com/ncaaf/bowl-game-opt-out-tracker",
-     "date": "2026-12-19"
+     "text": "Quarterback Mason Heintschel tore his ACL on Oct. 2, and Pitt is 1-5 since; coach Pat Narduzzi had not named a bowl starter between Holden Geriner and freshman Corey Dailey.",
+     "source": "Boston Globe",
+     "url": "https://bostonglobe.com/2026/12/24/sports/fenway-bowl-preview-james-madison-pittsburgh",
+     "date": "2026-12-24"
     }
    ],
    "verified_numbers": [
@@ -3906,11 +3907,11 @@
    }
   },
   "401874418": {
-   "checked": "2026-12-26T11:21:09-05:00",
+   "checked": "2026-12-26T12:20:54-05:00",
    "verdict": "partly",
    "basis": "reported",
    "why": "Pitt will be without five players who are skipping the bowl, which helps explain why the market likes James Madison more than we do. Part of the difference is still unexplained.",
-   "story": "Pittsburgh expects to play without center Ryan Carretta, right guard BJ Williams, defensive ends Jaeden Moore and Isaiah Neal and safety Cruce Brookins, who are skipping the bowl, according to Yahoo Sports. That hurts Pitt, which also lost starting quarterback Mason Heintschel to a torn ACL in October. James Madison quarterback Camden Coleman is likely to transfer after the game, and his role is not set, so watch who starts.",
+   "story": "Pittsburgh expects to play without center Ryan Carretta, right guard BJ Williams, defensive ends Jaeden Moore and Isaiah Neal and safety Cruce Brookins, who are skipping the bowl, according to Yahoo Sports. That hurts Pitt, whose starting quarterback is still unnamed after Mason Heintschel's torn ACL in October. James Madison is without transfer-portal players and a key contributor its coach would not name.",
    "update": {
     "text": "Five Pitt players are expected to skip the Fenway Bowl and enter the transfer portal.",
     "at": "2026-12-19T14:22:26-05:00"
@@ -3919,6 +3920,11 @@
     "gap_left": 2.0
    },
    "sources": [
+    {
+     "source": "Boston Globe",
+     "url": "https://bostonglobe.com/2026/12/24/sports/fenway-bowl-preview-james-madison-pittsburgh",
+     "date": "2026-12-24"
+    },
     {
      "source": "Yahoo Sports",
      "url": "https://sports.yahoo.com/college-football/articles/james-madison-qb-camden-coleman-164458778.html",
@@ -3943,10 +3949,10 @@
      "date": "2026-12-17"
     },
     {
-     "text": "James Madison quarterback Camden Coleman is likely to transfer after the bowl and his role is not set; wide receiver Michael Scott is in the portal, which could weaken James Madison.",
-     "source": "Yahoo Sports",
-     "url": "https://sports.yahoo.com/college-football/articles/james-madison-qb-camden-coleman-164458778.html",
-     "date": "2026-12-17"
+     "text": "James Madison's coach said a key contributor will miss the game without naming him, and portal entrants like wide receiver Michael Scott won't play.",
+     "source": "Boston Globe",
+     "url": "https://bostonglobe.com/2026/12/24/sports/fenway-bowl-preview-james-madison-pittsburgh",
+     "date": "2026-12-24"
     }
    ],
    "total": {
@@ -4537,6 +4543,40 @@
    ],
    "total": {
     "why": "No news changes the picture."
+   }
+  },
+  "401874432": {
+   "checked": "2026-12-26T12:20:54-05:00",
+   "verdict": "partly",
+   "basis": "team",
+   "why": "Wisconsin is missing its top pass rusher and a starting safety, which helps explain why the market is higher on Oklahoma than we are. Part of the difference is still unexplained.",
+   "story": "Wisconsin is without outside linebacker Sebastian Cheeks, who is sitting out to prepare for the draft, according to coach Luke Fickell, and safety Matt Jung is out for the season. That hurts the Badgers. Oklahoma loses safety Peyton Bowen to the draft and expects several backups headed for the transfer portal to sit out, so its starting lineup is hurt less. Defensive tackle David Stone's status is undecided.",
+   "numbers": {
+    "gap_left": 2.0
+   },
+   "sources": [
+    {
+     "source": "Roundtable",
+     "url": "https://roundtable.io/sports/ncaa/oklahoma/football/oklahoma-sooners-citrus-bowl-opt-outs-who-is-playing-against-wisconsin",
+     "date": "2026-12-24"
+    }
+   ],
+   "reasons": [
+    {
+     "text": "Wisconsin outside linebacker Sebastian Cheeks is out and safety Matt Jung is out for the season, which weakens the Badgers.",
+     "source": "Roundtable",
+     "url": "https://roundtable.io/sports/ncaa/oklahoma/football/oklahoma-sooners-citrus-bowl-opt-outs-who-is-playing-against-wisconsin",
+     "date": "2026-12-24"
+    },
+    {
+     "text": "Oklahoma safety Peyton Bowen is skipping the bowl; defensive tackle David Stone is undecided and several backups are expected to sit out.",
+     "source": "Roundtable",
+     "url": "https://roundtable.io/sports/ncaa/oklahoma/football/oklahoma-sooners-citrus-bowl-opt-outs-who-is-playing-against-wisconsin",
+     "date": "2026-12-24"
+    }
+   ],
+   "swings": {
+    "Wisconsin": "The market now rates Wisconsin lower than before the bowl as Cheeks sits out and Jung is out for the season (Roundtable, Dec. 24)."
    }
   }
  }
