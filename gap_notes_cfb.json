@@ -1,6 +1,6 @@
 {
  "sport": "cfb",
- "generated": "2026-12-26T09:32:08-05:00",
+ "generated": "2026-12-26T10:25:00-05:00",
  "teams": {
   "San José State": {
    "checked": "2026-11-26T09:42:42-05:00",
@@ -506,12 +506,12 @@
    "watch": []
   },
   "Northwestern": {
-   "checked": "2026-12-25T09:32:38-05:00",
+   "checked": "2026-12-26T10:25:00-05:00",
    "watch": [
     {
      "direction": "too_high",
      "since": "2026-11-08",
-     "text": "Northwestern quarterback Aidan Chiles (upper body) is banged up and may not play in the Pinstripe Bowl; backup Nicco Marchiol would start.",
+     "text": "Northwestern quarterback Aidan Chiles (upper body) is out for the Pinstripe Bowl, coach David Braun said; Nicco Marchiol starts.",
      "source": "The Game Haus",
      "url": "https://thegamehaus.com/college-football/2026-bad-boy-mowers-pinstripe-bowl-preview/2026/12/15/",
      "date": "2026-12-15"
@@ -523,6 +523,14 @@
      "source": "FOX 32 Chicago",
      "url": "https://www.fox32chicago.com/sports/chip-kelly-departs-northwestern-return-oregon-nu-promote-jerry-neuheisel",
      "date": "2026-12-05"
+    },
+    {
+     "direction": "too_high",
+     "since": "2026-12-25",
+     "text": "Safety Robert Fitzgerald, a defensive leader with 76 tackles and three interceptions, is out for the Pinstripe Bowl after surgery.",
+     "source": "Yahoo Sports",
+     "url": "https://sports.yahoo.com/college-football/articles/mid-round-safety-prospect-robert-224033244.html",
+     "date": "2026-12-25"
     }
    ],
    "verified_numbers": [
@@ -696,8 +704,17 @@
    ]
   },
   "Virginia": {
-   "checked": "2026-12-25T09:32:38-05:00",
-   "watch": []
+   "checked": "2026-12-26T10:25:00-05:00",
+   "watch": [
+    {
+     "direction": "too_high",
+     "since": "2026-12-18",
+     "text": "Virginia is missing about a dozen players for the Pinstripe Bowl, including linebackers Myles Brown and Maddox Marcellus and defensive backs Keke Adams, Jalen McNair, Ja'Maric Morris and Jam Jackson (injuries, transfer portal, opt-outs).",
+     "source": "Kooga Props",
+     "url": "https://www.koogaprops.com/college-football/virginia-bowl-opt-outs",
+     "date": "2026-12-26"
+    }
+   ]
   },
   "Tulane": {
    "checked": "2026-12-24T13:20:27-05:00",
@@ -3821,11 +3838,11 @@
    ]
   },
   "401874417": {
-   "checked": "2026-12-26T09:32:08-05:00",
+   "checked": "2026-12-26T10:25:00-05:00",
    "verdict": "partly",
    "basis": "team",
    "why": "Northwestern quarterback Aidan Chiles is out and the team lost its offensive coordinator, which hurts the Wildcats. No Virginia news was found. Part of the difference is still unexplained.",
-   "story": "Northwestern quarterback Aidan Chiles is out for the Pinstripe Bowl, coach David Braun said Dec. 24, so Nicco Marchiol is the expected starter. That hurts Northwestern. Offensive coordinator Chip Kelly left for Oregon in early December, and Jerry Neuheisel now runs the offense. No Virginia injuries or opt-outs have been reported.",
+   "story": "Northwestern quarterback Aidan Chiles is out for the Pinstripe Bowl, coach David Braun said Dec. 24, so Nicco Marchiol is the expected starter. That hurts Northwestern. Offensive coordinator Chip Kelly left for Oregon in early December, and Jerry Neuheisel now runs the offense. No Virginia injuries or opt-outs have been reported. Safety Robert Fitzgerald, a defensive leader, is also out after surgery. Virginia is missing several defensive backs and linebackers to injuries, the transfer portal and opt-outs.",
    "numbers": {
     "gap_left": 3.0
    },
@@ -3844,6 +3861,11 @@
      "source": "FOX 32 Chicago",
      "url": "https://www.fox32chicago.com/sports/chip-kelly-departs-northwestern-return-oregon-nu-promote-jerry-neuheisel",
      "date": "2026-12-05"
+    },
+    {
+     "source": "Yahoo Sports",
+     "url": "https://sports.yahoo.com/college-football/articles/mid-round-safety-prospect-robert-224033244.html",
+     "date": "2026-12-25"
     }
    ],
    "reasons": [
@@ -3858,6 +3880,18 @@
      "source": "FOX 32 Chicago",
      "url": "https://www.fox32chicago.com/sports/chip-kelly-departs-northwestern-return-oregon-nu-promote-jerry-neuheisel",
      "date": "2026-12-05"
+    },
+    {
+     "text": "Northwestern safety Robert Fitzgerald is out after surgery (coach David Braun, Dec. 25), a loss for the Wildcats' defense.",
+     "source": "Yahoo Sports",
+     "url": "https://sports.yahoo.com/college-football/articles/mid-round-safety-prospect-robert-224033244.html",
+     "date": "2026-12-25"
+    },
+    {
+     "text": "Virginia is without a dozen players for the bowl, including linebackers Myles Brown and Maddox Marcellus and defensive backs Keke Adams, Jalen McNair, Ja'Maric Morris and Jam Jackson; our rating counts them.",
+     "source": "Kooga Props",
+     "url": "https://www.koogaprops.com/college-football/virginia-bowl-opt-outs",
+     "date": "2026-12-26"
     }
    ],
    "swings": {
@@ -3867,8 +3901,8 @@
     "why": "Northwestern's quarterback Aidan Chiles is out and backup Nicco Marchiol starts. That points to less scoring than we project."
    },
    "update": {
-    "text": "Coach David Braun ruled out Northwestern quarterback Aidan Chiles for the bowl.",
-    "at": "2026-12-26T09:32:08-05:00"
+    "text": "Northwestern safety Robert Fitzgerald is out; Virginia is missing several defenders to injuries, the portal and opt-outs.",
+    "at": "2026-12-26T10:25:00-05:00"
    }
   },
   "401874418": {
