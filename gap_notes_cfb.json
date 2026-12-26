@@ -1,6 +1,6 @@
 {
  "sport": "cfb",
- "generated": "2026-12-26T12:20:54-05:00",
+ "generated": "2026-12-26T14:23:43-05:00",
  "teams": {
   "San José State": {
    "checked": "2026-11-26T09:42:42-05:00",
@@ -431,7 +431,7 @@
    ]
   },
   "Illinois": {
-   "checked": "2026-12-25T09:32:38-05:00",
+   "checked": "2026-12-26T14:23:43-05:00",
    "watch": [
     {
      "direction": "too_high",
@@ -1180,7 +1180,7 @@
    ]
   },
   "North Carolina": {
-   "checked": "2026-12-25T09:32:38-05:00",
+   "checked": "2026-12-26T14:23:43-05:00",
    "watch": [
     {
      "direction": "unclear",
@@ -1189,6 +1189,14 @@
      "source": "Sports Betting Dime bowl tracker",
      "url": "https://www.sportsbettingdime.com/news/college-football/2026-bowl-opt-out-tracker-players-injuries/",
      "date": "2026-12-19"
+    },
+    {
+     "direction": "unclear",
+     "since": "2026-12-23",
+     "text": "North Carolina running back Jaylen McGill is entering the transfer portal, and Bobby Petrino left to become UTEP's head coach, so the Tar Heels have a different offensive play caller.",
+     "source": "NBC Chicago",
+     "url": "https://www.nbcchicago.com/news/local/dukes-mayo-bowl-preview-illinois-north-carolina-set-to-duel-in-iconic-game/4032598/",
+     "date": "2026-12-23"
     }
    ]
   },
@@ -3963,10 +3971,10 @@
    }
   },
   "401874419": {
-   "checked": "2026-12-26T09:32:08-05:00",
+   "checked": "2026-12-26T14:23:43-05:00",
    "verdict": "partly",
    "why": "Illinois quarterback Katin Houser is out, plus two starting defensive backs and two receivers, which hurts Illinois. Part of the difference is still unexplained.",
-   "story": "Illinois quarterback Katin Houser is out with a hand injury, so true freshman Dane Eisenmenger starts (coach Bret Bielema announced it Dec. 22) and Carson Boyd also plays, which hurts Illinois. Defensive backs Matthew Bailey and Xavier Scott are sitting out, and receivers Hudson Clement and Collin Dixon are also gone. North Carolina lists no opt-outs, but its quarterback, Billy Edwards Jr. or Travis Burgess, is not settled.",
+   "story": "Illinois quarterback Katin Houser is out with a hand injury, so true freshman Dane Eisenmenger starts (Bret Bielema announced it Dec. 22) and Carson Boyd also plays. Defensive backs Matthew Bailey and Xavier Scott and receivers Hudson Clement and Collin Dixon are also gone. North Carolina lacks running back Jaylen McGill and has a new play caller after Bobby Petrino left for UTEP; its quarterback is not settled.",
    "basis": "team",
    "update": {
     "text": "Illinois quarterback Katin Houser and two defensive backs are confirmed out for the bowl.",
@@ -3990,6 +3998,11 @@
      "source": "Sports Betting Dime bowl tracker",
      "url": "https://www.sportsbettingdime.com/news/college-football/2026-bowl-opt-out-tracker-players-injuries/",
      "date": "2026-12-19"
+    },
+    {
+     "source": "NBC Chicago",
+     "url": "https://www.nbcchicago.com/news/local/dukes-mayo-bowl-preview-illinois-north-carolina-set-to-duel-in-iconic-game/4032598/",
+     "date": "2026-12-23"
     }
    ],
    "reasons": [
