@@ -1,6 +1,6 @@
 {
  "sport": "nba",
- "generated": "2026-12-26T08:20:36-05:00",
+ "generated": "2026-12-26T11:21:09-05:00",
  "teams": {
   "CLE": {
    "checked": "2026-12-23T17:41:11-05:00",
@@ -58,12 +58,12 @@
    "watch": []
   },
   "WSH": {
-   "checked": "2026-12-26T08:20:36-05:00",
+   "checked": "2026-12-26T11:21:09-05:00",
    "tonight": {
     "gid": "20261226_POR_WSH",
-    "text": "Wizards Anthony Davis (back) and KyShawn George (groin) are questionable; Champagnie, Vukcevic and Watkins are out.",
-    "source": "RotoWire NBA lineups",
-    "url": "https://www.rotowire.com/basketball/nba-lineups.php",
+    "text": "Wizards Anthony Davis (mid-back soreness) and KyShawn George (groin) are questionable; Champagnie, Vukcevic and Watkins are out.",
+    "source": "FantasyPros",
+    "url": "https://www.fantasypros.com/nba/news/629179/anthony-davis-back-listed-questionable-saturday.php",
     "date": "2026-12-26"
    },
    "watch": [
@@ -184,13 +184,13 @@
    "watch": []
   },
   "CHA": {
-   "checked": "2026-12-23T14:04:09-05:00",
+   "checked": "2026-12-26T11:21:09-05:00",
    "tonight": {
-    "gid": "20261223_CHA_ORL",
-    "text": "Hornets forwards Moussa Diabate and Kon Knueppel are out.",
-    "source": "RotoWire NBA lineups",
-    "url": "https://www.rotowire.com/basketball/nba-lineups.php",
-    "date": "2026-12-23"
+    "gid": "20261226_CHA_ATL",
+    "text": "Hornets Coby White (groin), Kon Knueppel (hamstring) and Moussa Diabate (concussion symptoms) are out; Grayson Allen (knee) is questionable.",
+    "source": "Yahoo Sports",
+    "url": "https://sports.yahoo.com/nba/articles/hornets-vs-hawks-injury-report-223019224.html",
+    "date": "2026-12-26"
    },
    "watch": []
   },
@@ -253,13 +253,13 @@
    ]
   },
   "ATL": {
-   "checked": "2026-12-23T14:04:09-05:00",
+   "checked": "2026-12-26T11:21:09-05:00",
    "tonight": {
-    "gid": "20261223_DET_ATL",
-    "text": "Hawks forward Jalen Johnson, CJ McCollum and Aaron Wiggins are out.",
-    "source": "RotoWire NBA lineups",
-    "url": "https://www.rotowire.com/basketball/nba-lineups.php",
-    "date": "2026-12-23"
+    "gid": "20261226_CHA_ATL",
+    "text": "Hawks forward Jalen Johnson (ankle), CJ McCollum (calf), Aaron Wiggins, Mouhamed Gueye, Asa Newell and Henri Veesaar are out.",
+    "source": "Yahoo Sports",
+    "url": "https://sports.yahoo.com/nba/articles/hornets-vs-hawks-injury-report-223019224.html",
+    "date": "2026-12-26"
    },
    "watch": []
   },
@@ -361,13 +361,14 @@
    "watch": []
   },
   "POR": {
-   "checked": "2026-12-26T08:20:36-05:00",
+   "checked": "2026-12-26T11:21:09-05:00",
    "tonight": {
     "gid": "20261226_POR_WSH",
     "text": "Trail Blazers guard Damian Lillard (calf), Vit Krejci and Shaedon Sharpe are out; Ja Morant is available.",
     "source": "RotoWire NBA lineups",
     "url": "https://www.rotowire.com/basketball/nba-lineups.php",
-    "date": "2026-12-26"
+    "date": "2026-12-26",
+    "checked": "2026-12-26T11:21:09-05:00"
    },
    "watch": []
   }
@@ -1544,6 +1545,9 @@
     }
    ],
    "basis": "official"
+  },
+  "20261226_POR_WSH": {
+   "checked": "2026-12-26T11:21:09-05:00"
   }
  }
 }
