@@ -1,6 +1,6 @@
 {
  "sport": "cfb",
- "generated": "2026-12-26T14:23:43-05:00",
+ "generated": "2026-12-26T16:25:00-05:00",
  "teams": {
   "San José State": {
    "checked": "2026-11-26T09:42:42-05:00",
@@ -180,7 +180,7 @@
    "watch": []
   },
   "Central Michigan": {
-   "checked": "2026-12-25T09:32:38-05:00",
+   "checked": "2026-12-26T16:25:00-05:00",
    "watch": [
     {
      "direction": "too_high",
@@ -477,7 +477,7 @@
    ]
   },
   "Memphis": {
-   "checked": "2026-11-26T09:41:56-05:00",
+   "checked": "2026-12-26T16:25:00-05:00",
    "watch": []
   },
   "Miami": {
@@ -1470,7 +1470,7 @@
    ]
   },
   "Louisiana Tech": {
-   "checked": "2026-12-04T18:50:00-05:00",
+   "checked": "2026-12-26T16:25:00-05:00",
    "watch": []
   },
   "Ohio State": {
@@ -1523,7 +1523,7 @@
    "watch": []
   },
   "Marshall": {
-   "checked": "2026-12-25T09:32:38-05:00",
+   "checked": "2026-12-26T16:25:00-05:00",
    "watch": []
   },
   "Rice": {
@@ -4028,11 +4028,11 @@
    }
   },
   "401874420": {
-   "checked": "2026-12-26T09:32:08-05:00",
+   "checked": "2026-12-26T16:25:00-05:00",
    "verdict": "explained",
    "basis": "reported",
    "why": "Central Michigan's starting quarterback Jadyn Glasser is in the transfer portal, so first-time starter Marcus Beamon plays for the Chippewas.",
-   "story": "Central Michigan quarterback Jadyn Glasser entered the transfer portal and will not play, so Marcus Beamon makes his first college start. That hurts the Chippewas, who are also without starting receiver Nasir Williams. Marshall has no reported absences, and Central Michigan has not played in four weeks.",
+   "story": "Central Michigan quarterback Jadyn Glasser entered the transfer portal and will not play, so Marcus Beamon makes his first college start. That hurts the Chippewas, who are also without top receiver Langston Lewis (injured) and likely without Nasir Williams, who is in the portal. Marshall starts Carlos Del Rio-Wilson and is also missing its top receiver. Central Michigan has not played in four weeks.",
    "numbers": {
     "injury_pts": {
      "Central Michigan": 4.5
@@ -4044,6 +4044,11 @@
      "source": "Sports Betting Dime",
      "url": "https://www.sportsbettingdime.com/news/college-football/2026-bowl-opt-out-tracker-players-injuries/",
      "date": "2026-12-23"
+    },
+    {
+     "source": "VSiN",
+     "url": "https://vsin.com/college-football/marshall-vs-central-michigan-prediction-68-ventures-bowl-december-26-2026/",
+     "date": "2026-12-24"
     }
    ],
    "reasons": [
@@ -4060,6 +4065,9 @@
    },
    "swings": {
     "Central Michigan": "The market moved against Central Michigan because starting quarterback Jadyn Glasser is in the transfer portal and will not play, so Marcus Beamon makes his first start (Sports Betting Dime, Dec 23); our ratings still count Glasser's games."
+   },
+   "total": {
+    "why": "Our total is built from full-strength games. Central Michigan's first-time quarterback Marcus Beamon and missing receivers could slow its offense, which may explain why the market total is lower."
    }
   },
   "401874422": {
@@ -4590,6 +4598,44 @@
    ],
    "swings": {
     "Wisconsin": "The market now rates Wisconsin lower than before the bowl as Cheeks sits out and Jung is out for the season (Roundtable, Dec. 24)."
+   }
+  },
+  "401874433": {
+   "checked": "2026-12-26T16:25:00-05:00",
+   "verdict": "partly",
+   "basis": "reported",
+   "why": "Louisiana Tech lost its head coach and starting quarterback Blake Baker to the portal, along with three other starters. Memphis also lost quarterback Marcus Stokes. Part of the difference is still unexplained.",
+   "story": "Louisiana Tech is the bigger loser. Head coach Sonny Cumbie left for New Mexico, and starting quarterback Blake Baker and three more starters (receiver Jalen Mickens, linebacker Alonzo Jackson Jr., safety Jordan McRae) are in the transfer portal. Memphis also has quarterback Marcus Stokes and receiver Stonka Burnside in the portal and fired its defensive coordinator. Neither team's starting quarterback has been reported.",
+   "numbers": {
+    "gap_left": 2.5
+   },
+   "sources": [
+    {
+     "source": "SportsbookReview",
+     "url": "https://www.sportsbookreview.com/picks/college-football/opt-out-tracker-injuries-transfers-coaching-changes-bowl-games-2026-27/",
+     "date": "2026-12-23"
+    }
+   ],
+   "reasons": [
+    {
+     "text": "Louisiana Tech head coach Sonny Cumbie was hired by New Mexico; Dan Sharp is interim coach. Starting quarterback Blake Baker and starters Jalen Mickens, Alonzo Jackson Jr. and Jordan McRae entered the transfer portal.",
+     "source": "SportsbookReview",
+     "url": "https://www.sportsbookreview.com/picks/college-football/opt-out-tracker-injuries-transfers-coaching-changes-bowl-games-2026-27/",
+     "date": "2026-12-23"
+    },
+    {
+     "text": "Memphis quarterback Marcus Stokes and receiver Stonka Burnside are in the portal, and defensive coordinator Lance Guidry was fired.",
+     "source": "SportsbookReview",
+     "url": "https://www.sportsbookreview.com/picks/college-football/opt-out-tracker-injuries-transfers-coaching-changes-bowl-games-2026-27/",
+     "date": "2026-12-23"
+    }
+   ],
+   "swings": {
+    "Memphis": "Our Memphis line is more positive than before because the market has moved toward Memphis since Louisiana Tech lost its coach and starting quarterback to the portal (SportsbookReview, Dec 23); our ratings still count games with Baker and Stokes.",
+    "Louisiana Tech": "Louisiana Tech now looks weaker than our rating because head coach Sonny Cumbie left for New Mexico and starting quarterback Blake Baker and three more starters are in the portal (SportsbookReview, Dec 23)."
+   },
+   "total": {
+    "why": "Our total counts games with both starting quarterbacks, Baker and Stokes, who are in the portal. Backups on both sides could be why the market total is lower."
    }
   }
  }
