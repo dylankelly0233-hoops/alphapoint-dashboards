@@ -1,6 +1,6 @@
 {
  "sport": "nfl",
- "generated": "2026-12-27T09:20:32-05:00",
+ "generated": "2026-12-27T09:40:00-05:00",
  "teams": {
   "JAX": {
    "checked": "2026-12-27T04:20:19-05:00",
@@ -107,15 +107,15 @@
    ]
   },
   "SF": {
-   "checked": "2026-12-27T04:20:19-05:00",
+   "checked": "2026-12-27T09:40:00-05:00",
    "watch": [
     {
      "direction": "too_high",
-     "since": "2026-12-24",
-     "text": "49ers running back Christian McCaffrey, receiver Mike Evans and tackle Trent Williams did not practice Thursday; their status for Kansas City is not yet known.",
-     "source": "NFL.com injury report",
-     "url": "https://www.nfl.com/injuries/",
-     "date": "2026-12-24"
+     "since": "2026-12-25",
+     "text": "49ers receivers Mike Evans (Achilles) and Deebo Samuel (shoulder), cornerback Deommodore Lenoir and guard Dominick Puni are out for Kansas City; linebacker Dre Greenlaw is questionable. Running back Christian McCaffrey and tackle Trent Williams have no game status.",
+     "source": "49ers.com Week 16 practice report",
+     "url": "https://www.49ers.com/news/evans-lenoir-puni-and-samuel-sr-ruled-out-vs-chiefs-practice-report-sfvskc",
+     "date": "2026-12-25"
     }
    ]
   },
@@ -236,15 +236,15 @@
    "watch": []
   },
   "KC": {
-   "checked": "2026-12-27T04:20:19-05:00",
+   "checked": "2026-12-27T09:40:00-05:00",
    "watch": [
     {
      "direction": "too_high",
      "since": "2026-12-22",
-     "text": "Chiefs quarterback Patrick Mahomes played through a left hamstring strain in Monday's 23-20 loss to New England and was a full practice participant Thursday.",
-     "source": "NFL.com injury report",
-     "url": "https://www.nfl.com/injuries/",
-     "date": "2026-12-24"
+     "text": "Chiefs quarterback Patrick Mahomes played through a left hamstring strain in Monday's 23-20 loss to New England and was a full practice participant all week with no game status; center Creed Humphrey (knee) is questionable.",
+     "source": "Yahoo Sports Week 16 final injury report",
+     "url": "https://sports.yahoo.com/nfl/articles/chiefs-49ers-week-16-final-221500247.html",
+     "date": "2026-12-26"
     }
    ]
   },
@@ -977,24 +977,24 @@
     "SF": "The 49ers beat the Chargers 31-21, so the move is mostly the Chiefs, who lost to the Patriots with Patrick Mahomes throwing for only about 105 yards while hurt.",
     "KC": "Quarterback Patrick Mahomes played through a left hamstring strain and threw 13-of-27 for about 105 yards in the 23-20 home loss to the Patriots. The Chiefs fell 9-5, which hurts them and helps the 49ers."
    },
-   "checked": "2026-12-26T11:05:00-05:00",
-   "story": "49ers cornerback Deommodore Lenoir and guard Dominick Puni are out, and linebacker Dre Greenlaw is questionable, which hurts San Francisco. Chiefs quarterback Patrick Mahomes practiced fully, and center Creed Humphrey (knee) is questionable.",
+   "checked": "2026-12-27T09:40:00-05:00",
+   "story": "49ers receivers Mike Evans (Achilles) and Deebo Samuel (shoulder), cornerback Deommodore Lenoir and guard Dominick Puni are out, and linebacker Dre Greenlaw is questionable, which hurts San Francisco. Chiefs quarterback Patrick Mahomes (hamstring) was a full participant Friday and has no game status, and center Creed Humphrey (knee) is questionable.",
    "basis": "official",
    "sources": [
     {
-     "source": "NFL.com injury report",
-     "url": "https://www.nfl.com/injuries/",
-     "date": "2026-12-26"
+     "source": "49ers.com Week 16 practice report",
+     "url": "https://www.49ers.com/news/evans-lenoir-puni-and-samuel-sr-ruled-out-vs-chiefs-practice-report-sfvskc",
+     "date": "2026-12-25"
     },
     {
-     "source": "DK Network",
-     "url": "https://dknetwork.draftkings.com/2026/12/22/nfl-injury-report-week-16/",
-     "date": "2026-12-24"
+     "source": "Yahoo Sports Week 16 final injury report",
+     "url": "https://sports.yahoo.com/nfl/articles/chiefs-49ers-week-16-final-221500247.html",
+     "date": "2026-12-26"
     }
    ],
    "update": {
-    "text": "Mahomes was a full participant Thursday; three 49ers starters did not practice.",
-    "at": "2026-12-24T17:40:31-05:00"
+    "text": "Friday's final reports: Evans and Samuel are out for San Francisco; Mahomes has no game status.",
+    "at": "2026-12-27T09:40:00-05:00"
    }
   },
   "2026_15_SEA_PHI": {
