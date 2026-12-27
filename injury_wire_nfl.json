@@ -1,7 +1,7 @@
 {
  "sport": "nfl",
  "week": 16,
- "generated": "2026-12-26T10:50:00-05:00",
+ "generated": "2026-12-27T10:36:19-05:00",
  "movers": [
   {
    "team": "JAX",
@@ -31,14 +31,6 @@
    "date": "2026-12-26"
   },
   {
-   "team": "CIN",
-   "tag": "KEY",
-   "text": "Bengals quarterback Joe Burrow (ribs) has no game status after limited practice; coach Taylor said he 'will be good to go'. Running back Chase Brown (ankle) is questionable.",
-   "source": "NFL.com injury report",
-   "url": "https://www.nfl.com/injuries/",
-   "date": "2026-12-26"
-  },
-  {
    "team": "ARI",
    "tag": "QB",
    "qb_status": "new_starter",
@@ -46,6 +38,14 @@
    "source": "NFL.com news roundup",
    "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-thursday-dec-24",
    "date": "2026-12-24"
+  },
+  {
+   "team": "LV",
+   "tag": "KEY",
+   "text": "Raiders pass rusher Maxx Crosby (shoulder) did not practice and is questionable Sunday; safety Jeremy Chinn (back) and tight end Michael Mayer (knee) are out.",
+   "source": "NFL.com injury report",
+   "url": "https://www.nfl.com/injuries/",
+   "date": "2026-12-26"
   }
  ],
  "teams": {
@@ -63,16 +63,6 @@
     "team": "JAX",
     "tag": "KEY",
     "text": "Jaguars quarterback Trevor Lawrence practiced fully. Cornerback Travis Hunter (thumb) and guard Daniel Faalele (ankle) are questionable for Sunday night.",
-    "source": "NFL.com injury report",
-    "url": "https://www.nfl.com/injuries/",
-    "date": "2026-12-26"
-   }
-  ],
-  "CIN": [
-   {
-    "team": "CIN",
-    "tag": "KEY",
-    "text": "Bengals quarterback Joe Burrow (ribs) has no game status after limited practice; coach Taylor said he 'will be good to go'. Running back Chase Brown (ankle) is questionable.",
     "source": "NFL.com injury report",
     "url": "https://www.nfl.com/injuries/",
     "date": "2026-12-26"
@@ -218,36 +208,6 @@
     "team": "CAR",
     "tag": "KEY",
     "text": "Panthers tight end Darren Waller (knee) is doubtful; cornerback Jaycee Horn (quad), receiver Jalen Coker (quad) and tackle Ikem Ekwonu (knee) are questionable. Linebacker Patrick Jones II is out.",
-    "source": "NFL.com injury report",
-    "url": "https://www.nfl.com/injuries/",
-    "date": "2026-12-26"
-   }
-  ],
-  "IND": [
-   {
-    "team": "IND",
-    "tag": "KEY",
-    "text": "Colts cornerback Justin Walley (concussion) is out Saturday; cornerback Sauce Gardner is on injured reserve.",
-    "source": "NFL.com injury report",
-    "url": "https://www.nfl.com/injuries/",
-    "date": "2026-12-26"
-   }
-  ],
-  "WAS": [
-   {
-    "team": "WAS",
-    "tag": "KEY",
-    "text": "Commanders receiver Treylon Burks, safety Quan Martin and end Charles Omenihu are out Saturday; linebacker Frankie Luvu (ankle) is questionable. Quarterback Jayden Daniels practiced fully.",
-    "source": "NFL.com injury report",
-    "url": "https://www.nfl.com/injuries/",
-    "date": "2026-12-26"
-   }
-  ],
-  "MIN": [
-   {
-    "team": "MIN",
-    "tag": "KEY",
-    "text": "Vikings linebacker Kyle Van Noy (hamstring) and tight end Josh Oliver (biceps) are out Saturday; cornerback James Pierre (concussion) is questionable.",
     "source": "NFL.com injury report",
     "url": "https://www.nfl.com/injuries/",
     "date": "2026-12-26"
