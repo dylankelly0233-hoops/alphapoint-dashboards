@@ -1,6 +1,5 @@
-Date: 2026-12-26 16:50
+Date: 2026-12-27 11:41
 Status: pushed
-Week 20261226 (slate Dec 28-29, 12 games); inputs built 11:24 ET. Injury Wire: 3 items carried (Oklahoma State Burks out, Kansas Stokes, Syracuse Doty); Washington "Howell" story is women's basketball, skipped.
-Research Assistant: 8 teams re-checked with rating-watch items; 0 gap games flagged (no gaps >= 4); UCLA swing explained (Trent Perry groin, status undecided); LSU Skyy Clark ruling updated (eligibility restored to Jan. 5 hearing).
-Full run (last notes were not from the laptop within 90 min). Warning: searches were noisy; many teams not individually re-checked.
-Late check 2026-12-26 16:50 ET: inputs built 16:25 ET. Re-checked Washington (Howell is women's team), Kentucky (Noah still out, not a rostered player), Syracuse (Doty out, already on wire), Vanderbilt: no new men's news. Wire unchanged (3 items); notes from 16:25 kept, note_check ALL CLEAR.
+Week 20261227 (slate Dec 28-29, 11 games); inputs built 11:26 ET. Injury Wire: 3 items carried unchanged (Oklahoma State Burks out, Kansas Stokes questionable for Dec 29, Syracuse Doty out); no new men's rotation news found.
+Research Assistant: 0 gap games flagged (none at 4+); UCLA Perry (groin) still undecided for Dec 29, re-checked; other notes from the Dec 26 runs kept, not re-stamped.
+Full run, light: searches were noisy and CBS injuries page returned no table. Warning: Air Force, Cornell, Denver, Omaha have no rating-watch check.
