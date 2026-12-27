@@ -1,5 +1,5 @@
-Date: 2026-12-27 10:36
+Date: 2026-12-27 12:30
 Status: pushed
-Week 16; inputs built 2026-12-27 10:19 ET; Injury Wire 29 items (Saturday finals CIN/IND/WAS/MIN dropped). Top movers: Jaguars QB Lawrence back, Steelers QB Rudolph out (Howard starts), Patriots QB DeVito questionable.
-Research Assistant: re-check of the 9:40 AM notes; official NFL.com Week 16 report shows no status changes (Maye out, DeVito questionable, Crosby questionable, Shough and Slovis out); only the checked stamps of three Sunday games re-stamped; no new web news found.
-Warnings: coaching_changes.json not re-searched; Week 17 notes not re-researched.
+Week 16 NFL evening refresh (Sunday pre-kickoff); inputs built 11:44 ET.
+Inactives for the 1 PM games were not retrievable from any readable source at 12:20 ET (ESPN lists only the Friday report; search results mixed in 2025 pages). Wire (10:36 run) and notes (09:40 run) kept; 1 PM games re-stamped checked, no content changed.
+Full run attempted, limited to a re-stamp; unconfirmed: NE QB DeVito (questionable, reports say expected to start), ARI Beck, PIT Howard.
