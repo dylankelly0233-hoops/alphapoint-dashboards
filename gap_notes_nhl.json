@@ -1,6 +1,6 @@
 {
  "sport": "nhl",
- "generated": "2026-12-27T14:23:36-05:00",
+ "generated": "2026-12-27T16:22:48-05:00",
  "teams": {
   "NSH": {
    "checked": "2026-12-26T14:23:43-05:00",
@@ -41,7 +41,7 @@
    }
   },
   "EDM": {
-   "checked": "2026-12-27T14:23:36-05:00",
+   "checked": "2026-12-27T16:22:48-05:00",
    "tonight": {
     "gid": "20261227_EDM_CBJ",
     "text": "Devon Levi is confirmed in goal.",
@@ -226,17 +226,17 @@
    }
   },
   "CBJ": {
-   "checked": "2026-12-27T14:23:36-05:00",
+   "checked": "2026-12-27T16:22:48-05:00",
    "tonight": {
     "gid": "20261227_EDM_CBJ",
-    "text": "Jet Greaves is expected in goal; Adam Fantilli (illness) is day-to-day.",
+    "text": "Cam Talbot is confirmed in goal; Adam Fantilli (illness) is day-to-day.",
     "source": "Daily Faceoff starting goalies",
     "url": "https://www.dailyfaceoff.com/starting-goalies/2026-12-27",
     "date": "2026-12-27"
    },
    "watch": [],
-   "goalie": "Jet Greaves",
-   "goalie_status": "expected",
+   "goalie": "Cam Talbot",
+   "goalie_status": "confirmed",
    "injuries": "Dmitri Voronkov and Mathieu Olivier are out; Adam Fantilli is day-to-day.",
    "injuries_source": {
     "source": "CBS Sports NHL injuries",
@@ -1618,11 +1618,11 @@
    ]
   },
   "20261227_EDM_CBJ": {
-   "checked": "2026-12-27T14:23:36-05:00",
+   "checked": "2026-12-27T16:22:48-05:00",
    "verdict": "unexplained",
-   "basis": "reported",
-   "why": "We found no news that explains the difference. Both teams have their usual goalies, and Columbus is on the second night of back-to-back games.",
-   "story": "Oilers goalie Devon Levi is confirmed, while Blue Jackets goalie Jet Greaves is expected. Edmonton is without forwards Trent Frederic and Zach Hyman. Columbus, playing a second game in two nights after Saturday's 6-4 loss at Washington, has forward Adam Fantilli day-to-day with an illness.",
+   "basis": "official",
+   "why": "We found no news that explains the difference. Both goalies are confirmed, and Columbus is on the second night of back-to-back games.",
+   "story": "Oilers goalie Devon Levi and Blue Jackets goalie Cam Talbot are both confirmed. Edmonton is without forwards Trent Frederic and Zach Hyman. Columbus, playing a second game in two nights after Saturday's 6-4 loss at Washington, has forward Adam Fantilli day-to-day with an illness.",
    "numbers": {
     "gap_left": 0.4
    },
@@ -1635,12 +1635,16 @@
    ],
    "reasons": [
     {
-     "text": "Oilers goalie Devon Levi is confirmed; Blue Jackets forward Adam Fantilli is day-to-day with an illness.",
+     "text": "Oilers goalie Devon Levi and Blue Jackets goalie Cam Talbot are confirmed; Blue Jackets forward Adam Fantilli is day-to-day with an illness.",
      "source": "Daily Faceoff",
      "url": "https://www.dailyfaceoff.com/starting-goalies/2026-12-27",
      "date": "2026-12-27"
     }
-   ]
+   ],
+   "update": {
+    "text": "Cam Talbot, not Jet Greaves, is confirmed in goal for Columbus.",
+    "at": "2026-12-27T16:22:48-05:00"
+   }
   },
   "20261227_OTT_NYI": {
    "checked": "2026-12-27T14:23:36-05:00",

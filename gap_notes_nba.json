@@ -1,9 +1,9 @@
 {
  "sport": "nba",
- "generated": "2026-12-27T14:23:36-05:00",
+ "generated": "2026-12-27T16:22:48-05:00",
  "teams": {
   "CLE": {
-   "checked": "2026-12-27T14:23:36-05:00",
+   "checked": "2026-12-27T16:22:48-05:00",
    "tonight": {
     "gid": "20261227_WSH_CLE",
     "text": "Cavaliers forward Jaylon Tyson (ankle) is out.",
@@ -25,7 +25,7 @@
    "watch": []
   },
   "UTAH": {
-   "checked": "2026-12-27T14:23:36-05:00",
+   "checked": "2026-12-27T16:22:48-05:00",
    "tonight": {
     "gid": "20261227_UTAH_SAC",
     "text": "Jazz guard Darryn Peterson (adductor) is out.",
@@ -58,10 +58,10 @@
    "watch": []
   },
   "WSH": {
-   "checked": "2026-12-27T14:23:36-05:00",
+   "checked": "2026-12-27T16:22:48-05:00",
    "tonight": {
     "gid": "20261227_WSH_CLE",
-    "text": "Wizards forward KyShawn George (groin) is out.",
+    "text": "Wizards forward KyShawn George (groin) is out; forward Will Riley (head) is a game-time decision.",
     "source": "CBS Sports NBA injuries",
     "url": "https://www.cbssports.com/nba/injuries/",
     "date": "2026-12-27"
@@ -131,7 +131,7 @@
    "watch": []
   },
   "SAC": {
-   "checked": "2026-12-27T14:23:36-05:00",
+   "checked": "2026-12-27T16:22:48-05:00",
    "tonight": {
     "gid": "20261227_UTAH_SAC",
     "text": "Kings forward Keegan Murray (ankle) is out.",
@@ -162,7 +162,7 @@
    "watch": []
   },
   "MIA": {
-   "checked": "2026-12-27T14:23:36-05:00",
+   "checked": "2026-12-27T16:22:48-05:00",
    "tonight": {
     "gid": "20261227_CHA_MIA",
     "text": "No new absences on the injury report.",
@@ -184,7 +184,7 @@
    "watch": []
   },
   "CHA": {
-   "checked": "2026-12-27T14:23:36-05:00",
+   "checked": "2026-12-27T16:22:48-05:00",
    "tonight": {
     "gid": "20261227_CHA_MIA",
     "text": "Hornets forwards Naz Reid (knee) and Moussa Diabate (concussion) and guard Coby White (groin) are out.",
@@ -1621,7 +1621,7 @@
    ]
   },
   "20261227_CHA_MIA": {
-   "checked": "2026-12-27T14:23:36-05:00",
+   "checked": "2026-12-27T16:22:48-05:00",
    "verdict": "partly",
    "basis": "official",
    "why": "Hornets forwards Naz Reid and Moussa Diabate and guard Coby White are out, which the market prices in more than we do. Part of the difference is still unexplained.",
@@ -1646,7 +1646,14 @@
      "url": "https://www.cbssports.com/nba/injuries/",
      "date": "2026-12-27"
     }
-   ]
+   ],
+   "update": null
+  },
+  "20261227_WSH_CLE": {
+   "checked": "2026-12-27T16:22:48-05:00"
+  },
+  "20261227_UTAH_SAC": {
+   "checked": "2026-12-27T16:22:48-05:00"
   }
  }
 }
