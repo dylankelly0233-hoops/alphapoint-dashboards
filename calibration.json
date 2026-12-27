@@ -1,44 +1,44 @@
 {
   "nfl": {
-    "scale": 1.019,
-    "hfa": 1.7,
-    "market_updated": "2026-12-20T17:39+00:00",
-    "value_share": 0.073,
+    "scale": 1.02,
+    "hfa": 1.6,
+    "market_updated": "2026-12-27T18:24+00:00",
+    "value_share": 0.064,
     "value_share_since": "2026-11-24",
     "weights": {
       "nfelo": 0.65,
       "sagarin": 0.35
     },
-    "updated": "2026-12-20T17:39+00:00",
-    "games": 86
+    "updated": "2026-12-27T18:24+00:00",
+    "games": 104
   },
   "cfb": {
-    "scale": 0.806,
+    "scale": 0.809,
     "hfa": 2.5,
-    "market_updated": "2026-12-20T17:39+00:00",
-    "crowd_slope": 1.23,
-    "value_share": 0.379,
+    "market_updated": "2026-12-27T18:24+00:00",
+    "crowd_slope": 1.24,
+    "value_share": 0.38,
     "weights": {
       "sagarin": 0.5,
       "sp": 0.5
     },
-    "updated": "2026-12-20T17:39+00:00",
-    "games": 180,
+    "updated": "2026-12-27T18:24+00:00",
+    "games": 169,
     "value_share_since": "2026-11-24"
   },
   "cbb": {
-    "scale": 0.986,
+    "scale": 0.983,
     "hfa": 2.7,
-    "market_updated": "2026-12-20T17:39+00:00",
-    "crowd_slope": 0.33,
+    "market_updated": "2026-12-27T18:24+00:00",
+    "crowd_slope": 0.27,
     "value_share": 0.0,
     "weights": {
       "TeamRankings": 1.0,
       "AlphaPoint model": 1.0,
       "Haslametrics": 1.0
     },
-    "updated": "2026-12-20T17:39+00:00",
-    "games": 1140,
+    "updated": "2026-12-27T18:24+00:00",
+    "games": 541,
     "value_share_since": "2026-11-24"
   },
   "nba": {
@@ -55,10 +55,10 @@
     "tie_boost": 1.385
   },
   "epl": {
-    "dc_rho_updated": "2026-12-20T17:39+00:00",
-    "dc_rho": -0.157,
-    "scale": 1.215,
+    "dc_rho_updated": "2026-12-27T18:24+00:00",
+    "dc_rho": -0.138,
+    "scale": 1.217,
     "hfa": 0.28,
-    "market_updated": "2026-12-20T17:39+00:00"
+    "market_updated": "2026-12-27T18:24+00:00"
   }
 }

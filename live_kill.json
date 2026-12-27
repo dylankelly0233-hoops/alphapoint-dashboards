@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-20",
+ "updated": "2026-12-27",
  "kill_n": 200,
  "kill_rate": 0.5,
  "early_n": 20,
  "early_p": 0.05,
  "strategies": {
   "cbb_3p_fade": {
-   "n": 200,
-   "wins": 101,
-   "rate": 0.505,
+   "n": 93,
+   "wins": 49,
+   "rate": 0.5269,
    "break_even": 0.5238,
-   "p_luck": 0.3219,
+   "p_luck": 0.5642,
    "killed": false,
    "why": null
   },
@@ -33,11 +33,11 @@
    "why": null
   },
   "cfb_spread|line under 7": {
-   "n": 9,
-   "wins": 5,
-   "rate": 0.5556,
+   "n": 4,
+   "wins": 2,
+   "rate": 0.5,
    "break_even": 0.5238,
-   "p_luck": 0.6971,
+   "p_luck": 0.651,
    "killed": false,
    "why": null
   },
@@ -60,11 +60,11 @@
    "why": null
   },
   "cfb_v2_open": {
-   "n": 80,
-   "wins": 45,
-   "rate": 0.5625,
+   "n": 71,
+   "wins": 40,
+   "rate": 0.5634,
    "break_even": 0.5238,
-   "p_luck": 0.7893,
+   "p_luck": 0.7839,
    "killed": false,
    "why": null
   },
@@ -87,11 +87,11 @@
    "why": null
   },
   "nfl_high_total_under": {
-   "n": 10,
-   "wins": 6,
-   "rate": 0.6,
+   "n": 14,
+   "wins": 7,
+   "rate": 0.5,
    "break_even": 0.5238,
-   "p_luck": 0.7863,
+   "p_luck": 0.5336,
    "killed": false,
    "why": null
   },
@@ -105,20 +105,20 @@
    "why": null
   },
   "nfl_wind_under": {
-   "n": 5,
-   "wins": 2,
-   "rate": 0.4,
+   "n": 7,
+   "wins": 4,
+   "rate": 0.5714,
    "break_even": 0.5238,
-   "p_luck": 0.4554,
+   "p_luck": 0.7326,
    "killed": false,
    "why": null
   },
   "teaser": {
-   "n": 18,
-   "wins": 15,
+   "n": 24,
+   "wins": 20,
    "rate": 0.8333,
    "break_even": 0.7238,
-   "p_luck": 0.9104,
+   "p_luck": 0.9304,
    "killed": false,
    "why": null
   }
