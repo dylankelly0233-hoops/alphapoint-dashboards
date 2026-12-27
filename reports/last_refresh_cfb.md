@@ -1,5 +1,5 @@
-Date: 2026-12-26 09:40
+Date: 2026-12-27 09:32
 Status: pushed
-Week 15 (bowls); inputs built 2026-12-26 09:19 ET. Injury Wire: 15 items, kept from yesterday's run (not re-curated).
-Research Assistant: 5 of today's bowl games re-checked (Chiles ruled out, Illinois and UCF starters updated); rest left as the overnight run wrote them; gap_todo had nothing open.
-Re-check of the earlier run (notes were 9h old, so not a full redo; bowl opt-out sweep not due); note_check ALL CLEAR.
+Week 15 (bowls), inputs built 2026-12-27 09:28 ET; full run (laptop had not run today).
+Injury Wire: 17 items; movers unchanged (Mestemaker, Kienholz, Weigman). Updated Houston (Weigman expected healthy), added Notre Dame returns and Ohio QB Poulos doubt.
+Research Assistant: 0 teams with new rating-watch items beyond Notre Dame; 19 bowl games, 7 notes touched (Alamo, Cotton, Las Vegas, Arizona bowls + Military Bowl wind total); other notes from Dec 24-26 kept, not re-stamped. Opt-out sweep not rerun (checked Dec 21; no new tracker found). Web search was thin.

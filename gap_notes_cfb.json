@@ -1,13 +1,13 @@
 {
  "sport": "cfb",
- "generated": "2026-12-27T00:20:18-05:00",
+ "generated": "2026-12-27T09:32:38-05:00",
  "teams": {
   "San José State": {
    "checked": "2026-11-26T09:42:42-05:00",
    "watch": []
   },
   "North Dakota State": {
-   "checked": "2026-12-26T16:51:37-05:00",
+   "checked": "2026-12-27T09:32:38-05:00",
    "watch": []
   },
   "Kentucky": {
@@ -243,7 +243,7 @@
    ]
   },
   "Oregon": {
-   "checked": "2026-12-25T09:32:38-05:00",
+   "checked": "2026-12-27T09:32:38-05:00",
    "watch": [
     {
      "direction": "too_high",
@@ -440,7 +440,7 @@
    ]
   },
   "Iowa": {
-   "checked": "2026-12-25T12:21:01-05:00",
+   "checked": "2026-12-27T09:32:38-05:00",
    "watch": []
   },
   "James Madison": {
@@ -813,7 +813,7 @@
    ]
   },
   "Ohio": {
-   "checked": "2026-11-25T09:47:29-05:00",
+   "checked": "2026-12-27T09:32:38-05:00",
    "watch": []
   },
   "Toledo": {
@@ -954,8 +954,17 @@
    ]
   },
   "Notre Dame": {
-   "checked": "2026-12-25T12:21:01-05:00",
-   "watch": []
+   "checked": "2026-12-27T09:32:38-05:00",
+   "watch": [
+    {
+     "direction": "too_low",
+     "since": "2026-12-21",
+     "text": "Linebacker Drayk Bowen and cornerback DJ McKinney, who missed games late in the season, are back for the Cotton Bowl, so our rating likely understates Notre Dame's defense.",
+     "source": "ABC7 Chicago",
+     "url": "https://abc7chicago.com/post/notre-dame-gets-defensive-starters-bowen-mckinney-back-cfp-iowa/20185458/",
+     "date": "2026-12-21"
+    }
+   ]
   },
   "Florida International": {
    "checked": "2026-11-25T09:43:59-05:00",
@@ -1039,7 +1048,7 @@
    ]
   },
   "USC": {
-   "checked": "2026-12-24T17:22:42-05:00",
+   "checked": "2026-12-27T09:32:38-05:00",
    "watch": [
     {
      "direction": "too_high",
@@ -1143,7 +1152,7 @@
    ]
   },
   "Ole Miss": {
-   "checked": "2026-12-24T17:22:42-05:00",
+   "checked": "2026-12-27T09:32:38-05:00",
    "watch": [
     {
      "direction": "too_high",
@@ -1401,7 +1410,7 @@
    ]
   },
   "Houston": {
-   "checked": "2026-12-25T09:32:38-05:00",
+   "checked": "2026-12-27T09:32:38-05:00",
    "watch": [
     {
      "direction": "unclear",
@@ -4144,7 +4153,7 @@
    }
   },
   "401874423": {
-   "checked": "2026-12-24T09:32:19-05:00",
+   "checked": "2026-12-27T09:32:38-05:00",
    "basis": "reported",
    "story": "Both teams are changing coordinators before the Military Bowl. Virginia Tech fired defensive coordinator Brent Pry with no interim named, and Army offensive coordinator Cody Worley is leaving to become Furman's head coach but is expected to coach the game. Virginia Tech is also without defensive tackle Kemari Copeland and wide receiver Ayden Greene, who are leaving.",
    "sources": [
@@ -4153,7 +4162,10 @@
      "url": "https://www.covers.com/ncaaf/bowl-game-opt-out-tracker",
      "date": "2026-12-22"
     }
-   ]
+   ],
+   "total": {
+    "why": "The forecast for Monday shows strong wind, with gusts above 50 mph, and our total is built on games that mostly weren't played in that. That points to less scoring than we project."
+   }
   },
   "401874424": {
    "checked": "2026-12-24T09:32:19-05:00",
@@ -4231,16 +4243,20 @@
    }
   },
   "401874426": {
-   "checked": "2026-12-25T09:32:38-05:00",
-   "story": "Oregon has played without quarterback Dante Moore since a September concussion, and Dylan Raiola has started since, so the Ducks' ratings already reflect that. Houston quarterback Conner Weigman has a shoulder injury, and his status for the Alamo Bowl is open.",
-   "basis": "reported",
+   "checked": "2026-12-27T09:32:38-05:00",
+   "story": "Houston quarterback Conner Weigman missed the last two regular-season games with a right shoulder injury, but coach Willie Fritz said on Dec. 23 that the team feels he is going to be healthy. If he can't play, freshman Keisean Henderson, who won both starts in his place, would start. Oregon has Dylan Raiola at quarterback and may limit some players headed for the draft.",
+   "basis": "team",
    "sources": [
     {
-     "source": "Sports Betting Dime bowl tracker",
-     "url": "https://www.sportsbettingdime.com/news/college-football/2026-bowl-opt-out-tracker-players-injuries/",
-     "date": "2026-12-24"
+     "source": "Sports Illustrated",
+     "url": "https://si.com/college/oregon/football/willie-fritz-hints-which-quarterback-oregon-ducks-face-alamo-bowl",
+     "date": "2026-12-23"
     }
-   ]
+   ],
+   "update": {
+    "text": "Houston coach Willie Fritz says he expects quarterback Conner Weigman to be healthy for the Alamo Bowl.",
+    "at": "2026-12-27T09:32:38-05:00"
+   }
   },
   "401874427": {
    "checked": "2026-12-24T09:32:19-05:00",
@@ -4443,10 +4459,19 @@
    }
   },
   "401874430": {
-   "checked": "2026-12-24T17:22:42-05:00",
+   "checked": "2026-12-27T09:32:38-05:00",
    "swings": {
     "USC": "USC's gap moved a lot since its last game. Left tackle Elijah Paige is opting out and two defensive starters are in the transfer portal, so we have likely been too high on the Trojans (SportsbookReview tracker, Dec. 23)."
-   }
+   },
+   "story": "USC quarterback Jayden Maiava will play in the Las Vegas Bowl; coach Lincoln Riley confirmed he starts. USC has lost left tackle Elijah Paige to the NFL Draft and several starters and backups to the transfer portal, including defensive end Kameryn Crawford and cornerback Marcelles Williams. Ole Miss is without right tackle Connor Howes, who entered the portal, and we found no quarterback news for Trinidad Chambliss.",
+   "basis": "reported",
+   "sources": [
+    {
+     "source": "Roundtable",
+     "url": "https://roundtable.io/sports/ncaa/usc/football/jayden-maiava-will-start-the-las-vegas-bowl",
+     "date": "2026-12-24"
+    }
+   ]
   },
   "401874431": {
    "checked": "2026-12-25T09:32:38-05:00",
@@ -4673,10 +4698,31 @@
    "swings": {
     "North Dakota State": "Nothing found: no new injury news explains it. Quarterback Nathan Hayes is still the starter, and the bowl line has held at Bison -10.5 since Dec. 7."
    },
-   "checked": "2026-12-27T00:20:18-05:00",
+   "checked": "2026-12-27T09:32:38-05:00",
    "total": {
     "why": "We found no news that explains why the market total is lower than ours. Bowl teams often rest or lose players after the regular season, and nothing like that turned up here."
-   }
+   },
+   "story": "Ohio's starting quarterback Nick Poulos was hurt against Toledo, and Levi Davis is expected to start if Poulos can't play. North Dakota State quarterback Nathan Hayes is the starter with no injury reported, but running back DJ Scott, the Bison's leading rusher, missed the conference title game and his bowl status is unconfirmed. Ohio's Kendall Bannister, a starting cornerback, entered the transfer portal.",
+   "basis": "unclear",
+   "sources": [
+    {
+     "source": "The Game Haus",
+     "url": "https://thegamehaus.com/college-football/2027-snoop-dogg-arizona-bowl-preview/2026/12/18/",
+     "date": "2026-12-18"
+    }
+   ]
+  },
+  "401874320": {
+   "story": "Notre Dame gets two defensive starters back for the Cotton Bowl playoff quarterfinal. Linebacker Drayk Bowen and cornerback DJ McKinney, who missed games late in the season, are on track to play, coach Marcus Freeman said. Safety Brauntae Johnson also returned from a foot injury in the regular-season finale. We found no injury or opt-out news for Iowa.",
+   "basis": "team",
+   "sources": [
+    {
+     "source": "ABC7 Chicago",
+     "url": "https://abc7chicago.com/post/notre-dame-gets-defensive-starters-bowen-mckinney-back-cfp-iowa/20185458/",
+     "date": "2026-12-21"
+    }
+   ],
+   "checked": "2026-12-27T09:32:38-05:00"
   }
  }
 }

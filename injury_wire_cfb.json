@@ -1,7 +1,7 @@
 {
  "sport": "cfb",
  "week": 15,
- "generated": "2026-12-25T09:32:38-05:00",
+ "generated": "2026-12-27T09:32:38-05:00",
  "movers": [
   {
    "team": "Illinois",
@@ -181,10 +181,10 @@
    {
     "team": "Houston",
     "tag": "QB",
-    "text": "Houston quarterback Conner Weigman has a shoulder injury and his Alamo Bowl status is open.",
-    "source": "Sports Betting Dime bowl tracker",
-    "url": "https://www.sportsbettingdime.com/news/college-football/2026-bowl-opt-out-tracker-players-injuries/",
-    "date": "2026-12-24",
+    "text": "Houston quarterback Conner Weigman missed the last two games with a shoulder injury; coach Willie Fritz expects him to be healthy for the Alamo Bowl. Freshman Keisean Henderson is the backup.",
+    "source": "Sports Illustrated",
+    "url": "https://si.com/college/oregon/football/willie-fritz-hints-which-quarterback-oregon-ducks-face-alamo-bowl",
+    "date": "2026-12-23",
     "qb_status": "uncertain"
    }
   ],
@@ -208,6 +208,27 @@
     "url": "https://www.sportsbookreview.com/picks/college-football/opt-out-tracker-injuries-transfers-coaching-changes-bowl-games-2026-27/",
     "date": "2026-12-23",
     "qb_status": "new_starter"
+   }
+  ],
+  "Notre Dame": [
+   {
+    "team": "Notre Dame",
+    "tag": "RETURNING",
+    "text": "Notre Dame linebacker Drayk Bowen and cornerback DJ McKinney are on track to play the Cotton Bowl after missing late games; coach Marcus Freeman says they will be available.",
+    "source": "ABC7 Chicago",
+    "url": "https://abc7chicago.com/post/notre-dame-gets-defensive-starters-bowen-mckinney-back-cfp-iowa/20185458/",
+    "date": "2026-12-21"
+   }
+  ],
+  "Ohio": [
+   {
+    "team": "Ohio",
+    "tag": "QB",
+    "qb_status": "uncertain",
+    "text": "Ohio quarterback Nick Poulos was hurt against Toledo and his Arizona Bowl status is unconfirmed; Levi Davis would start in his place.",
+    "source": "The Game Haus",
+    "url": "https://thegamehaus.com/college-football/2027-snoop-dogg-arizona-bowl-preview/2026/12/18/",
+    "date": "2026-12-18"
    }
   ]
  }
