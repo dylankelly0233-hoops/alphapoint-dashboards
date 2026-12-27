@@ -1,6 +1,6 @@
 {
   "sport": "nba",
-  "generated": "2026-12-26T20:32:42-05:00",
+  "generated": "2026-12-27T11:22:07-05:00",
   "teams": {
     "CLE": {
       "checked": "2026-12-23T17:41:11-05:00",
@@ -109,13 +109,13 @@
       "watch": []
     },
     "OKC": {
-      "checked": "2026-12-25T18:21:00-05:00",
+      "checked": "2026-12-27T11:22:07-05:00",
       "tonight": {
-        "gid": "20261225_OKC_MIN",
-        "text": "Thunder stars Chet Holmgren and Jalen Williams are out, along with Ajay Mitchell (torn ACL and MCL), Cason Wallace, Thomas Sorber and Jaylin Williams.",
-        "source": "NBA official injury report (6:00 PM ET)",
-        "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-25_06_00PM.pdf",
-        "date": "2026-12-25"
+        "gid": "20261227_OKC_HOU",
+        "text": "Thunder guard Shai Gilgeous-Alexander (ankle), center Isaiah Hartenstein, guard Alex Caruso and forward Jaylin Williams are out; Chet Holmgren, Jalen Williams and Ajay Mitchell remain out.",
+        "source": "CBS Sports NBA injuries",
+        "url": "https://www.cbssports.com/nba/injuries/",
+        "date": "2026-12-27"
       },
       "watch": []
     },
@@ -316,13 +316,13 @@
       "watch": []
     },
     "HOU": {
-      "checked": "2026-12-23T14:04:09-05:00",
+      "checked": "2026-12-27T11:22:07-05:00",
       "tonight": {
-        "gid": "20261223_HOU_PHI",
-        "text": "Rockets forward Jabari Smith Jr. is out; Tari Eason and Marcus Smart are questionable.",
-        "source": "RotoWire NBA lineups",
-        "url": "https://www.rotowire.com/basketball/nba-lineups.php",
-        "date": "2026-12-23"
+        "gid": "20261227_OKC_HOU",
+        "text": "Rockets forward Jabari Smith Jr. (ankle) is a game-time decision.",
+        "source": "CBS Sports NBA injuries",
+        "url": "https://www.cbssports.com/nba/injuries/",
+        "date": "2026-12-27"
       },
       "watch": []
     },
@@ -1568,6 +1568,31 @@
           "source": "CBS Sports",
           "url": "https://www.cbssports.com/nba/injuries/",
           "date": "2026-12-26"
+        }
+      ]
+    },
+    "20261227_OKC_HOU": {
+      "checked": "2026-12-27T11:22:07-05:00",
+      "verdict": "partly",
+      "basis": "reported",
+      "why": "The Thunder are without MVP guard Shai Gilgeous-Alexander, center Isaiah Hartenstein and guard Alex Caruso, which the market prices in more than we do. Part of the difference is still unexplained.",
+      "story": "Thunder guard Shai Gilgeous-Alexander is out with an ankle sprain. Center Isaiah Hartenstein, guard Alex Caruso and forward Jaylin Williams are out too, on top of long-term absences for Chet Holmgren, Jalen Williams and Ajay Mitchell. That leaves Oklahoma City far thinner than before. Rockets forward Jabari Smith Jr. is a game-time decision with an ankle sprain.",
+      "numbers": {
+        "gap_left": 4.0
+      },
+      "sources": [
+        {
+          "source": "CBS Sports NBA injuries",
+          "url": "https://www.cbssports.com/nba/injuries/",
+          "date": "2026-12-27"
+        }
+      ],
+      "reasons": [
+        {
+          "text": "Thunder guard Shai Gilgeous-Alexander, center Isaiah Hartenstein and guard Alex Caruso are out tonight.",
+          "source": "CBS Sports",
+          "url": "https://www.cbssports.com/nba/injuries/",
+          "date": "2026-12-27"
         }
       ]
     }

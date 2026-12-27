@@ -1,6 +1,6 @@
 {
  "sport": "nhl",
- "generated": "2026-12-26T20:25:00-05:00",
+ "generated": "2026-12-27T11:22:07-05:00",
  "teams": {
   "NSH": {
    "checked": "2026-12-26T14:23:43-05:00",
@@ -55,22 +55,22 @@
    "injuries": "Shakir Mukhamadullin is day-to-day; Filip Hallander, Trent Frederic, Zach Hyman, Frederik Andersen and Mattias Janmark are out."
   },
   "CHI": {
-   "checked": "2026-12-20T03:13:09-05:00",
+   "checked": "2026-12-27T11:22:07-05:00",
    "tonight": {
-    "gid": "20261220_OTT_CHI",
-    "text": "Drew Commesso is likely in goal again (unconfirmed) because Spencer Knight is ill. Bowen Byram is out and Patrick Kane is doubtful.",
-    "source": "The Sports Leader / Daily Faceoff",
-    "url": "https://thesportsleader.com/2026/12/19/blackhawks-go-for-sweep-of-slumping-senators-in-germany/",
-    "date": "2026-12-20"
+    "gid": "20261227_PHI_CHI",
+    "text": "Spencer Knight is expected in goal (unconfirmed) after illness; Patrick Kane is expected back; Connor Bedard and Bowen Byram are out.",
+    "source": "NHL.com game preview",
+    "url": "https://www.nhl.com/news/philadelphia-flyers-chicago-blackhawks-game-preview-december-27-2026",
+    "date": "2026-12-27"
    },
    "watch": [],
-   "goalie": "Drew Commesso",
+   "goalie": "Spencer Knight",
    "goalie_status": "expected",
-   "injuries": "Connor Bedard and Bowen Byram are out; Patrick Kane is doubtful; Spencer Knight is ill and a game-time decision.",
+   "injuries": "Connor Bedard (shoulder) and Bowen Byram (upper body) are out. Patrick Kane is back.",
    "injuries_source": {
-    "source": "The Sports Leader",
-    "url": "https://thesportsleader.com/2026/12/19/blackhawks-go-for-sweep-of-slumping-senators-in-germany/",
-    "date": "2026-12-20"
+    "source": "NHL.com game preview",
+    "url": "https://www.nhl.com/news/philadelphia-flyers-chicago-blackhawks-game-preview-december-27-2026",
+    "date": "2026-12-27"
    }
   },
   "OTT": {
@@ -410,18 +410,23 @@
    }
   },
   "PHI": {
-   "checked": "2026-12-21T17:20:53-05:00",
+   "checked": "2026-12-27T11:22:07-05:00",
    "tonight": {
-    "gid": "20261221_CBJ_PHI",
-    "text": "Goalie Joseph Woll is confirmed in goal on the second night in a row; forwards Owen Tippett and Matvei Michkov are out.",
-    "source": "RotoWire NHL lineups",
-    "url": "https://www.rotowire.com/hockey/nhl-lineups.php",
-    "date": "2026-12-21"
+    "gid": "20261227_PHI_CHI",
+    "text": "Joseph Woll is expected in goal (unconfirmed); Matvei Michkov is expected back; Owen Tippett is out.",
+    "source": "NHL.com game preview",
+    "url": "https://www.nhl.com/news/philadelphia-flyers-chicago-blackhawks-game-preview-december-27-2026",
+    "date": "2026-12-27"
    },
    "watch": [],
    "goalie": "Joseph Woll",
-   "goalie_status": "confirmed",
-   "injuries": "Owen Tippett and Matvei Michkov are out; Nikita Grebenkin and goalie Dan Vladar are on injured reserve."
+   "goalie_status": "expected",
+   "injuries": "Owen Tippett (undisclosed) and Nikita Grebenkin (back) are out; goalie Dan Vladar (lower body) may be available. Matvei Michkov is back.",
+   "injuries_source": {
+    "source": "NHL.com game preview",
+    "url": "https://www.nhl.com/news/philadelphia-flyers-chicago-blackhawks-game-preview-december-27-2026",
+    "date": "2026-12-27"
+   }
   },
   "PIT": {
    "checked": "2026-12-26T14:23:43-05:00",
@@ -1559,6 +1564,31 @@
      "source": "CBS Sports",
      "url": "https://www.cbssports.com/nhl/injuries/",
      "date": "2026-12-26"
+    }
+   ]
+  },
+  "20261227_PHI_CHI": {
+   "checked": "2026-12-27T11:22:07-05:00",
+   "verdict": "partly",
+   "basis": "reported",
+   "why": "Blackhawks forward Patrick Kane is expected back and goalie Spencer Knight may return from illness, which helps Chicago; Flyers forward Matvei Michkov also returns. Part of the difference is still unexplained.",
+   "story": "Blackhawks forward Patrick Kane is expected to return from a lower-body injury, and goalie Spencer Knight is listed to start after illness, though neither is confirmed. Chicago is still without Connor Bedard (shoulder) and Bowen Byram (upper body). Flyers forward Matvei Michkov is expected back, and Joseph Woll is listed in goal.",
+   "numbers": {
+    "gap_left": 0.15
+   },
+   "sources": [
+    {
+     "source": "NHL.com game preview",
+     "url": "https://www.nhl.com/news/philadelphia-flyers-chicago-blackhawks-game-preview-december-27-2026",
+     "date": "2026-12-27"
+    }
+   ],
+   "reasons": [
+    {
+     "text": "Patrick Kane is expected back for Chicago and Spencer Knight is listed in goal.",
+     "source": "NHL.com",
+     "url": "https://www.nhl.com/news/philadelphia-flyers-chicago-blackhawks-game-preview-december-27-2026",
+     "date": "2026-12-27"
     }
    ]
   }
