@@ -1,6 +1,6 @@
 {
  "sport": "nhl",
- "generated": "2026-12-27T17:17:46-05:00",
+ "generated": "2026-12-28T09:23:17-05:00",
  "teams": {
   "NSH": {
    "checked": "2026-12-26T14:23:43-05:00",
@@ -416,22 +416,22 @@
    }
   },
   "MIN": {
-   "checked": "2026-12-26T17:20:11-05:00",
+   "checked": "2026-12-28T09:23:17-05:00",
    "tonight": {
-    "gid": "20261226_WPG_MIN",
-    "text": "Jesper Wallstedt is confirmed in goal. Wild center Yakov Trenin is out.",
+    "gid": "20261228_VGK_MIN",
+    "text": "Filip Gustavsson is confirmed in goal. Defenseman Zach Bogosian and center Yakov Trenin are out; Marcus Foligno is day-to-day.",
     "source": "Daily Faceoff starting goalies",
     "url": "https://www.dailyfaceoff.com/starting-goalies",
-    "date": "2026-12-26"
+    "date": "2026-12-28"
    },
-   "goalie": "Jesper Wallstedt",
+   "goalie": "Filip Gustavsson",
    "goalie_status": "confirmed",
-   "injuries": "Yakov Trenin is out.",
+   "injuries": "Zach Bogosian and Yakov Trenin are out; Marcus Foligno is day-to-day.",
    "watch": [],
    "injuries_source": {
     "source": "RotoWire NHL lineups",
     "url": "https://www.rotowire.com/hockey/nhl-lineups.php",
-    "date": "2026-12-26"
+    "date": "2026-12-28"
    }
   },
   "PHI": {
@@ -492,13 +492,13 @@
    }
   },
   "VGK": {
-   "checked": "2026-12-26T14:23:43-05:00",
+   "checked": "2026-12-28T09:23:17-05:00",
    "tonight": {
-    "gid": "20261226_VGK_SJ",
-    "text": "Adin Hill is expected in goal. Golden Knights defenseman Rasmus Andersson and forward Viktor Olofsson are day-to-day.",
+    "gid": "20261228_VGK_MIN",
+    "text": "Adin Hill is expected in goal per Daily Faceoff, though RotoWire lists Carter Hart; not yet confirmed. Rasmus Andersson and Viktor Olofsson are day-to-day.",
     "source": "Daily Faceoff starting goalies",
     "url": "https://www.dailyfaceoff.com/starting-goalies",
-    "date": "2026-12-26"
+    "date": "2026-12-28"
    },
    "goalie": "Adin Hill",
    "goalie_status": "expected",
@@ -507,7 +507,7 @@
    "injuries_source": {
     "source": "RotoWire NHL lineups",
     "url": "https://www.rotowire.com/hockey/nhl-lineups.php",
-    "date": "2026-12-26"
+    "date": "2026-12-28"
    }
   },
   "DET": {
