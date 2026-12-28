@@ -11,7 +11,7 @@ import sys
 import dashboard_theme as theme
 
 YOUTUBE_HANDLE = 'AlphaPointHQ'
-FACEBOOK_URL = ''                       # the Facebook Page's address; the row stays off until it is filled in
+FACEBOOK_URL = 'https://www.facebook.com/share/199SM7YAws/'      # the Page's share link (Dylan, 2026-12-28); empty hides the row
 PERSONAL_X = 'AlphaPointDylan'
 
 # Brand marks from Simple Icons (CC0), 24-unit grid
