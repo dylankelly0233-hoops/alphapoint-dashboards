@@ -1,6 +1,6 @@
 {
  "sport": "nfl",
- "generated": "2026-12-28T10:38:57-05:00",
+ "generated": "2026-12-28T13:20:47-05:00",
  "teams": {
   "JAX": {
    "checked": "2026-12-28T10:38:57-05:00",
@@ -63,7 +63,7 @@
    ]
   },
   "DET": {
-   "checked": "2026-12-28T10:38:57-05:00",
+   "checked": "2026-12-28T13:20:47-05:00",
    "watch": [
     {
      "direction": "too_high",
@@ -76,7 +76,7 @@
     {
      "direction": "too_high",
      "since": "2026-12-24",
-     "text": "Lions receiver Amon-Ra St. Brown has a rib injury and was questionable for Monday night's game against the Giants.",
+     "text": "Lions receiver Amon-Ra St. Brown has a cracked rib and plans to play Monday night against the Giants, but it is a game-day decision.",
      "source": "Detroit Lions",
      "url": "https://www.detroitlions.com/news/notebook-st-brown-questionable-lions-giants-moore-cochran",
      "date": "2026-12-27"
@@ -84,7 +84,7 @@
    ]
   },
   "NYG": {
-   "checked": "2026-12-26T11:05:00-05:00",
+   "checked": "2026-12-28T13:20:47-05:00",
    "watch": [
     {
      "direction": "too_high",
@@ -93,6 +93,14 @@
      "source": "NFL.com",
      "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-thursday-dec-17",
      "date": "2026-12-17"
+    },
+    {
+     "direction": "too_high",
+     "since": "2026-12-24",
+     "text": "Giants cornerbacks Paulson Adebo (shoulder) and Deonte Banks (concussion) and receiver Darnell Mooney (knee) did not practice before Monday night's game at Detroit.",
+     "source": "Sports Illustrated",
+     "url": "https://www.si.com/nfl/giants/onsi/giants-lions-injury-report-amon-ra-st-brown-ribs-01maqjstd8xp",
+     "date": "2026-12-25"
     }
    ]
   },
@@ -284,7 +292,7 @@
      "date": "2026-12-27"
     }
    ],
-   "checked": "2026-12-28T10:38:57-05:00"
+   "checked": "2026-12-28T13:20:47-05:00"
   },
   "CAR": {
    "watch": [
@@ -1192,15 +1200,20 @@
    }
   },
   "2026_16_NYG_DET": {
-   "checked": "2026-12-28T10:38:57-05:00",
+   "checked": "2026-12-28T13:20:47-05:00",
    "verdict": "partly",
    "why": "The Lions' offensive line is badly thinned, with tackle Devin Cochran out for the season, which helps explain why the market is lower on Detroit. Part of the difference is still unexplained.",
-   "story": "Lions receiver Amon-Ra St. Brown is questionable with a rib injury, and the team is expected to decide shortly before kickoff. Detroit's offensive line is also thin, with tackle Devin Cochran out for the season. Giants cornerbacks Paulson Adebo (shoulder) and Deonte Banks (concussion) were uncertain.",
-   "basis": "team",
+   "story": "Lions receiver Amon-Ra St. Brown has a cracked rib and plans to play, but he is a game-day decision because of a punctured-lung concern; he went from not practicing to limited. Detroit's offensive line is thin, with tackle Devin Cochran out for the season and tackle Blake Miller missing practice. The Giants were missing practice time from cornerbacks Paulson Adebo and Deonte Banks and receiver Darnell Mooney.",
+   "basis": "reported",
    "numbers": {
     "gap_left": 1.2
    },
    "sources": [
+    {
+     "source": "Sports Illustrated",
+     "url": "https://www.si.com/nfl/giants/onsi/giants-lions-injury-report-amon-ra-st-brown-ribs-01maqjstd8xp",
+     "date": "2026-12-25"
+    },
     {
      "source": "Detroit Lions",
      "url": "https://www.detroitlions.com/news/notebook-st-brown-questionable-lions-giants-moore-cochran",
@@ -1216,8 +1229,8 @@
     }
    ],
    "update": {
-    "text": "Amon-Ra St. Brown did not practice Thursday.",
-    "at": "2026-12-24T17:40:31-05:00"
+    "text": "St. Brown plans to play but is a game-day decision.",
+    "at": "2026-12-28T13:20:47-05:00"
    }
   },
   "2026_16_LA_SEA": {
@@ -1436,9 +1449,10 @@
    }
   },
   "2026_17_BAL_CIN": {
-   "checked": "2026-12-28T10:38:57-05:00",
+   "checked": "2026-12-28T13:20:47-05:00",
    "swings": {
-    "BAL": "Nothing found: the market moved on Baltimore without a clear reason; the Ravens beat Cleveland 23-20 on Sunday with Jacoby Brissett at quarterback."
+    "BAL": "Nothing found: the market moved on Baltimore without a clear reason; the Ravens beat Cleveland 23-20 on Sunday with Jacoby Brissett at quarterback.",
+    "CIN": "Cincinnati's number moved toward the Bengals after Joe Burrow led a 41-23 win at Indianapolis on Dec. 26, and NFL Network's Ian Rapoport reports his rib injury is not a fracture, so he is expected to play."
    },
    "basis": "reported",
    "story": "Bengals quarterback Joe Burrow is playing through a rib injury that is not fractured, according to a report, and he is expected to play Thursday on short rest. Baltimore starts Jacoby Brissett because Lamar Jackson (thumb) is on injured reserve.",
