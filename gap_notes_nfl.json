@@ -1,14 +1,14 @@
 {
  "sport": "nfl",
- "generated": "2026-12-28T07:22:59-05:00",
+ "generated": "2026-12-28T10:38:57-05:00",
  "teams": {
   "JAX": {
-   "checked": "2026-12-27T14:23:36-05:00",
+   "checked": "2026-12-28T10:38:57-05:00",
    "watch": [
     {
-     "direction": "unclear",
-     "since": "2026-12-15",
-     "text": "Jaguars quarterback Trevor Lawrence missed Week 15 with a concussion and has cleared the protocol to start Sunday; our rating includes a win with Quinn Ewers.",
+     "direction": "too_low",
+     "since": "2026-12-20",
+     "text": "Jaguars quarterback Trevor Lawrence missed Week 15 with a concussion and returned for Sunday's 30-24 win at Dallas, so Jacksonville is back to its regular quarterback.",
      "source": "NFL.com news roundup",
      "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-thursday-dec-24",
      "date": "2026-12-24"
@@ -50,20 +50,20 @@
    ]
   },
   "NE": {
-   "checked": "2026-12-27T04:20:19-05:00",
+   "checked": "2026-12-28T10:38:57-05:00",
    "watch": [
     {
      "direction": "too_high",
-     "since": "2026-11-30",
-     "text": "Patriots quarterback Drake Maye (fractured fibula) did not practice again this week; Tommy DeVito (chest) was limited. Results with Maye overstate New England now.",
-     "source": "DK Network",
-     "url": "https://dknetwork.draftkings.com/2026/12/22/nfl-injury-report-week-16/",
-     "date": "2026-12-24"
+     "since": "2026-11-15",
+     "text": "Patriots quarterback Drake Maye (fractured fibula) is still out, and coach Mike Vrabel called reports of a set return date \"not true\"; Tommy DeVito keeps starting.",
+     "source": "Yahoo Sports",
+     "url": "https://sports.yahoo.com/nfl/articles/mike-vrabel-puts-breaks-reported-131539338.html",
+     "date": "2026-12-28"
     }
    ]
   },
   "DET": {
-   "checked": "2026-12-26T11:05:00-05:00",
+   "checked": "2026-12-28T10:38:57-05:00",
    "watch": [
     {
      "direction": "too_high",
@@ -72,6 +72,14 @@
      "source": "SI",
      "url": "https://si.com/nfl/lions/onsi/detroit-lions-2026-week-15-estimated-wednesday-injury-report",
      "date": "2026-12-16"
+    },
+    {
+     "direction": "too_high",
+     "since": "2026-12-24",
+     "text": "Lions receiver Amon-Ra St. Brown has a rib injury and was questionable for Monday night's game against the Giants.",
+     "source": "Detroit Lions",
+     "url": "https://www.detroitlions.com/news/notebook-st-brown-questionable-lions-giants-moore-cochran",
+     "date": "2026-12-27"
     }
    ]
   },
@@ -193,15 +201,15 @@
    ]
   },
   "PIT": {
-   "checked": "2026-12-27T04:20:19-05:00",
+   "checked": "2026-12-28T10:38:57-05:00",
    "watch": [
     {
      "direction": "too_high",
-     "since": "2026-12-21",
-     "text": "Steelers quarterback Mason Rudolph (hamstring) is out multiple weeks and rookie Will Howard starts Sunday, so results with Rudolph overstate Pittsburgh now.",
-     "source": "theScore",
-     "url": "https://www.thescore.com/nfl/news/3690262",
-     "date": "2026-12-22"
+     "since": "2026-12-27",
+     "text": "Steelers rookie Drew Allar starts Week 17 in place of Will Howard, who threw four interceptions in a 16-6 loss to Carolina; Mason Rudolph (hamstring) is out, so our rating of Pittsburgh may be too high.",
+     "source": "NFL.com",
+     "url": "https://www.nfl.com/news/steelers-to-start-qb-drew-allar-in-week-17-vs-titans",
+     "date": "2026-12-27"
     }
    ]
   },
@@ -240,8 +248,17 @@
    ]
   },
   "NYJ": {
-   "checked": "2026-12-27T04:20:19-05:00",
-   "watch": []
+   "checked": "2026-12-28T10:38:57-05:00",
+   "watch": [
+    {
+     "direction": "too_high",
+     "since": "2026-12-27",
+     "text": "Jets quarterback Geno Smith left Sunday's win with a knee injury believed to be a sprained MCL; rookie Cade Klubnik would likely start Week 17, so our rating of the Jets may be too high.",
+     "source": "CBS Sports",
+     "url": "https://www.cbssports.com/fantasy/football/news/jets-geno-smith-likely-dealing-with-mcl-injury/",
+     "date": "2026-12-28"
+    }
+   ]
   },
   "KC": {
    "checked": "2026-12-27T21:20:00-05:00",
@@ -257,8 +274,17 @@
    ]
   },
   "CIN": {
-   "watch": [],
-   "checked": "2026-12-26T11:05:00-05:00"
+   "watch": [
+    {
+     "direction": "unclear",
+     "since": "2026-12-26",
+     "text": "Bengals quarterback Joe Burrow is playing through a rib injury that is not fractured, according to a report, and is expected to play Thursday against Baltimore.",
+     "source": "Yardbarker",
+     "url": "https://www.yardbarker.com/nfl/articles/joe_burrows_ribs_are_not_fractured_report_says_with_ravens_up_thursday/s1_17668_44768303",
+     "date": "2026-12-27"
+    }
+   ],
+   "checked": "2026-12-28T10:38:57-05:00"
   },
   "CAR": {
    "watch": [
@@ -1166,24 +1192,19 @@
    }
   },
   "2026_16_NYG_DET": {
-   "checked": "2026-12-26T11:05:00-05:00",
+   "checked": "2026-12-28T10:38:57-05:00",
    "verdict": "partly",
    "why": "The Lions' offensive line is badly thinned, with tackle Devin Cochran out for the season, which helps explain why the market is lower on Detroit. Part of the difference is still unexplained.",
-   "story": "Lions receiver Amon-Ra St. Brown (ribs) did not practice Thursday and may be a game-time call, and running back Isiah Pacheco (ankle) is in doubt. Detroit's offensive line is also thin, with tackle Devin Cochran out for the season. Giants cornerbacks Paulson Adebo (shoulder) and Deonte Banks (concussion) are uncertain.",
-   "basis": "reported",
+   "story": "Lions receiver Amon-Ra St. Brown is questionable with a rib injury, and the team is expected to decide shortly before kickoff. Detroit's offensive line is also thin, with tackle Devin Cochran out for the season. Giants cornerbacks Paulson Adebo (shoulder) and Deonte Banks (concussion) were uncertain.",
+   "basis": "team",
    "numbers": {
     "gap_left": 1.2
    },
    "sources": [
     {
-     "source": "NFL.com news roundup",
-     "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-thursday-dec-24",
-     "date": "2026-12-24"
-    },
-    {
-     "source": "DK Network",
-     "url": "https://dknetwork.draftkings.com/2026/12/22/nfl-injury-report-week-16/",
-     "date": "2026-12-24"
+     "source": "Detroit Lions",
+     "url": "https://www.detroitlions.com/news/notebook-st-brown-questionable-lions-giants-moore-cochran",
+     "date": "2026-12-27"
     }
    ],
    "reasons": [
@@ -1235,11 +1256,11 @@
    }
   },
   "2026_17_WAS_JAX": {
-   "checked": "2026-12-28T01:20:29-05:00",
+   "checked": "2026-12-28T10:38:57-05:00",
    "verdict": "unexplained",
-   "basis": "unclear",
+   "basis": "reported",
    "why": "We found no news that explains the difference; Week 17 lineups are not set yet.",
-   "story": "Jaguars quarterback Trevor Lawrence cleared the concussion protocol and starts this Sunday against Dallas, so he is expected back for this game too. Washington receiver Treylon Burks is out and Stefon Diggs (knee) was limited this week.",
+   "story": "Jaguars quarterback Trevor Lawrence returned from his concussion and started Sunday's 30-24 win at Dallas. Washington receiver Treylon Burks is out and Stefon Diggs (knee) was limited last week.",
    "sources": [
     {
      "source": "NFL.com news roundup",
@@ -1259,28 +1280,32 @@
     "why": "We found no news a week out that explains the difference; lineups and weather are not set yet."
    },
    "swings": {
-    "JAX": "Jaguars quarterback Trevor Lawrence cleared the concussion protocol and had no game status for the Dec. 27 game at Dallas; his status for this game isn't posted yet (Yardbarker, Dec. 26)."
+    "JAX": "Jaguars quarterback Trevor Lawrence missed Week 15 with a concussion and returned for Sunday's 30-24 win at Dallas, so the market is likely rating Jacksonville with its regular quarterback again."
    }
   },
   "2026_17_DEN_NE": {
-   "checked": "2026-12-27T19:23:27-05:00",
+   "checked": "2026-12-28T10:38:57-05:00",
    "verdict": "unexplained",
    "basis": "unclear",
    "why": "We found no news that explains the difference. Patriots quarterback Drake Maye has been out with a fractured fibula.",
-   "story": "Patriots quarterback Drake Maye is out with a fractured fibula, so Tommy DeVito starts again for New England. Denver has Bo Nix. Week 17 reports are not out yet, so lineups can still change.",
+   "story": "Patriots quarterback Drake Maye (fractured fibula) is still out, and coach Mike Vrabel called reports of a set return date \"not true\", saying he does not know Maye's practice availability. Tommy DeVito keeps starting, and New England lost 34-0 to the Jets on Sunday.",
    "numbers": {
     "gap_left": 2.1
    },
    "sources": [
     {
-     "source": "NFL.com injury report",
-     "url": "https://www.nfl.com/injuries/",
-     "date": "2026-12-27"
+     "source": "Yahoo Sports",
+     "url": "https://sports.yahoo.com/nfl/articles/mike-vrabel-puts-breaks-reported-131539338.html",
+     "date": "2026-12-28"
     }
    ],
    "reasons": [],
    "total": {
-    "why": "Patriots quarterback Drake Maye is out, and our total is built partly on games he played. That points to less scoring than we project, which fits the market's lower number."
+    "why": "New England scored no points in Sunday's loss with Tommy DeVito at quarterback and Drake Maye still out. That points to less scoring than we project."
+   },
+   "update": {
+    "text": "Coach Mike Vrabel called reports of a Drake Maye return date \"not true\".",
+    "at": "2026-12-28T10:38:57-05:00"
    }
   },
   "2026_17_LV_ARI": {
@@ -1349,24 +1374,40 @@
    }
   },
   "2026_17_MIN_NYJ": {
-   "checked": "2026-12-27T19:23:27-05:00",
-   "verdict": "unexplained",
-   "basis": "unclear",
-   "why": "We found no news that explains the difference. Both teams have their regular quarterbacks.",
-   "story": "Kirk Cousins starts for Minnesota and Geno Smith for the Jets. Jets pass rusher David Bailey and guard Dylan Parham were questionable this week, but Week 17 reports are not out yet, so nothing is settled for this game.",
+   "checked": "2026-12-28T10:38:57-05:00",
+   "verdict": "partly",
+   "basis": "reported",
+   "why": "Jets quarterback Geno Smith left Sunday's game with a knee injury believed to be a sprained MCL, so backup Cade Klubnik may start, which hurts the Jets. Part of the difference is still unexplained.",
+   "story": "Jets quarterback Geno Smith hurt his knee in Sunday's 34-0 win over the Patriots, and coach Aaron Glenn believes it is a sprained MCL, with imaging set for Monday. Rookie Cade Klubnik would likely make his first start, which hurts New York. Jets pass rusher David Bailey and guard Dylan Parham were questionable last week, and Week 17 reports are not out yet.",
    "numbers": {
-    "gap_left": 3.4
+    "gap_left": 1.2
    },
    "sources": [
     {
-     "source": "NFL.com injury report",
-     "url": "https://www.nfl.com/injuries/",
-     "date": "2026-12-27"
+     "source": "CBS Sports",
+     "url": "https://www.cbssports.com/fantasy/football/news/jets-geno-smith-likely-dealing-with-mcl-injury/",
+     "date": "2026-12-28"
+    },
+    {
+     "source": "Pro Football Rumors",
+     "url": "https://www.profootballrumors.com/2026/12/jets-qb-geno-smith-suffers-mcl-injury",
+     "date": "2026-12-28"
     }
    ],
-   "reasons": [],
+   "reasons": [
+    {
+     "text": "Smith's likely MCL sprain would put rookie Cade Klubnik at quarterback, and the market has moved toward Minnesota since.",
+     "source": "CBS Sports",
+     "url": "https://www.cbssports.com/fantasy/football/news/jets-geno-smith-likely-dealing-with-mcl-injury/",
+     "date": "2026-12-28"
+    }
+   ],
    "swings": {
-    "NYJ": "Nothing found: the market moved on NYJ without a clear reason."
+    "NYJ": "The Jets won 34-0 over New England on Sunday, which lifted our rating of them, but quarterback Geno Smith then left with a knee injury, and the market has since moved toward Minnesota."
+   },
+   "update": {
+    "text": "Jets quarterback Geno Smith is believed to have a sprained MCL; Cade Klubnik would start.",
+    "at": "2026-12-28T10:38:57-05:00"
    }
   },
   "2026_17_PHI_SF": {
@@ -1395,24 +1436,42 @@
    }
   },
   "2026_17_BAL_CIN": {
-   "checked": "2026-12-28T07:22:59-05:00",
+   "checked": "2026-12-28T10:38:57-05:00",
    "swings": {
-    "CIN": "Nothing found: the market moved on CIN without a clear reason.",
-    "BAL": "Nothing found: the market moved on BAL without a clear reason; Jacoby Brissett has started at quarterback since Lamar Jackson's thumb surgery, so it is not a new quarterback change."
-   }
+    "BAL": "Nothing found: the market moved on Baltimore without a clear reason; the Ravens beat Cleveland 23-20 on Sunday with Jacoby Brissett at quarterback."
+   },
+   "basis": "reported",
+   "story": "Bengals quarterback Joe Burrow is playing through a rib injury that is not fractured, according to a report, and he is expected to play Thursday on short rest. Baltimore starts Jacoby Brissett because Lamar Jackson (thumb) is on injured reserve.",
+   "sources": [
+    {
+     "source": "Yardbarker",
+     "url": "https://www.yardbarker.com/nfl/articles/joe_burrows_ribs_are_not_fractured_report_says_with_ravens_up_thursday/s1_17668_44768303",
+     "date": "2026-12-27"
+    }
+   ]
   },
   "2026_17_IND_CLE": {
-   "checked": "2026-12-27T23:21:05-05:00",
+   "checked": "2026-12-28T10:38:57-05:00",
    "swings": {
-    "CLE": "Nothing found: the market moved on CLE without a clear reason.",
-    "IND": "Our Colts rating fell after the 23-41 home loss to Cincinnati, their second straight defeat with cornerback Sauce Gardner out for the season."
-   }
+    "IND": "Nothing found: the market moved on Indianapolis without a clear reason; our rating fell 0.8 points after the 41-23 home loss to Cincinnati."
+   },
+   "basis": "reported",
+   "story": "Browns rookie Shedeur Sanders starts at quarterback with Deshaun Watson on injured reserve. Colts cornerback Sauce Gardner is on injured reserve with a neck injury, and Indianapolis lost 41-23 to Cincinnati on Saturday.",
+   "sources": [
+    {
+     "source": "Legion Report",
+     "url": "https://legionreport.com/colts-vs-browns/",
+     "date": "2026-12-28"
+    }
+   ]
   },
   "2026_17_SEA_CAR": {
-   "checked": "2026-12-27T19:23:27-05:00",
+   "checked": "2026-12-28T10:38:57-05:00",
    "swings": {
-    "CAR": "Nothing found: the market moved on CAR without a clear reason."
-   }
+    "CAR": "Nothing found: the market moved on Carolina without a clear reason; our rating rose 0.8 points after the 16-6 win at Pittsburgh."
+   },
+   "basis": "unclear",
+   "story": "Carolina beat Pittsburgh 16-6 on Sunday. Week 17 injury reports are not out yet, so lineups for both teams can still change."
   },
   "2026_17_KC_LAC": {
    "checked": "2026-12-27T21:20:00-05:00",
@@ -1463,7 +1522,7 @@
    ]
   },
   "2026_17_LA_TB": {
-   "checked": "2026-12-27T23:21:05-05:00",
+   "checked": "2026-12-28T10:38:57-05:00",
    "verdict": "unexplained",
    "basis": "reported",
    "why": "We found no news that explains the difference. Rams quarterback Matthew Stafford is playing through an elbow sprain, and Los Angeles could rest starters.",
@@ -1487,8 +1546,46 @@
     }
    ],
    "swings": {
-    "TB": "Our Buccaneers rating rose after their 26-9 win over an Atlanta team missing its starting quarterback and several starters, so that win may flatter Tampa Bay."
+    "TB": "Tampa Bay beat Atlanta 26-9 on Sunday, lifting our rating of the Buccaneers 1.1 points; we found no news explaining why the market moved differently."
    }
+  },
+  "2026_17_PIT_TEN": {
+   "checked": "2026-12-28T10:38:57-05:00",
+   "basis": "team",
+   "story": "Steelers rookie Drew Allar starts at quarterback, coach Mike McCarthy said, after Will Howard threw four interceptions in a 16-6 loss to Carolina. Mason Rudolph (hamstring) remains out. Week 17 injury reports are not out yet.",
+   "total": {
+    "why": "Pittsburgh scored only six points last week and now turns to a rookie quarterback making his first start. That points to less scoring than we project."
+   },
+   "sources": [
+    {
+     "source": "NFL.com",
+     "url": "https://www.nfl.com/news/steelers-to-start-qb-drew-allar-in-week-17-vs-titans",
+     "date": "2026-12-27"
+    }
+   ]
+  },
+  "2026_17_DET_CHI": {
+   "checked": "2026-12-28T10:38:57-05:00",
+   "verdict": "partly",
+   "basis": "reported",
+   "why": "Detroit's offensive line is badly thinned and receiver Amon-Ra St. Brown is playing through a rib injury, which helps explain why the market is lower on the Lions. Part of the difference is still unexplained.",
+   "story": "Lions offensive tackles Penei Sewell and Cade Mays are on injured reserve and Devin Cochran is out for the season. Receiver Amon-Ra St. Brown has a rib injury and was questionable for Monday night, so his Week 17 status depends on how he comes out of that game. Detroit plays the Giants tonight, so this note will be updated.",
+   "numbers": {
+    "gap_left": 1.2
+   },
+   "sources": [
+    {
+     "source": "Detroit Lions",
+     "url": "https://www.detroitlions.com/news/notebook-st-brown-questionable-lions-giants-moore-cochran",
+     "date": "2026-12-27"
+    }
+   ],
+   "reasons": []
+  },
+  "2026_17_NYG_DAL": {
+   "checked": "2026-12-28T10:38:57-05:00",
+   "basis": "reported",
+   "story": "Cowboys tight end Jake Ferguson is out for the season with a knee injury, and Dallas lost 30-24 to Jacksonville on Sunday. Giants lineman Bryan Hudson (ankle) is on injured reserve, and New York plays Detroit on Monday night first."
   }
  }
 }

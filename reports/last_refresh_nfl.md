@@ -1,5 +1,6 @@
-Date: 2026-12-27 12:30
+Date: 2026-12-28 10:39
 Status: pushed
-Week 16 NFL evening refresh (Sunday pre-kickoff); inputs built 11:44 ET.
-Inactives for the 1 PM games were not retrievable from any readable source at 12:20 ET (ESPN lists only the Friday report; search results mixed in 2025 pages). Wire (10:36 run) and notes (09:40 run) kept; 1 PM games re-stamped checked, no content changed.
-Full run attempted, limited to a re-stamp; unconfirmed: NE QB DeVito (questionable, reports say expected to start), ARI Beck, PIT Howard.
+Week 17 (wire week 16 per candidates); inputs built 2026-12-28 10:19 ET. Full run (wire was a day old).
+Injury Wire: 5 QB items + DET; top movers NYJ Geno Smith (MCL, Klubnik likely), PIT rookie Drew Allar replaces Howard, NE Maye return unclear.
+Research Assistant: 8 teams with rating-watch items updated; gap games re-checked: MIN@NYJ partly, DET@CHI partly, PIT@TEN/DEN@NE total notes added; other Week 17 reports not out until Wed.
+Warning: many search results mixed seasons; only items matching 2026 dates were used. Monday night NYG@DET inactives not yet out.
