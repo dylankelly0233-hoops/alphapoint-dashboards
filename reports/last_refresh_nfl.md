@@ -1,6 +1,6 @@
-Date: 2026-12-28 10:39
+Date: 2026-12-28 17:36
 Status: pushed
-Week 17 (wire week 16 per candidates); inputs built 2026-12-28 10:19 ET. Full run (wire was a day old).
-Injury Wire: 5 QB items + DET; top movers NYJ Geno Smith (MCL, Klubnik likely), PIT rookie Drew Allar replaces Howard, NE Maye return unclear.
-Research Assistant: 8 teams with rating-watch items updated; gap games re-checked: MIN@NYJ partly, DET@CHI partly, PIT@TEN/DEN@NE total notes added; other Week 17 reports not out until Wed.
-Warning: many search results mixed seasons; only items matching 2026 dates were used. Monday night NYG@DET inactives not yet out.
+Week 16 (Mon night NYG @ DET); inputs built 17:30 ET.
+Injury Wire: 12 items; movers: NYJ Geno Smith knee, NYG cornerback/receiver cluster out tonight, DET St. Brown questionable.
+Research Assistant: evening re-check; only the Giants @ Lions note changed (official report). Week 17 reports not out yet; web search found no new 2026 news for Smith's MRI.
+Full run (previous work was over 90 minutes old); limited web coverage.

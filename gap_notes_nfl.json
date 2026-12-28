@@ -1,6 +1,6 @@
 {
  "sport": "nfl",
- "generated": "2026-12-28T13:20:47-05:00",
+ "generated": "2026-12-28T17:36:45-05:00",
  "teams": {
   "JAX": {
    "checked": "2026-12-28T10:38:57-05:00",
@@ -63,7 +63,7 @@
    ]
   },
   "DET": {
-   "checked": "2026-12-28T13:20:47-05:00",
+   "checked": "2026-12-28T17:36:45-05:00",
    "watch": [
     {
      "direction": "too_high",
@@ -84,7 +84,7 @@
    ]
   },
   "NYG": {
-   "checked": "2026-12-28T13:20:47-05:00",
+   "checked": "2026-12-28T17:36:45-05:00",
    "watch": [
     {
      "direction": "too_high",
@@ -1200,24 +1200,19 @@
    }
   },
   "2026_16_NYG_DET": {
-   "checked": "2026-12-28T13:20:47-05:00",
+   "checked": "2026-12-28T17:36:45-05:00",
    "verdict": "partly",
    "why": "The Lions' offensive line is badly thinned, with tackle Devin Cochran out for the season, which helps explain why the market is lower on Detroit. Part of the difference is still unexplained.",
-   "story": "Lions receiver Amon-Ra St. Brown has a cracked rib and plans to play, but he is a game-day decision because of a punctured-lung concern; he went from not practicing to limited. Detroit's offensive line is thin, with tackle Devin Cochran out for the season and tackle Blake Miller missing practice. The Giants were missing practice time from cornerbacks Paulson Adebo and Deonte Banks and receiver Darnell Mooney.",
-   "basis": "reported",
+   "story": "Lions receiver Amon-Ra St. Brown (ribs) is questionable (may or may not play), and Detroit's line is thin, with tackles Blake Miller and Giovanni Manu out and Devin Cochran (knee) questionable. The Giants are without cornerbacks Paulson Adebo and Deonte Banks, receiver Darnell Mooney and guard Jon Runyan, which hurts New York.",
+   "basis": "official",
    "numbers": {
     "gap_left": 1.2
    },
    "sources": [
     {
-     "source": "Sports Illustrated",
-     "url": "https://www.si.com/nfl/giants/onsi/giants-lions-injury-report-amon-ra-st-brown-ribs-01maqjstd8xp",
-     "date": "2026-12-25"
-    },
-    {
-     "source": "Detroit Lions",
-     "url": "https://www.detroitlions.com/news/notebook-st-brown-questionable-lions-giants-moore-cochran",
-     "date": "2026-12-27"
+     "source": "NFL injury report",
+     "url": "https://www.nfl.com/injuries/",
+     "date": "2026-12-28"
     }
    ],
    "reasons": [
@@ -1229,8 +1224,8 @@
     }
    ],
    "update": {
-    "text": "St. Brown plans to play but is a game-day decision.",
-    "at": "2026-12-28T13:20:47-05:00"
+    "text": "Giants cornerbacks Adebo and Banks, receiver Mooney and guard Runyan are ruled out for tonight.",
+    "at": "2026-12-28T17:36:45-05:00"
    }
   },
   "2026_16_LA_SEA": {

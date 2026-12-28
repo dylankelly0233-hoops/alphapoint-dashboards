@@ -1,7 +1,7 @@
 {
  "sport": "nfl",
  "week": 16,
- "generated": "2026-12-28T10:38:57-05:00",
+ "generated": "2026-12-28T17:36:45-05:00",
  "movers": [
   {
    "team": "NYJ",
@@ -142,10 +142,10 @@
    {
     "team": "DET",
     "tag": "KEY",
-    "text": "Lions receiver Amon-Ra St. Brown has a rib injury and was questionable for Monday night against the Giants; his status will carry into Week 17.",
-    "source": "Detroit Lions",
-    "url": "https://www.detroitlions.com/news/notebook-st-brown-questionable-lions-giants-moore-cochran",
-    "date": "2026-12-27"
+    "text": "Lions receiver Amon-Ra St. Brown (ribs) is questionable (may or may not play) for tonight; tackles Blake Miller and Giovanni Manu are out and Devin Cochran (knee) is questionable.",
+    "source": "NFL injury report",
+    "url": "https://www.nfl.com/injuries/",
+    "date": "2026-12-28"
    }
   ],
   "DAL": [
@@ -156,6 +156,16 @@
     "source": "NFL.com news roundup",
     "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-thursday-dec-24",
     "date": "2026-12-24"
+   }
+  ],
+  "NYG": [
+   {
+    "team": "NYG",
+    "tag": "CLUSTER",
+    "text": "Giants cornerbacks Paulson Adebo (shoulder) and Deonte Banks (concussion), receiver Darnell Mooney (knee) and guard Jon Runyan (knee) are out tonight.",
+    "source": "NFL injury report",
+    "url": "https://www.nfl.com/injuries/",
+    "date": "2026-12-28"
    }
   ]
  }
