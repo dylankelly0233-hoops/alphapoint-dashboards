@@ -1800,7 +1800,7 @@ def site_extras():
     robots.txt at the root of a domain, so it takes effect once the site has its own domain.
     """
     pages = (['index.html'] + [p for p, *_ in DASHBOARDS if p in ACTIVE]
-             + [p for p in ISSUE_PAGES if p not in STUBS] + sorted(GAME_PAGES) + ['legal.html'])
+             + [p for p in ISSUE_PAGES if p not in STUBS] + sorted(GAME_PAGES) + ['links.html', 'legal.html'])
     day = datetime.now().strftime('%Y-%m-%d')
     urls = ''.join(f'<url><loc>{LIVE_SITE}{"" if p == "index.html" else p}</loc><lastmod>{day}</lastmod></url>'
                    for p in pages if os.path.exists(os.path.join(SITE, p)))
@@ -1937,6 +1937,7 @@ DESCRIPTIONS = {   # <meta name="description"> and the link-preview text (Dylan,
     'epl.html': 'Premier League win, draw and loss probabilities, fair prices and team news research for every match.',
     'mlb.html': 'MLB power ratings, probable starters, fair lines and research for every game.',
     'golf.html': 'Golf win, top-10 and placement probabilities for PGA Tour events and the majors.',
+    'links.html': 'Every AlphaPoint Sports link in one place: the site and our social accounts. Sharper research, every game.',
     'legal.html': 'AlphaPoint Sports disclaimer, responsible gaming resources and terms of use.',
 }
 
@@ -2007,6 +2008,12 @@ def head_tags(page):
         f.write(s)
 
 
+def links_page():
+    """links.html, the link in every social bio (links_page.py)."""
+    import links_page as lp
+    return lp.render()
+
+
 def coming_soon(name):
     """The page shown for a sport that isn't published yet (ACTIVE)."""
     body = (f'<div class="info"><section class="card"><h3>{theme.esc(name)} is coming soon</h3>'
@@ -2072,7 +2079,7 @@ def main():
         build_game_pages()
     except Exception as e:                          # never block publishing: games keep their pop-ups
         print(f'  ! game pages: {type(e).__name__}: {e}')
-    for page, render in (('index.html', lambda: landing(results)), ('legal.html', legal_page)):
+    for page, render in (('index.html', lambda: landing(results)), ('legal.html', legal_page), ('links.html', links_page)):
         try:
             html = render()
         except Exception:
@@ -2099,7 +2106,7 @@ def main():
         site_extras()
     except Exception as e:                          # cosmetic: never block publishing
         print(f'  ! 404 / sitemap / robots: {e}')
-    for page in [p for p, *_ in DASHBOARDS] + ['index.html', 'legal.html', '404.html'] + ISSUE_PAGES + list(GAME_PAGES):
+    for page in [p for p, *_ in DASHBOARDS] + ['index.html', 'legal.html', 'links.html', '404.html'] + ISSUE_PAGES + list(GAME_PAGES):
         if os.path.exists(os.path.join(SITE, page)):
             try:
                 head_tags(page)

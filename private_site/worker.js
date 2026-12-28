@@ -133,11 +133,11 @@ function accountStrip(env, member, level, email) {
   return `<div role="navigation" aria-label="Account" style="background:#0b1a2e"><nav style="display:flex;justify-content:flex-end;align-items:center;gap:18px;box-sizing:border-box;max-width:1280px;margin:0 auto;white-space:nowrap;color:#c5d0de;padding:6px 16px;font:14px/1.4 system-ui,sans-serif">${items}</nav></div>`;
 }
 
-// What anyone can open without an account: home (from the free copy), the legal page, icons
-const HOME = /^\/(index\.html|legal\.html|robots\.txt|sitemap\.xml|brand\/[\w\-.]+)?$/;
+// What anyone can open without an account: home (from the free copy), the legal page, the links page, icons
+const HOME = /^\/(index\.html|legal\.html|links\.html|robots\.txt|sitemap\.xml|brand\/[\w\-.]+)?$/;
 
 // Short addresses people type (Dylan, 2026-12-17): /nfl, /NFL or /nfl/ forwards to /nfl.html, which decides who sees what
-const SHORT = /^\/(nfl|cfb|cbb|nba|nhl|golf|mlb|featured|legal)\/?$/i;
+const SHORT = /^\/(nfl|cfb|cbb|nba|nhl|golf|mlb|featured|legal|links)\/?$/i;
 
 export default {
   async fetch(request, env) {
