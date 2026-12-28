@@ -1,5 +1,5 @@
-Date: 2026-12-27 09:32
+Date: 2026-12-28 09:50
 Status: pushed
-Week 15 (bowls), inputs built 2026-12-27 09:28 ET; full run (laptop had not run today).
-Injury Wire: 17 items; movers unchanged (Mestemaker, Kienholz, Weigman). Updated Houston (Weigman expected healthy), added Notre Dame returns and Ohio QB Poulos doubt.
-Research Assistant: 0 teams with new rating-watch items beyond Notre Dame; 19 bowl games, 7 notes touched (Alamo, Cotton, Las Vegas, Arizona bowls + Military Bowl wind total); other notes from Dec 24-26 kept, not re-stamped. Opt-out sweep not rerun (checked Dec 21; no new tracker found). Web search was thin.
+Week 15 (bowls), inputs built 2026-12-28 09:26 ET; full run (laptop notes were 4h old).
+Injury Wire: 18 items; added Duke QB Walker Eget listed out (Mahan expected, uncertain); movers unchanged.
+Research Assistant: Duke note updated; Army/Virginia Tech and Houston/Oregon re-stamped; other notes from Dec 25-27 kept. Opt-out sweep rerun from Sports Betting Dime tracker (Dec 28): 20 players added. Web search thin.
