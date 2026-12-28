@@ -1,6 +1,6 @@
 {
  "sport": "cbb",
- "generated": "2026-12-28T17:35:00-05:00",
+ "generated": "2026-12-28T18:20:58-05:00",
  "teams": {
   "Dayton": {
    "checked": "2026-12-26T02:22:32-05:00",
@@ -189,7 +189,7 @@
   },
   "Maryland": {
    "watch": [],
-   "checked": "2026-12-18T18:23:08-05:00"
+   "checked": "2026-12-28T18:20:58-05:00"
   },
   "Wright State": {
    "checked": "2026-11-25T10:43:06-05:00",
@@ -320,7 +320,7 @@
    "checked": "2026-11-24T19:42:39-05:00"
   },
   "Colorado": {
-   "checked": "2026-12-22T13:20:52-05:00",
+   "checked": "2026-12-28T18:20:58-05:00",
    "watch": [
     {
      "direction": "too_high",
@@ -445,22 +445,22 @@
   },
   "Arizona State": {
    "watch": [],
-   "checked": "2026-12-19T18:09:04-05:00"
+   "checked": "2026-12-28T18:20:58-05:00"
   },
   "Baylor": {
    "watch": [],
    "checked": "2026-12-19T20:20:44-05:00"
   },
   "Clemson": {
-   "checked": "2026-12-26T11:42:25-05:00",
+   "checked": "2026-12-28T18:20:58-05:00",
    "watch": [
     {
      "direction": "too_high",
      "since": "2026-12-15",
-     "text": "Clemson's backcourt is thin: guard Zac Foster has a torn ACL and center Carter Welling has a knee injury.",
-     "source": "Post and Courier",
-     "url": "https://www.postandcourier.com/sports/clemson/clemson-mens-basketball-honor-huff-tcu-debut-advance/article_cd83ccd2-846e-4600-994f-44837c8e52ee.html",
-     "date": "2026-12-15"
+     "text": "Clemson is thin in the backcourt: guard Zac Foster has a torn ACL, guard Harris Reynolds (out since Nov. 23) is doubtful, and forward Carter Welling is unlikely to play.",
+     "source": "Sports Illustrated",
+     "url": "https://www.si.com/college/virginia/battlegrounds-virginia-and-clemson-set-to-open-acc-play-01mapwryy993",
+     "date": "2026-12-28"
     }
    ]
   },
@@ -520,7 +520,7 @@
    "checked": "2026-12-18T18:23:08-05:00"
   },
   "Kansas State": {
-   "checked": "2026-12-21T08:23:16-05:00",
+   "checked": "2026-12-28T18:20:58-05:00",
    "watch": []
   },
   "LSU": {
@@ -680,7 +680,7 @@
   },
   "Virginia": {
    "watch": [],
-   "checked": "2026-12-20T13:22:02-05:00"
+   "checked": "2026-12-28T18:20:58-05:00"
   },
   "Wake Forest": {
    "watch": [],
@@ -734,7 +734,7 @@
   },
   "Miami": {
    "watch": [],
-   "checked": "2026-12-12T16:46:21-05:00"
+   "checked": "2026-12-28T18:20:58-05:00"
   },
   "App State": {
    "watch": [],
@@ -882,7 +882,7 @@
    "checked": "2026-12-28T16:46:37-05:00"
   },
   "Syracuse": {
-   "checked": "2026-12-26T11:42:25-05:00",
+   "checked": "2026-12-28T18:20:58-05:00",
    "watch": [
     {
      "direction": "too_low",
@@ -912,7 +912,7 @@
    ]
   },
   "Florida State": {
-   "checked": "2026-12-26T11:42:25-05:00",
+   "checked": "2026-12-28T18:20:58-05:00",
    "watch": [
     {
      "direction": "too_high",
@@ -980,7 +980,7 @@
    "checked": "2026-12-20T19:25:46-05:00"
   },
   "NC State": {
-   "checked": "2026-12-26T11:42:25-05:00",
+   "checked": "2026-12-28T18:20:58-05:00",
    "watch": [
     {
      "direction": "too_high",
@@ -1082,7 +1082,7 @@
    ]
   },
   "Utah": {
-   "checked": "2026-12-21T18:05:43-05:00",
+   "checked": "2026-12-28T18:20:58-05:00",
    "watch": []
   },
   "UMass Lowell": {
@@ -1174,7 +1174,7 @@
   },
   "Southern Illinois": {
    "watch": [],
-   "checked": "2026-12-03T18:19:53-05:00"
+   "checked": "2026-12-28T18:20:58-05:00"
   },
   "Seton Hall": {
    "checked": "2026-12-23T18:30:00-05:00",
@@ -1379,8 +1379,17 @@
    "checked": "2026-12-13T11:42:13-05:00"
   },
   "Radford": {
-   "watch": [],
-   "checked": "2026-12-13T11:42:13-05:00"
+   "watch": [
+    {
+     "direction": "too_high",
+     "since": "2026-12-05",
+     "text": "Radford forward Frederik Eichsen, the team's leading scorer at 13.8 points a game, has not played since Dec. 5 and would be a key loss if he stays out.",
+     "source": "Testudo Times",
+     "url": "https://www.testudotimes.com/maryland-terps-basketball/97310/maryland-mens-basketball-vs-radford-preview",
+     "date": "2026-12-28"
+    }
+   ],
+   "checked": "2026-12-28T18:20:58-05:00"
   },
   "North Texas": {
    "watch": [],
@@ -1502,6 +1511,18 @@
   "Cornell": {
    "watch": [],
    "checked": "2026-12-28T16:46:37-05:00"
+  },
+  "Air Force": {
+   "watch": [],
+   "checked": "2026-12-28T18:20:58-05:00"
+  },
+  "Denver": {
+   "watch": [],
+   "checked": "2026-12-28T18:20:58-05:00"
+  },
+  "Omaha": {
+   "watch": [],
+   "checked": "2026-12-28T18:20:58-05:00"
   }
  },
  "games": {
@@ -5184,7 +5205,7 @@
    "basis": "team"
   },
   "401921814": {
-   "checked": "2026-12-28T16:46:37-05:00",
+   "checked": "2026-12-28T18:20:58-05:00",
    "story": "LSU keeps guard Skyy Clark for now: a Louisiana court order restored his eligibility until a Jan. 5 hearing, and he scored 22 against High Point. Guard Austin Nunez remains out after foot surgery. We found no newer status for Washington State's Dominik Robinson or Sebastian Akins.",
    "basis": "reported",
    "total": {
@@ -5200,22 +5221,22 @@
    }
   },
   "401918095": {
-   "checked": "2026-12-26T11:42:25-05:00",
+   "checked": "2026-12-28T18:20:58-05:00",
    "story": "Clemson's backcourt is thin, with guard Zac Foster out for the season (torn ACL) and center Carter Welling hurt. Virginia has nothing to report.",
    "basis": "unclear"
   },
   "401918093": {
-   "checked": "2026-12-26T11:42:25-05:00",
+   "checked": "2026-12-28T18:20:58-05:00",
    "story": "Syracuse is missing Gavin Doty (knee surgery, back in February) and was without three other rotation players for its last win; Aiden Tobiason, Sadiq White Jr. and Francis Folefac could return by month's end. Florida State loses forward Shon Abaev for the season but has guard Anthony Robinson II back.",
    "basis": "reported"
   },
   "401909770": {
-   "checked": "2026-12-26T11:42:25-05:00",
+   "checked": "2026-12-28T18:20:58-05:00",
    "story": "Colorado forwards Noah Feddersen (practice fall) and Justin Neely (knee) played limited minutes on Dec. 15. We found no newer update. Denver has nothing to report.",
    "basis": "reported"
   },
   "401918094": {
-   "checked": "2026-12-26T11:42:25-05:00",
+   "checked": "2026-12-28T18:20:58-05:00",
    "story": "NC State center Kyle Evans is back after three missed games but played only 16 minutes at Ole Miss. Miami has nothing to report.",
    "basis": "reported"
   },
