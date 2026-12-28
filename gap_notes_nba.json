@@ -1,15 +1,15 @@
 {
  "sport": "nba",
- "generated": "2026-12-27T19:22:38-05:00",
+ "generated": "2026-12-28T15:22:25-05:00",
  "teams": {
   "CLE": {
-   "checked": "2026-12-27T16:22:48-05:00",
+   "checked": "2026-12-28T15:22:25-05:00",
    "tonight": {
-    "gid": "20261227_WSH_CLE",
-    "text": "Cavaliers forward Jaylon Tyson (ankle) is out.",
+    "gid": "20261228_CLE_BOS",
+    "text": "Guard Jaylon Tyson (ankle) and forward Nae'Qwan Tomlin (back) are out; Evan Mobley and James Harden are not on the report.",
     "source": "CBS Sports NBA injuries",
     "url": "https://www.cbssports.com/nba/injuries/",
-    "date": "2026-12-27"
+    "date": "2026-12-28"
    },
    "watch": []
   },
@@ -78,24 +78,15 @@
    ]
   },
   "MIN": {
-   "checked": "2026-12-27T19:22:38-05:00",
+   "checked": "2026-12-28T15:22:25-05:00",
    "tonight": {
-    "gid": "20261227_MIN_GS",
-    "text": "Timberwolves guard Anthony Edwards (knee) is out until mid-January; forward Jonathan Kuminga (foot) is a game-time decision, and five reserves are out.",
+    "gid": "20261228_MIN_DEN",
+    "text": "Anthony Edwards (knee) is out until mid-to-late January; Jonathan Kuminga (shoulder) and several rotation players are game-time decisions.",
     "source": "CBS Sports NBA injuries",
     "url": "https://www.cbssports.com/nba/injuries/",
-    "date": "2026-12-27"
+    "date": "2026-12-28"
    },
-   "watch": [
-    {
-     "direction": "too_high",
-     "since": "2026-12-24",
-     "text": "Timberwolves guard Anthony Edwards is out until about Jan. 18 with a knee injury and forward Jonathan Kuminga is a game-time decision, so Minnesota is likely weaker than its rating suggests.",
-     "source": "CBS Sports NBA injuries",
-     "url": "https://www.cbssports.com/nba/injuries/",
-     "date": "2026-12-27"
-    }
-   ]
+   "watch": []
   },
   "LAC": {
    "checked": "2026-12-27T19:22:38-05:00",
@@ -120,13 +111,13 @@
    "watch": []
   },
   "DEN": {
-   "checked": "2026-12-27T19:22:38-05:00",
+   "checked": "2026-12-28T15:22:25-05:00",
    "tonight": {
-    "gid": "20261227_IND_DEN",
-    "text": "Nuggets guard DeMar DeRozan is out (personal); no other regular is listed, so forward Rui Hachimura is no longer on the injury list.",
+    "gid": "20261228_MIN_DEN",
+    "text": "DeMar DeRozan (personal) is out; Rui Hachimura (illness) is a game-time decision.",
     "source": "CBS Sports NBA injuries",
     "url": "https://www.cbssports.com/nba/injuries/",
-    "date": "2026-12-27"
+    "date": "2026-12-28"
    },
    "watch": []
   },
@@ -195,13 +186,13 @@
    "watch": []
   },
   "TOR": {
-   "checked": "2026-12-26T14:23:43-05:00",
+   "checked": "2026-12-28T15:22:25-05:00",
    "tonight": {
-    "gid": "20261226_TOR_ORL",
-    "text": "Raptors Scottie Barnes, Trayce Jackson-Davis and Kawhi Leonard are out; Jamal Battle and Jakob Poeltl are questionable.",
-    "source": "RotoWire NBA lineups",
-    "url": "https://www.rotowire.com/basketball/nba-lineups.php",
-    "date": "2026-12-26"
+    "gid": "20261228_NO_TOR",
+    "text": "Scottie Barnes (knee) is out for a sixth straight game and Trayce Jackson-Davis (ankle) is out; Jamison Battle is questionable.",
+    "source": "Yahoo Sports",
+    "url": "https://sports.yahoo.com/nba/articles/pelicans-vs-raptors-injury-report-175315877.html",
+    "date": "2026-12-28"
    },
    "watch": []
   },
@@ -228,24 +219,33 @@
    "watch": []
   },
   "GS": {
-   "checked": "2026-12-27T19:22:38-05:00",
+   "checked": "2026-12-28T15:22:25-05:00",
    "tonight": {
-    "gid": "20261227_MIN_GS",
-    "text": "Warriors guard Stephen Curry (elbow) is a game-time decision; forwards Jimmy Butler and Moses Moody are out.",
+    "gid": "20261228_GS_PHX",
+    "text": "Stephen Curry (knee), Draymond Green, Al Horford, De'Anthony Melton and Kristaps Porzingis are out, as are long-term absences Jimmy Butler and Moses Moody.",
     "source": "CBS Sports NBA injuries",
     "url": "https://www.cbssports.com/nba/injuries/",
-    "date": "2026-12-27"
+    "date": "2026-12-28"
    },
-   "watch": []
+   "watch": [
+    {
+     "direction": "too_high",
+     "since": "2026-12-28",
+     "text": "Stephen Curry is out with a hyperextended knee and Draymond Green and Al Horford are out too, so Golden State is far short of its rated strength.",
+     "source": "Yahoo Sports",
+     "url": "https://sports.yahoo.com/nba/articles/warriors-suns-watch-stream-lineups-155250380.html",
+     "date": "2026-12-28"
+    }
+   ]
   },
   "NO": {
-   "checked": "2026-12-26T13:20:25-05:00",
+   "checked": "2026-12-28T15:22:25-05:00",
    "tonight": {
-    "gid": "20261226_NO_BKN",
-    "text": "No Pelicans players are listed out or questionable.",
-    "source": "RotoWire NBA lineups",
-    "url": "https://www.rotowire.com/basketball/nba-lineups.php",
-    "date": "2026-12-26"
+    "gid": "20261228_NO_TOR",
+    "text": "No new absences on the injury report.",
+    "source": "Yahoo Sports",
+    "url": "https://sports.yahoo.com/nba/articles/pelicans-vs-raptors-injury-report-175315877.html",
+    "date": "2026-12-28"
    },
    "watch": []
   },
@@ -261,13 +261,13 @@
    "watch": []
   },
   "BOS": {
-   "checked": "2026-12-25T09:50:00-05:00",
+   "checked": "2026-12-28T15:22:25-05:00",
    "tonight": {
-    "gid": "20261225_MIA_BOS",
-    "text": "Celtics list only center Amari Williams as out.",
-    "source": "RotoWire NBA lineups",
-    "url": "https://www.rotowire.com/basketball/nba-lineups.php",
-    "date": "2026-12-25"
+    "gid": "20261228_CLE_BOS",
+    "text": "No new absences on the injury report; Boston is nearly at full strength.",
+    "source": "Yahoo Sports",
+    "url": "https://sports.yahoo.com/nba/articles/celtics-cavs-both-good-injury-002022271.html",
+    "date": "2026-12-28"
    },
    "watch": []
   },
@@ -347,13 +347,13 @@
    ]
   },
   "PHX": {
-   "checked": "2026-12-26T14:23:43-05:00",
+   "checked": "2026-12-28T15:22:25-05:00",
    "tonight": {
-    "gid": "20261226_PHX_DAL",
-    "text": "Suns Dillon Brooks, Koa Peat and Mark Williams are out; Collin Gillespie is questionable.",
-    "source": "RotoWire NBA lineups",
-    "url": "https://www.rotowire.com/basketball/nba-lineups.php",
-    "date": "2026-12-26"
+    "gid": "20261228_GS_PHX",
+    "text": "Dillon Brooks (knee) and Mark Williams (shoulder) are out; Koa Peat (ankle) is out or day-to-day.",
+    "source": "CBS Sports NBA injuries",
+    "url": "https://www.cbssports.com/nba/injuries/",
+    "date": "2026-12-28"
    },
    "watch": []
   },
@@ -1664,6 +1664,46 @@
   },
   "20261227_PHI_LAC": {
    "checked": "2026-12-27T19:22:38-05:00"
+  },
+  "20261228_GS_PHX": {
+   "checked": "2026-12-28T15:22:25-05:00",
+   "verdict": "partly",
+   "basis": "reported",
+   "why": "Warriors stars Stephen Curry, Draymond Green and Al Horford are out, which explains much of why the market is so high on Phoenix.",
+   "story": "Golden State is missing Stephen Curry (knee), Draymond Green, Al Horford, De'Anthony Melton and Kristaps Porzingis, plus long-term absences Jimmy Butler and Moses Moody. Phoenix is also without Dillon Brooks and Mark Williams.",
+   "numbers": {
+    "gap_left": 5.2
+   },
+   "sources": [
+    {
+     "source": "CBS Sports NBA injuries",
+     "url": "https://www.cbssports.com/nba/injuries/",
+     "date": "2026-12-28"
+    },
+    {
+     "source": "Yahoo Sports",
+     "url": "https://sports.yahoo.com/nba/articles/warriors-suns-watch-stream-lineups-155250380.html",
+     "date": "2026-12-28"
+    }
+   ],
+   "reasons": [
+    {
+     "text": "Stephen Curry (knee), Draymond Green and Al Horford are out for Golden State.",
+     "source": "CBS Sports NBA injuries",
+     "url": "https://www.cbssports.com/nba/injuries/",
+     "date": "2026-12-28"
+    },
+    {
+     "text": "Phoenix is without Dillon Brooks (knee) and Mark Williams (shoulder).",
+     "source": "CBS Sports NBA injuries",
+     "url": "https://www.cbssports.com/nba/injuries/",
+     "date": "2026-12-28"
+    }
+   ],
+   "update": {
+    "text": "Curry, Green and Horford are all out for Golden State.",
+    "at": "2026-12-28T15:22:25-05:00"
+   }
   }
  }
 }
