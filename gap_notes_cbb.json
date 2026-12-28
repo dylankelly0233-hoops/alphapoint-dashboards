@@ -1,6 +1,6 @@
 {
  "sport": "cbb",
- "generated": "2026-12-28T03:25:00-05:00",
+ "generated": "2026-12-28T11:25:00-05:00",
  "teams": {
   "Dayton": {
    "checked": "2026-12-26T02:22:32-05:00",
@@ -97,7 +97,7 @@
    "watch": []
   },
   "San Diego State": {
-   "checked": "2026-12-19T20:20:44-05:00",
+   "checked": "2026-12-28T11:25:00-05:00",
    "watch": []
   },
   "Iowa State": {
@@ -275,7 +275,7 @@
    ]
   },
   "Washington": {
-   "checked": "2026-12-27T19:23:40-05:00",
+   "checked": "2026-12-28T11:25:00-05:00",
    "watch": [
     {
      "direction": "too_high",
@@ -534,7 +534,7 @@
      "date": "2026-12-19"
     }
    ],
-   "checked": "2026-12-26T11:42:25-05:00"
+   "checked": "2026-12-28T11:25:00-05:00"
   },
   "Marquette": {
    "checked": "2026-12-23T16:46:36-05:00",
@@ -780,7 +780,7 @@
      "date": "2026-12-23"
     }
    ],
-   "checked": "2026-12-27T11:41:41-05:00"
+   "checked": "2026-12-28T11:25:00-05:00"
   },
   "Saint Mary's": {
    "watch": [],
@@ -878,17 +878,8 @@
    "watch": []
   },
   "Washington State": {
-   "watch": [
-    {
-     "direction": "too_high",
-     "since": "2026-12-08",
-     "text": "Washington State forward Dominik Robinson is listed questionable and guard Sebastian Akins played only five minutes at UNLV with an ankle injury.",
-     "source": "247Sports",
-     "url": "https://247sports.com/college/washington-state/article/washington-state-basketball-this-week-wsu-hoops-cougs-better-be-ready-to-scrap-against-rugged-in-state-foe-294370987/",
-     "date": "2026-12-14"
-    }
-   ],
-   "checked": "2026-12-19T18:09:04-05:00"
+   "watch": [],
+   "checked": "2026-12-28T11:25:00-05:00"
   },
   "Syracuse": {
    "checked": "2026-12-26T11:42:25-05:00",
@@ -1510,7 +1501,7 @@
   },
   "Cornell": {
    "watch": [],
-   "checked": "2026-12-27T19:23:40-05:00"
+   "checked": "2026-12-28T11:25:00-05:00"
   }
  },
  "games": {
@@ -5185,22 +5176,25 @@
    "checked": "2026-12-22T18:18:28-05:00"
   },
   "401926140": {
-   "checked": "2026-12-27T11:41:41-05:00",
+   "checked": "2026-12-28T11:25:00-05:00",
    "swings": {
-    "UCLA": "Nothing found in the market's move except Trent Perry's groin injury: he missed the last two games and Cronin only 'hopes' he plays (Dec. 23)."
+    "UCLA": "Trent Perry's groin injury (missed the last two games; Cronin only 'hopes' he plays, Dec. 23) is the only news we found, and we found no newer update."
    },
    "story": "UCLA guard Trent Perry has missed two games with a groin injury, and coach Mick Cronin says only that he hopes Perry plays. If he sits, UCLA is weaker than its recent results.",
    "basis": "team"
   },
   "401921814": {
-   "checked": "2026-12-26T11:42:25-05:00",
-   "story": "LSU keeps guard Skyy Clark for now: a Louisiana court order restored his eligibility until a Jan. 5 hearing, and he scored 22 against High Point. Guard Austin Nunez remains out after foot surgery. Washington State has questions about forward Dominik Robinson and guard Sebastian Akins.",
+   "checked": "2026-12-28T11:25:00-05:00",
+   "story": "LSU keeps guard Skyy Clark for now: a Louisiana court order restored his eligibility until a Jan. 5 hearing, and he scored 22 against High Point. Guard Austin Nunez remains out after foot surgery. We found no newer status for Washington State's Dominik Robinson or Sebastian Akins.",
    "basis": "reported"
   },
   "401924726": {
-   "checked": "2026-12-26T11:42:25-05:00",
-   "story": "Washington guard Wesley Yates III (calf) and forward Mamadou Traore are the main absences for the Huskies, and our rating includes games played without them. We found no newer update on either. Cornell has nothing to report.",
-   "basis": "reported"
+   "checked": "2026-12-28T11:25:00-05:00",
+   "story": "Washington guard Wesley Yates III (calf) and forward Mamadou Traore remain the main absences; Yates's return was still uncertain after the Dec. 19 loss to Baylor, and our rating includes games played without them. Cornell has nothing to report.",
+   "basis": "reported",
+   "swings": {
+    "Washington": "Nothing found: the market moved from Washington -12.5 to -15.5 without a clear reason; the latest Husky reports (Dec. 19-21) show Wesley Yates III's return still uncertain, which would normally move the line the other way."
+   }
   },
   "401918095": {
    "checked": "2026-12-26T11:42:25-05:00",
