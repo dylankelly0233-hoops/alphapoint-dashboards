@@ -1,6 +1,5 @@
-Date: 2026-12-27 16:50
+Date: 2026-12-28 11:59
 Status: pushed
-Week 20261227 (slate Dec 28-29, 11 games); inputs built 11:26 ET. Injury Wire: 3 items carried unchanged (Oklahoma State Burks out, Kansas Stokes questionable for Dec 29, Syracuse Doty out); no new men's rotation news found.
-Research Assistant: 0 gap games flagged (none at 4+); UCLA Perry (groin) still undecided for Dec 29, re-checked; other notes from the Dec 26 runs kept, not re-stamped.
-Full run, light: searches were noisy and CBS injuries page returned no table. Warning: Air Force, Cornell, Denver, Omaha have no rating-watch check.
-Late check 4:50 PM: no games tonight (next slate Dec 28-29); wire and notes unchanged, nothing researched.
+Week 20261228; inputs built 2026-12-28 11:26 ET. Injury Wire: 5 movers (new: USC Rice/Arenas out, Florida Fland out; Oklahoma State, Kansas, Syracuse kept).
+Research Assistant: re-check of the 11:25 AM run (notes under 90 min old); 0 flagged gap games, no changes needed; note_check ALL CLEAR.
+Skipped as bench-level: Iowa McKeever surgery, Michigan Hartman (season-ending). Wire was a full run, notes a re-check.
