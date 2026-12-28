@@ -95,7 +95,7 @@ for (const p of ['/nfl.html', '/nfl_teams.json', '/nfl_mu.html']) {
   check(`account: visitor gets the free copy of ${p}`, r.status === 200 && !(await r.text()).includes(FULL));
   if ((await call(p, wenv('paid', 'yes'))).status !== 401) check(`paid: visitor locked out of ${p}`, false);
 }
-for (const [p, to] of [['/nfl', '/nfl.html'], ['/NFL/', '/nfl.html'], ['/cbb?x=1', '/cbb.html?x=1'], ['/featured', '/featured.html']]) {
+for (const [p, to] of [['/nfl', '/nfl.html'], ['/NFL/', '/nfl.html'], ['/cbb?x=1', '/cbb.html?x=1'], ['/featured', '/featured.html'], ['/links', '/links.html']]) {
   const r = await call(p, live);
   check(`short address ${p}`, r.status === 302 && r.headers.get('location') === to);
 }
