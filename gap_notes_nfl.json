@@ -1,6 +1,6 @@
 {
  "sport": "nfl",
- "generated": "2026-12-27T21:20:00-05:00",
+ "generated": "2026-12-27T23:21:05-05:00",
  "teams": {
   "JAX": {
    "checked": "2026-12-27T14:23:36-05:00",
@@ -1401,9 +1401,10 @@
    }
   },
   "2026_17_IND_CLE": {
-   "checked": "2026-12-27T19:23:27-05:00",
+   "checked": "2026-12-27T23:21:05-05:00",
    "swings": {
-    "CLE": "Nothing found: the market moved on CLE without a clear reason."
+    "CLE": "Nothing found: the market moved on CLE without a clear reason.",
+    "IND": "Our Colts rating fell after the 23-41 home loss to Cincinnati, their second straight defeat with cornerback Sauce Gardner out for the season."
    }
   },
   "2026_17_SEA_CAR": {
@@ -1430,6 +1431,62 @@
    },
    "numbers": {
     "gap_left": 2.0
+   }
+  },
+  "2026_17_NO_ATL": {
+   "checked": "2026-12-27T23:21:05-05:00",
+   "verdict": "partly",
+   "basis": "reported",
+   "why": "Falcons are without a regular starting quarterback, a star running back and their top receiver, and Saints quarterback Spencer Rattler is on a hot streak. Part of the difference is still unexplained.",
+   "story": "Atlanta is on its backup quarterback, with Michael Penix Jr. on injured reserve, and is also without running back Bijan Robinson and receiver Drake London, which weakens the Falcons. New Orleans starts Spencer Rattler for a fourth straight game with Tyler Shough out (shoulder), and the Saints have won two of Rattler's last three starts, including a 41-16 win over Arizona. Week 17 injury reports were not yet posted.",
+   "numbers": {
+    "injury_pts": {
+     "Atlanta Falcons": 3.4
+    },
+    "gap_left": 0.5
+   },
+   "sources": [
+    {
+     "source": "DK Network",
+     "url": "https://dknetwork.draftkings.com/2026/12/22/nfl-injury-report-week-16/",
+     "date": "2026-12-24"
+    }
+   ],
+   "reasons": [
+    {
+     "text": "Falcons quarterback Michael Penix Jr. is on injured reserve and the Falcons lost 26-9 to Tampa Bay without Robinson and others; that makes Atlanta weaker than its season results.",
+     "source": "DK Network",
+     "url": "https://dknetwork.draftkings.com/2026/12/22/nfl-injury-report-week-16/",
+     "date": "2026-12-24"
+    }
+   ]
+  },
+  "2026_17_LA_TB": {
+   "checked": "2026-12-27T23:21:05-05:00",
+   "verdict": "unexplained",
+   "basis": "reported",
+   "why": "We found no news that explains the difference. Rams quarterback Matthew Stafford is playing through an elbow sprain, and Los Angeles could rest starters.",
+   "story": "Rams quarterback Matthew Stafford has played through a sprained ligament in his throwing elbow, and NBC reported Los Angeles could rest him in Week 17 if Minnesota wins. Tampa Bay lost safety Antoine Winfield Jr. and running back Bucky Irving for its last game, and its Week 17 statuses are not posted yet.",
+   "numbers": {
+    "gap_left": 2.0
+   },
+   "sources": [
+    {
+     "source": "NBC Sports",
+     "url": "https://nbcsports.com/fantasy/football/player-news/2026-12-25/stafford-rams-get-nothing-going-in-loss-to-sea",
+     "date": "2026-12-25"
+    }
+   ],
+   "reasons": [
+    {
+     "text": "Stafford is playing through a throwing-elbow sprain and went 24-of-41 with two interceptions in the Rams' 20-13 loss at Seattle.",
+     "source": "NBC Sports",
+     "url": "https://nbcsports.com/fantasy/football/player-news/2026-12-25/stafford-rams-get-nothing-going-in-loss-to-sea",
+     "date": "2026-12-25"
+    }
+   ],
+   "swings": {
+    "TB": "Our Buccaneers rating rose after their 26-9 win over an Atlanta team missing its starting quarterback and several starters, so that win may flatter Tampa Bay."
    }
   }
  }
