@@ -1,6 +1,6 @@
 {
  "sport": "nfl",
- "generated": "2026-12-27T14:23:36-05:00",
+ "generated": "2026-12-27T19:23:27-05:00",
  "teams": {
   "JAX": {
    "checked": "2026-12-27T14:23:36-05:00",
@@ -274,17 +274,8 @@
    "checked": "2026-12-27T04:20:19-05:00"
   },
   "BUF": {
-   "checked": "2026-12-25T10:36:49-05:00",
-   "watch": [
-    {
-     "direction": "too_high",
-     "since": "2026-12-20",
-     "text": "Bills pass rusher Greg Rousseau (knee) is questionable and was limited; defensive linemen Greg Gaines and Landon Jackson are out for Christmas Day at Denver.",
-     "source": "Bills injury report",
-     "url": "https://www.buffalobills.com/team/injury-report/",
-     "date": "2026-12-24"
-    }
-   ]
+   "checked": "2026-12-27T19:23:27-05:00",
+   "watch": []
   },
   "MIA": {
    "watch": [],
@@ -359,17 +350,8 @@
    ]
   },
   "LA": {
-   "checked": "2026-12-25T13:20:10-05:00",
-   "watch": [
-    {
-     "direction": "too_high",
-     "since": "2026-12-24",
-     "text": "Rams receiver Davante Adams (hamstring) and linebacker Omar Speights (knee) are out; pass rusher Myles Garrett (knee) is questionable after a limited Thursday.",
-     "source": "Rams injury report",
-     "url": "https://www.therams.com/team/injury-report/",
-     "date": "2026-12-24"
-    }
-   ]
+   "checked": "2026-12-27T19:23:27-05:00",
+   "watch": []
   },
   "LV": {
    "checked": "2026-12-27T09:20:32-05:00",
@@ -1273,31 +1255,24 @@
    }
   },
   "2026_17_DEN_NE": {
-   "checked": "2026-12-25T10:36:49-05:00",
-   "verdict": "partly",
-   "basis": "reported",
-   "why": "Patriots quarterback Drake Maye is out with a broken leg, so Tommy DeVito has been starting. Part of the difference is still unexplained.",
-   "story": "Patriots quarterback Drake Maye (fractured fibula) is out again this week and Tommy DeVito has started the last four games, so New England is weaker than its results with Maye. Broncos linebacker Alex Singleton is out for the rest of the regular season.",
+   "checked": "2026-12-27T19:23:27-05:00",
+   "verdict": "unexplained",
+   "basis": "unclear",
+   "why": "We found no news that explains the difference. Patriots quarterback Drake Maye has been out with a fractured fibula.",
+   "story": "Patriots quarterback Drake Maye is out with a fractured fibula, so Tommy DeVito starts again for New England. Denver has Bo Nix. Week 17 reports are not out yet, so lineups can still change.",
+   "numbers": {
+    "gap_left": 2.1
+   },
    "sources": [
     {
-     "source": "DK Network",
-     "url": "https://dknetwork.draftkings.com/2026/12/22/nfl-injury-report-week-16/",
-     "date": "2026-12-24"
-    },
-    {
-     "source": "NFL.com news roundup",
-     "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-thursday-dec-24",
-     "date": "2026-12-24"
+     "source": "NFL.com injury report",
+     "url": "https://www.nfl.com/injuries/",
+     "date": "2026-12-27"
     }
    ],
+   "reasons": [],
    "total": {
-    "why": "We found no news a week out that explains the difference; lineups and weather are not set yet."
-   },
-   "numbers": {
-    "gap_left": 3.0
-   },
-   "swings": {
-    "DEN": "Nothing found: the market moved on the Broncos without a clear reason; linebacker Alex Singleton is out for the regular season (NFL.com, Dec. 24)."
+    "why": "Patriots quarterback Drake Maye is out, and our total is built partly on games he played. That points to less scoring than we project, which fits the market's lower number."
    }
   },
   "2026_17_LV_ARI": {
@@ -1326,26 +1301,22 @@
    }
   },
   "2026_17_BUF_MIA": {
-   "checked": "2026-12-24T17:40:31-05:00",
-   "verdict": "unexplained",
-   "basis": "unclear",
-   "why": "The market has rated Miami lower than we do for several games, and we found no news that explains it.",
-   "story": "Dolphins quarterback Malik Willis is a full practice participant this week. Bills pass rusher Greg Rousseau (knee) is questionable for Friday, and lineman Greg Gaines is on injured reserve.",
+   "checked": "2026-12-27T19:23:27-05:00",
+   "verdict": "partly",
+   "basis": "reported",
+   "why": "Backup quarterback Malik Willis starts for the Dolphins in place of Kyle McCord, which the market prices more heavily than we do. Part of the difference is still unexplained.",
+   "story": "Miami starts Malik Willis at quarterback in place of regular Kyle McCord. Buffalo has Josh Allen, who has started every game in the last eight weeks. Week 17 injury reports are not out yet, so both teams' lineups can still change.",
+   "numbers": {
+    "gap_left": 2.5
+   },
    "sources": [
     {
      "source": "NFL.com injury report",
      "url": "https://www.nfl.com/injuries/",
-     "date": "2026-12-24"
-    },
-    {
-     "source": "Bills injury report",
-     "url": "https://www.buffalobills.com/team/injury-report/",
-     "date": "2026-12-24"
+     "date": "2026-12-27"
     }
    ],
-   "numbers": {
-    "gap_left": 2.9
-   }
+   "reasons": []
   },
   "2026_17_HOU_GB": {
    "checked": "2026-12-24T17:40:31-05:00",
@@ -1370,12 +1341,24 @@
    }
   },
   "2026_17_MIN_NYJ": {
-   "swings": {
-    "NYJ": "Nothing found: the market moved on the Jets without a clear reason after their Week 15 win over Arizona."
+   "checked": "2026-12-27T19:23:27-05:00",
+   "verdict": "unexplained",
+   "basis": "unclear",
+   "why": "We found no news that explains the difference. Both teams have their regular quarterbacks.",
+   "story": "Kirk Cousins starts for Minnesota and Geno Smith for the Jets. Jets pass rusher David Bailey and guard Dylan Parham were questionable this week, but Week 17 reports are not out yet, so nothing is settled for this game.",
+   "numbers": {
+    "gap_left": 3.4
    },
-   "checked": "2026-12-25T10:36:49-05:00",
-   "total": {
-    "why": "We found no news a week out that explains why the market expects more scoring than we project."
+   "sources": [
+    {
+     "source": "NFL.com injury report",
+     "url": "https://www.nfl.com/injuries/",
+     "date": "2026-12-27"
+    }
+   ],
+   "reasons": [],
+   "swings": {
+    "NYJ": "Nothing found: the market moved on NYJ without a clear reason."
    }
   },
   "2026_17_PHI_SF": {
@@ -1383,6 +1366,24 @@
     "SF": "Nothing found: the market moved on the 49ers without a clear reason; they won at the Chargers in Week 15."
    },
    "checked": "2026-12-25T10:36:49-05:00"
+  },
+  "2026_17_BAL_CIN": {
+   "checked": "2026-12-27T19:23:27-05:00",
+   "swings": {
+    "CIN": "Nothing found: the market moved on CIN without a clear reason."
+   }
+  },
+  "2026_17_IND_CLE": {
+   "checked": "2026-12-27T19:23:27-05:00",
+   "swings": {
+    "CLE": "Nothing found: the market moved on CLE without a clear reason."
+   }
+  },
+  "2026_17_SEA_CAR": {
+   "checked": "2026-12-27T19:23:27-05:00",
+   "swings": {
+    "CAR": "Nothing found: the market moved on CAR without a clear reason."
+   }
   }
  }
 }
