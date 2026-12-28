@@ -25,6 +25,7 @@ import featured as fx
 import injury_wire as wire
 import markets as mk
 import market_rating as mr
+import nba_props
 import nba_shadow
 import odds_api as oa
 import pro_facts
@@ -413,6 +414,7 @@ def main():
         for g in gs:
             v, base = shadow and shadow(g['home'], g['away'], g['neutral']), mkt_line(g['home'], g['away'], g['neutral'])
             g['shadow'] = {} if v is None or base is None else {nba_shadow.LABEL: round(v + g['rest_adj'], 2), mr.LABEL: round(base + g['rest_adj'], 2)}
+    nba_props.update(days, players, done, dict(zip(tm['abbr'], tm['name'])))      # private test, logged encrypted, never shown here
     print(f'  {sum(len(g) for _, g in days)} games over {len(days)} days, {sum(g["market"] == g["market"] for _, gs in days for g in gs)} with a line, '
           f'{n_b2b} with a back-to-back; value metrics for {len(metrics)} teams')
 

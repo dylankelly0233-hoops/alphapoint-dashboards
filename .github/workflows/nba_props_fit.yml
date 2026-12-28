@@ -1,0 +1,24 @@
+# Manual, once a season: learn the NBA player projections (nba_props_fit.py). About 800 balldontlie calls, about 20 minutes.
+# Saves learned numbers only and prints counts only: logs are public. Start it just after an hourly build (shared call limit).
+name: NBA player projections fit
+on: workflow_dispatch
+permissions:
+  contents: read
+jobs:
+  fit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -q pandas requests scipy scikit-learn
+      - run: python nba_props_fit.py
+        env:
+          BALLDONTLIE_API_KEY: ${{ secrets.BALLDONTLIE_API_KEY }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: nba-props-model
+          path: nba_props_*.npz
+          retention-days: 3
