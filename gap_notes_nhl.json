@@ -1,6 +1,6 @@
 {
  "sport": "nhl",
- "generated": "2026-12-28T15:22:25-05:00",
+ "generated": "2026-12-28T15:28:45-05:00",
  "teams": {
   "NSH": {
    "checked": "2026-12-28T15:22:25-05:00",
@@ -117,7 +117,7 @@
    }
   },
   "WPG": {
-   "checked": "2026-12-28T15:22:25-05:00",
+   "checked": "2026-12-28T15:28:45-05:00",
    "tonight": {
     "gid": "20261228_SJ_WPG",
     "text": "Stuart Skinner is confirmed in goal.",
@@ -127,7 +127,13 @@
    },
    "watch": [],
    "goalie": "Stuart Skinner",
-   "goalie_status": "confirmed"
+   "goalie_status": "confirmed",
+   "injuries": "Nicolas Daws (goalie) and Gabriel Vilardi are out; Vladislav Namestnikov (illness) is day-to-day.",
+   "injuries_source": {
+    "source": "CBS Sports NHL injuries",
+    "url": "https://www.cbssports.com/nhl/injuries/",
+    "date": "2026-12-28"
+   }
   },
   "ANA": {
    "checked": "2026-12-27T14:23:36-05:00",
@@ -315,7 +321,7 @@
    }
   },
   "VAN": {
-   "checked": "2026-12-28T15:22:25-05:00",
+   "checked": "2026-12-28T15:28:45-05:00",
    "tonight": {
     "gid": "20261228_LA_VAN",
     "text": "Kevin Lankinen is confirmed in goal.",
@@ -325,7 +331,13 @@
    },
    "watch": [],
    "goalie": "Kevin Lankinen",
-   "goalie_status": "confirmed"
+   "goalie_status": "confirmed",
+   "injuries": "Elias Pettersson, Cole Reinhardt, Filip Chytil, Thatcher Demko (goalie), Guillaume Brisebois, Jake DeBrusk and Zeev Buium are out; Arsh Bains is day-to-day.",
+   "injuries_source": {
+    "source": "CBS Sports NHL injuries",
+    "url": "https://www.cbssports.com/nhl/injuries/",
+    "date": "2026-12-28"
+   }
   },
   "BOS": {
    "checked": "2026-12-27T14:23:36-05:00",
@@ -347,7 +359,7 @@
    }
   },
   "CAR": {
-   "checked": "2026-12-28T15:22:25-05:00",
+   "checked": "2026-12-28T15:28:45-05:00",
    "tonight": {
     "gid": "20261228_TB_CAR",
     "text": "Pyotr Kochetkov is expected in goal.",
@@ -357,7 +369,13 @@
    },
    "watch": [],
    "goalie": "Pyotr Kochetkov",
-   "goalie_status": "expected"
+   "goalie_status": "expected",
+   "injuries": "None reported.",
+   "injuries_source": {
+    "source": "NHL.com game preview",
+    "url": "https://nhl.com/hurricanes/news/preview-december-28-vs-tampa-bay",
+    "date": "2026-12-28"
+   }
   },
   "CGY": {
    "checked": "2026-12-26T14:23:43-05:00",
