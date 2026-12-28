@@ -1,6 +1,6 @@
 {
  "sport": "nhl",
- "generated": "2026-12-28T15:28:45-05:00",
+ "generated": "2026-12-28T17:35:00-05:00",
  "teams": {
   "NSH": {
    "checked": "2026-12-28T15:22:25-05:00",
@@ -41,7 +41,7 @@
    }
   },
   "EDM": {
-   "checked": "2026-12-28T15:22:25-05:00",
+   "checked": "2026-12-28T17:35:00-05:00",
    "tonight": {
     "gid": "20261228_EDM_WSH",
     "text": "Tristan Jarry is confirmed in goal on the second night of back-to-back games; Zach Hyman and Trent Frederic are out.",
@@ -302,7 +302,7 @@
    }
   },
   "WSH": {
-   "checked": "2026-12-28T15:22:25-05:00",
+   "checked": "2026-12-28T17:35:00-05:00",
    "tonight": {
     "gid": "20261228_EDM_WSH",
     "text": "Logan Thompson is expected in goal; defenseman Jakob Chychrun is a game-time decision.",
@@ -1677,7 +1677,7 @@
    ]
   },
   "20261228_EDM_WSH": {
-   "checked": "2026-12-28T15:22:25-05:00",
+   "checked": "2026-12-28T17:35:00-05:00",
    "verdict": "partly",
    "basis": "reported",
    "why": "Edmonton plays on back-to-back nights with its backup-level goalie Tristan Jarry, and Zach Hyman is out, which helps explain the market's lean to Washington.",
@@ -1712,8 +1712,8 @@
     }
    ],
    "update": {
-    "text": "Jarry is confirmed in goal for Edmonton.",
-    "at": "2026-12-28T15:22:25-05:00"
+    "text": "Jarry is still confirmed for Edmonton; Washington has not confirmed Thompson yet.",
+    "at": "2026-12-28T17:35:00-05:00"
    }
   }
  }
