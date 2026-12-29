@@ -1335,12 +1335,14 @@ def _md(text):
 
 ISSUE_PAGES = []
 SECTION_PAGES = {   # share links for the home page's tabs: page -> (tab, title, summary) (Dylan, 2026-12-21)
-    'strategies': ('spotsguide', 'Strategies · AlphaPoint Sports',
-                   'What each strategy does, how it did on past seasons and how it is doing on new games. Research, not picks.'),
+    'strategies': ('spotsguide', 'NFL & College Betting Strategies, Tested | AlphaPoint Sports',
+                   'Simple NFL, college football and college basketball betting strategies tested on past seasons: how each one works, '
+                   'its record then and its live results now.'),
     'best-spots': ('spots', 'Best spots · AlphaPoint Sports',
                    'Games that match a strategy that passed our tests, with the reason for each. Research, not picks.'),
-    'newsletter': ('newsletter', 'Newsletter · AlphaPoint Sports',
-                   'What we tested, what we learned and what changed on the site.'),
+    'newsletter': ('newsletter', 'Sports Betting Research Newsletter | AlphaPoint Sports',
+                   'Free sports betting research to read online or by email: what we tested in the NFL and college sports, what we learned '
+                   'and how our numbers compare with the market.'),
     'featured': ('featured', 'Featured games · AlphaPoint Sports',        # its own page until 2026-12-22; old links still work
                  'The games worth a closer look in every sport: our line next to the market, the gap, and the news behind it. '
                  'Research, not picks.'),
