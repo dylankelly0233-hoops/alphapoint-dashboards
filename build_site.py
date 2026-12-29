@@ -1433,6 +1433,21 @@ def search_pages():
             except Exception as e:                  # never block publishing
                 print(f'  ! {sport} ratings page: {type(e).__name__}: {e}')
     basics_page()
+    try:
+        playoff_page()
+    except Exception as e:                          # never block publishing
+        print(f'  ! playoffs page: {type(e).__name__}: {e}')
+
+
+PLAYOFFS = 'nfl-playoffs.html'
+
+
+def playoff_page():
+    """nfl-playoffs.html (Dylan, 2026-12-29): the playoff picture, then the bracket (nfl_playoffs.py). Linked from the NFL page and every footer."""
+    import nfl_playoffs as po
+    made = po.page(SITE, {g['gid']: g for g in all_games() if g['league'] == 'nfl'})
+    if made:
+        section_page(PLAYOFFS, *made, name='NFL playoffs' if po.load()['games'] else 'NFL playoff picture', css=po.CSS)
 
 
 def issue_page(link, title, summary, tab=None, body=''):
@@ -1916,7 +1931,7 @@ def site_extras():
              + [p for p in ISSUE_PAGES if p not in STUBS] + sorted(GAME_PAGES) + ['links.html', 'legal.html'])
     day = datetime.now().strftime('%Y-%m-%d')
     # a date only where the page really changes daily: search engines ignore the dates of a site that stamps everything 'today'
-    fresh = {'index.html', 'strategies.html'} | {p for p, *_ in DASHBOARDS} | set(GAME_PAGES) | {f'{x}-power-ratings.html' for x in RATING_PAGES}
+    fresh = {'index.html', 'strategies.html', PLAYOFFS} | {p for p, *_ in DASHBOARDS} | set(GAME_PAGES) | {f'{x}-power-ratings.html' for x in RATING_PAGES}
     urls = ''.join(f'<url><loc>{LIVE_SITE}{"" if p == "index.html" else p}</loc>{f"<lastmod>{day}</lastmod>" if p in fresh else ""}</url>'
                    for p in pages if os.path.exists(os.path.join(SITE, p)))
     with open(os.path.join(SITE, 'sitemap.xml'), 'w', encoding='utf-8') as f:
@@ -2094,7 +2109,7 @@ def head_tags(page):
     title = theme.esc(page_title(page, s, html_lib.unescape(m.group(1)).strip() if m else 'AlphaPoint Sports'))
     desc = theme.esc(DESCRIPTIONS.get(page, DESCRIPTIONS['index.html']))
     img = (f'{LIVE_SITE}brand/og-'
-           f'{stem if os.path.exists(os.path.join(HERE, "brand", f"og-{stem}.png")) else page[:3] if page.endswith("-power-ratings.html") else "index" if page.startswith("how-to") else "newsletter" if page in ISSUE_PAGES else "index"}.png')
+           f'{stem if os.path.exists(os.path.join(HERE, "brand", f"og-{stem}.png")) else page[:3] if page.endswith("-power-ratings.html") or page == PLAYOFFS else "index" if page.startswith("how-to") else "newsletter" if page in ISSUE_PAGES else "index"}.png')
     if page in GAME_PAGES:
         pic = GAME_PAGES[page]
         img = f'{LIVE_SITE}brand/{pic if os.path.exists(os.path.join(SITE, "brand", pic)) else f"og-{page[:3]}.png"}'
@@ -2114,6 +2129,10 @@ def head_tags(page):
     s = re.sub(r'/\*[\s\S]*?\*/', '', s)
     s = re.sub(r'(?m)^[ \t]*//[^\n]*\n', '', s)
     s = re.sub(r'<!--[\s\S]*?-->', '', s)
+    if PLAYOFFS in ISSUE_PAGES and page != PLAYOFFS:      # only while the page exists
+        s = s.replace('<br><a href="how-to-read-betting-lines.html">', f'<br><a href="{PLAYOFFS}">NFL playoffs</a> \u00b7 <a href="how-to-read-betting-lines.html">', 1)
+        if page == 'nfl.html':
+            s = re.sub(r'(<div class="sechead"><h2>Games</h2>.*?</div>)', rf'\1<p class="hint"><a style="color:var(--accent)" href="{PLAYOFFS}">See the NFL playoff picture and every matchup</a></p>', s, count=1, flags=re.S)
     if m:   # the title belongs in <head> too (the theme puts it at the top of <body>)
         s = s.replace(m.group(0), '', 1)
         tags.insert(0, f'<title>{title}</title>')

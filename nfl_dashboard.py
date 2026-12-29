@@ -31,6 +31,7 @@ import requests
 
 import dashboard_theme as theme
 import finals
+from game_pages import ROUNDS
 import extras as ex
 import valuation as val
 import futures as fut
@@ -41,6 +42,7 @@ import ra_summary
 import systems as sy
 import gap_research as gr
 import nfl_model as nflm
+import nfl_playoffs
 import nfl_model_fetch as nmf
 import featured as fx
 import matchups as mu
@@ -284,6 +286,11 @@ def current_week(full):
     return int(full['week'].max())
 
 
+def week_name(wk):
+    """'Week 18', or the round's name in the playoffs."""
+    return ROUNDS.get(int(wk), f'Week {int(wk)}')
+
+
 # Rest (nfl_rest_test.py, 2026-11-24: passed its pre-set walk-forward rule): +REST_PTS per day the home team has
 # rested more than the away team (capped at +-7 days; a bye is about +7). Our model ignored rest; the market doesn't.
 REST_PTS = 0.168
@@ -430,7 +437,7 @@ def generate_html(power, vals, sched, week, info):
     top8 = set(power.loc[power['rank'] <= 8, 'abbr'])         # featured games: both teams in our top quarter
     sd = float(power['composite'].std())
     s = info['scale']
-    wk_label = f'Week {week}'
+    wk_label = week_name(week)
     spot, strong, mild = vm.SPOTLIGHT_DIFF, vm.STRONG_DIFF, vm.MILD_DIFF
     div_opts = [('AFC', 'AFC'), ('NFC', 'NFC')] + [(d, d) for d in DIVISIONS]
 
@@ -670,7 +677,7 @@ def generate_html(power, vals, sched, week, info):
         note = ('' if wi == 0 else
                 '<p class="hint wknote">Next week: lines are early and ratings will move after this week\'s games. '
                 'The Injury Wire covers this week only.</p>')
-        panes.append((f'Week {wk}', 'this week' if wi == 0 else 'next week',
+        panes.append((week_name(wk), 'this week' if wi == 0 else 'next week',
                       note + (f'<div class="games">{cards}</div>' if cards else '<p class="hint">No games found for this week.</p>')))
     ex.write_spots('nfl', spots)
     ex.log_projections('nfl', plog)
@@ -822,6 +829,8 @@ def main():
     if unmatched:
         print(f'  ! Kalshi team names not matched: {", ".join(unmatched)}')
 
+    pmeta = fetch_team_meta()
+    nfl_playoffs.save(full, power, DIVISIONS, HFA_POINTS, vm.full_name, lambda a: [str(c) for c in pmeta[a][1:3]] if a in pmeta else None)      # nfl-playoffs.html
     hist = ex.snapshot_ratings('nfl', dict(zip(power['abbr'], power['composite'])))
     ex.snapshot_sources('nfl', power, 'abbr', list(SOURCE_WEIGHTS))
     freshness = [('Lines & scores', *ex.fetched(vm.SCHED_CACHE)), ('Play-by-play', *ex.fetched(vm.STATS_CACHE)),
@@ -873,7 +882,7 @@ def main():
     info = {'total_top10': float(reg_tot.quantile(0.9)) if len(reg_tot) >= 50 else None,   # tested as the season's top 10%
             'total_fn': total_fn, 'pace': tcard.nfl_pace(vm.SEASON), 'futures': futures_html, 'val_live': val.live_records('nfl'), 'scale': scale_info,
             'wire': wire_data, 'inj_cards': {t: d.get('card', []) for t, d in cands.get('teams', {}).items()}, 'market_rows': market_rows, 'history': hist, 'full': full, 'freshness': freshness,
-            'featured': {r.game_id: [s] + ([f'Week {wk}'] if wk != week else [])
+            'featured': {r.game_id: [s] + ([week_name(wk)] if wk != week else [])
                          for wk, df in ((week, sched), (week + 1, next_sched)) if not df.empty
                          for r in df.itertuples() if not r.score and (s := fx.nfl_slot(r.kick, r.neutral))},
             'weather': weather, 'odds': odds_lines, 'sharp': sharp, 'odds_fetched': odds.get('fetched'), 'weeks': [(week, sched)] + ([(week + 1, next_sched)] if not next_sched.empty else []),
