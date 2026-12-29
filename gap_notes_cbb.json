@@ -1,6 +1,6 @@
 {
  "sport": "cbb",
- "generated": "2026-12-29T09:40:00-05:00",
+ "generated": "2026-12-29T10:22:34-05:00",
  "teams": {
   "Dayton": {
    "checked": "2026-12-29T04:20:03-05:00",
@@ -452,12 +452,12 @@
    "checked": "2026-12-19T20:20:44-05:00"
   },
   "Clemson": {
-   "checked": "2026-12-28T18:20:58-05:00",
+   "checked": "2026-12-29T10:22:34-05:00",
    "watch": [
     {
      "direction": "too_high",
      "since": "2026-12-15",
-     "text": "Clemson is thin in the backcourt: guard Zac Foster has a torn ACL, guard Harris Reynolds (out since Nov. 23) is doubtful, and forward Carter Welling is unlikely to play.",
+     "text": "Clemson is thin in the backcourt: guard Zac Foster has a torn ACL, guard Harris Reynolds (out since Nov. 23, knee tendinitis) is questionable, and forward Carter Welling is unlikely to play.",
      "source": "Sports Illustrated",
      "url": "https://www.si.com/college/virginia/battlegrounds-virginia-and-clemson-set-to-open-acc-play-01mapwryy993",
      "date": "2026-12-28"
@@ -680,7 +680,7 @@
   },
   "Virginia": {
    "watch": [],
-   "checked": "2026-12-28T18:20:58-05:00"
+   "checked": "2026-12-29T10:22:34-05:00"
   },
   "Wake Forest": {
    "watch": [],
@@ -5230,9 +5230,13 @@
    }
   },
   "401918095": {
-   "checked": "2026-12-28T18:20:58-05:00",
-   "story": "Clemson's backcourt is thin, with guard Zac Foster out for the season (torn ACL) and center Carter Welling hurt. Virginia has nothing to report.",
-   "basis": "unclear"
+   "checked": "2026-12-29T10:22:34-05:00",
+   "story": "Clemson is thin in the backcourt: guard Zac Foster is out for the season (torn ACL) and guard Harris Reynolds (knee tendinitis, out since Nov. 23) is questionable. Center Carter Welling is unlikely to play. Virginia has nothing to report.",
+   "basis": "unclear",
+   "update": {
+    "text": "Harris Reynolds is questionable (knee tendinitis); Carter Welling is unlikely to play.",
+    "at": "2026-12-29T10:22:34-05:00"
+   }
   },
   "401918093": {
    "checked": "2026-12-29T00:30:00-05:00",
