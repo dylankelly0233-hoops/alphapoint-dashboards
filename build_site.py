@@ -199,6 +199,10 @@ LANDING_CSS = """
 .guide-intro { grid-column: 1 / -1; padding: 18px 20px; }
 .guide-intro h2 { margin: 0 0 6px; font: 700 24px/1.1 var(--display); }
 .guide-intro p { margin: 0; max-width: 80ch; color: var(--muted); }
+.basics { grid-column: 1 / -1; padding: 6px 0 10px; } .basics h2 { margin: 0 0 4px; font: 700 24px/1.1 var(--display); } .basics > p { margin: 0; max-width: 80ch; color: var(--muted); }
+.basics dl { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 330px), 1fr)); gap: 0 36px; margin: 14px 0 12px; }
+.basics dl div { padding: 11px 0; border-top: 1px solid var(--line); } .basics dt { font: 700 17px/1.25 var(--display); } .basics dt span { margin-left: 7px; color: var(--accent); }
+.basics dd { margin: 3px 0 0; font-size: 15px; line-height: 1.5; }
 .steps { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; counter-reset: step; }
 .steps li { position: relative; padding: 14px 16px 12px 58px; counter-increment: step; }
 .steps li::before { content: counter(step); position: absolute; left: 16px; top: 14px; width: 28px; height: 28px; border-radius: 50%;
@@ -214,11 +218,27 @@ LANDING_CSS = """
 @media (max-width: 860px) { .guide { grid-template-columns: 1fr; } .example { position: static; } }
 """
 
+# The basics for someone who has never read a betting line (Dylan, 2026-12-28 audit). One word for each idea on the whole site:
+# 'gap' = our line against the market. 'Edge' is kept for the tested strategies only.
+BASICS = [
+    ('Spread', 'Bills −3', "The Bills are expected to win by 3. Bills −3 wins if they win by 4 or more. The other team at +3 wins if it "
+     "wins the game or loses by 1 or 2. If the Bills win by exactly 3, bets are refunded. A half point, like −3.5, rules out a tie."),
+    ('Total', 'O/U 47.5', "The points both teams score added together. The over wins at 48 or more, the under at 47 or fewer. O/U is short for over/under."),
+    ('Odds', '−110', "The price of a bet. At −110 you risk $110 to win $100, so you have to win about 52.4% of the time just to break "
+     "even. A plus price, like +150, means you risk $100 to win $150."),
+    ('Win chance', '60%', "Used for hockey, where most bets are simply on who wins. The number in parentheses is the same chance written as odds: 60% is −150."),
+    ('Market', '', "The line at the sportsbooks right now."),
+    ('Gap', 'Bills 1.5', "How far our line is from the market. If we have Bills −4.5 and the market has Bills −3, the gap is 1.5 points toward "
+     "the Bills. It is a reason to look closer, not a bet: on its own, a gap has been close to a coin flip."),
+    ('Opener and close', '', "The opener is the first line posted for a game. The close is the last one before it starts, and usually the most accurate."),
+    ('Lucky and Unlucky', '', "Lucky is a warning, not a compliment: the team has won more games than its play supports. An Unlucky team is better than its record looks."),
+]
+
 GUIDE_STEPS = [
     ('Start with the gap',
-     "Open a sport's Games tab. Edge (Gap on the NBA and NHL pages) is how far our line, marked AlphaPoint, is from the "
-     "posted spread, shown as the side our number likes; 3+ points is highlighted. Treat it as a reason to look closer, not a bet.",
-     'Games tab · Edge'),
+     "Open a sport's Games tab. The gap is how far our line is from the market, shown as the side our number likes. A big one "
+     "is highlighted. Treat it as a reason to look closer, not a bet.",
+     'Games tab · Gap'),
     ('Read the Research Assistant',
      "It looks for the reason our number and the market disagree: injuries, a quarterback change, recent form. If the news "
      "explains the difference, our number is probably missing something. Each card says when the notes arrive, or that none are coming.",
@@ -229,7 +249,7 @@ GUIDE_STEPS = [
      'Game card · Line row'),
     ("Look for what the numbers can't see",
      "Ratings react slowly to news and don't see styles. Open the Matchup panel (does one team's strength hit the "
-     "other's weakness?), check the Injury Wire (a missing quarterback or star can explain the whole edge), "
+     "other's weakness?), check the Injury Wire (a missing quarterback or star can explain the whole gap), "
      "the weather on outdoor football games (wind of 15+ mph hurts passing and scoring), and any situational tags.",
      'Matchup panel · Injury Wire · Weather row · tags'),
     ('Check for luck',
@@ -238,7 +258,7 @@ GUIDE_STEPS = [
      "really has been so far. Click a team name for its rating trend and results against the spread.",
      'Value Metrics · Luck · team pages'),
     ("Decide what you still don't know",
-     "If the edge holds up after these checks, it is worth your own deeper read and shopping for the best number. If "
+     "If the gap still has no explanation after these checks, it is worth your own deeper read and shopping for the best number. If "
      "news or weather explains it, move on. Nothing here is a pick: it is research for your own handicapping.",
      'Your call'),
 ]
@@ -250,20 +270,24 @@ def guide():
     import weather as wx
     steps = ''.join(f'<li class="card"><h3>{theme.esc(t)}</h3><p>{theme.esc(body)}</p><span class="where">Where: {theme.esc(w)}</span></li>'
                     for t, body, w in GUIDE_STEPS)
-    team = lambda name, rating, sig='': {'name': name, 'logo': None, 'rating': rating, 'sd': 4.0, 'signal': sig, 'color': ''}
+    team = lambda name, rating, sig='': {'name': name, 'short': name.split()[-1], 'logo': None, 'rating': rating, 'sd': 4.0, 'signal': sig, 'color': ''}
     rows = (ex.line_move(3.5, 3.0, 4.5, 'Bills', 'Ravens', 'Opened')
             + wx.weather_row({'temp': 38, 'wind': 18, 'gust': 29, 'wet': 30}))
     card = theme.game_card('Sun 11/08 · 1:00 PM ET', '', team('Baltimore Ravens', 0.6),
                            team('Buffalo Bills', 2.9, theme.signal_pill(-1.2, 0.75, 1.5)), 'Bills −4.5', 'Bills −3',
                            edge=theme.edge_text(4.5, 3.0, 'Bills', 'Ravens'), move=rows, popup=True, facts=rows)
-    read = ("<p><b>Gap:</b> we have Bills −4.5 against a market of −3, a 1.5-point edge toward Buffalo.</p>"
+    read = ("<p><b>Gap:</b> we have Bills −4.5 against a market of −3, a 1.5-point gap toward Buffalo.</p>"
             "<p><b>Line:</b> the market has moved from −3.5 to −3, away from our number. Ask what it knows before "
-            "trusting the edge.</p>"
+            "trusting the gap.</p>"
             "<p><b>Outside the numbers:</b> 18 mph wind with gusts near 30 is a passing and scoring concern; check the "
             "Injury Wire too.</p>"
             "<p><b>Luck:</b> Buffalo is tagged Unlucky, with fewer wins than its play supports.</p>"
             "<p><b>Verdict:</b> mixed. A real lean, but the line move and the wind are open questions to run down first.</p>")
-    return ('<div class="guide"><section class="card guide-intro"><h2>How to use AlphaPoint</h2>'
+    return ('<div class="guide">'
+            '<section class="basics" id="basics"><h2>New to betting?</h2><p>The eight things you need to read any game on this site.</p><dl>'
+            + ''.join(f'<div><dt>{theme.esc(t)}{f"<span>{theme.esc(ex_)}</span>" if ex_ else ""}</dt><dd>{theme.esc(d)}</dd></div>' for t, ex_, d in BASICS)
+            + '</dl><p>Most people who bet lose money over time. Never bet more than you can afford to lose.</p></section>'
+            '<section class="card guide-intro"><h2>How to use AlphaPoint</h2>'
             '<p>A research routine for any game, about five minutes. Tap any <b>?</b> on the dashboards for a quick '
             'definition. On any sport page, <b>How to read a game</b> next to the tabs replays a 30-second walkthrough of one real game.</p></section>'
             f'<ol class="steps">{steps}</ol>'
@@ -833,10 +857,10 @@ INFO = [      # high level on purpose (Dylan, 2026-12-07): what goes in and how 
                 "is usually worth."),
         ('College football', "Our own model, built from how efficient teams are, their big plays, the battle up front, turnovers "
                              "and scoring. Each team starts from last season, adjusted for the players and talent it has now. "
-                             "A bigger home crowd means a bigger home edge."),
+                             "A bigger home crowd means a bigger home advantage."),
         ('College basketball', "Our own model of each team's offense, defense and pace, built from every Division I box score. "
                                "Each team starts from last season, adjusted for who left and who transferred in. Crowd size, "
-                               "long road trips, altitude and senior night make small changes to the home edge."),
+                               "long road trips, altitude and senior night make small changes to the home advantage."),
         ('NBA and NHL', "These work differently. We read each team's strength from the betting lines of its recent games, plus "
                         "the final scores. So our number is roughly where the line would be if nothing had changed. When "
                         "today's line is far from it, something probably has: an injury, a goalie, rest."),
@@ -846,8 +870,8 @@ INFO = [      # high level on purpose (Dylan, 2026-12-07): what goes in and how 
                                       "and settings are ours."),
     ]),
     ('How to think about the numbers', [
-        ('Edge and Gap', "How far our line is from the market. " + theme.EDGE_NOTE + " In the NBA and NHL we call it a Gap, "
-                         "because there it has not predicted results. Use it to find games worth a closer look."),
+        ('Gap', "How far our line is from the market. " + theme.EDGE_NOTE + " In the NBA and NHL "
+                         "it has not predicted results either. Use it to find games worth a closer look."),
         ('Research Assistant', "Looks for the reason we and the market disagree: injuries, lineup changes, recent news. If the "
                                "news explains the difference, the market is probably right and our number is behind. If "
                                "nothing explains it, the game is more interesting. It is written with AI and links its sources."),
@@ -1265,7 +1289,7 @@ def spots_guide():
     return ('<div class="info spotsguide"><p class="pagelead">Simple rules that point to one side of a game, tested on past seasons. '
             'Research, not picks.</p><h2 class="stratsh">Passed our tests</h2>'
             f'<div class="stratgrid">{cards}</div><h2 class="stratsh">Tracking: not proven yet</h2>'
-            f'<div class="stratgrid">{tracked}</div><h2 class="stratsh">How it works</h2><div>{sec(intro + outro)}</div></div>')
+            f'<div class="stratgrid">{tracked}</div><h2 class="stratsh">How we test them</h2><div>{sec(intro + outro)}</div></div>')
 
 
 def _md(text):
@@ -1705,7 +1729,7 @@ def landing(results):
     rest = [g for g in games if g['gid'] != gid]
     picks = marquee.pick([g for g in rest if g['gid'] in FX] or rest, 6)
     home = ('<p class="hometag"><b>Our line, the market\u2019s line, and the news behind the gap.</b> Every game, free. '
-            '<a href="index.html#guide" onclick="if(showTab(&#39;guide&#39;)){scrollTo(0,0);return false}">How it works</a></p>'
+            '<a href="index.html#guide" onclick="if(showTab(&#39;guide&#39;)){scrollTo(0,0);return false}">New to betting?</a></p>'
             '<div class="homehead"><h2>Featured games</h2>'
             + (f'<a class="seeall" href="#featured" aria-expanded="false" aria-controls="featured">See all {n_all + bool(lead)}</a>' if n_all else '') + '</div>'
             f'<div class="hometop{"" if lead else " nolead"}">{lead}<div>'
@@ -1715,7 +1739,7 @@ def landing(results):
             f'<div class="home3">{"".join(ratings_list(x) for x in show)}{injury_list(games)}</div>'
             '<p class="homenote">We rate every team, set our own line for each game and compare it with the betting market. The '
             'Research Assistant then looks for why they differ. Research and education, not picks. '
-            '<a href="index.html#guide" onclick="if(showTab(&#39;guide&#39;)){scrollTo(0,0);return false}">How it works</a></p>'
+            '<a href="index.html#guide" onclick="if(showTab(&#39;guide&#39;)){scrollTo(0,0);return false}">How to use the site</a></p>'
             + (f'<p class="hint">Showing the last good update for: {theme.esc(", ".join(stale))}.</p>' if stale else ''))
     info = '<div class="info">' + ''.join(
         f'<section class="card"><h3>{theme.esc(title)}</h3><dl>'

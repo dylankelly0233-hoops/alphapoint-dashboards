@@ -148,10 +148,10 @@ class HomeEdge:
 
 
 def describe(info, base):
-    """Short text for a game card: 'Home edge 3.6 (crowd ~15,200)'."""
+    """Short text for a game card: 'Home advantage 3.6 (crowd ~15,200)'."""
     if not info:
         return ''
-    return f'Home edge {base + info["adj"]:.1f} (crowd ~{info["crowd"]:,})'
+    return f'Home advantage {base + info["adj"]:.1f} (crowd ~{info["crowd"]:,})'
 
 
 if __name__ == '__main__':

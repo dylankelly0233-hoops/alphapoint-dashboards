@@ -104,9 +104,9 @@ def preview(d):
     else:
         side = h if edge > 0 else a
         p2 = (f'Our power ratings make it {our_txt}, {theme.spread_num(abs(edge))} points higher on {side} than the market.' if d.get('bowl') else
-              f'Our power ratings make it {our_txt}, a {theme.spread_num(abs(edge))}-point edge toward {side}.{conf_txt}')
+              f'Our power ratings make it {our_txt}, a {theme.spread_num(abs(edge))}-point gap toward {side}.{conf_txt}')
     if d.get('mismatch'):
-        p2 += ' ' + _pick(d['game_id'], ['The matchup to circle: ', 'Where it could tilt: ', 'The style edge: ']) + d['mismatch'] + '.'
+        p2 += ' ' + _pick(d['game_id'], ['The matchup to circle: ', 'Where it could tilt: ', 'The style clash: ']) + d['mismatch'] + '.'
     if p2:
         paras.append(p2)
 
@@ -164,7 +164,7 @@ def preview(d):
         now = side_line(side, mkt, side_home)
         floor = side_line(side, ours - (1 if side_home else -1), side_home)      # where the edge shrinks to 1 point
         soft = 'Weak lean' if conf == 'Low' else 'Lean'
-        bottom = f'<b>{soft}: {theme.esc(now)}.</b> It holds at {theme.esc(floor)} or better; past that, the edge is gone.'
+        bottom = f'<b>{soft}: {theme.esc(now)}.</b> It holds at {theme.esc(floor)} or better; past that, the gap is under a point.'
         if conf == 'Low':
             bottom += ' The rating sources disagree, so this lean is weak.'
         if d.get('partly'):

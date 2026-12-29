@@ -592,7 +592,7 @@ def generate_html(power, vals, sched, week, info):
         pr += '' if r.score else tot.card_row('nfl', t_ours, r.total)
         rest = getattr(r, 'rest', 0.0) or 0.0
         why_html = ex.why_row([('Ratings', r.margin - (0.0 if r.neutral else HFA_POINTS) - rest), ('Home field', 0.0 if r.neutral else HFA_POINTS)]
-                              + ([('Rest edge', rest)] if abs(rest) >= 0.05 else []),
+                              + ([('Rest', rest)] if abs(rest) >= 0.05 else []),
                               r.margin, r.market, r.home, r.away, lambda t: nick(vm.full_name(t)), lead=pr,
                               note='' if r.score else ex.NO_EDGE)
         ra_html = gr.card_row('nfl', r.game_id, r.margin, r.market, r.home, r.away, nick(home), nick(away), bool(r.score),
@@ -684,11 +684,11 @@ def generate_html(power, vals, sched, week, info):
         + theme.method_note(
             f'Every game this week and next (use the switch). <b>Projected</b> is the composite rating gap plus {HFA_POINTS:g} points for the home '
             f'team (no home field at neutral sites such as international games). <b>Market</b> is the posted spread, for '
-            f'comparison. <b>Edge</b> is how many points our projected line differs from the market, shown as the side our '
+            f'comparison. <b>Gap</b> is how many points our projected line differs from the market, shown as the side our '
             f'number favors at the market number; gaps of {theme.EDGE_STRONG:g}+ points are highlighted and gaps under '
             f'{theme.EDGE_MIN:g} show as Even. {theme.EDGE_NOTE} Unlucky / Lucky tags come from the value metrics. <b>Line</b> shows the spread when '
-            f'we first saw the game and where it is now, and whether the market has moved toward our number (a good sign '
-            f'for the edge) or away from it. <b>Teaser tags</b> come from our study of 2-team, 6-point NFL teasers: '
+            f'we first saw the game and where it is now, and whether the market has moved toward our number (others see '
+            f'it too) or away from it. <b>Teaser tags</b> come from our study of 2-team, 6-point NFL teasers: '
             f'underdogs of +1.5 to +3 in games with a total of {TEASER_TOTAL_MAX} or lower or a division matchup won about '
             f'77% of legs out of sample (2015–25), and +1.5 / +2.5 dogs with a low total (★) about 78.5%. Break-even is '
             f'72.4% per leg at −110, so the edge depends on getting −110 (about 73.9% at −120). The full-sample rates are '

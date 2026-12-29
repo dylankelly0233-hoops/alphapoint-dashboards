@@ -311,4 +311,4 @@ def preview(sport, away, home, ours, market, gap, extra=()):
 METHOD = ('This page rates teams from the market itself: the closing lines of each team\'s recent games, nudged toward the '
           'final scores, with newer games counting more. So <b>AlphaPoint</b> '
           'is where the line would be if nothing had changed. <b>Gap</b> is how far the current line is from that. It is '
-          'something to explain, not an edge: over two past seasons, these gaps did not predict results. ')
+          'something to explain, not a reason to bet: over two past seasons, these gaps did not predict results. ')

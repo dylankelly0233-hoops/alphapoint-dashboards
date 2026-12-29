@@ -1159,14 +1159,14 @@ def generate_html(p4, vals, sched, week, season_type, info):
              'A market line marked <b>(Pinnacle)</b>, <b>(DraftKings)</b> or <b>(FanDuel)</b> is from that sportsbook, shown when our usual source has none yet. '
              if bowls else 'Every game with an FBS team, this week and next (use the switch; filter by conference above). ')
             + f'<b>Projected</b> is the composite rating gap plus '
-            f'the home team\'s home-field edge (at neutral sites our model still gives the team listed as home about 1 point). Home field is worth {HFA_POINTS:g} points with a typical '
+            f'the home team\'s home-field advantage (at neutral sites our model still gives the team listed as home about 1 point). Home field is worth {HFA_POINTS:g} points with a typical '
             f'crowd for these games and grows with the crowd the home team usually draws, shown at the top of '
             f'each card. <b>Market</b> is the posted '
-            f'spread, for comparison. <b>Edge</b> is how many points our projected line differs from the market, shown as '
+            f'spread, for comparison. <b>Gap</b> is how many points our projected line differs from the market, shown as '
             f'the side our number favors at the market number; gaps of {theme.EDGE_STRONG:g}+ points are highlighted (never in bowls) and gaps under '
             f'{theme.EDGE_MIN:g} show as Even. {theme.EDGE_NOTE} Games against FCS opponents have no projection. Unlucky / Lucky tags come from the value metrics. '
             f'<b>Line</b> shows where the spread opened and where it is now, and whether the market has moved toward our '
-            f'number (a good sign for the edge) or away from it. <b>Bounce-back</b> tags an away team coming off a '
+            f'number (others see it too) or away from it. <b>Bounce-back</b> tags an away team coming off a '
             f'{BLOWOUT_MARGIN}+ point loss: in our 2016–25 backtest those teams covered 55.4% of 739 games (+5.6% ROI).'))
 
     # --- Injury Wire tab ---

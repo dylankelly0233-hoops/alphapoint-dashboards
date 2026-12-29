@@ -218,7 +218,7 @@ def tab_html(sport, sim, km, name, records, logo=lambda t: ''):
             + theme.table(f'futures-{sport}', heads, ''.join(rows))
             + theme.method_note(
                 f'<b>Proj. wins</b>: average wins over {SIMS:,} simulated seasons. Games already played count as they '
-                f'happened; each remaining game is drawn around our projected line (rating gap plus home edge) with the '
+                f'happened; each remaining game is drawn around our projected line (rating gap plus home advantage) with the '
                 f'usual spread of results, and each simulated season also moves every team’s rating by a random amount, '
                 f'since our ratings are estimates. <b>Win line</b>: the Kalshi win-total strike nearest our projection; '
                 f'<b>Over</b> = chance of reaching it. <b>Playoffs</b> and <b>{title}</b> play out the real format '
@@ -244,7 +244,7 @@ def _tab_ours(sport, sim, name, records):
             f'</span></div>' + theme.table(f'futures-{sport}', heads, ''.join(rows))
             + theme.method_note(
                 f'<b>Proj. wins</b>: average wins over {SIMS:,} simulated seasons. Games already played count as they '
-                f'happened; each remaining game is drawn around our projected line (rating gap plus home edge) with the '
+                f'happened; each remaining game is drawn around our projected line (rating gap plus home advantage) with the '
                 f'usual spread of results, and each simulated season also moves every team’s rating by a random amount, '
                 f'since our ratings are estimates. <b>Playoffs</b> and <b>{title}</b> play out the real format '
                 + ('(4 division winners and 3 wild cards per conference, top seed bye, higher seed hosts). '

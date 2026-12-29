@@ -964,7 +964,7 @@ def generate_html(power, metrics, days, info):
             f'with a typical crowd for these games and grows with the crowd the home team usually draws, shown at the top of '
             f'each card. Neutral sites get none. Senior night, a visitor on a long road trip and a big climb in altitude add a '
             f'little to the home side. <b>Market</b> '
-            f'is the posted sportsbook spread (via collegebasketballdata.com) when one exists. <b>Edge</b> is how far our line is from the market, shown as the '
+            f'is the posted sportsbook spread (via collegebasketballdata.com) when one exists. <b>Gap</b> is how far our line is from the market, shown as the '
             f'side our number favors; gaps of {theme.EDGE_STRONG:g}+ points are highlighted. {theme.EDGE_NOTE} Opponents outside Division I have no rating. '
             f'<b>Line</b> shows the opening spread and where it is now, and whether the market has moved '
             f'toward our number or away from it.'))

@@ -112,14 +112,14 @@ TIPS = {
     'Total': 'NHL: our expected total goals for the game vs. the posted total.',
     'Impact': 'Our estimate of how many points per game the team is worse without this player: his points over a replacement-level player (PORPAG), blended with last season early on. An estimate, not an exact number.',
     'Injury adj.': 'Our projected line after taking out the players reported out or doubtful, each at his estimated impact, scaled down for games he has already missed once the season is a few weeks old (by then the ratings reflect those games). Questionable players are not counted.',
-    'Gap': 'How far the market line is from ours. Our NBA and NHL lines come from how the market rated these teams lately, so a gap usually means something changed. It is something to explain, not an edge.',
+    'Gap': 'How far the market line is from ours. Our NBA and NHL lines come from how the market rated these teams lately, so a gap usually means something changed. It is something to explain, not a reason to bet.',
     'Edge': 'How far our line is from the market, shown as the side our number likes. It is a reason to look closer, not a bet.',
     'Research Assistant': 'An AI assistant reads the news before the game and answers two questions. What has changed that our line may not know about, like an injury, a player coming back or a new coach? And when our line is far from the market, why? Each item links to its source. It never changes our line.',
     'Strategies': 'Every strategy that applies to this game, grouped by what it says to bet. Each line names the strategy and why it applies. Green = proven (it can appear on Best spots); grey "tracking" = being watched, not proven, never a Best spots pick. See the Strategies tab for how each one works.',
     'Line': 'Where the spread opened (or was first seen) and where it is now. A move toward our number means the market is coming around to it; a move away means it disagrees; past our number means it crossed our line and kept going.',
     'Value': 'What our disagreement with the market is worth. Fair = the market moved only part of the way toward our number: the share of past gaps vs the opening line that showed up in results (it is small, and re-tuned weekly). The cover chance at the posted line counts key numbers (NFL 3 and 7) and pushes; −110 needs 52.4% to break even. The second line is how often gaps this size saw the line move toward our number.',
-    'Our pricing': 'How our line is built, in points toward each team: the rating gap, then home edge and any crowd, game-situation, back-to-back or goalie adjustments. A Spread line appears only when the posted spread clears −110 at our fair line (the market moved part of the way toward our number, by how much of past gaps showed up in results, with key numbers and pushes counted). A Total line appears when our total clears −110 or sits 3+ points from the market; its chance counts only the share of past gaps that showed up in results, so it stays close to even.',
-    'Why': 'How our projected line is built, in points toward each team: the rating gap between the teams, then home edge and any game-situation or goalie adjustments. It adds up to our line, so you can see whether a gap with the market comes from the ratings or from an adjustment the market may already know about.',
+    'Our pricing': 'How our line is built, in points toward each team: the rating gap, then home advantage and any crowd, game-situation, back-to-back or goalie adjustments. A Spread line appears only when the posted spread clears −110 at our fair line (the market moved part of the way toward our number, by how much of past gaps showed up in results, with key numbers and pushes counted). A Total line appears when our total clears −110 or sits 3+ points from the market; its chance counts only the share of past gaps that showed up in results, so it stays close to even.',
+    'Why': 'How our projected line is built, in points toward each team: the rating gap between the teams, then home advantage and any game-situation or goalie adjustments. It adds up to our line, so you can see whether a gap with the market comes from the ratings or from an adjustment the market may already know about.',
     'Confidence': 'How much to trust our projected line, based only on whether the rating sources behind it agree: High = they land within 2 points of each other, Medium = 2 to 4 apart, Low = more than 4. It does not account for injuries, news or weather.',
     'Sharp & best lines': "Sportsbook lines from The Odds API. Sharp = Pinnacle's spread and total: a market-making book known for taking the largest bets, so its number is the closest thing to the market's own estimate (from its public site, may lag slightly). Best = the US-book offer on each side with the highest expected value at Pinnacle's number (or the books' median), counting how often games land on each number and pushes: half a point at a key number like 3 or 7 is worth more than elsewhere, so a better number can beat a better price or the other way round. Use Books to choose the sportsbooks you can bet at (saved in this browser; default: the state-regulated books). Refreshed three times a day during the trial; the time shown is the last update.",
     'Schedule': "Plain schedule facts, not part of our line: days since each team's last game, where that game was and roughly how far that is (state to state, to the nearest 50 miles, so only a ballpark), and a tag when it is a team's 3rd game in 5 days. Shown for college basketball.",
@@ -137,6 +137,7 @@ TIPS = {
 def tip(label):
     """A small "?" button that shows TIPS[label]; empty if there is no explainer for it."""
     text = TIPS.get(label)
+    label = 'Gap' if label == 'Edge' else label      # one word for it on the site; the key keeps the two explanations apart
     return (f'<button type="button" class="tip" aria-label="What is {esc(label)}?" data-tip="{esc(text)}">?</button>'
             if text else '')
 
@@ -2242,7 +2243,7 @@ def render_page(*, title, league, headline, meta_items, tabs, footer, extra='', 
 <header class="mast"><div class="wrap">
   <a class="mark" href="index.html" title="AlphaPoint Sports home">{LOGO_SVG}Alpha<span>Point</span> Sports</a>
   {site_nav(league)}
-  <nav class="more-links" aria-label="Guides"><a href="index.html#spotsguide">Strategies</a><a href="index.html#guide">How it works</a></nav>
+  <nav class="more-links" aria-label="Guides"><a href="index.html#spotsguide">Strategies</a><a href="index.html#guide">How to use</a></nav>
 </div></header>
 <div class="strip" hidden></div><i class="stripend" hidden></i>
 <div class="pagehead{' home' if league == 'Home' else ''}"{f' data-sport="{esc(league)}"' if title.endswith(' Dashboard') else ''}><div class="wrap">
