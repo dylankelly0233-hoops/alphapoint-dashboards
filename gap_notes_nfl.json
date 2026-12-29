@@ -1,6 +1,6 @@
 {
  "sport": "nfl",
- "generated": "2026-12-28T17:36:45-05:00",
+ "generated": "2026-12-29T00:30:00-05:00",
  "teams": {
   "JAX": {
    "checked": "2026-12-28T10:38:57-05:00",
@@ -63,7 +63,7 @@
    ]
   },
   "DET": {
-   "checked": "2026-12-28T17:36:45-05:00",
+   "checked": "2026-12-29T00:30:00-05:00",
    "watch": [
     {
      "direction": "too_high",
@@ -76,10 +76,18 @@
     {
      "direction": "too_high",
      "since": "2026-12-24",
-     "text": "Lions receiver Amon-Ra St. Brown has a cracked rib and plans to play Monday night against the Giants, but it is a game-day decision.",
+     "text": "Lions receiver Amon-Ra St. Brown played Monday night with a broken rib (five catches, 104 yards); his status for Chicago has not been reported.",
      "source": "Detroit Lions",
-     "url": "https://www.detroitlions.com/news/notebook-st-brown-questionable-lions-giants-moore-cochran",
-     "date": "2026-12-27"
+     "url": "https://www.detroitlions.com/news/recap-lions-vs-giants-gibbs-williams-stbrown-goff",
+     "date": "2026-12-29"
+    },
+    {
+     "direction": "too_high",
+     "since": "2026-12-29",
+     "text": "Lions left tackle Chris Hubbard left Monday's win over the Giants with a knee injury and safety Brian Branch was evaluated for a concussion and back injury; neither returned.",
+     "source": "Detroit Lions",
+     "url": "https://www.detroitlions.com/news/recap-lions-vs-giants-gibbs-williams-stbrown-goff",
+     "date": "2026-12-29"
     }
    ]
   },
@@ -196,7 +204,7 @@
    ]
   },
   "CHI": {
-   "checked": "2026-12-25T10:36:49-05:00",
+   "checked": "2026-12-29T00:30:00-05:00",
    "watch": [
     {
      "direction": "too_high",
@@ -1574,22 +1582,26 @@
    ]
   },
   "2026_17_DET_CHI": {
-   "checked": "2026-12-28T10:38:57-05:00",
+   "checked": "2026-12-29T00:30:00-05:00",
    "verdict": "partly",
    "basis": "reported",
-   "why": "Detroit's offensive line is badly thinned and receiver Amon-Ra St. Brown is playing through a rib injury, which helps explain why the market is lower on the Lions. Part of the difference is still unexplained.",
-   "story": "Lions offensive tackles Penei Sewell and Cade Mays are on injured reserve and Devin Cochran is out for the season. Receiver Amon-Ra St. Brown has a rib injury and was questionable for Monday night, so his Week 17 status depends on how he comes out of that game. Detroit plays the Giants tonight, so this note will be updated.",
+   "why": "Detroit's line is thinner after losing tackles Penei Sewell and Cade Mays, and Chicago is rated higher by the market in a division title game. Part of the difference is still unexplained.",
+   "story": "Lions receiver Amon-Ra St. Brown played Monday night with a broken rib and caught five passes for 104 yards, but his status for Chicago has not been reported. Detroit is also thin up front: tackles Penei Sewell and Cade Mays are on injured reserve and left tackle Chris Hubbard left Monday's game with a knee injury. Safety Brian Branch was evaluated for a concussion. Chicago has no new injuries.",
    "numbers": {
     "gap_left": 1.2
    },
    "sources": [
     {
      "source": "Detroit Lions",
-     "url": "https://www.detroitlions.com/news/notebook-st-brown-questionable-lions-giants-moore-cochran",
-     "date": "2026-12-27"
+     "url": "https://www.detroitlions.com/news/recap-lions-vs-giants-gibbs-williams-stbrown-goff",
+     "date": "2026-12-29"
     }
    ],
-   "reasons": []
+   "reasons": [],
+   "update": {
+    "text": "Lions tackle Chris Hubbard and safety Brian Branch left Monday's win over the Giants hurt.",
+    "at": "2026-12-29T00:30:00-05:00"
+   }
   },
   "2026_17_NYG_DAL": {
    "checked": "2026-12-28T10:38:57-05:00",
