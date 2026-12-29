@@ -1277,12 +1277,28 @@ def blurb(sport, gid, ours, market, completed=False, names={}, kick=None, teams=
     return (f'<div class="gsoon"><b class="grh">Research Assistant</b>{soon}{theme.esc(covers)}</div>' if soon else '') + when
 
 
+_NOTHING = re.compile(r'found (?:nothing|no news) that explains', re.I)
+
+
+def _once(why):
+    """'... found nothing that explains such a large difference. We found no news that explains the difference.' says it twice:
+    keep the first (LSU's card, Dylan, 2026-12-28 audit)."""
+    out, said = [], False
+    for s in theme.sentences(why):
+        if _NOTHING.search(s):
+            if said and len(s.split()) <= 10:
+                continue
+            said = True
+        out.append(s)
+    return ' '.join(out)
+
+
 def verdict_words(v, why):
     """The closing words must match the verdict (2026-12-21 review: an 'unexplained' note said 'Part of the difference is
     still unexplained', and an 'explained' one can't say it at all)."""
     part = re.compile(r'\s*Part of the difference is still unexplained\.?', re.I)
     if v == 'unexplained':
-        return part.sub(' The difference is still unexplained.', why).strip()
+        return _once(part.sub(' The difference is still unexplained.', why).strip())
     if v == 'explained':
         return part.sub('', why).strip()
     return why

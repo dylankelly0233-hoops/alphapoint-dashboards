@@ -18,6 +18,7 @@ Dylan Kelly
 
 import json
 import os
+import re
 from datetime import datetime, timedelta
 
 import pandas as pd
@@ -243,6 +244,49 @@ def pregame_line(sport, game_id, home, away):
     if (h, a) == (away, home):
         return -float(v)
     return None
+
+
+NAN = float("nan")
+_PREMKT = {}
+
+
+def pregame_market(sport, game_id, home, away):
+    """
+    (market line as a home margin, market total) from our last look before kickoff, NaN when we never saw one. The NFL feed
+    drops the line of a game while it is being played, so Monday night's card said 'Not posted yet' under a note about the
+    market (Dylan, 2026-12-28 audit).
+    """
+    if sport not in _PREMKT:
+        try:
+            df = pd.read_csv(f'projections_{sport}.csv', dtype={'game_id': str}, usecols=['game_id', 'home', 'away', 'market_last', 'context'])
+            _PREMKT[sport] = {g: (h, a, m, c) for g, h, a, m, c in df.itertuples(index=False)}
+        except (OSError, ValueError):
+            _PREMKT[sport] = {}
+    h, a, m, c = _PREMKT[sport].get(str(game_id), (None, None, NAN, None))
+    if {h, a} != {home, away}:
+        return NAN, NAN
+    try:
+        t = (json.loads(c) or {}).get('total', [None, None])[1]
+    except (TypeError, ValueError):
+        t = None
+    m = NAN if _nan(m) else float(m)
+    return (m if h == home else -m), (NAN if t is None else float(t))
+
+
+def current_items(items, played):
+    """
+    Injury Wire items {team: [...]} without the ones written about a game that is over: 'a full go for Texas Tech' was still on
+    Miami's next card (Dylan, 2026-12-28 audit). played: {team: [(opponent, 'YYYY-MM-DD')]}, finished games only. Quarterback
+    items stay: they hold leans and strategies until the wire itself drops them.
+    """
+    import injury_wire as iw
+
+    def old(team, i):
+        return i.get('tag') != 'QB' and any(
+            str(i.get('date') or '9') < day and re.search(r'\b(?:for|against|vs\.?|versus|to face)\s+(?:the\s+)?' + re.escape(opp) + r'\b' + iw.LONGER_NAME, str(i.get('text') or ''))
+            for opp, day in played.get(team, ()))
+    out = {t: [i for i in its if not old(t, i)] for t, its in (items or {}).items()}
+    return {t: its for t, its in out.items() if its}
 
 
 def log_projections(sport, rows):

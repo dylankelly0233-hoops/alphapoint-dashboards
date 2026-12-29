@@ -26,14 +26,24 @@ def collect(scored):
         if r['key'] in sy.KILL_RESET and str(r['listed']) < sy.KILL_RESET[r['key']]:
             continue
         out.append({'sport': r['sport'], 'key': key, 'gid': r['gid'], 'kind': r['kind'] if key == 'priced' else '', 'day': r['day'],
-                    'won': r['won'], 'moved': r['clv']})
+                    'won': r['won'], 'moved': r['clv'], 'line': 'listed'})
     for r in wr.tracking_rows(scored):
         key = 'cfb_los' if r['key'] == 'los' else r['key']
         want = ('last line', 'last total') if sy.bench(key) == 'close' else ('first seen',)
         if r['bench'] in want:
-            out.append({'sport': r['sport'], 'key': key, 'gid': r['gid'], 'kind': '', 'day': r['day'], 'won': r['won'], 'moved': None})
-    df = pd.DataFrame(out, columns=['sport', 'key', 'gid', 'kind', 'day', 'won', 'moved'])
+            out.append({'sport': r['sport'], 'key': key, 'gid': r['gid'], 'kind': '', 'day': r['day'], 'won': r['won'], 'moved': None,
+                        'line': 'close' if sy.bench(key) == 'close' else 'first'})
+    df = pd.DataFrame(out, columns=['sport', 'key', 'gid', 'kind', 'day', 'won', 'moved', 'line'])
     return df.drop_duplicates(['sport', 'key', 'gid', 'kind'])
+
+
+LINES = {'listed': 'the line when we listed the game', 'first': 'the first line we saw', 'close': 'the last line before the game'}
+
+
+def graded(y):
+    """' Graded at the line when we listed the game.' (Dylan, 2026-12-28 audit: say which line a live record is judged on)."""
+    n = y['line'].value_counts()
+    return f' Graded at {" or ".join(LINES[k] for k in n.index)}.' if len(n) else ''
 
 
 def text(df, key, sport=None):
@@ -53,9 +63,9 @@ def text(df, key, sport=None):
     if key == 'watch':
         return f'{since}, the line moved toward our number in {w} of the {n} games where it moved{pct}.{few}'
     if key == 'teaser':
-        return f'{since}, {w} of {n} teaser legs won{pct}. It takes 72.4% per leg to break even at \u2212110.{few}'
+        return f'{since}, {w} of {n} teaser legs won{pct}. It takes 72.4% per leg to break even at \u2212110.{few}{graded(y)}'
     return (f'{since}, {w} win{"" if w == 1 else "s"} and {n - w} loss{"" if n - w == 1 else "es"}{pct}. '
-            f'It takes 52.4% to break even at \u2212110.{few}')
+            f'It takes 52.4% to break even at \u2212110.{few}{graded(y)}')
 
 
 def load():

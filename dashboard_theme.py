@@ -281,17 +281,18 @@ EDGE_NOTE   = ('On its own, a gap with the current or closing line has been clos
                'the opening line instead.')
 
 
-def edge_text(proj_margin, market_margin, home, away):
+def edge_text(proj_margin, market_margin, home, away, mark=True):
     """
     Edge = our projected home margin − the market's home margin, in points, shown as the
     side we like at the market number (e.g. 'Georgia 5.3'). Both margins include home field.
+    mark=False: never highlighted (college bowls: our line doesn't know who is missing).
     """
     if _isnan(proj_margin) or _isnan(market_margin):
         return '—'
     e = proj_margin - market_margin
     if abs(e) < EDGE_MIN:
         return '<span class="edge none">Even</span>'
-    cls = 'edge strong' if abs(e) >= EDGE_STRONG and abs(market_margin) < 20 else 'edge'      # no highlight in a blowout: the market has been better there
+    cls = 'edge strong' if mark and abs(e) >= EDGE_STRONG and abs(market_margin) < 20 else 'edge'      # no highlight in a blowout: the market has been better there
     return f'<span class="{cls}">{esc(home if e > 0 else away)} {spread_num(abs(e))}</span>'
 
 
@@ -1473,7 +1474,8 @@ function showTab(id) {
   const b = document.querySelector('nav.tabs button[data-page="' + id + '"]');
   if (!b) return false;
   document.querySelectorAll('nav.tabs button, .page').forEach(e => e.classList.remove('on'));
-  b.classList.add('on'); b.setAttribute('aria-selected', 'true');
+  document.querySelectorAll('nav.tabs button').forEach(e => e.setAttribute('aria-selected', String(e === b)));
+  b.classList.add('on');
   document.getElementById(id).classList.add('on');
   return true;
 }

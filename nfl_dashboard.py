@@ -661,6 +661,11 @@ def generate_html(power, vals, sched, week, info):
         if not order.empty:   # started / final games: our line as logged before kickoff, not one rebuilt from post-game ratings
             pre = [ex.pregame_line('nfl', g, h, a) if d else None for g, h, a, d in zip(order['game_id'], order['home'], order['away'], order['done'])]
             order = order.assign(margin=[m if v is None else v for m, v in zip(order['margin'], pre)])
+            now = pd.Timestamp.now(tz='America/New_York').tz_localize(None)      # kickoffs are ET without a zone
+            seen = [ex.pregame_market('nfl', g, h, a) if k is not None and not pd.isna(k) and k <= now else (np.nan, np.nan)
+                    for g, h, a, k in zip(order['game_id'], order['home'], order['away'], order['kick'])]
+            order = order.assign(market=[s[0] if pd.isna(m) else m for m, s in zip(order['market'], seen)],
+                                 total=[s[1] if pd.isna(t) else t for t, s in zip(order['total'], seen)])
         cards = ''.join(game_html(r) for r in order.itertuples())
         note = ('' if wi == 0 else
                 '<p class="hint wknote">Next week: lines are early and ratings will move after this week\'s games. '

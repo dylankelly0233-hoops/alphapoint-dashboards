@@ -400,6 +400,17 @@ def soon(kick):
     return kick is not None and not pd.isna(kick) and kick <= pd.Timestamp.now(tz='UTC') + BOWL_WINDOW
 
 
+def played_games(frames):
+    """{team: [(opponent, 'YYYY-MM-DD')]} for the finished games on the page."""
+    out = {}
+    for d in frames:
+        for r in d.itertuples() if not d.empty else ():
+            if r.completed and r.kick is not None and not pd.isna(r.kick):
+                for t, o in ((r.home, r.away), (r.away, r.home)):
+                    out.setdefault(t, []).append((o, f'{r.kick:%Y-%m-%d}'))
+    return out
+
+
 def bowl_news_row(r, wire_data):
     """Opt-out, transfer portal and coaching news for both teams (Injury Wire, then Rating watch); '' until both are checked."""
     seen, out, checked = set(), [], []
@@ -951,8 +962,8 @@ def generate_html(p4, vals, sched, week, season_type, info):
         mk_t = np.nan if r.market_src else mkt_margin      # tested strategies / Best spots / priced value: CFBD lines only
         if r.market_src:
             mkt += f' ({r.market_src})'
-        edge = theme.edge_text(pm, mkt_margin, r.home, r.away)
         bowl = getattr(r, 'season_type', season_type) == 'postseason'
+        edge = theme.edge_text(pm, mkt_margin, r.home, r.away, mark=not bowl)      # BOWL_NOTE: a big bowl gap is not a signal
         # Bounce-back is an AWAY-team pattern: at a neutral bowl 'away' is only how the game is listed
         labels = [] if bowl and r.neutral else blowout_tags(r, last)[1]
         v2 = cfbm.line(info.get('shadow'), r.home, r.away, r.neutral)
@@ -1072,7 +1083,7 @@ def generate_html(p4, vals, sched, week, season_type, info):
                  'away_rank': info['ranks'].get(r.away), 'home_rank': info['ranks'].get(r.home), 'when': when,
                  'ours': r.margin, 'market': mkt_margin, 'opened': info['opened'].get(str(r.game_id)),
                  'confidence': ex.confidence_level(info['by_source'].get(r.home, {}), info['by_source'].get(r.away, {}), hfa, big),
-                 'lopsided': big,
+                 'lopsided': big, 'bowl': bowl,
                  'mismatch': head[0] if head else None,
                  'signals': {t: (sig(v), v) for t, v in ((r.away, r.away_value), (r.home, r.home_value))
                              if v is not None and v == v},
@@ -1152,7 +1163,7 @@ def generate_html(p4, vals, sched, week, season_type, info):
             f'crowd for these games and grows with the crowd the home team usually draws, shown at the top of '
             f'each card. <b>Market</b> is the posted '
             f'spread, for comparison. <b>Edge</b> is how many points our projected line differs from the market, shown as '
-            f'the side our number favors at the market number; gaps of {theme.EDGE_STRONG:g}+ points are highlighted and gaps under '
+            f'the side our number favors at the market number; gaps of {theme.EDGE_STRONG:g}+ points are highlighted (never in bowls) and gaps under '
             f'{theme.EDGE_MIN:g} show as Even. {theme.EDGE_NOTE} Games against FCS opponents have no projection. Unlucky / Lucky tags come from the value metrics. '
             f'<b>Line</b> shows where the spread opened and where it is now, and whether the market has moved toward our '
             f'number (a good sign for the edge) or away from it. <b>Bounce-back</b> tags an away team coming off a '
@@ -1350,6 +1361,7 @@ def main():
     hist = ex.snapshot_ratings('cfb', dict(zip(power['team'], power['composite'])))
     ex.snapshot_sources('cfb', power, 'team', list(SOURCE_WEIGHTS))
     results = load_results()
+    wire_data['items'] = ex.current_items(wire_data['items'], played_games([sched, next_sched]))
     freshness = [('Scores', *ex.fetched(vm.GAMES_CACHE)),
                  ('Lines', 'live each refresh', True), ('Play-by-play', *ex.fetched(vm.ADV_BOX_CACHE)),
                  ex.wire_freshness(wire_data)]

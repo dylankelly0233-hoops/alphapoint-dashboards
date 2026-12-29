@@ -103,7 +103,8 @@ def preview(d):
               f'this one is about the matchup, not the price.')
     else:
         side = h if edge > 0 else a
-        p2 = f'Our power ratings make it {our_txt}, a {theme.spread_num(abs(edge))}-point edge toward {side}.{conf_txt}'
+        p2 = (f'Our power ratings make it {our_txt}, {theme.spread_num(abs(edge))} points higher on {side} than the market.' if d.get('bowl') else
+              f'Our power ratings make it {our_txt}, a {theme.spread_num(abs(edge))}-point edge toward {side}.{conf_txt}')
     if d.get('mismatch'):
         p2 += ' ' + _pick(d['game_id'], ['The matchup to circle: ', 'Where it could tilt: ', 'The style edge: ']) + d['mismatch'] + '.'
     if p2:
@@ -139,6 +140,9 @@ def preview(d):
     if d.get('hold'):      # gap_research.lean_hold (Dylan, 2026-11-23): QB change, or news that explains the gap
         bottom = (f'<b>No lean.</b> {theme.esc(_plain(d["hold"][0].upper() + d["hold"][1:]))} Our number is context here, '
                   f'not a reason to bet, until that news is in our ratings.')
+    elif d.get('bowl') and edge is not None:      # no bowl is priced or listed, so none gets a lean either (Dylan, 2026-12-28 audit)
+        bottom = ('<b>No lean.</b> Our ratings don\'t know about bowl opt-outs, transfers or coaching changes, so our number is '
+                  'context, not a reason to bet.')
     elif news:
         moved = theme.spread_num(theme.round_half(abs(mkt - d['opened'])))
         bottom = (f'<b>Hold.</b> The line has moved {moved} points since it opened, which usually means news (an injury or '
@@ -234,9 +238,9 @@ def notes(d):
                    (f'In line with their play ({"+" if wins > 0 else "−"}{abs(wins):.1f} {unit} vs expected)' if wins is not None
                     else 'Value metrics start after a few games'))
         inj = (d.get('injuries') or {}).get(team) or []
-        inj_txt = '; '.join(x.rstrip('. ') for x in inj[:2]) if inj else 'No impactful injury news'
+        inj_txt = '; '.join(x.rstrip('. ') for x in inj[:2]) # nothing on the wire: say nothing, the Research Assistant may know of someone (Utah's right tackle, 2026-12-28)
         rows += (f'<div class="fx-note"><b>{theme.esc(team)}</b><span>Value: {theme.esc(sig_txt)}</span>'
-                 + (f'<span>Injuries: {theme.esc(inj_txt)}</span>' if 'injuries' in d else '') + '</div>')
+                 + (f'<span>Injuries: {theme.esc(inj_txt)}</span>' if inj else '') + '</div>')
     return f'<div class="fx-notes">{rows}</div>'
 
 
