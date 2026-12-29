@@ -1,6 +1,5 @@
-Date: 2026-12-28 17:36
+Date: 2026-12-29 10:36
 Status: pushed
-Week 16 (Mon night NYG @ DET); inputs built 17:30 ET.
-Injury Wire: 12 items; movers: NYJ Geno Smith knee, NYG cornerback/receiver cluster out tonight, DET St. Brown questionable.
-Research Assistant: evening re-check; only the Giants @ Lions note changed (official report). Week 17 reports not out yet; web search found no new 2026 news for Smith's MRI.
-Full run (previous work was over 90 minutes old); limited web coverage.
+Week 17 (kickoffs Jan 3); inputs built 2026-12-29 10:31 ET. Full run, but Week 17 official injury reports are not out yet (NFL.com still shows Week 16), so little changed.
+Injury Wire: 5 items; updated NYJ (Geno Smith MCL, Klubnik likely) and NE (Maye not expected, DeVito); wire moved to week 17.
+Research Assistant: notes carried over from 12-29 02:25 (no game/team entries re-stamped, nothing re-verified). ! Not covered: Willis/McCord (MIA), McCarthy thumb (NYG), Burrow/Brissett (BAL@CIN); web search returned mostly other seasons.
