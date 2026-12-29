@@ -1608,6 +1608,8 @@ def _lead_note(card, words=70):
     paras = [x for x in paras if x]
     if paras and paras[0].startswith('We have '):
         paras = paras[1:]
+    if paras and 'class="gplain"' in card:        # the plain sentence right above says it already (2026-12-28)
+        paras[0] = re.sub(r'^We are [\d.]+ points? higher on [^.]+ than the market\.\s*', '', paras[0])
     text = theme.short_text(' '.join(paras), words)
     if len(text.split()) <= len(html_lib.unescape(front.group(2)).split()):
         return card

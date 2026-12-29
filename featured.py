@@ -205,6 +205,7 @@ def card(d, game_card_html, panel_html='', side_notes=''):
     m = re.search(r'<div class="gfront">(.*?)</div><div class="gacts">', game_card_html, re.S)
     if m:
         front = theme._rows(m.group(1))
+        plain, front = [r for r in front if 'class="gplain"' in r], [r for r in front if 'class="gplain"' not in r]      # always kept, on top
         if not any(r.startswith('<div class="gra">') for r in front):       # no research note: the top injury note
             inj = next(((t, x[0]) for t, x in (d.get('injuries') or {}).items() if x), None)
             if inj:
@@ -216,7 +217,7 @@ def card(d, game_card_html, panel_html='', side_notes=''):
             front.append(theme.why_line('Luck', _luck(d)))
         status = [r for r in front if 'class="gwhen"' in r or 'class="gsoon"' in r]
         front = [r for r in front if r not in status][:3] + status[:1]
-        game_card_html = game_card_html[:m.start(1)] + ''.join(front) + game_card_html[m.end(1):]
+        game_card_html = game_card_html[:m.start(1)] + ''.join(plain + front) + game_card_html[m.end(1):]
         more = f'<div class="lmove fx-words">{theme.k("Preview")}{pv}</div>{side_notes}'
         end = game_card_html.rindex('</div></dialog>')
         game_card_html = game_card_html[:end] + more + game_card_html[end:]

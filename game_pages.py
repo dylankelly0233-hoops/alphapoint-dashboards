@@ -36,7 +36,7 @@ NOTE = '<p class="gpnote">This game has started or is over. These are the number
 NEWS = ('<p class="gpnews">The weekly newsletter: what we tested, what we learned and what changed. <a href="newsletter.html" data-umami-event="newsletter-read">Read it</a> '
         '<a href="/login" data-umami-event="newsletter-email">Get it by email</a></p>')
 CSS = """
-.gphero .card.game .gacts { border: 0; } .gphero .lead .gfront { display: none; }
+.gphero .card.game .gacts { border: 0; } .gphero .lead .gfront > :not(.gplain) { display: none; }
 .gdetail { max-width: 860px; margin-top: 6px; } .gdetail .gteams { display: block; }
 .gprate { margin: 14px 0 2px; font: 700 18px/1.2 var(--display); }
 .gpmore { margin-top: 30px; } .gpmore ul.mq { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 380px), 1fr)); column-gap: 40px; }

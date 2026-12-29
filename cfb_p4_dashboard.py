@@ -1074,7 +1074,7 @@ def generate_html(p4, vals, sched, week, season_type, info):
         card = theme.game_card(when, venue, side(r.away, r.away_rating, r.away_value),
                                side(r.home, r.home_rating, r.home_value), proj, mkt, r.score, edge, tag_html, move,
                                gid=r.game_id, group=f'{group_of.get(r.home, "FCS")}|{group_of.get(r.away, "FCS")}',
-                               popup=True, blurb=blurb, facts=facts, total=tcard.front('cfb', r.game_id))
+                               popup=True, blurb=blurb, facts=facts, total=tcard.front('cfb', r.game_id), bowl=bowl)
         reasons = info['featured'].get(r.game_id)
         if reasons:
             hfa = _hfa(r)

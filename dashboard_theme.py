@@ -360,7 +360,7 @@ def _front_rows(facts, researched):
 
 
 def game_card(when, venue, away, home, projected, market, final='', edge='', tags='', move='', labels=('A', 'H'), gid=None,
-              group=None, popup=False, blurb='', facts='', edge_label='Edge', total=''):
+              group=None, popup=False, blurb='', facts='', edge_label='Edge', total='', bowl=False):
     """
     away / home: dict(name, logo, rating, sd, signal, color, key). key makes the name open the team page.
     projected / market / edge: already-formatted strings. tags: situational tag pills (extras.tag);
@@ -371,7 +371,7 @@ def game_card(when, venue, away, home, projected, market, final='', edge='', tag
     """
     if popup:
         return _short_card(when, venue, away, home, projected, market, final, edge, tags, move, labels, gid, group, blurb, facts,
-                           edge_label, total)
+                           edge_label, total, bowl)
     def side(t, label):
         stripe = f' style="--team:{t["color"]}"' if t.get('color') else ''
         return (f'<div class="side"{stripe}><span class="ha">{label}</span>{logo_img(t["name"], t["logo"])}'
@@ -429,7 +429,48 @@ def details_rows(h):
     return f'{note}{read}{when}{h}'
 
 
-def _short_card(when, venue, away, home, projected, market, final, edge, tags, move, labels, gid, group, blurb, facts, edge_label, total=''):
+_LINE = re.compile(r'^(.+?) (?:([−-])(\d+(?:\.\d+)?)|(\d+)%)$')
+
+
+def plain_line(ours, market, names=None, bowl=False):
+    """
+    Our line and the sportsbooks' in plain words for a new reader (Dylan, 2026-12-28 audit): 'We think Utah should be
+    favored by 3.5 points. Sportsbooks favor Miami by 1.' ours / market: the card's own texts ('Utah −3.5', 'PICK', 'Wild 55% (−123)',
+    'Not posted yet'), so the sentence can never disagree with the numbers. names: {name as written there: name to say}.
+    bowl: our number doesn't know who is missing, so the sentence says that instead of 'we think'.
+    What the news explains is the Research Assistant's line, right below it.
+    """
+    def read(t):
+        t = html.unescape(re.sub(r'<[^>]+>', '', t or '')).strip()
+        t = re.sub(r'(?:\s*\((?:[−+-]\d+|DraftKings|FanDuel|Pinnacle)\))+$', '', t).strip()      # fair price, sportsbook name
+        if t.upper() in ('PICK', 'PK'):
+            return 'even', None, None
+        m = _LINE.match(t)
+        if not m:
+            return None
+        team, kind, v = (names or {}).get(m.group(1), m.group(1)), 'pct' if m.group(4) else 'pts', float(m.group(4) or m.group(3))
+        return ('even', None, None) if v == (50 if kind == 'pct' else 0) else (kind, team, v)
+    a, b = read(ours), read(market)
+    if not a:
+        return ''
+    pts = lambda v: 'half a point' if v == .5 else f'{v:g} point{"" if v == 1 else "s"}'
+    chance = lambda x: f'{x[1]} {"an" if 80 <= x[2] < 90 else "a"} {x[2]:g}% chance to win'
+    if a == b and not bowl:
+        return 'We and the sportsbooks both ' + ('see a toss-up.' if a[0] == 'even' else f'give {chance(a)}.' if a[0] == 'pct' else f'favor {a[1]} by {pts(a[2])}.')
+    out = ('We think this game is a toss-up.' if a[0] == 'even' else f'We give {chance(a)}.' if a[0] == 'pct' else
+           f'We think {a[1]} should be favored by {pts(a[2])}.')
+    if bowl:
+        out = (f'Our ratings favor {a[1]} by {pts(a[2])}' if a[0] == 'pts' else 'Our ratings see a toss-up') + ', not counting who is missing.'
+    if not b:
+        return out + (" We don't have a sportsbook line yet." if re.search(r'not posted|updates', market or '', re.I) else '')
+    if b[0] == 'even':
+        return out + ' Sportsbooks see a toss-up.'
+    if b[1] == a[1]:
+        return out + f' Sportsbooks {"also " if a == b else ""}say {b[2]:g}{"%" if b[0] == "pct" else ""}.'
+    return out + (f' Sportsbooks give {chance(b)}.' if b[0] == 'pct' else f' Sportsbooks favor {b[1]} by {b[2]:g}.')
+
+
+def _short_card(when, venue, away, home, projected, market, final, edge, tags, move, labels, gid, group, blurb, facts, edge_label, total='', bowl=False):
     """The popup=True card (see game_card). The footer's labels and order are read by the page script and site_check.py."""
     city = lambda t: t['name'][:-len(t['short'])] if t.get('short') and t['name'] != t['short'] and t['name'].endswith(' ' + t['short']) else ''
     cut = lambda t, s: (s or '').replace(esc(t['name']), f'<i class="fcity">{esc(city(t))}</i>{esc(t["short"])}') if city(t) else s
@@ -467,6 +508,14 @@ def _short_card(when, venue, away, home, projected, market, final, edge, tags, m
     gattr = f' data-gid="{esc(str(gid))}"' if gid is not None else ''      # Best spots links open this card
     gattr += f' data-group="{esc(group)}"' if group else ''                    # conference filter ('P4 SEC|G5 Sun Belt')
     tags_html = f'<div class="gtags">{tags}</div>' if tags else ''
+    say = {}
+    for t in (away, home):       # a pro team is 'the Lions', a school is 'Utah'
+        nick = t.get('short') if t.get('short') and t['short'] != t['name'] else ''
+        say[t['name']] = f'the {nick}' if nick else t['name']
+        if nick:
+            say[nick] = f'the {nick}'
+    plain = '' if final else plain_line(projected, market, say, bowl)
+    plain = f'<div class="gplain">{esc(plain)}</div>' if plain else ''
     has_gap = bool(edge) and edge != '—' and not edge.startswith('—')
     final_html = f'<div class="gfin"><span class="k">Final</span><b>{esc(final)}</b></div>' if final else ''
     return (f'<article class="card game gx{" final" if final else ""}"{gattr}><header><span>{esc(when)}</span><span>{esc(venue_front)}</span></header>'
@@ -474,12 +523,12 @@ def _short_card(when, venue, away, home, projected, market, final, edge, tags, m
             f'<footer><div class="gours">{k("Our line")}<b>{both(projected)}</b></div><div class="gmkt">{k("Market")}<span>{both(market)}</span></div>'
             f'<div class="ggap{"" if has_gap else " none"}{" pro" if edge_label == "Gap" else ""}"><span class="k">Gap{tip(edge_label)}</span>'
             f'{ab(edge) or "—"}</div>{final_html}</footer>{"" if final else total}'
-            f'<div class="gfront">{"".join(front)}{"" if final else _front_rows(facts, researched)}</div>'
+            f'<div class="gfront">{plain}{"".join(front)}{"" if final else _front_rows(facts, researched)}</div>'
             '<div class="gacts"><button type="button" class="gpop" onclick="apDetails(this.closest(\'.card\').querySelector(\'dialog.gmodal\'))">Full details</button></div>'
             f'<dialog class="tmodal gmodal" aria-label="{title}" onclick="if (event.target === this) this.close()">'
             '<button type="button" class="tclose" aria-label="Close" onclick="this.closest(\'dialog\').close()">×</button>'
             f'<div class="tbody"><div class="gmhead">{title}<span>{esc(when)}{f" · Final {esc(final)}" if final else ""}</span></div>'
-            f'{details_numbers(cut(home, cut(away, projected)), cut(home, cut(away, market)), edge, "" if final else total)}'
+            f'{details_numbers(cut(home, cut(away, projected)), cut(home, cut(away, market)), edge, "" if final else total)}{plain}'
             f'<div class="gteams">{full(away, labels[0])}{full(home, labels[1])}</div>{details_rows(later + extra + (move or ""))}</div></dialog></article>')
 
 
@@ -1293,6 +1342,7 @@ details.method { border-width: 1px 0 0; border-radius: 0; background: none; } de
 .card.game.gx .ggap .edge.strong { margin: 0 0 0 -6px; padding: 2px 6px; border-radius: 0; background: var(--hot); color: var(--hot-ink); }
 .listed .gfront { padding: 0; } .listed .card.game .gfront > div, .listed .card.game .gfront > .gra, .listed .card.game .gfront > .gsoon, .listed .gfront .members { margin: 0 !important; padding: 0 !important; border: 0 !important; background: none; font-size: 15px !important; line-height: 1.4; }
 .listed .card.game .gfront > .gwhy, .listed .card.game .gfront > .gwhen { margin-top: 3px !important; font-size: 14px !important; color: var(--muted); } .gfront > .gwhy b { font-weight: 600; }
+.gplain { color: var(--ink); } .listed .card.game .gfront > .gplain { margin-bottom: 5px !important; } .lead .card.game .gfront > .gplain { margin: 0 0 8px !important; font: 600 16px/1.45 var(--body) !important; text-wrap: pretty; } dialog.gmodal .gplain { padding: 10px 0; border-bottom: 1px solid var(--line); font: 500 15px/1.45 var(--body); }
 .card.game .gfront .grh { display: inline; margin: 0 5px 0 0; font: 700 15px/1.4 var(--body); color: var(--ink); }
 .listed .gsoon .grh, .lead .gsoon .grh { display: none !important; } .listed .gsoon b { font-weight: 500; }
 .listed .gacts { padding: 0; } .card.game .gacts .gpop, .card.game .gacts .gshare { height: auto; min-height: 0; padding: 4px 0; border: 0; border-radius: 0; background: none; font: 600 15px/1.2 var(--body); color: var(--accent); }
@@ -1370,6 +1420,7 @@ div[aria-label=Account] nav > span:first-child:has(+ span) { display: none; }
   nav.tabs button { padding: 10px 0; } .strip a { width: 176px; padding-inline: 12px; } body:has(.pagehead:not(.home)) .strip { display: none; }
   .homehead { padding-top: 0; } .homehead h2 { font-size: 26px; } .hometop { gap: 6px; } .lead .gx > .side, .lead .gx > .side ~ .side { height: 58px; padding: 0 16px !important; } .lead .gx .gname { font-size: 26px; } .lead .fx { margin-inline: 0; }
   .lead .favbtn, .lead .gfront > .gwhy, .lead .gfront > .gwhen { display: none; }      /* both are in Full details and on the sport page */
+  .lead .card.game .gfront > .gplain { margin: 0 0 6px !important; font-size: 14px !important; }
   .lead .gfront { padding-top: 9px; } .lead .card.game .gfront > .gra, .lead .card.game .gfront > .gsoon { font: 400 14px/1.45 var(--body) !important; } .lead .card.game .gfront > .gra .lmore { display: none; } .lead .card.game .gfront .grh { display: inline; margin: 0 5px 0 0; font: 700 14px/1.45 var(--body); }   /* phones: small, first sentences only; Full details has the rest (Dylan, 2026-12-21) */
   .lead .card.game.gx > footer { grid-column: 1 / 3; margin: 10px 0 0; padding: 9px 0 0; border-top-color: var(--line); border-bottom: 0; } .lead .gx > .gtot { display: none; }      /* the total is in Full details */
   .lead .card.game.gx footer > div > b, .lead .card.game.gx footer > div > span:not(.k), .lead .fnm::before, .lead .card.game.gx .ggap .edge { font-size: 21px; }
