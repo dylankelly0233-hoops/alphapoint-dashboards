@@ -1,6 +1,6 @@
 {
  "sport": "cbb",
- "generated": "2026-12-28T20:40:00-05:00",
+ "generated": "2026-12-28T22:30:00-05:00",
  "teams": {
   "Dayton": {
    "checked": "2026-12-26T02:22:32-05:00",
@@ -42,13 +42,13 @@
     {
      "direction": "too_high",
      "since": "2026-12-17",
-     "text": "Top scorer Jake West, out with a knee bone bruise, sat out the Mercyhurst game; his status for Sunday is unclear.",
-     "source": "The Ticket",
-     "url": "https://www.theticket.com/2026/12/19/oklahoma-state-intent-on-staying-focused-against-northwestern/",
-     "date": "2026-12-19"
+     "text": "Northwestern guard Jake West, the team's leading scorer (18.0 points a game), has missed the last two games with a knee bone bruise. His status for Chicago State has not been announced.",
+     "source": "Northwestern Athletics",
+     "url": "https://nusports.com/news/2026/12/28/wildcats-set-for-non-conference-finale-versus-chicago-state",
+     "date": "2026-12-28"
     }
    ],
-   "checked": "2026-12-20T11:42:04-05:00"
+   "checked": "2026-12-28T22:30:00-05:00"
   },
   "North Carolina": {
    "checked": "2026-12-19T13:22:49-05:00",
@@ -812,7 +812,7 @@
    ]
   },
   "Boise State": {
-   "checked": "2026-12-23T14:04:09-05:00",
+   "checked": "2026-12-28T22:30:00-05:00",
    "watch": []
   },
   "Eastern Washington": {
@@ -1536,6 +1536,10 @@
      "date": "2026-12-28"
     }
    ]
+  },
+  "Chicago State": {
+   "checked": "2026-12-28T22:30:00-05:00",
+   "watch": []
   }
  },
  "games": {
@@ -5286,6 +5290,46 @@
     "UIC": "Nothing found: no injury or lineup news for UIC since its 71-49 win at Missouri State, so the change in our gap looks like a rating shift, not news."
    },
    "checked": "2026-12-28T17:36:00-05:00"
+  },
+  "401919743": {
+   "checked": "2026-12-28T22:30:00-05:00",
+   "verdict": "partly",
+   "basis": "unclear",
+   "why": "Northwestern's leading scorer Jake West has missed two games with a knee injury, and his status is unannounced. Part of the difference is still unexplained.",
+   "story": "Northwestern guard Jake West, its leading scorer at 18 points a game, has missed the last two games with a knee bone bruise, and the school's preview does not say if he plays Tuesday. The Wildcats have lost three straight and are 0-2 in the Big Ten, and the market has rated them lower than our line for most of that stretch. Chicago State lost 71-48 at Missouri on December 22 and has played only road games lately.",
+   "numbers": {
+    "injury_pts": {
+     "Northwestern": 3.2
+    },
+    "gap_left": 2.2
+   },
+   "sources": [
+    {
+     "source": "Northwestern Athletics",
+     "url": "https://nusports.com/news/2026/12/28/wildcats-set-for-non-conference-finale-versus-chicago-state",
+     "date": "2026-12-28"
+    }
+   ],
+   "reasons": [
+    {
+     "text": "Northwestern guard Jake West (18.0 points a game) missed the Mercyhurst and Oklahoma State games with a knee injury; his status for Tuesday is not announced.",
+     "source": "Northwestern Athletics",
+     "url": "https://nusports.com/news/2026/12/28/wildcats-set-for-non-conference-finale-versus-chicago-state",
+     "date": "2026-12-28"
+    }
+   ],
+   "swings": {}
+  },
+  "401925019": {
+   "checked": "2026-12-28T22:30:00-05:00",
+   "story": "No news found that changes either team's picture. Boise State has lost its last two home games, to Santa Clara and New Mexico.",
+   "basis": "reported",
+   "swings": {
+    "Boise State": "Boise State lost 75-83 to Santa Clara and 61-73 to New Mexico at home, and the market now rates it lower than it did for its last game; we found no injury or coaching news behind it."
+   },
+   "total": {
+    "why": "Our total is built from past scoring and the market's is higher. Both teams score well above average and play fast (Boise State about 74 possessions a game, Lamar about 76); we found no news on either side that explains the difference."
+   }
   }
  }
 }
