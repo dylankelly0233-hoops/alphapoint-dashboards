@@ -1,6 +1,6 @@
 {
  "sport": "cbb",
- "generated": "2026-12-29T10:22:34-05:00",
+ "generated": "2026-12-29T11:46:00-05:00",
  "teams": {
   "Dayton": {
    "checked": "2026-12-29T04:20:03-05:00",
@@ -105,17 +105,17 @@
    "watch": []
   },
   "Michigan": {
+   "checked": "2026-12-29T11:46:00-05:00",
    "watch": [
     {
      "direction": "too_high",
-     "since": "2026-12-05",
-     "text": "Starting center Moustapha Thiam (ankle, hurt Dec. 5 against Louisville) missed the 83-73 loss at Rutgers on Dec. 9. He is questionable for Northwestern.",
-     "source": "SI",
-     "url": "https://www.si.com/college/michigan/basketball/how-to-watch-michigan-basketball-vs-northwestern-tv-channel-storylines-prediction-2026",
-     "date": "2026-12-12"
+     "since": "2026-12-21",
+     "text": "Michigan freshman Joseph Hartman is out for the season (shoulder surgery). Center Moustapha Thiam (ankle) has missed three straight games and is expected back soon; J.P. Estrella (thumb) is expected to play against Toledo.",
+     "source": "Yahoo Sports",
+     "url": "https://sports.yahoo.com/mens-college-basketball/articles/michigan-basketball-injury-updates-j-170000429.html",
+     "date": "2026-12-22"
     }
-   ],
-   "checked": "2026-12-12T15:19:56-05:00"
+   ]
   },
   "Creighton": {
    "watch": [
@@ -159,7 +159,7 @@
    "checked": "2026-12-01T18:30:00-05:00"
   },
   "Louisville": {
-   "checked": "2026-12-29T09:40:00-05:00",
+   "checked": "2026-12-29T11:46:00-05:00",
    "watch": [
     {
      "direction": "too_high",
@@ -874,7 +874,7 @@
    "checked": "2026-12-28T16:46:37-05:00"
   },
   "Syracuse": {
-   "checked": "2026-12-29T00:30:00-05:00",
+   "checked": "2026-12-29T11:46:00-05:00",
    "watch": [
     {
      "direction": "too_low",
@@ -904,15 +904,15 @@
    ]
   },
   "Florida State": {
-   "checked": "2026-12-29T00:30:00-05:00",
+   "checked": "2026-12-29T11:46:00-05:00",
    "watch": [
     {
      "direction": "too_high",
-     "since": "2026-11-24",
-     "text": "Florida State forward Shon Abaev is out for the season (ankle), so the Seminoles are weaker than their season results. Guard Anthony Robinson II is back from his shoulder injury.",
-     "source": "Yahoo Sports",
-     "url": "https://sports.yahoo.com/mens-college-basketball/articles/fsu-mens-basketball-injury-shon-180146803.html",
-     "date": "2026-12-20"
+     "since": "2026-12-28",
+     "text": "Florida State's leading scorer Sebastian Rancik (ankle) is doubtful against Syracuse, and guard Anthony Robinson II is a game-time decision. Forward Shon Abaev is out for the season (ankle).",
+     "source": "On3",
+     "url": "https://www.on3.com/teams/florida-state-seminoles/news/leading-scorer-sebastian-rancik-listed-as-doubtful-for-fsu-game-vs-syracuse/",
+     "date": "2026-12-29"
     }
    ]
   },
@@ -5239,12 +5239,23 @@
    }
   },
   "401918093": {
-   "checked": "2026-12-29T00:30:00-05:00",
-   "story": "Syracuse is missing Gavin Doty (knee surgery, back in February) and was without three other rotation players for its last win; Aiden Tobiason, Sadiq White Jr. and Francis Folefac could return by month's end. Florida State loses forward Shon Abaev for the season but has guard Anthony Robinson II back.",
-   "basis": "reported",
+   "checked": "2026-12-29T11:46:00-05:00",
+   "story": "Florida State's leading scorer, Sebastian Rancik (ankle, 21.6 points a game), is doubtful on the first ACC availability report, and guard Anthony Robinson II is a game-time decision. That hurts the Seminoles, who are already without forward Shon Abaev for the season. Syracuse is missing guard Gavin Doty (knee surgery, back around February), and Sadiq White Jr. and Aiden Tobiason are questionable.",
+   "basis": "official",
    "swings": {
     "Syracuse": "Our line and the market now agree on the Orange; we had been about 5 points higher before. The market moved toward Syracuse after opening with Florida State favored, and Sadiq White Jr. and Aiden Tobiason are questionable."
-   }
+   },
+   "update": {
+    "text": "Sebastian Rancik is listed doubtful for Florida State on the ACC availability report.",
+    "at": "2026-12-29T11:46:00-05:00"
+   },
+   "sources": [
+    {
+     "source": "On3",
+     "url": "https://www.on3.com/teams/florida-state-seminoles/news/leading-scorer-sebastian-rancik-listed-as-doubtful-for-fsu-game-vs-syracuse/",
+     "date": "2026-12-29"
+    }
+   ]
   },
   "401909770": {
    "checked": "2026-12-28T18:20:58-05:00",

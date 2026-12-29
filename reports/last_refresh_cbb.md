@@ -1,7 +1,5 @@
-Date: 2026-12-28 11:59
+Date: 2026-12-29 11:48
 Status: pushed
-Week 20261228; inputs built 2026-12-28 11:26 ET. Injury Wire: 5 movers (new: USC Rice/Arenas out, Florida Fland out; Oklahoma State, Kansas, Syracuse kept).
-Research Assistant: re-check of the 11:25 AM run (notes under 90 min old); 0 flagged gap games, no changes needed; note_check ALL CLEAR.
-Skipped as bench-level: Iowa McKeever surgery, Michigan Hartman (season-ending). Wire was a full run, notes a re-check.
-
-Late check 2026-12-28 16:46 ET: re-checked tonight's 3 games (Campbell-Mississippi State, Washington State-LSU, Cornell-Washington); no new news found, wire unchanged (5 items). Inputs built 16:19 ET. Research Assistant: 0 gap games tonight; stamps refreshed.
+Week 20261229; inputs built 11:20 ET. Injury Wire: 7 items; movers Florida State (Rancik doubtful), Louisville (Trimble game-time).
+Research Assistant: re-check of the 10:22 run; updated Syracuse @ Florida State, Michigan watch; Louisville re-confirmed. Other gap_flag games untouched.
+Warning: Kansas (Stokes) and USC status for today not confirmed by search.

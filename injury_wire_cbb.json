@@ -1,17 +1,27 @@
 {
  "sport": "cbb",
- "week": 20261228,
- "generated": "2026-12-28T11:58:00-05:00",
+ "week": 20261229,
+ "generated": "2026-12-29T11:45:00-05:00",
  "movers": [
   {
-   "team": "Oklahoma State",
+   "team": "Florida State",
    "tag": "KEY",
-   "player": "Jordan Burks",
-   "status": "out",
-   "text": "Oklahoma State forward Jordan Burks had knee scope surgery and is out an expected 3-6 weeks, coach Steve Lutz said. Freshman Latrell Allmond has started in his place the last two games.",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/mens-college-basketball/articles/oklahoma-states-jordan-burks-undergoes-170038628.html",
-   "date": "2026-12-22"
+   "player": "Sebastian Rancik",
+   "status": "doubtful",
+   "text": "Florida State's leading scorer Sebastian Rancik (ankle, 21.6 points a game) is listed doubtful for Tuesday's ACC opener against Syracuse on the first ACC availability report. Guard Anthony Robinson II is a game-time decision.",
+   "source": "On3",
+   "url": "https://www.on3.com/teams/florida-state-seminoles/news/leading-scorer-sebastian-rancik-listed-as-doubtful-for-fsu-game-vs-syracuse/",
+   "date": "2026-12-29"
+  },
+  {
+   "team": "Louisville",
+   "tag": "RETURNING",
+   "player": "Seth Trimble",
+   "status": "questionable",
+   "text": "Louisville guard Seth Trimble (right ankle) has missed games since Dec. 5; coach Pat Kelsey calls him a game-time decision for Wednesday's ACC opener at Virginia Tech. Availability report is due 6 p.m. Dec. 30.",
+   "source": "Louisville Courier Journal (Yahoo Sports)",
+   "url": "https://sports.yahoo.com/mens-college-basketball/articles/seth-trimble-play-louisville-basketball-132114403.html",
+   "date": "2026-12-29"
   },
   {
    "team": "Kansas",
@@ -21,16 +31,6 @@
    "text": "Kansas forward Tyran Stokes (knee bone bruise) missed his third game against Indiana State on Dec. 22. Coach Bill Self said the plan is to play him in the next game, Dec. 29.",
    "source": "WIBW",
    "url": "https://www.wibw.com/2026/12/22/ku-hold-tyran-stokes-out-against-indiana-state-due-knee-soreness/",
-   "date": "2026-12-22"
-  },
-  {
-   "team": "Syracuse",
-   "tag": "KEY",
-   "player": "Gavin Doty",
-   "status": "out",
-   "text": "Syracuse guard Gavin Doty (27 minutes a game) is having knee surgery for a patellar tendon problem and is out indefinitely; reports point to a return around February.",
-   "source": "Yardbarker",
-   "url": "https://www.yardbarker.com/college_basketball/articles/syracuse_g_gavin_doty_knee_to_undergo_surgery/s1_17048_44685221",
    "date": "2026-12-22"
   },
   {
@@ -113,6 +113,42 @@
     "source": "Yardbarker",
     "url": "https://www.yardbarker.com/college_basketball/articles/gators_boogie_fland_injury_news_forces_florida_to_make_key_adjustment/s1_17812_44766007",
     "date": "2026-12-27"
+   }
+  ],
+  "Florida State": [
+   {
+    "team": "Florida State",
+    "tag": "KEY",
+    "player": "Sebastian Rancik",
+    "status": "doubtful",
+    "text": "Florida State's leading scorer Sebastian Rancik (ankle, 21.6 points a game) is listed doubtful for Tuesday's ACC opener against Syracuse on the first ACC availability report. Guard Anthony Robinson II is a game-time decision.",
+    "source": "On3",
+    "url": "https://www.on3.com/teams/florida-state-seminoles/news/leading-scorer-sebastian-rancik-listed-as-doubtful-for-fsu-game-vs-syracuse/",
+    "date": "2026-12-29"
+   }
+  ],
+  "Louisville": [
+   {
+    "team": "Louisville",
+    "tag": "RETURNING",
+    "player": "Seth Trimble",
+    "status": "questionable",
+    "text": "Louisville guard Seth Trimble (right ankle) has missed games since Dec. 5; coach Pat Kelsey calls him a game-time decision for Wednesday's ACC opener at Virginia Tech. Availability report is due 6 p.m. Dec. 30.",
+    "source": "Louisville Courier Journal (Yahoo Sports)",
+    "url": "https://sports.yahoo.com/mens-college-basketball/articles/seth-trimble-play-louisville-basketball-132114403.html",
+    "date": "2026-12-29"
+   }
+  ],
+  "Michigan": [
+   {
+    "team": "Michigan",
+    "tag": "KEY",
+    "player": "Moustapha Thiam",
+    "status": "questionable",
+    "text": "Michigan center Moustapha Thiam (ankle) missed his third straight game and is expected back soon; J.P. Estrella (thumb) is expected ready for Toledo. Freshman Joseph Hartman is out for the season (shoulder).",
+    "source": "Yahoo Sports",
+    "url": "https://sports.yahoo.com/mens-college-basketball/articles/michigan-basketball-injury-updates-j-170000429.html",
+    "date": "2026-12-22"
    }
   ]
  }
