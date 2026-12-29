@@ -97,9 +97,9 @@ for (const p of ['/nfl.html', '/nfl_teams.json', '/nfl_mu.html']) {
 }
 for (const [p, to] of [['/nfl', '/nfl.html'], ['/NFL/', '/nfl.html'], ['/cbb?x=1', '/cbb.html?x=1'], ['/featured', '/featured.html'], ['/links', '/links.html']]) {
   const r = await call(p, live);
-  check(`short address ${p}`, r.status === 302 && r.headers.get('location') === to);
+  check(`short address ${p}`, r.status === 301 && r.headers.get('location') === to);
 }
-check('short addresses: only the listed pages', (await call('/top-plays', live)).status === 404 && (await call('/nope', live)).status === 401 && (await call('//nfl', live)).status !== 302);
+check('short addresses: only the listed pages', (await call('/top-plays', live)).status === 404 && (await call('/nope', live)).status === 401 && ![301, 302].includes((await call('//nfl', live)).status));
 check('sign-up page mentions the newsletter', (await text('/login', live)).includes('email newsletter'));
 check('account: locked parts say join free', (await text('/nfl.html', live)).includes('.mo-paid{display:none}'));
 check('account mode without Whop: still locked', (await call('/nfl.html', env('account'))).status === 401);

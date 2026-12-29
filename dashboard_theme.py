@@ -90,6 +90,12 @@ def possessive(name):
     return name + ("'" if name.endswith('s') else "'s")
 
 
+# Plain links to the pages people search for, at the foot of every page (2026-12-28): search engines find a page by its links
+FLINKS = ('<p class="rlinks">Power ratings: ' + ' · '.join(f'<a href="{x}-power-ratings.html">{n}</a>' for x, n in (
+    ('nfl', 'NFL'), ('cfb', 'College football'), ('cbb', 'College basketball'), ('nba', 'NBA'), ('nhl', 'NHL')))
+    + '<br><a href="how-to-read-betting-lines.html">How to read a betting line</a></p>')
+
+
 def esc(s):
     return html.escape(str(s))
 
@@ -1481,6 +1487,8 @@ dialog.gmodal .gwhen { padding: 0 0 12px; margin: 0 !important; font-size: 13.5p
 @media (min-width: 900px) { .wirecard .wlist { column-count: 2; column-gap: 36px; } .wirecard .wi { break-inside: avoid; } .wirecard .wi:first-child { border-top: 1px solid transparent; } }
 
 /* Strategies and Best spots: rows like the games */
+@media (max-width: 560px) { .pagehead h1.title { white-space: normal; } }
+.foot .rlinks { margin: 0 0 10px; font-size: 14px; line-height: 2; } .foot .rlinks a { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
 .page .stratfold { border-bottom: 1px solid var(--line); } .page .stratfold > summary { display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 12px; padding: 13px 26px 13px 0; position: relative; cursor: pointer; list-style: none; scroll-margin-top: 60px; }
 .page .stratfold > summary::-webkit-details-marker { display: none; } .page .stratfold > summary h3 { margin: 0; font: 700 18px/1.25 var(--display); } .page .stratfold > summary span { font-size: 14px; color: var(--muted); }
 .page .stratfold > summary::after { content: '+'; position: absolute; right: 4px; top: 11px; font: 600 20px/1.2 var(--body); color: var(--accent); } .page .stratfold[open] > summary::after { content: '\\2212'; }
@@ -2257,7 +2265,7 @@ def render_page(*, title, league, headline, meta_items, tabs, footer, extra='', 
   <div class="meta">{meta}</div>
 </div></div>
 <main><div class="wrap">{pages}</div></main>
-<footer class="foot"><div class="wrap">{FOLLOW}<div class="fline">{footer}</div><p class="legal">{LEGAL}</p></div></footer>
+<footer class="foot"><div class="wrap">{FOLLOW}{FLINKS}<div class="fline">{footer}</div><p class="legal">{LEGAL}</p></div></footer>
 {extra}
 <script>{JS}</script>"""
 

@@ -27,7 +27,7 @@ import game_art
 HERE = os.path.dirname(os.path.abspath(__file__))
 SPORTS = ('nfl', 'cfb', 'cbb', 'nba', 'nhl')
 KEEP_DAYS = {'nfl': 30, 'cfb': 30, 'cbb': 2, 'nba': 7, 'nhl': 7}       # college basketball plays up to 150 games a day
-KIND = {'nba': ('Line & Injuries', 'our line'), 'nhl': ('Win Odds & Goalies', 'our win chances')}      # search title, description
+KIND = {'nba': ('Odds, Spread & Injuries', 'our line'), 'nhl': ('Win Odds & Goalies', 'our win chances')}      # search title, description
 SITE = 'https://alphapointsports.com/'
 LEAGUE = {'cfb': 'College football', 'cbb': 'College basketball'}
 ROUNDS = {19: 'Wild Card', 20: 'Divisional Round', 21: 'Conference Championship', 22: 'Super Bowl'}

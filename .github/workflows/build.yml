@@ -232,4 +232,6 @@ jobs:
           # private Top Plays page, added after the free copy so it can never be in it; worker.js serves it only to
           # the testers named in TOP_PLAYS_VIEWERS
           python3 ../top_plays.py --page public/top-plays.html || echo "No Top Plays page this time"
+          curl -s -m 20 https://alphapointsports.com/sitemap.xml -o /tmp/old_sitemap.xml || true
           npx --yes wrangler@4.171.0 deploy
+          sleep 20; python3 indexnow.py public/sitemap.xml /tmp/old_sitemap.xml || echo "IndexNow did not answer this time"

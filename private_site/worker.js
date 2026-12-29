@@ -153,8 +153,12 @@ export default {
     if (env.CANONICAL_HOST && url.hostname !== env.CANONICAL_HOST) {
       return new Response(null, { status: 301, headers: { Location: `https://${env.CANONICAL_HOST}${url.pathname}${url.search}` } });
     }
+    // http:// answered with a second copy of every page until 2026-12-28: send it to https, for safety and so searches see one site
+    if (env.CANONICAL_HOST && url.protocol === 'http:') {
+      return new Response(null, { status: 301, headers: { Location: `https://${env.CANONICAL_HOST}${url.pathname}${url.search}` } });
+    }
     const short = SHORT.exec(url.pathname);
-    if (short) return new Response(null, { status: 302, headers: { ...HEADERS, Location: `/${short[1].toLowerCase()}.html${url.search}` } });
+    if (short) return new Response(null, { status: 301, headers: { ...HEADERS, Location: `/${short[1].toLowerCase()}.html${url.search}` } });
     if (url.pathname === '/logout') return go('/', setCookie('', 0));
     if (url.pathname === '/login' && request.method === 'POST') {
       const form = await request.formData().catch(() => new FormData());

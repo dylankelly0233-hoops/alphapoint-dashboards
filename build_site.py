@@ -264,6 +264,13 @@ GUIDE_STEPS = [
 ]
 
 
+def basics(lead):
+    """The New to betting? section: on How to use, and on its own page for searches."""
+    return (f'<section class="basics" id="basics"><h2>New to betting?</h2><p>{lead}</p><dl>'
+            + ''.join(f'<div><dt>{theme.esc(t)}{f"<span>{theme.esc(ex_)}</span>" if ex_ else ""}</dt><dd>{theme.esc(d)}</dd></div>' for t, ex_, d in BASICS)
+            + '</dl><p>Most people who bet lose money over time. Never bet more than you can afford to lose.</p></section>')
+
+
 def guide():
     """The "How to use" tab: a step-by-step research routine next to an annotated example game card."""
     import extras as ex
@@ -284,9 +291,7 @@ def guide():
             "<p><b>Luck:</b> Buffalo is tagged Unlucky, with fewer wins than its play supports.</p>"
             "<p><b>Verdict:</b> mixed. A real lean, but the line move and the wind are open questions to run down first.</p>")
     return ('<div class="guide">'
-            '<section class="basics" id="basics"><h2>New to betting?</h2><p>The eight things you need to read any game on this site.</p><dl>'
-            + ''.join(f'<div><dt>{theme.esc(t)}{f"<span>{theme.esc(ex_)}</span>" if ex_ else ""}</dt><dd>{theme.esc(d)}</dd></div>' for t, ex_, d in BASICS)
-            + '</dl><p>Most people who bet lose money over time. Never bet more than you can afford to lose.</p></section>'
+            + basics('The eight things you need to read any game on this site.') +
             '<section class="card guide-intro"><h2>How to use AlphaPoint</h2>'
             '<p>A research routine for any game, about five minutes. Tap any <b>?</b> on the dashboards for a quick '
             'definition. On any sport page, <b>How to read a game</b> next to the tabs replays a 30-second walkthrough of one real game.</p></section>'
@@ -1348,21 +1353,84 @@ REAL_PAGES = {'strategies': 'Strategies', 'newsletter': 'Newsletter'}      # the
 STUBS = [f'{x}.html' for x in SECTION_PAGES if x not in REAL_PAGES]
 
 
-def section_page(page, title, summary, body):
+def section_page(page, title, summary, body, name=None, css=''):
     """A real page (strategies.html, newsletter.html, one newsletter issue): readable at its own address, with its own title."""
     if page in DESCRIPTIONS and page not in ISSUE_PAGES or page == '404.html':
         raise ValueError(f'newsletter Link: {page} is already a page')
     DESCRIPTIONS[page] = summary
     if page not in ISSUE_PAGES:
         ISSUE_PAGES.append(page)
-    name = REAL_PAGES.get(page[:-5], 'Newsletter')
+    name = name or REAL_PAGES.get(page[:-5], 'Newsletter')
     out = theme.render_page(title=title, league=name, headline=name, meta_items=[], tabs=[('read', name, body)],
                             footer='AlphaPoint Sports \u00b7 Not financial or gambling advice')
-    out = out.replace('</style>', LANDING_CSS + '.pagehead .wrap { padding-bottom: 12px; }</style>', 1)
+    out = out.replace('</style>', LANDING_CSS + css + '.pagehead .wrap { padding-bottom: 12px; }</style>', 1)
     with open(os.path.join(SITE, page), 'w', encoding='utf-8') as f:
         f.write('<!DOCTYPE html>\n<html lang="en">\n<head>\n<meta charset="utf-8">\n'
                 '<meta name="viewport" content="width=device-width, initial-scale=1">\n'
                 f'</head>\n<body>\n{out}\n</body>\n</html>')
+
+
+# Pages for what people type into a search box (Dylan, 2026-12-28): the ratings and the betting basics sat behind tabs, so no
+# search could land on them. Same numbers as the league page, read from it after it is built.
+RATING_PAGES = {'nfl': ('NFL', 'NFL'), 'cfb': ('College Football', 'college football'), 'cbb': ('College Basketball', 'college basketball'),
+                'nba': ('NBA', 'NBA'), 'nhl': ('NHL', 'NHL')}
+SEARCH_CSS = """
+.ratepage { max-width: 860px; } .ratepage p { font-size: 16px; line-height: 1.55; max-width: 72ch; } .ratepage a { color: var(--accent); }
+.ratepage table { width: 100%; border-collapse: collapse; font-size: 15px; } .ratepage th { padding: 8px 6px; font: 600 13px/1.2 var(--body); color: var(--muted); text-align: right; border-bottom: 3px solid var(--rule); }
+.ratepage td { padding: 9px 6px; text-align: right; border-bottom: 1px solid var(--line); font-variant-numeric: tabular-nums; } .ratepage .tl { text-align: left; } .ratepage td b { font-weight: 700; }
+.ratepage .cdiv { color: var(--muted); } .ratepage h2 { margin: 26px 0 8px; font: 700 22px/1.15 var(--display); } @media (max-width: 560px) { .ratepage .cdiv { display: none; } }
+"""
+
+
+def rating_page(sport):
+    """<sport>-power-ratings.html: every team, best first, from the league page's Power Ratings table."""
+    big, small = RATING_PAGES[sport]
+    with open(os.path.join(SITE, f'{sport}.html'), encoding='utf-8') as f:
+        t = re.search(r'id="power-table".*?</table>', f.read(), re.S)
+    txt = lambda pat, r: html_lib.unescape(re.sub(r'<[^>]+>', '', (re.search(pat, r, re.S) or [None, ''])[1])).strip()
+    teams = []
+    for r in re.findall(r'<tr data-group.*?</tr>', t.group(0), re.S) if t else []:
+        teams.append((txt(r'class="tlink"[^>]*>(.*?)</button>', r), txt(r'class="sub">(.*?)</span>', r),
+                      txt(r'<td class="muted">(\d+-\d+(?:-\d+)?)</td>', r), txt(r'class="chip[^"]*">(.*?)</span>', r)))
+    teams = [x for x in teams if x[0] and x[3]]
+    if len(teams) < 25:
+        raise ValueError(f'only {len(teams)} teams')
+    now = datetime.now()
+    day = f'{now:%B} {now.day}, {now.year}'
+    unit = 'goals' if sport == 'nhl' else 'points'
+    rows = ''.join(f'<tr><td class="tl">{i}</td><td class="tl"><b>{theme.esc(n)}</b></td><td class="tl cdiv">{theme.esc(c)}</td><td>{theme.esc(w)}</td><td><b>{theme.esc(v)}</b></td></tr>'
+                   for i, (n, c, w, v) in enumerate(teams, 1))
+    others = ' \u00b7 '.join(f'<a href="{x}-power-ratings.html">{b}</a>' for x, (b, _) in RATING_PAGES.items() if x != sport and f'{x}.html' in ACTIVE)
+    body = (f'<div class="ratepage"><p>All {len(teams)} teams, best first, updated {day}. A rating is how many {unit} better or worse than an average team we think a team is. '
+            f'The difference between two teams, plus home {"court" if sport in ("nba", "cbb") else "ice" if sport == "nhl" else "field"}, is where our line for a game starts.</p>'
+            f'<p><a href="{sport}.html">See our line next to the market for every {small} game</a></p>'
+            f'<table><thead><tr><th class="tl" scope="col">#</th><th class="tl" scope="col">Team</th><th class="tl cdiv" scope="col">{"Division" if sport in ("nfl", "nba", "nhl") else "Conference"}</th>'
+            f'<th scope="col">Record</th><th scope="col">Rating</th></tr></thead><tbody>{rows}</tbody></table>'
+            f'<h2>More ratings</h2><p>{others}</p><p>New to this? <a href="how-to-read-betting-lines.html">How to read a betting line</a></p></div>')
+    section_page(f'{sport}-power-ratings.html', f'{big} Power Ratings: All {len(teams)} Teams Ranked | AlphaPoint Sports',
+                 f'{small[0].upper() + small[1:]} power ratings for all {len(teams)} teams, updated {day}. Our top five: {", ".join(x[0] for x in teams[:5])}.',
+                 body, name=f'{small[0].upper() + small[1:]} power ratings', css=SEARCH_CSS)
+
+
+def basics_page():
+    """how-to-read-betting-lines.html: the New to betting? section at an address of its own."""
+    body = ('<div class="guide">' + basics('The eight things you need to read a betting line, with an example for each.')
+            + '<div class="ratepage"><h2>See it on a real game</h2><p>Every game on this site shows our line, the market and the gap between them: '
+            + ' \u00b7 '.join(f'<a href="{x}.html">{b}</a>' for x, (b, _) in RATING_PAGES.items() if f'{x}.html' in ACTIVE)
+            + '</p><p><a href="index.html#guide">How to research a game in about five minutes</a></p></div></div>')
+    section_page('how-to-read-betting-lines.html', 'How to Read Betting Lines: Spread, Total & \u2212110 Explained | AlphaPoint Sports',
+                 'What \u22123.5, over/under 47.5 and \u2212110 mean, in plain words with an example for each. For anyone new to betting lines.',
+                 body, name='How to read a betting line', css=SEARCH_CSS)
+
+
+def search_pages():
+    for sport in RATING_PAGES:
+        if f'{sport}.html' in ACTIVE:
+            try:
+                rating_page(sport)
+            except Exception as e:                  # never block publishing
+                print(f'  ! {sport} ratings page: {type(e).__name__}: {e}')
+    basics_page()
 
 
 def issue_page(link, title, summary, tab=None, body=''):
@@ -1538,8 +1606,10 @@ def build_game_pages():
                 f.write(out)
             GAME_PAGES[page] = gp.picture_name(g, colors, page)
             jobs.append((g, colors, GAME_PAGES[page]))
-            (a, h), (kind, ours) = g['names'], gp.KIND.get(sport, ('Line, Total & Injuries', 'our line and total'))
-            TITLES[page] = f'{a} vs. {h} {week + " " if week else ""}{kind}{"" if week else g["kick"].strftime(", %b ") + str(g["kick"].day)} | AlphaPoint Sports'
+            (a, h), (kind, ours) = g['names'], gp.KIND.get(sport, ('Odds, Spread & Injuries', 'our line and total'))
+            bowl = re.search(r'class="gtag[^"]*" title="(?:[^"]*? at the )?([^"]*? Bowl)\b[^"]*"', cards[g['gid']]) if sport == 'cfb' else None
+            bowl = html_lib.unescape(bowl.group(1)) + ' ' if bowl else ''
+            TITLES[page] = f'{a} vs. {h} {week + " " if week else bowl}{kind}{"" if week else g["kick"].strftime(", %b ") + str(g["kick"].day)} | AlphaPoint Sports'
             DESCRIPTIONS[page] = (f'{a} {"vs." if g["neutral"] else "at"} {h}, {g["kick"].strftime("%A, %B")} {g["kick"].day}: {ours} next to the market, '
                                   'injuries, matchups and the news behind the gap. Research, not picks.')
             # Full details is a real link to the page (search engines follow it); a plain click still opens the pop-up
@@ -1830,6 +1900,9 @@ AI_CRAWLERS = ['GPTBot', 'CCBot', 'ClaudeBot', 'Claude-Web', 'anthropic-ai',
                'Amazonbot', 'cohere-ai', 'Diffbot', 'ImagesiftBot', 'Omgilibot', 'Timpibot']
 
 
+INDEXNOW_KEY = '59753cbb05caad827000f116628bb570'
+
+
 def site_extras():
     """
     404.html (GitHub Pages shows it for any missing page), sitemap.xml and robots.txt (Dylan, 2026-11-23). robots.txt
@@ -1840,11 +1913,15 @@ def site_extras():
     pages = (['index.html'] + [p for p, *_ in DASHBOARDS if p in ACTIVE]
              + [p for p in ISSUE_PAGES if p not in STUBS] + sorted(GAME_PAGES) + ['links.html', 'legal.html'])
     day = datetime.now().strftime('%Y-%m-%d')
-    urls = ''.join(f'<url><loc>{LIVE_SITE}{"" if p == "index.html" else p}</loc><lastmod>{day}</lastmod></url>'
+    # a date only where the page really changes daily: search engines ignore the dates of a site that stamps everything 'today'
+    fresh = {'index.html', 'strategies.html'} | {p for p, *_ in DASHBOARDS} | set(GAME_PAGES) | {f'{x}-power-ratings.html' for x in RATING_PAGES}
+    urls = ''.join(f'<url><loc>{LIVE_SITE}{"" if p == "index.html" else p}</loc>{f"<lastmod>{day}</lastmod>" if p in fresh else ""}</url>'
                    for p in pages if os.path.exists(os.path.join(SITE, p)))
     with open(os.path.join(SITE, 'sitemap.xml'), 'w', encoding='utf-8') as f:
         f.write('<?xml version="1.0" encoding="UTF-8"?>\n'
                 f'<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{urls}</urlset>\n')
+    with open(os.path.join(SITE, f'{INDEXNOW_KEY}.txt'), 'w', encoding='utf-8') as f:      # proves to Bing that indexnow.py speaks for this site; public by design
+        f.write(INDEXNOW_KEY)
     robots = ['# AlphaPoint Sports: our ratings and research may not be scraped or used to train AI models',
               '# (see legal.html#copyright).']
     robots += [f'User-agent: {b}' for b in AI_CRAWLERS] + ['Disallow: /', '', 'User-agent: *', 'Allow: /', '',
@@ -2015,7 +2092,7 @@ def head_tags(page):
     title = theme.esc(page_title(page, s, html_lib.unescape(m.group(1)).strip() if m else 'AlphaPoint Sports'))
     desc = theme.esc(DESCRIPTIONS.get(page, DESCRIPTIONS['index.html']))
     img = (f'{LIVE_SITE}brand/og-'
-           f'{stem if os.path.exists(os.path.join(HERE, "brand", f"og-{stem}.png")) else "newsletter" if page in ISSUE_PAGES else "index"}.png')
+           f'{stem if os.path.exists(os.path.join(HERE, "brand", f"og-{stem}.png")) else page[:3] if page.endswith("-power-ratings.html") else "index" if page.startswith("how-to") else "newsletter" if page in ISSUE_PAGES else "index"}.png')
     if page in GAME_PAGES:
         pic = GAME_PAGES[page]
         img = f'{LIVE_SITE}brand/{pic if os.path.exists(os.path.join(SITE, "brand", pic)) else f"og-{page[:3]}.png"}'
@@ -2038,6 +2115,11 @@ def head_tags(page):
     if m:   # the title belongs in <head> too (the theme puts it at the top of <body>)
         s = s.replace(m.group(0), '', 1)
         tags.insert(0, f'<title>{title}</title>')
+    if page == 'index.html':       # who we are, for search engines: only what the page shows (name, logo, our accounts)
+        org = {'@type': 'Organization', '@id': LIVE_SITE + '#org', 'name': 'AlphaPoint Sports', 'url': LIVE_SITE, 'logo': f'{LIVE_SITE}brand/icon-180.png',
+               'sameAs': [f'https://x.com/{theme.X_HANDLE}', f'https://www.tiktok.com/@{theme.TIKTOK_HANDLE}']}
+        site = {'@type': 'WebSite', '@id': LIVE_SITE + '#site', 'name': 'AlphaPoint Sports', 'url': LIVE_SITE, 'publisher': {'@id': LIVE_SITE + '#org'}}
+        tags.append(f'<script type="application/ld+json">{json.dumps({"@context": "https://schema.org", "@graph": [org, site]})}</script>')
     if page != '404.html':
         tags.append(f'<link rel="canonical" href="{LIVE_SITE if page in STUBS else url}">')
     tags = '\n'.join(tags) + '\n'
@@ -2141,6 +2223,7 @@ def main():
     for link, (tab, title, summary) in SECTION_PAGES.items():
         issue_page(link, title, summary, tab, {'strategies': spots_guide, 'newsletter': newsletter_tab}.get(link, str)())
     try:
+        search_pages()
         site_extras()
     except Exception as e:                          # cosmetic: never block publishing
         print(f'  ! 404 / sitemap / robots: {e}')
