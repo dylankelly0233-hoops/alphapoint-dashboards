@@ -1,6 +1,6 @@
 {
  "sport": "nfl",
- "generated": "2026-12-29T00:30:00-05:00",
+ "generated": "2026-12-29T02:25:00-05:00",
  "teams": {
   "JAX": {
    "checked": "2026-12-28T10:38:57-05:00",
@@ -324,7 +324,7 @@
    "checked": "2026-12-27T04:20:19-05:00"
   },
   "BUF": {
-   "checked": "2026-12-27T19:23:27-05:00",
+   "checked": "2026-12-29T02:25:00-05:00",
    "watch": []
   },
   "MIA": {
@@ -1350,7 +1350,7 @@
    }
   },
   "2026_17_BUF_MIA": {
-   "checked": "2026-12-27T19:23:27-05:00",
+   "checked": "2026-12-29T02:25:00-05:00",
    "verdict": "partly",
    "basis": "reported",
    "why": "Backup quarterback Malik Willis starts for the Dolphins in place of Kyle McCord, which the market prices more heavily than we do. Part of the difference is still unexplained.",
@@ -1365,7 +1365,10 @@
      "date": "2026-12-27"
     }
    ],
-   "reasons": []
+   "reasons": [],
+   "swings": {
+    "BUF": "No new Bills roster news: quarterback Josh Allen is expected to start, so the change looks like a rating shift (Yahoo Sports, Dec. 29)."
+   }
   },
   "2026_17_HOU_GB": {
    "checked": "2026-12-24T17:40:31-05:00",
