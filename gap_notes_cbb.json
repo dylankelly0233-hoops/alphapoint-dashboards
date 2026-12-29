@@ -1,6 +1,6 @@
 {
  "sport": "cbb",
- "generated": "2026-12-29T11:46:00-05:00",
+ "generated": "2026-12-29T12:40:00-05:00",
  "teams": {
   "Dayton": {
    "checked": "2026-12-29T04:20:03-05:00",
@@ -445,7 +445,7 @@
   },
   "Arizona State": {
    "watch": [],
-   "checked": "2026-12-28T18:20:58-05:00"
+   "checked": "2026-12-29T12:40:00-05:00"
   },
   "Baylor": {
    "watch": [],
@@ -1166,7 +1166,7 @@
   },
   "Southern Illinois": {
    "watch": [],
-   "checked": "2026-12-28T18:20:58-05:00"
+   "checked": "2026-12-29T12:40:00-05:00"
   },
   "Seton Hall": {
    "checked": "2026-12-23T18:30:00-05:00",
@@ -5341,6 +5341,31 @@
    "total": {
     "why": "Our total is built from past scoring and the market's is higher. Both teams score well above average and play fast (Boise State about 74 possessions a game, Lamar about 76); we found no news on either side that explains the difference."
    }
+  },
+  "401920958": {
+   "checked": "2026-12-29T12:40:00-05:00",
+   "verdict": "unexplained",
+   "basis": "unclear",
+   "why": "We found no injury or lineup news that explains the market rating Arizona State higher. We found no news that explains the difference.",
+   "story": "Arizona State is a big favorite at home after beating San Diego 78-59 on Dec. 20, and Southern Illinois lost at Drake 70-79 on Dec. 22. We found no injury or lineup report for either team that explains why the market is higher on the Sun Devils than we are.",
+   "numbers": {
+    "gap_left": 4.5
+   },
+   "sources": [
+    {
+     "source": "CBS Sports",
+     "url": "https://www.cbssports.com/college-basketball/injuries/",
+     "date": "2026-12-29"
+    }
+   ],
+   "reasons": [
+    {
+     "text": "No injuries or absences were found for Arizona State or Southern Illinois on the injury pages checked.",
+     "source": "CBS Sports",
+     "url": "https://www.cbssports.com/college-basketball/injuries/",
+     "date": "2026-12-29"
+    }
+   ]
   }
  }
 }
