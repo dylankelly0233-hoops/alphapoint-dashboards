@@ -1,6 +1,6 @@
 {
  "sport": "nhl",
- "generated": "2026-12-29T17:21:08-05:00",
+ "generated": "2026-12-29T18:22:10-05:00",
  "teams": {
   "NSH": {
    "checked": "2026-12-29T14:21:50-05:00",
@@ -60,10 +60,10 @@
    }
   },
   "CHI": {
-   "checked": "2026-12-29T14:21:50-05:00",
+   "checked": "2026-12-29T18:22:10-05:00",
    "tonight": {
     "gid": "20261229_VGK_CHI",
-    "text": "Spencer Knight is expected in goal.",
+    "text": "Spencer Knight is likely in goal.",
     "source": "Daily Faceoff starting goalies",
     "url": "https://www.dailyfaceoff.com/starting-goalies",
     "date": "2026-12-29"
@@ -98,7 +98,7 @@
    }
   },
   "MTL": {
-   "checked": "2026-12-29T14:21:50-05:00",
+   "checked": "2026-12-29T18:22:10-05:00",
    "tonight": {
     "gid": "20261229_CBJ_MTL",
     "text": "Jakub Dobes is confirmed in goal.",
@@ -231,7 +231,7 @@
    }
   },
   "CBJ": {
-   "checked": "2026-12-29T14:21:50-05:00",
+   "checked": "2026-12-29T18:22:10-05:00",
    "tonight": {
     "gid": "20261229_CBJ_MTL",
     "text": "Jet Greaves is confirmed in goal.",
@@ -269,10 +269,10 @@
    }
   },
   "NJ": {
-   "checked": "2026-12-29T14:21:50-05:00",
+   "checked": "2026-12-29T18:22:10-05:00",
    "tonight": {
     "gid": "20261229_NJ_UTAH",
-    "text": "Connor Hellebuyck is expected in goal.",
+    "text": "Connor Hellebuyck is likely in goal.",
     "source": "Daily Faceoff starting goalies",
     "url": "https://www.dailyfaceoff.com/starting-goalies",
     "date": "2026-12-29"
@@ -280,7 +280,7 @@
    "watch": [],
    "goalie": "Connor Hellebuyck",
    "goalie_status": "expected",
-   "injuries": "Johnathan Kovacevic and Brett Pesce are out; Cody Glass is day-to-day.",
+   "injuries": "Brett Pesce is out; Luke Hughes is out until at least Jan. 1.",
    "injuries_source": {
     "source": "CBS Sports NHL injuries",
     "url": "https://www.cbssports.com/nhl/injuries/",
@@ -378,7 +378,7 @@
    "injuries": "None reported."
   },
   "CGY": {
-   "checked": "2026-12-29T14:21:50-05:00",
+   "checked": "2026-12-29T18:22:10-05:00",
    "tonight": {
     "gid": "20261229_SJ_CGY",
     "text": "Dustin Wolf is confirmed in goal.",
@@ -473,17 +473,17 @@
    }
   },
   "SJ": {
-   "checked": "2026-12-29T14:21:50-05:00",
+   "checked": "2026-12-29T18:22:10-05:00",
    "tonight": {
     "gid": "20261229_SJ_CGY",
-    "text": "Eric Comrie is expected in goal.",
+    "text": "Eric Comrie is confirmed in goal.",
     "source": "Daily Faceoff starting goalies",
     "url": "https://www.dailyfaceoff.com/starting-goalies",
     "date": "2026-12-29"
    },
    "watch": [],
    "goalie": "Eric Comrie",
-   "goalie_status": "expected",
+   "goalie_status": "confirmed",
    "injuries": "Zack Ostapchuk is out; Michael Misa is day-to-day; goalie Yaroslav Askarov is out.",
    "injuries_source": {
     "source": "CBS Sports NHL injuries",
@@ -492,10 +492,10 @@
    }
   },
   "VGK": {
-   "checked": "2026-12-29T14:21:50-05:00",
+   "checked": "2026-12-29T18:22:10-05:00",
    "tonight": {
     "gid": "20261229_VGK_CHI",
-    "text": "Adin Hill is expected in goal.",
+    "text": "Adin Hill has not been confirmed in goal.",
     "source": "Daily Faceoff starting goalies",
     "url": "https://www.dailyfaceoff.com/starting-goalies",
     "date": "2026-12-29"
@@ -587,7 +587,7 @@
    }
   },
   "UTAH": {
-   "checked": "2026-12-29T14:21:50-05:00",
+   "checked": "2026-12-29T18:22:10-05:00",
    "tonight": {
     "gid": "20261229_NJ_UTAH",
     "text": "Karel Vejmelka is confirmed in goal.",
@@ -1747,11 +1747,11 @@
    ]
   },
   "20261229_SJ_CGY": {
-   "checked": "2026-12-29T14:21:50-05:00",
+   "checked": "2026-12-29T18:22:10-05:00",
    "verdict": "explained",
    "basis": "reported",
-   "why": "San Jose plays a second game in two nights with starting goalie Yaroslav Askarov out and Eric Comrie expected, while Calgary has Dustin Wolf confirmed.",
-   "story": "San Jose played at Winnipeg last night and expects Eric Comrie in goal, unconfirmed. Calgary has Dustin Wolf confirmed.",
+   "why": "San Jose plays a second game in two nights with starting goalie Yaroslav Askarov out and Eric Comrie confirmed, while Calgary has Dustin Wolf confirmed.",
+   "story": "San Jose played at Winnipeg last night and has Eric Comrie in goal, confirmed, with Yaroslav Askarov out (hand). Calgary has Dustin Wolf confirmed.",
    "numbers": {
     "gap_left": 0
    },
@@ -1769,19 +1769,23 @@
    ],
    "reasons": [
     {
-     "text": "San Jose played at Winnipeg last night and expects Eric Comrie in goal, unconfirmed. Calgary has Dustin Wolf confirmed.",
+     "text": "San Jose played at Winnipeg last night and has Eric Comrie in goal, confirmed, with Yaroslav Askarov out (hand). Calgary has Dustin Wolf confirmed.",
      "source": "Daily Faceoff / CBS Sports",
      "url": "https://www.dailyfaceoff.com/starting-goalies",
      "date": "2026-12-29"
     }
-   ]
+   ],
+   "update": {
+    "text": "Eric Comrie is now confirmed in goal for San Jose.",
+    "at": "2026-12-29T18:22:10-05:00"
+   }
   },
   "20261229_VGK_CHI": {
-   "checked": "2026-12-29T14:21:50-05:00",
+   "checked": "2026-12-29T18:22:10-05:00",
    "verdict": "partly",
    "basis": "reported",
    "why": "Chicago is without Patrick Kane and Connor Bedard, while Vegas has Victor Olofsson and Rasmus Andersson day-to-day with Adin Hill unconfirmed. Part of the difference is still unexplained.",
-   "story": "Chicago forwards Patrick Kane and Connor Bedard are out. Vegas has Victor Olofsson and Rasmus Andersson day-to-day, and its goalie Adin Hill is unconfirmed.",
+   "story": "Chicago forwards Patrick Kane and Connor Bedard are out, and defenseman Bowen Byram is out too. Vegas has Victor Olofsson and Rasmus Andersson day-to-day, and its goalie Adin Hill is not confirmed yet.",
    "numbers": {
     "gap_left": 0.2
    },
@@ -1799,7 +1803,7 @@
    ],
    "reasons": [
     {
-     "text": "Chicago forwards Patrick Kane and Connor Bedard are out. Vegas has Victor Olofsson and Rasmus Andersson day-to-day, and its goalie Adin Hill is unconfirmed.",
+     "text": "Chicago forwards Patrick Kane and Connor Bedard are out, and defenseman Bowen Byram is out too. Vegas has Victor Olofsson and Rasmus Andersson day-to-day, and its goalie Adin Hill is not confirmed yet.",
      "source": "Daily Faceoff / CBS Sports",
      "url": "https://www.dailyfaceoff.com/starting-goalies",
      "date": "2026-12-29"
@@ -1830,6 +1834,66 @@
    "reasons": [
     {
      "text": "Anaheim has Lukas Dostal confirmed in goal; forward Troy Terry and backup Ville Husso are out. Toronto expects Anthony Stolarz, unconfirmed.",
+     "source": "Daily Faceoff / CBS Sports",
+     "url": "https://www.dailyfaceoff.com/starting-goalies",
+     "date": "2026-12-29"
+    }
+   ]
+  },
+  "20261229_NJ_UTAH": {
+   "checked": "2026-12-29T18:22:10-05:00",
+   "verdict": "unexplained",
+   "basis": "reported",
+   "why": "Utah has Karel Vejmelka confirmed and New Jersey is likely to start Connor Hellebuyck. We found no news that explains the difference.",
+   "story": "Utah has Karel Vejmelka confirmed in goal, and New Jersey is likely to start Connor Hellebuyck. The Devils are without defensemen Luke Hughes and Brett Pesce, while Utah's absences are Michael Carcone and Maveric Lamoureux.",
+   "numbers": {
+    "gap_left": 0.35
+   },
+   "sources": [
+    {
+     "source": "Daily Faceoff starting goalies",
+     "url": "https://www.dailyfaceoff.com/starting-goalies",
+     "date": "2026-12-29"
+    },
+    {
+     "source": "CBS Sports NHL injuries",
+     "url": "https://www.cbssports.com/nhl/injuries/",
+     "date": "2026-12-29"
+    }
+   ],
+   "reasons": [
+    {
+     "text": "Both goalies are the usual starters; New Jersey is missing two defensemen, Luke Hughes and Brett Pesce.",
+     "source": "Daily Faceoff / CBS Sports",
+     "url": "https://www.dailyfaceoff.com/starting-goalies",
+     "date": "2026-12-29"
+    }
+   ]
+  },
+  "20261229_CBJ_MTL": {
+   "checked": "2026-12-29T18:22:10-05:00",
+   "verdict": "unexplained",
+   "basis": "team",
+   "why": "Both goalies are confirmed, Jakub Dobes for Montreal and Jet Greaves for Columbus. We found no news that explains the difference.",
+   "story": "Montreal starts Jakub Dobes, confirmed, and is without forwards Ivan Demidov, Juraj Slafkovsky and Dylan Larkin plus defenseman Kaiden Guhle. Columbus starts Jet Greaves, confirmed, and is missing Dmitri Voronkov and Mathieu Olivier.",
+   "numbers": {
+    "gap_left": 0.3
+   },
+   "sources": [
+    {
+     "source": "Daily Faceoff starting goalies",
+     "url": "https://www.dailyfaceoff.com/starting-goalies",
+     "date": "2026-12-29"
+    },
+    {
+     "source": "CBS Sports NHL injuries",
+     "url": "https://www.cbssports.com/nhl/injuries/",
+     "date": "2026-12-29"
+    }
+   ],
+   "reasons": [
+    {
+     "text": "Both goalies are confirmed and Montreal has four players out, so news does not explain why the market is lower on the Canadiens.",
      "source": "Daily Faceoff / CBS Sports",
      "url": "https://www.dailyfaceoff.com/starting-goalies",
      "date": "2026-12-29"

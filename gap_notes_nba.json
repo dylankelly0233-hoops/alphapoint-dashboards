@@ -1,6 +1,6 @@
 {
  "sport": "nba",
- "generated": "2026-12-29T14:21:50-05:00",
+ "generated": "2026-12-29T18:22:10-05:00",
  "teams": {
   "CLE": {
    "checked": "2026-12-28T15:22:25-05:00",
@@ -1704,6 +1704,34 @@
     "text": "Koa Peat is also out for Phoenix; Porzingis is out with illness.",
     "at": "2026-12-28T19:20:57-05:00"
    }
+  },
+  "20261229_MIA_DAL": {
+   "checked": "2026-12-29T18:22:10-05:00",
+   "verdict": "partly",
+   "basis": "reported",
+   "why": "Mavericks guard Kyrie Irving, forward PJ Washington and center Dereck Lively II are out, which weakens Dallas. Part of the difference is still unexplained.",
+   "story": "Mavericks guard Kyrie Irving (knee), forward PJ Washington (finger) and center Dereck Lively II (foot) are out. Dallas won its last three games without Irving and Washington. The Heat have no absences listed and have lost their last three.",
+   "numbers": {
+    "injury_pts": {
+     "Mavericks": 1.0
+    },
+    "gap_left": 2.0
+   },
+   "sources": [
+    {
+     "source": "CBS Sports NBA injuries",
+     "url": "https://www.cbssports.com/nba/injuries/",
+     "date": "2026-12-29"
+    }
+   ],
+   "reasons": [
+    {
+     "text": "Mavericks Irving, Washington and Lively are out; Miami has no listed absences.",
+     "source": "CBS Sports",
+     "url": "https://www.cbssports.com/nba/injuries/",
+     "date": "2026-12-29"
+    }
+   ]
   }
  }
 }
