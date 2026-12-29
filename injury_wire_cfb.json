@@ -1,15 +1,15 @@
 {
  "sport": "cfb",
  "week": 15,
- "generated": "2026-12-28T09:32:48-05:00",
+ "generated": "2026-12-29T09:32:18-05:00",
  "movers": [
   {
-   "team": "Illinois",
+   "team": "Houston",
    "tag": "QB",
-   "text": "Illinois quarterback Katin Houser is out with a hand injury, and backup Michael Clayton II entered the transfer portal.",
-   "source": "Sports Betting Dime bowl tracker",
-   "url": "https://www.sportsbettingdime.com/news/college-football/2026-bowl-opt-out-tracker-players-injuries/",
-   "date": "2026-12-24",
+   "text": "Houston quarterback Conner Weigman (shoulder) will not play in the Alamo Bowl, offensive coordinator Shawn Bell said Sunday; Keisean Henderson starts.",
+   "source": "Sports Illustrated",
+   "url": "https://www.si.com/college/oregon/football/willie-fritz-hints-which-quarterback-oregon-ducks-face-alamo-bowl",
+   "date": "2026-12-28",
    "qb_status": "new_starter"
   },
   {
@@ -24,19 +24,10 @@
   {
    "team": "Louisville",
    "tag": "QB",
-   "text": "Louisville starting quarterback Lincoln Kienholz is out with an injury; starting tight end Jaleel Skinner is also out.",
-   "source": "Sports Betting Dime bowl tracker",
+   "text": "Louisville starting quarterback Lincoln Kienholz is out for the Gator Bowl with an injury; the replacement is not confirmed. Running back Isaac Brown and tight end Jaleel Skinner are also out.",
+   "source": "Sports Betting Dime",
    "url": "https://www.sportsbettingdime.com/news/college-football/2026-bowl-opt-out-tracker-players-injuries/",
-   "date": "2026-12-24",
-   "qb_status": "new_starter"
-  },
-  {
-   "team": "Missouri",
-   "tag": "QB",
-   "text": "Missouri quarterback Austin Simmons is skipping the Texas Bowl for the NFL Draft; Matt Zollers starts. Left tackle Cayden Green also opted out.",
-   "source": "Field Level Media",
-   "url": "https://www.newstribune.com/news/2026/dec/09/missouri-qb-zollers-to-start-against-baylor-in-texas-bowl/",
-   "date": "2026-12-09",
+   "date": "2026-12-28",
    "qb_status": "new_starter"
   },
   {
@@ -47,6 +38,15 @@
    "url": "https://www.sportsbookreview.com/picks/college-football/opt-out-tracker-injuries-transfers-coaching-changes-bowl-games-2026-27/",
    "date": "2026-12-23",
    "qb_status": "new_starter"
+  },
+  {
+   "team": "Clemson",
+   "tag": "KEY",
+   "text": "Clemson quarterback Tait Reynolds is out with a knee injury; Trent Pearman started the last two games. Nickelback Corian Gipson is also out.",
+   "source": "Sports Betting Dime bowl tracker",
+   "url": "https://www.sportsbettingdime.com/news/college-football/2026-bowl-opt-out-tracker-players-injuries/",
+   "date": "2026-12-24",
+   "qb_status": "settled"
   }
  ],
  "teams": {
@@ -58,38 +58,6 @@
     "source": "Yahoo Sports",
     "url": "https://sports.yahoo.com/college-football/articles/miami-hurricanes-luka-gilbert-full-213327949.html",
     "date": "2026-12-14"
-   }
-  ],
-  "Wyoming": [
-   {
-    "team": "Wyoming",
-    "tag": "RETURNING",
-    "qb_status": "returning",
-    "text": "Quarterback Tyler Hughes, who missed the last three regular-season games with a forearm fracture, is on track to return for the New Mexico Bowl.",
-    "source": "RotoWire",
-    "url": "https://www.rotowire.com/cfootball/headlines/tyler-hughes-injury-expected-to-play-in-bowl-game-242562",
-    "date": "2026-12-11"
-   }
-  ],
-  "UNLV": [
-   {
-    "team": "UNLV",
-    "tag": "KEY",
-    "text": "Linebacker Elias Rudolph opted out of the Hawaii Bowl and plans to transfer, per coach Dan Mullen.",
-    "source": "Sports Betting Dime bowl tracker",
-    "url": "https://www.sportsbettingdime.com/news/college-football/2026-bowl-opt-out-tracker-players-injuries/",
-    "date": "2026-12-19"
-   }
-  ],
-  "Illinois": [
-   {
-    "team": "Illinois",
-    "tag": "QB",
-    "text": "Illinois quarterback Katin Houser is out with a hand injury, and backup Michael Clayton II entered the transfer portal.",
-    "source": "Sports Betting Dime bowl tracker",
-    "url": "https://www.sportsbettingdime.com/news/college-football/2026-bowl-opt-out-tracker-players-injuries/",
-    "date": "2026-12-24",
-    "qb_status": "new_starter"
    }
   ],
   "Oklahoma State": [
@@ -107,33 +75,11 @@
    {
     "team": "Louisville",
     "tag": "QB",
-    "text": "Louisville starting quarterback Lincoln Kienholz is out with an injury; starting tight end Jaleel Skinner is also out.",
-    "source": "Sports Betting Dime bowl tracker",
+    "text": "Louisville starting quarterback Lincoln Kienholz is out for the Gator Bowl with an injury; the replacement is not confirmed. Running back Isaac Brown and tight end Jaleel Skinner are also out.",
+    "source": "Sports Betting Dime",
     "url": "https://www.sportsbettingdime.com/news/college-football/2026-bowl-opt-out-tracker-players-injuries/",
-    "date": "2026-12-24",
+    "date": "2026-12-28",
     "qb_status": "new_starter"
-   }
-  ],
-  "Central Michigan": [
-   {
-    "team": "Central Michigan",
-    "tag": "QB",
-    "text": "Central Michigan quarterbacks Jadyn Glasser and Daniel Gomez entered the transfer portal and are out.",
-    "source": "Sports Betting Dime bowl tracker",
-    "url": "https://www.sportsbettingdime.com/news/college-football/2026-bowl-opt-out-tracker-players-injuries/",
-    "date": "2026-12-24",
-    "qb_status": "new_starter"
-   }
-  ],
-  "Northwestern": [
-   {
-    "team": "Northwestern",
-    "tag": "QB",
-    "text": "Northwestern quarterback Aidan Chiles returned to practice but has missed four games, and his Pinstripe Bowl status is unresolved; Nicco Marchiol is the backup.",
-    "source": "SI",
-    "url": "https://www.si.com/college/virginia/three-key-storylines-for-virginia-vs-northwestern-01maf6eqwzy5",
-    "date": "2026-12-19",
-    "qb_status": "uncertain"
    }
   ],
   "Clemson": [
@@ -167,25 +113,15 @@
     "date": "2026-12-24"
    }
   ],
-  "Virginia Tech": [
-   {
-    "team": "Virginia Tech",
-    "tag": "KEY",
-    "text": "Virginia Tech defensive tackle Kemari Copeland, who started all 12 games, is out to prepare for the NFL Draft.",
-    "source": "Sports Betting Dime bowl tracker",
-    "url": "https://www.sportsbettingdime.com/news/college-football/2026-bowl-opt-out-tracker-players-injuries/",
-    "date": "2026-12-24"
-   }
-  ],
   "Houston": [
    {
     "team": "Houston",
     "tag": "QB",
-    "text": "Houston quarterback Conner Weigman missed the last two games with a shoulder injury; coach Willie Fritz expects him to be healthy for the Alamo Bowl. Freshman Keisean Henderson is the backup.",
+    "text": "Houston quarterback Conner Weigman (shoulder) will not play in the Alamo Bowl, offensive coordinator Shawn Bell said Sunday; Keisean Henderson starts.",
     "source": "Sports Illustrated",
-    "url": "https://si.com/college/oregon/football/willie-fritz-hints-which-quarterback-oregon-ducks-face-alamo-bowl",
-    "date": "2026-12-23",
-    "qb_status": "uncertain"
+    "url": "https://www.si.com/college/oregon/football/willie-fritz-hints-which-quarterback-oregon-ducks-face-alamo-bowl",
+    "date": "2026-12-28",
+    "qb_status": "new_starter"
    }
   ],
   "Missouri": [
@@ -229,17 +165,6 @@
     "source": "The Game Haus",
     "url": "https://thegamehaus.com/college-football/2027-snoop-dogg-arizona-bowl-preview/2026/12/18/",
     "date": "2026-12-18"
-   }
-  ],
-  "Duke": [
-   {
-    "team": "Duke",
-    "tag": "QB",
-    "text": "Duke quarterback Walker Eget is listed out with a finger injury; Dan Mahan is expected to start, but the team has not announced its starter.",
-    "source": "Sports Betting Dime bowl tracker",
-    "url": "https://www.sportsbettingdime.com/news/college-football/2026-bowl-opt-out-tracker-players-injuries/",
-    "date": "2026-12-28",
-    "qb_status": "uncertain"
    }
   ]
  }

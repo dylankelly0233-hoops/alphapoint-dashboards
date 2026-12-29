@@ -1,5 +1,5 @@
-Date: 2026-12-28 09:50
+Date: 2026-12-29 09:45
 Status: pushed
-Week 15 (bowls), inputs built 2026-12-28 09:26 ET; full run (laptop notes were 4h old).
-Injury Wire: 18 items; added Duke QB Walker Eget listed out (Mahan expected, uncertain); movers unchanged.
-Research Assistant: Duke note updated; Army/Virginia Tech and Houston/Oregon re-stamped; other notes from Dec 25-27 kept. Opt-out sweep rerun from Sports Betting Dime tracker (Dec 28): 20 players added. Web search thin.
+Week 15 (bowls); inputs built 2026-12-29 09:21 ET. Injury Wire: 11 teams (full run; stale teams dropped). Movers: Houston (Weigman out, Henderson starts), Oklahoma State, Louisville, Baylor, Clemson.
+Research Assistant: re-check of the catch-up run (09:17 ET); fixed the Houston-Oregon note (Weigman ruled out); other notes left as they were, newer than 24h for most flagged games.
+Warnings: older notes (Dec 25-27) for later bowls not re-researched this run; bowl_opt_outs.json still fresh (Dec 28).
