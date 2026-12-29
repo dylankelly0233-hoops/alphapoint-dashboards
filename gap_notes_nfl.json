@@ -1,6 +1,6 @@
 {
  "sport": "nfl",
- "generated": "2026-12-29T10:36:37-05:00",
+ "generated": "2026-12-29T16:21:09-05:00",
  "teams": {
   "JAX": {
    "checked": "2026-12-28T10:38:57-05:00",
@@ -113,7 +113,7 @@
    ]
   },
   "BAL": {
-   "checked": "2026-12-27T04:20:19-05:00",
+   "checked": "2026-12-29T16:21:09-05:00",
    "watch": [
     {
      "direction": "too_high",
@@ -300,7 +300,7 @@
      "date": "2026-12-27"
     }
    ],
-   "checked": "2026-12-28T13:20:47-05:00"
+   "checked": "2026-12-29T16:21:09-05:00"
   },
   "CAR": {
    "watch": [
@@ -1455,20 +1455,37 @@
    }
   },
   "2026_17_BAL_CIN": {
-   "checked": "2026-12-28T13:20:47-05:00",
-   "swings": {
-    "BAL": "Nothing found: the market moved on Baltimore without a clear reason; the Ravens beat Cleveland 23-20 on Sunday with Jacoby Brissett at quarterback.",
-    "CIN": "Cincinnati's number moved toward the Bengals after Joe Burrow led a 41-23 win at Indianapolis on Dec. 26, and NFL Network's Ian Rapoport reports his rib injury is not a fracture, so he is expected to play."
-   },
+   "checked": "2026-12-29T16:21:09-05:00",
+   "verdict": "partly",
+   "why": "Ravens quarterback Lamar Jackson is on injured reserve and several Baltimore defenders are hurt, which helps Cincinnati. Part of the difference is still unexplained.",
+   "story": "Baltimore is on a short week with Jacoby Brissett at quarterback while Lamar Jackson is on injured reserve (thumb). The Ravens' secondary is thin: Mike Green and Jaylinn Hawkins are out, cornerback Nate Wiggins is doubtful, and safety Kyle Hamilton and cornerback Marlon Humphrey are questionable. Cincinnati's Joe Burrow is expected to start through a rib injury, and running back Chase Brown is questionable.",
    "basis": "reported",
-   "story": "Bengals quarterback Joe Burrow is playing through a rib injury that is not fractured, according to a report, and he is expected to play Thursday on short rest. Baltimore starts Jacoby Brissett because Lamar Jackson (thumb) is on injured reserve.",
+   "numbers": {
+    "gap_left": 2.0
+   },
    "sources": [
     {
-     "source": "Yardbarker",
-     "url": "https://www.yardbarker.com/nfl/articles/joe_burrows_ribs_are_not_fractured_report_says_with_ravens_up_thursday/s1_17668_44768303",
-     "date": "2026-12-27"
+     "source": "SI",
+     "url": "https://www.si.com/betting/ravens-vs-bengals-prediction-odds-spread-injuries-trends-for-thursday-night-football-in-nfl-week-17-2026",
+     "date": "2026-12-28"
+    },
+    {
+     "source": "Yahoo Sports",
+     "url": "https://sports.yahoo.com/nfl/articles/bengals-estimated-first-injury-report-010332391.html",
+     "date": "2026-12-28"
     }
-   ]
+   ],
+   "reasons": [
+    {
+     "text": "Ravens defenders Mike Green and Jaylinn Hawkins are out and Nate Wiggins is doubtful on the early-week report.",
+     "source": "Yahoo Sports",
+     "url": "https://sports.yahoo.com/nfl/articles/bengals-estimated-first-injury-report-010332391.html",
+     "date": "2026-12-28"
+    }
+   ],
+   "swings": {
+    "BAL": "Baltimore is on a short week and missing defenders Mike Green and Jaylinn Hawkins, with cornerback Nate Wiggins doubtful, on the early-week report (Yahoo Sports, Dec. 28)."
+   }
   },
   "2026_17_IND_CLE": {
    "checked": "2026-12-28T10:38:57-05:00",
