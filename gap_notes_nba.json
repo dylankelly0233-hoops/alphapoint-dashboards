@@ -1,6 +1,6 @@
 {
  "sport": "nba",
- "generated": "2026-12-28T15:22:25-05:00",
+ "generated": "2026-12-28T19:20:57-05:00",
  "teams": {
   "CLE": {
    "checked": "2026-12-28T15:22:25-05:00",
@@ -219,7 +219,7 @@
    "watch": []
   },
   "GS": {
-   "checked": "2026-12-28T15:22:25-05:00",
+   "checked": "2026-12-28T19:20:57-05:00",
    "tonight": {
     "gid": "20261228_GS_PHX",
     "text": "Stephen Curry (knee), Draymond Green, Al Horford, De'Anthony Melton and Kristaps Porzingis are out, as are long-term absences Jimmy Butler and Moses Moody.",
@@ -347,7 +347,7 @@
    ]
   },
   "PHX": {
-   "checked": "2026-12-28T15:22:25-05:00",
+   "checked": "2026-12-28T19:20:57-05:00",
    "tonight": {
     "gid": "20261228_GS_PHX",
     "text": "Dillon Brooks (knee) and Mark Williams (shoulder) are out; Koa Peat (ankle) is out or day-to-day.",
@@ -1666,11 +1666,11 @@
    "checked": "2026-12-27T19:22:38-05:00"
   },
   "20261228_GS_PHX": {
-   "checked": "2026-12-28T15:22:25-05:00",
+   "checked": "2026-12-28T19:20:57-05:00",
    "verdict": "partly",
    "basis": "reported",
    "why": "Warriors stars Stephen Curry, Draymond Green and Al Horford are out, which explains much of why the market is so high on Phoenix.",
-   "story": "Golden State is missing Stephen Curry (knee), Draymond Green, Al Horford, De'Anthony Melton and Kristaps Porzingis, plus long-term absences Jimmy Butler and Moses Moody. Phoenix is also without Dillon Brooks and Mark Williams.",
+   "story": "Golden State is missing Stephen Curry (knee), Draymond Green (rest), Al Horford (rest), De'Anthony Melton (knee) and Kristaps Porzingis (illness), plus long-term absences Jimmy Butler and Moses Moody. Phoenix is also without Dillon Brooks, Koa Peat and Mark Williams.",
    "numbers": {
     "gap_left": 5.2
    },
@@ -1694,15 +1694,15 @@
      "date": "2026-12-28"
     },
     {
-     "text": "Phoenix is without Dillon Brooks (knee) and Mark Williams (shoulder).",
+     "text": "Phoenix is without Dillon Brooks (knee), Koa Peat (ankle) and Mark Williams (shoulder).",
      "source": "CBS Sports NBA injuries",
      "url": "https://www.cbssports.com/nba/injuries/",
      "date": "2026-12-28"
     }
    ],
    "update": {
-    "text": "Curry, Green and Horford are all out for Golden State.",
-    "at": "2026-12-28T15:22:25-05:00"
+    "text": "Koa Peat is also out for Phoenix; Porzingis is out with illness.",
+    "at": "2026-12-28T19:20:57-05:00"
    }
   }
  }
