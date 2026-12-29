@@ -1481,6 +1481,10 @@ dialog.gmodal .gwhen { padding: 0 0 12px; margin: 0 !important; font-size: 13.5p
 @media (min-width: 900px) { .wirecard .wlist { column-count: 2; column-gap: 36px; } .wirecard .wi { break-inside: avoid; } .wirecard .wi:first-child { border-top: 1px solid transparent; } }
 
 /* Strategies and Best spots: rows like the games */
+.page .stratfold { border-bottom: 1px solid var(--line); } .page .stratfold > summary { display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 12px; padding: 13px 26px 13px 0; position: relative; cursor: pointer; list-style: none; scroll-margin-top: 60px; }
+.page .stratfold > summary::-webkit-details-marker { display: none; } .page .stratfold > summary h3 { margin: 0; font: 700 18px/1.25 var(--display); } .page .stratfold > summary span { font-size: 14px; color: var(--muted); }
+.page .stratfold > summary::after { content: '+'; position: absolute; right: 4px; top: 11px; font: 600 20px/1.2 var(--body); color: var(--accent); } .page .stratfold[open] > summary::after { content: '\\2212'; }
+.page .stratgrid .stratfold .card.strat { padding: 0 0 14px; border: 0; }
 .page .pagelead { margin: 14px 0 0; font-size: 16px; line-height: 1.5; color: var(--muted); max-width: 75ch; } .page .pagelead a { color: var(--accent); font-weight: 600; text-decoration: none; }
 .page .info { display: block; } .page .stratsh { margin: 24px 0 0; padding-bottom: 8px; font: 700 22px/1.15 var(--display); border-bottom: 3px solid var(--rule); }
 .page .stratgrid { display: block; } .page .stratgrid .card.strat { padding: 16px 0; border: 0; border-bottom: 1px solid var(--line); border-radius: 0; background: none; }

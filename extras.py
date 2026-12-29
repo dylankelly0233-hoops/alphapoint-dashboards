@@ -720,6 +720,8 @@ def why_chart(parts, ours, market, home_name, away_name, digits=1):
     if ours is None or _nan(ours) or market is None or _nan(market):
         return ''
     ours, mk = float(ours), float(market)
+    if digits == 1:                # same half-point line as the numbers at the top of the card ('gap 4.6' under 'Gap 4.5', 2026-12-28)
+        ours = theme.round_half(ours)
     unit = 0.5 / 10 ** digits
     span = max(abs(ours), abs(mk), 20 * unit) * 1.25
     W, P = 340, 14

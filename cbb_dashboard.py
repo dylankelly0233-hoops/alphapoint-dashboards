@@ -69,7 +69,7 @@ CACHE_HOURS     = 6
 
 
 AVG_POSSESSIONS = 68.0     # D1 average possessions per game; converts Torvik's per-100 margin to points
-HFA_POINTS      = 3.0      # home-court edge for an average team (markets ~3)
+HFA_POINTS      = 3.0      # home-court advantage for an average team (markets ~3)
 GAME_DAYS       = 3        # how many upcoming game days to show
 # Our own tempo-aware adjusted-efficiency model (cbb_model.py). With last season's ratings as its starting point
 # (cbb_prior_{season}.json) it counts at full weight from opening night (since 2026-11-18); without one, its weight
@@ -873,7 +873,7 @@ def generate_html(power, metrics, days, info):
                                  teams=((g['away'], g['away']), (g['home'], g['home'])) if g['game_id'] in ra_scope else (),
                                  power=bool({g['home'], g['away']} & p4set) or bool(g.get('ncaa')))
             if not blurb and not g['score'] and not g.get('tbd') and g['kick'] > pd.Timestamp.now(tz='America/New_York'):
-                blurb = gr.no_notes('We skip games where one team is favored by 20 or more points.' if big and not g.get('ncaa') else
+                blurb = '<div class="gwhen">The Research Assistant looked at the total for this game.</div>' if ra_html else gr.no_notes('We skip games where one team is favored by 20 or more points.' if big and not g.get('ncaa') else
                                     'We cover power-conference teams, our top 100 teams and national TV games.'
                                     if g['game_id'] not in ra_scope else '')
             if not g['score']:
@@ -960,7 +960,7 @@ def generate_html(power, metrics, days, info):
         + '<div id="cbb-games">' + (sections or '<p class="hint">No Division I games in the next three weeks.</p>') + '</div>'
         + theme.method_note(
             f'The next {GAME_DAYS} game days, every Division I game (filter by conference above). <b>Projected</b> is the composite rating gap '
-            f'plus the home team\'s home-court edge, rounded to a half point. Home court is worth {HFA_POINTS:g} points '
+            f'plus the home team\'s home-court advantage, rounded to a half point. Home court is worth {HFA_POINTS:g} points '
             f'with a typical crowd for these games and grows with the crowd the home team usually draws, shown at the top of '
             f'each card. Neutral sites get none. Senior night, a visitor on a long road trip and a big climb in altitude add a '
             f'little to the home side. <b>Market</b> '

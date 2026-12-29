@@ -787,6 +787,7 @@ def best_spots():
                 + 
                 f'<a class="sopen" href="{theme.esc(s["page"])}">Open game card →</a>'
                 f'<a class="sopen sabout" href="#spotsguide" onclick="showTab(\'spotsguide\'); '
+                f'document.getElementById(\'strat-{keys[0]}\').closest(\'details,section\').open = true; '
                 f'document.getElementById(\'strat-{keys[0]}\').scrollIntoView(); return false">'
                 f'What is {theme.esc(STRATEGY_SHORT.get(keys[0], "this"))}? →</a></div></details></li>')
 
@@ -1190,9 +1191,20 @@ def strategy_cards(sport=None):
                   + '</div></section>')
         if on:
             cards += card
-        else:
-            tracked += card
+        else:                                             # folded to one line since 2026-12-28 (Strategies ran 11 phone screens); nothing is cut
+            wl = re.search(r'(\d+) wins? and (\d+) loss', now)
+            line = ('Retired' if key == 'nfl_def_fade' else
+                    f'Live: won {wl.group(1)}, lost {wl.group(2)}' if wl else '')
+            where = SPORT_LABEL[sport] if sport else re.sub(r' \(tracking only.*?\)$', '', sports)
+            sub = ' · '.join(x for x in ('' if sport else where, line) if x) or 'Tracking'
+            head = f'id="strat-{key}"><h3>{theme.esc(sy.NAMES.get(key, key))}</h3>'
+            assert head in card
+            tracked += (f'<details class="stratfold"><summary {head}<span>{theme.esc(sub)}</span></summary>'
+                        + card.replace(f' {head}', '>', 1) + '</details>')
     return cards, tracked
+
+
+TRACK_NOTE = '<p class="pagelead">Tap one for the rule, its full record and why it is not proven.</p>'
 
 
 def league_strategies(sport):
@@ -1208,7 +1220,7 @@ def league_strategies(sport):
                 'and tired teams. None has held up well enough to list or track. If one does, it will show here.</p></section>')
     else:
         body = ((f'<h2 class="stratsh">Passed our tests</h2><div class="stratgrid">{cards}</div>' if cards else '')
-                + (f'<h2 class="stratsh">Tracking: not proven yet</h2><div class="stratgrid">{tracked}</div>' if tracked else ''))
+                + (f'<h2 class="stratsh">Tracking: not proven yet</h2>{TRACK_NOTE}<div class="stratgrid">{tracked}</div>' if tracked else ''))
     css = '\n'.join(l for l in LANDING_CSS.splitlines() if l.startswith(('.tm', '.strat', '@media (max-width: 560px) { .stratgrid'))
                     or l.startswith('      border-radius: 3px; color: #fff; margin-right: 6px'))
     return (f'<style>{css}\n.leaguestrats {{ display: grid; gap: 16px; }} .leaguestrats .card {{ padding: 16px 18px; }} .leaguestrats h3 {{ margin: 0 0 8px; }}'
@@ -1288,7 +1300,7 @@ def spots_guide():
     sec = lambda items: ''.join(f'<details class="guidebit"><summary>{theme.esc(t)}</summary><div>{c}</div></details>' for t, c in items)
     return ('<div class="info spotsguide"><p class="pagelead">Simple rules that point to one side of a game, tested on past seasons. '
             'Research, not picks.</p><h2 class="stratsh">Passed our tests</h2>'
-            f'<div class="stratgrid">{cards}</div><h2 class="stratsh">Tracking: not proven yet</h2>'
+            f'<div class="stratgrid">{cards}</div><h2 class="stratsh">Tracking: not proven yet</h2>{TRACK_NOTE}'
             f'<div class="stratgrid">{tracked}</div><h2 class="stratsh">How we test them</h2><div>{sec(intro + outro)}</div></div>')
 
 

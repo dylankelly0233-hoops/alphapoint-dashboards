@@ -51,7 +51,7 @@ def _named(team, rank):
     return f'No. {rank} {team}' if rank else team
 
 
-def preview(d):
+def preview(d, short=False):
     """
     The write-up for one featured game, as HTML paragraphs. d keys:
       game_id, away, home, away_rank, home_rank, neutral, lead (sport-specific opening sentence or ''),
@@ -141,7 +141,8 @@ def preview(d):
         bottom = (f'<b>No lean.</b> {theme.esc(_plain(d["hold"][0].upper() + d["hold"][1:]))} Our number is context here, '
                   f'not a reason to bet, until that news is in our ratings.')
     elif d.get('bowl') and edge is not None:      # no bowl is priced or listed, so none gets a lean either (Dylan, 2026-12-28 audit)
-        bottom = ('<b>No lean.</b> Our ratings don\'t know about bowl opt-outs, transfers or coaching changes, so our number is '
+        bottom = ('<b>No lean.</b> Our number is context in bowl games, not a reason to bet.' if short else
+                  '<b>No lean.</b> Our ratings don\'t know about bowl opt-outs, transfers or coaching changes, so our number is '
                   'context, not a reason to bet.')
     elif news:
         moved = theme.spread_num(theme.round_half(abs(mkt - d['opened'])))
@@ -173,6 +174,9 @@ def preview(d):
         bottom = '<b>No lean.</b> Our number agrees with the market; this is one to watch, not to force.'
     else:
         bottom = '<b>No lean yet.</b> Check back once a line is posted.'
+    if short:              # Full details already shows the line, gap, matchup, luck, weather and tags in their own rows (2026-12-28)
+        paras = [x for x in (lead if d.get('lead') or d.get('away_rank') or d.get('home_rank') else '',
+                             conf_txt.strip() if edge is not None and abs(edge) >= LEAN_MIN and not d.get('bowl') and conf != 'Low' else '') if x]
     text = ''.join(f'<p>{theme.esc(p)}</p>' for p in paras).replace('\x01', '<span class="fstrat">').replace('\x02', '</span>')
     return text + f'<p class="fx-bottom">{bottom}</p>'
 
@@ -218,7 +222,8 @@ def card(d, game_card_html, panel_html='', side_notes=''):
         status = [r for r in front if 'class="gwhen"' in r or 'class="gsoon"' in r]
         front = [r for r in front if r not in status][:3] + status[:1]
         game_card_html = game_card_html[:m.start(1)] + ''.join(plain + front) + game_card_html[m.end(1):]
-        more = f'<div class="lmove fx-words">{theme.k("Preview")}{pv}</div>{side_notes}'
+        own = d.get('preview_html')
+        more = f'<div class="lmove fx-words">{theme.k("Preview" if own else "Bottom line")}{own or preview(d, short=True)}</div>{side_notes}'
         end = game_card_html.rindex('</div></dialog>')
         game_card_html = game_card_html[:end] + more + game_card_html[end:]
     kick = d.get('kick')
