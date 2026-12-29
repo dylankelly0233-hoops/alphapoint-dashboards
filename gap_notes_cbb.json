@@ -1,6 +1,6 @@
 {
  "sport": "cbb",
- "generated": "2026-12-29T16:21:09-05:00",
+ "generated": "2026-12-29T16:46:26-05:00",
  "teams": {
   "Dayton": {
    "checked": "2026-12-29T04:20:03-05:00",
@@ -1218,15 +1218,15 @@
    "watch": []
   },
   "Kansas": {
-   "checked": "2026-12-19T16:46:22-05:00",
+   "checked": "2026-12-29T16:46:26-05:00",
    "watch": [
     {
      "direction": "too_high",
      "since": "2026-11-18",
-     "text": "Kansas guard Melvin Council Jr. (about 22 minutes a game) is out after foot surgery, with a return targeted around Jan. 2, and freshman Tyran Stokes has a knee bone bruise. Our rating may be too high for now.",
-     "source": "Yahoo Sports",
-     "url": "https://sports.yahoo.com/mens-college-basketball/articles/ku-jayhawks-men-basketball-injury-204938540.html",
-     "date": "2026-12-18"
+     "text": "Kansas guard Melvin Council Jr. (about 22 minutes a game) is out with a foot injury and will miss Tuesday; freshman Tyran Stokes is expected back after a knee bone bruise. Our rating may be too high without Council.",
+     "source": "Through the Phog",
+     "url": "https://throughthephog.com/is-tyran-stokes-playing-today-the-kansas-star-appears-set-for-final-non-conference-game",
+     "date": "2026-12-29"
     },
     {
      "direction": "too_high",
@@ -5303,11 +5303,11 @@
    "checked": "2026-12-29T02:25:00-05:00"
   },
   "401919743": {
-   "checked": "2026-12-28T22:30:00-05:00",
+   "checked": "2026-12-29T16:46:26-05:00",
    "verdict": "partly",
-   "basis": "unclear",
-   "why": "Northwestern's leading scorer Jake West has missed two games with a knee injury, and his status is unannounced. Part of the difference is still unexplained.",
-   "story": "Northwestern guard Jake West, its leading scorer at 18 points a game, has missed the last two games with a knee bone bruise, and the school's preview does not say if he plays Tuesday. The Wildcats have lost three straight and are 0-2 in the Big Ten, and the market has rated them lower than our line for most of that stretch. Chicago State lost 71-48 at Missouri on December 22 and has played only road games lately.",
+   "basis": "reported",
+   "why": "Northwestern's leading scorer Jake West is questionable after missing two games with a knee injury. Part of the difference is still unexplained.",
+   "story": "Northwestern guard Jake West, its leading scorer at 18 points a game, has missed the last two games with a knee injury and is listed questionable, with no confirmation from the school. The Wildcats have lost three straight and are 0-2 in the Big Ten. Chicago State lost 71-48 at Missouri on December 22 and has played only road games lately.",
    "numbers": {
     "injury_pts": {
      "Northwestern": 3.2
@@ -5329,7 +5329,11 @@
      "date": "2026-12-28"
     }
    ],
-   "swings": {}
+   "swings": {},
+   "update": {
+    "text": "Jake West is listed questionable for Chicago State; Northwestern has not confirmed his status.",
+    "at": "2026-12-29T16:46:26-05:00"
+   }
   },
   "401925019": {
    "checked": "2026-12-28T22:30:00-05:00",

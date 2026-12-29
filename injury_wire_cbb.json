@@ -1,7 +1,7 @@
 {
  "sport": "cbb",
  "week": 20261229,
- "generated": "2026-12-29T11:45:00-05:00",
+ "generated": "2026-12-29T16:46:26-05:00",
  "movers": [
   {
    "team": "Florida State",
@@ -24,16 +24,6 @@
    "date": "2026-12-29"
   },
   {
-   "team": "Kansas",
-   "tag": "KEY",
-   "player": "Tyran Stokes",
-   "status": "questionable",
-   "text": "Kansas forward Tyran Stokes (knee bone bruise) missed his third game against Indiana State on Dec. 22. Coach Bill Self said the plan is to play him in the next game, Dec. 29.",
-   "source": "WIBW",
-   "url": "https://www.wibw.com/2026/12/22/ku-hold-tyran-stokes-out-against-indiana-state-due-knee-soreness/",
-   "date": "2026-12-22"
-  },
-  {
    "team": "USC",
    "tag": "KEY",
    "player": "Rodney Rice",
@@ -52,6 +42,16 @@
    "source": "Yardbarker",
    "url": "https://www.yardbarker.com/college_basketball/articles/gators_boogie_fland_injury_news_forces_florida_to_make_key_adjustment/s1_17812_44766007",
    "date": "2026-12-27"
+  },
+  {
+   "team": "Northwestern",
+   "tag": "KEY",
+   "player": "Jake West",
+   "status": "questionable",
+   "text": "Northwestern guard Jake West (18.0 points a game, knee) missed the last two games and is listed questionable for Tuesday against Chicago State; the school has not confirmed his status.",
+   "source": "Northwestern Athletics",
+   "url": "https://nusports.com/news/2026/12/28/wildcats-set-for-non-conference-finale-versus-chicago-state",
+   "date": "2026-12-29"
   }
  ],
  "teams": {
@@ -70,13 +70,13 @@
   "Kansas": [
    {
     "team": "Kansas",
-    "tag": "KEY",
+    "tag": "RETURNING",
     "player": "Tyran Stokes",
-    "status": "questionable",
-    "text": "Kansas forward Tyran Stokes (knee bone bruise) missed his third game against Indiana State on Dec. 22. Coach Bill Self said the plan is to play him in the next game, Dec. 29.",
-    "source": "WIBW",
-    "url": "https://www.wibw.com/2026/12/22/ku-hold-tyran-stokes-out-against-indiana-state-due-knee-soreness/",
-    "date": "2026-12-22"
+    "status": "returning",
+    "text": "Kansas forward Tyran Stokes (knee bone bruise) missed three games and is expected back Tuesday against LSU-New Orleans; coach Bill Self said he is feeling much better.",
+    "source": "Through the Phog",
+    "url": "https://throughthephog.com/is-tyran-stokes-playing-today-the-kansas-star-appears-set-for-final-non-conference-game",
+    "date": "2026-12-29"
    }
   ],
   "Syracuse": [
@@ -149,6 +149,18 @@
     "source": "Yahoo Sports",
     "url": "https://sports.yahoo.com/mens-college-basketball/articles/michigan-basketball-injury-updates-j-170000429.html",
     "date": "2026-12-22"
+   }
+  ],
+  "Northwestern": [
+   {
+    "team": "Northwestern",
+    "tag": "KEY",
+    "player": "Jake West",
+    "status": "questionable",
+    "text": "Northwestern guard Jake West (18.0 points a game, knee) missed the last two games and is listed questionable for Tuesday against Chicago State; the school has not confirmed his status.",
+    "source": "Northwestern Athletics",
+    "url": "https://nusports.com/news/2026/12/28/wildcats-set-for-non-conference-finale-versus-chicago-state",
+    "date": "2026-12-29"
    }
   ]
  }

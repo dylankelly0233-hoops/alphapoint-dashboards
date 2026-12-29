@@ -1,5 +1,5 @@
-Date: 2026-12-29 11:48
+Date: 2026-12-29 16:46
 Status: pushed
-Week 20261229; inputs built 11:20 ET. Injury Wire: 7 items; movers Florida State (Rancik doubtful), Louisville (Trimble game-time).
-Research Assistant: re-check of the 10:22 run; updated Syracuse @ Florida State, Michigan watch; Louisville re-confirmed. Other gap_flag games untouched.
-Warning: Kansas (Stokes) and USC status for today not confirmed by search.
+Week 20261229; inputs built 16:24 ET. Injury Wire: 8 items; morning: Florida State (Rancik doubtful), Louisville (Trimble game-time). Late: added Northwestern (West questionable), Kansas Stokes now expected back.
+Research Assistant: late re-check of the 16:21 catch-up; updated Chicago State @ Northwestern, Kansas watch. Other gap_flag games untouched.
+Warning: USC / Purdue (Rice, Arenas) is Wednesday, not tonight; status unconfirmed.
