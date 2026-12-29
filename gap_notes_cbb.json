@@ -1,6 +1,6 @@
 {
  "sport": "cbb",
- "generated": "2026-12-28T18:20:58-05:00",
+ "generated": "2026-12-28T20:40:00-05:00",
  "teams": {
   "Dayton": {
    "checked": "2026-12-26T02:22:32-05:00",
@@ -236,7 +236,7 @@
   },
   "Nevada": {
    "watch": [],
-   "checked": "2026-12-20T19:25:46-05:00"
+   "checked": "2026-12-28T20:40:00-05:00"
   },
   "San Francisco": {
    "watch": [],
@@ -275,12 +275,12 @@
    ]
   },
   "Washington": {
-   "checked": "2026-12-28T16:46:37-05:00",
+   "checked": "2026-12-28T20:40:00-05:00",
    "watch": [
     {
      "direction": "too_high",
      "since": "2026-11-28",
-     "text": "Washington guard Wesley Yates III (calf) had missed a long stretch of games with no return date as of Dec. 18, and forward Mamadou Traore is out 4-6 weeks; our rating carries games without them.",
+     "text": "Washington guard Wesley Yates III (calf) has been out since Nov. 23 and the latest report (Dec. 19) gave no return date; forward Mamadou Traore is out 4-6 weeks. Our rating carries games without them.",
      "source": "Yahoo Sports",
      "url": "https://sports.yahoo.com/mens-college-basketball/articles/danny-sprinkle-shares-status-injured-030023937.html",
      "date": "2026-12-18"
@@ -857,12 +857,12 @@
    "watch": []
   },
   "Wichita State": {
-   "checked": "2026-12-28T03:25:00-05:00",
+   "checked": "2026-12-28T20:40:00-05:00",
    "watch": [
     {
      "direction": "too_high",
      "since": "2026-12-14",
-     "text": "Wichita State center William Berg (ankle) was out for the Dec. 22 home loss to Jacksonville State, and forward Emmanuel Okorafor was also out with his eligibility in doubt; the Shockers were outscored 42-30 in the paint. Coach Paul Mills said he expects Berg back but gave no date, so the Shockers are thinner inside than their results.",
+     "text": "Wichita State center William Berg (ankle) was out for the Dec. 22 home loss to Jacksonville State, and forward Emmanuel Okorafor was also out with his eligibility in doubt; the Shockers were outscored inside. Coach Paul Mills said he expects Berg back but gave no date, so the Shockers are thinner inside than their results.",
      "source": "The Sunflower",
      "url": "https://thesunflower.com/112088/sports/shockers-suffer-huge-upset-to-snap-13-game-home-winning-streak-head-into-christmas-break-on-sour-note/",
      "date": "2026-12-23"
@@ -1510,7 +1510,7 @@
   },
   "Cornell": {
    "watch": [],
-   "checked": "2026-12-28T16:46:37-05:00"
+   "checked": "2026-12-28T20:40:00-05:00"
   },
   "Air Force": {
    "watch": [],
@@ -1523,6 +1523,19 @@
   "Omaha": {
    "watch": [],
    "checked": "2026-12-28T18:20:58-05:00"
+  },
+  "South Dakota State": {
+   "checked": "2026-12-28T20:40:00-05:00",
+   "watch": [
+    {
+     "direction": "too_high",
+     "since": "2026-12-14",
+     "text": "South Dakota State guards Kalen Garry and Joe Sayler and center Alec Squires have missed recent games; Sayler may play Tuesday, Squires is unclear and Garry is weeks away.",
+     "source": "Brookings Register",
+     "url": "https://www.brookingsregister.com/sports/jackrabbit-men-facing-toughest-test-of-the-season-in-trip-to-nevada/",
+     "date": "2026-12-28"
+    }
+   ]
   }
  },
  "games": {
@@ -5213,11 +5226,11 @@
    }
   },
   "401924726": {
-   "checked": "2026-12-28T16:46:37-05:00",
-   "story": "Washington guard Wesley Yates III (calf) and forward Mamadou Traore remain the main absences; Yates's return was still uncertain after the Dec. 19 loss to Baylor, and our rating includes games played without them. Cornell has nothing to report.",
+   "checked": "2026-12-28T20:40:00-05:00",
+   "story": "Washington guard Wesley Yates III (calf) has been out since Nov. 23, and the latest report we found (Dec. 19) said the Huskies likely stay without him until he feels 100%; forward Mamadou Traore is also out. Cornell has no reported absences. We found no newer Washington status before tip.",
    "basis": "reported",
    "swings": {
-    "Washington": "Nothing found: the market moved from Washington -12.5 to -15.5 without a clear reason; the latest Husky reports (Dec. 19-21) show Wesley Yates III's return still uncertain, which would normally move the line the other way."
+    "Washington": "Nothing found: the market moved from Washington -12.5 to -16.5 without a clear reason; the latest Husky reports (Dec. 19) show Wesley Yates III still out, which would normally move the line the other way."
    }
   },
   "401918095": {
@@ -5241,10 +5254,32 @@
    "basis": "reported"
   },
   "401911464": {
+   "checked": "2026-12-28T20:40:00-05:00",
+   "verdict": "partly",
+   "why": "South Dakota State is missing key guards and a center, which likely explains why the market has Nevada so far ahead. Part of the difference is still unexplained.",
+   "story": "South Dakota State is short-handed: guard Kalen Garry is out for weeks and center Alec Squires is unclear after wrist surgery. Guard Joe Sayler's availability was still undecided. Nevada has no reported absences.",
+   "basis": "reported",
+   "numbers": {
+    "gap_left": 2.0
+   },
+   "sources": [
+    {
+     "source": "Brookings Register",
+     "url": "https://www.brookingsregister.com/sports/jackrabbit-men-facing-toughest-test-of-the-season-in-trip-to-nevada/",
+     "date": "2026-12-28"
+    }
+   ],
+   "reasons": [
+    {
+     "text": "South Dakota State's Garry, Squires and possibly Sayler are out or doubtful; the Jackrabbits beat Green Bay 77-76 on Dec. 21 without several of them.",
+     "source": "Brookings Register",
+     "url": "https://www.brookingsregister.com/sports/jackrabbit-men-facing-toughest-test-of-the-season-in-trip-to-nevada/",
+     "date": "2026-12-28"
+    }
+   ],
    "swings": {
     "Nevada": "Nothing found: no injury or lineup news for Nevada since its win at Loyola Chicago, so the change in our gap looks like a rating shift, not news."
-   },
-   "checked": "2026-12-28T17:36:00-05:00"
+   }
   },
   "401922523": {
    "swings": {
