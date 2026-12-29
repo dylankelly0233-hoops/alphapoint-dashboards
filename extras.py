@@ -51,6 +51,11 @@ def conf_effects(sport):
     return {k: float(v) for k, v in c.get('effects', {}).items()} if c.get('passed') else {}
 
 
+def conf_group(team, conference, table):
+    """The conference-adjustment group for a team: its own entry if the table has one (Notre Dame), else its conference."""
+    return team if team in table else conference
+
+
 def snapshot_ratings(sport, ratings):
     """Save today's composite rating per team (replacing any earlier snapshot today). Returns the full history."""
     path = f'ratings_history_{sport}.csv'

@@ -483,7 +483,7 @@ def qb_row(r, qbs, wire_data):
 
 def conf_adj_row(r, conf_of):
     """What the conference adjustment adds to this game's line (already in our number)."""
-    h, a = conf_of.get(r.home), conf_of.get(r.away)
+    h, a = (ex.conf_group(t, conf_of.get(t), CONF_ADJ) for t in (r.home, r.away))
     if pd.isna(r.margin):
         return ''
     d = CONF_ADJ.get(h, 0.0) - CONF_ADJ.get(a, 0.0)
@@ -627,7 +627,7 @@ def build_own_ratings(teams, model):
     r = cfbm.team_ratings(model)
     df['model'] = df['team'].map(r)
     # + the conference adjustment (conf_strength_test.py): rating gaps across conferences are then the adjusted line
-    df['composite'] = df['model'] + df['conference'].map(CONF_ADJ).fillna(0.0)
+    df['composite'] = df['model'] + [CONF_ADJ.get(ex.conf_group(t, c, CONF_ADJ), 0.0) for t, c in zip(df['team'], df['conference'])]
     df['fbs_rank'] = df['composite'].rank(ascending=False, method='min')
     v = df['model'].dropna()
     return df, {}, {'target_sd': float(v.std()) if len(v) else 1.0, 'stats': {}, 'unmatched': {}}
@@ -654,7 +654,8 @@ def build_schedule(week, season_type, p4_names, power, fcs, metrics, model=None)
         own = cfbm.line(model, home, away, bool(g.get('neutralSite')))
         if own is not None and not (np.isnan(h_r) or np.isnan(a_r)):     # our model's own line; its home part is the rest
             conf = dict(zip(power['team'], power['conference']))
-            own += CONF_ADJ.get(conf.get(home), 0.0) - CONF_ADJ.get(conf.get(away), 0.0)   # conference strength
+            h_c, a_c = (ex.conf_group(t, conf.get(t), CONF_ADJ) for t in (home, away))
+            own += CONF_ADJ.get(h_c, 0.0) - CONF_ADJ.get(a_c, 0.0)   # conference strength
             margin, hfa = own, own - (h_r - a_r)
 
         kick = pd.Timestamp(g['startDate']).tz_convert('America/New_York') if g.get('startDate') else None

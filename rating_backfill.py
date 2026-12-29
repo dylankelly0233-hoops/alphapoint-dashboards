@@ -47,7 +47,7 @@ def cfb():
 
     def day(d):
         r = m.team_ratings(m.model(None, CFB_YEAR, asof=d))
-        return {t: v + adj.get(conf.get(t), 0.0) for t, v in r.items() if t in fbs}
+        return {t: v + adj.get(ex.conf_group(t, conf.get(t), adj), 0.0) for t, v in r.items() if t in fbs}
     return first + DAY, day
 
 

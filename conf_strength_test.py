@@ -21,6 +21,9 @@ AND the holdout seasons (all games), and lower in the holdout's non-conference g
        neutral: results and our lines are oriented consistently), conferences from cbbv_teams_{season}.csv:
        history 2024-25, discovery 2025-26, holdout 2026-27 so far
 The Best spots opener strategies are re-scored on the adjusted line and reported; switching them needs Dylan's OK.
+Notre Dame as its own group (2026-12-29, rule set before running, passed): against the pooled 'FBS Independents' group the
+average miss fell in 2022-23 and 2024-26 for Notre Dame's non-conference games (17.00 -> 15.49, 14.28 -> 12.99, 64 games),
+for everyone else's (13.96 -> 13.94, 13.27 -> 13.23) and for all games (12.92 -> 12.89, 12.53 -> 12.50).
 Writes conf_effects_{sport}.json (each conference's E as of the latest games: what the live models read).
 Run: python conf_strength_test.py
 """
@@ -32,6 +35,7 @@ import pandas as pd
 C = 'research_cache'
 K, DECAY = 20.0, 0.5
 P4 = {'ACC', 'Big Ten', 'Big 12', 'SEC', 'Pac-12'}
+OWN = {'Notre Dame'}      # rated as its own group (2026-12-29): pooled with weaker independents, it was underrated
 HM = {'ACC', 'Big Ten', 'Big 12', 'SEC', 'Big East'}
 
 
@@ -44,7 +48,7 @@ def cfb():
             meta[x['id']] = (x['startDate'][:10], x['homeTeam'], x['awayTeam'])
         s = pd.read_csv(f'{C}/cfb_sched_{yr}.csv')
         for h, a, hc, ac in zip(s.homeTeam, s.awayTeam, s.homeConference, s.awayConference):
-            conf[(yr, h)], conf[(yr, a)] = hc, ac
+            conf[(yr, h)], conf[(yr, a)] = h if h in OWN else hc, a if a in OWN else ac
     m = p.id.map(meta)
     d = pd.DataFrame({'season': p.season, 'week': p.week, 'date': m.str[0], 'home': m.str[1], 'away': m.str[2],
                       'ours': p.v2, 'y': p.margin, 'open': p.open, 'close': p.close})
