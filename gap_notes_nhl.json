@@ -1,6 +1,6 @@
 {
  "sport": "nhl",
- "generated": "2026-12-30T11:45:00-05:00",
+ "generated": "2026-12-30T14:21:35-05:00",
  "teams": {
   "NSH": {
    "checked": "2026-12-29T14:21:50-05:00",
@@ -41,22 +41,22 @@
    }
   },
   "EDM": {
-   "checked": "2026-12-28T17:35:00-05:00",
+   "checked": "2026-12-30T14:21:35-05:00",
    "tonight": {
-    "gid": "20261228_EDM_WSH",
-    "text": "Tristan Jarry is confirmed in goal on the second night of back-to-back games; Zach Hyman and Trent Frederic are out.",
+    "gid": "20261230_EDM_BOS",
+    "text": "Devon Levi is expected in goal.",
     "source": "Daily Faceoff starting goalies",
     "url": "https://www.dailyfaceoff.com/starting-goalies",
-    "date": "2026-12-28"
+    "date": "2026-12-30"
    },
    "watch": [],
-   "goalie": "Tristan Jarry",
-   "goalie_status": "confirmed",
-   "injuries": "Zach Hyman (vision), Trent Frederic, Filip Hallander and Frederik Andersen (goalie) are out; Shakir Mukhamadullin is day-to-day.",
+   "goalie": "Devon Levi",
+   "goalie_status": "expected",
+   "injuries": "Zach Hyman, Trent Frederic, Filip Hallander and Shakir Mukhamadullin are out; goalie Frederik Andersen is out long term.",
    "injuries_source": {
     "source": "CBS Sports NHL injuries",
     "url": "https://www.cbssports.com/nhl/injuries/",
-    "date": "2026-12-28"
+    "date": "2026-12-30"
    }
   },
   "CHI": {
@@ -155,41 +155,41 @@
    }
   },
   "BUF": {
-   "checked": "2026-12-28T15:22:25-05:00",
+   "checked": "2026-12-30T14:21:35-05:00",
    "tonight": {
-    "gid": "20261228_DET_BUF",
-    "text": "Colten Ellis is confirmed in goal; Ukko-Pekka Luukkonen is out.",
+    "gid": "20261230_BUF_FLA",
+    "text": "Ukko-Pekka Luukkonen is confirmed in goal.",
     "source": "Daily Faceoff starting goalies",
     "url": "https://www.dailyfaceoff.com/starting-goalies",
-    "date": "2026-12-28"
+    "date": "2026-12-30"
    },
    "watch": [],
-   "goalie": "Colten Ellis",
+   "goalie": "Ukko-Pekka Luukkonen",
    "goalie_status": "confirmed",
-   "injuries": "Ukko-Pekka Luukkonen (goalie), Josh Norris, Matt Grzelcyk, Mattias Samuelsson, Noah Ostlund and Jason Zucker are out.",
+   "injuries": "Jack Quinn, Josh Norris, Mattias Samuelsson, Matt Grzelcyk and Noah Ostlund are out.",
    "injuries_source": {
     "source": "CBS Sports NHL injuries",
     "url": "https://www.cbssports.com/nhl/injuries/",
-    "date": "2026-12-28"
+    "date": "2026-12-30"
    }
   },
   "SEA": {
-   "checked": "2026-12-29T14:21:50-05:00",
+   "checked": "2026-12-30T14:21:35-05:00",
    "tonight": {
-    "gid": "20261229_PHI_SEA",
-    "text": "Philipp Grubauer is expected in goal.",
+    "gid": "20261230_SEA_VAN",
+    "text": "Joey Daccord is the expected goalie, not yet confirmed.",
     "source": "Daily Faceoff starting goalies",
     "url": "https://www.dailyfaceoff.com/starting-goalies",
-    "date": "2026-12-29"
+    "date": "2026-12-30"
    },
    "watch": [],
-   "goalie": "Philipp Grubauer",
+   "goalie": "Joey Daccord",
    "goalie_status": "expected",
-   "injuries": "Ryker Evans and Berkly Catton are out; Mackie Samoskevich is on injured reserve.",
+   "injuries": "Ryker Evans and Berkly Catton are out.",
    "injuries_source": {
     "source": "CBS Sports NHL injuries",
     "url": "https://www.cbssports.com/nhl/injuries/",
-    "date": "2026-12-29"
+    "date": "2026-12-30"
    }
   },
   "COL": {
@@ -326,41 +326,41 @@
    }
   },
   "VAN": {
-   "checked": "2026-12-28T15:28:45-05:00",
+   "checked": "2026-12-30T14:21:35-05:00",
    "tonight": {
-    "gid": "20261228_LA_VAN",
-    "text": "Kevin Lankinen is confirmed in goal.",
+    "gid": "20261230_SEA_VAN",
+    "text": "Leevi Merilainen is expected in goal; Thatcher Demko is out.",
     "source": "Daily Faceoff starting goalies",
     "url": "https://www.dailyfaceoff.com/starting-goalies",
-    "date": "2026-12-28"
+    "date": "2026-12-30"
    },
    "watch": [],
-   "goalie": "Kevin Lankinen",
-   "goalie_status": "confirmed",
-   "injuries": "Elias Pettersson, Cole Reinhardt, Filip Chytil, Thatcher Demko (goalie), Guillaume Brisebois, Jake DeBrusk and Zeev Buium are out; Arsh Bains is day-to-day.",
+   "goalie": "Leevi Merilainen",
+   "goalie_status": "expected",
+   "injuries": "Elias Pettersson, Filip Chytil, Jake DeBrusk, Thatcher Demko, Zeev Buium, Cole Reinhardt and Guillaume Brisebois are out; Arsh Bains is day-to-day.",
    "injuries_source": {
     "source": "CBS Sports NHL injuries",
     "url": "https://www.cbssports.com/nhl/injuries/",
-    "date": "2026-12-28"
+    "date": "2026-12-30"
    }
   },
   "BOS": {
-   "checked": "2026-12-27T14:23:36-05:00",
+   "checked": "2026-12-30T14:21:35-05:00",
    "tonight": {
-    "gid": "20261227_BOS_NJ",
-    "text": "Michael DiPietro is expected in goal with Jeremy Swayman out (illness).",
+    "gid": "20261230_EDM_BOS",
+    "text": "Michael DiPietro is confirmed in goal.",
     "source": "Daily Faceoff starting goalies",
-    "url": "https://www.dailyfaceoff.com/starting-goalies/2026-12-27",
-    "date": "2026-12-27"
+    "url": "https://www.dailyfaceoff.com/starting-goalies",
+    "date": "2026-12-30"
    },
    "watch": [],
    "goalie": "Michael DiPietro",
-   "goalie_status": "expected",
-   "injuries": "Jeremy Swayman, Will Borgen and Hampus Lindholm are out.",
+   "goalie_status": "confirmed",
+   "injuries": "Hampus Lindholm, Elias Lindholm, Nikita Zadorov and Will Borgen are out.",
    "injuries_source": {
     "source": "CBS Sports NHL injuries",
     "url": "https://www.cbssports.com/nhl/injuries/",
-    "date": "2026-12-27"
+    "date": "2026-12-30"
    }
   },
   "CAR": {
@@ -397,22 +397,22 @@
    }
   },
   "FLA": {
-   "checked": "2026-12-28T15:22:25-05:00",
+   "checked": "2026-12-30T14:21:35-05:00",
    "tonight": {
-    "gid": "20261228_NSH_FLA",
-    "text": "Akira Schmid is confirmed in goal.",
+    "gid": "20261230_BUF_FLA",
+    "text": "Jacob Markstrom is confirmed in goal.",
     "source": "Daily Faceoff starting goalies",
     "url": "https://www.dailyfaceoff.com/starting-goalies",
-    "date": "2026-12-28"
+    "date": "2026-12-30"
    },
    "watch": [],
-   "goalie": "Akira Schmid",
+   "goalie": "Jacob Markstrom",
    "goalie_status": "confirmed",
    "injuries": "Jonah Gadjovich is out.",
    "injuries_source": {
     "source": "CBS Sports NHL injuries",
     "url": "https://www.cbssports.com/nhl/injuries/",
-    "date": "2026-12-28"
+    "date": "2026-12-30"
    }
   },
   "MIN": {
@@ -549,41 +549,41 @@
    }
   },
   "TOR": {
-   "checked": "2026-12-29T20:20:44-05:00",
+   "checked": "2026-12-30T14:21:35-05:00",
    "tonight": {
-    "gid": "20261229_TOR_ANA",
-    "text": "Anthony Stolarz confirmed in goal.",
+    "gid": "20261230_TOR_LA",
+    "text": "Sergei Bobrovsky is the expected goalie, not yet confirmed.",
     "source": "Daily Faceoff starting goalies",
     "url": "https://www.dailyfaceoff.com/starting-goalies",
-    "date": "2026-12-29"
+    "date": "2026-12-30"
    },
    "watch": [],
-   "goalie": "Anthony Stolarz",
-   "goalie_status": "confirmed",
-   "injuries": "Marshall Rifai, Miles Wood and William Villeneuve are out.",
+   "goalie": "Sergei Bobrovsky",
+   "goalie_status": "expected",
+   "injuries": "Miles Wood, William Villeneuve, Marshall Rifai and Max Domi are out; goalie Elvis Merzlikins is out long term.",
    "injuries_source": {
     "source": "CBS Sports NHL injuries",
     "url": "https://www.cbssports.com/nhl/injuries/",
-    "date": "2026-12-29"
+    "date": "2026-12-30"
    }
   },
   "LA": {
-   "checked": "2026-12-28T15:22:25-05:00",
+   "checked": "2026-12-30T14:21:35-05:00",
    "tonight": {
-    "gid": "20261228_LA_VAN",
-    "text": "Anton Forsberg is expected in goal; Darcy Kuemper is on injured reserve.",
+    "gid": "20261230_TOR_LA",
+    "text": "Anton Forsberg is expected in goal because Darcy Kuemper (lower body) is out.",
     "source": "Daily Faceoff starting goalies",
     "url": "https://www.dailyfaceoff.com/starting-goalies",
-    "date": "2026-12-28"
+    "date": "2026-12-30"
    },
    "watch": [],
    "goalie": "Anton Forsberg",
    "goalie_status": "expected",
-   "injuries": "Darcy Kuemper (goalie) and Mikey Anderson are on injured reserve; Erik Haula is day-to-day.",
+   "injuries": "Darcy Kuemper and Mikey Anderson are out.",
    "injuries_source": {
     "source": "CBS Sports NHL injuries",
     "url": "https://www.cbssports.com/nhl/injuries/",
-    "date": "2026-12-28"
+    "date": "2026-12-30"
    }
   },
   "UTAH": {

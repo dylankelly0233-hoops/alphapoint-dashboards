@@ -1,6 +1,6 @@
 {
  "sport": "nba",
- "generated": "2026-12-29T20:20:44-05:00",
+ "generated": "2026-12-30T14:21:35-05:00",
  "teams": {
   "CLE": {
    "checked": "2026-12-28T15:22:25-05:00",
@@ -25,13 +25,13 @@
    "watch": []
   },
   "UTAH": {
-   "checked": "2026-12-27T16:22:48-05:00",
+   "checked": "2026-12-30T14:21:35-05:00",
    "tonight": {
-    "gid": "20261227_UTAH_SAC",
-    "text": "Jazz guard Darryn Peterson (adductor) is out.",
+    "gid": "20261230_NY_UTAH",
+    "text": "Darryn Peterson (groin), Jusuf Nurkic (foot) and Josh Green (ankle) are out; Jaxson Hayes (knee) is a game-time decision.",
     "source": "CBS Sports NBA injuries",
     "url": "https://www.cbssports.com/nba/injuries/",
-    "date": "2026-12-27"
+    "date": "2026-12-30"
    },
    "watch": []
   },
@@ -47,26 +47,34 @@
    "watch": []
   },
   "NY": {
-   "checked": "2026-12-27T14:23:36-05:00",
+   "checked": "2026-12-30T14:21:35-05:00",
    "tonight": {
-    "gid": "20261227_BKN_NY",
-    "text": "Knicks guard Landry Shamet (calf) is questionable; Miles McBride is out.",
+    "gid": "20261230_NY_UTAH",
+    "text": "Miles McBride (groin) and Mohamed Diawara (calf) are out; Tyler Nickel (hamstring) is a game-time decision.",
     "source": "CBS Sports NBA injuries",
     "url": "https://www.cbssports.com/nba/injuries/",
-    "date": "2026-12-27"
+    "date": "2026-12-30"
    },
    "watch": []
   },
   "WSH": {
-   "checked": "2026-12-27T16:22:48-05:00",
+   "checked": "2026-12-30T14:21:35-05:00",
    "tonight": {
-    "gid": "20261227_WSH_CLE",
-    "text": "Wizards forward KyShawn George (groin) is out; forward Will Riley (head) is a game-time decision.",
+    "gid": "20261230_WSH_TOR",
+    "text": "Anthony Davis was traded to Golden State on Dec 29; Tristan Vukcevic, Justin Champagnie, Jamir Watkins, Kyshawn George and Will Riley are out; Felix Okpara is a game-time decision.",
     "source": "CBS Sports NBA injuries",
     "url": "https://www.cbssports.com/nba/injuries/",
-    "date": "2026-12-27"
+    "date": "2026-12-30"
    },
    "watch": [
+    {
+     "direction": "too_high",
+     "since": "2026-12-29",
+     "text": "Anthony Davis, a regular in Washington's lineup this season, was traded to Golden State on Dec 29, so the results in our rating include a player no longer on the team.",
+     "source": "ESPN",
+     "url": "https://www.espn.com/nba/story/_/id/50911368/sources-anthony-davis-warriors-wiz-get-draymond-green",
+     "date": "2026-12-29"
+    },
     {
      "direction": "unclear",
      "since": "2026-11-28",
@@ -186,15 +194,24 @@
    "watch": []
   },
   "TOR": {
-   "checked": "2026-12-28T15:22:25-05:00",
+   "checked": "2026-12-30T14:21:35-05:00",
    "tonight": {
-    "gid": "20261228_NO_TOR",
-    "text": "Scottie Barnes (knee) is out for a sixth straight game and Trayce Jackson-Davis (ankle) is out; Jamison Battle is questionable.",
-    "source": "Yahoo Sports",
-    "url": "https://sports.yahoo.com/nba/articles/pelicans-vs-raptors-injury-report-175315877.html",
-    "date": "2026-12-28"
+    "gid": "20261230_WSH_TOR",
+    "text": "Scottie Barnes (knee), Kawhi Leonard (knee) and Trayce Jackson-Davis (ankle) are out; Immanuel Quickley (finger) and Nate Bittle are game-time decisions.",
+    "source": "CBS Sports NBA injuries",
+    "url": "https://www.cbssports.com/nba/injuries/",
+    "date": "2026-12-30"
    },
-   "watch": []
+   "watch": [
+    {
+     "direction": "too_high",
+     "since": "2026-12-23",
+     "text": "Scottie Barnes (knee) and Kawhi Leonard are both out and missed Toronto's last three games, so the team is thinner than its earlier results.",
+     "source": "CBS Sports NBA injuries",
+     "url": "https://www.cbssports.com/nba/injuries/",
+     "date": "2026-12-30"
+    }
+   ]
   },
   "BKN": {
    "checked": "2026-12-29T14:21:50-05:00",
@@ -208,44 +225,44 @@
    "watch": []
   },
   "CHI": {
-   "checked": "2026-12-29T14:21:50-05:00",
+   "checked": "2026-12-30T14:21:35-05:00",
    "tonight": {
-    "gid": "20261229_CHI_ATL",
-    "text": "Bulls center Jalen Smith (calf) is out; Zach Collins (illness) and Nicolas Claxton (foot) are game-time decisions.",
+    "gid": "20261230_BOS_CHI",
+    "text": "Center Jalen Smith (calf) is out; Nicolas Claxton and Zach Collins are game-time decisions.",
     "source": "CBS Sports NBA injuries",
     "url": "https://www.cbssports.com/nba/injuries/",
-    "date": "2026-12-29"
+    "date": "2026-12-30"
    },
    "watch": []
   },
   "GS": {
-   "checked": "2026-12-28T19:20:57-05:00",
+   "checked": "2026-12-30T14:21:35-05:00",
    "tonight": {
-    "gid": "20261228_GS_PHX",
-    "text": "Stephen Curry (knee), Draymond Green, Al Horford, De'Anthony Melton and Kristaps Porzingis are out, as are long-term absences Jimmy Butler and Moses Moody.",
+    "gid": "20261230_HOU_GS",
+    "text": "Stephen Curry (knee), De'Anthony Melton (knee), Jimmy Butler, Kristaps Porzingis and Moses Moody are out; Anthony Davis, acquired Dec 29, is not playing tonight.",
     "source": "CBS Sports NBA injuries",
     "url": "https://www.cbssports.com/nba/injuries/",
-    "date": "2026-12-28"
+    "date": "2026-12-30"
    },
    "watch": [
     {
-     "direction": "too_high",
-     "since": "2026-12-28",
-     "text": "Stephen Curry is out with a hyperextended knee and Draymond Green and Al Horford are out too, so Golden State is far short of its rated strength.",
-     "source": "Yahoo Sports",
-     "url": "https://sports.yahoo.com/nba/articles/warriors-suns-watch-stream-lineups-155250380.html",
-     "date": "2026-12-28"
+     "direction": "unclear",
+     "since": "2026-12-29",
+     "text": "The Warriors acquired Anthony Davis from Washington in a reported four-player trade on Dec 29; he is not playing tonight, so the roster in our recent games is changing.",
+     "source": "ESPN",
+     "url": "https://www.espn.com/nba/story/_/id/50911368/sources-anthony-davis-warriors-wiz-get-draymond-green",
+     "date": "2026-12-29"
     }
    ]
   },
   "NO": {
-   "checked": "2026-12-28T15:22:25-05:00",
+   "checked": "2026-12-30T14:21:35-05:00",
    "tonight": {
-    "gid": "20261228_NO_TOR",
-    "text": "No new absences on the injury report.",
-    "source": "Yahoo Sports",
-    "url": "https://sports.yahoo.com/nba/articles/pelicans-vs-raptors-injury-report-175315877.html",
-    "date": "2026-12-28"
+    "gid": "20261230_NO_DET",
+    "text": "Saddiq Bey (illness) is out; Michael Porter Jr. (illness) is a game-time decision.",
+    "source": "CBS Sports NBA injuries",
+    "url": "https://www.cbssports.com/nba/injuries/",
+    "date": "2026-12-30"
    },
    "watch": []
   },
@@ -261,13 +278,13 @@
    "watch": []
   },
   "BOS": {
-   "checked": "2026-12-28T15:22:25-05:00",
+   "checked": "2026-12-30T14:21:35-05:00",
    "tonight": {
-    "gid": "20261228_CLE_BOS",
-    "text": "No new absences on the injury report; Boston is nearly at full strength.",
-    "source": "Yahoo Sports",
-    "url": "https://sports.yahoo.com/nba/articles/celtics-cavs-both-good-injury-002022271.html",
-    "date": "2026-12-28"
+    "gid": "20261230_BOS_CHI",
+    "text": "Guard Devin Carter (wrist) is out; no other Celtics are listed.",
+    "source": "CBS Sports NBA injuries",
+    "url": "https://www.cbssports.com/nba/injuries/",
+    "date": "2026-12-30"
    },
    "watch": []
   },
@@ -305,55 +322,46 @@
    "watch": []
   },
   "DET": {
-   "checked": "2026-12-27T14:23:36-05:00",
+   "checked": "2026-12-30T14:21:35-05:00",
    "tonight": {
-    "gid": "20261227_POR_DET",
-    "text": "Pistons guard Cade Cunningham (knee) is out; John Collins and Jalen Duren are game-time decisions.",
+    "gid": "20261230_NO_DET",
+    "text": "Cade Cunningham (knee), John Collins (ankle) and Taurean Prince (knee) are out; Jalen Duren (hamstring) is a game-time decision.",
     "source": "CBS Sports NBA injuries",
     "url": "https://www.cbssports.com/nba/injuries/",
-    "date": "2026-12-27"
+    "date": "2026-12-30"
    },
    "watch": []
   },
   "HOU": {
-   "checked": "2026-12-29T14:21:50-05:00",
+   "checked": "2026-12-30T14:21:35-05:00",
    "tonight": {
-    "gid": "20261229_HOU_LAL",
-    "text": "No Rockets absences appear on the CBS Sports injury page.",
+    "gid": "20261230_HOU_GS",
+    "text": "Tari Eason (thigh) and Julian Phillips (hamstring) are game-time decisions; no one is ruled out.",
     "source": "CBS Sports NBA injuries",
     "url": "https://www.cbssports.com/nba/injuries/",
-    "date": "2026-12-29"
+    "date": "2026-12-30"
    },
    "watch": []
   },
   "PHI": {
-   "checked": "2026-12-29T20:20:44-05:00",
+   "checked": "2026-12-30T14:21:35-05:00",
    "tonight": {
-    "gid": "20261229_PHI_SAC",
-    "text": "76ers Jaylen Brown (hamstring) is out; LeBron James (back) and Joel Embiid (ankle) are game-time decisions.",
+    "gid": "20261230_PHI_PHX",
+    "text": "Jaylen Brown (hamstring) is a game-time decision; Ariel Hukporti is out for the season.",
     "source": "CBS Sports NBA injuries",
     "url": "https://www.cbssports.com/nba/injuries/",
-    "date": "2026-12-29"
+    "date": "2026-12-30"
    },
-   "watch": [
-    {
-     "direction": "too_high",
-     "since": "2026-12-27",
-     "text": "76ers forward LeBron James is out with a back injury and center Joel Embiid is a game-time decision, so Philadelphia may be weaker than its rating suggests.",
-     "source": "CBS Sports NBA injuries",
-     "url": "https://www.cbssports.com/nba/injuries/",
-     "date": "2026-12-27"
-    }
-   ]
+   "watch": []
   },
   "PHX": {
-   "checked": "2026-12-28T19:20:57-05:00",
+   "checked": "2026-12-30T14:21:35-05:00",
    "tonight": {
-    "gid": "20261228_GS_PHX",
-    "text": "Dillon Brooks (knee) and Mark Williams (shoulder) are out; Koa Peat (ankle) is out or day-to-day.",
+    "gid": "20261230_PHI_PHX",
+    "text": "Dillon Brooks (knee), Koa Peat (ankle) and Mark Williams (shoulder) are out.",
     "source": "CBS Sports NBA injuries",
     "url": "https://www.cbssports.com/nba/injuries/",
-    "date": "2026-12-28"
+    "date": "2026-12-30"
    },
    "watch": []
   },
@@ -1735,6 +1743,45 @@
   },
   "20261229_PHI_SAC": {
    "checked": "2026-12-29T20:20:44-05:00"
+  },
+  "20261230_WSH_TOR": {
+   "checked": "2026-12-30T14:21:35-05:00",
+   "verdict": "explained",
+   "why": "Washington traded Anthony Davis to Golden State on Dec 29; the market priced it and our rating still counted him.",
+   "story": "Washington traded Anthony Davis, a regular in its lineup, to Golden State on Dec 29, taking its best player out of a rating built with him on the floor. The Wizards are also under interim coach Adam Caporn since Brian Keefe was fired on Nov. 28. Toronto is thin too, with Scottie Barnes and Kawhi Leonard out and Immanuel Quickley a game-time decision.",
+   "basis": "reported",
+   "numbers": {
+    "injury_pts": {
+     "Wizards": 2.4
+    },
+    "gap_left": 0.5
+   },
+   "sources": [
+    {
+     "source": "ESPN",
+     "url": "https://www.espn.com/nba/story/_/id/50911368/sources-anthony-davis-warriors-wiz-get-draymond-green",
+     "date": "2026-12-29"
+    },
+    {
+     "source": "CBS Sports NBA injuries",
+     "url": "https://www.cbssports.com/nba/injuries/",
+     "date": "2026-12-30"
+    }
+   ],
+   "reasons": [
+    {
+     "text": "Anthony Davis was traded from Washington to Golden State on Dec 29.",
+     "source": "ESPN",
+     "url": "https://www.espn.com/nba/story/_/id/50911368/sources-anthony-davis-warriors-wiz-get-draymond-green",
+     "date": "2026-12-29"
+    },
+    {
+     "text": "Toronto is without Scottie Barnes and Kawhi Leonard, and Quickley (finger) is questionable.",
+     "source": "CBS Sports NBA injuries",
+     "url": "https://www.cbssports.com/nba/injuries/",
+     "date": "2026-12-30"
+    }
+   ]
   }
  }
 }
