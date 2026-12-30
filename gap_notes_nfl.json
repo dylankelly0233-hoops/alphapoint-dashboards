@@ -1,6 +1,6 @@
 {
  "sport": "nfl",
- "generated": "2026-12-29T17:21:08-05:00",
+ "generated": "2026-12-30T10:55:00-05:00",
  "teams": {
   "JAX": {
    "checked": "2026-12-28T10:38:57-05:00",
@@ -29,7 +29,7 @@
    ]
   },
   "ARI": {
-   "checked": "2026-12-27T21:20:00-05:00",
+   "checked": "2026-12-30T10:55:00-05:00",
    "watch": [
     {
      "direction": "too_high",
@@ -50,7 +50,7 @@
    ]
   },
   "NE": {
-   "checked": "2026-12-28T10:38:57-05:00",
+   "checked": "2026-12-30T10:55:00-05:00",
    "watch": [
     {
      "direction": "too_high",
@@ -113,7 +113,7 @@
    ]
   },
   "BAL": {
-   "checked": "2026-12-29T16:21:09-05:00",
+   "checked": "2026-12-30T10:55:00-05:00",
    "watch": [
     {
      "direction": "too_high",
@@ -178,7 +178,7 @@
    ]
   },
   "PHI": {
-   "checked": "2026-12-27T21:20:00-05:00",
+   "checked": "2026-12-30T10:55:00-05:00",
    "watch": [
     {
      "direction": "too_high",
@@ -217,7 +217,7 @@
    ]
   },
   "PIT": {
-   "checked": "2026-12-28T10:38:57-05:00",
+   "checked": "2026-12-30T10:55:00-05:00",
    "watch": [
     {
      "direction": "too_high",
@@ -264,7 +264,7 @@
    ]
   },
   "NYJ": {
-   "checked": "2026-12-28T10:38:57-05:00",
+   "checked": "2026-12-30T10:55:00-05:00",
    "watch": [
     {
      "direction": "too_high",
@@ -300,7 +300,7 @@
      "date": "2026-12-27"
     }
    ],
-   "checked": "2026-12-29T16:21:09-05:00"
+   "checked": "2026-12-30T10:55:00-05:00"
   },
   "CAR": {
    "watch": [
@@ -355,14 +355,14 @@
      "date": "2026-12-24"
     }
    ],
-   "checked": "2026-12-27T04:20:19-05:00"
+   "checked": "2026-12-30T10:55:00-05:00"
   },
   "TEN": {
    "watch": [],
    "checked": "2026-12-27T09:20:32-05:00"
   },
   "ATL": {
-   "checked": "2026-12-27T04:20:19-05:00",
+   "checked": "2026-12-30T10:55:00-05:00",
    "watch": [
     {
      "direction": "too_high",
@@ -1300,19 +1300,19 @@
    }
   },
   "2026_17_DEN_NE": {
-   "checked": "2026-12-28T10:38:57-05:00",
+   "checked": "2026-12-30T10:55:00-05:00",
    "verdict": "unexplained",
-   "basis": "unclear",
+   "basis": "team",
    "why": "We found no news that explains the difference. Patriots quarterback Drake Maye has been out with a fractured fibula.",
-   "story": "Patriots quarterback Drake Maye (fractured fibula) is still out, and coach Mike Vrabel called reports of a set return date \"not true\", saying he does not know Maye's practice availability. Tommy DeVito keeps starting, and New England lost 34-0 to the Jets on Sunday.",
+   "story": "Patriots quarterback Drake Maye (fractured fibula) will not practice this week, which all but rules him out, and Tommy DeVito keeps starting. Coach Mike Vrabel left the door open for Maye to return in Week 18. Linebacker Christian Elliss is in the concussion protocol.",
    "numbers": {
     "gap_left": 2.1
    },
    "sources": [
     {
-     "source": "Yahoo Sports",
-     "url": "https://sports.yahoo.com/nfl/articles/mike-vrabel-puts-breaks-reported-131539338.html",
-     "date": "2026-12-28"
+     "source": "ESPN",
+     "url": "https://www.espn.co.uk/nfl/story/_/id/50902045/patriots-qb-drake-maye-not-practicing-likely-vs-broncos",
+     "date": "2026-12-29"
     }
    ],
    "reasons": [],
@@ -1320,17 +1320,22 @@
     "why": "New England scored no points in Sunday's loss with Tommy DeVito at quarterback and Drake Maye still out. That points to less scoring than we project."
    },
    "update": {
-    "text": "Coach Mike Vrabel called reports of a Drake Maye return date \"not true\".",
-    "at": "2026-12-28T10:38:57-05:00"
+    "text": "Patriots coach Mike Vrabel says Drake Maye won't practice this week.",
+    "at": "2026-12-30T10:55:00-05:00"
    }
   },
   "2026_17_LV_ARI": {
-   "checked": "2026-12-27T21:20:00-05:00",
+   "checked": "2026-12-30T10:55:00-05:00",
    "verdict": "unexplained",
-   "basis": "unclear",
-   "why": "We found no news that explains the difference; Week 17 injury reports are not out yet.",
-   "story": "Cardinals rookie Carson Beck threw two interceptions in a 41-16 loss at New Orleans, and who starts at quarterback next week is not known. Arizona also lost center Jon Gaines II and pass rusher Josh Sweat to injuries in that game. Raiders pass rusher Maxx Crosby (shoulder) missed Sunday's win over Tennessee, and center Tyler Linderbaum left that game hurt. Arizona has also played under defensive coordinator Teryl Austin since Nick Rallis was fired on November 23.",
+   "basis": "team",
+   "why": "Cardinals rookie quarterback Carson Beck starts again after a three-interception game. We found no news that explains the rest of the difference.",
+   "story": "Cardinals coach Mike LaFleur confirmed Monday that rookie Carson Beck starts at quarterback, even if Kedon Slovis (abdomen) is available. Beck threw three interceptions in a 41-16 loss at New Orleans, and Arizona also lost center Jon Gaines II and pass rusher Josh Sweat to injuries in that game. Raiders pass rusher Maxx Crosby (shoulder) missed last week's win, and center Tyler Linderbaum left that game hurt.",
    "sources": [
+    {
+     "source": "The Fantasy Footballers",
+     "url": "https://www.thefantasyfootballers.com/news/655709/carson-beck-confirmed-starter-for-week-17/",
+     "date": "2026-12-28"
+    },
     {
      "source": "Yahoo Sports",
      "url": "https://sports.yahoo.com/nfl/articles/saints-beat-cardinals-41-16-213211214.html",
@@ -1347,6 +1352,10 @@
    },
    "numbers": {
     "gap_left": 2.5
+   },
+   "update": {
+    "text": "Cardinals coach Mike LaFleur confirmed rookie Carson Beck starts at quarterback.",
+    "at": "2026-12-30T10:55:00-05:00"
    }
   },
   "2026_17_BUF_MIA": {
@@ -1393,15 +1402,20 @@
    }
   },
   "2026_17_MIN_NYJ": {
-   "checked": "2026-12-28T10:38:57-05:00",
+   "checked": "2026-12-30T10:55:00-05:00",
    "verdict": "partly",
-   "basis": "reported",
-   "why": "Jets quarterback Geno Smith left Sunday's game with a knee injury believed to be a sprained MCL, so backup Cade Klubnik may start, which hurts the Jets. Part of the difference is still unexplained.",
-   "story": "Jets quarterback Geno Smith hurt his knee in Sunday's 34-0 win over the Patriots, and coach Aaron Glenn believes it is a sprained MCL, with imaging set for Monday. Rookie Cade Klubnik would likely make his first start, which hurts New York. Jets pass rusher David Bailey and guard Dylan Parham were questionable last week, and Week 17 reports are not out yet.",
+   "basis": "team",
+   "why": "Jets quarterback Geno Smith is hurt (believed to be a sprained knee ligament) and rookie Cade Klubnik starts if he can't go, which hurts the Jets. Part of the difference is still unexplained.",
+   "story": "Jets coach Aaron Glenn said Monday that quarterback Geno Smith (knee, believed to be a sprained MCL) starts if healthy. Rookie Cade Klubnik would make his first start if not, which would hurt New York. Jets pass rusher David Bailey and guard Dylan Parham were questionable last week.",
    "numbers": {
     "gap_left": 1.2
    },
    "sources": [
+    {
+     "source": "Newsweek",
+     "url": "https://newsweek.com/sports/nfl/jets-hc-aaron-glenn-reveals-qb-plan-for-week-17-12882063",
+     "date": "2026-12-28"
+    },
     {
      "source": "CBS Sports",
      "url": "https://www.cbssports.com/fantasy/football/news/jets-geno-smith-likely-dealing-with-mcl-injury/",
@@ -1425,26 +1439,21 @@
     "NYJ": "The Jets won 34-0 over New England on Sunday, which lifted our rating of them, but quarterback Geno Smith then left with a knee injury, and the market has since moved toward Minnesota."
    },
    "update": {
-    "text": "Jets quarterback Geno Smith is believed to have a sprained MCL; Cade Klubnik would start.",
-    "at": "2026-12-28T10:38:57-05:00"
+    "text": "Jets coach Aaron Glenn says Geno Smith starts if healthy, otherwise Cade Klubnik.",
+    "at": "2026-12-30T10:55:00-05:00"
    }
   },
   "2026_17_PHI_SF": {
-   "checked": "2026-12-27T21:20:00-05:00",
+   "checked": "2026-12-30T10:55:00-05:00",
    "verdict": "unexplained",
-   "basis": "reported",
-   "why": "We found no news that explains the difference; Week 17 injury reports are not out yet.",
-   "story": "Eagles quarterback Tanner McKee starts again, because Joe Milton III is on injured reserve with a high ankle sprain. Brock Purdy played for the 49ers in a 20-9 loss at Kansas City but threw two interceptions, and San Francisco's Week 17 statuses are not out yet.",
+   "basis": "team",
+   "why": "Eagles quarterback Tanner McKee starts again, with Joe Milton III out for the season. We found no news that explains the rest of the difference.",
+   "story": "Eagles coach Nick Sirianni named Tanner McKee the starting quarterback, with backup Cole Payton possibly getting some scripted plays. Joe Milton III is out for the season with a high ankle sprain. Brock Purdy and the 49ers (13-2) are fighting for the top NFC seed, and their Week 17 statuses are not out yet.",
    "sources": [
     {
-     "source": "ESPN",
-     "url": "https://www.espn.com.au/nfl/story/_/id/50857960/eagles-start-mckee-qb-vs-texans-milton-injured",
-     "date": "2026-12-23"
-    },
-    {
-     "source": "National Football Post",
-     "url": "https://www.nationalfootballpost.com/2026/12/27/chiefs-bounce-back-bottle-up-nfc-best-49ers",
-     "date": "2026-12-27"
+     "source": "Newsweek",
+     "url": "https://www.newsweek.com/sports/nfl/eagles-head-coach-nick-sirianni-names-starting-qb-for-49ers-matchup-12884494",
+     "date": "2026-12-29"
     }
    ],
    "numbers": {
@@ -1452,10 +1461,17 @@
    },
    "swings": {
     "SF": "Nothing found: the market moved on the 49ers without a clear reason; they won at the Chargers in Week 15."
+   },
+   "update": {
+    "text": "Eagles coach Nick Sirianni named Tanner McKee the Week 17 starter.",
+    "at": "2026-12-30T10:55:00-05:00"
+   },
+   "total": {
+    "why": "Eagles backup Tanner McKee starts at quarterback, and our total is built on games with other quarterbacks. That points to less scoring than we project."
    }
   },
   "2026_17_BAL_CIN": {
-   "checked": "2026-12-29T16:21:09-05:00",
+   "checked": "2026-12-30T10:55:00-05:00",
    "verdict": "partly",
    "why": "Ravens quarterback Lamar Jackson is on injured reserve and several Baltimore defenders are hurt, which helps Cincinnati. Part of the difference is still unexplained.",
    "story": "Baltimore is on a short week with Jacoby Brissett at quarterback while Lamar Jackson is on injured reserve (thumb). The Ravens' secondary is thin: Mike Green and Jaylinn Hawkins are out, cornerback Nate Wiggins is doubtful, and safety Kyle Hamilton and cornerback Marlon Humphrey are questionable. Cincinnati's Joe Burrow is expected to start through a rib injury, and running back Chase Brown is questionable.",
@@ -1464,6 +1480,11 @@
     "gap_left": 2.0
    },
    "sources": [
+    {
+     "source": "Bleacher Report",
+     "url": "https://bleacherreport.com/articles/25540211-joe-burrow-injury-update-latest-rumors-bengals-qbs-ribs-ahead-ravens-game-new-years-eve",
+     "date": "2026-12-29"
+    },
     {
      "source": "SI",
      "url": "https://www.si.com/betting/ravens-vs-bengals-prediction-odds-spread-injuries-trends-for-thursday-night-football-in-nfl-week-17-2026",
@@ -1531,11 +1552,11 @@
    }
   },
   "2026_17_NO_ATL": {
-   "checked": "2026-12-27T23:21:05-05:00",
+   "checked": "2026-12-30T10:55:00-05:00",
    "verdict": "partly",
    "basis": "reported",
    "why": "Falcons are without a regular starting quarterback, a star running back and their top receiver, and Saints quarterback Spencer Rattler is on a hot streak. Part of the difference is still unexplained.",
-   "story": "Atlanta is on its backup quarterback, with Michael Penix Jr. on injured reserve, and is also without running back Bijan Robinson and receiver Drake London, which weakens the Falcons. New Orleans starts Spencer Rattler for a fourth straight game with Tyler Shough out (shoulder), and the Saints have won two of Rattler's last three starts, including a 41-16 win over Arizona. Week 17 injury reports were not yet posted.",
+   "story": "Atlanta is on its backup quarterback, Daniel Jones, with Michael Penix Jr. on injured reserve, and coach Kevin Stefanski has not committed to running back Bijan Robinson (knee) or receiver Drake London (concussion protocol) playing. New Orleans starts Spencer Rattler for a fourth straight game with Tyler Shough out (shoulder), and the Saints have won two of Rattler's last three starts.",
    "numbers": {
     "injury_pts": {
      "Atlanta Falcons": 3.4
@@ -1543,6 +1564,11 @@
     "gap_left": 0.5
    },
    "sources": [
+    {
+     "source": "Newsweek",
+     "url": "https://newsweek.com/sports/nfl/falcons-hc-kevin-stefanski-provides-major-injury-update-on-two-star-players-12883206",
+     "date": "2026-12-29"
+    },
     {
      "source": "DK Network",
      "url": "https://dknetwork.draftkings.com/2026/12/22/nfl-injury-report-week-16/",
@@ -1556,7 +1582,11 @@
      "url": "https://dknetwork.draftkings.com/2026/12/22/nfl-injury-report-week-16/",
      "date": "2026-12-24"
     }
-   ]
+   ],
+   "update": {
+    "text": "Falcons coach Kevin Stefanski has not committed to Bijan Robinson or Drake London playing.",
+    "at": "2026-12-30T10:55:00-05:00"
+   }
   },
   "2026_17_LA_TB": {
    "checked": "2026-12-28T10:38:57-05:00",

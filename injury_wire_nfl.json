@@ -1,21 +1,21 @@
 {
  "sport": "nfl",
  "week": 17,
- "generated": "2026-12-29T10:36:37-05:00",
+ "generated": "2026-12-30T10:55:00-05:00",
  "movers": [
   {
    "team": "NYJ",
    "tag": "QB",
-   "text": "Jets quarterback Geno Smith is believed to have an MCL injury in his left knee and will have tests; rookie Cade Klubnik, who threw two touchdowns in relief, would likely start.",
-   "source": "KSL (AP)",
-   "url": "https://www.ksl.com/article/51654900/jets-quarterback-geno-smith-believed-to-have-an-mcl-injury-in-left-knee-and-will-undergo-tests",
-   "date": "2026-12-28",
+   "text": "Jets coach Aaron Glenn said quarterback Geno Smith (believed sprained MCL) starts if healthy; rookie Cade Klubnik starts if not.",
+   "source": "Newsweek",
+   "url": "https://newsweek.com/sports/nfl/jets-hc-aaron-glenn-reveals-qb-plan-for-week-17-12882063",
+   "date": "2026-12-29",
    "qb_status": "uncertain"
   },
   {
    "team": "PIT",
    "tag": "QB",
-   "text": "Steelers rookie Drew Allar starts Week 17 at Tennessee after Will Howard threw four interceptions in a 16-6 loss; Mason Rudolph (hamstring) is out.",
+   "text": "Steelers rookie Drew Allar starts Week 17 at Tennessee after Will Howard threw four interceptions in a 16-6 loss; Mason Mason Rudolph (hamstring) is out.",
    "source": "NFL.com",
    "url": "https://www.nfl.com/news/steelers-to-start-qb-drew-allar-in-week-17-vs-titans",
    "date": "2026-12-27",
@@ -24,20 +24,20 @@
   {
    "team": "NE",
    "tag": "QB",
-   "text": "Patriots quarterback Drake Maye (fractured fibula) is not expected to play against Denver, per Albert Breer; Tommy DeVito (ribs) is expected to start.",
-   "source": "NBC Sports Boston",
-   "url": "https://www.nbcboston.com/news/local/drake-maye-not-expected-week-17-broncos-albert-breer/4067054/",
+   "text": "Patriots quarterback Drake Maye (fractured fibula) will not practice this week and is out; Tommy DeVito starts, with a possible Week 18 return.",
+   "source": "ESPN",
+   "url": "https://www.espn.co.uk/nfl/story/_/id/50902045/patriots-qb-drake-maye-not-practicing-likely-vs-broncos",
    "date": "2026-12-29",
-   "qb_status": "uncertain"
+   "qb_status": "settled"
   },
   {
    "team": "ARI",
    "tag": "QB",
-   "qb_status": "uncertain",
-   "text": "Cardinals rookie Carson Beck started Sunday's 41-16 loss at New Orleans; Kedon Slovis (chest) was out, and the Week 17 starter is not announced.",
-   "source": "NFL.com news roundup",
-   "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-thursday-dec-24",
-   "date": "2026-12-27"
+   "qb_status": "new_starter",
+   "text": "Cardinals coach Mike LaFleur confirmed rookie Carson Beck starts Week 17 even if Kedon Slovis (abdomen) is available.",
+   "source": "The Fantasy Footballers",
+   "url": "https://www.thefantasyfootballers.com/news/655709/carson-beck-confirmed-starter-for-week-17/",
+   "date": "2026-12-28"
   },
   {
    "team": "CIN",
@@ -54,10 +54,10 @@
    {
     "team": "NYJ",
     "tag": "QB",
-    "text": "Jets quarterback Geno Smith is believed to have an MCL injury in his left knee and will have tests; rookie Cade Klubnik, who threw two touchdowns in relief, would likely start.",
-    "source": "KSL (AP)",
-    "url": "https://www.ksl.com/article/51654900/jets-quarterback-geno-smith-believed-to-have-an-mcl-injury-in-left-knee-and-will-undergo-tests",
-    "date": "2026-12-28",
+    "text": "Jets coach Aaron Glenn said quarterback Geno Smith (believed sprained MCL) starts if healthy; rookie Cade Klubnik starts if not.",
+    "source": "Newsweek",
+    "url": "https://newsweek.com/sports/nfl/jets-hc-aaron-glenn-reveals-qb-plan-for-week-17-12882063",
+    "date": "2026-12-29",
     "qb_status": "uncertain"
    }
   ],
@@ -65,7 +65,7 @@
    {
     "team": "PIT",
     "tag": "QB",
-    "text": "Steelers rookie Drew Allar starts Week 17 at Tennessee after Will Howard threw four interceptions in a 16-6 loss; Mason Rudolph (hamstring) is out.",
+    "text": "Steelers rookie Drew Allar starts Week 17 at Tennessee after Will Howard threw four interceptions in a 16-6 loss; Mason Mason Rudolph (hamstring) is out.",
     "source": "NFL.com",
     "url": "https://www.nfl.com/news/steelers-to-start-qb-drew-allar-in-week-17-vs-titans",
     "date": "2026-12-27",
@@ -76,11 +76,11 @@
    {
     "team": "NE",
     "tag": "QB",
-    "text": "Patriots quarterback Drake Maye (fractured fibula) is not expected to play against Denver, per Albert Breer; Tommy DeVito (ribs) is expected to start.",
-    "source": "NBC Sports Boston",
-    "url": "https://www.nbcboston.com/news/local/drake-maye-not-expected-week-17-broncos-albert-breer/4067054/",
+    "text": "Patriots quarterback Drake Maye (fractured fibula) will not practice this week and is out; Tommy DeVito starts, with a possible Week 18 return.",
+    "source": "ESPN",
+    "url": "https://www.espn.co.uk/nfl/story/_/id/50902045/patriots-qb-drake-maye-not-practicing-likely-vs-broncos",
     "date": "2026-12-29",
-    "qb_status": "uncertain"
+    "qb_status": "settled"
    }
   ],
   "CIN": [
@@ -98,11 +98,11 @@
    {
     "team": "ARI",
     "tag": "QB",
-    "qb_status": "uncertain",
-    "text": "Cardinals rookie Carson Beck started Sunday's 41-16 loss at New Orleans; Kedon Slovis (chest) was out, and the Week 17 starter is not announced.",
-    "source": "NFL.com news roundup",
-    "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-thursday-dec-24",
-    "date": "2026-12-27"
+    "qb_status": "new_starter",
+    "text": "Cardinals coach Mike LaFleur confirmed rookie Carson Beck starts Week 17 even if Kedon Slovis (abdomen) is available.",
+    "source": "The Fantasy Footballers",
+    "url": "https://www.thefantasyfootballers.com/news/655709/carson-beck-confirmed-starter-for-week-17/",
+    "date": "2026-12-28"
    }
   ],
   "NO": [
