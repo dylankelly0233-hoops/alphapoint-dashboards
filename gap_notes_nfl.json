@@ -1,6 +1,6 @@
 {
  "sport": "nfl",
- "generated": "2026-12-30T11:45:00-05:00",
+ "generated": "2026-12-30T17:37:15-05:00",
  "teams": {
   "JAX": {
    "checked": "2026-12-28T10:38:57-05:00",
@@ -290,17 +290,17 @@
    ]
   },
   "CIN": {
+   "checked": "2026-12-30T17:37:15-05:00",
    "watch": [
     {
      "direction": "unclear",
      "since": "2026-12-26",
-     "text": "Bengals quarterback Joe Burrow is playing through a rib injury that is not fractured, according to a report, and is expected to play Thursday against Baltimore.",
-     "source": "Yardbarker",
-     "url": "https://www.yardbarker.com/nfl/articles/joe_burrows_ribs_are_not_fractured_report_says_with_ravens_up_thursday/s1_17668_44768303",
-     "date": "2026-12-27"
+     "text": "Bengals quarterback Joe Burrow played through a rib injury and was a full participant in practice, so he is expected to start Thursday against Baltimore.",
+     "source": "NFL injury report",
+     "url": "https://www.nfl.com/injuries/",
+     "date": "2026-12-30"
     }
-   ],
-   "checked": "2026-12-30T10:55:00-05:00"
+   ]
   },
   "CAR": {
    "watch": [
@@ -362,7 +362,7 @@
    "checked": "2026-12-27T09:20:32-05:00"
   },
   "ATL": {
-   "checked": "2026-12-30T10:55:00-05:00",
+   "checked": "2026-12-30T17:37:15-05:00",
    "watch": [
     {
      "direction": "too_high",
@@ -371,6 +371,14 @@
      "source": "DK Network",
      "url": "https://dknetwork.draftkings.com/2026/12/22/nfl-injury-report-week-16/",
      "date": "2026-12-24"
+    },
+    {
+     "direction": "too_low",
+     "since": "2026-12-30",
+     "text": "Falcons running back Bijan Robinson missed Week 16 and returned to full practice, so he may be back for Week 17.",
+     "source": "Atlanta Falcons",
+     "url": "https://www.atlantafalcons.com/news/falcons-injury-report-rb-bijan-robinson-cb-c-j-henderson-returns-to-full-practice-participation",
+     "date": "2026-12-30"
     }
    ]
   },
@@ -1471,15 +1479,20 @@
    }
   },
   "2026_17_BAL_CIN": {
-   "checked": "2026-12-30T10:55:00-05:00",
+   "checked": "2026-12-30T17:37:15-05:00",
    "verdict": "partly",
    "why": "Ravens quarterback Lamar Jackson is on injured reserve and several Baltimore defenders are hurt, which helps Cincinnati. Part of the difference is still unexplained.",
-   "story": "Baltimore is on a short week with Jacoby Brissett at quarterback while Lamar Jackson is on injured reserve (thumb). The Ravens' secondary is thin: Mike Green and Jaylinn Hawkins are out, cornerback Nate Wiggins is doubtful, and safety Kyle Hamilton and cornerback Marlon Humphrey are questionable. Cincinnati's Joe Burrow is expected to start through a rib injury, and running back Chase Brown is questionable.",
-   "basis": "reported",
+   "story": "Joe Burrow practiced fully on the official report despite a rib injury, and Chase Brown also practiced fully, so Cincinnati's offense looks intact. Baltimore is on a short week with Jacoby Brissett at quarterback while Lamar Jackson is on injured reserve (thumb). Safety Kyle Hamilton, cornerback Marlon Humphrey and tackle Ronnie Stanley did not practice, so the Ravens are thin on defense.",
+   "basis": "official",
    "numbers": {
     "gap_left": 2.0
    },
    "sources": [
+    {
+     "source": "NFL injury report",
+     "url": "https://www.nfl.com/injuries/",
+     "date": "2026-12-30"
+    },
     {
      "source": "Bleacher Report",
      "url": "https://bleacherreport.com/articles/25540211-joe-burrow-injury-update-latest-rumors-bengals-qbs-ribs-ahead-ravens-game-new-years-eve",
@@ -1488,11 +1501,6 @@
     {
      "source": "SI",
      "url": "https://www.si.com/betting/ravens-vs-bengals-prediction-odds-spread-injuries-trends-for-thursday-night-football-in-nfl-week-17-2026",
-     "date": "2026-12-28"
-    },
-    {
-     "source": "Yahoo Sports",
-     "url": "https://sports.yahoo.com/nfl/articles/bengals-estimated-first-injury-report-010332391.html",
      "date": "2026-12-28"
     }
    ],
@@ -1506,6 +1514,10 @@
    ],
    "swings": {
     "BAL": "Baltimore is on a short week and missing defenders Mike Green and Jaylinn Hawkins, with cornerback Nate Wiggins doubtful, on the early-week report (Yahoo Sports, Dec. 28)."
+   },
+   "update": {
+    "text": "Joe Burrow and Chase Brown were full participants in Wednesday's practice.",
+    "at": "2026-12-30T17:37:15-05:00"
    }
   },
   "2026_17_IND_CLE": {
@@ -1552,11 +1564,11 @@
    }
   },
   "2026_17_NO_ATL": {
-   "checked": "2026-12-30T10:55:00-05:00",
+   "checked": "2026-12-30T17:37:15-05:00",
    "verdict": "partly",
    "basis": "reported",
    "why": "Falcons are without a regular starting quarterback, a star running back and their top receiver, and Saints quarterback Spencer Rattler is on a hot streak. Part of the difference is still unexplained.",
-   "story": "Atlanta is on its backup quarterback, Daniel Jones, with Michael Penix Jr. on injured reserve, and coach Kevin Stefanski has not committed to running back Bijan Robinson (knee) or receiver Drake London (concussion protocol) playing. New Orleans starts Spencer Rattler for a fourth straight game with Tyler Shough out (shoulder), and the Saints have won two of Rattler's last three starts.",
+   "story": "Atlanta starts backup Daniel Jones with Michael Penix Jr. on injured reserve. Running back Bijan Robinson returned to full practice after missing Week 16, which helps the Falcons, while receiver Drake London is still in the concussion protocol. New Orleans starts Spencer Rattler for a fourth straight game with Tyler Shough out (shoulder).",
    "numbers": {
     "injury_pts": {
      "Atlanta Falcons": 3.4
@@ -1564,6 +1576,11 @@
     "gap_left": 0.5
    },
    "sources": [
+    {
+     "source": "Atlanta Falcons",
+     "url": "https://www.atlantafalcons.com/news/falcons-injury-report-rb-bijan-robinson-cb-c-j-henderson-returns-to-full-practice-participation",
+     "date": "2026-12-30"
+    },
     {
      "source": "Newsweek",
      "url": "https://newsweek.com/sports/nfl/falcons-hc-kevin-stefanski-provides-major-injury-update-on-two-star-players-12883206",
@@ -1584,8 +1601,8 @@
     }
    ],
    "update": {
-    "text": "Falcons coach Kevin Stefanski has not committed to Bijan Robinson or Drake London playing.",
-    "at": "2026-12-30T10:55:00-05:00"
+    "text": "Falcons running back Bijan Robinson returned to full practice.",
+    "at": "2026-12-30T17:37:15-05:00"
    }
   },
   "2026_17_LA_TB": {

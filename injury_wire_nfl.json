@@ -1,7 +1,7 @@
 {
  "sport": "nfl",
  "week": 17,
- "generated": "2026-12-30T10:55:00-05:00",
+ "generated": "2026-12-30T17:37:15-05:00",
  "movers": [
   {
    "team": "NYJ",
@@ -42,10 +42,10 @@
   {
    "team": "CIN",
    "tag": "QB",
-   "text": "Bengals quarterback Joe Burrow is playing through a rib injury (not fractured, per a report) and is expected to play Thursday against Baltimore.",
-   "source": "Yardbarker",
-   "url": "https://www.yardbarker.com/nfl/articles/joe_burrows_ribs_are_not_fractured_report_says_with_ravens_up_thursday/s1_17668_44768303",
-   "date": "2026-12-27",
+   "text": "Bengals quarterback Joe Burrow (ribs) was a full participant in practice, and running back Chase Brown also practiced fully; guard Dalton Risner and cornerback Dax Hill did not practice.",
+   "source": "NFL injury report",
+   "url": "https://www.nfl.com/injuries/",
+   "date": "2026-12-30",
    "qb_status": "uncertain"
   }
  ],
@@ -87,10 +87,10 @@
    {
     "team": "CIN",
     "tag": "QB",
-    "text": "Bengals quarterback Joe Burrow is playing through a rib injury (not fractured, per a report) and is expected to play Thursday against Baltimore.",
-    "source": "Yardbarker",
-    "url": "https://www.yardbarker.com/nfl/articles/joe_burrows_ribs_are_not_fractured_report_says_with_ravens_up_thursday/s1_17668_44768303",
-    "date": "2026-12-27",
+    "text": "Bengals quarterback Joe Burrow (ribs) was a full participant in practice, and running back Chase Brown also practiced fully; guard Dalton Risner and cornerback Dax Hill did not practice.",
+    "source": "NFL injury report",
+    "url": "https://www.nfl.com/injuries/",
+    "date": "2026-12-30",
     "qb_status": "uncertain"
    }
   ],
@@ -166,6 +166,16 @@
     "source": "NFL injury report",
     "url": "https://www.nfl.com/injuries/",
     "date": "2026-12-28"
+   }
+  ],
+  "ATL": [
+   {
+    "team": "ATL",
+    "tag": "RETURNING",
+    "text": "Falcons running back Bijan Robinson (knee, missed Week 16) returned to full practice participation; receiver Drake London remains in the concussion protocol.",
+    "source": "Atlanta Falcons",
+    "url": "https://www.atlantafalcons.com/news/falcons-injury-report-rb-bijan-robinson-cb-c-j-henderson-returns-to-full-practice-participation",
+    "date": "2026-12-30"
    }
   ]
  }

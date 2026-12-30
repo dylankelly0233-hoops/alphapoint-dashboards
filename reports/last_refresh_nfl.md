@@ -1,5 +1,5 @@
-Date: 2026-12-30 10:58
+Date: 2026-12-30 17:37
 Status: pushed
-Week 17 (Thursday BAL@CIN, rest Jan 3-4); inputs built 2026-12-30 10:19 ET. Full run; Week 17 Wednesday reports were not found by search, so only starters and QB news were updated.
-Injury Wire: 5 items; updated NYJ (Smith starts if healthy, else Klubnik), NE (Maye won't practice, out), ARI (Beck confirmed).
-Research Assistant: re-checked NYJ-MIN, LV-ARI, DEN-NE, PHI-SF, NO-ATL, BAL-CIN; other games and teams carry older stamps. ! Not verified: Willis/McCord (MIA), Burrow/Brissett official status, McCarthy (NYG), Lions injuries.
+Week 17 (Thursday BAL@CIN, rest Jan 3); inputs built 2026-12-30 17:20 ET. Full run, evening; Sunday teams' Wednesday reports not posted on NFL.com yet.
+Injury Wire: 6 items; updated CIN (Burrow, Brown full practice), added ATL (Bijan Robinson back at full practice).
+Research Assistant: re-checked BAL-CIN, NO-ATL; other games and teams carry the 10:55 AM stamps. ! Not verified: Geno Smith practice/MRI, Eagles and 49ers QBs, Lions injuries.
