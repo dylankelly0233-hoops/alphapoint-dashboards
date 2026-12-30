@@ -1,6 +1,6 @@
 {
  "sport": "nfl",
- "generated": "2026-12-30T10:55:00-05:00",
+ "generated": "2026-12-30T11:45:00-05:00",
  "teams": {
   "JAX": {
    "checked": "2026-12-28T10:38:57-05:00",
@@ -417,7 +417,7 @@
    ]
   },
   "WAS": {
-   "checked": "2026-12-26T13:20:25-05:00",
+   "checked": "2026-12-30T11:45:00-05:00",
    "watch": []
   }
  },
@@ -1272,20 +1272,20 @@
    }
   },
   "2026_17_WAS_JAX": {
-   "checked": "2026-12-28T10:38:57-05:00",
+   "checked": "2026-12-30T11:45:00-05:00",
    "verdict": "unexplained",
-   "basis": "reported",
+   "basis": "official",
    "why": "We found no news that explains the difference; Week 17 lineups are not set yet.",
-   "story": "Jaguars quarterback Trevor Lawrence returned from his concussion and started Sunday's 30-24 win at Dallas. Washington receiver Treylon Burks is out and Stefon Diggs (knee) was limited last week.",
+   "story": "Jaguars quarterback Trevor Lawrence returned from his concussion and started Sunday's 30-24 win at Dallas. Washington receivers Stefon Diggs (illness) and Treylon Burks (quad) did not practice this week, and no game statuses are posted yet.",
    "sources": [
+    {
+     "source": "Commanders injury report",
+     "url": "https://www.commanders.com/team/injury-report",
+     "date": "2026-12-30"
+    },
     {
      "source": "NFL.com news roundup",
      "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-thursday-dec-24",
-     "date": "2026-12-24"
-    },
-    {
-     "source": "DK Network",
-     "url": "https://dknetwork.draftkings.com/2026/12/22/nfl-injury-report-week-16/",
      "date": "2026-12-24"
     }
    ],

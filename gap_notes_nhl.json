@@ -1,6 +1,6 @@
 {
  "sport": "nhl",
- "generated": "2026-12-29T20:20:44-05:00",
+ "generated": "2026-12-30T11:45:00-05:00",
  "teams": {
   "NSH": {
    "checked": "2026-12-29T14:21:50-05:00",
@@ -212,22 +212,22 @@
    }
   },
   "NYI": {
-   "checked": "2026-12-27T17:17:46-05:00",
+   "checked": "2026-12-30T11:45:00-05:00",
    "tonight": {
-    "gid": "20261227_OTT_NYI",
-    "text": "Semyon Varlamov is expected in goal; Ilya Sorokin is day-to-day with a lower-body injury.",
+    "gid": "20261230_WSH_NYI",
+    "text": "Ilya Sorokin is likely in goal after missing about a week with a muscle issue. Center Bo Horvat is on injured reserve.",
     "source": "Daily Faceoff starting goalies",
-    "url": "https://www.dailyfaceoff.com/starting-goalies/2026-12-27",
-    "date": "2026-12-27"
+    "url": "https://www.dailyfaceoff.com/starting-goalies",
+    "date": "2026-12-30"
    },
    "watch": [],
-   "goalie": "Semyon Varlamov",
+   "goalie": "Ilya Sorokin",
    "goalie_status": "expected",
-   "injuries": "Ilya Sorokin is day-to-day; Ryan Pulock, Anthony Duclair, Mitchell Chaffee and Bo Horvat are out.",
+   "injuries": "Bo Horvat (since Dec 21), Anthony Duclair and Mitchell Chaffee are out; Alexander Romanov and Kyle Palmieri are on injured reserve.",
    "injuries_source": {
     "source": "CBS Sports NHL injuries",
     "url": "https://www.cbssports.com/nhl/injuries/",
-    "date": "2026-12-27"
+    "date": "2026-12-30"
    }
   },
   "CBJ": {
@@ -307,22 +307,22 @@
    }
   },
   "WSH": {
-   "checked": "2026-12-28T17:35:00-05:00",
+   "checked": "2026-12-30T11:45:00-05:00",
    "tonight": {
-    "gid": "20261228_EDM_WSH",
-    "text": "Logan Thompson is expected in goal; defenseman Jakob Chychrun is a game-time decision.",
+    "gid": "20261230_WSH_NYI",
+    "text": "Logan Thompson is confirmed in goal. Right wing Jordan Kyrou is day-to-day; center Boone Jenner is out.",
     "source": "Daily Faceoff starting goalies",
     "url": "https://www.dailyfaceoff.com/starting-goalies",
-    "date": "2026-12-28"
+    "date": "2026-12-30"
    },
    "watch": [],
    "goalie": "Logan Thompson",
-   "goalie_status": "expected",
-   "injuries": "Jordan Kyrou and Boone Jenner are out; Matt Roy is day-to-day and Jakob Chychrun is a game-time decision.",
+   "goalie_status": "confirmed",
+   "injuries": "Boone Jenner (since Dec 19) is out; Jordan Kyrou is day-to-day.",
    "injuries_source": {
     "source": "CBS Sports NHL injuries",
     "url": "https://www.cbssports.com/nhl/injuries/",
-    "date": "2026-12-28"
+    "date": "2026-12-30"
    }
   },
   "VAN": {
