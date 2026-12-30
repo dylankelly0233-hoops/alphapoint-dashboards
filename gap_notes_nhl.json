@@ -1,6 +1,6 @@
 {
  "sport": "nhl",
- "generated": "2026-12-29T19:22:48-05:00",
+ "generated": "2026-12-29T20:20:44-05:00",
  "teams": {
   "NSH": {
    "checked": "2026-12-29T14:21:50-05:00",
@@ -136,10 +136,10 @@
    }
   },
   "ANA": {
-   "checked": "2026-12-29T14:21:50-05:00",
+   "checked": "2026-12-29T20:20:44-05:00",
    "tonight": {
     "gid": "20261229_TOR_ANA",
-    "text": "Lukas Dostal is confirmed in goal.",
+    "text": "Lukas Dostal confirmed in goal; Troy Terry is out.",
     "source": "Daily Faceoff starting goalies",
     "url": "https://www.dailyfaceoff.com/starting-goalies",
     "date": "2026-12-29"
@@ -549,17 +549,17 @@
    }
   },
   "TOR": {
-   "checked": "2026-12-29T14:21:50-05:00",
+   "checked": "2026-12-29T20:20:44-05:00",
    "tonight": {
     "gid": "20261229_TOR_ANA",
-    "text": "Anthony Stolarz is expected in goal.",
+    "text": "Anthony Stolarz confirmed in goal.",
     "source": "Daily Faceoff starting goalies",
     "url": "https://www.dailyfaceoff.com/starting-goalies",
     "date": "2026-12-29"
    },
    "watch": [],
    "goalie": "Anthony Stolarz",
-   "goalie_status": "expected",
+   "goalie_status": "confirmed",
    "injuries": "Marshall Rifai, Miles Wood and William Villeneuve are out.",
    "injuries_source": {
     "source": "CBS Sports NHL injuries",
@@ -1811,11 +1811,11 @@
    ]
   },
   "20261229_TOR_ANA": {
-   "checked": "2026-12-29T14:21:50-05:00",
+   "checked": "2026-12-29T20:20:44-05:00",
    "verdict": "partly",
    "basis": "reported",
-   "why": "Anaheim backup goalie Ville Husso and forward Troy Terry are out, and Toronto goalie Anthony Stolarz is unconfirmed. Much of the difference is still unexplained.",
-   "story": "Anaheim has Lukas Dostal confirmed in goal; forward Troy Terry and backup Ville Husso are out. Toronto expects Anthony Stolarz, unconfirmed.",
+   "why": "Anaheim backup goalie Ville Husso and forward Troy Terry are out; both starting goalies are confirmed. Much of the difference is still unexplained.",
+   "story": "Anaheim has Lukas Dostal confirmed in goal; forward Troy Terry and backup Ville Husso are out. Toronto's Anthony Stolarz is now confirmed to start.",
    "numbers": {
     "gap_left": 0.3
    },
@@ -1833,12 +1833,16 @@
    ],
    "reasons": [
     {
-     "text": "Anaheim has Lukas Dostal confirmed in goal; forward Troy Terry and backup Ville Husso are out. Toronto expects Anthony Stolarz, unconfirmed.",
+     "text": "Anaheim has Lukas Dostal confirmed in goal; forward Troy Terry and backup Ville Husso are out. Toronto's Anthony Stolarz is now confirmed to start.",
      "source": "Daily Faceoff / CBS Sports",
      "url": "https://www.dailyfaceoff.com/starting-goalies",
      "date": "2026-12-29"
     }
-   ]
+   ],
+   "update": {
+    "text": "Toronto's Anthony Stolarz is now confirmed as the starting goalie.",
+    "at": "2026-12-29T20:20:44-05:00"
+   }
   },
   "20261229_NJ_UTAH": {
    "checked": "2026-12-29T19:22:48-05:00",
