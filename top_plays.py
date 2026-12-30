@@ -737,8 +737,6 @@ def page(out):
     past = sorted([r for r in plays + removed if not r['id'].startswith(today)], key=lambda r: r['kick'], reverse=True)[:60]
     if past:
         body.append('<h2>Earlier</h2>' + ''.join(_card(r, grades.get(r['id'])) for r in past))
-    import desk_block                                  # private, same gate (2026-12-29)
-    body.insert(0, desk_block.block())
     import nba_props_log                               # private NBA player projections test, same gate (2026-12-27)
     body.append(nba_props_log.page_block())
     doc = (f'<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,'
