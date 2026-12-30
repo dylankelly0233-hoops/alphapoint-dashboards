@@ -1,6 +1,6 @@
 {
  "sport": "cbb",
- "generated": "2026-12-30T11:45:00-05:00",
+ "generated": "2026-12-30T11:42:53-05:00",
  "teams": {
   "Dayton": {
    "checked": "2026-12-29T04:20:03-05:00",
@@ -51,7 +51,7 @@
    "checked": "2026-12-29T19:22:48-05:00"
   },
   "North Carolina": {
-   "checked": "2026-12-30T11:45:00-05:00",
+   "checked": "2026-12-30T11:42:53-05:00",
    "watch": [
     {
      "direction": "too_high",
@@ -159,7 +159,7 @@
    "checked": "2026-12-01T18:30:00-05:00"
   },
   "Louisville": {
-   "checked": "2026-12-30T11:45:00-05:00",
+   "checked": "2026-12-30T11:42:53-05:00",
    "watch": [
     {
      "direction": "too_high",
@@ -607,7 +607,7 @@
    ]
   },
   "Providence": {
-   "checked": "2026-12-30T11:45:00-05:00",
+   "checked": "2026-12-30T11:42:53-05:00",
    "watch": [
     {
      "direction": "too_low",
@@ -639,15 +639,15 @@
    "checked": "2026-12-18T18:23:08-05:00"
   },
   "St. John's": {
-   "checked": "2026-12-30T11:45:00-05:00",
+   "checked": "2026-12-30T11:42:53-05:00",
    "watch": [
     {
-     "direction": "too_high",
+     "direction": "too_low",
      "since": "2026-12-23",
-     "text": "St. John's guard Ian Jackson (bone bruise) missed the Seton Hall game; his status at Providence is unconfirmed. Forward Zsombor Maronka is out four to six more weeks (foot).",
-     "source": "Storm The Paint",
-     "url": "https://stormthepaint.com/ian-jackson-will-miss-st-johns-basketball-game-against-seton-hall-with-bone-bruise",
-     "date": "2026-12-23"
+     "text": "St. John's guard Ian Jackson (bone bruise) missed the Seton Hall game and is expected back at Providence; coach Rick Pitino says he is 100% ready. Forward Zsombor Maronka is out four to six more weeks (foot).",
+     "source": "Yahoo Sports",
+     "url": "https://sports.yahoo.com/mens-college-basketball/articles/ian-jackson-set-return-bone-191524007.html",
+     "date": "2026-12-30"
     }
    ]
   },
@@ -689,7 +689,7 @@
    "checked": "2026-12-21T23:20:53-05:00"
   },
   "Xavier": {
-   "checked": "2026-12-30T11:45:00-05:00",
+   "checked": "2026-12-30T11:42:53-05:00",
    "watch": [
     {
      "direction": "too_high",
@@ -760,8 +760,17 @@
    "watch": []
   },
   "Georgetown": {
-   "watch": [],
-   "checked": "2026-12-30T11:45:00-05:00"
+   "checked": "2026-12-30T11:42:53-05:00",
+   "watch": [
+    {
+     "direction": "too_high",
+     "since": "2026-12-30",
+     "text": "Georgetown guard Elmarko Jackson (15 points a game) broke his right foot in practice and will miss at least six weeks, so he is out against Xavier; our rating was built with him.",
+     "source": "Yahoo Sports (AP)",
+     "url": "https://sports.yahoo.com/mens-college-basketball/articles/georgetown-guard-elmarko-jackson-miss-154036041.html",
+     "date": "2026-12-30"
+    }
+   ]
   },
   "UCLA": {
    "watch": [
@@ -1030,7 +1039,7 @@
   },
   "Virginia Tech": {
    "watch": [],
-   "checked": "2026-12-30T11:45:00-05:00"
+   "checked": "2026-12-30T11:42:53-05:00"
   },
   "Oklahoma State": {
    "checked": "2026-12-24T11:41:46-05:00",
@@ -1063,7 +1072,7 @@
    "checked": "2026-12-02T18:15:00-05:00"
   },
   "California": {
-   "checked": "2026-12-30T11:45:00-05:00",
+   "checked": "2026-12-30T11:42:53-05:00",
    "watch": [
     {
      "direction": "too_low",
@@ -5401,7 +5410,16 @@
    "swings": {
     "St. John's": "We found no news that explains why the market's view of St. John's changed since its last game."
    },
-   "checked": "2026-12-29T16:21:09-05:00"
+   "checked": "2026-12-30T11:42:53-05:00",
+   "story": "St. John's guard Ian Jackson is expected back at Providence after missing the Seton Hall game with a knee bone bruise; coach Rick Pitino says he is 100% ready. That helps the Red Storm. St. John's is still without forward Zsombor Maronka (foot).",
+   "basis": "reported",
+   "sources": [
+    {
+     "source": "Yahoo Sports",
+     "url": "https://sports.yahoo.com/mens-college-basketball/articles/ian-jackson-set-return-bone-191524007.html",
+     "date": "2026-12-30"
+    }
+   ]
   },
   "401921891": {
    "swings": {
@@ -5420,6 +5438,18 @@
     "St. Bonaventure": "Starter Benjamin Bill missed St. Bonaventure's Dec 16 and Dec 19 games, and the Bonnies then beat Roberts Wesleyan 88-41 on Dec 28 (box score data); we found no report on his status."
    },
    "checked": "2026-12-29T17:21:08-05:00"
+  },
+  "401920579": {
+   "checked": "2026-12-30T11:42:53-05:00",
+   "story": "Georgetown guard Elmarko Jackson, its leading scorer at about 15 points a game, broke his right foot in practice and is out for at least six weeks, including this game against Xavier. That weakens the Hoyas.",
+   "basis": "reported",
+   "sources": [
+    {
+     "source": "Yahoo Sports (AP)",
+     "url": "https://sports.yahoo.com/mens-college-basketball/articles/georgetown-guard-elmarko-jackson-miss-154036041.html",
+     "date": "2026-12-30"
+    }
+   ]
   }
  }
 }

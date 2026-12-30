@@ -1,5 +1,5 @@
-Date: 2026-12-29 16:46
+Date: 2026-12-30 11:42
 Status: pushed
-Week 20261229; inputs built 16:24 ET. Injury Wire: 8 items; morning: Florida State (Rancik doubtful), Louisville (Trimble game-time). Late: added Northwestern (West questionable), Kansas Stokes now expected back.
-Research Assistant: late re-check of the 16:21 catch-up; updated Chicago State @ Northwestern, Kansas watch. Other gap_flag games untouched.
-Warning: USC / Purdue (Rice, Arenas) is Wednesday, not tonight; status unconfirmed.
+Week 20261230; inputs built 11:26 ET. Injury Wire: 8 items (full refresh); movers: Georgetown (Elmarko Jackson out 6+ weeks), North Carolina (Avdalas still out), Louisville (Trimble game-time), St. John's (Ian Jackson back).
+Research Assistant: re-check of the 11:21 catch-up; no gap_flag games today; added Georgetown watch + Xavier @ Georgetown story, St. John's @ Providence story/watch update; stamped today's teams.
+Warning: web search weak; Cal / Virginia Tech / Oregon / Ohio State news not separately verified.

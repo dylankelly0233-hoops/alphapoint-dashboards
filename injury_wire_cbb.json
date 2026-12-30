@@ -1,57 +1,47 @@
 {
  "sport": "cbb",
- "week": 20261229,
- "generated": "2026-12-29T16:46:26-05:00",
+ "week": 20261230,
+ "generated": "2026-12-30T11:42:53-05:00",
  "movers": [
   {
-   "team": "Florida State",
+   "team": "Georgetown",
    "tag": "KEY",
-   "player": "Sebastian Rancik",
-   "status": "doubtful",
-   "text": "Florida State's leading scorer Sebastian Rancik (ankle, 21.6 points a game) is listed doubtful for Tuesday's ACC opener against Syracuse on the first ACC availability report. Guard Anthony Robinson II is a game-time decision.",
+   "player": "Elmarko Jackson",
+   "status": "out",
+   "text": "Georgetown guard Elmarko Jackson (15 points a game) broke his right foot in practice and will miss at least six weeks; he is out for Wednesday's home game against Xavier.",
+   "source": "Yahoo Sports (AP)",
+   "url": "https://sports.yahoo.com/mens-college-basketball/articles/georgetown-guard-elmarko-jackson-miss-154036041.html",
+   "date": "2026-12-30"
+  },
+  {
+   "team": "North Carolina",
+   "tag": "KEY",
+   "player": "Neo Avdalas",
+   "status": "out",
+   "text": "North Carolina guard Neo Avdalas (fractured left wrist, out since Nov. 13) is out again for the ACC opener vs Cal, per the first ACC availability report.",
    "source": "On3",
-   "url": "https://www.on3.com/teams/florida-state-seminoles/news/leading-scorer-sebastian-rancik-listed-as-doubtful-for-fsu-game-vs-syracuse/",
-   "date": "2026-12-29"
+   "url": "https://www.on3.com/teams/north-carolina-tar-heels/news/unc-basketball-injury-update-first-report-for-california-game/",
+   "date": "2026-12-30"
   },
   {
    "team": "Louisville",
    "tag": "RETURNING",
    "player": "Seth Trimble",
    "status": "questionable",
-   "text": "Louisville guard Seth Trimble (right ankle) has missed games since Dec. 5; coach Pat Kelsey calls him a game-time decision for Wednesday's ACC opener at Virginia Tech. Availability report is due 6 p.m. Dec. 30.",
+   "text": "Louisville guard Seth Trimble (ankle, out since Dec. 5) is a game-time decision at Virginia Tech, per coach Pat Kelsey; guard Isaac Ellis is out. Second ACC report due 6 p.m.",
    "source": "Louisville Courier Journal (Yahoo Sports)",
    "url": "https://sports.yahoo.com/mens-college-basketball/articles/seth-trimble-play-louisville-basketball-132114403.html",
-   "date": "2026-12-29"
+   "date": "2026-12-30"
   },
   {
-   "team": "USC",
-   "tag": "KEY",
-   "player": "Rodney Rice",
-   "status": "out",
-   "text": "USC guards Rodney Rice and Alijah Arenas both missed the Dec. 22 win over Western Michigan; coach Eric Musselman has given no return timeline for either.",
+   "team": "St. John's",
+   "tag": "RETURNING",
+   "player": "Ian Jackson",
+   "status": "returning",
+   "text": "St. John's guard Ian Jackson (knee bone bruise) missed the Dec. 23 Seton Hall game and is expected to play at Providence; coach Rick Pitino says he is fully available.",
    "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/mens-college-basketball/articles/usc-mens-basketball-defeats-western-022155515.html",
-   "date": "2026-12-23"
-  },
-  {
-   "team": "Florida",
-   "tag": "KEY",
-   "player": "Boogie Fland",
-   "status": "out",
-   "text": "Florida guard Boogie Fland (shoulder) has missed seven straight games and is week-to-week; Urban Klavzar has taken over in the backcourt.",
-   "source": "Yardbarker",
-   "url": "https://www.yardbarker.com/college_basketball/articles/gators_boogie_fland_injury_news_forces_florida_to_make_key_adjustment/s1_17812_44766007",
-   "date": "2026-12-27"
-  },
-  {
-   "team": "Northwestern",
-   "tag": "KEY",
-   "player": "Jake West",
-   "status": "questionable",
-   "text": "Northwestern guard Jake West (18.0 points a game, knee) missed the last two games and is listed questionable for Tuesday against Chicago State; the school has not confirmed his status.",
-   "source": "Northwestern Athletics",
-   "url": "https://nusports.com/news/2026/12/28/wildcats-set-for-non-conference-finale-versus-chicago-state",
-   "date": "2026-12-29"
+   "url": "https://sports.yahoo.com/mens-college-basketball/articles/ian-jackson-set-return-bone-191524007.html",
+   "date": "2026-12-30"
   }
  ],
  "teams": {
@@ -65,18 +55,6 @@
     "source": "Yahoo Sports",
     "url": "https://sports.yahoo.com/mens-college-basketball/articles/oklahoma-states-jordan-burks-undergoes-170038628.html",
     "date": "2026-12-22"
-   }
-  ],
-  "Kansas": [
-   {
-    "team": "Kansas",
-    "tag": "RETURNING",
-    "player": "Tyran Stokes",
-    "status": "returning",
-    "text": "Kansas forward Tyran Stokes (knee bone bruise) missed three games and is expected back Tuesday against LSU-New Orleans; coach Bill Self said he is feeling much better.",
-    "source": "Through the Phog",
-    "url": "https://throughthephog.com/is-tyran-stokes-playing-today-the-kansas-star-appears-set-for-final-non-conference-game",
-    "date": "2026-12-29"
    }
   ],
   "Syracuse": [
@@ -115,52 +93,52 @@
     "date": "2026-12-27"
    }
   ],
-  "Florida State": [
-   {
-    "team": "Florida State",
-    "tag": "KEY",
-    "player": "Sebastian Rancik",
-    "status": "doubtful",
-    "text": "Florida State's leading scorer Sebastian Rancik (ankle, 21.6 points a game) is listed doubtful for Tuesday's ACC opener against Syracuse on the first ACC availability report. Guard Anthony Robinson II is a game-time decision.",
-    "source": "On3",
-    "url": "https://www.on3.com/teams/florida-state-seminoles/news/leading-scorer-sebastian-rancik-listed-as-doubtful-for-fsu-game-vs-syracuse/",
-    "date": "2026-12-29"
-   }
-  ],
   "Louisville": [
    {
     "team": "Louisville",
     "tag": "RETURNING",
     "player": "Seth Trimble",
     "status": "questionable",
-    "text": "Louisville guard Seth Trimble (right ankle) has missed games since Dec. 5; coach Pat Kelsey calls him a game-time decision for Wednesday's ACC opener at Virginia Tech. Availability report is due 6 p.m. Dec. 30.",
+    "text": "Louisville guard Seth Trimble (ankle, out since Dec. 5) is a game-time decision at Virginia Tech, per coach Pat Kelsey; guard Isaac Ellis is out. Second ACC report due 6 p.m.",
     "source": "Louisville Courier Journal (Yahoo Sports)",
     "url": "https://sports.yahoo.com/mens-college-basketball/articles/seth-trimble-play-louisville-basketball-132114403.html",
-    "date": "2026-12-29"
+    "date": "2026-12-30"
    }
   ],
-  "Michigan": [
+  "North Carolina": [
    {
-    "team": "Michigan",
+    "team": "North Carolina",
     "tag": "KEY",
-    "player": "Moustapha Thiam",
-    "status": "questionable",
-    "text": "Michigan center Moustapha Thiam (ankle) missed his third straight game and is expected back soon; J.P. Estrella (thumb) is expected ready for Toledo. Freshman Joseph Hartman is out for the season (shoulder).",
+    "player": "Neo Avdalas",
+    "status": "out",
+    "text": "North Carolina guard Neo Avdalas (fractured left wrist, out since Nov. 13) is out again for the ACC opener vs Cal, per the first ACC availability report.",
+    "source": "On3",
+    "url": "https://www.on3.com/teams/north-carolina-tar-heels/news/unc-basketball-injury-update-first-report-for-california-game/",
+    "date": "2026-12-30"
+   }
+  ],
+  "Georgetown": [
+   {
+    "team": "Georgetown",
+    "tag": "KEY",
+    "player": "Elmarko Jackson",
+    "status": "out",
+    "text": "Georgetown guard Elmarko Jackson (15 points a game) broke his right foot in practice and will miss at least six weeks; he is out for Wednesday's home game against Xavier.",
+    "source": "Yahoo Sports (AP)",
+    "url": "https://sports.yahoo.com/mens-college-basketball/articles/georgetown-guard-elmarko-jackson-miss-154036041.html",
+    "date": "2026-12-30"
+   }
+  ],
+  "St. John's": [
+   {
+    "team": "St. John's",
+    "tag": "RETURNING",
+    "player": "Ian Jackson",
+    "status": "returning",
+    "text": "St. John's guard Ian Jackson (knee bone bruise) missed the Dec. 23 Seton Hall game and is expected to play at Providence; coach Rick Pitino says he is fully available.",
     "source": "Yahoo Sports",
-    "url": "https://sports.yahoo.com/mens-college-basketball/articles/michigan-basketball-injury-updates-j-170000429.html",
-    "date": "2026-12-22"
-   }
-  ],
-  "Northwestern": [
-   {
-    "team": "Northwestern",
-    "tag": "KEY",
-    "player": "Jake West",
-    "status": "questionable",
-    "text": "Northwestern guard Jake West (18.0 points a game, knee) missed the last two games and is listed questionable for Tuesday against Chicago State; the school has not confirmed his status.",
-    "source": "Northwestern Athletics",
-    "url": "https://nusports.com/news/2026/12/28/wildcats-set-for-non-conference-finale-versus-chicago-state",
-    "date": "2026-12-29"
+    "url": "https://sports.yahoo.com/mens-college-basketball/articles/ian-jackson-set-return-bone-191524007.html",
+    "date": "2026-12-30"
    }
   ]
  }
