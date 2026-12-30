@@ -1,6 +1,6 @@
 {
  "sport": "nba",
- "generated": "2026-12-30T14:21:35-05:00",
+ "generated": "2026-12-30T17:42:05-05:00",
  "teams": {
   "CLE": {
    "checked": "2026-12-28T15:22:25-05:00",
@@ -58,10 +58,10 @@
    "watch": []
   },
   "WSH": {
-   "checked": "2026-12-30T14:21:35-05:00",
+   "checked": "2026-12-30T17:42:05-05:00",
    "tonight": {
     "gid": "20261230_WSH_TOR",
-    "text": "Anthony Davis was traded to Golden State on Dec 29; Tristan Vukcevic, Justin Champagnie, Jamir Watkins, Kyshawn George and Will Riley are out; Felix Okpara is a game-time decision.",
+    "text": "Forward KyShawn George (groin) and guard Will Riley (head) are out; Anthony Davis is gone after the trade; Felix Okpara (foot) is a game-time decision.",
     "source": "CBS Sports NBA injuries",
     "url": "https://www.cbssports.com/nba/injuries/",
     "date": "2026-12-30"
@@ -194,7 +194,7 @@
    "watch": []
   },
   "TOR": {
-   "checked": "2026-12-30T14:21:35-05:00",
+   "checked": "2026-12-30T17:42:05-05:00",
    "tonight": {
     "gid": "20261230_WSH_TOR",
     "text": "Scottie Barnes (knee), Kawhi Leonard (knee) and Trayce Jackson-Davis (ankle) are out; Immanuel Quickley (finger) and Nate Bittle are game-time decisions.",
@@ -344,10 +344,10 @@
    "watch": []
   },
   "PHI": {
-   "checked": "2026-12-30T14:21:35-05:00",
+   "checked": "2026-12-30T17:42:05-05:00",
    "tonight": {
     "gid": "20261230_PHI_PHX",
-    "text": "Jaylen Brown (hamstring) is a game-time decision; Ariel Hukporti is out for the season.",
+    "text": "Joel Embiid (ankle) and LeBron James (back) are out until at least Jan. 1.",
     "source": "CBS Sports NBA injuries",
     "url": "https://www.cbssports.com/nba/injuries/",
     "date": "2026-12-30"
@@ -355,10 +355,10 @@
    "watch": []
   },
   "PHX": {
-   "checked": "2026-12-30T14:21:35-05:00",
+   "checked": "2026-12-30T17:42:05-05:00",
    "tonight": {
     "gid": "20261230_PHI_PHX",
-    "text": "Dillon Brooks (knee), Koa Peat (ankle) and Mark Williams (shoulder) are out.",
+    "text": "Dillon Brooks (knee) and Koa Peat (ankle) are out; Mark Williams (shoulder) remains out.",
     "source": "CBS Sports NBA injuries",
     "url": "https://www.cbssports.com/nba/injuries/",
     "date": "2026-12-30"
@@ -1745,7 +1745,7 @@
    "checked": "2026-12-29T20:20:44-05:00"
   },
   "20261230_WSH_TOR": {
-   "checked": "2026-12-30T14:21:35-05:00",
+   "checked": "2026-12-30T17:42:05-05:00",
    "verdict": "explained",
    "why": "Washington traded Anthony Davis to Golden State on Dec 29; the market priced it and our rating still counted him.",
    "story": "Washington traded Anthony Davis, a regular in its lineup, to Golden State on Dec 29, taking its best player out of a rating built with him on the floor. The Wizards are also under interim coach Adam Caporn since Brian Keefe was fired on Nov. 28. Toronto is thin too, with Scottie Barnes and Kawhi Leonard out and Immanuel Quickley a game-time decision.",
@@ -1777,6 +1777,40 @@
     },
     {
      "text": "Toronto is without Scottie Barnes and Kawhi Leonard, and Quickley (finger) is questionable.",
+     "source": "CBS Sports NBA injuries",
+     "url": "https://www.cbssports.com/nba/injuries/",
+     "date": "2026-12-30"
+    }
+   ]
+  },
+  "20261230_PHI_PHX": {
+   "checked": "2026-12-30T17:42:05-05:00",
+   "verdict": "partly",
+   "basis": "reported",
+   "why": "76ers stars Joel Embiid and LeBron James are both out, which helps explain why the market favors the Suns. Part of the difference is still unexplained.",
+   "story": "Philadelphia is without center Joel Embiid (ankle) and forward LeBron James (back), both out until at least Jan. 1. Phoenix is also thin, with forward Dillon Brooks (knee) and forward Koa Peat (ankle) out, but Brooks has missed the Suns' last three games already. The 76ers won their last three games while rotating different stars out, which lifted our rating of them.",
+   "numbers": {
+    "injury_pts": {
+     "76ers": 1.4
+    },
+    "gap_left": 2.0
+   },
+   "sources": [
+    {
+     "source": "CBS Sports NBA injuries",
+     "url": "https://www.cbssports.com/nba/injuries/",
+     "date": "2026-12-30"
+    }
+   ],
+   "reasons": [
+    {
+     "text": "76ers Joel Embiid (ankle) and LeBron James (back) are both out until at least Jan. 1.",
+     "source": "CBS Sports NBA injuries",
+     "url": "https://www.cbssports.com/nba/injuries/",
+     "date": "2026-12-30"
+    },
+    {
+     "text": "Our rating of the 76ers rose 2.3 points in a week on wins at the Lakers, Clippers and Kings, each played without a different star.",
      "source": "CBS Sports NBA injuries",
      "url": "https://www.cbssports.com/nba/injuries/",
      "date": "2026-12-30"
