@@ -1,5 +1,5 @@
-Date: 2026-12-29 09:45
+Date: 2026-12-30 09:32
 Status: pushed
-Week 15 (bowls); inputs built 2026-12-29 09:21 ET. Injury Wire: 11 teams (full run; stale teams dropped). Movers: Houston (Weigman out, Henderson starts), Oklahoma State, Louisville, Baylor, Clemson.
-Research Assistant: re-check of the catch-up run (09:17 ET); fixed the Houston-Oregon note (Weigman ruled out); other notes left as they were, newer than 24h for most flagged games.
-Warnings: older notes (Dec 25-27) for later bowls not re-researched this run; bowl_opt_outs.json still fresh (Dec 28).
+Bowl week 15; inputs built 2026-12-30 09:21 ET; full run (laptop had not run). 
+Injury Wire: 11 teams, mover: Louisville QB Kienholz out, Wydner/Cherry both expected to play.
+Research Assistant: 14 bowl games re-checked via search; 7 games + 14 teams re-stamped, only Louisville changed (others: no new news found); bowl opt-out sweep skipped (file checked 12-28, under 3 days); searches thin, other 7 games not re-verified.
