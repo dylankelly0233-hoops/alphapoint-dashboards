@@ -1,6 +1,6 @@
 {
  "sport": "nhl",
- "generated": "2026-12-30T14:21:35-05:00",
+ "generated": "2026-12-31T10:20:57-05:00",
  "teams": {
   "NSH": {
    "checked": "2026-12-29T14:21:50-05:00",
@@ -22,22 +22,22 @@
    }
   },
   "STL": {
-   "checked": "2026-12-29T14:21:50-05:00",
+   "checked": "2026-12-31T10:20:57-05:00",
    "tonight": {
-    "gid": "20261229_STL_COL",
+    "gid": "20261231_STL_VGK",
     "text": "Joel Hofer is expected in goal.",
     "source": "Daily Faceoff starting goalies",
     "url": "https://www.dailyfaceoff.com/starting-goalies",
-    "date": "2026-12-29"
+    "date": "2026-12-31"
    },
    "watch": [],
    "goalie": "Joel Hofer",
    "goalie_status": "expected",
-   "injuries": "Dillon Dube and Torey Krug are out.",
+   "injuries": "Dillon Dube is out.",
    "injuries_source": {
     "source": "CBS Sports NHL injuries",
     "url": "https://www.cbssports.com/nhl/injuries/",
-    "date": "2026-12-29"
+    "date": "2026-12-31"
    }
   },
   "EDM": {
@@ -79,41 +79,41 @@
    }
   },
   "OTT": {
-   "checked": "2026-12-29T14:21:50-05:00",
+   "checked": "2026-12-31T10:20:57-05:00",
    "tonight": {
-    "gid": "20261229_DAL_OTT",
-    "text": "Linus Ullmark is confirmed in goal.",
+    "gid": "20261231_PIT_OTT",
+    "text": "Linus Ullmark is expected in goal.",
     "source": "Daily Faceoff starting goalies",
     "url": "https://www.dailyfaceoff.com/starting-goalies",
-    "date": "2026-12-29"
+    "date": "2026-12-31"
    },
    "watch": [],
    "goalie": "Linus Ullmark",
-   "goalie_status": "confirmed",
+   "goalie_status": "expected",
    "injuries": "William Eklund and Warren Foegele are out.",
    "injuries_source": {
     "source": "CBS Sports NHL injuries",
     "url": "https://www.cbssports.com/nhl/injuries/",
-    "date": "2026-12-29"
+    "date": "2026-12-31"
    }
   },
   "MTL": {
-   "checked": "2026-12-29T18:22:10-05:00",
+   "checked": "2026-12-31T10:20:57-05:00",
    "tonight": {
-    "gid": "20261229_CBJ_MTL",
-    "text": "Jakub Dobes is confirmed in goal.",
+    "gid": "20261231_MTL_TB",
+    "text": "Jacob Fowler is expected in goal.",
     "source": "Daily Faceoff starting goalies",
     "url": "https://www.dailyfaceoff.com/starting-goalies",
-    "date": "2026-12-29"
+    "date": "2026-12-31"
    },
    "watch": [],
-   "goalie": "Jakub Dobes",
-   "goalie_status": "confirmed",
-   "injuries": "Kaiden Guhle, Ivan Demidov, Juraj Slafkovsky and Dylan Larkin are out.",
+   "goalie": "Jacob Fowler",
+   "goalie_status": "expected",
+   "injuries": "Ivan Demidov, Juraj Slafkovsky and Dylan Larkin are out; Kaiden Guhle is on injured reserve.",
    "injuries_source": {
     "source": "CBS Sports NHL injuries",
     "url": "https://www.cbssports.com/nhl/injuries/",
-    "date": "2026-12-29"
+    "date": "2026-12-31"
    }
   },
   "WPG": {
@@ -231,41 +231,41 @@
    }
   },
   "CBJ": {
-   "checked": "2026-12-29T18:22:10-05:00",
+   "checked": "2026-12-31T10:20:57-05:00",
    "tonight": {
-    "gid": "20261229_CBJ_MTL",
-    "text": "Jet Greaves is confirmed in goal.",
+    "gid": "20261231_WSH_CBJ",
+    "text": "Jet Greaves is expected in goal.",
     "source": "Daily Faceoff starting goalies",
     "url": "https://www.dailyfaceoff.com/starting-goalies",
-    "date": "2026-12-29"
+    "date": "2026-12-31"
    },
    "watch": [],
    "goalie": "Jet Greaves",
-   "goalie_status": "confirmed",
+   "goalie_status": "expected",
    "injuries": "Dmitri Voronkov and Mathieu Olivier are out.",
    "injuries_source": {
     "source": "CBS Sports NHL injuries",
     "url": "https://www.cbssports.com/nhl/injuries/",
-    "date": "2026-12-29"
+    "date": "2026-12-31"
    }
   },
   "TB": {
-   "checked": "2026-12-29T14:21:50-05:00",
+   "checked": "2026-12-31T10:20:57-05:00",
    "tonight": {
-    "gid": "20261229_NSH_TB",
-    "text": "Dennis Hildeby is confirmed in goal.",
+    "gid": "20261231_MTL_TB",
+    "text": "Andrei Vasilevskiy is expected in goal.",
     "source": "Daily Faceoff starting goalies",
     "url": "https://www.dailyfaceoff.com/starting-goalies",
-    "date": "2026-12-29"
+    "date": "2026-12-31"
    },
    "watch": [],
-   "goalie": "Dennis Hildeby",
-   "goalie_status": "confirmed",
-   "injuries": "Jake Guentzel, Yanni Gourde, Sam O'Reilly and Pontus Holmberg are out; Brandon Hagel is day-to-day.",
+   "goalie": "Andrei Vasilevskiy",
+   "goalie_status": "expected",
+   "injuries": "Jake Guentzel and Brandon Hagel are day-to-day; Yanni Gourde is out.",
    "injuries_source": {
     "source": "CBS Sports NHL injuries",
     "url": "https://www.cbssports.com/nhl/injuries/",
-    "date": "2026-12-29"
+    "date": "2026-12-31"
    }
   },
   "NJ": {
@@ -307,22 +307,22 @@
    }
   },
   "WSH": {
-   "checked": "2026-12-30T11:45:00-05:00",
+   "checked": "2026-12-31T10:20:57-05:00",
    "tonight": {
-    "gid": "20261230_WSH_NYI",
-    "text": "Logan Thompson is confirmed in goal. Right wing Jordan Kyrou is day-to-day; center Boone Jenner is out.",
+    "gid": "20261231_WSH_CBJ",
+    "text": "Charlie Lindgren is expected in goal.",
     "source": "Daily Faceoff starting goalies",
     "url": "https://www.dailyfaceoff.com/starting-goalies",
-    "date": "2026-12-30"
+    "date": "2026-12-31"
    },
    "watch": [],
-   "goalie": "Logan Thompson",
-   "goalie_status": "confirmed",
-   "injuries": "Boone Jenner (since Dec 19) is out; Jordan Kyrou is day-to-day.",
+   "goalie": "Charlie Lindgren",
+   "goalie_status": "expected",
+   "injuries": "Boone Jenner is out.",
    "injuries_source": {
     "source": "CBS Sports NHL injuries",
     "url": "https://www.cbssports.com/nhl/injuries/",
-    "date": "2026-12-30"
+    "date": "2026-12-31"
    }
   },
   "VAN": {
@@ -364,18 +364,23 @@
    }
   },
   "CAR": {
-   "checked": "2026-12-29T15:20:30-05:00",
+   "checked": "2026-12-31T10:20:57-05:00",
    "tonight": {
-    "gid": "20261229_CAR_PIT",
-    "text": "Brandon Bussi is expected in goal.",
+    "gid": "20261231_CAR_DET",
+    "text": "Pyotr Kochetkov is expected in goal.",
     "source": "Daily Faceoff starting goalies",
     "url": "https://www.dailyfaceoff.com/starting-goalies",
-    "date": "2026-12-29"
+    "date": "2026-12-31"
    },
    "watch": [],
-   "goalie": "Brandon Bussi",
+   "goalie": "Pyotr Kochetkov",
    "goalie_status": "expected",
-   "injuries": "None reported."
+   "injuries": "No injuries listed.",
+   "injuries_source": {
+    "source": "CBS Sports NHL injuries",
+    "url": "https://www.cbssports.com/nhl/injuries/",
+    "date": "2026-12-31"
+   }
   },
   "CGY": {
    "checked": "2026-12-29T18:22:10-05:00",
@@ -454,22 +459,22 @@
    }
   },
   "PIT": {
-   "checked": "2026-12-29T14:21:50-05:00",
+   "checked": "2026-12-31T10:20:57-05:00",
    "tonight": {
-    "gid": "20261229_CAR_PIT",
-    "text": "Sergei Murashov is confirmed in goal.",
+    "gid": "20261231_PIT_OTT",
+    "text": "Arturs Silovs is expected in goal.",
     "source": "Daily Faceoff starting goalies",
     "url": "https://www.dailyfaceoff.com/starting-goalies",
-    "date": "2026-12-29"
+    "date": "2026-12-31"
    },
    "watch": [],
-   "goalie": "Sergei Murashov",
-   "goalie_status": "confirmed",
-   "injuries": "Blake Lizotte, Samuel Girard, Egor Chinakhov, Rickard Rakell and Ryan Graves are out.",
+   "goalie": "Arturs Silovs",
+   "goalie_status": "expected",
+   "injuries": "Rickard Rakell, Egor Chinakhov, Samuel Girard and Blake Lizotte are out.",
    "injuries_source": {
     "source": "CBS Sports NHL injuries",
     "url": "https://www.cbssports.com/nhl/injuries/",
-    "date": "2026-12-29"
+    "date": "2026-12-31"
    }
   },
   "SJ": {
@@ -492,41 +497,41 @@
    }
   },
   "VGK": {
-   "checked": "2026-12-29T18:22:10-05:00",
+   "checked": "2026-12-31T10:20:57-05:00",
    "tonight": {
-    "gid": "20261229_VGK_CHI",
-    "text": "Adin Hill has not been confirmed in goal.",
+    "gid": "20261231_STL_VGK",
+    "text": "Carter Hart is expected in goal.",
     "source": "Daily Faceoff starting goalies",
     "url": "https://www.dailyfaceoff.com/starting-goalies",
-    "date": "2026-12-29"
+    "date": "2026-12-31"
    },
    "watch": [],
-   "goalie": "Adin Hill",
+   "goalie": "Carter Hart",
    "goalie_status": "expected",
-   "injuries": "Brett Howden is out; Victor Olofsson and Rasmus Andersson are day-to-day.",
+   "injuries": "Rasmus Andersson and Victor Olofsson are day-to-day; Brett Howden is out.",
    "injuries_source": {
     "source": "CBS Sports NHL injuries",
     "url": "https://www.cbssports.com/nhl/injuries/",
-    "date": "2026-12-29"
+    "date": "2026-12-31"
    }
   },
   "DET": {
-   "checked": "2026-12-29T17:21:08-05:00",
+   "checked": "2026-12-31T10:20:57-05:00",
    "tonight": {
-    "gid": "20261229_DET_NYR",
-    "text": "Daniil Tarasov is expected in goal.",
+    "gid": "20261231_CAR_DET",
+    "text": "Michal Postava is expected in goal.",
     "source": "Daily Faceoff starting goalies",
     "url": "https://www.dailyfaceoff.com/starting-goalies",
-    "date": "2026-12-29"
+    "date": "2026-12-31"
    },
    "watch": [],
-   "goalie": "Daniil Tarasov",
+   "goalie": "Michal Postava",
    "goalie_status": "expected",
-   "injuries": "Mason Appleton is out; Viktor Arvidsson and Michael Brandsegg-Nygard are day-to-day; goalie Sam Montembeault is out.",
+   "injuries": "Viktor Arvidsson and Mason Appleton are out; backup goalie Sam Montembeault is on injured reserve.",
    "injuries_source": {
     "source": "CBS Sports NHL injuries",
     "url": "https://www.cbssports.com/nhl/injuries/",
-    "date": "2026-12-29"
+    "date": "2026-12-31"
    }
   },
   "DAL": {
@@ -1901,6 +1906,36 @@
      "source": "Daily Faceoff / CBS Sports",
      "url": "https://www.dailyfaceoff.com/starting-goalies",
      "date": "2026-12-29"
+    }
+   ]
+  },
+  "20261231_WSH_CBJ": {
+   "checked": "2026-12-31T10:20:57-05:00",
+   "verdict": "unexplained",
+   "basis": "unclear",
+   "why": "We found no news that explains the difference; the lineups look routine for both teams.",
+   "story": "Charlie Lindgren is expected in goal for Washington, which also faces Columbus for the second time in six days. Columbus is without forward Dmitri Voronkov, and Washington without Boone Jenner.",
+   "numbers": {
+    "gap_left": 0.35
+   },
+   "sources": [
+    {
+     "source": "Daily Faceoff starting goalies",
+     "url": "https://www.dailyfaceoff.com/starting-goalies",
+     "date": "2026-12-31"
+    },
+    {
+     "source": "CBS Sports NHL injuries",
+     "url": "https://www.cbssports.com/nhl/injuries/",
+     "date": "2026-12-31"
+    }
+   ],
+   "reasons": [
+    {
+     "text": "Starting goalies for both teams are listed as expected, not confirmed.",
+     "source": "Daily Faceoff starting goalies",
+     "url": "https://www.dailyfaceoff.com/starting-goalies",
+     "date": "2026-12-31"
     }
    ]
   }
