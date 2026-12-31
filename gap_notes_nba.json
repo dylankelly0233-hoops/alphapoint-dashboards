@@ -1,6 +1,6 @@
 {
  "sport": "nba",
- "generated": "2026-12-31T14:21:59-05:00",
+ "generated": "2026-12-31T16:21:48-05:00",
  "teams": {
   "CLE": {
    "checked": "2026-12-31T10:20:57-05:00",
@@ -130,13 +130,13 @@
    "watch": []
   },
   "SAC": {
-   "checked": "2026-12-31T13:22:01-05:00",
+   "checked": "2026-12-31T16:21:48-05:00",
    "tonight": {
     "gid": "20261231_BKN_SAC",
-    "text": "Kings Leaky Black (foot) and Gabe Vincent (knee) are out. Keegan Murray (ankle) and De'Andre Hunter (hip) are game-time decisions.",
+    "text": "Kings Leaky Black (foot) and Gabe Vincent (knee) are out. De'Andre Hunter (hip) is listed out until at least Jan. 2. Keegan Murray (ankle) was a game-time decision and we could not confirm his status.",
     "source": "CBS Sports NBA injuries",
     "url": "https://www.cbssports.com/nba/injuries/",
-    "date": "2026-12-30"
+    "date": "2026-12-31"
    },
    "watch": [
     {
@@ -214,10 +214,10 @@
    ]
   },
   "BKN": {
-   "checked": "2026-12-31T13:22:01-05:00",
+   "checked": "2026-12-31T16:21:48-05:00",
    "tonight": {
     "gid": "20261231_BKN_SAC",
-    "text": "Nets guard Nolan Traore (hamstring) is out.",
+    "text": "Nets guard Nolan Traore (hamstring) is out, expected to miss games until at least Jan. 27.",
     "source": "CBS Sports NBA injuries",
     "url": "https://www.cbssports.com/nba/injuries/",
     "date": "2026-12-31"
@@ -1831,6 +1831,9 @@
   },
   "20261230_HOU_GS": {
    "checked": "2026-12-30T20:06:07-05:00"
+  },
+  "20261231_BKN_SAC": {
+   "checked": "2026-12-31T16:21:48-05:00"
   }
  }
 }
