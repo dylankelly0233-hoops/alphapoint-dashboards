@@ -1,6 +1,6 @@
 {
  "sport": "nba",
- "generated": "2026-12-30T17:42:05-05:00",
+ "generated": "2026-12-30T19:30:00-05:00",
  "teams": {
   "CLE": {
    "checked": "2026-12-28T15:22:25-05:00",
@@ -375,6 +375,14 @@
     "date": "2026-12-29"
    },
    "watch": []
+  },
+  "76ers": {
+   "watch": [],
+   "checked": "2026-12-30T19:30:00-05:00"
+  },
+  "Suns": {
+   "watch": [],
+   "checked": "2026-12-30T19:30:00-05:00"
   }
  },
  "games": {
@@ -1784,11 +1792,11 @@
    ]
   },
   "20261230_PHI_PHX": {
-   "checked": "2026-12-30T17:42:05-05:00",
+   "checked": "2026-12-30T19:30:00-05:00",
    "verdict": "partly",
    "basis": "reported",
    "why": "76ers stars Joel Embiid and LeBron James are both out, which helps explain why the market favors the Suns. Part of the difference is still unexplained.",
-   "story": "Philadelphia is without center Joel Embiid (ankle) and forward LeBron James (back), both out until at least Jan. 1. Phoenix is also thin, with forward Dillon Brooks (knee) and forward Koa Peat (ankle) out, but Brooks has missed the Suns' last three games already. The 76ers won their last three games while rotating different stars out, which lifted our rating of them.",
+   "story": "Philadelphia is without Joel Embiid (ankle) and LeBron James (back), both resting on the second night of a back-to-back, plus center Ariel Hukporti (Achilles). Phoenix is missing Dillon Brooks (knee), Koa Peat (ankle) and Mark Williams (shoulder); Devin Booker is not listed. The 76ers' recent wins lifted our rating of them.",
    "numbers": {
     "injury_pts": {
      "76ers": 1.4
@@ -1815,7 +1823,11 @@
      "url": "https://www.cbssports.com/nba/injuries/",
      "date": "2026-12-30"
     }
-   ]
+   ],
+   "update": {
+    "text": "Final reports confirm Embiid, James and Hukporti out for Philadelphia; Booker is not listed for Phoenix.",
+    "at": "2026-12-30T19:30:00-05:00"
+   }
   }
  }
 }
