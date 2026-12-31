@@ -1,6 +1,6 @@
 {
  "sport": "cfb",
- "generated": "2026-12-31T06:20:52-05:00",
+ "generated": "2026-12-31T09:32:08-05:00",
  "teams": {
   "San José State": {
    "checked": "2026-11-26T09:42:42-05:00",
@@ -337,7 +337,7 @@
    ]
   },
   "Florida": {
-   "checked": "2026-12-31T06:20:52-05:00",
+   "checked": "2026-12-31T09:32:08-05:00",
    "watch": [
     {
      "direction": "too_high",
@@ -503,7 +503,7 @@
    "watch": []
   },
   "Nebraska": {
-   "checked": "2026-12-31T06:20:52-05:00",
+   "checked": "2026-12-31T09:32:08-05:00",
    "watch": [
     {
      "direction": "too_high",
@@ -1069,7 +1069,7 @@
    ]
   },
   "UCLA": {
-   "checked": "2026-12-31T06:20:52-05:00",
+   "checked": "2026-12-31T09:32:08-05:00",
    "watch": [
     {
      "direction": "unclear",
@@ -1082,7 +1082,7 @@
    ]
   },
   "USC": {
-   "checked": "2026-12-31T06:20:52-05:00",
+   "checked": "2026-12-31T09:32:08-05:00",
    "watch": [
     {
      "direction": "too_high",
@@ -1095,7 +1095,7 @@
    ]
   },
   "Missouri": {
-   "checked": "2026-12-25T09:32:38-05:00",
+   "checked": "2026-12-31T09:32:08-05:00",
    "watch": [
     {
      "direction": "too_high",
@@ -1186,7 +1186,7 @@
    ]
   },
   "Ole Miss": {
-   "checked": "2026-12-31T06:20:52-05:00",
+   "checked": "2026-12-31T09:32:08-05:00",
    "watch": [
     {
      "direction": "too_high",
@@ -1333,7 +1333,7 @@
    ]
   },
   "SMU": {
-   "checked": "2026-12-31T06:20:52-05:00",
+   "checked": "2026-12-31T09:32:08-05:00",
    "watch": [
     {
      "direction": "too_high",
@@ -1465,7 +1465,7 @@
    ]
   },
   "Baylor": {
-   "checked": "2026-12-25T09:32:38-05:00",
+   "checked": "2026-12-31T09:32:08-05:00",
    "watch": [
     {
      "direction": "too_high",
@@ -4517,7 +4517,7 @@
    }
   },
   "401874429": {
-   "checked": "2026-12-30T09:32:24-05:00",
+   "checked": "2026-12-31T09:32:08-05:00",
    "verdict": "partly",
    "basis": "reported",
    "why": "Florida is missing two starters who entered the transfer portal, and Nebraska has a new play-caller and offensive coordinator, but that doesn't explain a gap this large. Part of the difference is still unexplained.",
@@ -4551,7 +4551,7 @@
    }
   },
   "401874396": {
-   "checked": "2026-12-30T17:41:54-05:00",
+   "checked": "2026-12-31T09:32:08-05:00",
    "verdict": "unexplained",
    "why": "SMU is missing its leading rusher and several starters, and its quarterback is uncertain. We found no news that explains the market being lower on UCLA.",
    "story": "SMU has lost running back Kendrick Raphael, a center and several defenders to the transfer portal, and tight end Theo Melin Öhrström is skipping the game. Quarterback Kevin Jennings is practicing after a two-ankle injury, but coach Rhett Lashlee has not said he will play. UCLA's offense has struggled late, with quarterback Ty Dieffenbach throwing six interceptions in the last four games.",
@@ -4590,7 +4590,7 @@
    }
   },
   "401874430": {
-   "checked": "2026-12-29T12:40:00-05:00",
+   "checked": "2026-12-31T09:32:08-05:00",
    "swings": {
     "USC": "USC's gap moved a lot since its last game. Left tackle Elijah Paige is opting out and two defensive starters are in the transfer portal, so we have likely been too high on the Trojans (SportsbookReview tracker, Dec. 23).",
     "Ole Miss": "Ole Miss is rated higher by the market than before the bowl: USC lost more starters (tackle, center, cornerbacks), while Ole Miss's quarterback plays (Sports Betting Dime, Dec. 28)."
@@ -4632,11 +4632,11 @@
    }
   },
   "401874431": {
-   "checked": "2026-12-25T09:32:38-05:00",
+   "checked": "2026-12-31T09:32:08-05:00",
    "verdict": "unexplained",
    "basis": "reported",
    "why": "Both starting quarterbacks are gone: Missouri's Austin Simmons is skipping the bowl and Baylor's D.J. Lagway is entering the transfer portal. The news points both ways.",
-   "story": "Missouri quarterback Austin Simmons is skipping the bowl for the NFL Draft, so Matt Zollers starts, and left tackle Cayden Green has also opted out. Baylor quarterback D.J. Lagway is entering the transfer portal and is reported out, and Baylor is still led by interim coach Joe Klanderman after Dave Aranda's firing in October.",
+   "story": "Missouri quarterback Austin Simmons is skipping the bowl for the NFL Draft, so Matt Zollers starts, and left tackle Cayden Green has also opted out. Baylor quarterback D.J. Lagway is entering the transfer portal and is reported out; Nate Bennett is expected to start, though Baylor has not confirmed it. Baylor is led by interim coach Joe Klanderman.",
    "numbers": {
     "gap_left": 1.4
    },
@@ -4650,6 +4650,11 @@
      "source": "Field Level Media (Columbia Daily Tribune)",
      "url": "https://www.newstribune.com/news/2026/dec/09/missouri-qb-zollers-to-start-against-baylor-in-texas-bowl/",
      "date": "2026-12-09"
+    },
+    {
+     "source": "ATS.io",
+     "url": "https://ats.io/college-football/baylor-vs-missouri-texas-bowl-prediction-2026/",
+     "date": "2026-12-30"
     }
    ],
    "reasons": [
@@ -4669,6 +4674,10 @@
    "returning": [],
    "total": {
     "why": "Both teams start backup quarterbacks, and Missouri also lost its left tackle, so our total is built on games with better offenses. That likely points to less scoring than we project."
+   },
+   "update": {
+    "text": "Nate Bennett is expected to start at quarterback for Baylor.",
+    "at": "2026-12-31T09:32:08-05:00"
    }
   },
   "401874342": {
