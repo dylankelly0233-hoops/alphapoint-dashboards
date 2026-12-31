@@ -1,6 +1,6 @@
 {
  "sport": "nhl",
- "generated": "2026-12-31T10:20:57-05:00",
+ "generated": "2026-12-31T12:20:30-05:00",
  "teams": {
   "NSH": {
    "checked": "2026-12-29T14:21:50-05:00",
@@ -231,7 +231,7 @@
    }
   },
   "CBJ": {
-   "checked": "2026-12-31T10:20:57-05:00",
+   "checked": "2026-12-31T12:20:30-05:00",
    "tonight": {
     "gid": "20261231_WSH_CBJ",
     "text": "Jet Greaves is expected in goal.",
@@ -307,7 +307,7 @@
    }
   },
   "WSH": {
-   "checked": "2026-12-31T10:20:57-05:00",
+   "checked": "2026-12-31T12:20:30-05:00",
    "tonight": {
     "gid": "20261231_WSH_CBJ",
     "text": "Charlie Lindgren is expected in goal.",
@@ -1910,11 +1910,11 @@
    ]
   },
   "20261231_WSH_CBJ": {
-   "checked": "2026-12-31T10:20:57-05:00",
+   "checked": "2026-12-31T12:20:30-05:00",
    "verdict": "unexplained",
    "basis": "unclear",
    "why": "We found no news that explains the difference; the lineups look routine for both teams.",
-   "story": "Charlie Lindgren is expected in goal for Washington, which also faces Columbus for the second time in six days. Columbus is without forward Dmitri Voronkov, and Washington without Boone Jenner.",
+   "story": "Charlie Lindgren is confirmed in goal for Washington and Cam Talbot for Columbus. Columbus is without forward Dmitri Voronkov, and Washington without Boone Jenner.",
    "numbers": {
     "gap_left": 0.35
    },
@@ -1932,12 +1932,16 @@
    ],
    "reasons": [
     {
-     "text": "Starting goalies for both teams are listed as expected, not confirmed.",
+     "text": "Daily Faceoff lists both starting goalies as confirmed: Lindgren for Washington and Talbot for Columbus.",
      "source": "Daily Faceoff starting goalies",
      "url": "https://www.dailyfaceoff.com/starting-goalies",
      "date": "2026-12-31"
     }
-   ]
+   ],
+   "update": {
+    "text": "Both starting goalies are now confirmed: Lindgren and Talbot.",
+    "at": "2026-12-31T12:20:30-05:00"
+   }
   }
  }
 }
