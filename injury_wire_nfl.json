@@ -1,63 +1,90 @@
 {
  "sport": "nfl",
  "week": 17,
- "generated": "2026-12-30T17:37:15-05:00",
+ "generated": "2026-12-31T10:37:32-05:00",
  "movers": [
   {
    "team": "NYJ",
    "tag": "QB",
-   "text": "Jets coach Aaron Glenn said quarterback Geno Smith (believed sprained MCL) starts if healthy; rookie Cade Klubnik starts if not.",
+   "text": "Jets coach Aaron Glenn said quarterback Geno Smith (sprained MCL) starts if healthy; rookie Cade Klubnik starts if not. Smith was limited in Wednesday practice.",
    "source": "Newsweek",
    "url": "https://newsweek.com/sports/nfl/jets-hc-aaron-glenn-reveals-qb-plan-for-week-17-12882063",
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "qb_status": "uncertain"
   },
   {
-   "team": "PIT",
+   "team": "MIA",
    "tag": "QB",
-   "text": "Steelers rookie Drew Allar starts Week 17 at Tennessee after Will Howard threw four interceptions in a 16-6 loss; Mason Mason Rudolph (hamstring) is out.",
-   "source": "NFL.com",
-   "url": "https://www.nfl.com/news/steelers-to-start-qb-drew-allar-in-week-17-vs-titans",
-   "date": "2026-12-27",
+   "text": "Dolphins quarterback Malik Willis (core injury) is shut down and on injured reserve; a different quarterback starts against Buffalo.",
+   "source": "NFL injury report",
+   "url": "https://www.nfl.com/injuries/",
+   "date": "2026-12-31",
    "qb_status": "new_starter"
   },
   {
-   "team": "NE",
+   "team": "NYG",
    "tag": "QB",
-   "text": "Patriots quarterback Drake Maye (fractured fibula) will not practice this week and is out; Tommy DeVito starts, with a possible Week 18 return.",
-   "source": "ESPN",
-   "url": "https://www.espn.co.uk/nfl/story/_/id/50902045/patriots-qb-drake-maye-not-practicing-likely-vs-broncos",
-   "date": "2026-12-29",
+   "text": "Giants quarterback J.J. McCarthy did not practice Wednesday; his status for Sunday is unclear.",
+   "source": "NFL injury report",
+   "url": "https://www.nfl.com/injuries/",
+   "date": "2026-12-31",
+   "qb_status": "uncertain"
+  },
+  {
+   "team": "PHI",
+   "tag": "QB",
+   "text": "Eagles quarterback Tanner McKee starts at San Francisco; Jalen Hurts is out indefinitely and Joe Milton III (ankle) is on injured reserve.",
+   "source": "Newsweek",
+   "url": "https://www.newsweek.com/sports/nfl/eagles-head-coach-nick-sirianni-names-starting-qb-for-49ers-matchup-12884494",
+   "date": "2026-12-31",
    "qb_status": "settled"
   },
   {
-   "team": "ARI",
-   "tag": "QB",
-   "qb_status": "new_starter",
-   "text": "Cardinals coach Mike LaFleur confirmed rookie Carson Beck starts Week 17 even if Kedon Slovis (abdomen) is available.",
-   "source": "The Fantasy Footballers",
-   "url": "https://www.thefantasyfootballers.com/news/655709/carson-beck-confirmed-starter-for-week-17/",
-   "date": "2026-12-28"
-  },
-  {
-   "team": "CIN",
-   "tag": "QB",
-   "text": "Bengals quarterback Joe Burrow (ribs) was a full participant in practice, and running back Chase Brown also practiced fully; guard Dalton Risner and cornerback Dax Hill did not practice.",
+   "team": "BAL",
+   "tag": "CLUSTER",
+   "text": "Ravens safety Kyle Hamilton, cornerback Marlon Humphrey and tackle Ronnie Stanley are out for Thursday night; Jacoby Brissett starts at QB (Lamar Jackson is on injured reserve).",
    "source": "NFL injury report",
    "url": "https://www.nfl.com/injuries/",
-   "date": "2026-12-30",
-   "qb_status": "uncertain"
+   "date": "2026-12-31"
   }
  ],
  "teams": {
+  "BAL": [
+   {
+    "team": "BAL",
+    "tag": "CLUSTER",
+    "text": "Ravens safety Kyle Hamilton, cornerback Marlon Humphrey and tackle Ronnie Stanley are out for Thursday night; Jacoby Brissett starts at QB (Lamar Jackson is on injured reserve).",
+    "source": "NFL injury report",
+    "url": "https://www.nfl.com/injuries/",
+    "date": "2026-12-31"
+   },
+   {
+    "team": "BAL",
+    "tag": "RETURNING",
+    "text": "Ravens cornerback Nate Wiggins practiced fully and is on the report with no game status.",
+    "source": "NFL injury report",
+    "url": "https://www.nfl.com/injuries/",
+    "date": "2026-12-31"
+   }
+  ],
+  "CIN": [
+   {
+    "team": "CIN",
+    "tag": "KEY",
+    "text": "Bengals guard Dalton Risner (illness, knee) and cornerback Daxton Hill (concussion) are out Thursday; quarterback Joe Burrow (ribs) and running back Chase Brown practiced fully.",
+    "source": "NFL injury report",
+    "url": "https://www.nfl.com/injuries/",
+    "date": "2026-12-31"
+   }
+  ],
   "NYJ": [
    {
     "team": "NYJ",
     "tag": "QB",
-    "text": "Jets coach Aaron Glenn said quarterback Geno Smith (believed sprained MCL) starts if healthy; rookie Cade Klubnik starts if not.",
+    "text": "Jets coach Aaron Glenn said quarterback Geno Smith (sprained MCL) starts if healthy; rookie Cade Klubnik starts if not. Smith was limited in Wednesday practice.",
     "source": "Newsweek",
     "url": "https://newsweek.com/sports/nfl/jets-hc-aaron-glenn-reveals-qb-plan-for-week-17-12882063",
-    "date": "2026-12-29",
+    "date": "2026-12-30",
     "qb_status": "uncertain"
    }
   ],
@@ -70,6 +97,14 @@
     "url": "https://www.nfl.com/news/steelers-to-start-qb-drew-allar-in-week-17-vs-titans",
     "date": "2026-12-27",
     "qb_status": "new_starter"
+   },
+   {
+    "team": "PIT",
+    "tag": "KEY",
+    "text": "Steelers pass rusher T.J. Watt, tackle Cameron Heyward and cornerback Jalen Ramsey did not practice Wednesday; no game status yet.",
+    "source": "NFL injury report",
+    "url": "https://www.nfl.com/injuries/",
+    "date": "2026-12-31"
    }
   ],
   "NE": [
@@ -81,17 +116,6 @@
     "url": "https://www.espn.co.uk/nfl/story/_/id/50902045/patriots-qb-drake-maye-not-practicing-likely-vs-broncos",
     "date": "2026-12-29",
     "qb_status": "settled"
-   }
-  ],
-  "CIN": [
-   {
-    "team": "CIN",
-    "tag": "QB",
-    "text": "Bengals quarterback Joe Burrow (ribs) was a full participant in practice, and running back Chase Brown also practiced fully; guard Dalton Risner and cornerback Dax Hill did not practice.",
-    "source": "NFL injury report",
-    "url": "https://www.nfl.com/injuries/",
-    "date": "2026-12-30",
-    "qb_status": "uncertain"
    }
   ],
   "ARI": [
@@ -109,11 +133,40 @@
    {
     "team": "NO",
     "tag": "QB",
-    "qb_status": "settled",
-    "text": "Saints quarterback Tyler Shough (right shoulder) is out and did not practice Thursday; Spencer Rattler is set for a fourth straight start against Arizona.",
-    "source": "NFL.com news roundup",
-    "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-thursday-dec-24",
-    "date": "2026-12-24"
+    "text": "Saints quarterback Tyler Shough is on season-ending injured reserve; Spencer Rattler starts again for a fourth straight game.",
+    "source": "NFL injury report",
+    "url": "https://www.nfl.com/injuries/",
+    "date": "2026-12-30",
+    "qb_status": "settled"
+   }
+  ],
+  "PHI": [
+   {
+    "team": "PHI",
+    "tag": "QB",
+    "text": "Eagles quarterback Tanner McKee starts at San Francisco; Jalen Hurts is out indefinitely and Joe Milton III (ankle) is on injured reserve.",
+    "source": "Newsweek",
+    "url": "https://www.newsweek.com/sports/nfl/eagles-head-coach-nick-sirianni-names-starting-qb-for-49ers-matchup-12884494",
+    "date": "2026-12-31",
+    "qb_status": "settled"
+   },
+   {
+    "team": "PHI",
+    "tag": "CLUSTER",
+    "text": "Eagles tackle Jordan Mailata, receiver DeVonta Smith, tackle Jalen Carter and cornerback Quinyon Mitchell did not practice Wednesday; no game status yet.",
+    "source": "NFL injury report",
+    "url": "https://www.nfl.com/injuries/",
+    "date": "2026-12-31"
+   }
+  ],
+  "SF": [
+   {
+    "team": "SF",
+    "tag": "CLUSTER",
+    "text": "49ers running back Christian McCaffrey, tackle Trent Williams, linebacker Fred Warner and guard Dominick Puni did not practice Wednesday; no game status yet.",
+    "source": "NFL injury report",
+    "url": "https://www.nfl.com/injuries/",
+    "date": "2026-12-31"
    }
   ],
   "CLE": [
@@ -125,47 +178,104 @@
     "source": "NFL injury report",
     "url": "https://www.nfl.com/injuries/",
     "date": "2026-12-16"
+   },
+   {
+    "team": "CLE",
+    "tag": "CLUSTER",
+    "text": "Browns safeties Grant Delpit and Ronnie Hickman and cornerback Tyson Campbell did not practice Wednesday; defensive tackle Maliek Collins is on injured reserve.",
+    "source": "NFL injury report",
+    "url": "https://www.nfl.com/injuries/",
+    "date": "2026-12-31"
    }
   ],
-  "BAL": [
+  "MIA": [
    {
-    "team": "BAL",
+    "team": "MIA",
     "tag": "QB",
-    "qb_status": "settled",
-    "text": "Ravens quarterback Lamar Jackson (thumb) is on injured reserve and Tyler Huntley is out for the season; Jacoby Brissett starts.",
-    "source": "SI",
-    "url": "https://www.si.com/betting/ravens-vs-steelers-prediction-odds-spread-injuries-trends-for-nfl-week-15-2026",
-    "date": "2026-12-15"
+    "text": "Dolphins quarterback Malik Willis (core injury) is shut down and on injured reserve; a different quarterback starts against Buffalo.",
+    "source": "NFL injury report",
+    "url": "https://www.nfl.com/injuries/",
+    "date": "2026-12-31",
+    "qb_status": "new_starter"
+   }
+  ],
+  "NYG": [
+   {
+    "team": "NYG",
+    "tag": "QB",
+    "text": "Giants quarterback J.J. McCarthy did not practice Wednesday; his status for Sunday is unclear.",
+    "source": "NFL injury report",
+    "url": "https://www.nfl.com/injuries/",
+    "date": "2026-12-31",
+    "qb_status": "uncertain"
+   },
+   {
+    "team": "NYG",
+    "tag": "CLUSTER",
+    "text": "Giants cornerback Paulson Adebo did not practice Wednesday and cornerback Deonte Banks was limited; several starters returned to practice.",
+    "source": "NFL injury report",
+    "url": "https://www.nfl.com/injuries/",
+    "date": "2026-12-31"
    }
   ],
   "DET": [
    {
     "team": "DET",
-    "tag": "KEY",
-    "text": "Lions receiver Amon-Ra St. Brown (ribs) is questionable (may or may not play) for tonight; tackles Blake Miller and Giovanni Manu are out and Devin Cochran (knee) is questionable.",
+    "tag": "CLUSTER",
+    "text": "Lions tackles Penei Sewell, Ben Bartch and Cade Mays are on injured reserve; Blake Miller and Devin Cochran were limited and Chris Hubbard did not practice Wednesday. Amon-Ra St. Brown practiced fully.",
     "source": "NFL injury report",
     "url": "https://www.nfl.com/injuries/",
-    "date": "2026-12-28"
+    "date": "2026-12-31"
    }
   ],
   "DAL": [
    {
     "team": "DAL",
     "tag": "KEY",
-    "text": "Cowboys tight end Jake Ferguson will miss the rest of the season after knee surgery and is on injured reserve; cornerback Cobie Durant is in the concussion protocol.",
-    "source": "NFL.com news roundup",
-    "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-thursday-dec-24",
-    "date": "2026-12-24"
-   }
-  ],
-  "NYG": [
-   {
-    "team": "NYG",
-    "tag": "CLUSTER",
-    "text": "Giants cornerbacks Paulson Adebo (shoulder) and Deonte Banks (concussion), receiver Darnell Mooney (knee) and guard Jon Runyan (knee) are out tonight.",
+    "text": "Cowboys receiver CeeDee Lamb did not practice Wednesday; tight end Jake Ferguson is out for the season (knee).",
     "source": "NFL injury report",
     "url": "https://www.nfl.com/injuries/",
-    "date": "2026-12-28"
+    "date": "2026-12-31"
+   }
+  ],
+  "BUF": [
+   {
+    "team": "BUF",
+    "tag": "KEY",
+    "text": "Bills receiver DJ Moore (knee) and tight end Dawson Knox did not practice Wednesday; no game status yet.",
+    "source": "NFL injury report",
+    "url": "https://www.nfl.com/injuries/",
+    "date": "2026-12-31"
+   }
+  ],
+  "SEA": [
+   {
+    "team": "SEA",
+    "tag": "KEY",
+    "text": "Seahawks receiver Jaxon Smith-Njigba did not practice Wednesday; no game status yet.",
+    "source": "NFL injury report",
+    "url": "https://www.nfl.com/injuries/",
+    "date": "2026-12-31"
+   }
+  ],
+  "LV": [
+   {
+    "team": "LV",
+    "tag": "KEY",
+    "text": "Raiders pass rusher Maxx Crosby did not practice Wednesday; center Tyler Linderbaum and tight end Michael Mayer are on injured reserve.",
+    "source": "NFL injury report",
+    "url": "https://www.nfl.com/injuries/",
+    "date": "2026-12-31"
+   }
+  ],
+  "CHI": [
+   {
+    "team": "CHI",
+    "tag": "KEY",
+    "text": "Bears cornerback Jaylon Johnson and guard Jonah Jackson did not practice Wednesday; no game status yet.",
+    "source": "NFL injury report",
+    "url": "https://www.nfl.com/injuries/",
+    "date": "2026-12-31"
    }
   ],
   "ATL": [
@@ -176,6 +286,26 @@
     "source": "Atlanta Falcons",
     "url": "https://www.atlantafalcons.com/news/falcons-injury-report-rb-bijan-robinson-cb-c-j-henderson-returns-to-full-practice-participation",
     "date": "2026-12-30"
+   }
+  ],
+  "IND": [
+   {
+    "team": "IND",
+    "tag": "CLUSTER",
+    "text": "Colts tackle Bernhard Raimann, center Tanor Bortolini and cornerback Charvarius Ward did not practice Wednesday; no game status yet.",
+    "source": "NFL injury report",
+    "url": "https://www.nfl.com/injuries/",
+    "date": "2026-12-31"
+   }
+  ],
+  "LA": [
+   {
+    "team": "LA",
+    "tag": "CLUSTER",
+    "text": "Rams receivers Puka Nacua and Davante Adams are on injured reserve; pass rusher Aaron Donald did not practice Wednesday.",
+    "source": "NFL injury report",
+    "url": "https://www.nfl.com/injuries/",
+    "date": "2026-12-31"
    }
   ]
  }

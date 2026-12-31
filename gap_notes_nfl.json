@@ -1,9 +1,9 @@
 {
  "sport": "nfl",
- "generated": "2026-12-31T06:20:52-05:00",
+ "generated": "2026-12-31T10:38:27-05:00",
  "teams": {
   "JAX": {
-   "checked": "2026-12-28T10:38:57-05:00",
+   "checked": "2026-12-31T10:38:27-05:00",
    "watch": [
     {
      "direction": "too_low",
@@ -16,7 +16,7 @@
    ]
   },
   "HOU": {
-   "checked": "2026-12-24T17:40:31-05:00",
+   "checked": "2026-12-31T10:38:27-05:00",
    "watch": [
     {
      "direction": "too_high",
@@ -29,7 +29,7 @@
    ]
   },
   "ARI": {
-   "checked": "2026-12-30T10:55:00-05:00",
+   "checked": "2026-12-31T10:38:27-05:00",
    "watch": [
     {
      "direction": "too_high",
@@ -50,7 +50,7 @@
    ]
   },
   "NE": {
-   "checked": "2026-12-30T10:55:00-05:00",
+   "checked": "2026-12-31T10:38:27-05:00",
    "watch": [
     {
      "direction": "too_high",
@@ -63,7 +63,7 @@
    ]
   },
   "DET": {
-   "checked": "2026-12-29T00:30:00-05:00",
+   "checked": "2026-12-31T10:38:27-05:00",
    "watch": [
     {
      "direction": "too_high",
@@ -75,24 +75,16 @@
     },
     {
      "direction": "too_high",
-     "since": "2026-12-24",
-     "text": "Lions receiver Amon-Ra St. Brown played Monday night with a broken rib (five catches, 104 yards); his status for Chicago has not been reported.",
-     "source": "Detroit Lions",
-     "url": "https://www.detroitlions.com/news/recap-lions-vs-giants-gibbs-williams-stbrown-goff",
-     "date": "2026-12-29"
-    },
-    {
-     "direction": "too_high",
      "since": "2026-12-29",
-     "text": "Lions left tackle Chris Hubbard left Monday's win over the Giants with a knee injury and safety Brian Branch was evaluated for a concussion and back injury; neither returned.",
-     "source": "Detroit Lions",
-     "url": "https://www.detroitlions.com/news/recap-lions-vs-giants-gibbs-williams-stbrown-goff",
-     "date": "2026-12-29"
+     "text": "Lions tackles Chris Hubbard did not practice and Blake Miller and Devin Cochran were limited Wednesday, so the line is thinner than earlier results.",
+     "source": "NFL injury report",
+     "url": "https://www.nfl.com/injuries/",
+     "date": "2026-12-31"
     }
    ]
   },
   "NYG": {
-   "checked": "2026-12-28T17:36:45-05:00",
+   "checked": "2026-12-31T10:38:27-05:00",
    "watch": [
     {
      "direction": "too_high",
@@ -104,29 +96,29 @@
     },
     {
      "direction": "too_high",
-     "since": "2026-12-24",
-     "text": "Giants cornerbacks Paulson Adebo (shoulder) and Deonte Banks (concussion) and receiver Darnell Mooney (knee) did not practice before Monday night's game at Detroit.",
-     "source": "Sports Illustrated",
-     "url": "https://www.si.com/nfl/giants/onsi/giants-lions-injury-report-amon-ra-st-brown-ribs-01maqjstd8xp",
-     "date": "2026-12-25"
+     "since": "2026-12-31",
+     "text": "Giants quarterback J.J. McCarthy did not practice Wednesday, so his status for Sunday is unclear.",
+     "source": "NFL injury report",
+     "url": "https://www.nfl.com/injuries/",
+     "date": "2026-12-31"
     }
    ]
   },
   "BAL": {
-   "checked": "2026-12-30T10:55:00-05:00",
+   "checked": "2026-12-31T10:38:27-05:00",
    "watch": [
     {
      "direction": "too_high",
      "since": "2026-12-10",
-     "text": "Ravens quarterback Lamar Jackson (thumb) is on injured reserve and Jacoby Brissett starts; safety Kyle Hamilton and cornerback Marlon Humphrey did not practice this week.",
-     "source": "DK Network",
-     "url": "https://dknetwork.draftkings.com/2026/12/22/nfl-injury-report-week-16/",
-     "date": "2026-12-24"
+     "text": "Ravens quarterback Lamar Jackson is on injured reserve and Jacoby Brissett starts; safety Kyle Hamilton, cornerback Marlon Humphrey and tackle Ronnie Stanley are out Thursday.",
+     "source": "NFL injury report",
+     "url": "https://www.nfl.com/injuries/",
+     "date": "2026-12-31"
     }
    ]
   },
   "LAC": {
-   "checked": "2026-12-31T06:20:52-05:00",
+   "checked": "2026-12-31T10:38:27-05:00",
    "watch": [
     {
      "direction": "unclear",
@@ -143,7 +135,7 @@
    ]
   },
   "SF": {
-   "checked": "2026-12-27T21:20:00-05:00",
+   "checked": "2026-12-31T10:38:27-05:00",
    "watch": [
     {
      "direction": "too_high",
@@ -152,11 +144,19 @@
      "source": "National Football Post",
      "url": "https://www.nationalfootballpost.com/2026/12/27/chiefs-bounce-back-bottle-up-nfc-best-49ers",
      "date": "2026-12-27"
+    },
+    {
+     "direction": "too_high",
+     "since": "2026-12-30",
+     "text": "49ers running back Christian McCaffrey, tackle Trent Williams and linebacker Fred Warner did not practice Wednesday; no game status yet.",
+     "source": "NFL injury report",
+     "url": "https://www.nfl.com/injuries/",
+     "date": "2026-12-31"
     }
    ]
   },
   "SEA": {
-   "checked": "2026-12-25T13:20:10-05:00",
+   "checked": "2026-12-31T10:38:27-05:00",
    "watch": [
     {
      "direction": "too_high",
@@ -169,7 +169,7 @@
    ]
   },
   "CLE": {
-   "checked": "2026-12-27T04:20:19-05:00",
+   "checked": "2026-12-31T10:38:27-05:00",
    "watch": [
     {
      "direction": "too_high",
@@ -182,7 +182,7 @@
    ]
   },
   "PHI": {
-   "checked": "2026-12-30T10:55:00-05:00",
+   "checked": "2026-12-31T10:38:27-05:00",
    "watch": [
     {
      "direction": "too_high",
@@ -195,7 +195,7 @@
    ]
   },
   "GB": {
-   "checked": "2026-12-25T10:36:49-05:00",
+   "checked": "2026-12-31T10:38:27-05:00",
    "watch": [
     {
      "direction": "too_high",
@@ -208,7 +208,7 @@
    ]
   },
   "CHI": {
-   "checked": "2026-12-29T00:30:00-05:00",
+   "checked": "2026-12-31T10:38:27-05:00",
    "watch": [
     {
      "direction": "too_high",
@@ -221,7 +221,7 @@
    ]
   },
   "PIT": {
-   "checked": "2026-12-30T10:55:00-05:00",
+   "checked": "2026-12-31T10:38:27-05:00",
    "watch": [
     {
      "direction": "too_high",
@@ -230,11 +230,19 @@
      "source": "NFL.com",
      "url": "https://www.nfl.com/news/steelers-to-start-qb-drew-allar-in-week-17-vs-titans",
      "date": "2026-12-27"
+    },
+    {
+     "direction": "too_high",
+     "since": "2026-12-30",
+     "text": "Steelers T.J. Watt, Cameron Heyward and Jalen Ramsey did not practice Wednesday; no game status yet.",
+     "source": "NFL injury report",
+     "url": "https://www.nfl.com/injuries/",
+     "date": "2026-12-31"
     }
    ]
   },
   "MIN": {
-   "checked": "2026-12-26T13:20:25-05:00",
+   "checked": "2026-12-31T10:38:27-05:00",
    "watch": [
     {
      "direction": "too_high",
@@ -247,7 +255,7 @@
    ]
   },
   "IND": {
-   "checked": "2026-12-26T11:05:00-05:00",
+   "checked": "2026-12-31T10:38:27-05:00",
    "watch": [
     {
      "direction": "too_high",
@@ -268,12 +276,12 @@
    ]
   },
   "NYJ": {
-   "checked": "2026-12-30T10:55:00-05:00",
+   "checked": "2026-12-31T10:38:27-05:00",
    "watch": [
     {
      "direction": "too_high",
      "since": "2026-12-27",
-     "text": "Jets quarterback Geno Smith left Sunday's win with a knee injury believed to be a sprained MCL; rookie Cade Klubnik would likely start Week 17, so our rating of the Jets may be too high.",
+     "text": "Jets quarterback Geno Smith (believed sprained MCL) was limited Wednesday and starts if healthy; if not, rookie Klubnik starts, so our rating of the Jets may be too high.",
      "source": "CBS Sports",
      "url": "https://www.cbssports.com/fantasy/football/news/jets-geno-smith-likely-dealing-with-mcl-injury/",
      "date": "2026-12-28"
@@ -281,7 +289,7 @@
    ]
   },
   "KC": {
-   "checked": "2026-12-30T22:45:00-05:00",
+   "checked": "2026-12-31T10:38:27-05:00",
    "watch": [
     {
      "direction": "too_high",
@@ -294,7 +302,7 @@
    ]
   },
   "CIN": {
-   "checked": "2026-12-30T17:37:15-05:00",
+   "checked": "2026-12-31T10:38:27-05:00",
    "watch": [
     {
      "direction": "unclear",
@@ -325,18 +333,27 @@
      "date": "2026-10-30"
     }
    ],
-   "checked": "2026-12-27T04:20:19-05:00"
+   "checked": "2026-12-31T10:38:27-05:00"
   },
   "BUF": {
-   "checked": "2026-12-29T02:25:00-05:00",
+   "checked": "2026-12-31T10:38:27-05:00",
    "watch": []
   },
   "MIA": {
-   "watch": [],
-   "checked": "2026-12-27T04:20:19-05:00"
+   "watch": [
+    {
+     "direction": "too_high",
+     "since": "2026-12-28",
+     "text": "Dolphins quarterback Malik Willis (core injury) is shut down and on injured reserve, so results with him may overstate Miami.",
+     "source": "NFL injury report",
+     "url": "https://www.nfl.com/injuries/",
+     "date": "2026-12-31"
+    }
+   ],
+   "checked": "2026-12-31T10:38:27-05:00"
   },
   "TB": {
-   "checked": "2026-12-27T04:20:19-05:00",
+   "checked": "2026-12-31T10:38:27-05:00",
    "watch": [
     {
      "direction": "too_high",
@@ -353,20 +370,20 @@
     {
      "direction": "too_high",
      "since": "2026-12-06",
-     "text": "Saints quarterback Tyler Shough (shoulder) is out and did not practice Thursday, so Spencer Rattler starts a fourth straight game; results with Shough overstate New Orleans.",
-     "source": "NFL.com news roundup",
-     "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-thursday-dec-24",
-     "date": "2026-12-24"
+     "text": "Saints quarterback Tyler Shough is on season-ending injured reserve (shoulder), so Spencer Rattler starts a fourth straight game; results with Shough overstate New Orleans.",
+     "source": "NFL injury report",
+     "url": "https://www.nfl.com/injuries/",
+     "date": "2026-12-31"
     }
    ],
-   "checked": "2026-12-30T10:55:00-05:00"
+   "checked": "2026-12-31T10:38:27-05:00"
   },
   "TEN": {
    "watch": [],
-   "checked": "2026-12-27T09:20:32-05:00"
+   "checked": "2026-12-31T10:38:27-05:00"
   },
   "ATL": {
-   "checked": "2026-12-30T17:37:15-05:00",
+   "checked": "2026-12-31T10:38:27-05:00",
    "watch": [
     {
      "direction": "too_high",
@@ -387,11 +404,11 @@
    ]
   },
   "DAL": {
-   "checked": "2026-12-27T14:23:36-05:00",
+   "checked": "2026-12-31T10:38:27-05:00",
    "watch": []
   },
   "DEN": {
-   "checked": "2026-12-25T10:36:49-05:00",
+   "checked": "2026-12-31T10:38:27-05:00",
    "watch": [
     {
      "direction": "too_high",
@@ -412,11 +429,11 @@
    ]
   },
   "LA": {
-   "checked": "2026-12-27T19:23:27-05:00",
+   "checked": "2026-12-31T10:38:27-05:00",
    "watch": []
   },
   "LV": {
-   "checked": "2026-12-27T21:20:00-05:00",
+   "checked": "2026-12-31T10:38:27-05:00",
    "watch": [
     {
      "direction": "too_high",
@@ -429,7 +446,7 @@
    ]
   },
   "WAS": {
-   "checked": "2026-12-30T11:45:00-05:00",
+   "checked": "2026-12-31T10:38:27-05:00",
    "watch": []
   }
  },
@@ -1284,21 +1301,16 @@
    }
   },
   "2026_17_WAS_JAX": {
-   "checked": "2026-12-30T11:45:00-05:00",
+   "checked": "2026-12-31T10:38:27-05:00",
    "verdict": "unexplained",
    "basis": "official",
    "why": "We found no news that explains the difference; Week 17 lineups are not set yet.",
-   "story": "Jaguars quarterback Trevor Lawrence returned from his concussion and started Sunday's 30-24 win at Dallas. Washington receivers Stefon Diggs (illness) and Treylon Burks (quad) did not practice this week, and no game statuses are posted yet.",
+   "story": "Jaguars quarterback Trevor Lawrence returned from his concussion in Week 16, and Jacksonville has three offensive linemen on injured reserve. Commanders quarterback Jayden Daniels practiced fully, but receivers Stefon Diggs and Treylon Burks did not practice Wednesday and defensive linemen Daron Payne and Javon Kinlaw are on injured reserve.",
    "sources": [
     {
-     "source": "Commanders injury report",
-     "url": "https://www.commanders.com/team/injury-report",
-     "date": "2026-12-30"
-    },
-    {
-     "source": "NFL.com news roundup",
-     "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-thursday-dec-24",
-     "date": "2026-12-24"
+     "source": "NFL injury report",
+     "url": "https://www.nfl.com/injuries/",
+     "date": "2026-12-31"
     }
    ],
    "numbers": {
@@ -1312,7 +1324,7 @@
    }
   },
   "2026_17_DEN_NE": {
-   "checked": "2026-12-30T10:55:00-05:00",
+   "checked": "2026-12-31T10:38:27-05:00",
    "verdict": "unexplained",
    "basis": "team",
    "why": "We found no news that explains the difference. Patriots quarterback Drake Maye has been out with a fractured fibula.",
@@ -1337,26 +1349,16 @@
    }
   },
   "2026_17_LV_ARI": {
-   "checked": "2026-12-30T10:55:00-05:00",
+   "checked": "2026-12-31T10:38:27-05:00",
    "verdict": "unexplained",
    "basis": "team",
    "why": "Cardinals rookie quarterback Carson Beck starts again after a three-interception game. We found no news that explains the rest of the difference.",
-   "story": "Cardinals coach Mike LaFleur confirmed Monday that rookie Carson Beck starts at quarterback, even if Kedon Slovis (abdomen) is available. Beck threw three interceptions in a 41-16 loss at New Orleans, and Arizona also lost center Jon Gaines II and pass rusher Josh Sweat to injuries in that game. Raiders pass rusher Maxx Crosby (shoulder) missed last week's win, and center Tyler Linderbaum left that game hurt.",
+   "story": "Cardinals coach Mike LaFleur confirmed rookie Carson Beck starts at quarterback, even if Kedon Slovis (abdomen) is available. Arizona's line is depleted, with four starting linemen on injured reserve, and tight end Trey McBride was limited Wednesday. Raiders pass rusher Maxx Crosby did not practice Wednesday, and center Tyler Linderbaum is on injured reserve.",
    "sources": [
     {
-     "source": "The Fantasy Footballers",
-     "url": "https://www.thefantasyfootballers.com/news/655709/carson-beck-confirmed-starter-for-week-17/",
-     "date": "2026-12-28"
-    },
-    {
-     "source": "Yahoo Sports",
-     "url": "https://sports.yahoo.com/nfl/articles/saints-beat-cardinals-41-16-213211214.html",
-     "date": "2026-12-27"
-    },
-    {
-     "source": "Yahoo Sports",
-     "url": "https://sports.yahoo.com/nfl/articles/raiders-overcome-injury-bug-16-012712742.html",
-     "date": "2026-12-27"
+     "source": "NFL injury report",
+     "url": "https://www.nfl.com/injuries/",
+     "date": "2026-12-31"
     }
    ],
    "total": {
@@ -1371,42 +1373,40 @@
    }
   },
   "2026_17_BUF_MIA": {
-   "checked": "2026-12-29T02:25:00-05:00",
+   "checked": "2026-12-31T10:38:27-05:00",
    "verdict": "partly",
-   "basis": "reported",
-   "why": "Backup quarterback Malik Willis starts for the Dolphins in place of Kyle McCord, which the market prices more heavily than we do. Part of the difference is still unexplained.",
-   "story": "Miami starts Malik Willis at quarterback in place of regular Kyle McCord. Buffalo has Josh Allen, who has started every game in the last eight weeks. Week 17 injury reports are not out yet, so both teams' lineups can still change.",
+   "basis": "unclear",
+   "why": "Dolphins quarterback Malik Willis is shut down with a core injury, which hurts Miami. Part of the difference is still unexplained.",
+   "story": "Dolphins quarterback Malik Willis, who started the last two games, is shut down with a core injury and on injured reserve, so Miami turns to a different quarterback; we have not confirmed who. Buffalo has Josh Allen, but receiver DJ Moore (knee) and tight end Dawson Knox did not practice Wednesday. Miami's report also lists linebacker Jordyn Brooks as a non-participant.",
    "numbers": {
     "gap_left": 2.5
    },
    "sources": [
     {
-     "source": "NFL.com injury report",
+     "source": "NFL injury report",
      "url": "https://www.nfl.com/injuries/",
-     "date": "2026-12-27"
+     "date": "2026-12-31"
     }
    ],
-   "reasons": [],
    "swings": {
     "BUF": "No new Bills roster news: quarterback Josh Allen is expected to start, so the change looks like a rating shift (Yahoo Sports, Dec. 29)."
+   },
+   "update": {
+    "text": "Dolphins quarterback Malik Willis is on injured reserve; Miami's Week 17 starter is not confirmed.",
+    "at": "2026-12-31T10:38:27-05:00"
    }
   },
   "2026_17_HOU_GB": {
-   "checked": "2026-12-24T17:40:31-05:00",
+   "checked": "2026-12-31T10:38:27-05:00",
    "verdict": "unexplained",
-   "basis": "unclear",
-   "why": "We found no news that explains why the market likes Green Bay more; Packers cornerbacks Brandon Cisse and Kamal Hadden are out this week, which points the other way.",
-   "story": "Packers tight end Tucker Kraft is on injured reserve, and cornerbacks Brandon Cisse and Kamal Hadden are out for Friday's game. Texans receiver Tank Dell (abdomen) is questionable for Thursday night.",
+   "basis": "official",
+   "why": "We found no news that explains why the market likes Green Bay more.",
+   "story": "Neither team had anyone newly listed on the first official report. Packers tight end Tucker Kraft and linebacker Edgerrin Cooper are on injured reserve, as is Texans linebacker Azeez Al-Shaair, so none of that is new.",
    "sources": [
     {
-     "source": "Packers injury report",
-     "url": "https://www.packers.com/team/injury-report/",
-     "date": "2026-12-24"
-    },
-    {
-     "source": "DK Network",
-     "url": "https://dknetwork.draftkings.com/2026/12/22/nfl-injury-report-week-16/",
-     "date": "2026-12-24"
+     "source": "NFL injury report",
+     "url": "https://www.nfl.com/injuries/",
+     "date": "2026-12-31"
     }
    ],
    "numbers": {
@@ -1414,29 +1414,19 @@
    }
   },
   "2026_17_MIN_NYJ": {
-   "checked": "2026-12-30T10:55:00-05:00",
+   "checked": "2026-12-31T10:38:27-05:00",
    "verdict": "partly",
    "basis": "team",
    "why": "Jets quarterback Geno Smith is hurt (believed to be a sprained knee ligament) and rookie Cade Klubnik starts if he can't go, which hurts the Jets. Part of the difference is still unexplained.",
-   "story": "Jets coach Aaron Glenn said Monday that quarterback Geno Smith (knee, believed to be a sprained MCL) starts if healthy. Rookie Cade Klubnik would make his first start if not, which would hurt New York. Jets pass rusher David Bailey and guard Dylan Parham were questionable last week.",
+   "story": "Jets coach Aaron Glenn said quarterback Geno Smith (believed sprained MCL) starts if healthy; rookie Cade Klubnik would make his first start if not, which would hurt New York. Smith was limited in practice Wednesday on the official report. Jets guard Dylan Parham and center Josh Myers were also limited, and tackle Jordan Meredith is on injured reserve.",
    "numbers": {
     "gap_left": 1.2
    },
    "sources": [
     {
-     "source": "Newsweek",
-     "url": "https://newsweek.com/sports/nfl/jets-hc-aaron-glenn-reveals-qb-plan-for-week-17-12882063",
-     "date": "2026-12-28"
-    },
-    {
-     "source": "CBS Sports",
-     "url": "https://www.cbssports.com/fantasy/football/news/jets-geno-smith-likely-dealing-with-mcl-injury/",
-     "date": "2026-12-28"
-    },
-    {
-     "source": "Pro Football Rumors",
-     "url": "https://www.profootballrumors.com/2026/12/jets-qb-geno-smith-suffers-mcl-injury",
-     "date": "2026-12-28"
+     "source": "NFL injury report",
+     "url": "https://www.nfl.com/injuries/",
+     "date": "2026-12-31"
     }
    ],
    "reasons": [
@@ -1451,21 +1441,21 @@
     "NYJ": "The Jets won 34-0 over New England on Sunday, which lifted our rating of them, but quarterback Geno Smith then left with a knee injury, and the market has since moved toward Minnesota."
    },
    "update": {
-    "text": "Jets coach Aaron Glenn says Geno Smith starts if healthy, otherwise Cade Klubnik.",
-    "at": "2026-12-30T10:55:00-05:00"
+    "text": "Jets quarterback Geno Smith was limited in practice Wednesday.",
+    "at": "2026-12-31T10:38:27-05:00"
    }
   },
   "2026_17_PHI_SF": {
-   "checked": "2026-12-30T10:55:00-05:00",
+   "checked": "2026-12-31T10:38:27-05:00",
    "verdict": "unexplained",
    "basis": "team",
    "why": "Eagles quarterback Tanner McKee starts again, with Joe Milton III out for the season. We found no news that explains the rest of the difference.",
-   "story": "Eagles coach Nick Sirianni named Tanner McKee the starting quarterback, with backup Cole Payton possibly getting some scripted plays. Joe Milton III is out for the season with a high ankle sprain. Brock Purdy and the 49ers (13-2) are fighting for the top NFC seed, and their Week 17 statuses are not out yet.",
+   "story": "Eagles coach Nick Sirianni named Tanner McKee the starting quarterback, with backup Cole Payton possibly getting some scripted plays; Joe Milton III is on injured reserve with a high ankle sprain. Philadelphia also had four starters, including tackle Jordan Mailata and receiver DeVonta Smith, miss Wednesday's practice. San Francisco had running back Christian McCaffrey, tackle Trent Williams and linebacker Fred Warner sit out Wednesday, with no game statuses posted yet.",
    "sources": [
     {
-     "source": "Newsweek",
-     "url": "https://www.newsweek.com/sports/nfl/eagles-head-coach-nick-sirianni-names-starting-qb-for-49ers-matchup-12884494",
-     "date": "2026-12-29"
+     "source": "NFL injury report",
+     "url": "https://www.nfl.com/injuries/",
+     "date": "2026-12-31"
     }
    ],
    "numbers": {
@@ -1475,18 +1465,18 @@
     "SF": "Nothing found: the market moved on the 49ers without a clear reason; they won at the Chargers in Week 15."
    },
    "update": {
-    "text": "Eagles coach Nick Sirianni named Tanner McKee the Week 17 starter.",
-    "at": "2026-12-30T10:55:00-05:00"
+    "text": "49ers McCaffrey, Trent Williams and Fred Warner did not practice Wednesday; no game status yet.",
+    "at": "2026-12-31T10:38:27-05:00"
    },
    "total": {
     "why": "Eagles backup Tanner McKee starts at quarterback, and our total is built on games with other quarterbacks. That points to less scoring than we project."
    }
   },
   "2026_17_BAL_CIN": {
-   "checked": "2026-12-30T17:37:15-05:00",
+   "checked": "2026-12-31T10:38:27-05:00",
    "verdict": "partly",
-   "why": "Ravens quarterback Lamar Jackson is on injured reserve and several Baltimore defenders are hurt, which helps Cincinnati. Part of the difference is still unexplained.",
-   "story": "Joe Burrow practiced fully on the official report despite a rib injury, and Chase Brown also practiced fully, so Cincinnati's offense looks intact. Baltimore is on a short week with Jacoby Brissett at quarterback while Lamar Jackson is on injured reserve (thumb). Safety Kyle Hamilton, cornerback Marlon Humphrey and tackle Ronnie Stanley did not practice, so the Ravens are thin on defense.",
+   "why": "Ravens quarterback Lamar Jackson is on injured reserve and three Baltimore starters are out, which helps Cincinnati. Part of the difference is still unexplained.",
+   "story": "Baltimore is on a short week with Jacoby Brissett at quarterback while Lamar Jackson is on injured reserve (thumb). Safety Kyle Hamilton, cornerback Marlon Humphrey and tackle Ronnie Stanley are all out on the official report, which thins the Ravens on both lines of defense. Cincinnati looks whole: quarterback Joe Burrow (ribs) and running back Chase Brown practiced fully, though guard Dalton Risner and cornerback Daxton Hill are out.",
    "basis": "official",
    "numbers": {
     "gap_left": 2.0
@@ -1495,17 +1485,7 @@
     {
      "source": "NFL injury report",
      "url": "https://www.nfl.com/injuries/",
-     "date": "2026-12-30"
-    },
-    {
-     "source": "Bleacher Report",
-     "url": "https://bleacherreport.com/articles/25540211-joe-burrow-injury-update-latest-rumors-bengals-qbs-ribs-ahead-ravens-game-new-years-eve",
-     "date": "2026-12-29"
-    },
-    {
-     "source": "SI",
-     "url": "https://www.si.com/betting/ravens-vs-bengals-prediction-odds-spread-injuries-trends-for-thursday-night-football-in-nfl-week-17-2026",
-     "date": "2026-12-28"
+     "date": "2026-12-31"
     }
    ],
    "reasons": [
@@ -1517,53 +1497,55 @@
     }
    ],
    "swings": {
-    "BAL": "Baltimore is on a short week and missing defenders Mike Green and Jaylinn Hawkins, with cornerback Nate Wiggins doubtful, on the early-week report (Yahoo Sports, Dec. 28)."
+    "BAL": "Baltimore is on a short week, and safety Kyle Hamilton, cornerback Marlon Humphrey and tackle Ronnie Stanley are out on the official report (NFL.com, Dec. 31)."
    },
    "update": {
-    "text": "Joe Burrow and Chase Brown were full participants in Wednesday's practice.",
-    "at": "2026-12-30T17:37:15-05:00"
+    "text": "Ravens Kyle Hamilton, Marlon Humphrey and Ronnie Stanley are ruled out for Thursday night.",
+    "at": "2026-12-31T10:38:27-05:00"
    }
   },
   "2026_17_IND_CLE": {
-   "checked": "2026-12-30T17:41:54-05:00",
+   "checked": "2026-12-31T10:38:27-05:00",
    "swings": {
     "IND": "Nothing found: the market moved on Indianapolis without a clear reason; our rating fell 0.8 points after the 41-23 home loss to Cincinnati.",
     "CLE": "Cleveland lost 23-20 at Baltimore on Dec. 27 with Shedeur Sanders at quarterback; our rating barely moved (-0.4), and we found no news that explains the market's shift on the Browns."
    },
-   "basis": "reported",
-   "story": "Browns rookie Shedeur Sanders starts at quarterback with Deshaun Watson on injured reserve. Colts cornerback Sauce Gardner is on injured reserve with a neck injury, and Indianapolis lost 41-23 to Cincinnati on Saturday.",
+   "basis": "official",
+   "story": "Browns rookie Shedeur Sanders starts at quarterback with Deshaun Watson on injured reserve. Cleveland's secondary is banged up, with safeties Grant Delpit and Ronnie Hickman and cornerback Tyson Campbell out of Wednesday's practice, and defensive tackle Maliek Collins is on injured reserve. Colts tackle Bernhard Raimann, center Tanor Bortolini and cornerback Charvarius Ward also did not practice, and cornerback Sauce Gardner is on injured reserve.",
    "sources": [
     {
-     "source": "Legion Report",
-     "url": "https://legionreport.com/colts-vs-browns/",
-     "date": "2026-12-28"
+     "source": "NFL injury report",
+     "url": "https://www.nfl.com/injuries/",
+     "date": "2026-12-31"
     }
    ]
   },
   "2026_17_SEA_CAR": {
-   "checked": "2026-12-28T10:38:57-05:00",
+   "checked": "2026-12-31T10:38:27-05:00",
    "swings": {
     "CAR": "Nothing found: the market moved on Carolina without a clear reason; our rating rose 0.8 points after the 16-6 win at Pittsburgh."
    },
-   "basis": "unclear",
-   "story": "Carolina beat Pittsburgh 16-6 on Sunday. Week 17 injury reports are not out yet, so lineups for both teams can still change."
+   "basis": "official",
+   "story": "Seahawks receiver Jaxon Smith-Njigba did not practice Wednesday, with no game status yet. Panthers quarterback Bryce Young practiced fully, and cornerback Jaycee Horn (injured reserve) was limited.",
+   "sources": [
+    {
+     "source": "NFL injury report",
+     "url": "https://www.nfl.com/injuries/",
+     "date": "2026-12-31"
+    }
+   ]
   },
   "2026_17_KC_LAC": {
-   "checked": "2026-12-30T22:45:00-05:00",
+   "checked": "2026-12-31T10:38:27-05:00",
    "verdict": "unexplained",
    "basis": "reported",
    "why": "We found no news that explains the difference; the news is minor so far. Chiefs receiver Xavier Worthy has missed practice.",
-   "story": "Chiefs receiver Xavier Worthy missed practice again Wednesday with a shoulder injury, and he has caught one pass in the last three games. Chargers receiver Tre' Harris and cornerback Deane Leonard were limited, and linebacker Daiyan Henley missed practice with a knee injury. Four Chargers veterans also sat out as rest days. Chargers offensive coordinator Shane Day has called plays for three games since Mike McDaniel was fired on December 7.",
+   "story": "Chiefs quarterback Patrick Mahomes practiced fully, but receiver Xavier Worthy did not practice Wednesday (shoulder). Chargers linebacker Daiyan Henley and pass rusher Khalil Mack did not practice and receiver Tre' Harris was limited; tackles Rashawn Slater and Trevor Penning are on injured reserve. Chargers offensive coordinator Shane Day has called plays since Mike McDaniel was fired on December 7.",
    "sources": [
     {
-     "source": "Arrowhead Pride",
-     "url": "https://www.arrowheadpride.com/kansas-city-chiefs-injuries/220967/chiefs-chargers-week-17-wednesday-injury-report-xavier-worthy-misses-practice-again",
-     "date": "2026-12-30"
-    },
-    {
-     "source": "Bolts From The Blue",
-     "url": "https://www.boltsfromtheblue.com/los-angeles-chargers-injuries/68335/chargers-injury-report-tre-harris-khalil-mack-david-njoku",
-     "date": "2026-12-30"
+     "source": "NFL injury report",
+     "url": "https://www.nfl.com/injuries/",
+     "date": "2026-12-31"
     }
    ],
    "total": {
@@ -1592,11 +1574,11 @@
    ]
   },
   "2026_17_NO_ATL": {
-   "checked": "2026-12-30T17:37:15-05:00",
+   "checked": "2026-12-31T10:38:27-05:00",
    "verdict": "partly",
    "basis": "reported",
    "why": "Falcons are without a regular starting quarterback, a star running back and their top receiver, and Saints quarterback Spencer Rattler is on a hot streak. Part of the difference is still unexplained.",
-   "story": "Atlanta starts backup Daniel Jones with Michael Penix Jr. on injured reserve. Running back Bijan Robinson returned to full practice after missing Week 16, which helps the Falcons, while receiver Drake London is still in the concussion protocol. New Orleans starts Spencer Rattler for a fourth straight game with Tyler Shough out (shoulder).",
+   "story": "New Orleans starts Spencer Rattler for a fourth straight game now that quarterback Tyler Shough is on season-ending injured reserve (shoulder). Atlanta is also on a backup quarterback with Michael Penix Jr. on injured reserve. Running back Bijan Robinson returned to full practice after missing Week 16, which helps the Falcons, while receiver Drake London was limited and is still in the concussion protocol.",
    "numbers": {
     "injury_pts": {
      "Atlanta Falcons": 3.4
@@ -1605,19 +1587,9 @@
    },
    "sources": [
     {
-     "source": "Atlanta Falcons",
-     "url": "https://www.atlantafalcons.com/news/falcons-injury-report-rb-bijan-robinson-cb-c-j-henderson-returns-to-full-practice-participation",
-     "date": "2026-12-30"
-    },
-    {
-     "source": "Newsweek",
-     "url": "https://newsweek.com/sports/nfl/falcons-hc-kevin-stefanski-provides-major-injury-update-on-two-star-players-12883206",
-     "date": "2026-12-29"
-    },
-    {
-     "source": "DK Network",
-     "url": "https://dknetwork.draftkings.com/2026/12/22/nfl-injury-report-week-16/",
-     "date": "2026-12-24"
+     "source": "NFL injury report",
+     "url": "https://www.nfl.com/injuries/",
+     "date": "2026-12-31"
     }
    ],
    "reasons": [
@@ -1629,24 +1601,24 @@
     }
    ],
    "update": {
-    "text": "Falcons running back Bijan Robinson returned to full practice.",
-    "at": "2026-12-30T17:37:15-05:00"
+    "text": "Saints quarterback Tyler Shough was placed on season-ending injured reserve.",
+    "at": "2026-12-31T10:38:27-05:00"
    }
   },
   "2026_17_LA_TB": {
-   "checked": "2026-12-28T10:38:57-05:00",
+   "checked": "2026-12-31T10:38:27-05:00",
    "verdict": "unexplained",
    "basis": "reported",
    "why": "We found no news that explains the difference. Rams quarterback Matthew Stafford is playing through an elbow sprain, and Los Angeles could rest starters.",
-   "story": "Rams quarterback Matthew Stafford has played through a sprained ligament in his throwing elbow, and NBC reported Los Angeles could rest him in Week 17 if Minnesota wins. Tampa Bay lost safety Antoine Winfield Jr. and running back Bucky Irving for its last game, and its Week 17 statuses are not posted yet.",
+   "story": "Rams quarterback Matthew Stafford (elbow) was a full participant Wednesday, and receivers Puka Nacua and Davante Adams are on injured reserve. Tampa Bay is without safety Antoine Winfield Jr., tackle Tristan Wirfs and two front-seven starters, all on injured reserve, and running back Bucky Irving did not practice.",
    "numbers": {
     "gap_left": 2.0
    },
    "sources": [
     {
-     "source": "NBC Sports",
-     "url": "https://nbcsports.com/fantasy/football/player-news/2026-12-25/stafford-rams-get-nothing-going-in-loss-to-sea",
-     "date": "2026-12-25"
+     "source": "NFL injury report",
+     "url": "https://www.nfl.com/injuries/",
+     "date": "2026-12-31"
     }
    ],
    "reasons": [
@@ -1662,49 +1634,63 @@
    }
   },
   "2026_17_PIT_TEN": {
-   "checked": "2026-12-28T10:38:57-05:00",
+   "checked": "2026-12-31T10:38:27-05:00",
    "basis": "team",
-   "story": "Steelers rookie Drew Allar starts at quarterback, coach Mike McCarthy said, after Will Howard threw four interceptions in a 16-6 loss to Carolina. Mason Rudolph (hamstring) remains out. Week 17 injury reports are not out yet.",
+   "story": "Steelers rookie Drew Allar starts at quarterback after Will Howard threw four interceptions in a loss to Carolina; Mason Rudolph (hamstring) did not practice. Pittsburgh's defense also had T.J. Watt, Cameron Heyward and Jalen Ramsey sit out Wednesday with no game status yet. Titans receiver Carnell Tate did not practice either.",
    "total": {
     "why": "Pittsburgh scored only six points last week and now turns to a rookie quarterback making his first start. That points to less scoring than we project."
    },
    "sources": [
     {
-     "source": "NFL.com",
-     "url": "https://www.nfl.com/news/steelers-to-start-qb-drew-allar-in-week-17-vs-titans",
-     "date": "2026-12-27"
+     "source": "NFL injury report",
+     "url": "https://www.nfl.com/injuries/",
+     "date": "2026-12-31"
     }
    ]
   },
   "2026_17_DET_CHI": {
-   "checked": "2026-12-29T17:21:08-05:00",
+   "checked": "2026-12-31T10:38:27-05:00",
    "verdict": "partly",
    "basis": "reported",
    "why": "Detroit's line is thinner after losing tackles Penei Sewell and Cade Mays, and Chicago is rated higher by the market in a division title game. Part of the difference is still unexplained.",
-   "story": "Lions receiver Amon-Ra St. Brown played Monday night with a broken rib and caught five passes for 104 yards, but his status for Chicago has not been reported. Detroit is also thin up front: tackles Penei Sewell and Cade Mays are on injured reserve and left tackle Chris Hubbard left Monday's game with a knee injury. Safety Brian Branch was evaluated for a concussion. Chicago has no new injuries.",
+   "story": "Lions receiver Amon-Ra St. Brown was a full participant in Wednesday's practice, a good sign after he played with a broken rib. Detroit is thin up front: tackles Penei Sewell and Cade Mays are on injured reserve, Blake Miller and Devin Cochran were limited, and Chris Hubbard did not practice. Chicago's Jaylon Johnson (cornerback) and Jonah Jackson (guard) sat out Wednesday with no game status yet.",
    "numbers": {
     "gap_left": 1.2
    },
    "sources": [
     {
-     "source": "Detroit Lions",
-     "url": "https://www.detroitlions.com/news/recap-lions-vs-giants-gibbs-williams-stbrown-goff",
-     "date": "2026-12-29"
+     "source": "NFL injury report",
+     "url": "https://www.nfl.com/injuries/",
+     "date": "2026-12-31"
     }
    ],
    "reasons": [],
    "update": {
-    "text": "Lions tackle Chris Hubbard and safety Brian Branch left Monday's win over the Giants hurt.",
-    "at": "2026-12-29T00:30:00-05:00"
+    "text": "Amon-Ra St. Brown practiced fully Wednesday.",
+    "at": "2026-12-31T10:38:27-05:00"
    },
    "swings": {
     "CHI": "Nothing found: the market moved on the Bears without a clear reason. They beat Green Bay 21-19 on Dec 25 and Chicago has no new injuries."
+   },
+   "total": {
+    "why": "Wind around 16 mph is in the forecast for an outdoor game, which points to less scoring than we project."
    }
   },
   "2026_17_NYG_DAL": {
-   "checked": "2026-12-28T10:38:57-05:00",
-   "basis": "reported",
-   "story": "Cowboys tight end Jake Ferguson is out for the season with a knee injury, and Dallas lost 30-24 to Jacksonville on Sunday. Giants lineman Bryan Hudson (ankle) is on injured reserve, and New York plays Detroit on Monday night first."
+   "checked": "2026-12-31T10:38:27-05:00",
+   "basis": "official",
+   "story": "Giants quarterback J.J. McCarthy did not practice Wednesday, so his status for Sunday is unclear. New York's cornerbacks are thin: Paulson Adebo did not practice and Deonte Banks was limited. Cowboys receiver CeeDee Lamb also sat out Wednesday, and tight end Jake Ferguson is out for the season with a knee injury.",
+   "update": {
+    "text": "Giants quarterback J.J. McCarthy did not practice Wednesday.",
+    "at": "2026-12-31T10:38:27-05:00"
+   },
+   "sources": [
+    {
+     "source": "NFL injury report",
+     "url": "https://www.nfl.com/injuries/",
+     "date": "2026-12-31"
+    }
+   ]
   }
  }
 }
