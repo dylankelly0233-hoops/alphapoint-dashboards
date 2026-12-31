@@ -1,6 +1,6 @@
 {
  "sport": "nfl",
- "generated": "2026-12-30T17:41:54-05:00",
+ "generated": "2026-12-30T22:45:00-05:00",
  "teams": {
   "JAX": {
    "checked": "2026-12-28T10:38:57-05:00",
@@ -126,12 +126,12 @@
    ]
   },
   "LAC": {
-   "checked": "2026-12-27T21:20:00-05:00",
+   "checked": "2026-12-30T22:45:00-05:00",
    "watch": [
     {
      "direction": "unclear",
      "since": "2026-12-07",
-     "text": "New play-caller: the Chargers fired offensive coordinator Mike McDaniel on December 7 and Shane Day took over. Most of their results came under McDaniel; they won 41-18 at Las Vegas in Day's only game.",
+     "text": "The Chargers fired offensive coordinator Mike McDaniel on December 7 and Shane Day took over; they are 2-1 in his three games (41-18 at Las Vegas, 21-31 to San Francisco, 22-20 at Miami).",
      "source": "Yahoo Sports",
      "url": "https://sports.yahoo.com/nfl/articles/shane-day-set-call-offensive-191719621.html",
      "date": "2026-12-07"
@@ -277,15 +277,15 @@
    ]
   },
   "KC": {
-   "checked": "2026-12-27T21:20:00-05:00",
+   "checked": "2026-12-30T22:45:00-05:00",
    "watch": [
     {
-     "direction": "unclear",
-     "since": "2026-12-27",
-     "text": "Chiefs quarterback Patrick Mahomes played all of Sunday's 20-9 win over San Francisco (23 of 35, two touchdowns), so he is not listed as hurt going into Week 17; center Creed Humphrey's knee status is not yet known.",
-     "source": "National Football Post",
-     "url": "https://www.nationalfootballpost.com/2026/12/27/chiefs-bounce-back-bottle-up-nfc-best-49ers",
-     "date": "2026-12-27"
+     "direction": "too_high",
+     "since": "2026-12-30",
+     "text": "Chiefs receiver Xavier Worthy missed practice Tuesday and Wednesday with a shoulder injury; he has one catch in the last three games, so his loss is small.",
+     "source": "Arrowhead Pride",
+     "url": "https://www.arrowheadpride.com/kansas-city-chiefs-injuries/220967/chiefs-chargers-week-17-wednesday-injury-report-xavier-worthy-misses-practice-again",
+     "date": "2026-12-30"
     }
    ]
   },
@@ -1545,16 +1545,21 @@
    "story": "Carolina beat Pittsburgh 16-6 on Sunday. Week 17 injury reports are not out yet, so lineups for both teams can still change."
   },
   "2026_17_KC_LAC": {
-   "checked": "2026-12-27T21:20:00-05:00",
+   "checked": "2026-12-30T22:45:00-05:00",
    "verdict": "unexplained",
-   "basis": "unclear",
-   "why": "We found no news that explains the difference; Week 17 injury reports are not out yet.",
-   "story": "Chiefs quarterback Patrick Mahomes played all of Sunday's 20-9 win over San Francisco, so he is not listed as hurt. We could not confirm Chargers injury news from this week's game, and Week 17 reports are not out yet.",
+   "basis": "reported",
+   "why": "We found no news that explains the difference; the news is minor so far. Chiefs receiver Xavier Worthy has missed practice.",
+   "story": "Chiefs receiver Xavier Worthy missed practice again Wednesday with a shoulder injury, and he has caught one pass in the last three games. Chargers receiver Tre' Harris and cornerback Deane Leonard were limited, and linebacker Daiyan Henley missed practice with a knee injury. Four Chargers veterans also sat out as rest days. Chargers offensive coordinator Shane Day has called plays for three games since Mike McDaniel was fired on December 7.",
    "sources": [
     {
-     "source": "National Football Post",
-     "url": "https://www.nationalfootballpost.com/2026/12/27/chiefs-bounce-back-bottle-up-nfc-best-49ers",
-     "date": "2026-12-27"
+     "source": "Arrowhead Pride",
+     "url": "https://www.arrowheadpride.com/kansas-city-chiefs-injuries/220967/chiefs-chargers-week-17-wednesday-injury-report-xavier-worthy-misses-practice-again",
+     "date": "2026-12-30"
+    },
+    {
+     "source": "Bolts From The Blue",
+     "url": "https://www.boltsfromtheblue.com/los-angeles-chargers-injuries/68335/chargers-injury-report-tre-harris-khalil-mack-david-njoku",
+     "date": "2026-12-30"
     }
    ],
    "total": {
@@ -1562,7 +1567,25 @@
    },
    "numbers": {
     "gap_left": 2.0
-   }
+   },
+   "update": {
+    "text": "Chiefs receiver Xavier Worthy missed a second straight practice with a shoulder injury.",
+    "at": "2026-12-30T22:45:00-05:00"
+   },
+   "reasons": [
+    {
+     "text": "Chiefs receiver Xavier Worthy (shoulder) missed practice Tuesday and Wednesday; his game status is not set yet.",
+     "source": "Arrowhead Pride",
+     "url": "https://www.arrowheadpride.com/kansas-city-chiefs-injuries/220967/chiefs-chargers-week-17-wednesday-injury-report-xavier-worthy-misses-practice-again",
+     "date": "2026-12-30"
+    },
+    {
+     "text": "Chargers receiver Tre' Harris and cornerback Deane Leonard were limited Wednesday; linebacker Daiyan Henley missed practice.",
+     "source": "Bolts From The Blue",
+     "url": "https://www.boltsfromtheblue.com/los-angeles-chargers-injuries/68335/chargers-injury-report-tre-harris-khalil-mack-david-njoku",
+     "date": "2026-12-30"
+    }
+   ]
   },
   "2026_17_NO_ATL": {
    "checked": "2026-12-30T17:37:15-05:00",
