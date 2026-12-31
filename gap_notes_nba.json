@@ -1,6 +1,6 @@
 {
  "sport": "nba",
- "generated": "2026-12-30T19:30:00-05:00",
+ "generated": "2026-12-30T20:06:07-05:00",
  "teams": {
   "CLE": {
    "checked": "2026-12-28T15:22:25-05:00",
@@ -236,10 +236,10 @@
    "watch": []
   },
   "GS": {
-   "checked": "2026-12-30T14:21:35-05:00",
+   "checked": "2026-12-30T20:06:07-05:00",
    "tonight": {
     "gid": "20261230_HOU_GS",
-    "text": "Stephen Curry (knee), De'Anthony Melton (knee), Jimmy Butler, Kristaps Porzingis and Moses Moody are out; Anthony Davis, acquired Dec 29, is not playing tonight.",
+    "text": "Stephen Curry, De'Anthony Melton (knee), Gary Payton II (knee), Draymond Green, Kristaps Porzingis, Jimmy Butler and Moses Moody are out; Will Richard (back) is a game-time decision; Anthony Davis, acquired Dec 29, is not playing tonight.",
     "source": "CBS Sports NBA injuries",
     "url": "https://www.cbssports.com/nba/injuries/",
     "date": "2026-12-30"
@@ -333,10 +333,10 @@
    "watch": []
   },
   "HOU": {
-   "checked": "2026-12-30T14:21:35-05:00",
+   "checked": "2026-12-30T20:06:07-05:00",
    "tonight": {
     "gid": "20261230_HOU_GS",
-    "text": "Tari Eason (thigh) and Julian Phillips (hamstring) are game-time decisions; no one is ruled out.",
+    "text": "Kevin Durant (rest) and Fred VanVleet (knee) are out; Alperen Sengun (hand), Tari Eason (thigh) and Julian Phillips (hamstring) are game-time decisions.",
     "source": "CBS Sports NBA injuries",
     "url": "https://www.cbssports.com/nba/injuries/",
     "date": "2026-12-30"
@@ -1828,6 +1828,9 @@
     "text": "Final reports confirm Embiid, James and Hukporti out for Philadelphia; Booker is not listed for Phoenix.",
     "at": "2026-12-30T19:30:00-05:00"
    }
+  },
+  "20261230_HOU_GS": {
+   "checked": "2026-12-30T20:06:07-05:00"
   }
  }
 }
