@@ -1,56 +1,56 @@
 {
  "sport": "cbb",
- "week": 20261230,
- "generated": "2026-12-30T16:46:42-05:00",
+ "week": 20261231,
+ "generated": "2026-12-31T11:45:00-05:00",
  "movers": [
   {
    "team": "Georgetown",
    "tag": "KEY",
    "player": "Elmarko Jackson",
    "status": "out",
-   "text": "Georgetown guard Elmarko Jackson (15 points a game) broke his right foot in practice and will miss at least six weeks; he is out for Wednesday's home game against Xavier.",
+   "text": "Georgetown guard Elmarko Jackson (15 points a game) broke his right foot in practice and will miss at least six weeks, per AP.",
    "source": "Yahoo Sports (AP)",
    "url": "https://sports.yahoo.com/mens-college-basketball/articles/georgetown-guard-elmarko-jackson-miss-154036041.html",
    "date": "2026-12-30"
+  },
+  {
+   "team": "UConn",
+   "tag": "KEY",
+   "player": "Silas Demary Jr.",
+   "status": "out",
+   "text": "UConn guard Silas Demary Jr. (32 minutes a game) hurt his left hand in practice and will have surgery; coach Dan Hurley says he will be re-evaluated in 4-6 weeks.",
+   "source": "WFSB",
+   "url": "https://www.wfsb.com/2026/12/23/uconns-silas-demary-jr-suffers-hand-injury-ahead-conference-opener-will-undergo-surgery/",
+   "date": "2026-12-23"
+  },
+  {
+   "team": "Louisville",
+   "tag": "KEY",
+   "player": "Seth Trimble",
+   "status": "questionable",
+   "text": "Louisville guard Seth Trimble (ankle, out since Dec. 5) was ruled out on the ACC report and missed the win at Virginia Tech; no word yet on Saturday's Stanford game.",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/mens-college-basketball/articles/louisville-basketball-rallied-comeback-win-100959225.html",
+   "date": "2026-12-31"
   },
   {
    "team": "Duke",
    "tag": "KEY",
    "player": "Patrick Ngongba II",
    "status": "out",
-   "text": "Duke center Patrick Ngongba II (25 minutes a game) has missed games since a high ankle sprain on Dec. 15; a Dec. 30 report has him out for the ACC opener at Georgia Tech.",
+   "text": "Duke center Patrick Ngongba II (25 minutes a game) has missed games since a high ankle sprain on Dec. 15 and sat out the ACC opener at Georgia Tech; no update yet for Saturday's Cal game.",
    "source": "Sports Illustrated",
    "url": "https://www.si.com/college/duke/blue-devils-basketball-reveals-major-health-update-patrick-ngongba",
-   "date": "2026-12-30"
+   "date": "2026-12-31"
   },
   {
    "team": "North Carolina",
    "tag": "KEY",
    "player": "Neo Avdalas",
    "status": "out",
-   "text": "North Carolina guard Neo Avdalas (fractured left wrist, out since Nov. 13) is out again for the ACC opener vs Cal, per the first ACC availability report.",
+   "text": "North Carolina guard Neo Avdalas (fractured left wrist, out since Nov. 13) missed the win over Cal on the first ACC availability report; no update yet for Saturday at Boston College.",
    "source": "On3",
    "url": "https://www.on3.com/teams/north-carolina-tar-heels/news/unc-basketball-injury-update-first-report-for-california-game/",
-   "date": "2026-12-30"
-  },
-  {
-   "team": "Louisville",
-   "tag": "RETURNING",
-   "player": "Seth Trimble",
-   "status": "questionable",
-   "text": "Louisville guard Seth Trimble (ankle, out since Dec. 5) is a game-time decision at Virginia Tech, per coach Pat Kelsey; guard Isaac Ellis is out. Second ACC report due 6 p.m.",
-   "source": "Louisville Courier Journal (Yahoo Sports)",
-   "url": "https://sports.yahoo.com/mens-college-basketball/articles/seth-trimble-play-louisville-basketball-132114403.html",
-   "date": "2026-12-30"
-  },
-  {
-   "team": "St. John's",
-   "tag": "RETURNING",
-   "player": "Ian Jackson",
-   "status": "returning",
-   "text": "St. John's guard Ian Jackson (knee bone bruise) missed the Dec. 23 Seton Hall game and is expected to play at Providence; coach Rick Pitino says he is fully available.",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/mens-college-basketball/articles/ian-jackson-set-return-bone-191524007.html",
    "date": "2026-12-30"
   }
  ],
@@ -106,13 +106,13 @@
   "Louisville": [
    {
     "team": "Louisville",
-    "tag": "RETURNING",
+    "tag": "KEY",
     "player": "Seth Trimble",
     "status": "questionable",
-    "text": "Louisville guard Seth Trimble (ankle, out since Dec. 5) is a game-time decision at Virginia Tech, per coach Pat Kelsey; guard Isaac Ellis is out. Second ACC report due 6 p.m.",
-    "source": "Louisville Courier Journal (Yahoo Sports)",
-    "url": "https://sports.yahoo.com/mens-college-basketball/articles/seth-trimble-play-louisville-basketball-132114403.html",
-    "date": "2026-12-30"
+    "text": "Louisville guard Seth Trimble (ankle, out since Dec. 5) was ruled out on the ACC report and missed the win at Virginia Tech; no word yet on Saturday's Stanford game.",
+    "source": "Yahoo Sports",
+    "url": "https://sports.yahoo.com/mens-college-basketball/articles/louisville-basketball-rallied-comeback-win-100959225.html",
+    "date": "2026-12-31"
    }
   ],
   "North Carolina": [
@@ -121,7 +121,7 @@
     "tag": "KEY",
     "player": "Neo Avdalas",
     "status": "out",
-    "text": "North Carolina guard Neo Avdalas (fractured left wrist, out since Nov. 13) is out again for the ACC opener vs Cal, per the first ACC availability report.",
+    "text": "North Carolina guard Neo Avdalas (fractured left wrist, out since Nov. 13) missed the win over Cal on the first ACC availability report; no update yet for Saturday at Boston College.",
     "source": "On3",
     "url": "https://www.on3.com/teams/north-carolina-tar-heels/news/unc-basketball-injury-update-first-report-for-california-game/",
     "date": "2026-12-30"
@@ -133,21 +133,9 @@
     "tag": "KEY",
     "player": "Elmarko Jackson",
     "status": "out",
-    "text": "Georgetown guard Elmarko Jackson (15 points a game) broke his right foot in practice and will miss at least six weeks; he is out for Wednesday's home game against Xavier.",
+    "text": "Georgetown guard Elmarko Jackson (15 points a game) broke his right foot in practice and will miss at least six weeks, per AP.",
     "source": "Yahoo Sports (AP)",
     "url": "https://sports.yahoo.com/mens-college-basketball/articles/georgetown-guard-elmarko-jackson-miss-154036041.html",
-    "date": "2026-12-30"
-   }
-  ],
-  "St. John's": [
-   {
-    "team": "St. John's",
-    "tag": "RETURNING",
-    "player": "Ian Jackson",
-    "status": "returning",
-    "text": "St. John's guard Ian Jackson (knee bone bruise) missed the Dec. 23 Seton Hall game and is expected to play at Providence; coach Rick Pitino says he is fully available.",
-    "source": "Yahoo Sports",
-    "url": "https://sports.yahoo.com/mens-college-basketball/articles/ian-jackson-set-return-bone-191524007.html",
     "date": "2026-12-30"
    }
   ],
@@ -157,10 +145,22 @@
     "tag": "KEY",
     "player": "Patrick Ngongba II",
     "status": "out",
-    "text": "Duke center Patrick Ngongba II (25 minutes a game) has missed games since a high ankle sprain on Dec. 15; a Dec. 30 report has him out for the ACC opener at Georgia Tech.",
+    "text": "Duke center Patrick Ngongba II (25 minutes a game) has missed games since a high ankle sprain on Dec. 15 and sat out the ACC opener at Georgia Tech; no update yet for Saturday's Cal game.",
     "source": "Sports Illustrated",
     "url": "https://www.si.com/college/duke/blue-devils-basketball-reveals-major-health-update-patrick-ngongba",
-    "date": "2026-12-30"
+    "date": "2026-12-31"
+   }
+  ],
+  "UConn": [
+   {
+    "team": "UConn",
+    "tag": "KEY",
+    "player": "Silas Demary Jr.",
+    "status": "out",
+    "text": "UConn guard Silas Demary Jr. (32 minutes a game) hurt his left hand in practice and will have surgery; coach Dan Hurley says he will be re-evaluated in 4-6 weeks.",
+    "source": "WFSB",
+    "url": "https://www.wfsb.com/2026/12/23/uconns-silas-demary-jr-suffers-hand-injury-ahead-conference-opener-will-undergo-surgery/",
+    "date": "2026-12-23"
    }
   ]
  }
