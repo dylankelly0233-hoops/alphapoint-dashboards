@@ -1,6 +1,6 @@
 {
  "sport": "nhl",
- "generated": "2026-12-31T13:22:01-05:00",
+ "generated": "2026-12-31T14:21:59-05:00",
  "teams": {
   "NSH": {
    "checked": "2026-12-29T14:21:50-05:00",
@@ -117,22 +117,22 @@
    }
   },
   "WPG": {
-   "checked": "2026-12-28T15:28:45-05:00",
+   "checked": "2026-12-31T14:21:59-05:00",
    "tonight": {
-    "gid": "20261228_SJ_WPG",
-    "text": "Stuart Skinner is confirmed in goal.",
+    "gid": "20261231_WPG_CGY",
+    "text": "Stuart Skinner is likely in goal, not yet confirmed.",
     "source": "Daily Faceoff starting goalies",
-    "url": "https://www.dailyfaceoff.com/starting-goalies",
-    "date": "2026-12-28"
+    "url": "https://www.dailyfaceoff.com/starting-goalies/2026-12-31",
+    "date": "2026-12-31"
    },
    "watch": [],
    "goalie": "Stuart Skinner",
-   "goalie_status": "confirmed",
-   "injuries": "Nicolas Daws (goalie) and Gabriel Vilardi are out; Vladislav Namestnikov (illness) is day-to-day.",
+   "goalie_status": "expected",
+   "injuries": "Gabriel Vilardi and Nick Bjugstad are out.",
    "injuries_source": {
     "source": "CBS Sports NHL injuries",
     "url": "https://www.cbssports.com/nhl/injuries/",
-    "date": "2026-12-28"
+    "date": "2026-12-31"
    }
   },
   "ANA": {
@@ -288,22 +288,22 @@
    }
   },
   "NYR": {
-   "checked": "2026-12-29T17:21:08-05:00",
+   "checked": "2026-12-31T14:21:59-05:00",
    "tonight": {
-    "gid": "20261229_DET_NYR",
-    "text": "Dylan Garand is confirmed in goal.",
+    "gid": "20261231_NYR_DAL",
+    "text": "Joonas Korpisalo is likely in goal, not yet confirmed.",
     "source": "Daily Faceoff starting goalies",
-    "url": "https://www.dailyfaceoff.com/starting-goalies",
-    "date": "2026-12-29"
+    "url": "https://www.dailyfaceoff.com/starting-goalies/2026-12-31",
+    "date": "2026-12-31"
    },
    "watch": [],
-   "goalie": "Dylan Garand",
-   "goalie_status": "confirmed",
-   "injuries": "Joseph Veleno, Eeli Tolvanen, Aidan Thompson, Oliver Bjorkstrand and Alberts Smits are out.",
+   "goalie": "Joonas Korpisalo",
+   "goalie_status": "expected",
+   "injuries": "Aidan Thompson, Joseph Veleno, Eeli Tolvanen, Oliver Bjorkstrand and Alberts Smits are out.",
    "injuries_source": {
     "source": "CBS Sports NHL injuries",
     "url": "https://www.cbssports.com/nhl/injuries/",
-    "date": "2026-12-29"
+    "date": "2026-12-31"
    }
   },
   "WSH": {
@@ -383,22 +383,22 @@
    }
   },
   "CGY": {
-   "checked": "2026-12-29T18:22:10-05:00",
+   "checked": "2026-12-31T14:21:59-05:00",
    "tonight": {
-    "gid": "20261229_SJ_CGY",
+    "gid": "20261231_WPG_CGY",
     "text": "Dustin Wolf is confirmed in goal.",
     "source": "Daily Faceoff starting goalies",
-    "url": "https://www.dailyfaceoff.com/starting-goalies",
-    "date": "2026-12-29"
+    "url": "https://www.dailyfaceoff.com/starting-goalies/2026-12-31",
+    "date": "2026-12-31"
    },
    "watch": [],
    "goalie": "Dustin Wolf",
    "goalie_status": "confirmed",
-   "injuries": "Kevin Bahl is out.",
+   "injuries": "Calgary has no skaters listed out; goalie Devin Cooley is out.",
    "injuries_source": {
     "source": "CBS Sports NHL injuries",
     "url": "https://www.cbssports.com/nhl/injuries/",
-    "date": "2026-12-29"
+    "date": "2026-12-31"
    }
   },
   "FLA": {
@@ -535,22 +535,22 @@
    }
   },
   "DAL": {
-   "checked": "2026-12-29T14:21:50-05:00",
+   "checked": "2026-12-31T14:21:59-05:00",
    "tonight": {
-    "gid": "20261229_DAL_OTT",
-    "text": "Jake Oettinger is confirmed in goal.",
+    "gid": "20261231_NYR_DAL",
+    "text": "Casey DeSmith is confirmed in goal.",
     "source": "Daily Faceoff starting goalies",
-    "url": "https://www.dailyfaceoff.com/starting-goalies",
-    "date": "2026-12-29"
+    "url": "https://www.dailyfaceoff.com/starting-goalies/2026-12-31",
+    "date": "2026-12-31"
    },
    "watch": [],
-   "goalie": "Jake Oettinger",
+   "goalie": "Casey DeSmith",
    "goalie_status": "confirmed",
-   "injuries": "Mikko Rantanen, Jason Robertson, Tyler Seguin, Matt Duchene and Radek Faksa are out.",
+   "injuries": "Mikko Rantanen, Jason Robertson, Matt Duchene and Radek Faksa are out; Arttu Hyry is day-to-day.",
    "injuries_source": {
     "source": "CBS Sports NHL injuries",
     "url": "https://www.cbssports.com/nhl/injuries/",
-    "date": "2026-12-29"
+    "date": "2026-12-31"
    }
   },
   "TOR": {
