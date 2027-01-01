@@ -1,5 +1,4 @@
-Date: 2027-01-01 11:42
+Date: 2027-01-01 16:46
 Status: pushed
-Week 20270101; inputs built 11:20 ET. Injury Wire: 9 items carried forward (week rolled to 20270101); Louisville's Trimble item refreshed (high ankle sprain, day-to-day for Stanford). Movers: Georgetown (Jackson), UConn (Demary), Louisville, Duke (Ngongba), North Carolina (Avdalas).
-Research Assistant: limited run: 39 games, none flagged (most have no market line yet); only Louisville re-stamped. Full run, laptop had not run.
-Warning: web search returned mostly old-season articles; could not confirm Jan 1 news for Duke, Washington (forward ankle), DePaul (Holmes), Indiana (Mustaf), Creighton (Nigel James), Missouri (dismissal); not added.
+Week 20270101; inputs built 16:26 ET. Injury Wire: 10 items (morning's 9 carried forward; added Alabama's Amari Allen, questionable, ankle). Movers: Alabama (Allen), Georgetown (Jackson), UConn (Demary), Louisville, Duke (Ngongba).
+Research Assistant: re-check of the 16:23 run; 1 flagged game edited (DePaul swing fixed), no new verdicts. Late run: web search returned mostly old articles, so Duke, Washington, DePaul, Indiana, Creighton and Missouri news could not be confirmed.

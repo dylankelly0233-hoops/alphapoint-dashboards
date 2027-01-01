@@ -1,8 +1,18 @@
 {
  "sport": "cbb",
  "week": 20270101,
- "generated": "2027-01-01T11:41:54-05:00",
+ "generated": "2027-01-01T16:46:46-05:00",
  "movers": [
+  {
+   "team": "Alabama",
+   "tag": "KEY",
+   "player": "Amari Allen",
+   "status": "questionable",
+   "text": "Alabama guard Amari Allen (ankle sprain) sat out the Samford win in a walking boot; coach Nate Oats anticipates he plays Saturday at Mississippi State but it is not decided.",
+   "source": "Sports Illustrated",
+   "url": "https://si.com/college/alabama/basketball/why-amari-allen-didnt-play-alabamas-win-over-samford",
+   "date": "2026-12-31"
+  },
   {
    "team": "Georgetown",
    "tag": "KEY",
@@ -42,16 +52,6 @@
    "source": "Sports Illustrated",
    "url": "https://www.si.com/college/duke/blue-devils-basketball-reveals-major-health-update-patrick-ngongba",
    "date": "2026-12-31"
-  },
-  {
-   "team": "North Carolina",
-   "tag": "KEY",
-   "player": "Neo Avdalas",
-   "status": "out",
-   "text": "North Carolina guard Neo Avdalas (fractured left wrist, out since Nov. 13) missed the win over Cal on the first ACC availability report; no update yet for Saturday at Boston College.",
-   "source": "On3",
-   "url": "https://www.on3.com/teams/north-carolina-tar-heels/news/unc-basketball-injury-update-first-report-for-california-game/",
-   "date": "2026-12-30"
   }
  ],
  "teams": {
@@ -161,6 +161,18 @@
     "source": "WFSB",
     "url": "https://www.wfsb.com/2026/12/23/uconns-silas-demary-jr-suffers-hand-injury-ahead-conference-opener-will-undergo-surgery/",
     "date": "2026-12-23"
+   }
+  ],
+  "Alabama": [
+   {
+    "team": "Alabama",
+    "tag": "KEY",
+    "player": "Amari Allen",
+    "status": "questionable",
+    "text": "Alabama guard Amari Allen (ankle sprain) sat out the Samford win in a walking boot; coach Nate Oats anticipates he plays Saturday at Mississippi State but it is not decided.",
+    "source": "Sports Illustrated",
+    "url": "https://si.com/college/alabama/basketball/why-amari-allen-didnt-play-alabamas-win-over-samford",
+    "date": "2026-12-31"
    }
   ]
  }
