@@ -1,6 +1,6 @@
 {
  "sport": "nhl",
- "generated": "2027-01-01T10:22:36-05:00",
+ "generated": "2027-01-01T12:23:05-05:00",
  "teams": {
   "NSH": {
    "checked": "2027-01-01T10:22:36-05:00",
@@ -136,22 +136,22 @@
    }
   },
   "ANA": {
-   "checked": "2026-12-29T20:20:44-05:00",
+   "checked": "2027-01-01T12:23:05-05:00",
    "tonight": {
-    "gid": "20261229_TOR_ANA",
-    "text": "Lukas Dostal confirmed in goal; Troy Terry is out.",
+    "gid": "20270101_NJ_ANA",
+    "text": "Laurent Brossoit is confirmed in goal with Ville Husso out; Troy Terry is out.",
     "source": "Daily Faceoff starting goalies",
     "url": "https://www.dailyfaceoff.com/starting-goalies",
-    "date": "2026-12-29"
+    "date": "2027-01-01"
    },
    "watch": [],
-   "goalie": "Lukas Dostal",
+   "goalie": "Laurent Brossoit",
    "goalie_status": "confirmed",
-   "injuries": "Troy Terry, Tim Washe and Jeff Malott are out; backup goalie Ville Husso is out.",
+   "injuries": "Troy Terry, Tim Washe and Jeff Malott are out; goalie Ville Husso is out for weeks.",
    "injuries_source": {
     "source": "CBS Sports NHL injuries",
     "url": "https://www.cbssports.com/nhl/injuries/",
-    "date": "2026-12-29"
+    "date": "2027-01-01"
    }
   },
   "BUF": {
@@ -269,22 +269,22 @@
    }
   },
   "NJ": {
-   "checked": "2026-12-29T19:22:48-05:00",
+   "checked": "2027-01-01T12:23:05-05:00",
    "tonight": {
-    "gid": "20261229_NJ_UTAH",
+    "gid": "20270101_NJ_ANA",
     "text": "Connor Hellebuyck is likely in goal.",
     "source": "Daily Faceoff starting goalies",
     "url": "https://www.dailyfaceoff.com/starting-goalies",
-    "date": "2026-12-29"
+    "date": "2027-01-01"
    },
    "watch": [],
    "goalie": "Connor Hellebuyck",
    "goalie_status": "expected",
-   "injuries": "Brett Pesce is out (injured reserve); Luke Hughes is out tonight with lower-body soreness. Johnathan Kovacevic and Cody Glass are back.",
+   "injuries": "Brett Pesce and Anton Silaev are out; Luke Hughes is day-to-day.",
    "injuries_source": {
-    "source": "Daily Faceoff",
-    "url": "https://www.dailyfaceoff.com/news/new-jersey-devils-luke-hughes-utah-mammoth-out-lower-body-injury-nhl",
-    "date": "2026-12-29"
+    "source": "CBS Sports NHL injuries",
+    "url": "https://www.cbssports.com/nhl/injuries/",
+    "date": "2027-01-01"
    }
   },
   "NYR": {
@@ -440,22 +440,22 @@
    }
   },
   "PHI": {
-   "checked": "2026-12-29T14:21:50-05:00",
+   "checked": "2027-01-01T12:23:05-05:00",
    "tonight": {
-    "gid": "20261229_PHI_SEA",
-    "text": "Dan Vladar is confirmed in goal.",
+    "gid": "20270101_PHI_SJ",
+    "text": "Joseph Woll is expected in goal.",
     "source": "Daily Faceoff starting goalies",
     "url": "https://www.dailyfaceoff.com/starting-goalies",
-    "date": "2026-12-29"
+    "date": "2027-01-01"
    },
    "watch": [],
-   "goalie": "Dan Vladar",
-   "goalie_status": "confirmed",
+   "goalie": "Joseph Woll",
+   "goalie_status": "expected",
    "injuries": "Owen Tippett and Nikita Grebenkin are out.",
    "injuries_source": {
     "source": "CBS Sports NHL injuries",
     "url": "https://www.cbssports.com/nhl/injuries/",
-    "date": "2026-12-29"
+    "date": "2027-01-01"
    }
   },
   "PIT": {
@@ -478,22 +478,22 @@
    }
   },
   "SJ": {
-   "checked": "2026-12-29T18:22:10-05:00",
+   "checked": "2027-01-01T12:23:05-05:00",
    "tonight": {
-    "gid": "20261229_SJ_CGY",
-    "text": "Eric Comrie is confirmed in goal.",
+    "gid": "20270101_PHI_SJ",
+    "text": "Alex Nedeljkovic is expected in goal.",
     "source": "Daily Faceoff starting goalies",
     "url": "https://www.dailyfaceoff.com/starting-goalies",
-    "date": "2026-12-29"
+    "date": "2027-01-01"
    },
    "watch": [],
-   "goalie": "Eric Comrie",
-   "goalie_status": "confirmed",
-   "injuries": "Zack Ostapchuk is out; Michael Misa is day-to-day; goalie Yaroslav Askarov is out.",
+   "goalie": "Alex Nedeljkovic",
+   "goalie_status": "expected",
+   "injuries": "Zack Ostapchuk and Logan Couture are out; Michael Misa is day-to-day; goalie Yaroslav Askarov is out.",
    "injuries_source": {
     "source": "CBS Sports NHL injuries",
     "url": "https://www.cbssports.com/nhl/injuries/",
-    "date": "2026-12-29"
+    "date": "2027-01-01"
    }
   },
   "VGK": {
