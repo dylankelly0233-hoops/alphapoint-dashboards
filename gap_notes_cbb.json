@@ -1,6 +1,6 @@
 {
  "sport": "cbb",
- "generated": "2027-01-01T12:23:05-05:00",
+ "generated": "2027-01-01T16:23:51-05:00",
  "teams": {
   "Dayton": {
    "checked": "2026-12-29T04:20:03-05:00",
@@ -372,7 +372,7 @@
   },
   "DePaul": {
    "watch": [],
-   "checked": "2026-12-30T14:21:35-05:00"
+   "checked": "2027-01-01T16:23:51-05:00"
   },
   "Purdue": {
    "watch": [],
@@ -581,15 +581,15 @@
    ]
   },
   "Providence": {
-   "checked": "2026-12-30T16:21:31-05:00",
+   "checked": "2027-01-01T16:23:51-05:00",
    "watch": [
     {
      "direction": "too_low",
-     "since": "2026-11-10",
-     "text": "Leading scorer Devin Vanterpool (shoulder sprain, 16 points a game) was reported out indefinitely on Dec. 5; our rating was built without him, so it is not too high, and it understates the Friars only if he returns.",
-     "source": "Action Network via Tip-Off Status",
-     "url": "https://tipoffstatus.com/changes/",
-     "date": "2026-12-05"
+     "since": "2026-12-30",
+     "text": "Guard Derek Simpson became eligible and debuted Dec. 30 in a win over St. John's; Providence missed him for its two games before that, and our rating includes them.",
+     "source": "Providence Athletics",
+     "url": "https://friars.com/news/2026/12/31/mens-basketball-game-notes-at-depaul",
+     "date": "2026-12-31"
     }
    ],
    "verified_numbers": [
@@ -663,8 +663,16 @@
    "checked": "2026-12-21T23:20:53-05:00"
   },
   "Xavier": {
-   "checked": "2026-12-30T19:30:00-05:00",
+   "checked": "2027-01-01T16:23:51-05:00",
    "watch": [
+    {
+     "direction": "too_high",
+     "since": "2026-12-30",
+     "text": "Forward Mike Nwoko missed the Dec. 30 loss at Georgetown with an injury, and his status for Seton Hall is not confirmed.",
+     "source": "Xavier Athletics",
+     "url": "https://goxavier.com/news/2026/12/31/mens-basketball-returns-home-for-two-games-to-start-the-new-year",
+     "date": "2026-12-31"
+    },
     {
      "direction": "too_high",
      "since": "2026-12-22",
@@ -1127,7 +1135,7 @@
    "checked": "2026-12-29T19:22:48-05:00"
   },
   "Seton Hall": {
-   "checked": "2026-12-30T14:21:35-05:00",
+   "checked": "2027-01-01T16:23:51-05:00",
    "watch": [
     {
      "direction": "too_high",
@@ -5502,6 +5510,62 @@
     "Houston": "Nothing found: no injury news for either team in searches; Houston's last game was a 95-58 win over Texas A&M-Corpus Christi."
    },
    "checked": "2027-01-01T12:23:05-05:00"
+  },
+  "401920585": {
+   "checked": "2027-01-01T16:23:51-05:00",
+   "verdict": "unexplained",
+   "basis": "unclear",
+   "why": "We found no news that explains why the market rates Xavier so much higher than we do.",
+   "story": "Xavier forward Mike Nwoko missed the Dec. 30 loss at Georgetown with an injury, and his status for Seton Hall is not confirmed. Seton Hall guard Simeon Wilcher has missed its last three games, and nothing shows he is back. The market has rated Seton Hall lower than we have in each of its last six games.",
+   "numbers": {
+    "gap_left": 5.0
+   },
+   "sources": [
+    {
+     "source": "Xavier Athletics",
+     "url": "https://goxavier.com/news/2026/12/31/mens-basketball-returns-home-for-two-games-to-start-the-new-year",
+     "date": "2026-12-31"
+    }
+   ],
+   "reasons": [
+    {
+     "text": "Xavier's game notes say Mike Nwoko missed the Georgetown game because of injury; no update on Saturday.",
+     "source": "Xavier Athletics",
+     "url": "https://goxavier.com/news/2026/12/31/mens-basketball-returns-home-for-two-games-to-start-the-new-year",
+     "date": "2026-12-31"
+    }
+   ],
+   "swings": {
+    "Xavier": "Nothing found: the market moved on Xavier without a clear reason, and its Dec. 30 loss at Georgetown without Mike Nwoko points the other way."
+   }
+  },
+  "401920584": {
+   "checked": "2027-01-01T16:23:51-05:00",
+   "verdict": "partly",
+   "basis": "team",
+   "why": "Providence guard Derek Simpson is playing again after missing two games, which could explain part of the difference. Part of the difference is still unexplained.",
+   "story": "Providence guard Derek Simpson debuted after becoming eligible in the Friars' 79-58 win over St. John's on Dec. 30, scoring 15 points with eight assists, according to Providence's game notes. He missed the two games before that. Our Providence rating rose after that win but still counts those two games without him. DePaul beat Seton Hall 73-64 on Dec. 30.",
+   "numbers": {
+    "gap_left": 2.5
+   },
+   "sources": [
+    {
+     "source": "Providence Athletics",
+     "url": "https://friars.com/news/2026/12/31/mens-basketball-game-notes-at-depaul",
+     "date": "2026-12-31"
+    }
+   ],
+   "reasons": [
+    {
+     "text": "Derek Simpson debuted Dec. 30 after becoming eligible; Providence's ratings include two games without him.",
+     "source": "Providence Athletics",
+     "url": "https://friars.com/news/2026/12/31/mens-basketball-game-notes-at-depaul",
+     "date": "2026-12-31"
+    }
+   ],
+   "swings": {
+    "DePaul": "Our DePaul rating rose after its 73-64 win over Seton Hall on Dec. 30, while the market kept Providence favored after Derek Simpson's debut for the Friars that same day."
+   }
   }
  }
 }

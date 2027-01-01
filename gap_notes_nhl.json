@@ -1,6 +1,6 @@
 {
  "sport": "nhl",
- "generated": "2027-01-01T14:23:41-05:00",
+ "generated": "2027-01-01T16:23:51-05:00",
  "teams": {
   "NSH": {
    "checked": "2027-01-01T10:22:36-05:00",
@@ -421,7 +421,7 @@
    }
   },
   "MIN": {
-   "checked": "2027-01-01T14:23:41-05:00",
+   "checked": "2027-01-01T16:23:51-05:00",
    "tonight": {
     "gid": "20270101_MIN_PIT",
     "text": "Jesper Wallstedt is confirmed in goal. Defensemen Zach Bogosian and center Yakov Trenin are out.",
@@ -459,23 +459,25 @@
    }
   },
   "PIT": {
-   "checked": "2027-01-01T14:23:41-05:00",
+   "checked": "2027-01-01T16:23:51-05:00",
    "tonight": {
     "gid": "20270101_MIN_PIT",
-    "text": "Sergei Murashov is expected in goal, a day after Pittsburgh played.",
+    "text": "Center Evgeni Malkin is out after missing a team meeting. Sergei Murashov is expected in goal, a day after Pittsburgh played.",
     "source": "Daily Faceoff starting goalies",
     "url": "https://www.dailyfaceoff.com/starting-goalies",
-    "date": "2027-01-01"
+    "date": "2027-01-01",
+    "checked": "2027-01-01T16:23:51-05:00"
    },
    "watch": [],
    "goalie": "Sergei Murashov",
    "goalie_status": "expected",
-   "injuries": "Rickard Rakell, Egor Chinakhov, Blake Lizotte and Ryan Graves are out.",
+   "injuries": "Rickard Rakell, Egor Chinakhov, Blake Lizotte and Evgeni Malkin are out (Malkin missed a team meeting); Ryan Graves is out (since Dec 17).",
    "injuries_source": {
     "source": "CBS Sports NHL injuries",
     "url": "https://www.cbssports.com/nhl/injuries/",
     "date": "2027-01-01"
-   }
+   },
+   "new": "Evgeni Malkin sits out after missing a team meeting."
   },
   "SJ": {
    "checked": "2027-01-01T12:23:05-05:00",
@@ -1944,15 +1946,20 @@
    }
   },
   "20270101_MIN_PIT": {
-   "checked": "2027-01-01T14:23:41-05:00",
+   "checked": "2027-01-01T16:23:51-05:00",
    "verdict": "partly",
    "basis": "reported",
-   "why": "Pittsburgh played last night and four forwards and defensemen are out, which helps explain why the market is higher on the Wild. Part of the difference is still unexplained.",
-   "story": "Pittsburgh plays a second game in two nights, and Sergei Murashov is expected in goal. Rickard Rakell, Egor Chinakhov and Blake Lizotte are out for the Penguins. Minnesota has Jesper Wallstedt confirmed in goal and is missing only defenseman Zach Bogosian and center Yakov Trenin.",
+   "why": "Pittsburgh is missing Evgeni Malkin and three other forwards, which helps explain why the market is higher on the Wild. Part of the difference is still unexplained.",
+   "story": "Pittsburgh is without center Evgeni Malkin tonight, who is sitting out after missing a team meeting. Wingers Rickard Rakell and Egor Chinakhov and center Blake Lizotte are also out, and Sergei Murashov is expected in goal. Minnesota has Jesper Wallstedt confirmed in goal and is missing only defenseman Zach Bogosian and center Yakov Trenin.",
    "numbers": {
-    "gap_left": 0.45
+    "gap_left": 0.3
    },
    "sources": [
+    {
+     "source": "CBS Sports NHL injuries",
+     "url": "https://www.cbssports.com/nhl/injuries/",
+     "date": "2027-01-01"
+    },
     {
      "source": "Daily Faceoff starting goalies",
      "url": "https://www.dailyfaceoff.com/starting-goalies",
@@ -1965,8 +1972,18 @@
      "source": "Daily Faceoff",
      "url": "https://www.dailyfaceoff.com/starting-goalies",
      "date": "2027-01-01"
+    },
+    {
+     "text": "Penguins center Evgeni Malkin sits out Friday after missing a team meeting, per Rotowire.",
+     "source": "CBS Sports",
+     "url": "https://www.cbssports.com/nhl/players/1128973/evgeni-malkin/",
+     "date": "2027-01-01"
     }
-   ]
+   ],
+   "update": {
+    "text": "Penguins center Evgeni Malkin will not play after missing a team meeting.",
+    "at": "2027-01-01T16:23:51-05:00"
+   }
   }
  }
 }
