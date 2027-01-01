@@ -1,6 +1,6 @@
 {
  "sport": "nhl",
- "generated": "2027-01-01T12:23:05-05:00",
+ "generated": "2027-01-01T14:23:41-05:00",
  "teams": {
   "NSH": {
    "checked": "2027-01-01T10:22:36-05:00",
@@ -421,22 +421,22 @@
    }
   },
   "MIN": {
-   "checked": "2026-12-28T09:23:17-05:00",
+   "checked": "2027-01-01T14:23:41-05:00",
    "tonight": {
-    "gid": "20261228_VGK_MIN",
-    "text": "Filip Gustavsson is confirmed in goal. Defenseman Zach Bogosian and center Yakov Trenin are out; Marcus Foligno is day-to-day.",
+    "gid": "20270101_MIN_PIT",
+    "text": "Jesper Wallstedt is confirmed in goal. Defensemen Zach Bogosian and center Yakov Trenin are out.",
     "source": "Daily Faceoff starting goalies",
     "url": "https://www.dailyfaceoff.com/starting-goalies",
-    "date": "2026-12-28"
+    "date": "2027-01-01"
    },
-   "goalie": "Filip Gustavsson",
+   "goalie": "Jesper Wallstedt",
    "goalie_status": "confirmed",
-   "injuries": "Zach Bogosian and Yakov Trenin are out; Marcus Foligno is day-to-day.",
+   "injuries": "Zach Bogosian and Yakov Trenin are out.",
    "watch": [],
    "injuries_source": {
-    "source": "RotoWire NHL lineups",
-    "url": "https://www.rotowire.com/hockey/nhl-lineups.php",
-    "date": "2026-12-28"
+    "source": "CBS Sports NHL injuries",
+    "url": "https://www.cbssports.com/nhl/injuries/",
+    "date": "2027-01-01"
    }
   },
   "PHI": {
@@ -459,22 +459,22 @@
    }
   },
   "PIT": {
-   "checked": "2026-12-31T10:20:57-05:00",
+   "checked": "2027-01-01T14:23:41-05:00",
    "tonight": {
-    "gid": "20261231_PIT_OTT",
-    "text": "Arturs Silovs is expected in goal.",
+    "gid": "20270101_MIN_PIT",
+    "text": "Sergei Murashov is expected in goal, a day after Pittsburgh played.",
     "source": "Daily Faceoff starting goalies",
     "url": "https://www.dailyfaceoff.com/starting-goalies",
-    "date": "2026-12-31"
+    "date": "2027-01-01"
    },
    "watch": [],
-   "goalie": "Arturs Silovs",
+   "goalie": "Sergei Murashov",
    "goalie_status": "expected",
-   "injuries": "Rickard Rakell, Egor Chinakhov, Samuel Girard and Blake Lizotte are out.",
+   "injuries": "Rickard Rakell, Egor Chinakhov, Blake Lizotte and Ryan Graves are out.",
    "injuries_source": {
     "source": "CBS Sports NHL injuries",
     "url": "https://www.cbssports.com/nhl/injuries/",
-    "date": "2026-12-31"
+    "date": "2027-01-01"
    }
   },
   "SJ": {
@@ -1942,6 +1942,31 @@
     "text": "Both starting goalies are now confirmed: Lindgren and Talbot.",
     "at": "2026-12-31T12:20:30-05:00"
    }
+  },
+  "20270101_MIN_PIT": {
+   "checked": "2027-01-01T14:23:41-05:00",
+   "verdict": "partly",
+   "basis": "reported",
+   "why": "Pittsburgh played last night and four forwards and defensemen are out, which helps explain why the market is higher on the Wild. Part of the difference is still unexplained.",
+   "story": "Pittsburgh plays a second game in two nights, and Sergei Murashov is expected in goal. Rickard Rakell, Egor Chinakhov and Blake Lizotte are out for the Penguins. Minnesota has Jesper Wallstedt confirmed in goal and is missing only defenseman Zach Bogosian and center Yakov Trenin.",
+   "numbers": {
+    "gap_left": 0.45
+   },
+   "sources": [
+    {
+     "source": "Daily Faceoff starting goalies",
+     "url": "https://www.dailyfaceoff.com/starting-goalies",
+     "date": "2027-01-01"
+    }
+   ],
+   "reasons": [
+    {
+     "text": "Jesper Wallstedt is confirmed for the Wild; Murashov is expected for the Penguins.",
+     "source": "Daily Faceoff",
+     "url": "https://www.dailyfaceoff.com/starting-goalies",
+     "date": "2027-01-01"
+    }
+   ]
   }
  }
 }
