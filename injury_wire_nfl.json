@@ -1,23 +1,23 @@
 {
  "sport": "nfl",
  "week": 17,
- "generated": "2027-01-01T10:36:51-05:00",
+ "generated": "2027-01-01T17:37:12-05:00",
  "movers": [
   {
    "team": "NYJ",
    "tag": "QB",
-   "text": "Jets coach Aaron Glenn said quarterback Geno Smith (sprained MCL) starts if healthy; rookie Cade Klubnik starts if not. Smith was limited in Wednesday practice.",
-   "source": "Newsweek",
-   "url": "https://newsweek.com/sports/nfl/jets-hc-aaron-glenn-reveals-qb-plan-for-week-17-12882063",
-   "date": "2026-12-30",
+   "text": "Jets quarterback Geno Smith (sprained MCL) was limited in practice again Thursday; coach Aaron Glenn says he starts if healthy, otherwise rookie Cade Klubnik.",
+   "source": "Jets injury report",
+   "url": "https://www.newyorkjets.com/news/jets-injury-report-week-17-vs-vikings-thursday-12-31-2026",
+   "date": "2026-12-31",
    "qb_status": "uncertain"
   },
   {
    "team": "MIA",
    "tag": "QB",
-   "text": "Dolphins quarterback Malik Willis (core injury) is shut down and on injured reserve; a different quarterback starts against Buffalo.",
-   "source": "NFL injury report",
-   "url": "https://www.nfl.com/injuries/",
+   "text": "Dolphins quarterback Malik Willis (core) is shut down for the season; Kyle McCord is expected to start against Buffalo, per reports.",
+   "source": "ESPN",
+   "url": "https://www.espn.co.uk/nfl/story/_/id/50902371/dolphins-shut-qb-malik-willis",
    "date": "2026-12-31",
    "qb_status": "new_starter"
   },
@@ -81,10 +81,10 @@
    {
     "team": "NYJ",
     "tag": "QB",
-    "text": "Jets coach Aaron Glenn said quarterback Geno Smith (sprained MCL) starts if healthy; rookie Cade Klubnik starts if not. Smith was limited in Wednesday practice.",
-    "source": "Newsweek",
-    "url": "https://newsweek.com/sports/nfl/jets-hc-aaron-glenn-reveals-qb-plan-for-week-17-12882063",
-    "date": "2026-12-30",
+    "text": "Jets quarterback Geno Smith (sprained MCL) was limited in practice again Thursday; coach Aaron Glenn says he starts if healthy, otherwise rookie Cade Klubnik.",
+    "source": "Jets injury report",
+    "url": "https://www.newyorkjets.com/news/jets-injury-report-week-17-vs-vikings-thursday-12-31-2026",
+    "date": "2026-12-31",
     "qb_status": "uncertain"
    }
   ],
@@ -192,9 +192,9 @@
    {
     "team": "MIA",
     "tag": "QB",
-    "text": "Dolphins quarterback Malik Willis (core injury) is shut down and on injured reserve; a different quarterback starts against Buffalo.",
-    "source": "NFL injury report",
-    "url": "https://www.nfl.com/injuries/",
+    "text": "Dolphins quarterback Malik Willis (core) is shut down for the season; Kyle McCord is expected to start against Buffalo, per reports.",
+    "source": "ESPN",
+    "url": "https://www.espn.co.uk/nfl/story/_/id/50902371/dolphins-shut-qb-malik-willis",
     "date": "2026-12-31",
     "qb_status": "new_starter"
    }
@@ -306,6 +306,26 @@
     "source": "NFL injury report",
     "url": "https://www.nfl.com/injuries/",
     "date": "2026-12-31"
+   }
+  ],
+  "KC": [
+   {
+    "team": "KC",
+    "tag": "KEY",
+    "text": "Chiefs receiver Xavier Worthy (shoulder) is out for Saturday's game; quarterback Patrick Mahomes practiced fully.",
+    "source": "NFL injury report",
+    "url": "https://www.nfl.com/injuries/",
+    "date": "2027-01-01"
+   }
+  ],
+  "JAX": [
+   {
+    "team": "JAX",
+    "tag": "KEY",
+    "text": "Jaguars receiver Brian Thomas Jr. (hamstring) is out Saturday; cornerback Travis Hunter (thumb) and safety Jessie Bates (concussion) are questionable.",
+    "source": "NFL injury report",
+    "url": "https://www.nfl.com/injuries/",
+    "date": "2027-01-01"
    }
   ]
  }

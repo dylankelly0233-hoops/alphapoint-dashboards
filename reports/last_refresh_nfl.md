@@ -1,6 +1,6 @@
-Date: 2027-01-01 10:36
+Date: 2027-01-01 17:37
 Status: pushed
-Week 17; inputs built 2027-01-01 10:26 ET; full run (prior notes from Dec 31 evening), daily mode.
-Injury Wire: movers — Giants QB McCarthy now reported out (fractured thumb), Winston expected; Jets Geno Smith (MCL) still unconfirmed, Dolphins, Eagles, Ravens unchanged.
-Research Assistant: limited re-check against NFL.com's Week 17 page; 1 story updated (NYG_DAL); other verdicts unchanged.
-Warnings: NFL.com shows no Thursday/Friday game statuses yet; searches returned few fresh pages, so most notes were not re-researched, only re-read.
+Week 17; inputs built 2027-01-01 17:19 ET; evening mode, full run (prior notes 10:36 ET).
+Injury Wire: 28 items; movers NYJ Geno Smith (limited Wed/Thu, uncertain), MIA Willis shut down (McCord reported).
+Research Assistant: Friday report not fully posted yet; updated KC-LAC, WAS-JAX, BUF-MIA, MIN-NYJ, PHI-SF, HOU-GB from the official page and Jets/ESPN reports; others re-verified, no change.
+Warnings: limited web access quality; Friday practice reports not all posted.
