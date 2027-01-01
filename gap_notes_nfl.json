@@ -1,6 +1,6 @@
 {
  "sport": "nfl",
- "generated": "2026-12-31T17:36:52-05:00",
+ "generated": "2027-01-01T10:36:51-05:00",
  "teams": {
   "JAX": {
    "checked": "2026-12-31T17:36:52-05:00",
@@ -84,7 +84,7 @@
    ]
   },
   "NYG": {
-   "checked": "2026-12-31T17:36:52-05:00",
+   "checked": "2027-01-01T10:36:51-05:00",
    "watch": [
     {
      "direction": "too_high",
@@ -97,10 +97,10 @@
     {
      "direction": "too_high",
      "since": "2026-12-31",
-     "text": "Giants quarterback J.J. McCarthy did not practice Wednesday, so his status for Sunday is unclear.",
-     "source": "NFL injury report",
-     "url": "https://www.nfl.com/injuries/",
-     "date": "2026-12-31"
+     "text": "Giants quarterback J.J. McCarthy fractured his right thumb and is expected to miss Sunday; Jameis Winston is expected to start.",
+     "source": "ABC7 New York",
+     "url": "https://abc7ny.com/post/sources-giants-qb-jj-mccarthy-has-fractured-thumb-could-require-surgery/20204700/",
+     "date": "2027-01-01"
     }
    ]
   },
@@ -1680,14 +1680,19 @@
    }
   },
   "2026_17_NYG_DAL": {
-   "checked": "2026-12-31T17:36:52-05:00",
-   "basis": "official",
-   "story": "Giants quarterback J.J. McCarthy did not practice Wednesday, so his status for Sunday is unclear. New York's cornerbacks are thin: Paulson Adebo did not practice and Deonte Banks was limited. Cowboys receiver CeeDee Lamb also sat out Wednesday, and tight end Jake Ferguson is out for the season with a knee injury.",
+   "checked": "2027-01-01T10:36:51-05:00",
+   "basis": "reported",
+   "story": "Giants quarterback J.J. McCarthy fractured his right thumb and is expected to miss Sunday, so Jameis Winston is expected to start. That hurts New York. The Giants' cornerbacks are also thin: Paulson Adebo did not practice and Deonte Banks was limited. Cowboys receiver CeeDee Lamb also sat out Wednesday.",
    "update": {
-    "text": "Giants quarterback J.J. McCarthy did not practice Wednesday.",
-    "at": "2026-12-31T10:38:27-05:00"
+    "text": "Giants quarterback J.J. McCarthy is reported out with a fractured thumb; Jameis Winston expected to start.",
+    "at": "2027-01-01T10:36:51-05:00"
    },
    "sources": [
+    {
+     "source": "ABC7 New York",
+     "url": "https://abc7ny.com/post/sources-giants-qb-jj-mccarthy-has-fractured-thumb-could-require-surgery/20204700/",
+     "date": "2027-01-01"
+    },
     {
      "source": "NFL injury report",
      "url": "https://www.nfl.com/injuries/",
