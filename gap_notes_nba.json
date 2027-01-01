@@ -1,6 +1,6 @@
 {
  "sport": "nba",
- "generated": "2027-01-01T14:23:41-05:00",
+ "generated": "2027-01-01T15:20:39-05:00",
  "teams": {
   "CLE": {
    "checked": "2026-12-31T10:20:57-05:00",
@@ -58,12 +58,12 @@
    "watch": []
   },
   "WSH": {
-   "checked": "2027-01-01T12:23:05-05:00",
+   "checked": "2027-01-01T15:20:39-05:00",
    "tonight": {
     "gid": "20270101_SA_WSH",
-    "text": "Forward KyShawn George (groin) is out; center Alex Sarr (thumb) and guard Will Riley (head) are game-time decisions; Anthony Davis is gone after the trade.",
-    "source": "CBS Sports NBA injuries",
-    "url": "https://www.cbssports.com/nba/injuries/",
+    "text": "Forward KyShawn George (groin) is out; center Alex Sarr (thumb) and guard Will Riley (head) are day-to-day; Anthony Davis is gone after the trade.",
+    "source": "Sports Betting Dime",
+    "url": "https://www.sportsbettingdime.com/news/nba/spurs-wizards-player-props-picks-injury-news-jan-1/",
     "date": "2027-01-01"
    },
    "watch": [
@@ -300,12 +300,12 @@
    "watch": []
   },
   "SA": {
-   "checked": "2027-01-01T12:23:05-05:00",
+   "checked": "2027-01-01T15:20:39-05:00",
    "tonight": {
     "gid": "20270101_SA_WSH",
-    "text": "Guard De'Aaron Fox (hamstring) and forward Jayden Quaintance (knee) are out; Keldon Johnson (hamstring) and Maliq Brown (lower leg) are game-time decisions.",
-    "source": "CBS Sports NBA injuries",
-    "url": "https://www.cbssports.com/nba/injuries/",
+    "text": "Guard De'Aaron Fox (hamstring), forward Keldon Johnson (hamstring) and forward Jayden Quaintance (knee) are out.",
+    "source": "Sports Betting Dime",
+    "url": "https://www.sportsbettingdime.com/news/nba/spurs-wizards-player-props-picks-injury-news-jan-1/",
     "date": "2027-01-01"
    },
    "watch": []
@@ -1836,11 +1836,11 @@
    "checked": "2026-12-31T16:21:48-05:00"
   },
   "20270101_SA_WSH": {
-   "checked": "2027-01-01T12:23:05-05:00",
+   "checked": "2027-01-01T15:20:39-05:00",
    "verdict": "partly",
    "basis": "official",
    "why": "Washington is missing George and could be without Sarr and Riley, and Victor Wembanyama is back for San Antonio. Part of the difference is still unexplained.",
-   "story": "Washington is thin again: KyShawn George is out, Alex Sarr and Will Riley are game-time decisions, and Anthony Davis is no longer on the team after the trade. San Antonio is still without De'Aaron Fox, though the Spurs have won their last three without him and Victor Wembanyama is in the lineup.",
+   "story": "Washington is thin again: KyShawn George is out, Alex Sarr and Will Riley are day-to-day, and Anthony Davis is no longer on the team after the trade. San Antonio is without De'Aaron Fox and Keldon Johnson, though the Spurs have won their last three without Fox and Victor Wembanyama is in the lineup.",
    "numbers": {
     "injury_pts": {
      "Wizards": 2.0
@@ -1852,16 +1852,25 @@
      "source": "CBS Sports NBA injuries",
      "url": "https://www.cbssports.com/nba/injuries/",
      "date": "2027-01-01"
+    },
+    {
+     "source": "Sports Betting Dime",
+     "url": "https://www.sportsbettingdime.com/news/nba/spurs-wizards-player-props-picks-injury-news-jan-1/",
+     "date": "2027-01-01"
     }
    ],
    "reasons": [
     {
-     "text": "George is out and Sarr and Riley are game-time decisions for Washington; Fox is out for San Antonio.",
-     "source": "CBS Sports NBA injuries",
-     "url": "https://www.cbssports.com/nba/injuries/",
+     "text": "George is out and Sarr and Riley are day-to-day for Washington; Fox and Johnson are out for San Antonio.",
+     "source": "Sports Betting Dime",
+     "url": "https://www.sportsbettingdime.com/news/nba/spurs-wizards-player-props-picks-injury-news-jan-1/",
      "date": "2027-01-01"
     }
-   ]
+   ],
+   "update": {
+    "text": "Spurs forward Keldon Johnson (hamstring) is now listed out, no longer a game-time decision.",
+    "at": "2027-01-01T15:20:39-05:00"
+   }
   },
   "20270101_DAL_HOU": {
    "checked": "2027-01-01T14:23:41-05:00",
