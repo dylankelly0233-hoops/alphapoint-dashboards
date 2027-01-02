@@ -1,9 +1,9 @@
 {
  "sport": "nfl",
- "generated": "2027-01-01T17:37:12-05:00",
+ "generated": "2027-01-02T06:20:55-05:00",
  "teams": {
   "JAX": {
-   "checked": "2027-01-01T17:37:12-05:00",
+   "checked": "2027-01-02T06:20:55-05:00",
    "watch": [
     {
      "direction": "too_low",
@@ -12,6 +12,14 @@
      "source": "NFL.com news roundup",
      "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-thursday-dec-24",
      "date": "2026-12-24"
+    },
+    {
+     "direction": "too_high",
+     "since": "2027-01-02",
+     "text": "Jaguars receiver Brian Thomas Jr. (hamstring) and guard Wyatt Milum (ankle) are out against Washington; cornerback Travis Hunter (thumb) and safety Jessie Bates (concussion) are questionable.",
+     "source": "NFL.com injury report",
+     "url": "https://www.nfl.com/injuries/",
+     "date": "2027-01-02"
     }
    ]
   },
@@ -118,7 +126,7 @@
    ]
   },
   "LAC": {
-   "checked": "2027-01-01T17:37:12-05:00",
+   "checked": "2027-01-02T06:20:55-05:00",
    "watch": [
     {
      "direction": "unclear",
@@ -289,15 +297,15 @@
    ]
   },
   "KC": {
-   "checked": "2027-01-01T17:37:12-05:00",
+   "checked": "2027-01-02T06:20:55-05:00",
    "watch": [
     {
      "direction": "too_high",
      "since": "2026-12-30",
-     "text": "Chiefs receiver Xavier Worthy missed practice Tuesday and Wednesday with a shoulder injury; he has one catch in the last three games, so his loss is small.",
-     "source": "Arrowhead Pride",
-     "url": "https://www.arrowheadpride.com/kansas-city-chiefs-injuries/220967/chiefs-chargers-week-17-wednesday-injury-report-xavier-worthy-misses-practice-again",
-     "date": "2026-12-30"
+     "text": "Chiefs receiver Xavier Worthy (shoulder) is ruled out for Saturday's game at the Chargers after missing practice all week; he has one catch in the last three games, so his loss is small.",
+     "source": "NFL.com injury report",
+     "url": "https://www.nfl.com/injuries/",
+     "date": "2027-01-02"
     }
    ]
   },
@@ -446,8 +454,17 @@
    ]
   },
   "WAS": {
-   "checked": "2027-01-01T17:37:12-05:00",
-   "watch": []
+   "checked": "2027-01-02T06:20:55-05:00",
+   "watch": [
+    {
+     "direction": "too_high",
+     "since": "2027-01-02",
+     "text": "Commanders receiver Stefon Diggs (illness) is questionable and receiver Treylon Burks (quad) is out for the game at Jacksonville; safeties Percy Butler and Quan Martin are also out.",
+     "source": "NFL.com injury report",
+     "url": "https://www.nfl.com/injuries/",
+     "date": "2027-01-02"
+    }
+   ]
   }
  },
  "games": {
