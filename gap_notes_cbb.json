@@ -1,6 +1,6 @@
 {
  "sport": "cbb",
- "generated": "2027-01-01T21:23:37-05:00",
+ "generated": "2027-01-02T01:20:59-05:00",
  "teams": {
   "Dayton": {
    "checked": "2027-01-01T17:50:00-05:00",
@@ -51,7 +51,7 @@
    "checked": "2026-12-29T19:22:48-05:00"
   },
   "North Carolina": {
-   "checked": "2026-12-30T14:21:35-05:00",
+   "checked": "2027-01-02T01:20:59-05:00",
    "watch": [
     {
      "direction": "too_high",
@@ -412,7 +412,7 @@
    ]
   },
   "Alabama": {
-   "checked": "2026-12-21T17:20:53-05:00",
+   "checked": "2027-01-02T01:20:59-05:00",
    "watch": [
     {
      "direction": "too_high",
@@ -445,7 +445,7 @@
    "checked": "2026-12-30T19:30:00-05:00"
   },
   "Duke": {
-   "checked": "2026-12-31T11:50:00-05:00",
+   "checked": "2027-01-02T01:20:59-05:00",
    "watch": [
     {
      "direction": "too_high",
@@ -913,8 +913,17 @@
    "watch": []
   },
   "Indiana": {
-   "watch": [],
-   "checked": "2026-12-18T11:42:00-05:00"
+   "watch": [
+    {
+     "direction": "too_high",
+     "since": "2026-12-22",
+     "text": "Indiana guard Jaeden Mustaf left the Dec. 22 win over Fairleigh Dickinson with a lower-body injury; coach Darian DeVries called it not long term, and his status for USC is unannounced.",
+     "source": "Sports Illustrated",
+     "url": "https://si.com/college/indiana/basketball/darian-devries-provides-injury-update-on-indiana-jaeden-mustaf",
+     "date": "2026-12-31"
+    }
+   ],
+   "checked": "2027-01-02T01:20:59-05:00"
   },
   "Iowa": {
    "checked": "2026-12-21T17:20:53-05:00",
@@ -1180,11 +1189,11 @@
    "checked": "2026-12-05T16:50:00-05:00"
   },
   "West Virginia": {
-   "checked": "2026-12-18T18:23:08-05:00",
+   "checked": "2027-01-02T01:20:59-05:00",
    "watch": []
   },
   "Kansas": {
-   "checked": "2026-12-29T16:46:26-05:00",
+   "checked": "2027-01-02T01:20:59-05:00",
    "watch": [
     {
      "direction": "too_high",
@@ -1238,7 +1247,7 @@
    "watch": []
   },
   "Illinois": {
-   "checked": "2026-12-20T19:25:46-05:00",
+   "checked": "2027-01-02T01:20:59-05:00",
    "watch": [
     {
      "direction": "too_low",
