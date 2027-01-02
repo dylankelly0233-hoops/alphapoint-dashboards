@@ -1,0 +1,17 @@
+SITE CHECK 2027-01-02T07:19
+  NFL  PASS  32 cards (31 upcoming), updated 0.0 h ago
+       info  16 of 31 upcoming games have no market posted yet
+  CFB  PASS  46 cards (6 upcoming), updated 0.0 h ago
+       info  1 of 6 priced games have no Pinnacle line yet
+  CBB  PASS  187 cards (187 upcoming), updated 0.0 h ago
+       info  51 of 187 upcoming games have no market posted yet
+       info  136 of 136 priced games have no Pinnacle line yet
+  NBA  PASS  24 cards (24 upcoming), updated 0.0 h ago
+  NHL  PASS  14 cards (14 upcoming), updated 0.0 h ago
+  HOME PASS
+  BUILD LOG: 4 source warnings
+       ! Sharp market (CBB): 2 Odds API names not matched: Appalachian St Mountaineers; GW Revolutionaries
+       ! PuckAPI get_games: HTTPError 402
+       ! PuckAPI get_goalie_stats: HTTPError 402
+       ! api.clubelo.com: HTTPConnectionPool(host='api.clubelo.com', port=80): Max retries exceeded with url: /2027-01-02 (Caused by ConnectTimeoutError(<HTTPConnectio
+RESULT: OK

@@ -1,0 +1,5325 @@
+{
+ "sport": "nfl",
+ "generated": "2027-01-02T12:18:03+00:00",
+ "player_values": {
+  "source": "nfl_player_value_test.py (2026-11-30): open-to-close line move per newly missing starter, 2,450 games 2012-2025; every group positive in both halves (2012-18, 2019-25); out of sample the open plus this move missed the close by 1.555 vs 1.617 pts",
+  "meaning": "typical market move when a starter (60%+ snaps in 3 of the last 4 games) is newly out; a lower bound on full value, since news before the opener is already in it",
+  "points": {
+   "QB": 1.19,
+   "RB": 0.4,
+   "WR": 0.37,
+   "TE": 0.4,
+   "OL": 0.29,
+   "DL": 0.32,
+   "LB": 0.2,
+   "CB": 0.19,
+   "S": 0.3
+  }
+ },
+ "total_model": {
+  "built_on": "points each team has scored and allowed this season, plus how efficiently it moves the ball and stops others, how many plays it runs and how often it passes, all adjusted for opponents; newer games count more, last season fills in early in the year, and the result is pulled toward an average game because extreme totals rarely hold up",
+  "not_in_it": [
+   "weather",
+   "injuries and who is playing",
+   "coaching or play-calling changes",
+   "opt-outs and transfers",
+   "rest and travel",
+   "what is at stake",
+   "a pace change in the last game or two (only partly in)"
+  ],
+  "half_life_days": 120,
+  "gap_min": 3.0,
+  "measured_points_vs_our_total": {
+   "wind 10-14 mph, outdoors": -2.0,
+   "wind 15+ mph, outdoors": -3.4,
+   "indoors or roof closed": 2.2,
+   "one team starting a backup quarterback": -1.3
+  }
+ },
+ "gap_min": 2.0,
+ "swing_min": 4.0,
+ "watch_teams": [
+  "ARI",
+  "ATL",
+  "BUF",
+  "CAR",
+  "CHI",
+  "CLE",
+  "DAL",
+  "DEN",
+  "DET",
+  "GB",
+  "HOU",
+  "IND",
+  "JAX",
+  "KC",
+  "LA",
+  "LAC",
+  "LV",
+  "MIA",
+  "MIN",
+  "NE",
+  "NO",
+  "NYG",
+  "NYJ",
+  "PHI",
+  "PIT",
+  "SEA",
+  "SF",
+  "TB",
+  "TEN",
+  "WAS"
+ ],
+ "swings_to_explain": [
+  {
+   "gid": "2026_17_DET_CHI",
+   "team": "CHI"
+  },
+  {
+   "gid": "2026_17_IND_CLE",
+   "team": "CLE"
+  },
+  {
+   "gid": "2026_17_MIN_NYJ",
+   "team": "NYJ"
+  },
+  {
+   "gid": "2026_17_SEA_CAR",
+   "team": "CAR"
+  },
+  {
+   "gid": "2026_17_WAS_JAX",
+   "team": "JAX"
+  }
+ ],
+ "games": [
+  {
+   "gid": "2026_17_WAS_JAX",
+   "home": "JAX",
+   "away": "WAS",
+   "home_name": "Jacksonville Jaguars",
+   "away_name": "Washington Commanders",
+   "weather": {
+    "temp": 66.0,
+    "wind": 3.4523383440706272,
+    "gust": 4.60311779209417,
+    "wet": 0
+   },
+   "kick": "2027-01-02T16:30:00",
+   "ours": 8.6,
+   "market": 6.5,
+   "opened": 7.5,
+   "gap": 2.1,
+   "gap_flag": true,
+   "we_like": "Jacksonville Jaguars",
+   "ours_text": "Jacksonville Jaguars −8.5",
+   "market_text": "Jacksonville Jaguars −6.5",
+   "unit": "pts",
+   "sources": {
+    "AlphaPoint model": 8.8
+   },
+   "injury_wire": {
+    "JAX": [
+     "Jaguars receiver Brian Thomas Jr. (hamstring) is out Saturday; cornerback Travis Hunter (thumb) and safety Jessie Bates (concussion) are questionable."
+    ],
+    "WAS": []
+   },
+   "history": {
+    "Jacksonville Jaguars": {
+     "n": 6,
+     "higher": 3,
+     "lower": 0,
+     "avg": 1.9,
+     "last": 6.3,
+     "swing": -4.2
+    },
+    "Washington Commanders": {
+     "n": 6,
+     "higher": 1,
+     "lower": 1,
+     "avg": -0.0,
+     "last": -0.2,
+     "swing": -1.9
+    }
+   },
+   "market_trend": {
+    "Jacksonville Jaguars": {
+     "last3": -3.1,
+     "prev3": -0.6
+    },
+    "Washington Commanders": {
+     "last3": 0.2,
+     "prev3": -0.2
+    }
+   },
+   "rest": {
+    "Jacksonville Jaguars": {
+     "days": 6
+    },
+    "Washington Commanders": {
+     "days": 7
+    }
+   },
+   "recent_games": {
+    "Jacksonville Jaguars": {
+     "games": [
+      {
+       "week": 16,
+       "date": "2026-12-27",
+       "opponent": "DAL",
+       "result": "W 30-24",
+       "qb": "Trevor Lawrence",
+       "rating_change": -0.1,
+       "where": "away",
+       "missing": [
+        "Cole Van Lanen",
+        "Travis Hunter"
+       ]
+      },
+      {
+       "week": 15,
+       "date": "2026-12-20",
+       "opponent": "HOU",
+       "result": "W 16-10",
+       "qb": "Quinn Ewers",
+       "rating_change": 0.0,
+       "where": "away",
+       "missing": [
+        "Trevor Lawrence",
+        "Jarrian Jones",
+        "Walker Little"
+       ]
+      },
+      {
+       "week": 14,
+       "date": "2026-12-14",
+       "opponent": "PIT",
+       "result": "W 27-9",
+       "qb": "Trevor Lawrence",
+       "rating_change": 0.9,
+       "where": "home",
+       "missing": [
+        "Jarrian Jones",
+        "Parker Washington",
+        "Walker Little"
+       ]
+      }
+     ],
+     "missing_now": {
+      "Cole Van Lanen": {
+       "pos": "OL",
+       "status_now": "not on this week's injury report"
+      },
+      "Travis Hunter": {
+       "pos": "WR",
+       "status_now": "not on this week's injury report"
+      },
+      "Trevor Lawrence": {
+       "pos": "QB",
+       "status_now": "not on this week's injury report"
+      },
+      "Jarrian Jones": {
+       "pos": "CB",
+       "status_now": "not on this week's injury report"
+      },
+      "Walker Little": {
+       "pos": "OL",
+       "status_now": "not on this week's injury report"
+      },
+      "Parker Washington": {
+       "pos": "WR",
+       "status_now": "not on this week's injury report"
+      }
+     }
+    },
+    "Washington Commanders": {
+     "games": [
+      {
+       "week": 16,
+       "date": "2026-12-26",
+       "opponent": "MIN",
+       "result": "W 17-10",
+       "qb": "Jayden Daniels",
+       "rating_change": 0.6,
+       "where": "away",
+       "missing": [
+        "Charles Omenihu",
+        "Treylon Burks"
+       ]
+      },
+      {
+       "week": 15,
+       "date": "2026-12-20",
+       "opponent": "ATL",
+       "result": "L 21-22",
+       "qb": "Jayden Daniels",
+       "rating_change": -0.6,
+       "where": "home",
+       "missing": [
+        "Charles Omenihu"
+       ]
+      },
+      {
+       "week": 14,
+       "date": "2026-12-13",
+       "opponent": "HOU",
+       "result": "W 22-19",
+       "qb": "Jayden Daniels",
+       "rating_change": 0.7,
+       "where": "home",
+       "missing": [
+        "Antonio Williams",
+        "Charles Omenihu"
+       ]
+      }
+     ],
+     "missing_now": {
+      "Charles Omenihu": {
+       "pos": "DE",
+       "status_now": "not on this week's injury report"
+      },
+      "Treylon Burks": {
+       "pos": "WR",
+       "status_now": "not on this week's injury report"
+      },
+      "Antonio Williams": {
+       "pos": "WR",
+       "status_now": "not on this week's injury report"
+      }
+     }
+    }
+   },
+   "total": {
+    "ours": 44.0,
+    "market": 43.5,
+    "gap": 0.5,
+    "opened": 46.5,
+    "average": 45.3,
+    "teams": {
+     "Commanders": {
+      "scores_vs_average": -1.2,
+      "allows_vs_average": 1.0,
+      "pace": {
+       "season": 61.5,
+       "last3": 54.7,
+       "games": 15
+      },
+      "last_games": [
+       {
+        "opponent": "MIN",
+        "scored": 17,
+        "allowed": 10,
+        "total": 27
+       },
+       {
+        "opponent": "ATL",
+        "scored": 21,
+        "allowed": 22,
+        "total": 43
+       },
+       {
+        "opponent": "HOU",
+        "scored": 22,
+        "allowed": 19,
+        "total": 41
+       }
+      ]
+     },
+     "Jaguars": {
+      "scores_vs_average": 1.2,
+      "allows_vs_average": -2.5,
+      "pace": {
+       "season": 62.9,
+       "last3": 63.7,
+       "games": 15
+      },
+      "last_games": [
+       {
+        "opponent": "DAL",
+        "scored": 30,
+        "allowed": 24,
+        "total": 54
+       },
+       {
+        "opponent": "HOU",
+        "scored": 16,
+        "allowed": 10,
+        "total": 26
+       },
+       {
+        "opponent": "PIT",
+        "scored": 27,
+        "allowed": 9,
+        "total": 36
+       }
+      ]
+     }
+    },
+    "roof": "outdoor",
+    "backup": [],
+    "gap_flag": false
+   },
+   "qb": {
+    "Jacksonville Jaguars": {
+     "starter": "Trevor Lawrence",
+     "regular": "Trevor Lawrence",
+     "backup": false,
+     "proposed_adjustment": 0.0,
+     "straight_starts": 1,
+     "starts_in_last_8": 7,
+     "in_our_line": false
+    },
+    "Washington Commanders": {
+     "starter": "Jayden Daniels",
+     "regular": "Jayden Daniels",
+     "backup": false,
+     "proposed_adjustment": 0.0,
+     "straight_starts": 8,
+     "starts_in_last_8": 8,
+     "in_our_line": false
+    }
+   },
+   "if_out": [
+    {
+     "player": "Jessie Bates",
+     "pos": "S",
+     "status": "questionable",
+     "pts": 0.3,
+     "basis": "typical market move for a missing starter at this position (a floor)",
+     "team": "JAX",
+     "line_if_out": 8.3
+    },
+    {
+     "player": "Ventrell Miller",
+     "pos": "LB",
+     "status": "questionable",
+     "pts": 0.2,
+     "basis": "typical market move for a missing starter at this position (a floor)",
+     "team": "JAX",
+     "line_if_out": 8.4
+    },
+    {
+     "player": "Travis Hunter",
+     "pos": "CB",
+     "status": "questionable",
+     "pts": 0.19,
+     "basis": "typical market move for a missing starter at this position (a floor)",
+     "team": "JAX",
+     "line_if_out": 8.4
+    },
+    {
+     "player": "Stefon Diggs",
+     "pos": "WR",
+     "status": "questionable",
+     "pts": 0.37,
+     "basis": "typical market move for a missing starter at this position (a floor)",
+     "team": "WAS",
+     "line_if_out": 9.0
+    },
+    {
+     "player": "Lucas Patrick",
+     "pos": "C",
+     "status": "questionable",
+     "pts": 0.29,
+     "basis": "typical market move for a missing starter at this position (a floor)",
+     "team": "WAS",
+     "line_if_out": 8.9
+    },
+    {
+     "player": "Brandon Coleman",
+     "pos": "T",
+     "status": "questionable",
+     "pts": 0.29,
+     "basis": "typical market move for a missing starter at this position (a floor)",
+     "team": "WAS",
+     "line_if_out": 8.9
+    }
+   ],
+   "pinnacle": {
+    "first": {
+     "spread_home": -7.0,
+     "total": 45.5,
+     "seen": "2026-12-23T10:17:52-05:00"
+    },
+    "now": {
+     "spread_home": -7.0,
+     "total": 43.0,
+     "as_of": "2027-01-01T10:18:21-05:00"
+    },
+    "spread_move": 0.0,
+    "gap_vs_pinnacle_now": 1.6,
+    "total_move": -2.5,
+    "changes": [
+     {
+      "between": [
+       "2026-12-29T10:18:53-05:00",
+       "2026-12-30T10:17:52-05:00"
+      ],
+      "total": [
+       45.5,
+       44.0
+      ]
+     },
+     {
+      "between": [
+       "2026-12-30T10:17:52-05:00",
+       "2027-01-01T10:18:21-05:00"
+      ],
+      "total": [
+       44.0,
+       43.0
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "gid": "2026_17_KC_LAC",
+   "home": "LAC",
+   "away": "KC",
+   "home_name": "Los Angeles Chargers",
+   "away_name": "Kansas City Chiefs",
+   "weather": null,
+   "kick": "2027-01-02T20:00:00",
+   "ours": -9.9,
+   "market": -7.0,
+   "opened": -8.5,
+   "gap": -2.9,
+   "gap_flag": true,
+   "we_like": "Kansas City Chiefs",
+   "ours_text": "Kansas City Chiefs −10",
+   "market_text": "Kansas City Chiefs −7",
+   "unit": "pts",
+   "sources": {
+    "AlphaPoint model": -9.9
+   },
+   "injury_wire": {
+    "LAC": [],
+    "KC": [
+     "Chiefs receiver Xavier Worthy (shoulder) is out for Saturday's game; quarterback Patrick Mahomes practiced fully."
+    ]
+   },
+   "history": {
+    "Los Angeles Chargers": {
+     "n": 6,
+     "higher": 1,
+     "lower": 5,
+     "avg": -2.4,
+     "last": -3.1,
+     "swing": 0.2
+    },
+    "Kansas City Chiefs": {
+     "n": 6,
+     "higher": 2,
+     "lower": 2,
+     "avg": 0.2,
+     "last": 0.1,
+     "swing": 2.9
+    }
+   },
+   "market_trend": {
+    "Los Angeles Chargers": {
+     "last3": 3.2,
+     "prev3": 1.5
+    },
+    "Kansas City Chiefs": {
+     "last3": 0.4,
+     "prev3": -0.9
+    }
+   },
+   "rest": {
+    "Los Angeles Chargers": {
+     "days": 6
+    },
+    "Kansas City Chiefs": {
+     "days": 6
+    }
+   },
+   "recent_games": {
+    "Los Angeles Chargers": {
+     "games": [
+      {
+       "week": 16,
+       "date": "2026-12-27",
+       "opponent": "MIA",
+       "result": "W 22-20",
+       "qb": "Justin Herbert",
+       "rating_change": 0.0,
+       "where": "away",
+       "missing": [
+        "Alex Harkey",
+        "Tre Harris"
+       ]
+      },
+      {
+       "week": 15,
+       "date": "2026-12-17",
+       "opponent": "SF",
+       "result": "L 21-31",
+       "qb": "Justin Herbert",
+       "rating_change": 0.5,
+       "where": "home",
+       "missing": [
+        "Alex Harkey",
+        "Tre Harris"
+       ]
+      },
+      {
+       "week": 14,
+       "date": "2026-12-13",
+       "opponent": "LV",
+       "result": "W 41-18",
+       "qb": "Justin Herbert",
+       "rating_change": 1.8,
+       "where": "away",
+       "missing": [
+        "Alex Harkey",
+        "Travis Burke",
+        "Tre Harris"
+       ]
+      }
+     ],
+     "missing_now": {
+      "Alex Harkey": {
+       "pos": "G",
+       "status_now": "not on this week's injury report"
+      },
+      "Tre Harris": {
+       "pos": "WR",
+       "status_now": "not on this week's injury report"
+      },
+      "Travis Burke": {
+       "pos": "T",
+       "status_now": "not on this week's injury report"
+      }
+     }
+    },
+    "Kansas City Chiefs": {
+     "games": [
+      {
+       "week": 16,
+       "date": "2026-12-27",
+       "opponent": "SF",
+       "result": "W 20-9",
+       "qb": "Patrick Mahomes",
+       "rating_change": 0.8,
+       "where": "home",
+       "missing": [
+        "Joshua Ezeudu"
+       ]
+      },
+      {
+       "week": 15,
+       "date": "2026-12-21",
+       "opponent": "NE",
+       "result": "L 20-23",
+       "qb": "Patrick Mahomes",
+       "rating_change": -0.4,
+       "where": "home",
+       "missing": [
+        "Jaylon Moore"
+       ]
+      },
+      {
+       "week": 14,
+       "date": "2026-12-13",
+       "opponent": "CIN",
+       "result": "L 20-30",
+       "qb": "Patrick Mahomes",
+       "rating_change": -1.0,
+       "where": "away",
+       "missing": [
+        "Kahlil Benson"
+       ]
+      }
+     ],
+     "missing_now": {
+      "Joshua Ezeudu": {
+       "pos": "OL",
+       "status_now": "not on this week's injury report"
+      },
+      "Jaylon Moore": {
+       "pos": "OL",
+       "status_now": "not on this week's injury report"
+      },
+      "Kahlil Benson": {
+       "pos": "T",
+       "status_now": "not on this week's injury report"
+      }
+     }
+    }
+   },
+   "total": {
+    "ours": 41.5,
+    "market": 43.5,
+    "gap": -2.0,
+    "opened": 46.5,
+    "average": 45.3,
+    "teams": {
+     "Chiefs": {
+      "scores_vs_average": 0.9,
+      "allows_vs_average": -3.4,
+      "pace": {
+       "season": 63.5,
+       "last3": 63.7,
+       "games": 15
+      },
+      "last_games": [
+       {
+        "opponent": "SF",
+        "scored": 20,
+        "allowed": 9,
+        "total": 29
+       },
+       {
+        "opponent": "NE",
+        "scored": 20,
+        "allowed": 23,
+        "total": 43
+       },
+       {
+        "opponent": "CIN",
+        "scored": 20,
+        "allowed": 30,
+        "total": 50
+       }
+      ]
+     },
+     "Chargers": {
+      "scores_vs_average": -2.4,
+      "allows_vs_average": 1.2,
+      "pace": {
+       "season": 64.3,
+       "last3": 64.7,
+       "games": 15
+      },
+      "last_games": [
+       {
+        "opponent": "MIA",
+        "scored": 22,
+        "allowed": 20,
+        "total": 42
+       },
+       {
+        "opponent": "SF",
+        "scored": 21,
+        "allowed": 31,
+        "total": 52
+       },
+       {
+        "opponent": "LV",
+        "scored": 41,
+        "allowed": 18,
+        "total": 59
+       }
+      ]
+     }
+    },
+    "roof": "dome",
+    "backup": [],
+    "gap_flag": false
+   },
+   "rating_change": {
+    "Kansas City Chiefs": {
+     "from_date": "2026-12-26",
+     "from": 5.5,
+     "to_date": "2027-01-02",
+     "to": 6.2,
+     "change": 0.7
+    }
+   },
+   "injury_pts": {
+    "Los Angeles Chargers": 0.0,
+    "Kansas City Chiefs": 0.4
+   },
+   "injured_counted": {
+    "Los Angeles Chargers": [],
+    "Kansas City Chiefs": [
+     "WR Xavier Worthy"
+    ]
+   },
+   "gap_after_injuries": -2.5,
+   "qb": {
+    "Los Angeles Chargers": {
+     "starter": "Justin Herbert",
+     "regular": "Justin Herbert",
+     "backup": false,
+     "proposed_adjustment": 0.0,
+     "straight_starts": 4,
+     "starts_in_last_8": 7,
+     "in_our_line": false
+    },
+    "Kansas City Chiefs": {
+     "starter": "Patrick Mahomes",
+     "regular": "Patrick Mahomes",
+     "backup": false,
+     "proposed_adjustment": 0.0,
+     "straight_starts": 8,
+     "starts_in_last_8": 8,
+     "in_our_line": false
+    }
+   },
+   "if_out": [
+    {
+     "player": "Tre Harris",
+     "pos": "WR",
+     "status": "questionable",
+     "pts": 0.37,
+     "basis": "typical market move for a missing starter at this position (a floor)",
+     "team": "LAC",
+     "line_if_out": -10.3
+    }
+   ],
+   "pinnacle": {
+    "first": {
+     "spread_home": 8.5,
+     "total": 44.5,
+     "seen": "2026-12-23T10:17:52-05:00"
+    },
+    "now": {
+     "spread_home": 7.5,
+     "total": 44.0,
+     "as_of": "2027-01-01T10:18:21-05:00"
+    },
+    "spread_move": 1.0,
+    "toward_us": false,
+    "gap_vs_pinnacle_now": -2.4,
+    "total_move": -0.5,
+    "changes": [
+     {
+      "between": [
+       "2026-12-28T10:17:51-05:00",
+       "2026-12-28T19:18:06-05:00"
+      ],
+      "spread_home": [
+       8.5,
+       7.0
+      ],
+      "total": [
+       44.5,
+       44.0
+      ]
+     },
+     {
+      "between": [
+       "2026-12-30T10:17:52-05:00",
+       "2027-01-01T10:18:21-05:00"
+      ],
+      "spread_home": [
+       7.0,
+       7.5
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "gid": "2026_17_NO_ATL",
+   "home": "ATL",
+   "away": "NO",
+   "home_name": "Atlanta Falcons",
+   "away_name": "New Orleans Saints",
+   "weather": {
+    "temp": 49.0,
+    "wind": 9.20623558418834,
+    "gust": 14.960132824306053,
+    "wet": 0
+   },
+   "kick": "2027-01-03T13:00:00",
+   "ours": -0.6,
+   "market": -2.5,
+   "opened": 1.5,
+   "gap": 1.9,
+   "gap_flag": false,
+   "we_like": "Atlanta Falcons",
+   "ours_text": "New Orleans Saints −0.5",
+   "market_text": "New Orleans Saints −2.5",
+   "unit": "pts",
+   "sources": {
+    "AlphaPoint model": -0.6
+   },
+   "injury_wire": {
+    "ATL": [
+     "Falcons running back Bijan Robinson (knee, missed Week 16) returned to full practice participation; receiver Drake London remains in the concussion protocol."
+    ],
+    "NO": [
+     "Saints quarterback Tyler Shough is on season-ending injured reserve; Spencer Rattler starts again for a fourth straight game."
+    ]
+   },
+   "history": {
+    "Atlanta Falcons": {
+     "n": 6,
+     "higher": 2,
+     "lower": 1,
+     "avg": 0.9,
+     "last": 2.4,
+     "swing": -0.5
+    },
+    "New Orleans Saints": {
+     "n": 6,
+     "higher": 3,
+     "lower": 1,
+     "avg": 1.0,
+     "last": -2.2,
+     "swing": 0.3
+    }
+   },
+   "market_trend": {
+    "Atlanta Falcons": {
+     "last3": -1.2,
+     "prev3": -0.6
+    },
+    "New Orleans Saints": {
+     "last3": 0.1,
+     "prev3": -2.1
+    }
+   },
+   "rest": {
+    "Atlanta Falcons": {
+     "days": 7
+    },
+    "New Orleans Saints": {
+     "days": 7
+    }
+   },
+   "recent_games": {
+    "Atlanta Falcons": {
+     "games": [
+      {
+       "week": 16,
+       "date": "2026-12-27",
+       "opponent": "TB",
+       "result": "L 9-26",
+       "qb": "Daniel Jones",
+       "rating_change": -0.9,
+       "where": "home",
+       "missing": [
+        "Michael Penix",
+        "Bijan Robinson",
+        "C.J. Henderson",
+        "Drake London"
+       ]
+      },
+      {
+       "week": 15,
+       "date": "2026-12-20",
+       "opponent": "WAS",
+       "result": "W 22-21",
+       "qb": "Andy Dalton",
+       "rating_change": 0.4,
+       "where": "away",
+       "missing": [
+        "Michael Penix",
+        "Divine Deablo"
+       ]
+      },
+      {
+       "week": 14,
+       "date": "2026-12-13",
+       "opponent": "CLE",
+       "result": "L 13-27",
+       "qb": "Andy Dalton",
+       "rating_change": -1.1,
+       "where": "away",
+       "missing": [
+        "Michael Penix",
+        "Divine Deablo"
+       ]
+      }
+     ],
+     "missing_now": {
+      "Michael Penix": {
+       "pos": "QB",
+       "status_now": "not on this week's injury report"
+      },
+      "Bijan Robinson": {
+       "pos": "RB",
+       "status_now": "not on this week's injury report"
+      },
+      "C.J. Henderson": {
+       "pos": "CB",
+       "status_now": "not on this week's injury report"
+      },
+      "Drake London": {
+       "pos": "WR",
+       "status_now": "not on this week's injury report"
+      },
+      "Divine Deablo": {
+       "pos": "LB",
+       "status_now": "not on this week's injury report"
+      }
+     }
+    },
+    "New Orleans Saints": {
+     "games": [
+      {
+       "week": 16,
+       "date": "2026-12-27",
+       "opponent": "ARI",
+       "result": "W 41-16",
+       "qb": "Spencer Rattler",
+       "rating_change": 1.2,
+       "where": "home"
+      },
+      {
+       "week": 15,
+       "date": "2026-12-20",
+       "opponent": "TB",
+       "result": "W 32-20",
+       "qb": "Spencer Rattler",
+       "rating_change": 1.1,
+       "where": "away",
+       "missing": [
+        "Tyler Shough"
+       ]
+      },
+      {
+       "week": 14,
+       "date": "2026-12-13",
+       "opponent": "CAR",
+       "result": "L 35-52",
+       "qb": "Spencer Rattler",
+       "rating_change": -0.9,
+       "where": "away",
+       "missing": [
+        "Tyler Shough"
+       ]
+      }
+     ],
+     "missing_now": {
+      "Tyler Shough": {
+       "pos": "QB",
+       "status_now": "not on this week's injury report"
+      }
+     }
+    }
+   },
+   "total": {
+    "ours": 45.0,
+    "market": 45.5,
+    "gap": -0.5,
+    "opened": 44.5,
+    "average": 45.3,
+    "teams": {
+     "Saints": {
+      "scores_vs_average": 0.0,
+      "allows_vs_average": 0.9,
+      "pace": {
+       "season": 67.5,
+       "last3": 61.7,
+       "games": 15
+      },
+      "last_games": [
+       {
+        "opponent": "ARI",
+        "scored": 41,
+        "allowed": 16,
+        "total": 57
+       },
+       {
+        "opponent": "TB",
+        "scored": 32,
+        "allowed": 20,
+        "total": 52
+       },
+       {
+        "opponent": "CAR",
+        "scored": 35,
+        "allowed": 52,
+        "total": 87
+       }
+      ]
+     },
+     "Falcons": {
+      "scores_vs_average": -2.7,
+      "allows_vs_average": 1.3,
+      "pace": {
+       "season": 61.9,
+       "last3": 60.0,
+       "games": 15
+      },
+      "last_games": [
+       {
+        "opponent": "TB",
+        "scored": 9,
+        "allowed": 26,
+        "total": 35
+       },
+       {
+        "opponent": "WAS",
+        "scored": 22,
+        "allowed": 21,
+        "total": 43
+       },
+       {
+        "opponent": "CLE",
+        "scored": 13,
+        "allowed": 27,
+        "total": 40
+       }
+      ]
+     }
+    },
+    "roof": "retractable",
+    "backup": [
+     "Falcons"
+    ],
+    "gap_flag": false
+   },
+   "rating_change": {
+    "Atlanta Falcons": {
+     "from_date": "2026-12-26",
+     "from": -3.7,
+     "to_date": "2027-01-02",
+     "to": -4.6,
+     "change": -0.9
+    },
+    "New Orleans Saints": {
+     "from_date": "2026-12-26",
+     "from": -3.6,
+     "to_date": "2027-01-02",
+     "to": -2.4,
+     "change": 1.2
+    }
+   },
+   "injury_pts": {
+    "Atlanta Falcons": 3.4,
+    "New Orleans Saints": 0.0
+   },
+   "injured_counted": {
+    "Atlanta Falcons": [
+     "QB Daniel Jones for Michael Penix Jr."
+    ],
+    "New Orleans Saints": []
+   },
+   "gap_after_injuries": -1.5,
+   "qb": {
+    "Atlanta Falcons": {
+     "starter": "Daniel Jones",
+     "regular": "Michael Penix Jr.",
+     "backup": true,
+     "proposed_adjustment": -3.4,
+     "straight_starts": 1,
+     "starts_in_last_8": 1,
+     "in_our_line": false
+    },
+    "New Orleans Saints": {
+     "starter": "Spencer Rattler",
+     "regular": "Spencer Rattler",
+     "backup": false,
+     "proposed_adjustment": 0.0,
+     "straight_starts": 4,
+     "starts_in_last_8": 4,
+     "in_our_line": false
+    }
+   },
+   "pinnacle": {
+    "first": {
+     "spread_home": 2.5,
+     "total": 45.0,
+     "seen": "2026-12-23T10:17:52-05:00"
+    },
+    "now": {
+     "spread_home": 2.5,
+     "total": 45.0,
+     "as_of": "2027-01-01T10:18:21-05:00"
+    },
+    "spread_move": 0.0,
+    "gap_vs_pinnacle_now": 1.9,
+    "total_move": 0.0,
+    "changes": []
+   }
+  },
+  {
+   "gid": "2026_17_SEA_CAR",
+   "home": "CAR",
+   "away": "SEA",
+   "home_name": "Carolina Panthers",
+   "away_name": "Seattle Seahawks",
+   "weather": {
+    "temp": 49.0,
+    "wind": 4.60311779209417,
+    "gust": 9.20623558418834,
+    "wet": 0
+   },
+   "kick": "2027-01-03T13:00:00",
+   "ours": -2.4,
+   "market": -3.5,
+   "opened": -3.5,
+   "gap": 1.1,
+   "gap_flag": false,
+   "we_like": "Carolina Panthers",
+   "ours_text": "Seattle Seahawks −2.5",
+   "market_text": "Seattle Seahawks −3.5",
+   "unit": "pts",
+   "sources": {
+    "AlphaPoint model": -2.1
+   },
+   "injury_wire": {
+    "CAR": [],
+    "SEA": [
+     "Seahawks receiver Jaxon Smith-Njigba did not practice Wednesday; no game status yet."
+    ]
+   },
+   "history": {
+    "Carolina Panthers": {
+     "n": 6,
+     "higher": 1,
+     "lower": 2,
+     "avg": -0.4,
+     "last": -3.2,
+     "swing": 4.3
+    },
+    "Seattle Seahawks": {
+     "n": 6,
+     "higher": 0,
+     "lower": 3,
+     "avg": -0.9,
+     "last": 1.0,
+     "swing": -2.0
+    }
+   },
+   "market_trend": {
+    "Carolina Panthers": {
+     "last3": 1.3,
+     "prev3": -0.4
+    },
+    "Seattle Seahawks": {
+     "last3": 0.4,
+     "prev3": 1.5
+    }
+   },
+   "rest": {
+    "Carolina Panthers": {
+     "days": 7
+    },
+    "Seattle Seahawks": {
+     "days": 9
+    }
+   },
+   "recent_games": {
+    "Carolina Panthers": {
+     "games": [
+      {
+       "week": 16,
+       "date": "2026-12-27",
+       "opponent": "PIT",
+       "result": "W 16-6",
+       "qb": "Bryce Young",
+       "rating_change": 0.8,
+       "where": "away",
+       "missing": [
+        "Patrick Jones II"
+       ]
+      },
+      {
+       "week": 15,
+       "date": "2026-12-20",
+       "opponent": "CIN",
+       "result": "W 45-20",
+       "qb": "Bryce Young",
+       "rating_change": 1.4,
+       "where": "home",
+       "missing": [
+        "Devin Lloyd",
+        "Patrick Jones II"
+       ]
+      },
+      {
+       "week": 14,
+       "date": "2026-12-13",
+       "opponent": "NO",
+       "result": "W 52-35",
+       "qb": "Bryce Young",
+       "rating_change": 0.7,
+       "where": "home",
+       "missing": [
+        "Patrick Jones II"
+       ]
+      }
+     ],
+     "missing_now": {
+      "Patrick Jones II": {
+       "pos": "LB",
+       "status_now": "not on this week's injury report"
+      },
+      "Devin Lloyd": {
+       "pos": "LB",
+       "status_now": "not on this week's injury report"
+      }
+     }
+    },
+    "Seattle Seahawks": {
+     "games": [
+      {
+       "week": 16,
+       "date": "2026-12-25",
+       "opponent": "LA",
+       "result": "W 20-13",
+       "qb": "Sam Darnold",
+       "rating_change": 0.0,
+       "where": "home",
+       "missing": [
+        "Josh Jobe"
+       ]
+      },
+      {
+       "week": 15,
+       "date": "2026-12-19",
+       "opponent": "PHI",
+       "result": "W 25-17",
+       "qb": "Sam Darnold",
+       "rating_change": -0.4,
+       "where": "away",
+       "missing": [
+        "Anthony Bradford",
+        "DeMarcus Lawrence",
+        "Ty Okada"
+       ]
+      },
+      {
+       "week": 14,
+       "date": "2026-12-13",
+       "opponent": "NYG",
+       "result": "W 38-10",
+       "qb": "Sam Darnold",
+       "rating_change": 1.0,
+       "where": "home",
+       "missing": [
+        "Anthony Bradford"
+       ]
+      }
+     ],
+     "missing_now": {
+      "Josh Jobe": {
+       "pos": "CB",
+       "status_now": "not on this week's injury report"
+      },
+      "Anthony Bradford": {
+       "pos": "G",
+       "status_now": "not on this week's injury report"
+      },
+      "DeMarcus Lawrence": {
+       "pos": "LB",
+       "status_now": "not on this week's injury report"
+      },
+      "Ty Okada": {
+       "pos": "S",
+       "status_now": "not on this week's injury report"
+      }
+     }
+    }
+   },
+   "total": {
+    "ours": 45.5,
+    "market": 45.5,
+    "gap": 0.0,
+    "opened": 44.5,
+    "average": 45.3,
+    "teams": {
+     "Seahawks": {
+      "scores_vs_average": -0.1,
+      "allows_vs_average": -3.9,
+      "pace": {
+       "season": 62.6,
+       "last3": 57.0,
+       "games": 15
+      },
+      "last_games": [
+       {
+        "opponent": "LA",
+        "scored": 20,
+        "allowed": 13,
+        "total": 33
+       },
+       {
+        "opponent": "PHI",
+        "scored": 25,
+        "allowed": 17,
+        "total": 42
+       },
+       {
+        "opponent": "NYG",
+        "scored": 38,
+        "allowed": 10,
+        "total": 48
+       }
+      ]
+     },
+     "Panthers": {
+      "scores_vs_average": 2.9,
+      "allows_vs_average": 1.2,
+      "pace": {
+       "season": 68.7,
+       "last3": 73.3,
+       "games": 15
+      },
+      "last_games": [
+       {
+        "opponent": "PIT",
+        "scored": 16,
+        "allowed": 6,
+        "total": 22
+       },
+       {
+        "opponent": "CIN",
+        "scored": 45,
+        "allowed": 20,
+        "total": 65
+       },
+       {
+        "opponent": "NO",
+        "scored": 52,
+        "allowed": 35,
+        "total": 87
+       }
+      ]
+     }
+    },
+    "roof": "outdoor",
+    "backup": [],
+    "gap_flag": false
+   },
+   "rating_change": {
+    "Carolina Panthers": {
+     "from_date": "2026-12-26",
+     "from": 1.3,
+     "to_date": "2027-01-02",
+     "to": 2.0,
+     "change": 0.8
+    }
+   },
+   "injury_pts": {
+    "Carolina Panthers": 0.3,
+    "Seattle Seahawks": 0.0
+   },
+   "injured_counted": {
+    "Carolina Panthers": [
+     "G Damien Lewis"
+    ],
+    "Seattle Seahawks": []
+   },
+   "gap_after_injuries": 0.8,
+   "qb": {
+    "Carolina Panthers": {
+     "starter": "Bryce Young",
+     "regular": "Bryce Young",
+     "backup": false,
+     "proposed_adjustment": 0.0,
+     "straight_starts": 8,
+     "starts_in_last_8": 8,
+     "in_our_line": false
+    },
+    "Seattle Seahawks": {
+     "starter": "Sam Darnold",
+     "regular": "Sam Darnold",
+     "backup": false,
+     "proposed_adjustment": 0.0,
+     "straight_starts": 5,
+     "starts_in_last_8": 6,
+     "in_our_line": false
+    }
+   },
+   "pinnacle": {
+    "first": {
+     "spread_home": 3.5,
+     "total": 45.5,
+     "seen": "2026-12-23T10:17:52-05:00"
+    },
+    "now": {
+     "spread_home": 3.5,
+     "total": 45.5,
+     "as_of": "2027-01-01T10:18:21-05:00"
+    },
+    "spread_move": 0.0,
+    "gap_vs_pinnacle_now": 1.1,
+    "total_move": 0.0,
+    "changes": []
+   }
+  },
+  {
+   "gid": "2026_17_IND_CLE",
+   "home": "CLE",
+   "away": "IND",
+   "home_name": "Cleveland Browns",
+   "away_name": "Indianapolis Colts",
+   "weather": {
+    "temp": 40.0,
+    "wind": 5.753897240117712,
+    "gust": 9.20623558418834,
+    "wet": 0
+   },
+   "kick": "2027-01-03T13:00:00",
+   "ours": 5.1,
+   "market": 6.5,
+   "opened": 5.5,
+   "gap": -1.4,
+   "gap_flag": false,
+   "we_like": "Indianapolis Colts",
+   "ours_text": "Cleveland Browns −5",
+   "market_text": "Cleveland Browns −6.5",
+   "unit": "pts",
+   "sources": {
+    "AlphaPoint model": 5.3
+   },
+   "injury_wire": {
+    "CLE": [
+     "Browns quarterback Deshaun Watson is on injured reserve; Shedeur Sanders starts at Baltimore.",
+     "Browns safeties Grant Delpit and Ronnie Hickman and cornerback Tyson Campbell did not practice Wednesday; defensive tackle Maliek Collins is on injured reserve."
+    ],
+    "IND": [
+     "Colts tackle Bernhard Raimann, center Tanor Bortolini and cornerback Charvarius Ward did not practice Wednesday; no game status yet."
+    ]
+   },
+   "history": {
+    "Cleveland Browns": {
+     "n": 6,
+     "higher": 2,
+     "lower": 1,
+     "avg": 0.7,
+     "last": 3.3,
+     "swing": -4.6
+    },
+    "Indianapolis Colts": {
+     "n": 6,
+     "higher": 5,
+     "lower": 0,
+     "avg": 2.7,
+     "last": 4.6,
+     "swing": -3.2
+    }
+   },
+   "market_trend": {
+    "Cleveland Browns": {
+     "last3": -1.8,
+     "prev3": 0.5
+    },
+    "Indianapolis Colts": {
+     "last3": -3.3,
+     "prev3": -2.0
+    }
+   },
+   "rest": {
+    "Cleveland Browns": {
+     "days": 7
+    },
+    "Indianapolis Colts": {
+     "days": 8
+    }
+   },
+   "recent_games": {
+    "Cleveland Browns": {
+     "games": [
+      {
+       "week": 16,
+       "date": "2026-12-27",
+       "opponent": "BAL",
+       "result": "L 20-23",
+       "qb": "Shedeur Sanders",
+       "rating_change": -0.4,
+       "where": "away",
+       "missing": [
+        "Carson Schwesinger",
+        "Tyson Campbell"
+       ]
+      },
+      {
+       "week": 15,
+       "date": "2026-12-20",
+       "opponent": "NYG",
+       "result": "L 13-21",
+       "qb": "Shedeur Sanders",
+       "rating_change": -0.2,
+       "where": "away",
+       "missing": [
+        "Deshaun Watson",
+        "Carson Schwesinger"
+       ]
+      },
+      {
+       "week": 14,
+       "date": "2026-12-13",
+       "opponent": "ATL",
+       "result": "W 27-13",
+       "qb": "Shedeur Sanders",
+       "rating_change": 1.0,
+       "where": "home",
+       "missing": [
+        "Deshaun Watson",
+        "Carson Schwesinger"
+       ]
+      }
+     ],
+     "missing_now": {
+      "Carson Schwesinger": {
+       "pos": "LB",
+       "status_now": "not on this week's injury report"
+      },
+      "Tyson Campbell": {
+       "pos": "CB",
+       "status_now": "not on this week's injury report"
+      },
+      "Deshaun Watson": {
+       "pos": "QB",
+       "status_now": "not on this week's injury report"
+      }
+     }
+    },
+    "Indianapolis Colts": {
+     "games": [
+      {
+       "week": 16,
+       "date": "2026-12-26",
+       "opponent": "CIN",
+       "result": "L 23-41",
+       "qb": "Anthony Richardson",
+       "rating_change": -0.8,
+       "where": "home",
+       "missing": [
+        "CJ Allen",
+        "Grover Stewart",
+        "Justin Walley",
+        "Sauce Gardner"
+       ]
+      },
+      {
+       "week": 15,
+       "date": "2026-12-20",
+       "opponent": "TEN",
+       "result": "L 14-20",
+       "qb": "Anthony Richardson",
+       "rating_change": -0.8,
+       "where": "away",
+       "missing": [
+        "Sauce Gardner"
+       ]
+      },
+      {
+       "week": 14,
+       "date": "2026-12-13",
+       "opponent": "PHI",
+       "result": "W 27-0",
+       "qb": "Anthony Richardson",
+       "rating_change": 1.7,
+       "where": "away",
+       "missing": [
+        "Daniel Jones"
+       ]
+      }
+     ],
+     "missing_now": {
+      "CJ Allen": {
+       "pos": "LB",
+       "status_now": "not on this week's injury report"
+      },
+      "Grover Stewart": {
+       "pos": "DT",
+       "status_now": "not on this week's injury report"
+      },
+      "Justin Walley": {
+       "pos": "CB",
+       "status_now": "not on this week's injury report"
+      },
+      "Sauce Gardner": {
+       "pos": "CB",
+       "status_now": "not on this week's injury report"
+      },
+      "Daniel Jones": {
+       "pos": "QB",
+       "status_now": "not on this week's injury report"
+      }
+     }
+    }
+   },
+   "total": {
+    "ours": 42.0,
+    "market": 41.5,
+    "gap": 0.5,
+    "opened": 40.5,
+    "average": 45.3,
+    "teams": {
+     "Colts": {
+      "scores_vs_average": -1.4,
+      "allows_vs_average": 1.0,
+      "pace": {
+       "season": 64.5,
+       "last3": 68.7,
+       "games": 15
+      },
+      "last_games": [
+       {
+        "opponent": "CIN",
+        "scored": 23,
+        "allowed": 41,
+        "total": 64
+       },
+       {
+        "opponent": "TEN",
+        "scored": 14,
+        "allowed": 20,
+        "total": 34
+       },
+       {
+        "opponent": "PHI",
+        "scored": 27,
+        "allowed": 0,
+        "total": 27
+       }
+      ]
+     },
+     "Browns": {
+      "scores_vs_average": -1.6,
+      "allows_vs_average": -1.3,
+      "pace": {
+       "season": 64.5,
+       "last3": 66.7,
+       "games": 15
+      },
+      "last_games": [
+       {
+        "opponent": "BAL",
+        "scored": 20,
+        "allowed": 23,
+        "total": 43
+       },
+       {
+        "opponent": "NYG",
+        "scored": 13,
+        "allowed": 21,
+        "total": 34
+       },
+       {
+        "opponent": "ATL",
+        "scored": 27,
+        "allowed": 13,
+        "total": 40
+       }
+      ]
+     }
+    },
+    "roof": "outdoor",
+    "backup": [
+     "Browns"
+    ],
+    "gap_flag": false
+   },
+   "injury_pts": {
+    "Cleveland Browns": 2.8,
+    "Indianapolis Colts": 0.0
+   },
+   "injured_counted": {
+    "Cleveland Browns": [
+     "QB: new starter per the Injury Wire (Shedeur Sanders started last game)",
+     "DL Maliek Collins"
+    ],
+    "Indianapolis Colts": []
+   },
+   "gap_after_injuries": -4.2,
+   "qb": {
+    "Cleveland Browns": {
+     "starter": "the new starter per the Injury Wire (Shedeur Sanders started last game)",
+     "regular": "Shedeur Sanders",
+     "backup": true,
+     "proposed_adjustment": -2.5,
+     "straight_starts": 0,
+     "starts_in_last_8": 0,
+     "in_our_line": false
+    },
+    "Indianapolis Colts": {
+     "starter": "Anthony Richardson",
+     "regular": "Anthony Richardson",
+     "backup": false,
+     "proposed_adjustment": 0.0,
+     "straight_starts": 4,
+     "starts_in_last_8": 4,
+     "in_our_line": false
+    }
+   },
+   "if_out": [
+    {
+     "player": "Grant Delpit",
+     "pos": "S",
+     "status": "questionable",
+     "pts": 0.3,
+     "basis": "typical market move for a missing starter at this position (a floor)",
+     "team": "CLE",
+     "line_if_out": 4.8
+    }
+   ],
+   "pinnacle": {
+    "first": {
+     "spread_home": -6.0,
+     "total": 40.0,
+     "seen": "2026-12-23T10:17:52-05:00"
+    },
+    "now": {
+     "spread_home": -6.5,
+     "total": 41.0,
+     "as_of": "2027-01-01T10:18:21-05:00"
+    },
+    "spread_move": 0.5,
+    "toward_us": false,
+    "gap_vs_pinnacle_now": -1.4,
+    "total_move": 1.0,
+    "changes": [
+     {
+      "between": [
+       "2026-12-28T10:17:51-05:00",
+       "2026-12-28T19:18:06-05:00"
+      ],
+      "spread_home": [
+       -6.0,
+       -4.5
+      ]
+     },
+     {
+      "between": [
+       "2026-12-29T10:18:53-05:00",
+       "2026-12-30T10:17:52-05:00"
+      ],
+      "total": [
+       40.0,
+       41.0
+      ]
+     },
+     {
+      "between": [
+       "2026-12-30T10:17:52-05:00",
+       "2027-01-01T10:18:21-05:00"
+      ],
+      "spread_home": [
+       -4.5,
+       -6.5
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "gid": "2026_17_NYG_DAL",
+   "home": "DAL",
+   "away": "NYG",
+   "home_name": "Dallas Cowboys",
+   "away_name": "New York Giants",
+   "weather": {
+    "temp": 68.0,
+    "wind": 13.809353376282509,
+    "gust": 24.166368408494392,
+    "wet": 8
+   },
+   "kick": "2027-01-03T13:00:00",
+   "ours": 2.3,
+   "market": 3.0,
+   "opened": 2.5,
+   "gap": -0.7,
+   "gap_flag": false,
+   "we_like": "New York Giants",
+   "ours_text": "Dallas Cowboys −2.5",
+   "market_text": "Dallas Cowboys −3",
+   "unit": "pts",
+   "sources": {
+    "AlphaPoint model": 2.1
+   },
+   "injury_wire": {
+    "DAL": [
+     "Cowboys receiver CeeDee Lamb did not practice Wednesday; tight end Jake Ferguson is out for the season (knee)."
+    ],
+    "NYG": [
+     "Giants quarterback J.J. McCarthy fractured his right thumb and is expected to miss Sunday's game; Jameis Winston is expected to start.",
+     "Giants cornerback Paulson Adebo did not practice Wednesday and cornerback Deonte Banks was limited; several starters returned to practice."
+    ]
+   },
+   "history": {
+    "Dallas Cowboys": {
+     "n": 6,
+     "higher": 3,
+     "lower": 2,
+     "avg": 0.2,
+     "last": -1.7,
+     "swing": 1.0
+    },
+    "New York Giants": {
+     "n": 6,
+     "higher": 1,
+     "lower": 4,
+     "avg": -0.9,
+     "last": -1.1,
+     "swing": 1.8
+    }
+   },
+   "market_trend": {
+    "Dallas Cowboys": {
+     "last3": -0.4,
+     "prev3": 0.0
+    },
+    "New York Giants": {
+     "last3": 0.5,
+     "prev3": 1.2
+    }
+   },
+   "rest": {
+    "Dallas Cowboys": {
+     "days": 7
+    },
+    "New York Giants": {
+     "days": 6
+    }
+   },
+   "recent_games": {
+    "Dallas Cowboys": {
+     "games": [
+      {
+       "week": 16,
+       "date": "2026-12-27",
+       "opponent": "JAX",
+       "result": "L 24-30",
+       "qb": "Dak Prescott",
+       "rating_change": -0.2,
+       "where": "home",
+       "missing": [
+        "Malik Hooker"
+       ]
+      },
+      {
+       "week": 15,
+       "date": "2026-12-20",
+       "opponent": "LA",
+       "result": "L 23-30",
+       "qb": "Dak Prescott",
+       "rating_change": -0.3,
+       "where": "away",
+       "missing": [
+        "T.J. Bass"
+       ]
+      },
+      {
+       "week": 13,
+       "date": "2026-12-07",
+       "opponent": "SEA",
+       "result": "L 10-36",
+       "qb": "Dak Prescott",
+       "rating_change": -1.4,
+       "where": "away",
+       "missing": [
+        "DaRon Bland",
+        "T.J. Bass"
+       ]
+      }
+     ],
+     "missing_now": {
+      "Malik Hooker": {
+       "pos": "S",
+       "status_now": "not on this week's injury report"
+      },
+      "T.J. Bass": {
+       "pos": "G",
+       "status_now": "not on this week's injury report"
+      },
+      "DaRon Bland": {
+       "pos": "CB",
+       "status_now": "not on this week's injury report"
+      }
+     }
+    },
+    "New York Giants": {
+     "games": [
+      {
+       "week": 16,
+       "date": "2026-12-28",
+       "opponent": "DET",
+       "result": "L 10-17",
+       "qb": "J.J. McCarthy",
+       "rating_change": 0.1,
+       "where": "away",
+       "missing": [
+        "Bryan Hudson",
+        "Deonte Banks",
+        "Jon Runyan Jr.",
+        "Paulson Adebo"
+       ]
+      },
+      {
+       "week": 15,
+       "date": "2026-12-20",
+       "opponent": "CLE",
+       "result": "W 21-13",
+       "qb": "J.J. McCarthy",
+       "rating_change": 0.1,
+       "where": "home",
+       "missing": [
+        "Bryan Hudson",
+        "Francis Mauigoa"
+       ]
+      },
+      {
+       "week": 14,
+       "date": "2026-12-13",
+       "opponent": "SEA",
+       "result": "L 10-38",
+       "qb": "J.J. McCarthy",
+       "rating_change": -1.0,
+       "where": "away",
+       "missing": [
+        "Greg Newsome II"
+       ]
+      }
+     ],
+     "missing_now": {
+      "Bryan Hudson": {
+       "pos": "C",
+       "status_now": "not on this week's injury report"
+      },
+      "Deonte Banks": {
+       "pos": "CB",
+       "status_now": "not on this week's injury report"
+      },
+      "Jon Runyan Jr.": {
+       "pos": "G",
+       "status_now": "not on this week's injury report"
+      },
+      "Paulson Adebo": {
+       "pos": "CB",
+       "status_now": "not on this week's injury report"
+      },
+      "Francis Mauigoa": {
+       "pos": "OL",
+       "status_now": "not on this week's injury report"
+      },
+      "Greg Newsome II": {
+       "pos": "CB",
+       "status_now": "not on this week's injury report"
+      }
+     }
+    }
+   },
+   "total": {
+    "ours": 52.0,
+    "market": 53.5,
+    "gap": -1.5,
+    "opened": 52.5,
+    "average": 45.3,
+    "teams": {
+     "Giants": {
+      "scores_vs_average": -1.3,
+      "allows_vs_average": 0.4,
+      "pace": {
+       "season": 64.5,
+       "last3": 59.0,
+       "games": 15
+      },
+      "last_games": [
+       {
+        "opponent": "DET",
+        "scored": 10,
+        "allowed": 17,
+        "total": 27
+       },
+       {
+        "opponent": "CLE",
+        "scored": 21,
+        "allowed": 13,
+        "total": 34
+       },
+       {
+        "opponent": "SEA",
+        "scored": 10,
+        "allowed": 38,
+        "total": 48
+       }
+      ]
+     },
+     "Cowboys": {
+      "scores_vs_average": 3.5,
+      "allows_vs_average": 4.2,
+      "pace": {
+       "season": 68.3,
+       "last3": 59.7,
+       "games": 15
+      },
+      "last_games": [
+       {
+        "opponent": "JAX",
+        "scored": 24,
+        "allowed": 30,
+        "total": 54
+       },
+       {
+        "opponent": "LA",
+        "scored": 23,
+        "allowed": 30,
+        "total": 53
+       },
+       {
+        "opponent": "SEA",
+        "scored": 10,
+        "allowed": 36,
+        "total": 46
+       }
+      ]
+     }
+    },
+    "roof": "retractable",
+    "backup": [
+     "Giants"
+    ],
+    "gap_flag": false
+   },
+   "injury_pts": {
+    "Dallas Cowboys": 0.4,
+    "New York Giants": 3.0
+   },
+   "injured_counted": {
+    "Dallas Cowboys": [
+     "WR CeeDee Lamb"
+    ],
+    "New York Giants": [
+     "QB: new starter per the Injury Wire (J.J. McCarthy started last game)",
+     "CB Greg Newsome II",
+     "T Francis Mauigoa"
+    ]
+   },
+   "gap_after_injuries": 1.9,
+   "qb": {
+    "Dallas Cowboys": {
+     "starter": "Dak Prescott",
+     "regular": "Dak Prescott",
+     "backup": false,
+     "proposed_adjustment": 0.0,
+     "straight_starts": 8,
+     "starts_in_last_8": 8,
+     "in_our_line": false
+    },
+    "New York Giants": {
+     "starter": "the new starter per the Injury Wire (J.J. McCarthy started last game)",
+     "regular": "J.J. McCarthy",
+     "backup": true,
+     "proposed_adjustment": -2.5,
+     "straight_starts": 0,
+     "starts_in_last_8": 0,
+     "in_our_line": false
+    }
+   },
+   "if_out": [
+    {
+     "player": "Tyler Guyton",
+     "pos": "T",
+     "status": "questionable",
+     "pts": 0.29,
+     "basis": "typical market move for a missing starter at this position (a floor)",
+     "team": "DAL",
+     "line_if_out": 2.0
+    },
+    {
+     "player": "Deonte Banks",
+     "pos": "CB",
+     "status": "questionable",
+     "pts": 0.19,
+     "basis": "typical market move for a missing starter at this position (a floor)",
+     "team": "NYG",
+     "line_if_out": 2.5
+    }
+   ],
+   "pinnacle": {
+    "first": {
+     "spread_home": -3.0,
+     "total": 53.5,
+     "seen": "2026-12-23T10:17:52-05:00"
+    },
+    "now": {
+     "spread_home": -2.5,
+     "total": 53.5,
+     "as_of": "2027-01-01T10:18:21-05:00"
+    },
+    "spread_move": -0.5,
+    "toward_us": true,
+    "gap_vs_pinnacle_now": -0.2,
+    "total_move": 0.0,
+    "changes": [
+     {
+      "between": [
+       "2026-12-30T10:17:52-05:00",
+       "2027-01-01T10:18:21-05:00"
+      ],
+      "spread_home": [
+       -3.0,
+       -2.5
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "gid": "2026_17_BUF_MIA",
+   "home": "MIA",
+   "away": "BUF",
+   "home_name": "Miami Dolphins",
+   "away_name": "Buffalo Bills",
+   "weather": {
+    "temp": 72.0,
+    "wind": 5.753897240117712,
+    "gust": 10.357015032211882,
+    "wet": 0
+   },
+   "kick": "2027-01-03T13:00:00",
+   "ours": -12.3,
+   "market": -15.5,
+   "opened": -16.5,
+   "gap": 3.2,
+   "gap_flag": true,
+   "we_like": "Miami Dolphins",
+   "ours_text": "Buffalo Bills −12.5",
+   "market_text": "Buffalo Bills −15.5",
+   "unit": "pts",
+   "sources": {
+    "AlphaPoint model": -12.0
+   },
+   "injury_wire": {
+    "MIA": [
+     "Dolphins quarterback Malik Willis (core) is shut down for the season; Kyle McCord is expected to start against Buffalo, per reports."
+    ],
+    "BUF": [
+     "Bills receiver DJ Moore (knee) and tight end Dawson Knox did not practice Wednesday; no game status yet."
+    ]
+   },
+   "history": {
+    "Miami Dolphins": {
+     "n": 6,
+     "higher": 6,
+     "lower": 0,
+     "avg": 3.9,
+     "last": 3.1,
+     "swing": 0.1
+    },
+    "Buffalo Bills": {
+     "n": 6,
+     "higher": 1,
+     "lower": 4,
+     "avg": -1.3,
+     "last": -1.0,
+     "swing": -2.2
+    }
+   },
+   "market_trend": {
+    "Miami Dolphins": {
+     "last3": -3.8,
+     "prev3": -4.0
+    },
+    "Buffalo Bills": {
+     "last3": 0.1,
+     "prev3": 2.5
+    }
+   },
+   "rest": {
+    "Miami Dolphins": {
+     "days": 7
+    },
+    "Buffalo Bills": {
+     "days": 9
+    }
+   },
+   "recent_games": {
+    "Miami Dolphins": {
+     "games": [
+      {
+       "week": 16,
+       "date": "2026-12-27",
+       "opponent": "LAC",
+       "result": "L 20-22",
+       "qb": "Malik Willis",
+       "rating_change": 0.3,
+       "where": "home",
+       "missing": [
+        "Kyle McCord",
+        "Chris Johnson",
+        "Jonah Savaiinaea",
+        "Julius Brents"
+       ]
+      },
+      {
+       "week": 15,
+       "date": "2026-12-20",
+       "opponent": "GB",
+       "result": "L 7-28",
+       "qb": "Malik Willis",
+       "rating_change": -0.6,
+       "where": "away",
+       "missing": [
+        "Kyle McCord",
+        "Chris Johnson",
+        "Dante Trader",
+        "Malik Washington",
+        "Ollie Gordon"
+       ]
+      },
+      {
+       "week": 14,
+       "date": "2026-12-13",
+       "opponent": "CHI",
+       "result": "L 23-29",
+       "qb": "Kyle McCord",
+       "rating_change": 0.3,
+       "where": "home",
+       "missing": [
+        "Austin Jackson",
+        "Chris Johnson",
+        "Malik Washington",
+        "Ollie Gordon"
+       ]
+      }
+     ],
+     "missing_now": {
+      "Kyle McCord": {
+       "pos": "QB",
+       "status_now": "not on this week's injury report"
+      },
+      "Chris Johnson": {
+       "pos": "CB",
+       "status_now": "not on this week's injury report"
+      },
+      "Jonah Savaiinaea": {
+       "pos": "G",
+       "status_now": "not on this week's injury report"
+      },
+      "Julius Brents": {
+       "pos": "CB",
+       "status_now": "not on this week's injury report"
+      },
+      "Dante Trader": {
+       "pos": "S",
+       "status_now": "not on this week's injury report"
+      },
+      "Malik Washington": {
+       "pos": "WR",
+       "status_now": "not on this week's injury report"
+      },
+      "Ollie Gordon": {
+       "pos": "RB",
+       "status_now": "not on this week's injury report"
+      },
+      "Austin Jackson": {
+       "pos": "T",
+       "status_now": "not on this week's injury report"
+      }
+     }
+    },
+    "Buffalo Bills": {
+     "games": [
+      {
+       "week": 16,
+       "date": "2026-12-25",
+       "opponent": "DEN",
+       "result": "W 24-20",
+       "qb": "Josh Allen",
+       "rating_change": -0.1,
+       "where": "away"
+      },
+      {
+       "week": 15,
+       "date": "2026-12-19",
+       "opponent": "CHI",
+       "result": "W 34-28",
+       "qb": "Josh Allen",
+       "rating_change": 0.5,
+       "where": "home",
+       "missing": [
+        "Gregory Rousseau"
+       ]
+      },
+      {
+       "week": 14,
+       "date": "2026-12-13",
+       "opponent": "GB",
+       "result": "W 40-37",
+       "qb": "Josh Allen",
+       "rating_change": -0.5,
+       "where": "away",
+       "missing": [
+        "Gregory Rousseau"
+       ]
+      }
+     ],
+     "missing_now": {
+      "Gregory Rousseau": {
+       "pos": "LB",
+       "status_now": "not on this week's injury report"
+      }
+     }
+    }
+   },
+   "total": {
+    "ours": 46.0,
+    "market": 44.5,
+    "gap": 1.5,
+    "opened": 47.5,
+    "average": 45.3,
+    "teams": {
+     "Bills": {
+      "scores_vs_average": 3.9,
+      "allows_vs_average": 0.0,
+      "pace": {
+       "season": 65.8,
+       "last3": 64.0,
+       "games": 15
+      },
+      "last_games": [
+       {
+        "opponent": "DEN",
+        "scored": 24,
+        "allowed": 20,
+        "total": 44
+       },
+       {
+        "opponent": "CHI",
+        "scored": 34,
+        "allowed": 28,
+        "total": 62
+       },
+       {
+        "opponent": "GB",
+        "scored": 40,
+        "allowed": 37,
+        "total": 77
+       }
+      ]
+     },
+     "Dolphins": {
+      "scores_vs_average": -4.5,
+      "allows_vs_average": 1.3,
+      "pace": {
+       "season": 60.4,
+       "last3": 60.0,
+       "games": 15
+      },
+      "last_games": [
+       {
+        "opponent": "LAC",
+        "scored": 20,
+        "allowed": 22,
+        "total": 42
+       },
+       {
+        "opponent": "GB",
+        "scored": 7,
+        "allowed": 28,
+        "total": 35
+       },
+       {
+        "opponent": "CHI",
+        "scored": 23,
+        "allowed": 29,
+        "total": 52
+       }
+      ]
+     }
+    },
+    "roof": "outdoor",
+    "backup": [
+     "Dolphins"
+    ],
+    "gap_flag": false
+   },
+   "injury_pts": {
+    "Miami Dolphins": 2.8,
+    "Buffalo Bills": 0.8
+   },
+   "injured_counted": {
+    "Miami Dolphins": [
+     "QB: new starter per the Injury Wire (Malik Willis started last game)",
+     "S Michael Taaffe"
+    ],
+    "Buffalo Bills": [
+     "WR DJ Moore",
+     "TE Dawson Knox"
+    ]
+   },
+   "gap_after_injuries": 1.2,
+   "qb": {
+    "Miami Dolphins": {
+     "starter": "the new starter per the Injury Wire (Malik Willis started last game)",
+     "regular": "Kyle McCord",
+     "backup": true,
+     "proposed_adjustment": -2.5,
+     "straight_starts": 0,
+     "starts_in_last_8": 0,
+     "in_our_line": false
+    },
+    "Buffalo Bills": {
+     "starter": "Josh Allen",
+     "regular": "Josh Allen",
+     "backup": false,
+     "proposed_adjustment": 0.0,
+     "straight_starts": 8,
+     "starts_in_last_8": 8,
+     "in_our_line": false
+    }
+   },
+   "if_out": [
+    {
+     "player": "Dalton Kincaid",
+     "pos": "TE",
+     "status": "questionable",
+     "pts": 0.4,
+     "basis": "typical market move for a missing starter at this position (a floor)",
+     "team": "BUF",
+     "line_if_out": -11.9
+    }
+   ],
+   "pinnacle": {
+    "first": {
+     "spread_home": 15.5,
+     "total": 46.5,
+     "seen": "2026-12-23T10:17:52-05:00"
+    },
+    "now": {
+     "spread_home": 17.0,
+     "total": 44.0,
+     "as_of": "2027-01-01T10:18:21-05:00"
+    },
+    "spread_move": -1.5,
+    "toward_us": false,
+    "gap_vs_pinnacle_now": 4.7,
+    "total_move": -2.5,
+    "changes": [
+     {
+      "between": [
+       "2026-12-28T10:17:51-05:00",
+       "2026-12-28T19:18:06-05:00"
+      ],
+      "spread_home": [
+       15.5,
+       17.0
+      ],
+      "total": [
+       46.5,
+       44.0
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "gid": "2026_17_MIN_NYJ",
+   "home": "NYJ",
+   "away": "MIN",
+   "home_name": "New York Jets",
+   "away_name": "Minnesota Vikings",
+   "weather": {
+    "temp": 38.0,
+    "wind": 11.507794480235424,
+    "gust": 21.86480951244731,
+    "wet": 0
+   },
+   "kick": "2027-01-03T13:00:00",
+   "ours": -0.9,
+   "market": -3.5,
+   "opened": -3.5,
+   "gap": 2.6,
+   "gap_flag": true,
+   "we_like": "New York Jets",
+   "ours_text": "Minnesota Vikings −1",
+   "market_text": "Minnesota Vikings −3.5",
+   "unit": "pts",
+   "sources": {
+    "AlphaPoint model": -0.7
+   },
+   "injury_wire": {
+    "NYJ": [
+     "Jets quarterback Geno Smith (sprained MCL) was limited in practice again Thursday; coach Aaron Glenn says he starts if healthy, otherwise rookie Cade Klubnik."
+    ],
+    "MIN": []
+   },
+   "history": {
+    "New York Jets": {
+     "n": 6,
+     "higher": 0,
+     "lower": 5,
+     "avg": -2.6,
+     "last": -4.1,
+     "swing": 6.7
+    },
+    "Minnesota Vikings": {
+     "n": 6,
+     "higher": 1,
+     "lower": 4,
+     "avg": -1.5,
+     "last": 0.2,
+     "swing": -2.8
+    }
+   },
+   "market_trend": {
+    "New York Jets": {
+     "last3": 3.2,
+     "prev3": 2.1
+    },
+    "Minnesota Vikings": {
+     "last3": 2.1,
+     "prev3": 1.0
+    }
+   },
+   "rest": {
+    "New York Jets": {
+     "days": 7
+    },
+    "Minnesota Vikings": {
+     "days": 8
+    }
+   },
+   "recent_games": {
+    "New York Jets": {
+     "games": [
+      {
+       "week": 16,
+       "date": "2026-12-27",
+       "opponent": "NE",
+       "result": "W 34-0",
+       "qb": "Cade Klubnik",
+       "rating_change": 2.0,
+       "where": "home",
+       "missing": [
+        "Dylan Parham"
+       ]
+      },
+      {
+       "week": 15,
+       "date": "2026-12-20",
+       "opponent": "ARI",
+       "result": "W 35-14",
+       "qb": "Geno Smith",
+       "rating_change": 1.5,
+       "where": "away"
+      },
+      {
+       "week": 14,
+       "date": "2026-12-13",
+       "opponent": "DEN",
+       "result": "L 22-24",
+       "qb": "Geno Smith",
+       "rating_change": 0.3,
+       "where": "home"
+      }
+     ],
+     "missing_now": {
+      "Dylan Parham": {
+       "pos": "OL",
+       "status_now": "not on this week's injury report"
+      }
+     }
+    },
+    "Minnesota Vikings": {
+     "games": [
+      {
+       "week": 16,
+       "date": "2026-12-26",
+       "opponent": "WAS",
+       "result": "L 10-17",
+       "qb": "Kirk Cousins",
+       "rating_change": -1.0,
+       "where": "home",
+       "missing": [
+        "Andrew Van Ginkel"
+       ]
+      },
+      {
+       "week": 15,
+       "date": "2026-12-20",
+       "opponent": "DET",
+       "result": "L 24-27",
+       "qb": "Kirk Cousins",
+       "rating_change": 0.3,
+       "where": "home",
+       "missing": [
+        "Andrew Van Ginkel",
+        "Jauan Jennings"
+       ]
+      },
+      {
+       "week": 14,
+       "date": "2026-12-10",
+       "opponent": "NE",
+       "result": "W 10-9",
+       "qb": "Kirk Cousins",
+       "rating_change": 0.1,
+       "where": "away",
+       "missing": [
+        "Carson Wentz",
+        "Andrew Van Ginkel",
+        "Jauan Jennings"
+       ]
+      }
+     ],
+     "missing_now": {
+      "Andrew Van Ginkel": {
+       "pos": "LB",
+       "status_now": "not on this week's injury report"
+      },
+      "Jauan Jennings": {
+       "pos": "WR",
+       "status_now": "not on this week's injury report"
+      },
+      "Carson Wentz": {
+       "pos": "QB",
+       "status_now": "not on this week's injury report"
+      }
+     }
+    }
+   },
+   "total": {
+    "ours": 39.0,
+    "market": 38.5,
+    "gap": 0.5,
+    "opened": 42.5,
+    "average": 45.3,
+    "teams": {
+     "Vikings": {
+      "scores_vs_average": -1.7,
+      "allows_vs_average": -4.2,
+      "pace": {
+       "season": 62.7,
+       "last3": 67.7,
+       "games": 15
+      },
+      "last_games": [
+       {
+        "opponent": "WAS",
+        "scored": 10,
+        "allowed": 17,
+        "total": 27
+       },
+       {
+        "opponent": "DET",
+        "scored": 24,
+        "allowed": 27,
+        "total": 51
+       },
+       {
+        "opponent": "NE",
+        "scored": 10,
+        "allowed": 9,
+        "total": 19
+       }
+      ]
+     },
+     "Jets": {
+      "scores_vs_average": -0.3,
+      "allows_vs_average": -0.3,
+      "pace": {
+       "season": 63.7,
+       "last3": 75.0,
+       "games": 15
+      },
+      "last_games": [
+       {
+        "opponent": "NE",
+        "scored": 34,
+        "allowed": 0,
+        "total": 34
+       },
+       {
+        "opponent": "ARI",
+        "scored": 35,
+        "allowed": 14,
+        "total": 49
+       },
+       {
+        "opponent": "DEN",
+        "scored": 22,
+        "allowed": 24,
+        "total": 46
+       }
+      ]
+     }
+    },
+    "roof": "outdoor",
+    "backup": [],
+    "gap_flag": false
+   },
+   "rating_change": {
+    "New York Jets": {
+     "from_date": "2026-12-26",
+     "from": -1.5,
+     "to_date": "2027-01-02",
+     "to": 0.4,
+     "change": 2.0
+    }
+   },
+   "injury_pts": {
+    "New York Jets": 0.3,
+    "Minnesota Vikings": 0.0
+   },
+   "injured_counted": {
+    "New York Jets": [
+     "OL Jordan Meredith"
+    ],
+    "Minnesota Vikings": []
+   },
+   "gap_after_injuries": 2.3,
+   "qb": {
+    "New York Jets": {
+     "starter": "Geno Smith",
+     "regular": "Geno Smith",
+     "backup": false,
+     "proposed_adjustment": 0.0,
+     "straight_starts": 8,
+     "starts_in_last_8": 8,
+     "in_our_line": false
+    },
+    "Minnesota Vikings": {
+     "starter": "Kirk Cousins",
+     "regular": "Kirk Cousins",
+     "backup": false,
+     "proposed_adjustment": 0.0,
+     "straight_starts": 7,
+     "starts_in_last_8": 7,
+     "in_our_line": false
+    }
+   },
+   "if_out": [
+    {
+     "player": "Geno Smith",
+     "pos": "QB",
+     "status": "questionable",
+     "pts": 2.5,
+     "basis": "our proposed backup-QB adjustment",
+     "team": "NYJ",
+     "line_if_out": -3.4
+    },
+    {
+     "player": "Dylan Parham",
+     "pos": "G",
+     "status": "questionable",
+     "pts": 0.29,
+     "basis": "typical market move for a missing starter at this position (a floor)",
+     "team": "NYJ",
+     "line_if_out": -1.2
+    },
+    {
+     "player": "Christian Darrisaw",
+     "pos": "T",
+     "status": "questionable",
+     "pts": 0.29,
+     "basis": "typical market move for a missing starter at this position (a floor)",
+     "team": "MIN",
+     "line_if_out": -0.6
+    },
+    {
+     "player": "Joe Huber",
+     "pos": "G",
+     "status": "questionable",
+     "pts": 0.29,
+     "basis": "typical market move for a missing starter at this position (a floor)",
+     "team": "MIN",
+     "line_if_out": -0.6
+    }
+   ],
+   "pinnacle": {
+    "first": {
+     "spread_home": 3.5,
+     "total": 37.5,
+     "seen": "2026-12-23T10:17:52-05:00"
+    },
+    "now": {
+     "spread_home": 4.5,
+     "total": 37.5,
+     "as_of": "2027-01-01T10:18:21-05:00"
+    },
+    "spread_move": -1.0,
+    "toward_us": false,
+    "gap_vs_pinnacle_now": 3.6,
+    "total_move": 0.0,
+    "changes": [
+     {
+      "between": [
+       "2026-12-28T10:17:51-05:00",
+       "2026-12-28T19:18:06-05:00"
+      ],
+      "spread_home": [
+       3.5,
+       4.0
+      ]
+     },
+     {
+      "between": [
+       "2026-12-28T19:18:06-05:00",
+       "2026-12-29T10:18:53-05:00"
+      ],
+      "spread_home": [
+       4.0,
+       4.5
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "gid": "2026_17_LA_TB",
+   "home": "TB",
+   "away": "LA",
+   "home_name": "Tampa Bay Buccaneers",
+   "away_name": "Los Angeles Rams",
+   "weather": {
+    "temp": 70.0,
+    "wind": 6.9046766881412545,
+    "gust": 11.507794480235424,
+    "wet": 0
+   },
+   "kick": "2027-01-03T13:00:00",
+   "ours": -2.4,
+   "market": -3.5,
+   "opened": -4.5,
+   "gap": 1.1,
+   "gap_flag": false,
+   "we_like": "Tampa Bay Buccaneers",
+   "ours_text": "Los Angeles Rams −2.5",
+   "market_text": "Los Angeles Rams −3.5",
+   "unit": "pts",
+   "sources": {
+    "AlphaPoint model": -2.1
+   },
+   "injury_wire": {
+    "TB": [],
+    "LA": [
+     "Rams receivers Puka Nacua and Davante Adams are on injured reserve; pass rusher Aaron Donald did not practice Wednesday."
+    ]
+   },
+   "history": {
+    "Tampa Bay Buccaneers": {
+     "n": 6,
+     "higher": 2,
+     "lower": 2,
+     "avg": -0.1,
+     "last": -2.4,
+     "swing": 3.5
+    },
+    "Los Angeles Rams": {
+     "n": 6,
+     "higher": 3,
+     "lower": 0,
+     "avg": 1.3,
+     "last": -1.0,
+     "swing": -0.1
+    }
+   },
+   "market_trend": {
+    "Tampa Bay Buccaneers": {
+     "last3": 0.1,
+     "prev3": 0.1
+    },
+    "Los Angeles Rams": {
+     "last3": -0.4,
+     "prev3": -2.3
+    }
+   },
+   "rest": {
+    "Tampa Bay Buccaneers": {
+     "days": 7
+    },
+    "Los Angeles Rams": {
+     "days": 9
+    }
+   },
+   "recent_games": {
+    "Tampa Bay Buccaneers": {
+     "games": [
+      {
+       "week": 16,
+       "date": "2026-12-27",
+       "opponent": "ATL",
+       "result": "W 26-9",
+       "qb": "Baker Mayfield",
+       "rating_change": 1.1,
+       "where": "away",
+       "missing": [
+        "Bucky Irving",
+        "Tristan Wirfs",
+        "Vita Vea"
+       ]
+      },
+      {
+       "week": 15,
+       "date": "2026-12-20",
+       "opponent": "NO",
+       "result": "L 20-32",
+       "qb": "Baker Mayfield",
+       "rating_change": -0.7,
+       "where": "home",
+       "missing": [
+        "Bucky Irving"
+       ]
+      },
+      {
+       "week": 14,
+       "date": "2026-12-13",
+       "opponent": "BAL",
+       "result": "W 33-32",
+       "qb": "Baker Mayfield",
+       "rating_change": 0.0,
+       "where": "away",
+       "missing": [
+        "Chris Godwin"
+       ]
+      }
+     ],
+     "missing_now": {
+      "Bucky Irving": {
+       "pos": "RB",
+       "status_now": "not on this week's injury report"
+      },
+      "Tristan Wirfs": {
+       "pos": "T",
+       "status_now": "not on this week's injury report"
+      },
+      "Vita Vea": {
+       "pos": "NT",
+       "status_now": "not on this week's injury report"
+      },
+      "Chris Godwin": {
+       "pos": "WR",
+       "status_now": "not on this week's injury report"
+      }
+     }
+    },
+    "Los Angeles Rams": {
+     "games": [
+      {
+       "week": 16,
+       "date": "2026-12-25",
+       "opponent": "SEA",
+       "result": "L 13-20",
+       "qb": "Matthew Stafford",
+       "rating_change": 0.1,
+       "where": "away",
+       "missing": [
+        "Warren McClendon"
+       ]
+      },
+      {
+       "week": 15,
+       "date": "2026-12-20",
+       "opponent": "DAL",
+       "result": "W 30-23",
+       "qb": "Matthew Stafford",
+       "rating_change": 0.0,
+       "where": "home",
+       "missing": [
+        "Josh Wallace",
+        "Warren McClendon"
+       ]
+      },
+      {
+       "week": 14,
+       "date": "2026-12-13",
+       "opponent": "SF",
+       "result": "L 12-27",
+       "qb": "Matthew Stafford",
+       "rating_change": -1.2,
+       "where": "away",
+       "missing": [
+        "Josh Wallace"
+       ]
+      }
+     ],
+     "missing_now": {
+      "Warren McClendon": {
+       "pos": "OL",
+       "status_now": "not on this week's injury report"
+      },
+      "Josh Wallace": {
+       "pos": "CB",
+       "status_now": "not on this week's injury report"
+      }
+     }
+    }
+   },
+   "total": {
+    "ours": 42.5,
+    "market": 40.5,
+    "gap": 2.0,
+    "opened": 42.5,
+    "average": 45.3,
+    "teams": {
+     "Rams": {
+      "scores_vs_average": 1.6,
+      "allows_vs_average": -2.2,
+      "pace": {
+       "season": 67.2,
+       "last3": 61.7,
+       "games": 15
+      },
+      "last_games": [
+       {
+        "opponent": "SEA",
+        "scored": 13,
+        "allowed": 20,
+        "total": 33
+       },
+       {
+        "opponent": "DAL",
+        "scored": 30,
+        "allowed": 23,
+        "total": 53
+       },
+       {
+        "opponent": "SF",
+        "scored": 12,
+        "allowed": 27,
+        "total": 39
+       }
+      ]
+     },
+     "Buccaneers": {
+      "scores_vs_average": -0.8,
+      "allows_vs_average": -1.3,
+      "pace": {
+       "season": 66.8,
+       "last3": 71.3,
+       "games": 15
+      },
+      "last_games": [
+       {
+        "opponent": "ATL",
+        "scored": 26,
+        "allowed": 9,
+        "total": 35
+       },
+       {
+        "opponent": "NO",
+        "scored": 20,
+        "allowed": 32,
+        "total": 52
+       },
+       {
+        "opponent": "BAL",
+        "scored": 33,
+        "allowed": 32,
+        "total": 65
+       }
+      ]
+     }
+    },
+    "roof": "outdoor",
+    "backup": [],
+    "gap_flag": false
+   },
+   "rating_change": {
+    "Tampa Bay Buccaneers": {
+     "from_date": "2026-12-26",
+     "from": -1.4,
+     "to_date": "2027-01-02",
+     "to": -0.3,
+     "change": 1.1
+    }
+   },
+   "injury_pts": {
+    "Tampa Bay Buccaneers": 0.9,
+    "Los Angeles Rams": 0.0
+   },
+   "injured_counted": {
+    "Tampa Bay Buccaneers": [
+     "C Graham Barton",
+     "CB Jacob Parrish",
+     "DB Antoine Winfield Jr.",
+     "LB Josiah Trotter"
+    ],
+    "Los Angeles Rams": []
+   },
+   "gap_after_injuries": 0.2,
+   "qb": {
+    "Tampa Bay Buccaneers": {
+     "starter": "Baker Mayfield",
+     "regular": "Baker Mayfield",
+     "backup": false,
+     "proposed_adjustment": 0.0,
+     "straight_starts": 8,
+     "starts_in_last_8": 8,
+     "in_our_line": false
+    },
+    "Los Angeles Rams": {
+     "starter": "Matthew Stafford",
+     "regular": "Matthew Stafford",
+     "backup": false,
+     "proposed_adjustment": 0.0,
+     "straight_starts": 8,
+     "starts_in_last_8": 8,
+     "in_our_line": false
+    }
+   },
+   "if_out": [
+    {
+     "player": "Cody Mauch",
+     "pos": "G",
+     "status": "questionable",
+     "pts": 0.29,
+     "basis": "typical market move for a missing starter at this position (a floor)",
+     "team": "TB",
+     "line_if_out": -2.7
+    }
+   ],
+   "pinnacle": {
+    "first": {
+     "spread_home": 3.5,
+     "total": 40.5,
+     "seen": "2026-12-23T10:17:52-05:00"
+    },
+    "now": {
+     "spread_home": 3.5,
+     "total": 40.5,
+     "as_of": "2027-01-01T10:18:21-05:00"
+    },
+    "spread_move": 0.0,
+    "gap_vs_pinnacle_now": 1.1,
+    "total_move": 0.0,
+    "changes": []
+   }
+  },
+  {
+   "gid": "2026_17_PIT_TEN",
+   "home": "TEN",
+   "away": "PIT",
+   "home_name": "Tennessee Titans",
+   "away_name": "Pittsburgh Steelers",
+   "weather": {
+    "temp": 57.0,
+    "wind": 8.055456136164798,
+    "gust": 14.960132824306053,
+    "wet": 0
+   },
+   "kick": "2027-01-03T13:00:00",
+   "ours": -3.4,
+   "market": -2.5,
+   "opened": -1.5,
+   "gap": -0.9,
+   "gap_flag": false,
+   "we_like": "Pittsburgh Steelers",
+   "ours_text": "Pittsburgh Steelers −3.5",
+   "market_text": "Pittsburgh Steelers −2.5",
+   "unit": "pts",
+   "sources": {
+    "AlphaPoint model": -3.4
+   },
+   "injury_wire": {
+    "TEN": [],
+    "PIT": [
+     "Steelers rookie Drew Allar starts Week 17 at Tennessee after Will Howard threw four interceptions in a 16-6 loss; Mason Mason Rudolph (hamstring) is out.",
+     "Steelers pass rusher T.J. Watt, tackle Cameron Heyward and cornerback Jalen Ramsey did not practice Wednesday; no game status yet."
+    ]
+   },
+   "history": {
+    "Tennessee Titans": {
+     "n": 6,
+     "higher": 1,
+     "lower": 3,
+     "avg": -1.1,
+     "last": 1.6,
+     "swing": -2.4
+    },
+    "Pittsburgh Steelers": {
+     "n": 6,
+     "higher": 3,
+     "lower": 0,
+     "avg": 1.5,
+     "last": 3.2,
+     "swing": -2.3
+    }
+   },
+   "market_trend": {
+    "Tennessee Titans": {
+     "last3": 1.5,
+     "prev3": 0.7
+    },
+    "Pittsburgh Steelers": {
+     "last3": -1.9,
+     "prev3": -1.0
+    }
+   },
+   "rest": {
+    "Tennessee Titans": {
+     "days": 7
+    },
+    "Pittsburgh Steelers": {
+     "days": 7
+    }
+   },
+   "recent_games": {
+    "Tennessee Titans": {
+     "games": [
+      {
+       "week": 16,
+       "date": "2026-12-27",
+       "opponent": "LV",
+       "result": "L 10-16",
+       "qb": "Cam Ward",
+       "rating_change": -0.6,
+       "where": "away",
+       "missing": [
+        "Carnell Tate",
+        "Chandler Zavala"
+       ]
+      },
+      {
+       "week": 15,
+       "date": "2026-12-20",
+       "opponent": "IND",
+       "result": "W 20-14",
+       "qb": "Cam Ward",
+       "rating_change": 0.6,
+       "where": "home",
+       "missing": [
+        "Alontae Taylor",
+        "Chandler Zavala"
+       ]
+      },
+      {
+       "week": 14,
+       "date": "2026-12-13",
+       "opponent": "DET",
+       "result": "L 24-31",
+       "qb": "Cam Ward",
+       "rating_change": 0.8,
+       "where": "away",
+       "missing": [
+        "Alontae Taylor",
+        "Dan Moore"
+       ]
+      }
+     ],
+     "missing_now": {
+      "Carnell Tate": {
+       "pos": "WR",
+       "status_now": "not on this week's injury report"
+      },
+      "Chandler Zavala": {
+       "pos": "G",
+       "status_now": "not on this week's injury report"
+      },
+      "Alontae Taylor": {
+       "pos": "CB",
+       "status_now": "not on this week's injury report"
+      },
+      "Dan Moore": {
+       "pos": "T",
+       "status_now": "not on this week's injury report"
+      }
+     }
+    },
+    "Pittsburgh Steelers": {
+     "games": [
+      {
+       "week": 16,
+       "date": "2026-12-27",
+       "opponent": "CAR",
+       "result": "L 6-16",
+       "qb": "Will Howard",
+       "rating_change": -0.6,
+       "where": "home",
+       "missing": [
+        "Mason Rudolph",
+        "Keeanu Benton",
+        "Pat Freiermuth"
+       ]
+      },
+      {
+       "week": 15,
+       "date": "2026-12-20",
+       "opponent": "BAL",
+       "result": "T 13-13",
+       "qb": "Mason Rudolph",
+       "rating_change": -0.7,
+       "where": "home"
+      },
+      {
+       "week": 14,
+       "date": "2026-12-14",
+       "opponent": "JAX",
+       "result": "L 9-27",
+       "qb": "Mason Rudolph",
+       "rating_change": -0.9,
+       "where": "away",
+       "missing": [
+        "Aaron Rodgers"
+       ]
+      }
+     ],
+     "missing_now": {
+      "Mason Rudolph": {
+       "pos": "QB",
+       "status_now": "not on this week's injury report"
+      },
+      "Keeanu Benton": {
+       "pos": "DT",
+       "status_now": "not on this week's injury report"
+      },
+      "Pat Freiermuth": {
+       "pos": "TE",
+       "status_now": "not on this week's injury report"
+      },
+      "Aaron Rodgers": {
+       "pos": "QB",
+       "status_now": "not on this week's injury report"
+      }
+     }
+    }
+   },
+   "total": {
+    "ours": 41.5,
+    "market": 38.5,
+    "gap": 3.0,
+    "opened": 40.5,
+    "average": 45.3,
+    "teams": {
+     "Steelers": {
+      "scores_vs_average": -3.2,
+      "allows_vs_average": -1.7,
+      "pace": {
+       "season": 63.4,
+       "last3": 65.0,
+       "games": 15
+      },
+      "last_games": [
+       {
+        "opponent": "CAR",
+        "scored": 6,
+        "allowed": 16,
+        "total": 22
+       },
+       {
+        "opponent": "BAL",
+        "scored": 13,
+        "allowed": 13,
+        "total": 26
+       },
+       {
+        "opponent": "JAX",
+        "scored": 9,
+        "allowed": 27,
+        "total": 36
+       }
+      ]
+     },
+     "Titans": {
+      "scores_vs_average": -1.4,
+      "allows_vs_average": 2.7,
+      "pace": {
+       "season": 62.4,
+       "last3": 66.7,
+       "games": 15
+      },
+      "last_games": [
+       {
+        "opponent": "LV",
+        "scored": 10,
+        "allowed": 16,
+        "total": 26
+       },
+       {
+        "opponent": "IND",
+        "scored": 20,
+        "allowed": 14,
+        "total": 34
+       },
+       {
+        "opponent": "DET",
+        "scored": 24,
+        "allowed": 31,
+        "total": 55
+       }
+      ]
+     }
+    },
+    "roof": "outdoor",
+    "backup": [
+     "Steelers"
+    ],
+    "gap_flag": true
+   },
+   "rating_change": {
+    "Tennessee Titans": {
+     "from_date": "2026-12-26",
+     "from": -5.2,
+     "to_date": "2027-01-02",
+     "to": -5.7,
+     "change": -0.6
+    },
+    "Pittsburgh Steelers": {
+     "from_date": "2026-12-26",
+     "from": -0.2,
+     "to_date": "2027-01-02",
+     "to": -0.8,
+     "change": -0.5
+    }
+   },
+   "injury_pts": {
+    "Tennessee Titans": 0.4,
+    "Pittsburgh Steelers": 4.2
+   },
+   "injured_counted": {
+    "Tennessee Titans": [
+     "CB Cordale Flott",
+     "DB Alontae Taylor"
+    ],
+    "Pittsburgh Steelers": [
+     "QB: new starter per the Injury Wire (Will Howard started last game)",
+     "G Mason McCormick"
+    ]
+   },
+   "gap_after_injuries": 2.9,
+   "qb": {
+    "Tennessee Titans": {
+     "starter": "Cam Ward",
+     "regular": "Cam Ward",
+     "backup": false,
+     "proposed_adjustment": 0.0,
+     "straight_starts": 8,
+     "starts_in_last_8": 8,
+     "in_our_line": false
+    },
+    "Pittsburgh Steelers": {
+     "starter": "the new starter per the Injury Wire (Will Howard started last game)",
+     "regular": "Mason Rudolph",
+     "backup": true,
+     "proposed_adjustment": -3.9,
+     "straight_starts": 0,
+     "starts_in_last_8": 0,
+     "in_our_line": false
+    }
+   },
+   "if_out": [
+    {
+     "player": "Kevin Winston Jr.",
+     "pos": "S",
+     "status": "questionable",
+     "pts": 0.3,
+     "basis": "typical market move for a missing starter at this position (a floor)",
+     "team": "TEN",
+     "line_if_out": -3.7
+    },
+    {
+     "player": "Jamel Dean",
+     "pos": "CB",
+     "status": "questionable",
+     "pts": 0.19,
+     "basis": "typical market move for a missing starter at this position (a floor)",
+     "team": "PIT",
+     "line_if_out": -3.2
+    }
+   ],
+   "pinnacle": {
+    "first": {
+     "spread_home": 2.0,
+     "total": 38.5,
+     "seen": "2026-12-23T10:17:52-05:00"
+    },
+    "now": {
+     "spread_home": 2.5,
+     "total": 38.5,
+     "as_of": "2027-01-01T10:18:21-05:00"
+    },
+    "spread_move": -0.5,
+    "toward_us": true,
+    "gap_vs_pinnacle_now": -0.9,
+    "total_move": 0.0,
+    "changes": [
+     {
+      "between": [
+       "2026-12-28T10:17:51-05:00",
+       "2026-12-28T19:18:06-05:00"
+      ],
+      "spread_home": [
+       2.0,
+       1.0
+      ]
+     },
+     {
+      "between": [
+       "2026-12-30T10:17:52-05:00",
+       "2027-01-01T10:18:21-05:00"
+      ],
+      "spread_home": [
+       1.0,
+       2.5
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "gid": "2026_17_LV_ARI",
+   "home": "ARI",
+   "away": "LV",
+   "home_name": "Arizona Cardinals",
+   "away_name": "Las Vegas Raiders",
+   "weather": {
+    "temp": 60.0,
+    "wind": 3.4523383440706272,
+    "gust": 6.9046766881412545,
+    "wet": 0
+   },
+   "kick": "2027-01-03T16:05:00",
+   "ours": -2.0,
+   "market": -4.5,
+   "opened": -3.0,
+   "gap": 2.5,
+   "gap_flag": true,
+   "we_like": "Arizona Cardinals",
+   "ours_text": "Las Vegas Raiders −2",
+   "market_text": "Las Vegas Raiders −4.5",
+   "unit": "pts",
+   "sources": {
+    "AlphaPoint model": -2.0
+   },
+   "injury_wire": {
+    "ARI": [
+     "Cardinals coach Mike LaFleur confirmed rookie Carson Beck starts Week 17 even if Kedon Slovis (abdomen) is available."
+    ],
+    "LV": [
+     "Raiders pass rusher Maxx Crosby did not practice Wednesday; center Tyler Linderbaum and tight end Michael Mayer are on injured reserve."
+    ]
+   },
+   "history": {
+    "Arizona Cardinals": {
+     "n": 6,
+     "higher": 5,
+     "lower": 0,
+     "avg": 1.9,
+     "last": 2.2,
+     "swing": 0.3
+    },
+    "Las Vegas Raiders": {
+     "n": 6,
+     "higher": 1,
+     "lower": 1,
+     "avg": 0.3,
+     "last": -1.6,
+     "swing": -1.0
+    }
+   },
+   "market_trend": {
+    "Arizona Cardinals": {
+     "last3": -3.2,
+     "prev3": -0.6
+    },
+    "Las Vegas Raiders": {
+     "last3": -0.5,
+     "prev3": -0.1
+    }
+   },
+   "rest": {
+    "Arizona Cardinals": {
+     "days": 7
+    },
+    "Las Vegas Raiders": {
+     "days": 7
+    }
+   },
+   "recent_games": {
+    "Arizona Cardinals": {
+     "games": [
+      {
+       "week": 16,
+       "date": "2026-12-27",
+       "opponent": "NO",
+       "result": "L 16-41",
+       "qb": "Carson Beck",
+       "rating_change": -1.0,
+       "where": "away",
+       "missing": [
+        "Hjalte Froholdt",
+        "Jayden Williams",
+        "Wydett Williams"
+       ]
+      },
+      {
+       "week": 15,
+       "date": "2026-12-20",
+       "opponent": "NYJ",
+       "result": "L 14-35",
+       "qb": "Kedon Slovis",
+       "rating_change": -1.6,
+       "where": "home",
+       "missing": [
+        "Wydett Williams"
+       ]
+      },
+      {
+       "week": 13,
+       "date": "2026-12-06",
+       "opponent": "PHI",
+       "result": "W 39-38",
+       "qb": "Kedon Slovis",
+       "rating_change": 0.3,
+       "where": "home",
+       "missing": [
+        "Andrew Wingard"
+       ]
+      }
+     ],
+     "missing_now": {
+      "Hjalte Froholdt": {
+       "pos": "OL",
+       "status_now": "not on this week's injury report"
+      },
+      "Jayden Williams": {
+       "pos": "OL",
+       "status_now": "not on this week's injury report"
+      },
+      "Wydett Williams": {
+       "pos": "S",
+       "status_now": "not on this week's injury report"
+      },
+      "Andrew Wingard": {
+       "pos": "S",
+       "status_now": "not on this week's injury report"
+      }
+     }
+    },
+    "Las Vegas Raiders": {
+     "games": [
+      {
+       "week": 16,
+       "date": "2026-12-27",
+       "opponent": "TEN",
+       "result": "W 16-10",
+       "qb": "Fernando Mendoza",
+       "rating_change": 0.7,
+       "where": "home",
+       "missing": [
+        "Jeremy Chinn",
+        "Maxx Crosby",
+        "Michael Mayer"
+       ]
+      },
+      {
+       "week": 15,
+       "date": "2026-12-20",
+       "opponent": "DEN",
+       "result": "L 30-31",
+       "qb": "Fernando Mendoza",
+       "rating_change": 0.3,
+       "where": "home"
+      },
+      {
+       "week": 14,
+       "date": "2026-12-13",
+       "opponent": "LAC",
+       "result": "L 18-41",
+       "qb": "Fernando Mendoza",
+       "rating_change": -1.9,
+       "where": "home"
+      }
+     ],
+     "missing_now": {
+      "Jeremy Chinn": {
+       "pos": "S",
+       "status_now": "not on this week's injury report"
+      },
+      "Maxx Crosby": {
+       "pos": "DE",
+       "status_now": "not on this week's injury report"
+      },
+      "Michael Mayer": {
+       "pos": "TE",
+       "status_now": "not on this week's injury report"
+      }
+     }
+    }
+   },
+   "total": {
+    "ours": 49.0,
+    "market": 46.5,
+    "gap": 2.5,
+    "opened": 45.5,
+    "average": 45.3,
+    "teams": {
+     "Raiders": {
+      "scores_vs_average": -0.4,
+      "allows_vs_average": 3.1,
+      "pace": {
+       "season": 64.9,
+       "last3": 72.0,
+       "games": 15
+      },
+      "last_games": [
+       {
+        "opponent": "TEN",
+        "scored": 16,
+        "allowed": 10,
+        "total": 26
+       },
+       {
+        "opponent": "DEN",
+        "scored": 30,
+        "allowed": 31,
+        "total": 61
+       },
+       {
+        "opponent": "LAC",
+        "scored": 18,
+        "allowed": 41,
+        "total": 59
+       }
+      ]
+     },
+     "Cardinals": {
+      "scores_vs_average": -2.2,
+      "allows_vs_average": 3.3,
+      "pace": {
+       "season": 65.6,
+       "last3": 67.0,
+       "games": 15
+      },
+      "last_games": [
+       {
+        "opponent": "NO",
+        "scored": 16,
+        "allowed": 41,
+        "total": 57
+       },
+       {
+        "opponent": "NYJ",
+        "scored": 14,
+        "allowed": 35,
+        "total": 49
+       },
+       {
+        "opponent": "PHI",
+        "scored": 39,
+        "allowed": 38,
+        "total": 77
+       }
+      ]
+     }
+    },
+    "roof": "retractable",
+    "backup": [
+     "Cardinals"
+    ],
+    "gap_flag": false
+   },
+   "rating_change": {
+    "Arizona Cardinals": {
+     "from_date": "2026-12-26",
+     "from": -7.2,
+     "to_date": "2027-01-02",
+     "to": -8.2,
+     "change": -0.9
+    },
+    "Las Vegas Raiders": {
+     "from_date": "2026-12-26",
+     "from": -5.3,
+     "to_date": "2027-01-02",
+     "to": -4.6,
+     "change": 0.7
+    }
+   },
+   "injury_pts": {
+    "Arizona Cardinals": 3.0,
+    "Las Vegas Raiders": 0.9
+   },
+   "injured_counted": {
+    "Arizona Cardinals": [
+     "QB: new starter per the Injury Wire (Carson Beck started last game)",
+     "CB Denzel Burke",
+     "OL Jon Gaines II"
+    ],
+    "Las Vegas Raiders": [
+     "CB Taron Johnson",
+     "OL Tyler Linderbaum",
+     "TE Michael Mayer"
+    ]
+   },
+   "gap_after_injuries": 0.4,
+   "qb": {
+    "Arizona Cardinals": {
+     "starter": "the new starter per the Injury Wire (Carson Beck started last game)",
+     "regular": "Carson Beck",
+     "backup": true,
+     "proposed_adjustment": -2.5,
+     "straight_starts": 0,
+     "starts_in_last_8": 0,
+     "in_our_line": false
+    },
+    "Las Vegas Raiders": {
+     "starter": "Fernando Mendoza",
+     "regular": "Fernando Mendoza",
+     "backup": false,
+     "proposed_adjustment": 0.0,
+     "straight_starts": 6,
+     "starts_in_last_8": 6,
+     "in_our_line": false
+    }
+   },
+   "if_out": [
+    {
+     "player": "Andrew Wingard",
+     "pos": "S",
+     "status": "questionable",
+     "pts": 0.3,
+     "basis": "typical market move for a missing starter at this position (a floor)",
+     "team": "ARI",
+     "line_if_out": -2.3
+    },
+    {
+     "player": "Jalen Nailor",
+     "pos": "WR",
+     "status": "questionable",
+     "pts": 0.37,
+     "basis": "typical market move for a missing starter at this position (a floor)",
+     "team": "LV",
+     "line_if_out": -1.6
+    },
+    {
+     "player": "Maxx Crosby",
+     "pos": "DE",
+     "status": "questionable",
+     "pts": 0.32,
+     "basis": "typical market move for a missing starter at this position (a floor)",
+     "team": "LV",
+     "line_if_out": -1.7
+    },
+    {
+     "player": "Jeremy Chinn",
+     "pos": "S",
+     "status": "questionable",
+     "pts": 0.3,
+     "basis": "typical market move for a missing starter at this position (a floor)",
+     "team": "LV",
+     "line_if_out": -1.7
+    }
+   ],
+   "pinnacle": {
+    "first": {
+     "spread_home": 5.5,
+     "total": 46.5,
+     "seen": "2026-12-23T10:17:52-05:00"
+    },
+    "now": {
+     "spread_home": 5.5,
+     "total": 46.5,
+     "as_of": "2027-01-01T10:18:21-05:00"
+    },
+    "spread_move": 0.0,
+    "gap_vs_pinnacle_now": 3.5,
+    "total_move": 0.0,
+    "changes": []
+   }
+  },
+  {
+   "gid": "2026_17_DET_CHI",
+   "home": "CHI",
+   "away": "DET",
+   "home_name": "Chicago Bears",
+   "away_name": "Detroit Lions",
+   "weather": {
+    "temp": 44.0,
+    "wind": 18.41247116837668,
+    "gust": 26.467927304541472,
+    "wet": 0
+   },
+   "kick": "2027-01-03T16:25:00",
+   "ours": 2.5,
+   "market": 6.0,
+   "opened": 3.5,
+   "gap": -3.5,
+   "gap_flag": true,
+   "we_like": "Detroit Lions",
+   "ours_text": "Chicago Bears −2.5",
+   "market_text": "Chicago Bears −6",
+   "unit": "pts",
+   "sources": {
+    "AlphaPoint model": 2.0
+   },
+   "injury_wire": {
+    "CHI": [
+     "Bears cornerback Jaylon Johnson and guard Jonah Jackson did not practice Wednesday; no game status yet."
+    ],
+    "DET": [
+     "Lions safety Brian Branch, safety Kerby Joseph and tackle Kelvin Beachum did not practice Wednesday; tackles Sewell and Mays are on injured reserve. Amon-Ra St. Brown practiced fully."
+    ]
+   },
+   "history": {
+    "Chicago Bears": {
+     "n": 6,
+     "higher": 1,
+     "lower": 4,
+     "avg": -2.2,
+     "last": 1.1,
+     "swing": -4.6
+    },
+    "Detroit Lions": {
+     "n": 6,
+     "higher": 5,
+     "lower": 0,
+     "avg": 2.5,
+     "last": 1.1,
+     "swing": 2.4
+    }
+   },
+   "market_trend": {
+    "Chicago Bears": {
+     "last3": 1.0,
+     "prev3": 3.5
+    },
+    "Detroit Lions": {
+     "last3": -2.3,
+     "prev3": -2.6
+    }
+   },
+   "rest": {
+    "Chicago Bears": {
+     "days": 9
+    },
+    "Detroit Lions": {
+     "days": 6
+    }
+   },
+   "recent_games": {
+    "Chicago Bears": {
+     "games": [
+      {
+       "week": 16,
+       "date": "2026-12-25",
+       "opponent": "GB",
+       "result": "W 21-19",
+       "qb": "Caleb Williams",
+       "rating_change": -0.2,
+       "where": "home",
+       "missing": [
+        "Devin Bush Jr.",
+        "Tyrique Stevenson"
+       ]
+      },
+      {
+       "week": 15,
+       "date": "2026-12-19",
+       "opponent": "BUF",
+       "result": "L 28-34",
+       "qb": "Caleb Williams",
+       "rating_change": -0.1,
+       "where": "away",
+       "missing": [
+        "Austin Booker",
+        "Cameron Lewis",
+        "Colston Loveland",
+        "Devin Bush Jr.",
+        "Tyrique Stevenson"
+       ]
+      },
+      {
+       "week": 14,
+       "date": "2026-12-13",
+       "opponent": "MIA",
+       "result": "W 29-23",
+       "qb": "Caleb Williams",
+       "rating_change": -0.4,
+       "where": "away",
+       "missing": [
+        "Colston Loveland",
+        "Tyrique Stevenson"
+       ]
+      }
+     ],
+     "missing_now": {
+      "Devin Bush Jr.": {
+       "pos": "LB",
+       "status_now": "not on this week's injury report"
+      },
+      "Tyrique Stevenson": {
+       "pos": "DB",
+       "status_now": "not on this week's injury report"
+      },
+      "Austin Booker": {
+       "pos": "DL",
+       "status_now": "not on this week's injury report"
+      },
+      "Cameron Lewis": {
+       "pos": "DB",
+       "status_now": "not on this week's injury report"
+      },
+      "Colston Loveland": {
+       "pos": "TE",
+       "status_now": "not on this week's injury report"
+      }
+     }
+    },
+    "Detroit Lions": {
+     "games": [
+      {
+       "week": 16,
+       "date": "2026-12-28",
+       "opponent": "NYG",
+       "result": "W 17-10",
+       "qb": "Jared Goff",
+       "rating_change": -0.1,
+       "where": "home",
+       "missing": [
+        "Blake Miller",
+        "Penei Sewell"
+       ]
+      },
+      {
+       "week": 15,
+       "date": "2026-12-20",
+       "opponent": "MIN",
+       "result": "W 27-24",
+       "qb": "Jared Goff",
+       "rating_change": 0.1,
+       "where": "away",
+       "missing": [
+        "Blake Miller",
+        "Chuck Clark",
+        "Penei Sewell"
+       ]
+      },
+      {
+       "week": 14,
+       "date": "2026-12-13",
+       "opponent": "TEN",
+       "result": "W 31-24",
+       "qb": "Jared Goff",
+       "rating_change": -0.5,
+       "where": "home",
+       "missing": [
+        "Jahmyr Gibbs",
+        "Penei Sewell"
+       ]
+      }
+     ],
+     "missing_now": {
+      "Blake Miller": {
+       "pos": "T",
+       "status_now": "not on this week's injury report"
+      },
+      "Penei Sewell": {
+       "pos": "T",
+       "status_now": "not on this week's injury report"
+      },
+      "Chuck Clark": {
+       "pos": "S",
+       "status_now": "not on this week's injury report"
+      },
+      "Jahmyr Gibbs": {
+       "pos": "RB",
+       "status_now": "not on this week's injury report"
+      }
+     }
+    }
+   },
+   "total": {
+    "ours": 50.0,
+    "market": 49.5,
+    "gap": 0.5,
+    "opened": 53.5,
+    "average": 45.3,
+    "teams": {
+     "Lions": {
+      "scores_vs_average": 2.7,
+      "allows_vs_average": 0.3,
+      "pace": {
+       "season": 65.5,
+       "last3": 63.0,
+       "games": 15
+      },
+      "last_games": [
+       {
+        "opponent": "NYG",
+        "scored": 17,
+        "allowed": 10,
+        "total": 27
+       },
+       {
+        "opponent": "MIN",
+        "scored": 27,
+        "allowed": 24,
+        "total": 51
+       },
+       {
+        "opponent": "TEN",
+        "scored": 31,
+        "allowed": 24,
+        "total": 55
+       }
+      ]
+     },
+     "Bears": {
+      "scores_vs_average": 2.7,
+      "allows_vs_average": -1.2,
+      "pace": {
+       "season": 69.4,
+       "last3": 65.7,
+       "games": 15
+      },
+      "last_games": [
+       {
+        "opponent": "GB",
+        "scored": 21,
+        "allowed": 19,
+        "total": 40
+       },
+       {
+        "opponent": "BUF",
+        "scored": 28,
+        "allowed": 34,
+        "total": 62
+       },
+       {
+        "opponent": "MIA",
+        "scored": 29,
+        "allowed": 23,
+        "total": 52
+       }
+      ]
+     }
+    },
+    "roof": "outdoor",
+    "backup": [],
+    "gap_flag": false
+   },
+   "injury_pts": {
+    "Chicago Bears": 0.0,
+    "Detroit Lions": 0.9
+   },
+   "injured_counted": {
+    "Chicago Bears": [],
+    "Detroit Lions": [
+     "T Chris Hubbard",
+     "S Kerby Joseph",
+     "S Brian Branch"
+    ]
+   },
+   "gap_after_injuries": -2.6,
+   "qb": {
+    "Chicago Bears": {
+     "starter": "Caleb Williams",
+     "regular": "Caleb Williams",
+     "backup": false,
+     "proposed_adjustment": 0.0,
+     "straight_starts": 8,
+     "starts_in_last_8": 8,
+     "in_our_line": false
+    },
+    "Detroit Lions": {
+     "starter": "Jared Goff",
+     "regular": "Jared Goff",
+     "backup": false,
+     "proposed_adjustment": 0.0,
+     "straight_starts": 8,
+     "starts_in_last_8": 8,
+     "in_our_line": false
+    }
+   },
+   "if_out": [
+    {
+     "player": "Darnell Wright",
+     "pos": "T",
+     "status": "questionable",
+     "pts": 0.29,
+     "basis": "typical market move for a missing starter at this position (a floor)",
+     "team": "CHI",
+     "line_if_out": 2.2
+    },
+    {
+     "player": "Jahmyr Gibbs",
+     "pos": "RB",
+     "status": "questionable",
+     "pts": 0.4,
+     "basis": "typical market move for a missing starter at this position (a floor)",
+     "team": "DET",
+     "line_if_out": 2.9
+    },
+    {
+     "player": "DJ Wonnum",
+     "pos": "DE",
+     "status": "questionable",
+     "pts": 0.32,
+     "basis": "typical market move for a missing starter at this position (a floor)",
+     "team": "DET",
+     "line_if_out": 2.8
+    }
+   ],
+   "pinnacle": {
+    "first": {
+     "spread_home": -5.5,
+     "total": 49.5,
+     "seen": "2026-12-23T10:17:52-05:00"
+    },
+    "now": {
+     "spread_home": -5.5,
+     "total": 49.5,
+     "as_of": "2027-01-01T10:18:21-05:00"
+    },
+    "spread_move": 0.0,
+    "gap_vs_pinnacle_now": -3.0,
+    "total_move": 0.0,
+    "changes": []
+   }
+  },
+  {
+   "gid": "2026_17_PHI_SF",
+   "home": "SF",
+   "away": "PHI",
+   "home_name": "San Francisco 49ers",
+   "away_name": "Philadelphia Eagles",
+   "weather": {
+    "temp": 57.0,
+    "wind": 5.753897240117712,
+    "gust": 14.960132824306053,
+    "wet": 0
+   },
+   "kick": "2027-01-03T16:25:00",
+   "ours": 14.3,
+   "market": 15.5,
+   "opened": 15.5,
+   "gap": -1.2,
+   "gap_flag": false,
+   "we_like": "Philadelphia Eagles",
+   "ours_text": "San Francisco 49ers −14.5",
+   "market_text": "San Francisco 49ers −15.5",
+   "unit": "pts",
+   "sources": {
+    "AlphaPoint model": 14.8
+   },
+   "injury_wire": {
+    "SF": [
+     "49ers running back Christian McCaffrey, tackle Trent Williams, linebacker Fred Warner and receivers Mike Evans and Deebo Samuel did not practice Wednesday; no game status yet."
+    ],
+    "PHI": [
+     "Eagles quarterback Tanner McKee starts at San Francisco; Jalen Hurts is out indefinitely and Joe Milton III (ankle) is on injured reserve.",
+     "Eagles tackle Jordan Mailata, receiver DeVonta Smith, tackle Jalen Carter and cornerback Quinyon Mitchell did not practice Wednesday; no game status yet."
+    ]
+   },
+   "history": {
+    "San Francisco 49ers": {
+     "n": 6,
+     "higher": 2,
+     "lower": 1,
+     "avg": 0.3,
+     "last": -0.1,
+     "swing": -1.2
+    },
+    "Philadelphia Eagles": {
+     "n": 6,
+     "higher": 0,
+     "lower": 3,
+     "avg": -1.0,
+     "last": 0.7,
+     "swing": 0.6
+    }
+   },
+   "market_trend": {
+    "San Francisco 49ers": {
+     "last3": -0.9,
+     "prev3": 0.2
+    },
+    "Philadelphia Eagles": {
+     "last3": 0.6,
+     "prev3": 1.4
+    }
+   },
+   "rest": {
+    "San Francisco 49ers": {
+     "days": 7
+    },
+    "Philadelphia Eagles": {
+     "days": 10
+    }
+   },
+   "recent_games": {
+    "San Francisco 49ers": {
+     "games": [
+      {
+       "week": 16,
+       "date": "2026-12-27",
+       "opponent": "KC",
+       "result": "L 9-20",
+       "qb": "Brock Purdy",
+       "rating_change": -1.0,
+       "where": "away",
+       "missing": [
+        "Deebo Samuel",
+        "Deommodore Lenoir",
+        "Dominick Puni",
+        "Malik Mustapha"
+       ]
+      },
+      {
+       "week": 15,
+       "date": "2026-12-17",
+       "opponent": "LAC",
+       "result": "W 31-21",
+       "qb": "Brock Purdy",
+       "rating_change": -0.5,
+       "where": "away",
+       "missing": [
+        "Deommodore Lenoir",
+        "Malik Mustapha"
+       ]
+      },
+      {
+       "week": 14,
+       "date": "2026-12-13",
+       "opponent": "LA",
+       "result": "W 27-12",
+       "qb": "Brock Purdy",
+       "rating_change": 0.7,
+       "where": "home",
+       "missing": [
+        "Colton McKivitz",
+        "Malik Mustapha"
+       ]
+      }
+     ],
+     "missing_now": {
+      "Deebo Samuel": {
+       "pos": "WR",
+       "status_now": "not on this week's injury report"
+      },
+      "Deommodore Lenoir": {
+       "pos": "DB",
+       "status_now": "not on this week's injury report"
+      },
+      "Dominick Puni": {
+       "pos": "OL",
+       "status_now": "not on this week's injury report"
+      },
+      "Malik Mustapha": {
+       "pos": "S",
+       "status_now": "not on this week's injury report"
+      },
+      "Colton McKivitz": {
+       "pos": "OL",
+       "status_now": "not on this week's injury report"
+      }
+     }
+    },
+    "Philadelphia Eagles": {
+     "games": [
+      {
+       "week": 16,
+       "date": "2026-12-24",
+       "opponent": "HOU",
+       "result": "L 13-17",
+       "qb": "Tanner McKee",
+       "rating_change": 0.2,
+       "where": "home",
+       "missing": [
+        "Darius Cooper",
+        "Jalyx Hunt",
+        "Riq Woolen"
+       ]
+      },
+      {
+       "week": 15,
+       "date": "2026-12-19",
+       "opponent": "SEA",
+       "result": "L 17-25",
+       "qb": "Joe Milton III",
+       "rating_change": -0.1,
+       "where": "home",
+       "missing": [
+        "Dallas Goedert",
+        "Darius Cooper",
+        "Jalyx Hunt",
+        "Riq Woolen"
+       ]
+      },
+      {
+       "week": 14,
+       "date": "2026-12-13",
+       "opponent": "IND",
+       "result": "L 0-27",
+       "qb": "Joe Milton III",
+       "rating_change": -1.7,
+       "where": "home",
+       "missing": [
+        "Dallas Goedert",
+        "Riq Woolen"
+       ]
+      }
+     ],
+     "missing_now": {
+      "Darius Cooper": {
+       "pos": "WR",
+       "status_now": "not on this week's injury report"
+      },
+      "Jalyx Hunt": {
+       "pos": "LB",
+       "status_now": "not on this week's injury report"
+      },
+      "Riq Woolen": {
+       "pos": "CB",
+       "status_now": "not on this week's injury report"
+      },
+      "Dallas Goedert": {
+       "pos": "TE",
+       "status_now": "not on this week's injury report"
+      }
+     }
+    }
+   },
+   "total": {
+    "ours": 46.0,
+    "market": 38.5,
+    "gap": 7.5,
+    "opened": 45.5,
+    "average": 45.3,
+    "teams": {
+     "Eagles": {
+      "scores_vs_average": -3.9,
+      "allows_vs_average": 1.3,
+      "pace": {
+       "season": 59.7,
+       "last3": 54.7,
+       "games": 15
+      },
+      "last_games": [
+       {
+        "opponent": "HOU",
+        "scored": 13,
+        "allowed": 17,
+        "total": 30
+       },
+       {
+        "opponent": "SEA",
+        "scored": 17,
+        "allowed": 25,
+        "total": 42
+       },
+       {
+        "opponent": "IND",
+        "scored": 0,
+        "allowed": 27,
+        "total": 27
+       }
+      ]
+     },
+     "49ers": {
+      "scores_vs_average": 4.1,
+      "allows_vs_average": -0.7,
+      "pace": {
+       "season": 61.1,
+       "last3": 62.3,
+       "games": 15
+      },
+      "last_games": [
+       {
+        "opponent": "KC",
+        "scored": 9,
+        "allowed": 20,
+        "total": 29
+       },
+       {
+        "opponent": "LAC",
+        "scored": 31,
+        "allowed": 21,
+        "total": 52
+       },
+       {
+        "opponent": "LA",
+        "scored": 27,
+        "allowed": 12,
+        "total": 39
+       }
+      ]
+     }
+    },
+    "roof": "outdoor",
+    "backup": [],
+    "gap_flag": true
+   },
+   "rating_change": {
+    "San Francisco 49ers": {
+     "from_date": "2026-12-26",
+     "from": 7.8,
+     "to_date": "2027-01-02",
+     "to": 6.8,
+     "change": -1.0
+    }
+   },
+   "injury_pts": {
+    "San Francisco 49ers": 0.4,
+    "Philadelphia Eagles": 4.6
+   },
+   "injured_counted": {
+    "San Francisco 49ers": [
+     "RB Christian McCaffrey"
+    ],
+    "Philadelphia Eagles": [
+     "QB Tanner McKee for Joe Milton III",
+     "T Jordan Mailata",
+     "S Marcus Epps",
+     "WR DeVonta Smith",
+     "DT Jalen Carter",
+     "CB Quinyon Mitchell",
+     "LB Jeremiah Trotter Jr."
+    ]
+   },
+   "gap_after_injuries": 3.0,
+   "qb": {
+    "San Francisco 49ers": {
+     "starter": "Brock Purdy",
+     "regular": "Brock Purdy",
+     "backup": false,
+     "proposed_adjustment": 0.0,
+     "straight_starts": 4,
+     "starts_in_last_8": 7,
+     "in_our_line": false
+    },
+    "Philadelphia Eagles": {
+     "starter": "Tanner McKee",
+     "regular": "Joe Milton III",
+     "backup": true,
+     "proposed_adjustment": -2.9,
+     "straight_starts": 1,
+     "starts_in_last_8": 2,
+     "in_our_line": false
+    }
+   },
+   "if_out": [
+    {
+     "player": "Ji'Ayir Brown",
+     "pos": "S",
+     "status": "questionable",
+     "pts": 0.3,
+     "basis": "typical market move for a missing starter at this position (a floor)",
+     "team": "SF",
+     "line_if_out": 14.0
+    },
+    {
+     "player": "Dre Greenlaw",
+     "pos": "LB",
+     "status": "questionable",
+     "pts": 0.2,
+     "basis": "typical market move for a missing starter at this position (a floor)",
+     "team": "SF",
+     "line_if_out": 14.1
+    },
+    {
+     "player": "Upton Stout",
+     "pos": "CB",
+     "status": "questionable",
+     "pts": 0.19,
+     "basis": "typical market move for a missing starter at this position (a floor)",
+     "team": "SF",
+     "line_if_out": 14.1
+    },
+    {
+     "player": "Darius Cooper",
+     "pos": "WR",
+     "status": "questionable",
+     "pts": 0.37,
+     "basis": "typical market move for a missing starter at this position (a floor)",
+     "team": "PHI",
+     "line_if_out": 14.6
+    }
+   ],
+   "pinnacle": {
+    "first": {
+     "spread_home": -17.5,
+     "total": 45.5,
+     "seen": "2026-12-23T10:17:52-05:00"
+    },
+    "now": {
+     "spread_home": -16.0,
+     "total": 39.5,
+     "as_of": "2027-01-01T10:18:21-05:00"
+    },
+    "spread_move": -1.5,
+    "toward_us": true,
+    "gap_vs_pinnacle_now": -1.7,
+    "total_move": -6.0,
+    "changes": [
+     {
+      "between": [
+       "2026-12-28T10:17:51-05:00",
+       "2026-12-28T19:18:06-05:00"
+      ],
+      "total": [
+       45.5,
+       42.5
+      ]
+     },
+     {
+      "between": [
+       "2026-12-28T19:18:06-05:00",
+       "2026-12-29T10:18:53-05:00"
+      ],
+      "total": [
+       42.5,
+       41.0
+      ]
+     },
+     {
+      "between": [
+       "2026-12-30T10:17:52-05:00",
+       "2027-01-01T10:18:21-05:00"
+      ],
+      "spread_home": [
+       -17.5,
+       -16.0
+      ],
+      "total": [
+       41.0,
+       39.5
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "gid": "2026_17_DEN_NE",
+   "home": "NE",
+   "away": "DEN",
+   "home_name": "New England Patriots",
+   "away_name": "Denver Broncos",
+   "weather": {
+    "temp": 30.0,
+    "wind": 8.055456136164798,
+    "gust": 14.960132824306053,
+    "wet": 0
+   },
+   "kick": "2027-01-03T20:20:00",
+   "ours": -1.4,
+   "market": -2.5,
+   "opened": -3.5,
+   "gap": 1.1,
+   "gap_flag": false,
+   "we_like": "New England Patriots",
+   "ours_text": "Denver Broncos −1.5",
+   "market_text": "Denver Broncos −2.5",
+   "unit": "pts",
+   "sources": {
+    "AlphaPoint model": -1.0
+   },
+   "injury_wire": {
+    "NE": [
+     "Patriots quarterback Drake Maye (fractured fibula) will not practice this week and is out; Tommy DeVito starts, with a possible Week 18 return."
+    ],
+    "DEN": []
+   },
+   "history": {
+    "New England Patriots": {
+     "n": 6,
+     "higher": 5,
+     "lower": 0,
+     "avg": 2.8,
+     "last": 4.1,
+     "swing": -3.0
+    },
+    "Denver Broncos": {
+     "n": 6,
+     "higher": 1,
+     "lower": 1,
+     "avg": -0.8,
+     "last": 1.0,
+     "swing": -2.1
+    }
+   },
+   "market_trend": {
+    "New England Patriots": {
+     "last3": -4.1,
+     "prev3": -1.5
+    },
+    "Denver Broncos": {
+     "last3": -0.7,
+     "prev3": 2.2
+    }
+   },
+   "rest": {
+    "New England Patriots": {
+     "days": 7
+    },
+    "Denver Broncos": {
+     "days": 9
+    }
+   },
+   "recent_games": {
+    "New England Patriots": {
+     "games": [
+      {
+       "week": 16,
+       "date": "2026-12-27",
+       "opponent": "NYJ",
+       "result": "L 0-34",
+       "qb": "Tommy DeVito",
+       "rating_change": -1.8,
+       "where": "away"
+      },
+      {
+       "week": 15,
+       "date": "2026-12-21",
+       "opponent": "KC",
+       "result": "W 23-20",
+       "qb": "Tommy DeVito",
+       "rating_change": 0.4,
+       "where": "away"
+      },
+      {
+       "week": 14,
+       "date": "2026-12-10",
+       "opponent": "MIN",
+       "result": "L 9-10",
+       "qb": "Tommy DeVito",
+       "rating_change": -0.1,
+       "where": "home"
+      }
+     ]
+    },
+    "Denver Broncos": {
+     "games": [
+      {
+       "week": 16,
+       "date": "2026-12-25",
+       "opponent": "BUF",
+       "result": "L 20-24",
+       "qb": "Bo Nix",
+       "rating_change": 0.0,
+       "where": "home",
+       "missing": [
+        "Alex Singleton",
+        "Jonathon Cooper"
+       ]
+      },
+      {
+       "week": 15,
+       "date": "2026-12-20",
+       "opponent": "LV",
+       "result": "W 31-30",
+       "qb": "Bo Nix",
+       "rating_change": -0.1,
+       "where": "away",
+       "missing": [
+        "Jonathon Cooper"
+       ]
+      },
+      {
+       "week": 14,
+       "date": "2026-12-13",
+       "opponent": "NYJ",
+       "result": "W 24-22",
+       "qb": "Bo Nix",
+       "rating_change": -0.3,
+       "where": "away",
+       "missing": [
+        "Taylor Rapp"
+       ]
+      }
+     ],
+     "missing_now": {
+      "Alex Singleton": {
+       "pos": "LB",
+       "status_now": "not on this week's injury report"
+      },
+      "Jonathon Cooper": {
+       "pos": "LB",
+       "status_now": "not on this week's injury report"
+      },
+      "Taylor Rapp": {
+       "pos": "S",
+       "status_now": "not on this week's injury report"
+      }
+     }
+    }
+   },
+   "total": {
+    "ours": 44.5,
+    "market": 38.5,
+    "gap": 6.0,
+    "opened": 38.5,
+    "average": 45.3,
+    "teams": {
+     "Broncos": {
+      "scores_vs_average": 1.1,
+      "allows_vs_average": -1.1,
+      "pace": {
+       "season": 64.3,
+       "last3": 64.3,
+       "games": 15
+      },
+      "last_games": [
+       {
+        "opponent": "BUF",
+        "scored": 20,
+        "allowed": 24,
+        "total": 44
+       },
+       {
+        "opponent": "LV",
+        "scored": 31,
+        "allowed": 30,
+        "total": 61
+       },
+       {
+        "opponent": "NYJ",
+        "scored": 24,
+        "allowed": 22,
+        "total": 46
+       }
+      ]
+     },
+     "Patriots": {
+      "scores_vs_average": -0.5,
+      "allows_vs_average": -0.1,
+      "pace": {
+       "season": 61.1,
+       "last3": 57.0,
+       "games": 15
+      },
+      "last_games": [
+       {
+        "opponent": "NYJ",
+        "scored": 0,
+        "allowed": 34,
+        "total": 34
+       },
+       {
+        "opponent": "KC",
+        "scored": 23,
+        "allowed": 20,
+        "total": 43
+       },
+       {
+        "opponent": "MIN",
+        "scored": 9,
+        "allowed": 10,
+        "total": 19
+       }
+      ]
+     }
+    },
+    "roof": "outdoor",
+    "backup": [],
+    "gap_flag": true
+   },
+   "rating_change": {
+    "New England Patriots": {
+     "from_date": "2026-12-26",
+     "from": 2.0,
+     "to_date": "2027-01-02",
+     "to": 0.2,
+     "change": -1.8
+    }
+   },
+   "qb": {
+    "New England Patriots": {
+     "starter": "Tommy DeVito",
+     "regular": "Tommy DeVito",
+     "backup": false,
+     "proposed_adjustment": 0.0,
+     "straight_starts": 5,
+     "starts_in_last_8": 5,
+     "in_our_line": false
+    },
+    "Denver Broncos": {
+     "starter": "Bo Nix",
+     "regular": "Bo Nix",
+     "backup": false,
+     "proposed_adjustment": 0.0,
+     "straight_starts": 8,
+     "starts_in_last_8": 8,
+     "in_our_line": false
+    }
+   },
+   "if_out": [
+    {
+     "player": "Tommy DeVito",
+     "pos": "QB",
+     "status": "questionable",
+     "pts": 2.5,
+     "basis": "our proposed backup-QB adjustment",
+     "team": "NE",
+     "line_if_out": -3.9
+    },
+    {
+     "player": "Rhamondre Stevenson",
+     "pos": "RB",
+     "status": "questionable",
+     "pts": 0.4,
+     "basis": "typical market move for a missing starter at this position (a floor)",
+     "team": "NE",
+     "line_if_out": -1.8
+    },
+    {
+     "player": "Christian Elliss",
+     "pos": "LB",
+     "status": "questionable",
+     "pts": 0.2,
+     "basis": "typical market move for a missing starter at this position (a floor)",
+     "team": "NE",
+     "line_if_out": -1.6
+    }
+   ],
+   "pinnacle": {
+    "first": {
+     "spread_home": 3.5,
+     "total": 38.5,
+     "seen": "2026-12-23T10:17:52-05:00"
+    },
+    "now": {
+     "spread_home": 2.5,
+     "total": 38.5,
+     "as_of": "2027-01-01T10:18:21-05:00"
+    },
+    "spread_move": 1.0,
+    "toward_us": true,
+    "gap_vs_pinnacle_now": 1.1,
+    "total_move": 0.0,
+    "changes": [
+     {
+      "between": [
+       "2026-12-28T10:17:51-05:00",
+       "2026-12-28T19:18:06-05:00"
+      ],
+      "spread_home": [
+       3.5,
+       3.0
+      ]
+     },
+     {
+      "between": [
+       "2026-12-29T10:18:53-05:00",
+       "2026-12-30T10:17:52-05:00"
+      ],
+      "spread_home": [
+       3.0,
+       2.5
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "gid": "2026_17_HOU_GB",
+   "home": "GB",
+   "away": "HOU",
+   "home_name": "Green Bay Packers",
+   "away_name": "Houston Texans",
+   "weather": {
+    "temp": 44.0,
+    "wind": 10.357015032211882,
+    "gust": 24.166368408494392,
+    "wet": 4
+   },
+   "kick": "2027-01-04T20:15:00",
+   "ours": 2.7,
+   "market": 3.5,
+   "opened": 4.5,
+   "gap": -0.8,
+   "gap_flag": false,
+   "we_like": "Houston Texans",
+   "ours_text": "Green Bay Packers −2.5",
+   "market_text": "Green Bay Packers −3.5",
+   "unit": "pts",
+   "sources": {
+    "AlphaPoint model": 2.9
+   },
+   "injury_wire": {
+    "GB": [],
+    "HOU": []
+   },
+   "history": {
+    "Green Bay Packers": {
+     "n": 6,
+     "higher": 1,
+     "lower": 5,
+     "avg": -1.9,
+     "last": -1.1,
+     "swing": 0.3
+    },
+    "Houston Texans": {
+     "n": 6,
+     "higher": 1,
+     "lower": 3,
+     "avg": -1.7,
+     "last": -0.7,
+     "swing": 1.5
+    }
+   },
+   "market_trend": {
+    "Green Bay Packers": {
+     "last3": 2.0,
+     "prev3": 1.8
+    },
+    "Houston Texans": {
+     "last3": 2.5,
+     "prev3": 0.9
+    }
+   },
+   "rest": {
+    "Green Bay Packers": {
+     "days": 10
+    },
+    "Houston Texans": {
+     "days": 11
+    }
+   },
+   "recent_games": {
+    "Green Bay Packers": {
+     "games": [
+      {
+       "week": 16,
+       "date": "2026-12-25",
+       "opponent": "CHI",
+       "result": "L 19-21",
+       "qb": "Jordan Love",
+       "rating_change": 0.0,
+       "where": "away",
+       "missing": [
+        "Brandon Cisse",
+        "Travis Glover",
+        "Tucker Kraft"
+       ]
+      },
+      {
+       "week": 15,
+       "date": "2026-12-20",
+       "opponent": "MIA",
+       "result": "W 28-7",
+       "qb": "Jordan Love",
+       "rating_change": 1.1,
+       "where": "home",
+       "missing": [
+        "Brandon Cisse",
+        "Tucker Kraft"
+       ]
+      },
+      {
+       "week": 14,
+       "date": "2026-12-13",
+       "opponent": "BUF",
+       "result": "L 37-40",
+       "qb": "Jordan Love",
+       "rating_change": 0.2,
+       "where": "home"
+      }
+     ],
+     "missing_now": {
+      "Brandon Cisse": {
+       "pos": "CB",
+       "status_now": "not on this week's injury report"
+      },
+      "Travis Glover": {
+       "pos": "G",
+       "status_now": "not on this week's injury report"
+      },
+      "Tucker Kraft": {
+       "pos": "TE",
+       "status_now": "not on this week's injury report"
+      }
+     }
+    },
+    "Houston Texans": {
+     "games": [
+      {
+       "week": 16,
+       "date": "2026-12-24",
+       "opponent": "PHI",
+       "result": "W 17-13",
+       "qb": "C.J. Stroud",
+       "rating_change": -0.2,
+       "where": "away",
+       "missing": [
+        "Ed Ingram",
+        "Henry To'oTo'o",
+        "Tommy Togiai"
+       ]
+      },
+      {
+       "week": 15,
+       "date": "2026-12-20",
+       "opponent": "JAX",
+       "result": "L 10-16",
+       "qb": "C.J. Stroud",
+       "rating_change": -0.3,
+       "where": "home",
+       "missing": [
+        "Ed Ingram",
+        "Jake Hansen"
+       ]
+      },
+      {
+       "week": 14,
+       "date": "2026-12-13",
+       "opponent": "WAS",
+       "result": "L 19-22",
+       "qb": "C.J. Stroud",
+       "rating_change": -0.3,
+       "where": "away",
+       "missing": [
+        "Aireontae Ersery",
+        "Jake Hansen",
+        "Trent Brown"
+       ]
+      }
+     ],
+     "missing_now": {
+      "Ed Ingram": {
+       "pos": "G",
+       "status_now": "not on this week's injury report"
+      },
+      "Henry To'oTo'o": {
+       "pos": "LB",
+       "status_now": "not on this week's injury report"
+      },
+      "Tommy Togiai": {
+       "pos": "DT",
+       "status_now": "not on this week's injury report"
+      },
+      "Jake Hansen": {
+       "pos": "LB",
+       "status_now": "not on this week's injury report"
+      },
+      "Aireontae Ersery": {
+       "pos": "T",
+       "status_now": "not on this week's injury report"
+      },
+      "Trent Brown": {
+       "pos": "T",
+       "status_now": "not on this week's injury report"
+      }
+     }
+    }
+   },
+   "total": {
+    "ours": 43.5,
+    "market": 41.5,
+    "gap": 2.0,
+    "opened": 45.5,
+    "average": 45.3,
+    "teams": {
+     "Texans": {
+      "scores_vs_average": 0.0,
+      "allows_vs_average": -2.1,
+      "pace": {
+       "season": 66.9,
+       "last3": 70.3,
+       "games": 15
+      },
+      "last_games": [
+       {
+        "opponent": "PHI",
+        "scored": 17,
+        "allowed": 13,
+        "total": 30
+       },
+       {
+        "opponent": "JAX",
+        "scored": 10,
+        "allowed": 16,
+        "total": 26
+       },
+       {
+        "opponent": "WAS",
+        "scored": 19,
+        "allowed": 22,
+        "total": 41
+       }
+      ]
+     },
+     "Packers": {
+      "scores_vs_average": 0.9,
+      "allows_vs_average": -0.4,
+      "pace": {
+       "season": 62.6,
+       "last3": 64.3,
+       "games": 15
+      },
+      "last_games": [
+       {
+        "opponent": "CHI",
+        "scored": 19,
+        "allowed": 21,
+        "total": 40
+       },
+       {
+        "opponent": "MIA",
+        "scored": 28,
+        "allowed": 7,
+        "total": 35
+       },
+       {
+        "opponent": "BUF",
+        "scored": 37,
+        "allowed": 40,
+        "total": 77
+       }
+      ]
+     }
+    },
+    "roof": "outdoor",
+    "backup": [],
+    "gap_flag": false
+   },
+   "qb": {
+    "Green Bay Packers": {
+     "starter": "Jordan Love",
+     "regular": "Jordan Love",
+     "backup": false,
+     "proposed_adjustment": 0.0,
+     "straight_starts": 8,
+     "starts_in_last_8": 8,
+     "in_our_line": false
+    },
+    "Houston Texans": {
+     "starter": "C.J. Stroud",
+     "regular": "C.J. Stroud",
+     "backup": false,
+     "proposed_adjustment": 0.0,
+     "straight_starts": 8,
+     "starts_in_last_8": 8,
+     "in_our_line": false
+    }
+   },
+   "pinnacle": {
+    "first": {
+     "spread_home": -4.5,
+     "total": 45.0,
+     "seen": "2026-12-23T10:17:52-05:00"
+    },
+    "now": {
+     "spread_home": -3.5,
+     "total": 41.5,
+     "as_of": "2027-01-01T10:18:21-05:00"
+    },
+    "spread_move": -1.0,
+    "toward_us": true,
+    "gap_vs_pinnacle_now": -0.8,
+    "total_move": -3.5,
+    "changes": [
+     {
+      "between": [
+       "2026-12-28T10:17:51-05:00",
+       "2026-12-28T19:18:06-05:00"
+      ],
+      "spread_home": [
+       -4.5,
+       -3.5
+      ],
+      "total": [
+       45.0,
+       44.0
+      ]
+     },
+     {
+      "between": [
+       "2026-12-28T19:18:06-05:00",
+       "2026-12-29T10:18:53-05:00"
+      ],
+      "total": [
+       44.0,
+       43.0
+      ]
+     },
+     {
+      "between": [
+       "2026-12-29T10:18:53-05:00",
+       "2026-12-30T10:17:52-05:00"
+      ],
+      "total": [
+       43.0,
+       41.5
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

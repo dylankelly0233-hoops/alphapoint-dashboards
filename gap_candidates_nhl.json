@@ -1,0 +1,1020 @@
+{
+ "sport": "nhl",
+ "generated": "2027-01-02T12:18:25+00:00",
+ "audit": [],
+ "gap_min": 0.3,
+ "swing_min": 0.6,
+ "watch_teams": [
+  "BOS",
+  "BUF",
+  "CAR",
+  "CBJ",
+  "CGY",
+  "CHI",
+  "COL",
+  "DAL",
+  "DET",
+  "EDM",
+  "FLA",
+  "LA",
+  "MIN",
+  "MTL",
+  "NJ",
+  "NSH",
+  "NYI",
+  "OTT",
+  "SEA",
+  "SJ",
+  "STL",
+  "TB",
+  "TOR",
+  "UTAH",
+  "VAN",
+  "VGK",
+  "WPG",
+  "WSH"
+ ],
+ "swings_to_explain": [],
+ "games": [
+  {
+   "gid": "20270102_MTL_FLA",
+   "home": "FLA",
+   "away": "MTL",
+   "home_name": "Panthers",
+   "away_name": "Canadiens",
+   "weather": null,
+   "kick": "2027-01-02T13:10:00-05:00",
+   "ours": 0.46,
+   "market": 0.262,
+   "opened": 0.264,
+   "gap": 0.19,
+   "gap_flag": false,
+   "ours_text": "Panthers 57% (−135)",
+   "market_text": "Panthers 54% (−119) (DraftKings)",
+   "unit": "goals",
+   "sources": {},
+   "injury_wire": {
+    "FLA": [],
+    "MTL": []
+   },
+   "history": {
+    "Panthers": {
+     "n": 6,
+     "higher": 1,
+     "lower": 3,
+     "avg": -0.1,
+     "last": -0.28
+    },
+    "Canadiens": {
+     "n": 6,
+     "higher": 4,
+     "lower": 2,
+     "avg": 0.09,
+     "last": -0.2
+    }
+   },
+   "what_changed": {
+    "Panthers": {
+     "market_lately": 0.13,
+     "played_yesterday": true,
+     "goalies": [
+      {
+       "name": "Jacob Markstrom",
+       "games": 24,
+       "goals_vs_usual": 0.02
+      },
+      {
+       "name": "Akira Schmid",
+       "games": 14,
+       "goals_vs_usual": -0.03
+      }
+     ]
+    },
+    "Canadiens": {
+     "market_lately": -0.13,
+     "goalies": [
+      {
+       "name": "Jacob Fowler",
+       "games": 23,
+       "goals_vs_usual": 0.13
+      },
+      {
+       "name": "Jakub Dobes",
+       "games": 16,
+       "goals_vs_usual": -0.18
+      }
+     ]
+    }
+   }
+  },
+  {
+   "gid": "20270102_EDM_DET",
+   "home": "DET",
+   "away": "EDM",
+   "home_name": "Red Wings",
+   "away_name": "Oilers",
+   "weather": null,
+   "kick": "2027-01-02T15:30:00-05:00",
+   "ours": -0.29,
+   "market": -0.371,
+   "opened": -0.393,
+   "gap": 0.08,
+   "gap_flag": false,
+   "ours_text": "Oilers 55% (−121)",
+   "market_text": "Oilers 56% (−127)",
+   "unit": "goals",
+   "sources": {},
+   "injury_wire": {
+    "DET": [],
+    "EDM": []
+   },
+   "history": {
+    "Red Wings": {
+     "n": 6,
+     "higher": 2,
+     "lower": 3,
+     "avg": -0.06,
+     "last": 0.16
+    },
+    "Oilers": {
+     "n": 6,
+     "higher": 3,
+     "lower": 2,
+     "avg": 0.02,
+     "last": -0.15
+    }
+   },
+   "what_changed": {
+    "Red Wings": {
+     "market_lately": -0.12,
+     "goalies": [
+      {
+       "name": "Daniil Tarasov",
+       "games": 16,
+       "goals_vs_usual": -0.08
+      },
+      {
+       "name": "Michal Postava",
+       "games": 8,
+       "goals_vs_usual": 0.16
+      }
+     ]
+    },
+    "Oilers": {
+     "goalies": [
+      {
+       "name": "Devon Levi",
+       "games": 23,
+       "goals_vs_usual": 0.1
+      },
+      {
+       "name": "Tristan Jarry",
+       "games": 14,
+       "goals_vs_usual": -0.14
+      }
+     ]
+    }
+   }
+  },
+  {
+   "gid": "20270102_BOS_CBJ",
+   "home": "CBJ",
+   "away": "BOS",
+   "home_name": "Blue Jackets",
+   "away_name": "Bruins",
+   "weather": null,
+   "kick": "2027-01-02T19:10:00-05:00",
+   "ours": 0.18,
+   "market": 0.39,
+   "opened": 0.387,
+   "gap": -0.21,
+   "gap_flag": false,
+   "ours_text": "Blue Jackets 53% (−113)",
+   "market_text": "Blue Jackets 56% (−129) (DraftKings)",
+   "unit": "goals",
+   "sources": {},
+   "injury_wire": {
+    "CBJ": [],
+    "BOS": []
+   },
+   "history": {
+    "Blue Jackets": {
+     "n": 6,
+     "higher": 2,
+     "lower": 3,
+     "avg": -0.04,
+     "last": -0.34
+    },
+    "Bruins": {
+     "n": 6,
+     "higher": 3,
+     "lower": 1,
+     "avg": 0.02,
+     "last": 0.22
+    }
+   },
+   "what_changed": {
+    "Blue Jackets": {
+     "goalies": [
+      {
+       "name": "Cam Talbot",
+       "games": 20,
+       "goals_vs_usual": -0.05
+      },
+      {
+       "name": "Jet Greaves",
+       "games": 20,
+       "goals_vs_usual": 0.05
+      }
+     ]
+    },
+    "Bruins": {
+     "market_lately": -0.12,
+     "played_yesterday": true,
+     "goalies": [
+      {
+       "name": "Jeremy Swayman",
+       "games": 27,
+       "goals_vs_usual": -0.06
+      },
+      {
+       "name": "Michael DiPietro",
+       "games": 13,
+       "goals_vs_usual": 0.13
+      }
+     ]
+    }
+   }
+  },
+  {
+   "gid": "20270102_BUF_TB",
+   "home": "TB",
+   "away": "BUF",
+   "home_name": "Lightning",
+   "away_name": "Sabres",
+   "weather": null,
+   "kick": "2027-01-02T19:10:00-05:00",
+   "ours": 0.39,
+   "market": 0.147,
+   "opened": 0.264,
+   "gap": 0.24,
+   "gap_flag": false,
+   "ours_text": "Lightning 56% (−129)",
+   "market_text": "Lightning 52% (−110)",
+   "unit": "goals",
+   "sources": {},
+   "injury_wire": {
+    "TB": [],
+    "BUF": []
+   },
+   "history": {
+    "Lightning": {
+     "n": 6,
+     "higher": 3,
+     "lower": 2,
+     "avg": -0.05,
+     "last": 0.2
+    },
+    "Sabres": {
+     "n": 6,
+     "higher": 3,
+     "lower": 1,
+     "avg": 0.03,
+     "last": 0.2
+    }
+   },
+   "what_changed": {
+    "Lightning": {
+     "goalies": [
+      {
+       "name": "Andrei Vasilevskiy",
+       "games": 27,
+       "goals_vs_usual": 0.04
+      },
+      {
+       "name": "Dennis Hildeby",
+       "games": 11,
+       "goals_vs_usual": -0.07
+      }
+     ]
+    },
+    "Sabres": {
+     "market_lately": -0.15,
+     "goalies": [
+      {
+       "name": "Ukko-Pekka Luukkonen",
+       "games": 21,
+       "goals_vs_usual": 0.03
+      },
+      {
+       "name": "Colten Ellis",
+       "games": 15,
+       "goals_vs_usual": -0.06
+      }
+     ]
+    }
+   }
+  },
+  {
+   "gid": "20270102_CGY_WPG",
+   "home": "WPG",
+   "away": "CGY",
+   "home_name": "Jets",
+   "away_name": "Flames",
+   "weather": null,
+   "kick": "2027-01-02T19:10:00-05:00",
+   "ours": 0.62,
+   "market": 0.6,
+   "opened": 0.643,
+   "gap": 0.02,
+   "gap_flag": false,
+   "ours_text": "Jets 60% (−150)",
+   "market_text": "Jets 60% (−148)",
+   "unit": "goals",
+   "sources": {},
+   "injury_wire": {
+    "WPG": [],
+    "CGY": []
+   },
+   "history": {
+    "Jets": {
+     "n": 6,
+     "higher": 4,
+     "lower": 0,
+     "avg": 0.13,
+     "last": -0.14
+    },
+    "Flames": {
+     "n": 6,
+     "higher": 0,
+     "lower": 1,
+     "avg": -0.03,
+     "last": 0.14
+    }
+   },
+   "what_changed": {
+    "Jets": {
+     "goalies": [
+      {
+       "name": "Stuart Skinner",
+       "games": 27,
+       "goals_vs_usual": 0.0
+      },
+      {
+       "name": "Nico Daws",
+       "games": 16,
+       "goals_vs_usual": -0.0
+      }
+     ]
+    },
+    "Flames": {
+     "goalies": [
+      {
+       "name": "Dustin Wolf",
+       "games": 24,
+       "goals_vs_usual": -0.08
+      },
+      {
+       "name": "Devin Cooley",
+       "games": 17,
+       "goals_vs_usual": 0.12
+      }
+     ]
+    }
+   }
+  },
+  {
+   "gid": "20270102_NSH_CAR",
+   "home": "CAR",
+   "away": "NSH",
+   "home_name": "Hurricanes",
+   "away_name": "Predators",
+   "weather": null,
+   "kick": "2027-01-02T19:10:00-05:00",
+   "ours": 1.36,
+   "market": 1.505,
+   "opened": 1.422,
+   "gap": -0.14,
+   "gap_flag": false,
+   "ours_text": "Hurricanes 71% (−249)",
+   "market_text": "Hurricanes 73% (−275) (DraftKings)",
+   "unit": "goals",
+   "sources": {},
+   "injury_wire": {
+    "CAR": [],
+    "NSH": []
+   },
+   "history": {
+    "Hurricanes": {
+     "n": 6,
+     "higher": 3,
+     "lower": 2,
+     "avg": 0.13,
+     "last": -0.16
+    },
+    "Predators": {
+     "n": 6,
+     "higher": 1,
+     "lower": 3,
+     "avg": -0.04,
+     "last": 0.28
+    }
+   },
+   "what_changed": {
+    "Hurricanes": {
+     "market_lately": -0.11,
+     "goalies": [
+      {
+       "name": "Pyotr Kochetkov",
+       "games": 22,
+       "goals_vs_usual": 0.0
+      },
+      {
+       "name": "Brandon Bussi",
+       "games": 15,
+       "goals_vs_usual": -0.0
+      }
+     ]
+    },
+    "Predators": {
+     "played_yesterday": true,
+     "goalies": [
+      {
+       "name": "Juuse Saros",
+       "games": 29,
+       "goals_vs_usual": 0.01
+      },
+      {
+       "name": "Justus Annunen",
+       "games": 11,
+       "goals_vs_usual": -0.03
+      }
+     ]
+    }
+   }
+  },
+  {
+   "gid": "20270102_STL_MIN",
+   "home": "MIN",
+   "away": "STL",
+   "home_name": "Wild",
+   "away_name": "Blues",
+   "weather": null,
+   "kick": "2027-01-02T19:10:00-05:00",
+   "ours": 0.88,
+   "market": 0.576,
+   "opened": 0.511,
+   "gap": 0.3,
+   "gap_flag": false,
+   "ours_text": "Wild 64% (−178)",
+   "market_text": "Wild 59% (−146) (DraftKings)",
+   "unit": "goals",
+   "sources": {},
+   "injury_wire": {
+    "MIN": [],
+    "STL": []
+   },
+   "history": {
+    "Wild": {
+     "n": 6,
+     "higher": 0,
+     "lower": 5,
+     "avg": -0.27,
+     "last": -0.71
+    },
+    "Blues": {
+     "n": 6,
+     "higher": 3,
+     "lower": 0,
+     "avg": 0.21,
+     "last": -0.02
+    }
+   },
+   "what_changed": {
+    "Wild": {
+     "market_lately": 0.21,
+     "played_yesterday": true,
+     "goalies": [
+      {
+       "name": "Jesper Wallstedt",
+       "games": 33,
+       "goals_vs_usual": 0.0
+      }
+     ]
+    },
+    "Blues": {
+     "goalies": [
+      {
+       "name": "Joel Hofer",
+       "games": 28,
+       "goals_vs_usual": 0.0
+      }
+     ]
+    }
+   }
+  },
+  {
+   "gid": "20270102_OTT_WSH",
+   "home": "WSH",
+   "away": "OTT",
+   "home_name": "Capitals",
+   "away_name": "Senators",
+   "weather": null,
+   "kick": "2027-01-02T19:10:00-05:00",
+   "ours": 0.13,
+   "market": 0.27,
+   "opened": 0.313,
+   "gap": -0.14,
+   "gap_flag": false,
+   "ours_text": "Capitals 52% (−109)",
+   "market_text": "Capitals 54% (−119)",
+   "unit": "goals",
+   "sources": {},
+   "injury_wire": {
+    "WSH": [],
+    "OTT": []
+   },
+   "history": {
+    "Capitals": {
+     "n": 6,
+     "higher": 1,
+     "lower": 2,
+     "avg": -0.1,
+     "last": 0.34
+    },
+    "Senators": {
+     "n": 6,
+     "higher": 1,
+     "lower": 3,
+     "avg": -0.07,
+     "last": 0.03
+    }
+   },
+   "what_changed": {
+    "Capitals": {
+     "goalies": [
+      {
+       "name": "Logan Thompson",
+       "games": 28,
+       "goals_vs_usual": 0.04
+      },
+      {
+       "name": "Clay Stevenson",
+       "games": 6,
+       "goals_vs_usual": -0.17
+      }
+     ]
+    },
+    "Senators": {
+     "market_lately": 0.14,
+     "goalies": [
+      {
+       "name": "Linus Ullmark",
+       "games": 23,
+       "goals_vs_usual": -0.0
+      }
+     ]
+    }
+   }
+  },
+  {
+   "gid": "20270102_TOR_SJ",
+   "home": "SJ",
+   "away": "TOR",
+   "home_name": "Sharks",
+   "away_name": "Maple Leafs",
+   "weather": null,
+   "kick": "2027-01-02T19:10:00-05:00",
+   "ours": 0.11,
+   "market": -0.39,
+   "opened": -0.264,
+   "gap": 0.5,
+   "gap_flag": true,
+   "ours_text": "Sharks 52% (−108)",
+   "market_text": "Maple Leafs 56% (−129) (DraftKings)",
+   "unit": "goals",
+   "sources": {},
+   "injury_wire": {
+    "SJ": [],
+    "TOR": []
+   },
+   "history": {
+    "Sharks": {
+     "n": 6,
+     "higher": 1,
+     "lower": 3,
+     "avg": -0.05,
+     "last": -0.2
+    },
+    "Maple Leafs": {
+     "n": 6,
+     "higher": 1,
+     "lower": 2,
+     "avg": -0.06,
+     "last": 0.1
+    }
+   },
+   "what_changed": {
+    "Sharks": {
+     "recent_games": [
+      {
+       "date": "2026-12-28",
+       "opponent": "Jets",
+       "where": "away",
+       "result": "W 5-0"
+      },
+      {
+       "date": "2026-12-26",
+       "opponent": "Golden Knights",
+       "where": "home",
+       "result": "W 4-3 (SO)"
+      },
+      {
+       "date": "2026-12-22",
+       "opponent": "Kraken",
+       "where": "away",
+       "result": "W 5-2"
+      }
+     ],
+     "played_yesterday": true,
+     "goalies": [
+      {
+       "name": "Yaroslav Askarov",
+       "games": 27,
+       "goals_vs_usual": -0.02
+      },
+      {
+       "name": "Alex Nedeljkovic",
+       "games": 17,
+       "goals_vs_usual": 0.03
+      }
+     ]
+    },
+    "Maple Leafs": {
+     "market_lately": 0.18,
+     "recent_games": [
+      {
+       "date": "2026-12-26",
+       "opponent": "Canadiens",
+       "where": "away",
+       "result": "L 2-3 (OT)"
+      },
+      {
+       "date": "2026-12-22",
+       "opponent": "Red Wings",
+       "where": "away",
+       "result": "L 3-6"
+      },
+      {
+       "date": "2026-12-21",
+       "opponent": "Capitals",
+       "where": "home",
+       "result": "L 0-3"
+      }
+     ],
+     "goalies": [
+      {
+       "name": "Anthony Stolarz",
+       "games": 20,
+       "goals_vs_usual": -0.0
+      }
+     ]
+    }
+   }
+  },
+  {
+   "gid": "20270102_CHI_DAL",
+   "home": "DAL",
+   "away": "CHI",
+   "home_name": "Stars",
+   "away_name": "Blackhawks",
+   "weather": null,
+   "kick": "2027-01-02T20:10:00-05:00",
+   "ours": 1.33,
+   "market": 1.449,
+   "opened": 1.451,
+   "gap": -0.12,
+   "gap_flag": false,
+   "ours_text": "Stars 71% (−244)",
+   "market_text": "Stars 73% (−265) (DraftKings)",
+   "unit": "goals",
+   "sources": {},
+   "injury_wire": {
+    "DAL": [],
+    "CHI": []
+   },
+   "history": {
+    "Stars": {
+     "n": 6,
+     "higher": 2,
+     "lower": 2,
+     "avg": -0.0,
+     "last": 0.17
+    },
+    "Blackhawks": {
+     "n": 6,
+     "higher": 1,
+     "lower": 3,
+     "avg": -0.12,
+     "last": -0.22
+    }
+   },
+   "what_changed": {
+    "Stars": {
+     "goalies": [
+      {
+       "name": "Jake Oettinger",
+       "games": 28,
+       "goals_vs_usual": 0.07
+      },
+      {
+       "name": "Casey DeSmith",
+       "games": 10,
+       "goals_vs_usual": -0.18
+      }
+     ]
+    },
+    "Blackhawks": {
+     "market_lately": 0.13,
+     "played_yesterday": true,
+     "goalies": [
+      {
+       "name": "Spencer Knight",
+       "games": 26,
+       "goals_vs_usual": -0.01
+      },
+      {
+       "name": "Drew Commesso",
+       "games": 8,
+       "goals_vs_usual": 0.03
+      }
+     ]
+    }
+   }
+  },
+  {
+   "gid": "20270102_NJ_LA",
+   "home": "LA",
+   "away": "NJ",
+   "home_name": "Kings",
+   "away_name": "Devils",
+   "weather": null,
+   "kick": "2027-01-02T21:10:00-05:00",
+   "ours": -0.2,
+   "market": 0.066,
+   "opened": 0.067,
+   "gap": -0.26,
+   "gap_flag": false,
+   "ours_text": "Devils 53% (−114)",
+   "market_text": "Kings 51% (−104) (DraftKings)",
+   "unit": "goals",
+   "sources": {},
+   "injury_wire": {
+    "LA": [],
+    "NJ": []
+   },
+   "history": {
+    "Kings": {
+     "n": 6,
+     "higher": 3,
+     "lower": 2,
+     "avg": 0.05,
+     "last": -0.1
+    },
+    "Devils": {
+     "n": 6,
+     "higher": 3,
+     "lower": 1,
+     "avg": 0.12,
+     "last": -0.02
+    }
+   },
+   "what_changed": {
+    "Kings": {
+     "goalies": [
+      {
+       "name": "Darcy Kuemper",
+       "games": 21,
+       "goals_vs_usual": -0.14
+      },
+      {
+       "name": "Anton Forsberg",
+       "games": 16,
+       "goals_vs_usual": 0.18
+      }
+     ]
+    },
+    "Devils": {
+     "played_yesterday": true,
+     "goalies": [
+      {
+       "name": "Connor Hellebuyck",
+       "games": 22,
+       "goals_vs_usual": 0.09
+      },
+      {
+       "name": "Jake Allen",
+       "games": 14,
+       "goals_vs_usual": -0.14
+      }
+     ]
+    }
+   }
+  },
+  {
+   "gid": "20270102_COL_VGK",
+   "home": "VGK",
+   "away": "COL",
+   "home_name": "Golden Knights",
+   "away_name": "Avalanche",
+   "weather": null,
+   "kick": "2027-01-02T22:10:00-05:00",
+   "ours": -0.12,
+   "market": -0.336,
+   "opened": -0.319,
+   "gap": 0.22,
+   "gap_flag": false,
+   "ours_text": "Avalanche 52% (−108)",
+   "market_text": "Avalanche 55% (−125)",
+   "unit": "goals",
+   "sources": {},
+   "injury_wire": {
+    "VGK": [],
+    "COL": []
+   },
+   "history": {
+    "Golden Knights": {
+     "n": 6,
+     "higher": 3,
+     "lower": 1,
+     "avg": 0.1,
+     "last": 0.02
+    },
+    "Avalanche": {
+     "n": 6,
+     "higher": 0,
+     "lower": 4,
+     "avg": -0.3,
+     "last": -0.01
+    }
+   },
+   "what_changed": {
+    "Golden Knights": {
+     "goalies": [
+      {
+       "name": "Adin Hill",
+       "games": 20,
+       "goals_vs_usual": 0.08
+      },
+      {
+       "name": "Carter Hart",
+       "games": 20,
+       "goals_vs_usual": -0.08
+      }
+     ]
+    },
+    "Avalanche": {
+     "goalies": [
+      {
+       "name": "Mackenzie Blackwood",
+       "games": 20,
+       "goals_vs_usual": 0.05
+      },
+      {
+       "name": "Scott Wedgewood",
+       "games": 12,
+       "goals_vs_usual": -0.03
+      }
+     ]
+    }
+   }
+  },
+  {
+   "gid": "20270102_NYI_SEA",
+   "home": "SEA",
+   "away": "NYI",
+   "home_name": "Kraken",
+   "away_name": "Islanders",
+   "weather": null,
+   "kick": "2027-01-02T22:10:00-05:00",
+   "ours": -0.34,
+   "market": -0.307,
+   "opened": -0.196,
+   "gap": -0.04,
+   "gap_flag": false,
+   "ours_text": "Islanders 56% (−125)",
+   "market_text": "Islanders 55% (−122)",
+   "unit": "goals",
+   "sources": {},
+   "injury_wire": {
+    "SEA": [],
+    "NYI": []
+   },
+   "history": {
+    "Kraken": {
+     "n": 6,
+     "higher": 2,
+     "lower": 0,
+     "avg": 0.14,
+     "last": 0.13
+    },
+    "Islanders": {
+     "n": 6,
+     "higher": 3,
+     "lower": 0,
+     "avg": 0.21,
+     "last": 0.06
+    }
+   },
+   "what_changed": {
+    "Kraken": {
+     "goalies": [
+      {
+       "name": "Philipp Grubauer",
+       "games": 20,
+       "goals_vs_usual": 0.11
+      },
+      {
+       "name": "Joey Daccord",
+       "games": 19,
+       "goals_vs_usual": -0.12
+      }
+     ]
+    },
+    "Islanders": {
+     "market_lately": -0.15,
+     "goalies": [
+      {
+       "name": "Ilya Sorokin",
+       "games": 26,
+       "goals_vs_usual": 0.15
+      },
+      {
+       "name": "Semyon Varlamov",
+       "games": 15,
+       "goals_vs_usual": -0.25
+      }
+     ]
+    }
+   }
+  },
+  {
+   "gid": "20270102_VAN_UTAH",
+   "home": "UTAH",
+   "away": "VAN",
+   "home_name": "Mammoth",
+   "away_name": "Canucks",
+   "weather": null,
+   "kick": "2027-01-02T22:10:00-05:00",
+   "ours": 1.52,
+   "market": 1.54,
+   "opened": 1.508,
+   "gap": -0.02,
+   "gap_flag": false,
+   "ours_text": "Mammoth 74% (−277)",
+   "market_text": "Mammoth 74% (−282)",
+   "unit": "goals",
+   "sources": {},
+   "injury_wire": {
+    "UTAH": [],
+    "VAN": []
+   },
+   "history": {
+    "Mammoth": {
+     "n": 6,
+     "higher": 0,
+     "lower": 4,
+     "avg": -0.23,
+     "last": 0.01
+    },
+    "Canucks": {
+     "n": 6,
+     "higher": 1,
+     "lower": 1,
+     "avg": 0.01,
+     "last": -0.13
+    }
+   },
+   "what_changed": {
+    "Mammoth": {
+     "market_lately": 0.2,
+     "goalies": [
+      {
+       "name": "Karel Vejmelka",
+       "games": 28,
+       "goals_vs_usual": 0.05
+      },
+      {
+       "name": "Sebastian Cossa",
+       "games": 15,
+       "goals_vs_usual": -0.09
+      }
+     ]
+    },
+    "Canucks": {
+     "goalies": []
+    }
+   }
+  }
+ ]
+}
